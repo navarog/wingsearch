@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { events, heard, leave, visitor } from './analytics-stand-in'
 import { at, birdNamed, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
 import { test, expect, tiles, languageButton, languageName, openFilters, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
@@ -44,14 +43,13 @@ const BIRD = { path: 'card/182', english: 'Osprey', german: 'Fischadler' }
 const BONUS = { path: 'card/1000', english: 'Anatomist', german: 'Morphologe' }
 const SENTENCE = 'Shown in German, the language of your browser.'
 
-const banner = (page: Page) => page.locator('app-consent mat-card')
 const line = (page: Page) => page.locator('app-first-visit .first-visit')
 const way = (page: Page, name: string) => line(page).getByRole('button', { name, exact: true })
 const html = (page: Page) => page.locator('html')
 const firstName = (page: Page) => tiles(page).first().locator('.title')
 const cardName = (page: Page) => page.locator('#bird-dialog-title, #bonus-dialog-title')
-/** The cross of a bird's page, of a bonus card's dialog and of the rules question page. */
-const cross = (page: Page) => page.locator('app-card-page-bar button.close, app-bonus-card-detail button.close, .finder-close')
+/** What leaves a card's page, "Back" in its bar, and the cross of the rules question page. */
+const cross = (page: Page) => page.locator('app-card-page-bar button.back, .finder-close')
 const open = (page: Page) => page.locator('mat-dialog-container, .cdk-dialog-container')
 const rowNames = (page: Page) => rows(page).locator('.name')
 /** The birds the puzzle's box lists for what is typed, each as the list prints it. */
@@ -163,26 +161,22 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     expect(address(page)).toBe('birdle')
   })
 
-  for (const answered of [false, true]) {
-    test(`on a card's own address is English, a bird's page and a bonus card's dialog, with the cookie question ${answered ? 'answered' : 'unanswered'}`, async ({ page, context, baseURL }) => {
-      if (answered) await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-      const asked = await arrive(page, BIRD.path)
+  test('on a card\'s own address is English, a bird\'s page and a bonus card\'s dialog', async ({ page, context }) => {
+    const asked = await arrive(page, BIRD.path)
 
-      await expect(html(page)).toHaveAttribute('lang', 'en')
-      expect(await shown(page, BIRD.path)).toBe(BIRD.english)
-      // The line is not on the page while the page is English, and the picker is among the list's filters, under the card.
-      await expect(line(page)).toHaveCount(0)
-      await expect(banner(page)).toHaveCount(answered ? 0 : 1)
+    await expect(html(page)).toHaveAttribute('lang', 'en')
+    expect(await shown(page, BIRD.path)).toBe(BIRD.english)
+    // The line is not on the page while the page is English, and the picker is among the list's filters, under the card.
+    await expect(line(page)).toHaveCount(0)
 
-      await page.goto(BONUS.path)
-      await settled(page)
-      await expect(html(page)).toHaveAttribute('lang', 'en')
-      expect(await shown(page, BONUS.path)).toBe(BONUS.english)
-      expect(asked).toEqual([])
-      expect(await kept(context)).toEqual(answered ? { consent: 'denied' } : {})
-      expect(address(page)).toBe(BONUS.path)
-    })
-  }
+    await page.goto(BONUS.path)
+    await settled(page)
+    await expect(html(page)).toHaveAttribute('lang', 'en')
+    expect(await shown(page, BONUS.path)).toBe(BONUS.english)
+    expect(asked).toEqual([])
+    expect(await kept(context)).toEqual({})
+    expect(address(page)).toBe(BONUS.path)
+  })
 
   test('on the rules question page is English, and so is the list behind it', async ({ page }) => {
     test.skip(!RULES_PAGE, NO_RULES_PAGE)
@@ -202,7 +196,6 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     const asked = await arrive(page, 'rulings')
 
     await listWithItsLine(page)
-    await expect(banner(page)).toBeVisible()
     expect(asked).toEqual(['de.json'])
     expect(await kept(context)).toEqual({})
     expect(address(page)).toBe('')
@@ -216,7 +209,6 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await cross(page).click()
 
     await listWithItsLine(page)
-    await expect(banner(page)).toBeVisible()
     expect(asked).toEqual(['de.json'])
     // Seeing the list is no choice: nothing is kept and the address says nothing.
     expect(await kept(context)).toEqual({})
@@ -231,7 +223,9 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     expect(asked).toEqual(['de.json'])
   })
 
-  test('with the question answered is shown it in the same way, and no language is kept: seeing the list is no choice', async ({ page, context, baseURL }) => {
+  // A browser that still holds an answer to the cookie question the site once asked: the answer
+  // means nothing, and is taken away when the page starts.
+  test('is shown it in the same way where the browser still holds an old answer, and no language is kept: seeing the list is no choice', async ({ page, context, baseURL }) => {
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     const asked = await arrive(page, BIRD.path)
     expect(await shown(page, BIRD.path)).toBe(BIRD.english)
@@ -239,13 +233,12 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await cross(page).click()
 
     await listWithItsLine(page)
-    await expect(banner(page)).toHaveCount(0)
-    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(await kept(context)).toEqual({})
     expect(address(page)).toBe('')
     // The list loaded again is a first visit to the list, as it always was.
     await page.reload()
     await listWithItsLine(page)
-    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(await kept(context)).toEqual({})
     expect(asked).toEqual(['de.json', 'de.json'])
   })
 
@@ -313,7 +306,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await expect(cardName(page)).toHaveText(FIRST_IN_ENGLISH)
     await expect(html(page)).toHaveAttribute('lang', 'en')
     expect(await kept(context)).toEqual({})
-    // Its cross leads to the list it was opened from, which is seen once more.
+    // "Back" in its bar leads to the list it was opened from, which is seen once more.
     await cross(page).click()
     await listWithItsLine(page)
 
@@ -336,11 +329,11 @@ test.describe('a first visit that opens off the list, in a browser whose languag
 
     await inEnglish(page)
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => address(page)).toBe('?lang=en')
-    expect(await kept(context)).toEqual({})
+    expect(address(page)).toBe('')
+    await expect.poll(() => kept(context)).toEqual({ language: 'en' })
   })
 
-  test('taps "Keep German" there: the address says it, and a card loaded again is German', async ({ page, context }) => {
+  test('taps "Keep German" there: German is kept, the address stays plain, and a card loaded again is German', async ({ page, context }) => {
     await arrive(page, BIRD.path)
     await cross(page).click()
     await listWithItsLine(page)
@@ -348,14 +341,15 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     await way(page, 'Keep German').click()
 
     await expect(line(page)).toHaveCount(0)
-    await expect.poll(() => address(page)).toBe('?lang=de')
+    expect(address(page)).toBe('')
+    await expect.poll(() => kept(context)).toEqual({ language: 'de' })
     await tiles(page).first().click()
     await expect(cardName(page)).toHaveText(FIRST_IN_GERMAN)
     await page.reload()
     await settled(page)
     await expect(cardName(page)).toHaveText(FIRST_IN_GERMAN)
     await expect(html(page)).toHaveAttribute('lang', 'de')
-    expect(await kept(context)).toEqual({})
+    expect(await kept(context)).toEqual({ language: 'de' })
   })
 
   test('opens a card\'s address with filters alone: the card is English, and the list behind it is German with the filters once it is seen', async ({ page }) => {
@@ -404,7 +398,7 @@ test.describe('a visitor who has said which language they want is followed on ev
         await expect(line(page), path).toHaveCount(0)
       }
       expect(asked).toEqual(choice === 'de' ? PAGES.map(() => 'de.json') : [])
-      expect(await kept(context)).toEqual({ consent: 'denied', language: choice })
+      expect(await kept(context)).toEqual({ language: choice })
     })
   }
 
@@ -423,8 +417,7 @@ test.describe('a visitor who has said which language they want is followed on ev
     expect(await kept(context)).toEqual({})
   })
 
-  test('German named by a card\'s address, with the question answered: the address goes plain, as it did when the browser\'s language was shown there', async ({ page, context, baseURL }) => {
-    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  test('German named by a card\'s address: the address goes plain, as it did when the browser\'s language was shown there', async ({ page, context }) => {
     const asked = await arrive(page, `${BIRD.path}?lang=de`)
 
     expect(await shown(page, BIRD.path)).toBe(BIRD.german)
@@ -437,14 +430,12 @@ test.describe('a visitor who has said which language they want is followed on ev
     await expect(line(page)).toHaveCount(0)
     expect(address(page)).toBe('')
     expect(asked).toEqual(['de.json'])
-    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(await kept(context)).toEqual({})
   })
 
-  test('English named by the address of a card, with the question answered, is English on the list behind it too, with no line', async ({ page, context, baseURL }) => {
-    // With the question answered the address says the language only because the view is not in the
-    // visitor's own: a page view that held German back here would let the address go plain, and the
-    // list would then be German.
-    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  test('English named by the address of a card is English on the list behind it too, with no line', async ({ page, context }) => {
+    // The address says the language only because the view is not in the visitor's own: a page view
+    // that held German back here would let the address go plain, and the list would then be German.
     const asked = await arrive(page, `${BIRD.path}?lang=en`)
     expect(await shown(page, BIRD.path)).toBe(BIRD.english)
     await expect.poll(() => address(page)).toBe(`${BIRD.path}?lang=en`)
@@ -457,7 +448,7 @@ test.describe('a visitor who has said which language they want is followed on ev
     await expect(line(page)).toHaveCount(0)
     expect(address(page)).toBe('?lang=en')
     expect(asked).toEqual([])
-    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(await kept(context)).toEqual({})
   })
 })
 
@@ -505,23 +496,22 @@ test.describe('the build as it is', () => {
   })
 })
 
-// The line arrives on a list that was English a moment ago, beside the cookie question: each of
-// them, and everything beside them, has to take its own presses.
+// The line arrives on a list that was English a moment ago: it, and everything beside it, has to
+// take its own presses.
 const SIZES: [number, number][] = [[1280, 800], [1000, 800], [390, 844]]
 for (const [width, height] of SIZES) {
-  test(`with the question unanswered, the line of a list that is seen after a card and everything beside it take their own presses at ${width}x${height}`, async ({ page, isMobile }) => {
+  test(`the line of a list that is seen after a card and everything beside it take their own presses at ${width}x${height}`, async ({ page, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the desktop\'s in the desktop project')
     await page.setViewportSize({ width, height })
     await arrive(page, BIRD.path)
     await cross(page).click()
     await listWithItsLine(page)
-    await expect(banner(page)).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
 
     // (The language picker's button is not beside the line: it stands in the filters, and is
     // pressed there at the end of this test.)
-    const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, app-site-band nav.doors a')
-    expect(presses.tried).toBeGreaterThanOrEqual(3 * 6)
+    const presses = await pressesMissed(page, 'app-first-visit .way, app-site-band nav.doors a')
+    expect(presses.tried).toBeGreaterThanOrEqual(3 * 4)
     expect(presses.missed).toEqual([])
 
     const boxes = await page.evaluate(() => {
@@ -531,15 +521,11 @@ for (const [width, height] of SIZES) {
       }
       return {
         line: box('app-first-visit .first-visit'),
-        question: box('app-consent mat-card'),
         cards: box('.card-grid'),
         wide: document.documentElement.clientWidth,
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       }
     })
-    const apart = boxes.line.right <= boxes.question.left || boxes.line.bottom <= boxes.question.top
-      || boxes.question.right <= boxes.line.left || boxes.question.bottom <= boxes.line.top
-    expect(apart, 'the line and the question lie apart').toBe(true)
     expect(boxes.line.left).toBeGreaterThanOrEqual(0)
     expect(boxes.line.right).toBeLessThanOrEqual(boxes.wide)
     expect(boxes.line.bottom, 'the line ends above the cards').toBeLessThanOrEqual(boxes.cards.top)
@@ -551,80 +537,6 @@ for (const [width, height] of SIZES) {
     const picker = await pressesMissed(page, 'app-language-picker .language-button')
     expect(picker.tried).toBe(3)
     expect(picker.missed).toEqual([])
-    await expect(banner(page)).toHaveCount(1)
+    await expect(page.locator('app-consent')).toHaveCount(0)
   })
 }
-
-// Nothing new reaches Analytics: nothing at all before an answer and after Decline, and after
-// Accept the language it was always told (English until the visitor picks or keeps one), no
-// address with a language in it and no change of the address.
-test.describe('what Analytics is told of a first visit that opens off the list', () => {
-  /** A visitor of the stand-in's own browser, with the made-up list and a German browser. */
-  async function german(browser: Parameters<typeof visitor>[0], baseURL: string, consent?: 'granted' | 'denied') {
-    const told = await visitor(browser, baseURL, consent, ZONE)
-    await told.context.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), GERMAN_BROWSER)
-    await withLanguages(told.context, LIST)
-    return told
-  }
-
-  test('is nothing at all before an answer and after Decline: a card, the list when it is seen, the puzzle, a reload', async ({ browser, baseURL }) => {
-    const told = await german(browser, baseURL)
-    const page = told.page
-    await page.goto(BIRD.path)
-    await settled(page)
-    expect(await shown(page, BIRD.path)).toBe(BIRD.english)
-    await cross(page).click()
-    await listWithItsLine(page)
-    await page.locator('app-daily-link a').click()
-    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-    await page.reload()
-    await settled(page)
-    await expect(html(page)).toHaveAttribute('lang', 'en')
-    expect(told.attempts).toEqual([])
-
-    await newcomer(page)
-    await page.locator('app-consent button.choice').nth(1).click()
-    await page.locator('app-daily-page a.back').click()
-    await listWithItsLine(page)
-    await page.goto(BIRD.path)
-    await settled(page)
-    expect(await shown(page, BIRD.path)).toBe(BIRD.english)
-    expect(told.attempts).toEqual([])
-    await leave(told)
-  })
-
-  test('after Accept is the language it was always told, English until a pick, with no language in any address', async ({ browser, baseURL }) => {
-    const told = await german(browser, baseURL, 'granted')
-    const page = told.page
-    await page.goto(BIRD.path)
-    await settled(page)
-    expect(await shown(page, BIRD.path)).toBe(BIRD.english)
-    await expect.poll(() => events(told)).toEqual(['page_view'])
-
-    // The list is seen, in German: a card opened from it is an event, and still told as English.
-    await cross(page).click()
-    await listWithItsLine(page)
-    await tiles(page).first().click()
-    await expect(cardName(page)).toHaveText(FIRST_IN_GERMAN)
-    await expect.poll(() => events(told).length).toBe(2)
-    await page.keyboard.press('Escape')
-    await listWithItsLine(page)
-    // "Keep German" is a pick: from here on Analytics is told German.
-    await way(page, 'Keep German').click()
-    await expect(line(page)).toHaveCount(0)
-    await tiles(page).first().click()
-    await expect(cardName(page)).toHaveText(FIRST_IN_GERMAN)
-    await expect.poll(() => events(told).length).toBe(3)
-    await page.waitForLoadState('networkidle')
-
-    expect(told.hits.map(hit => hit.get('ul')), 'the language of each hit').toEqual(['en', 'en', 'de'])
-    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
-    for (const url of told.attempts)
-      expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(/[?&]lang=/)
-    for (const referrer of told.referrers)
-      expect(referrer, 'the Referer header of a request to an analytics host').not.toContain('?')
-    for (const hit of told.hits)
-      expect(hit.get('dl'), `the address of ${hit.get('en')}`).not.toContain('?')
-    await leave(told)
-  })
-})

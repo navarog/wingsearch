@@ -1,10 +1,8 @@
 import { Page } from '@playwright/test'
 import {
-  test, expect, tiles, openFilters, closeFilters, showList, filtersButton, languageButton, languagePanel, languageRow, searchBox,
+  test, expect, tiles, firstPage, openFilters, closeFilters, filtersButton, languageButton, languagePanel, languageRow, searchBox,
 } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
-import { QUESTION } from './count-lines'
-import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The language picker: a button among the filters, where the language select stood, and the panel
 // it opens. It is made for sixty languages and more, and the site's own list has twelve, so these
@@ -69,7 +67,7 @@ const withLanguage = (page: Page) => page.evaluate(() => Array.from(document.que
 async function open(page: Page, address = './') {
   const made = await withLanguages(page, LIST)
   await page.goto(address)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
   await openFilters(page)
   await languageButton(page).click()
@@ -115,7 +113,7 @@ const buttonNow = (page: Page) => page.evaluate(() => {
 
 test('the button stands among the filters, names the language, and opens the picker over the open filters', async ({ page, isMobile }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   // One picker, among the filters: the band, the search row and the row under it hold none.
   await expect(page.locator('app-language-picker')).toHaveCount(1)
   await expect(page.locator('app-search aside.filters app-language-picker')).toHaveCount(1)
@@ -163,7 +161,7 @@ for (const width of [320, 340, 360]) {
     test.skip(!isMobile, 'a phone\'s width')
     await page.setViewportSize({ width, height: 700 })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => document.fonts.ready)
     expect(await labelLoses(page), 'pixels of the search field\'s words that are cut off').toBeLessThan(0.5)
     await openFilters(page)
@@ -309,7 +307,7 @@ test('the search field finds a language by its own name, its English name or its
 test('a language that is only partly there says so, and one that has shipped does not', async ({ page }) => {
   const made = await withLanguages(page, manyLanguages({ de: { state: 'shipped' }, fi: { state: 'shipped', read: 'a reader' } }))
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(made.times()).toBe(1)
   await openFilters(page)
   await languageButton(page).click()
@@ -457,24 +455,18 @@ test('the panel hangs under its button where the window has the room there', asy
   expect(now.focus).toBe(true)
 })
 
-// ---- A first visit: the button and the panel with the cookie question unanswered ----
+// ---- A first visit: the button and the panel ----
 
 for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, { width: 390, height: 844 }]) {
-  test(`with the cookie question unanswered at ${size.width}x${size.height}, the button, its neighbours in the filters and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
+  test(`on a first visit at ${size.width}x${size.height}, the button, its neighbours in the filters and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== (size.width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
     await context.clearCookies()
     await page.setViewportSize(size)
     const made = await withLanguages(page, LIST)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     expect(made.times()).toBe(1)
-    const question = page.getByRole('region', { name: QUESTION })
-    await expect(question).toBeVisible()
     await openFilters(page)
-    // Beside the list the filters leave the question in sight. In the list's place they are drawn
-    // and the question, which stands over the list, is not, until they are hidden again.
-    const besideTheList = size.width >= FILTERS_BESIDE
-    await expect(question).toBeVisible({ visible: besideTheList })
 
     // What a press at the middle of each such control would hit instead of it. A control outside a
     // list that scrolls is first brought on screen; a row counts where its middle is in the part of
@@ -505,16 +497,13 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     expect(parts.tried).toBeGreaterThan(70)
     expect(parts.missed).toEqual([])
     // With the panel closed again the button, its neighbours and the search field are where a press
-    // finds them, and so is the question: beside the filters, or once they are hidden again.
+    // finds them.
     await page.keyboard.press('Escape')
     await expect(languagePanel(page)).toHaveCount(0)
     await expect(languageButton(page)).toBeFocused()
     expect(await missed(`${beside}, app-search input.main-field`)).toEqual({ tried: 8, missed: [] })
-    await showList(page)
-    await expect(question).toBeVisible()
-    expect(await missed('app-consent button, app-search input.main-field')).toEqual({ tried: 3, missed: [] })
     await expect(searchBox(page)).toBeEditable()
-    // Nothing was stored by looking: the question is still unanswered and no language is kept.
+    // Nothing was stored by looking: no language is kept.
     expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
   })
 }

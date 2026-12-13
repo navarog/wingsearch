@@ -1,7 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, searchBox, tiles, birdTile, firstPage } from './fixtures'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
@@ -48,7 +47,7 @@ async function ask(page: Page, question: string, view = '') {
 
 test('the list links to the rules question page, which opens over it', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(entry(page)).toBeVisible()
   await expect(entry(page)).toBeInViewport()
 
@@ -59,35 +58,21 @@ test('the list links to the rules question page, which opens over it', async ({ 
   await expect(finder(page)).toContainText('It does not write an answer of its own.')
   await expect(rulings(page)).toHaveCount(0)
   // The list is still there under it.
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 })
 
-// On a first visit the cookie question is in the page above the list, and the link is a door of
-// the band, above the search row: the two cannot meet. (While the link stood in a row under the
-// search panel it was pulled up into the room the panel kept free, and with the question in that
-// room it lay over the question's buttons on a screen up to about 1000px wide.)
-async function expectLinkClearOfCookieQuestion(page: Page) {
+// On a first visit the link is a door of the band, above the search row. (While the link stood in a
+// row under the search panel it was pulled up into the room the panel kept free.)
+async function expectDoorAboveTheSearchField(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeInViewport({ ratio: 1 })
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
-
-  const asked = await question.boundingBox()
   const link = await entry(page).boundingBox()
-  const card = await tiles(page).first().boundingBox()
-  expect(asked.y, 'the question starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
-  expect(card.y, 'the first card starts below the question').toBeGreaterThanOrEqual(asked.y + asked.height)
-  expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
-
-  // Answered, the door is still there, where it was, above the search field.
-  await question.getByRole('button', { name: 'Decline' }).click()
-  await expect(question).toHaveCount(0)
-  await expect(entry(page)).toBeInViewport({ ratio: 1 })
-  expect(await entry(page).boundingBox(), 'the door, where it was').toEqual(link)
   const field = await searchBox(page).boundingBox()
+  const card = await tiles(page).first().boundingBox()
   expect(field.y, 'the search field starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
-  expect((await tiles(page).first().boundingBox()).y, 'the first card starts below the search field').toBeGreaterThanOrEqual(field.y + field.height)
+  expect(card.y, 'the first card starts below the search field').toBeGreaterThanOrEqual(field.y + field.height)
+  expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
 }
 
 interface Miss { control: string, x: number, y: number, hit: string }
@@ -126,20 +111,15 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 // field, because a press on its label is a press on the field.
 const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-finder ${s}`).join(', ')
 
-// With the cookie question unanswered it is part of the page, above the list, and whatever it lay
-// over would lose its presses to it (as the link, pulled up, once lay over its Accept button). So
-// each of these is hit at its middle and at its ends while the question waits: the link, the
-// question's own two buttons, and every control of the page the link opens, empty and with a
-// question's rulings.
+// Each of these is hit at its middle and at its ends on a first visit: the door, and every control
+// of the page the door opens, empty and with a question's rulings.
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeInViewport({ ratio: 1 })
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 
-  const onTheList = await misses(page, 'app-ruling-finder-link a, app-consent button')
-  expect(onTheList.checked, 'the link and the two buttons of the cookie question').toBe(3)
+  const onTheList = await misses(page, 'app-ruling-finder-link a')
+  expect(onTheList.checked, 'the link').toBe(1)
   expect(onTheList.misses, 'controls a press would miss on the list').toEqual([])
 
   await entry(page).click()
@@ -159,17 +139,13 @@ async function expectEveryControlTakesItsPress(page: Page) {
   const line = await misses(page, 'app-ruling-finder .finder-status')
   expect(line.checked, 'the line above the results').toBe(1)
   expect(line.misses, 'places on the line that belong to something else').toEqual([])
-
-  // The question is still there to answer. Not asked for by its role: behind an open dialog the
-  // page is hidden from a screen reader, and the question with it.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
 }
 
-test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
-  await expectLinkClearOfCookieQuestion(page)
+test('on a first visit the door stands above the search field, and the cards below it', async ({ page }) => {
+  await expectDoorAboveTheSearchField(page)
 })
 
-test('with the cookie question unanswered, the link, the question\'s buttons and every control of the page take their own presses',
+test('on a first visit the link and every control of the page take their own presses',
   async ({ page }) => {
     await expectEveryControlTakesItsPress(page)
   })
@@ -177,11 +153,11 @@ test('with the cookie question unanswered, the link, the question\'s buttons and
 test.describe('at 900px wide', () => {
   test.use({ viewport: { width: 900, height: 800 } })
 
-  test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
-    await expectLinkClearOfCookieQuestion(page)
+  test('on a first visit the door stands above the search field, and the cards below it', async ({ page }) => {
+    await expectDoorAboveTheSearchField(page)
   })
 
-  test('with the cookie question unanswered, the link, the question\'s buttons and every control of the page take their own presses',
+  test('on a first visit the link and every control of the page take their own presses',
     async ({ page }) => {
       await expectEveryControlTakesItsPress(page)
     })
@@ -668,7 +644,7 @@ test('the way back from a card finds the page as it was left: as far down, the l
 
 test('the keyboard opens it, stays inside it, and Escape gives the focus back to the link', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await entry(page).focus()
   await page.keyboard.press('Enter')
   await expect(box(page)).toBeFocused()

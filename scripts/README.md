@@ -21,6 +21,9 @@ language files to the memory. Two tools of that folder are the scripts here that
 a language's texts of the part about the bird from its pages memory. No language has such a
 memory, and it then writes nothing. And [flags/](flags/): a data test runs its check, which needs
 Node and nothing else, to hold the flag pictures to the record of where each is from.
+And [art-wanted/](art-wanted/): a data test runs its script, which needs Node and nothing else, to
+hold the list of the birds for which no free painted plate was found, which is a file of the app's
+bundle.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -438,7 +441,8 @@ form is written in a small part of YAML and the reader refuses the rest.
 can be run again on a newer `master`: it adds the row `Loading…` (the line of the sign a page shows
 while it waits for its pictures and fonts) to the `Other` sheet of `i18n/template.xlsx`, takes the
 row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
-page has one control, its cross, and nothing reads that row any more), has
+page had one control then, its cross, and nothing read that row any more; its way out is the one
+word `Back` now, a row of the new look), has
 `transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
 JSON. It was the first script here that takes a row out (`bird-display/strings.py` is the
 second, by this one's function): the others only add, and the sync never
@@ -459,6 +463,40 @@ new row into every workbook and regenerates the language JSON. It works by the f
 `card-page/strings.py` and `daily/add-strings.py`, stops at a row somebody has translated, and
 writes no translation. `--check` writes nothing.
 `test/bird-display.test.mjs` fails while the footer's line lacks a row or the row that went is back.
+
+## [art-wanted/](art-wanted/) — the birds for which no free painted plate was found
+
+`art-wanted.mjs` writes `src/app/art-wanted/art-wanted.json`, the list of the cards for which no
+free painted plate was found: the cards' ids, and each card's English name by its id. A card of the list
+that has no historical plate carries a sign on its silhouette that asks for hand-made art, and the
+list's ids are part of the site's bundle. With a file, `node scripts/art-wanted/art-wanted.mjs <list.tsv>`,
+it takes a new list (tabs between the columns, a first line that names them, the ids in the
+column `card_id`, and in a column `name`, where there is one, each card's English name): it
+refuses an id that is no bird's or hummingbird's card, a name that is not the card's, a list
+whose first line is a card's row and a list with no row, and leaves out a card that has a plate.
+`--mend` writes the list again as the tree stands, after an import of plates or after card data
+was made again: without the cards that have a plate, and with an entry whose name is another
+card's now moved to that card. `--check` writes nothing and names each fault, and `--count`
+prints how many cards carry the sign. Plain Node, no package, no request;
+`test/art-wanted.test.mjs` runs it on the committed list and on changed copies.
+
+`add-strings.py` is the one change the sign makes to the translation workbooks, as a script that
+can be run again on a newer `master`: it adds the sign's words, which it reads from
+`src/app/art-wanted/art-wanted.ts`, to the `Other` sheet of `i18n/template.xlsx`, has
+`transform/sync-i18n-sheets.py` copy the row into every workbook and regenerates the language
+JSON. `--check` writes nothing.
+
+## [look/](look/) — the words of the new look
+
+`strings.json` lists the texts the site's new look says that the site had no row for, each with
+a note for its translator, and `add-strings.py` puts the ones a workbook lacks into the `Other`
+sheet of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what is
+missing. The work is `plates/add-strings.py`'s, which it loads. It only adds rows and writes no
+translation, so on a newer `master` take the workbooks, `i18n/tm/*.jsonl` and
+`src/assets/data/i18n/*.json` from `master` again and run it once more. The rows are there
+before the pages that show them, so that the changes that draw the new look add none of their
+own. `test/look-words.test.mjs` fails while a string has no row.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

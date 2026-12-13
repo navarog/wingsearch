@@ -93,12 +93,6 @@
     color: var(--ws-band-edge);
 }
 
-// The field and the button that clears it are one thing to Analytics, as they were; to the layout
-// they are the pill's own children.
-.typed {
-    display: contents;
-}
-
 .main-field {
     flex: 1;
     min-width: 0;
@@ -176,9 +170,11 @@
 // ---- The row under the search row, and the page under it ----
 
 .wrap {
+    // What the page keeps free at its sides, which the list reaches out into (below).
+    --frame-side: var(--ws-s3);
     max-width: 1520px;
     margin: 0 auto;
-    padding: var(--ws-s3) var(--ws-s3) 0;
+    padding: var(--ws-s3) var(--frame-side) 0;
 }
 
 .found {
@@ -333,9 +329,28 @@
     }
 }
 
+// A column, of which the list is an item: the margin that the list's grid keeps above its first row
+// then lies inside the list's own box, and the list's fill begins under it (display.component.scss).
 .results {
     position: relative;
+    display: flex;
+    flex-direction: column;
     min-width: 0;
+}
+
+// The list keeps the sides it has by itself, 5px from the window's (display.component.scss), and
+// with them the width its own rules give a card at each width of window: it reaches out of the
+// frame by what the frame keeps free at its sides. What stands above the list keeps the frame's
+// sides. Beside the filters the list's left side is the room after the sidebar.
+.results ::ng-deep app-display {
+    margin-left: calc(-1 * var(--frame-side));
+    margin-right: calc(-1 * var(--frame-side));
+}
+
+@media (min-width: 1080px) {
+    .lay.is-open .results ::ng-deep app-display {
+        margin-left: 0;
+    }
 }
 
 // In a window too narrow for the filters beside the list, the open filters stand in the list's
@@ -350,8 +365,7 @@
 // filters is as wide as the six counts with the widest numbers they can show.
 @media (max-width: 359.98px) {
     .wrap {
-        padding-left: var(--ws-s2);
-        padding-right: var(--ws-s2);
+        --frame-side: var(--ws-s2);
     }
 
     // The row under the search row is one line with the longest count the list has: "Hide
@@ -373,7 +387,8 @@
     }
 
     .wrap {
-        padding: var(--ws-s4) 20px 0;
+        --frame-side: 20px;
+        padding-top: var(--ws-s4);
     }
 }
 

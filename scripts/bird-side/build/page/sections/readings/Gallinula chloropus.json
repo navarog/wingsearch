@@ -1,0 +1,1035 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The moorhen lives around ponds, canals, marshes and other wet places with plenty of plants. Generally it is among the commonest rails, its bird family, of the Old World.",
+   "key_sha256": "b7ed2cd70dee152ffbe100bfbdb3b9fe4d16f27824643e1e77873d362c0ed40e",
+   "note": "Matches 'lives around well […]' and 'generally it is […]'. The coot clause is left out, which is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another old name for it is waterhen, which tells more of where it lives. An 1899 book knows it as the Water-hen too, and calls it a familiar species.",
+   "key_sha256": "6906bdb1d621cd96ba0c5cf37e4cdf847dbc3a0cf4120b786789eb537cd52384",
+   "note": "Matches 'Another old name […]'. Saunders 1899 has 'This familiar species, also known as the Water-hen'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moorhens often keep themselves hidden, yet in some areas they can turn tame.",
+   "key_sha256": "107c559d3345314b239bc226ee3818b267954c828a0e0c2b84d1da09eef0bf54",
+   "note": "Matches 'They are often […]'. The hedges 'often' and 'some' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–38 cm",
+   "key_sha256": "e31b7b24a45b469c5412eb0c06bbd2d60d224c022f004fd86ef5b081c94c5533",
+   "note": "Matches 'it can range […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 50–62 cm",
+   "key_sha256": "9813b1555d0480ac98e81abfd3bb900241ad917f65464ad202869e3fb4b3dd8d",
+   "note": "Matches 'span 50 to […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 192–500 g",
+   "key_sha256": "b729341f536eedc5d5f929394bf8aab0dbfaade41e5432e7f8ba05cf29037f4f",
+   "note": "Matches 'The body mass […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mainly black and brown. It is white under the tail and has white streaks along its flanks, and its legs are yellow.",
+   "key_sha256": "1d6223f3befb341cf0dc7a6d97d4338a9292f632e51efff89a5210ed2e0cedb1",
+   "note": "Matches 'predominantly black and […]'. The shield is left out, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives it greenish-yellow legs, with a red “garter” above the joint.",
+   "key_sha256": "758ef2ccbfa56073a3cd2c6208e7b5e0efbaf003cdeaca43cf61a4be31cb0d7b",
+   "note": "Saunders 1899, of the adult: 'legs greenish-yellow, with a red garter above the tarsal joint'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a red shield at the front of its head. The bill is red as well, tipped with yellow.",
+   "key_sha256": "7ff05372cd6441235efd85edca856ca11d341bac73c30233a2e5ed8940c79365",
+   "note": "Matches 'a red frontal shield' and 'The bill is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are browner, with no red shield.",
+   "key_sha256": "93fbcf4d2f5cab375fa1a7e07ffdbdca2b2132a623367e4ad690553f9cdb55e5",
+   "note": "Matches 'The young are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird of marshes, rivers and plant-rich lakes, and even of city parks; it breeds there and stays.",
+   "key_sha256": "dae698f3504f130b337ca41c8e7c7d5e1db302a360c7e9c31ba3ef98b4a793e9",
+   "note": "\"common breeding and […]\" is matched closely; \"breeds there and stays\" renders \"breeding and resident\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moorhens put up very well with places that people have changed, and even thrive there.",
+   "key_sha256": "29fdce266dab912c4249fd9a21bf0f41d98488e00a97eed5d7df1eaf195a3103",
+   "note": "\"very tolerant of […]\" is matched closely.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in winter some leave the northern districts, where the cold is severe and lasting. Elsewhere it gets through frosts very well: when ponds freeze over it goes to running streams, and it shelters in plantations, hedge-rows and thick bushes.",
+   "key_sha256": "1fe1b2c5be0f066ed197bfeec61142fb52b88dba4a5994a2cbe25e01cd37ec2a",
+   "note": "The 1899 book (Saunders) is named correctly. \"Some leave\" fairly renders \"a partial migration takes place in winter from the northern districts where the cold weather is severe and continuous\", and the rest follows the second passage.",
+   "rests_on": [
+    "name1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of plant matter, and small creatures of the water too.",
+   "key_sha256": "019e584cb70db642a4cce754cc7b54dd08f63882e6bda4795121706bebebfd39",
+   "note": "\"a wide variety […]\" is matched.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "fd2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in the water or beside it. Sometimes it walks over lily pads; sometimes, to feed, it tips up in the water.",
+   "key_sha256": "28b44effbaff07ef572ae3c0c2ea637f368bf1642c93f915009f9e557016d366",
+   "note": "\"forage beside or […]\" is matched, and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "fd3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book counts slugs, worms and grass among its usual food too, and says it will also devour the young of other water-fowl.",
+   "key_sha256": "e31fd41ba7d566b6a24c20de1f49e99fd894e33c08595d0875d5605063f4ad6f",
+   "note": "\"usually feeds on slugs, worms, grass ... but it will also devour the young of other water-fowl\" is matched. The 1899 date agrees with the citation.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: about 8 eggs",
+   "key_sha256": "220dd268d7ad11047fb7ab2fcb8729ab37dbedd19ae07705f55a1a6767cbdc55",
+   "note": "The grounds say \"About 8 eggs […] ... early in the season\" and that later broods have \"only 5–8 […]\". The figure drops \"usually\" and \"early in the season\", so it can read as the clutch size in general.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: about 3 weeks",
+   "key_sha256": "ae2eb67e5ec109811b33a1afde327bf09b6adeb61b4f9e801cac135fce8c33ff",
+   "note": "\"Incubation lasts about […]\" is matched, and the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge after: 40 […]",
+   "key_sha256": "bef17fa1991c0f0208e91c1a810789073f1ec12c46dddc9eba01e7080470c596",
+   "note": "\"These fledge after […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a basket for a nest, on the ground where the plants grow thick.",
+   "key_sha256": "c14aa2f7f66f240fdeb7f3593c15616532f6366ba5c0b784ca888de11d523eaf",
+   "note": "\"a basket built […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is generally in wet places among reeds and sedge, but often on branches over water, even twenty feet or more from the ground.",
+   "key_sha256": "92b49c854eda7b5dfa24066f3e718ca64cd332c8e6747e12d1c164eabf0e00bf",
+   "note": "The book says the nest is \"generally built in wet places, among reeds, sedge\" but \"often placed on branches of trees and thorn-bushes over water, even twenty feet or more from the ground\". The hedges and the 1899 date are kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are buffish-white, speckled with reddish-brown, says an 1899 book.",
+   "key_sha256": "a11303779583bd10296997a80ca9a707b954b0c7528b982ae72d7ef2dd9167b6",
+   "note": "The book says the eggs \"are buffish-white speckled with reddish-brown\", and it is the 1899 Saunders manual.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early on in the season, a female usually lays about 8. A brood that comes later usually holds just 5–8 eggs, or fewer.",
+   "key_sha256": "e6ebb1379a97decc2d31f12400afa29358cfe8006a88a417b314b046e628c844",
+   "note": "The source says \"About 8 eggs […]\". The hedges \"about\", \"usually\" and \"or fewer\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mother and father both sit on the eggs, and both feed the young.",
+   "key_sha256": "c03706defadd1759dae7281de8e77825f84b3a3506a91a3a60568252eb9bd324",
+   "note": "The source says \"Both parents incubate […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time moorhens hold a territory. To drive others out of it they will fight their own kind, and ducks and other water birds as well.",
+   "key_sha256": "26e88efe0db8040e3257c64979bf1da1d74fd51db68470cfdd979e506804173d",
+   "note": "The source says the birds are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are of many kinds, and they gargle. A threatened moorhen hisses loudly.",
+   "key_sha256": "7cc6ea192adac062be475f4aa435d76d74c1180a8a4a497bb20a34fed7207518",
+   "note": "The source says \"a wide range […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note as a loud “crek-rek-rek”, repeated several times, especially towards evening.",
+   "key_sha256": "bcfee813c07011bcbf6d91018c22634dd5cdc8848370a3fcf7dc030269060f72",
+   "note": "The book says \"The call-note is a loud crek-rek-rek, several times repeated, especially towards evening\", and it is the 1899 manual.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moorhens are known to lay eggs in nests of other moorhens and of other kinds of bird. Their eggs have been found in nests of mallards, grey partridges and common coots, among others.",
+   "key_sha256": "6a6ada696906d30c22b40ccbc2e3e99fe8829d61359a4972e0711c12183b2a97",
+   "note": "The source says moorhens lay \"in the nests […]\". It says eggs were found in nests of \"common […]\".",
+   "rests_on": [
+    "wp:Nest_parasitism/p1/s1",
+    "wp:Nest_parasitism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Asia are each filled whole; for Asia the book gives only the ends of the range. Its British Islands are drawn as the United Kingdom and Ireland. “About this map” lists what is not drawn.",
+   "key_sha256": "362619cfe169dab13be27114f414cde947e2ca52ebdd149fec1cb72bf9d98bb2",
+   "note": "The legend fills Europe (\"Throughout the rest of Europe\") and Asia (\"resident in Asia\"), and the book bounds Asia only by limits (\"From Ceylon and the Philippines northward\", \"up to the main island of Japan\", \"as far north as Lake Baikal\"). The \"British Islands\" are drawn as United Kingdom and Ireland, and the map lists what is \"Named in the book, not drawn\".",
+   "rests_on": [
+    "name1",
+    "range1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the Old World, in many parts of it, across Europe, Asia and Africa. It is missing from the polar regions and from many of the tropical rainforests.",
+   "key_sha256": "8714fda3d20104d9d5074c812b0628f87daf493a5ae69647b00b32a16a71a6ab",
+   "note": "The source says the bird is \"distributed across […]\" and \"not found in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moorhens from places where the waters freeze, eastern Europe for one, migrate to milder climates.",
+   "key_sha256": "933d90083e1c9c9f47c71683bcf8835c83f2e2f8e096c1fccbdd87d8f7274b7d",
+   "note": "Matches \"Populations in areas […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In China, moorhens south of the river Yangtze largely stay where they are, while those of the north migrate when winter comes.",
+   "key_sha256": "9cf0f708df447cca6dd4454c625e65ca35dc7b337aba35472f180b835975cc33",
+   "note": "Matches \"largely resident south […]\". The hedge \"largely\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom, a society that protects birds puts it among 103 species of moderate concern, because its numbers have lately gone down.",
+   "key_sha256": "ad2852772056c5e35cc5a16ae4969625b189228d9a64038121fa16bcb4095001",
+   "note": "Matches \"classified as one […]\" from the Royal Society […].",
+   "rests_on": [
+    "wp:Status_and_population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still plentiful and widespread, although it has lost living space in parts of the range.",
+   "key_sha256": "3b3f1a1b5289bd9daca3e5f3b986e9f247b604429b0567d240412705ce11f6e9",
+   "note": "Matches \"Despite loss of […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small populations may be in danger of dying out. On Palau the bird is very rare, and it seems that local people hunt it.",
+   "key_sha256": "adb32cd3179c85ae466010f3a3c3e3a232ae1b34c72487d635615f9231c761f0",
+   "note": "The hedges are kept: \"may be prone […]\". \"The population of Palau ... is very rare\" carries the Palau sentence.",
+   "rests_on": [
+    "wp:Status_and_population/p1/s3",
+    "wp:Status_and_population/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the UK the count of breeding pairs is at its lowest since 1966. A law of 1981, called Wildlife and Countryside Act, protects the bird.",
+   "key_sha256": "036cf57a2306c88e675fc47dba54c40164ad4b9d7009272ddf64435c8f20d6d7",
+   "note": "Matches \"fallen to its […])\".",
+   "rests_on": [
+    "wp:Status_and_population/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young moorhens in danger may cling on to a parent’s body. The grown bird then flies off to safety, carrying them along.",
+   "key_sha256": "d713c9e0de37612f69b228718ff3fb7dc0e2d522ed58070d25a7333d7c6dcb4d",
+   "note": "Matches \"When threatened, the […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young of the first nest help their parents build another, and even help take care of the second brood.",
+   "key_sha256": "ddf7ecbddb8994b4fb926162a677104c9943d0b365f343860421bea3ff6498b1",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: \"the young from the first nest assisting their parents in building another, and even in taking care of the second brood\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the birds have been known to raise their nest higher when a flood threatened.",
+   "key_sha256": "c057e5b95b83ef70920476f811565564c1865c8a8b8ae053fe777babbbc6eb55",
+   "note": "Saunders 1899: \"the birds have been known to raise the structure when an inundation was threatened\". The structure is the nest.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “moor” in its name is the word’s old sense: marsh. The bird is not usually found on what people now call moorland.",
+   "key_sha256": "4c565820fc92f9501225347d03403a37dcc9462936dbaa6c4d21e79e7a272699",
+   "note": "Matches \"The word moor […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As “mor-hen” the name is on record in English from the 13th century on.",
+   "key_sha256": "ab7545e65fdd5a8ab101cd04e352f069f9c941a80625dacbf22614bd098e8d1e",
+   "note": "The ground says \"has been recorded […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gallinula is Latin and means “little chicken” or “little hen”. Chloropus is made of two Ancient Greek words, for “green” and for “foot”.",
+   "key_sha256": "f5ef08221f2cc3aef47937f5aa34837d2e5bd55f0e37f03ad4d7eb826e606b3d",
+   "note": "The grounds give Latin gallinula as \"little hen\" or […]\", and chloropus as Greek khlōros \"green\" plus pous \"foot\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common gallinule of the New World was formerly often counted as the same species. Now all the bird authorities treat it as a species of its own.",
+   "key_sha256": "0a1e20da7097b5508985cc9f1ef99143f26a13e93b6e0006012842d46a83ca9e",
+   "note": "The ground says \"formerly often regarded […]\". The line keeps the \"often\" and speaks only of the common gallinule, which is a fair leaving-out.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Grain” and “insects” are an 1899 book’s words.",
+   "key_sha256": "b05975462b3bc7459f3233ec2d4dde11799e524d440e2550a48003a460b86ff3",
+   "note": "The 1899 book has both \"grain when procurable\" and \"insects\". The beetle picture is judged a stand-in for \"insects\", and the line says just that.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Africa north of the Sahara”, and the map does not draw it: a part of a continent, told by a direction from a desert; no area of the map’s set has that name.",
+   "key_sha256": "5e33ad525a0c3e5dc4dc6bdad558f410bdd667c43ac9da3e6a1464ee7accef81",
+   "note": "The book says \"resident ... in Africa north of the Sahara\". That names a part of a continent by a direction from a desert, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Ceylon and the Philippines northward”, and the map does not draw it: a limit (“from … northward”): the book says where in the south its stay in Asia begins.",
+   "key_sha256": "57b634db551f087c304f6ae8f98b1185a8fcec4c0ec8b2a16b72a185f7fc91f1",
+   "note": "\"From Ceylon and the Philippines northward our Moor-hen is resident in Asia\" is a limit that marks where its stay in Asia begins in the south, as the line says.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia”, and the map does not draw it: limits (“up to”, “as far north as”): how far north in Asia it stays and how far north it breeds; the second is a lake.",
+   "key_sha256": "7d6ff8b27703a66d7336f2d5b5019b4577d83a8548558560b65bf4c64c112065",
+   "note": "\"up to the main island of Japan\" and \"breeds as far north as Lake Baikal\" are limits, and the second is a lake, as the line says.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Africa, whole. The polar regions and the tropical rainforests that the first line below speaks of are not taken out of the map.",
+   "key_sha256": "a91f74c25d31d9afe0c5e77d18ff8eb805169c915771eb92b7e40c7d9e65ba38",
+   "note": "Europe, Asia and the all-year areas come from the 1899 book. Africa comes from Wikipedia's \"across Africa, Europe […]\". The polar regions and rainforests (\"not found in […]\") are not cut from the map, as the line says.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "range1",
+    "habitat3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “Throughout the rest of Europe it is more or less common”. The legend’s word rests on: “generally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "218f02f258d7d4292f18d22c72794243ffd7929a2a2a3b4ab88ac12bb58a8434",
+   "note": "\"Throughout the rest of Europe it is more or less common\" says the bird is found in Europe. The British Islands, which \"rest\" sets apart, are covered by \"generally distributed throughout the British Islands\", so the whole area carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “generally distributed throughout the British Islands, and is, as a rule, stationary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dd28e360d436dd6d77a6294813da808885b9588b01d4609fb99826fd6565077d",
+   "note": "\"generally distributed throughout the British Islands, and is, as a rule, stationary\" carries \"All year\" for the UK, part of the British Islands. The book hedges this with \"as a rule\" and a partial winter migration from the northern districts, which the rule allows.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “generally distributed throughout the British Islands, and is, as a rule, stationary”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f004767b0b4b712dbab1ca2e9f55c57c6c4ca2eca4a9df3c00757d5736fbf271",
+   "note": "The book names only the \"British Islands\", a group of islands and not a name for Ireland. Its \"as a rule, stationary\" is also hedged by \"a partial migration takes place in winter\", which does not cleanly carry \"All year\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "df741fd289e42ae4902186e7cf327e9fecf5b792a5ea0f7e9bb6c246c7aaacb1",
+   "note": "\"resident in the Canaries\": the Canaries is a shorter name for the Canary Islands, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8ad235512501fde6a783f66c5172faad250804a6d72be45b3de17d5cbabed287",
+   "note": "\"resident in the Canaries, Madeira and the Azores\" names Madeira, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "812ee4cb63954463901838312e52a9335c0ed89bfe579ae395dd393d4410e575",
+   "note": "\"resident in the Canaries, Madeira and the Azores\" names the Azores, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “our Moor-hen is resident in Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e003e5b32a092960c510da535b137c127f8d1144a9bb9ffef6c27e64124b5cc0",
+   "note": "The book says \"From Ceylon and the Philippines northward … resident in Asia\". The area as given holds lands this southern limit sets apart, such as Indonesia, East Timor and the Australian Indian Ocean Territories, so filling the whole of Asia goes beyond the book's words.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e2ff013a3459017d3cceba13ce4cd7c58b814e6d8226171e767ce2ee373d30c6",
+   "note": "\"distributed across many […]\" names Africa as a place where the bird lives, with no cut-off population. That it means only parts of Africa does not undo \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "01d16d400257e4f65f564452aa6e14e1d6f768f022be0374ae308b96cab3cb2d",
+   "note": "\"considered a species […]\" states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The waterhen",
+   "key_sha256": "bc8d80eaa0a0a95d977877f1d64c4157c55e156c29db9586663a4edc686d33f8",
+   "note": "The section speaks of the bird \"also known as […]\" and of the old name \"waterhen\", and an 1899 book calls it \"the Water-hen\". The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p3/s3",
+    "name1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0e3a4b9cac51af20a99fb8107d5b183eb9a0762e392b69e99cf0119994ca5c29",
+   "note": "\"30 to 38 cm … in length\" matches the row name \"Its length\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "e4e180fab74baf9ba09cd715786451800b512c2d83a35a61389adc247b88bd37",
+   "note": "\"span 50 to […] … across the wings\" is the wingspan, which the row name \"Its wings, spread\" fairly names.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "376b4a7992d920b83795dfdca9c943af0516d4a231c81f20920f36e1c09dc94b",
+   "note": "The title covers length (30–38 cm), wingspan (50–62 cm), body mass (192–500 g) and plumage, bill, shield and leg colours. These are all size and appearance, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s1",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "069f38d0b9b06f909a5dec3bb8d7cadefaa5fb88141ef58041823cb008622ab4",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 518. That is a book of 1899, and it says the eggs are “7–9 in number”.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints “nest: wild”, so the label introducing the card's nest value claims no more than the card shows.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "070980700a398adc1fa8f30c70d6c2a5b2ff794d778ea274084e4aa794cacede",
+   "note": "Under the title stand territorial fighting, gargling calls and hisses, the 1899 call-note “crek-rek-rek”, and egg-laying in other birds' nests. These are all behaviour or voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p2/s1",
+    "voice1",
+    "wp:Nest_parasitism/p1/s1",
+    "wp:Nest_parasitism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually, early in the season: about 8 eggs",
+   "key_sha256": "e520c16171852d3de5dfbbadef5299e4bc04f841042e30a6a2052df8b7cfc50a",
+   "note": "The ground says \"About 8 eggs […]\". The line keeps \"about\", \"usually\" and \"early in the season\", and a single early laying reads fairly as a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. The book’s Asia, which has ends, is not drawn for the book: Asia is filled for a word of Wikipedia’s. “About this map” lists what is not drawn.",
+   "key_sha256": "70b5f74cad57db7fa92a44fcb22de44f7403e54085e730c5122acfb68298ae04",
+   "note": "The legend and the map words agree with the line. Europe is \"Lives\" for \"Throughout the rest of Europe\", and the United Kingdom is \"All year\" for \"British Islands … as a rule, stationary\", which is part of the British Islands and allowed by the rule. Asia is filled for Wikipedia's \"Asia\", and the book's Asia sentence is listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "name1",
+    "range1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “From Ceylon and the Philippines northward our Moor-hen is resident in Asia up to the main island of Japan, and it breeds as far north as Lake Baikal in Siberia”, and the map does not draw it: limits (“from … northward”, “up to”, “as far north as”): the book gives the ends of its range in Asia, and the map’s one area for Asia holds lands beyond them.",
+   "key_sha256": "804b6e9036376044d9477509520c5bfeb37ab97663d1225393b51e2c77850ddd",
+   "note": "The book's words \"From Ceylon and the Philippines northward … up to the main island of Japan … as far north as Lake Baikal\" are limits of a range. A whole-Asia area holds lands beyond them, and the map lists this sentence as not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Asia and Africa, each whole. The polar regions and the tropical rainforests that the first line below speaks of are not taken out of the map.",
+   "key_sha256": "31d123112f08a3311e02e107dafa42b03176fa508ed27e3471934a84b2ce0c67",
+   "note": "The book (1899) gives Europe, the British Islands and \"the Canaries, Madeira and the Azores\" (three Atlantic island groups). Wikipedia's \"across Africa, Europe […]\" gives the Asia and Africa fills, and the map lists them as whole areas. Wikipedia's \"not found in […]\" is fairly echoed as not taken out of the map.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7b6c47627421b87e9d2d05c9f36a684c0f613ab25f4d428ac43d3f20f5818abd",
+   "note": "The sentence says the bird \"is distributed … across Africa, Europe […]\", which names Asia as a place where it lives. The words \"many parts of […]\" qualify the Old World as a whole, not Asia as a cut-off population.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "66dee81e97f219618d40a6d4a918350e5ad8d4e400acac844d127c1e1993425f",
+   "note": "What stands under the label, \"The eggs, 7–9 in number\", is quoted from Saunders, An Illustrated Manual of British Birds, 1899. \"An 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1899 book says its call-note is loud and is repeated several times, especially towards evening.",
+   "key_sha256": "e0dfe1225f79ede7649a1d0492acf1f026a152cc7f5137a027c6380b7e4f1c3e",
+   "note": "The book says \"a loud crek-rek-rek, several times repeated, especially towards evening\" (Saunders, 1899). The line keeps the loudness, the repetition and the evening, and only drops the syllables.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Europe is filled whole. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. The book’s Asia, which has ends, is not drawn for the book: Asia is filled for a word of Wikipedia’s. “About this map” lists what is not drawn.",
+   "key_sha256": "903021506b9fa6e8786af68a5c60db97688831bc8a0824b309ef32f85944bd43",
+   "note": "The map lists Europe under Lives (T13, which holds Ireland) and the United Kingdom under All year (T14), for \"throughout the British Islands … stationary\". The book's Asia (\"up to the main island of Japan\", \"as far north as Lake Baikal\") stands under \"Named in the book, not drawn\", and the legend fills Asia for Wikipedia's word. The grounds show the not-drawn list but not the heading \"About this map\", so I judged only that such a list exists.",
+   "rests_on": [
+    "name1",
+    "range1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Europe and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Asia and Africa, each whole, and another adds Palau, which the lines below do not name. The polar regions and the tropical rainforests that the first line below speaks of are not taken out of the map.",
+   "key_sha256": "8bc10398a97fcc0e70792cb852db413e719235d72a79350ee9d0870a7d4d1464",
+   "note": "The legend fills Europe and the Canaries, Madeira and Azores from the 1899 book. It fills Asia and Africa whole (T18, T19) for \"across Africa, Europe […]\", and Palau from a separate sentence that the lines below do not name. The map shows the whole world and takes nothing out for \"not found in […]\".",
+   "rests_on": [
+    "range1",
+    "name1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Status_and_population/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Palau” is filled and listed under “Lives”, for these words of Wikipedia’s: “Palau”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d18f92dc48181aea2f36cdc964832eff4e5242548012e864b089ae56a57854e",
+   "note": "\"The population of Palau … is very rare\" names Palau as a place of the bird, and T3 (row 7: rare is filled) covers \"very rare\". The hedge \"apparently\" is said of the hunting, not of the bird's presence, and the birds belong to \"the widespread […]\", not to a cut-off population.",
+   "rests_on": [
+    "wp:Status_and_population/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinula chloropus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fca8ae7e15dcaff8dc774406628d8023bcc5840b2188410d3fe8c2772b8f917f",
+   "note": "Under the title stand lines on territorial fighting, on \"a wide range […] hisses, on the book's call-note, and on laying eggs in other birds' nests. All of these are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p2/s1",
+    "voice1",
+    "wp:Nest_parasitism/p1/s1",
+    "wp:Nest_parasitism/p1/s3"
+   ]
+  }
+ ]
+}

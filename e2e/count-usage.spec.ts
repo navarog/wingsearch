@@ -6,7 +6,7 @@ import { FAMILIES_NOT_ON_THE_SITE, MORE_FAMILIES } from './count-more'
 import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isMet, isUse, member, membersOf, metBy } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
-import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
+import { test, expect, openFilters, pickLanguage, searchBox, tiles, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { tile } from './filter-controls'
 
@@ -23,8 +23,8 @@ import { tile } from './filter-controls'
 // test ends with `leave()`, which also fails on a name of use that was sent twice after one page
 // load, with a field beside it, or to another address than the visits address.
 //
-// What is held here: every screen by a press and by an address, for each of the three answers a
-// visitor can have given, at both sizes; every button of every row of the filter panel by its own
+// What is held here: every screen by a press and by an address, without a views address and with
+// one, at both sizes; every button of every row of the filter panel by its own
 // name; a sample of the bonus cards and of the cards of each kind by their numbers (every card's
 // name is made and sent in count.service.spec.ts); every section of the part about the bird;
 // what a typed search came to; every language; that a card opened over Birdle tells nothing, and
@@ -36,7 +36,6 @@ import { tile } from './filter-controls'
 
 const visit = `${VISITS} p=/`
 const WORD = 'zzyzxq'
-const WHO = [[undefined, 'has not answered'], ['denied', 'declined'], ['granted', 'accepted']] as const
 
 const json = (file: string) => JSON.parse(readFileSync(file, 'utf8'))
 type Row = { id: number, 'Common name'?: string, 'Bonus card'?: string, 'Scientific name'?: string, rulings?: { text: string }[] }
@@ -86,22 +85,21 @@ async function expectOnlyNames(told: Counted) {
 }
 
 const closeCard = async (page: Page) => {
-  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 }
 
-for (const [consent, who] of WHO) {
-  // The visitor who declined has a views address set: nothing of all this goes there.
-  const views = consent === 'denied' ? VIEWS : ''
-  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { consent, views, more })
+// Each of these is tried without a views address and with one set, where nothing of all this goes there.
+for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a views address']]) {
+  const visitor = (browser: Parameters<typeof counted>[0], baseURL: string, more = {}) => counted(browser, baseURL, { views, more })
 
-  test.describe(`a visitor who ${who}`, () => {
+  test.describe(where, () => {
     test(`a screen says its name the first time it is drawn after a page load: the list${RULES_PAGE ? ', a card\'s page and the rules question page' : ' and a card\'s page'}, opened by a press`,
       async ({ browser, baseURL }) => {
         const told = await visitor(browser, baseURL)
         const { page } = told
         await page.goto('./')
-        await expect(tiles(page)).toHaveCount(18)
+        await expect(tiles(page)).toHaveCount(firstPage(page))
         const expected = ['language-shown-en', 'view-list']
         await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(expected))
 
@@ -145,10 +143,8 @@ for (const [consent, who] of WHO) {
         expect(told.views().filter(name => !/bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
         for (const name of told.views()) expect(VIEW_NAMES).toContain(name)
         await expectOnlyNames(told)
-        // Google Analytics is told nothing of it, whatever the visitor answered.
-        for (const hit of told.hits) expect(hit.toString()).not.toMatch(/view-(list|card|rulings|bird-part|no-bird-part)|language-shown|count\.invalid/)
-        expect(told.google.length > 0, 'Google is asked exactly when the visitor accepted').toBe(consent === 'granted')
-        expect((await kept(told)).cookies.filter(cookie => !consent || !/^consent=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
+        // No cookie comes of it.
+        expect((await kept(told)).cookies, 'cookies').toEqual([])
         await leave(told)
       })
 
@@ -215,7 +211,7 @@ for (const [consent, who] of WHO) {
           const told = await visitor(browser, baseURL)
           const { page } = told
           await page.goto('./')
-          await expect(tiles(page)).toHaveCount(18)
+          await expect(tiles(page)).toHaveCount(firstPage(page))
           await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
           // Nothing of the page's link is drawn, and no element of the page is one that says its name.
           await expect(page.locator('app-ruling-finder-link, a.finder-link, [appcount="rules-link"]')).toHaveCount(0)
@@ -241,7 +237,7 @@ for (const [consent, who] of WHO) {
             const told = await visitor(browser, baseURL)
             const { page } = told
             await page.goto(address)
-            await expect(tiles(page)).toHaveCount(18)
+            await expect(tiles(page)).toHaveCount(firstPage(page))
             await expect(page.getByRole('dialog')).toHaveCount(0)
             // The list's own address takes the entry's place: no question is left in it.
             await expect.poll(() => new URL(page.url()).pathname + new URL(page.url()).search).toBe('/wingsearch/')
@@ -253,12 +249,9 @@ for (const [consent, who] of WHO) {
             expect(told.plain()).toEqual(views ? [visit, `${VIEWS} p=wingsearch-view-list e=true`] : [visit])
             expect(names(told)).not.toContain('rules-link')
             expect(names(told).filter(name => /rulings/.test(name)), 'no name of the page, at either address').toEqual([])
-            // No word of the question and nothing of the address is in any request to the counter,
-            // and no word of the question in what Google is told, for the visitor who accepted.
+            // No word of the question and nothing of the address is in any request to the counter.
             const counter = told.counts.map(count => decodeURIComponent(count.url) + ' ' + JSON.stringify(count.headers)).join(' ')
             expect(counter).not.toMatch(new RegExp(`${WORD}|cowbird|ask=|rulings`))
-            const google = [...told.google, ...told.hits.map(String)].map(each => decodeURIComponent(each)).join(' ')
-            expect(google).not.toMatch(new RegExp(`${WORD}|cowbird|ask=`))
             await expectOnlyNames(told)
             await leave(told)
           })
@@ -272,7 +265,7 @@ for (const [consent, who] of WHO) {
           const told = await visitor(browser, baseURL)
           const { page } = told
           await page.goto('./')
-          await expect(tiles(page)).toHaveCount(18)
+          await expect(tiles(page)).toHaveCount(firstPage(page))
           await openFilters(page)
 
           const which: string[] = []
@@ -406,7 +399,7 @@ for (const [consent, who] of WHO) {
       const { page } = told
       await page.clock.install()
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
       await page.clock.pauseAt(Date.now() + 60_000)
       /** What has arrived once the requests that left have had time to. */
@@ -442,7 +435,7 @@ for (const [consent, who] of WHO) {
       const told = await visitor(browser, baseURL)
       const { page } = told
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect.poll(told.languages, soon).toEqual(['language-shown-en'])
 
       const pick = async (name: string, code: string) => {
@@ -465,10 +458,10 @@ for (const [consent, who] of WHO) {
       expect(told.controls()).toEqual([...opened(page), 'language-opened', 'language-picked', ...(opened(page).length ? ['filters-hidden'] : [])])
       expect(told.members()).toEqual(['language-picked-de', 'language-picked-en', 'language-picked-fr'])
 
-      // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
-      // has answered, and the address carries it for one who has not. It is told once its words are there, and English is not.
+      // A page loaded again is shown in the language that was picked last: a cookie keeps it.
+      // It is told once its words are there, and English is not.
       await page.reload()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
       await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-fr', 'view-list']))
       await page.waitForTimeout(1500)
@@ -497,7 +490,7 @@ test.describe('by its number', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     const field = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
     // Every tenth bonus card of the data, and the last, of those the field's list shows by a name of plain words that no other card has.
@@ -529,7 +522,7 @@ test.describe('by its number', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const some = (kind: Drawn['kind']) => {
       const all = cardsOf(kind)
       return [all[0], all[Math.floor(all.length / 3)], all[Math.floor(2 * all.length / 3)], all[all.length - 1]]
@@ -596,7 +589,7 @@ test.describe('the language', () => {
     }
     // A word that names no language is none: the page is English, and says so.
     await page.goto(`./?lang=${WORD}`)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
     await page.waitForTimeout(1500)
     expect(told.languages()).toEqual(['ja', 'da', 'en'].map(code => `language-shown-${code}`))
@@ -610,7 +603,7 @@ test.describe('the language', () => {
     const { page } = told
     await told.context.route('**/assets/data/i18n/tr.json', route => route.abort('connectionrefused'))
     await page.goto('./?lang=tr')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.waitForTimeout(2500)
     expect(sinceVisit(told)).toEqual(['view-list'])
     // What is told is that a file of that kind did not arrive: one fixed name, with nothing of the language or of the file's address.
@@ -657,25 +650,26 @@ test.describe('Birdle', () => {
     await rows(page).getByRole('button', { name: `Open the card of ${WRONG}`, exact: true }).click()
     await expect(cardPage(page).locator('h1')).toHaveText(WRONG)
     await expect(page).toHaveURL(/\/birdle$/)
-    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(cardPage(page)).toHaveCount(0)
 
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    // The day's bird's card, from the reveal, with its fold opened: a control of a card's page, which is counted as on any page.
+    // The day's bird's card, from the reveal, with a button of its bar's pair pressed: a control of a card's page, which is counted as on any page.
     await reveal(page).getByRole('button', { name: `Open the card of ${NAME}`, exact: true }).click()
     await expect(cardPage(page).locator('h1')).toHaveText(NAME)
     await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
-    await cardPage(page).locator('details.fold > summary').click()
-    await cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await cardPage(page).getByRole('button', { name: 'Bird', exact: true }).click()
+    await expect(cardPage(page).locator('#page-bird')).toBeFocused()
+    await cardPage(page).getByRole('button', { name: 'Back', exact: true }).click()
     await expect(cardPage(page)).toHaveCount(0)
     await page.waitForTimeout(2500)
 
     // Birdle's own line and the two guesses, as before there were names of screens.
     expect(told.plain()).toEqual([visit, opened, tried(1), tried(2, true)])
     // Of use: the language, that a card was opened over Birdle, which is one name whichever card it is and is said once
-    // for the two cards, and the fold that was pressed. No screen, no card, nothing that says which.
-    expect(told.uses()).toEqual(['language-shown-en', 'birdle-card', 'card-words-fold'])
+    // for the two cards, and the pair that was pressed with which of its two buttons it was. No screen, no card, nothing that says which bird.
+    expect(told.uses()).toEqual(['language-shown-en', 'birdle-card', 'card-page-jump', 'card-page-jump-bird'])
     // And nothing of what a card's page meets: a plate or none, a picture of fan art and the maps are things of the bird.
     expect(told.met()).toEqual([])
     expect(told.views()).toEqual([])
@@ -747,7 +741,7 @@ test.describe('Birdle', () => {
       await page.goBack()
       await expect(openCards(page)).toHaveCount(0)
       await page.getByRole('link', { name: 'All cards' }).click()
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await tiles(page).first().click()
       await expect(page).toHaveURL(/\/card\/\d+$/)
       await expect.poll(told.cards, soon).toEqual([own(cardAt(page))])
@@ -816,8 +810,8 @@ test.describe('Birdle', () => {
     }
 
     // From the list a card is counted by its number again: the tab's card is left for the list, and a tile is pressed.
-    await tab.locator('.card-page-panel').getByRole('button', { name: 'Close', exact: true }).click()
-    await expect(tiles(tab)).toHaveCount(18)
+    await tab.locator('.card-page-panel').getByRole('button', { name: 'Back', exact: true }).click()
+    await expect(tiles(tab)).toHaveCount(firstPage(tab))
     await tiles(tab).first().click()
     await expect(tab).toHaveURL(/\/card\/\d+$/)
     await expect.poll(told.cards, soon).toEqual([own(cardAt(tab))])
@@ -844,7 +838,7 @@ for (const views of ['', VIEWS])
     const told = await counted(browser, baseURL, { consent: 'denied', views })
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => sinceVisit(told), soon).toEqual(['language-shown-en', 'view-list'])
     // The visit has left more than a second ago: the next four leave at once.
     await page.waitForTimeout(1500)
@@ -869,12 +863,16 @@ for (const views of ['', VIEWS])
     }, birds.map(card => card.number))
     expect(took, 'fifty cards in about five seconds').toBeLessThan(9000)
     // A control of the last card's page, pressed while cards wait: it does not wait behind them.
-    const fold = page.getByRole('dialog').locator('details.fold > summary')
+    // It is a button of the pair in the page's bar. Which of the two it was is a name that says
+    // which one, as a card's own is: it waits with the cards and leaves only where it finds room.
+    const PAIR = 'card-page-jump'
+    const WHICH = 'card-page-jump-bird'
+    const fold = page.getByRole('dialog').locator('app-card-page-bar .pair button').nth(1)
     const pressedAt = Date.now()
     await fold.evaluate((line: HTMLElement) => line.click())
     if (!views) {
-      await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
-      expect(left.find(({ name }) => name === 'card-words-fold').at - pressedAt, 'the fold\'s name left with the next turn after its press').toBeLessThan(2500)
+      await expect.poll(told.controls, { timeout: 3000 }).toEqual([PAIR])
+      expect(left.find(({ name }) => name === PAIR).at - pressedAt, 'the pair\'s name left with the next turn after its press').toBeLessThan(2500)
     }
 
     // Until nothing more leaves: sixteen wait in a list at the most, four leave a second.
@@ -892,13 +890,13 @@ for (const views of ['', VIEWS])
       // The views: those that left while the cards were opened and the sixteen that waited, and fewer than fifty.
       expect(viewed, `views of a card that were sent, of fifty: ${viewed}`).toBeGreaterThanOrEqual(16)
       expect(viewed).toBeLessThan(50)
-      // The fold's name waited behind the views, or found the sixteen places taken: then its next press is counted.
+      // The pair's name waited behind the views, or found the sixteen places taken: then its next press is counted.
       if (!told.controls().length) {
         await fold.evaluate((line: HTMLElement) => line.click())
-        await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
+        await expect.poll(told.controls, { timeout: 3000 }).toEqual([PAIR])
         await rests()
       }
-      expect(told.controls()).toEqual(['card-words-fold'])
+      expect(told.controls()).toEqual([PAIR])
     } else {
       expect(viewed).toBe(0)
     }
@@ -907,8 +905,12 @@ for (const views of ['', VIEWS])
       expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
     // The fixed names of what was drawn: the kind of card, and the two kinds of page the fifty birds have between them.
     const kinds = [...new Set(birds.map(card => card.part ? 'view-bird-part' : 'view-no-bird-part'))]
-    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card' && !isMet(name))))
-      .toEqual(sorted(['view-card-bird', ...kinds, 'card-words-fold']))
+    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card' && name !== WHICH && !isMet(name))))
+      .toEqual(sorted(['view-card-bird', ...kinds, PAIR]))
+    // Which button it was left at most once, and never before the pair's own name.
+    const which = left.map(({ name }) => name).filter(name => name === WHICH)
+    expect(which.length).toBeLessThanOrEqual(1)
+    if (which.length) expect(left.findIndex(({ name }) => name === WHICH)).toBeGreaterThan(left.findIndex(({ name }) => name === PAIR))
     // What the pages met without a press (a plate or none, a picture of fan art, the maps) is a few fixed names more, each
     // once, which wait behind everything else: none left before the last card's own name that was sent.
     const met = left.map(({ name }) => name).filter(isMet)
@@ -952,7 +954,8 @@ test('the families of this file and of count-controls.spec.ts are the families o
   ]
   // The pills under the two typed ranges are count-controls.spec.ts's, which presses every one of them.
   // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no test of this file turns the frame of a bird of the build.
+  // So is the pair in the bar of a bird's page, each of whose two buttons is pressed there after a load of its own.
   // The families that came with the links, the picker, Birdle's buttons and what a page meets are count-met.spec.ts's.
-  expect(sorted([...here, 'filter-points', 'filter-wingspan', 'bird-map-switched', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
+  expect(sorted([...here, 'filter-points', 'filter-wingspan', 'bird-map-switched', 'card-page-jump', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })

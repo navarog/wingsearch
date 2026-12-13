@@ -4,12 +4,12 @@ import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { contrast, paintedTexts } from './contrast'
 import { counted, leave } from './count-stand-in'
-import { test, expect, expectPath, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles, firstPage } from './fixtures'
 import { holdBack } from './page-watch'
 
 // The band at the head of the list's page (src/app/band): the site's name with what the site is,
 // which together are one link to the list, the logo's bird, and the doors to the parts of the
-// site. On both screens, as a visitor who has answered the cookie question finds it.
+// site. On both screens.
 //
 // What is held: where the band stands and what it holds at each width; that the bird is cut from
 // the logo's own file and kept from a screen reader; that the doors are a navigation whose door
@@ -58,10 +58,6 @@ const token = (page: Page, name: string) => page.evaluate(name => {
   return colour
 }, name)
 
-test.beforeEach(async ({ context, baseURL }) => {
-  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-})
-
 async function open(page: Page, address = './') {
   await page.goto(address)
   await expect(tiles(page).first()).toBeAttached()
@@ -70,7 +66,7 @@ async function open(page: Page, address = './') {
 
 test('the band begins the page: the logo\'s bird, kept from a screen reader, and the doors, a navigation in which "Cards" is the page a visitor is on', async ({ page }) => {
   await open(page)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   // At the window's top, from side to side, in the page's one header; what it holds is no wider than 1480px.
   await expect(page.getByRole('banner')).toHaveCount(1)
@@ -303,7 +299,7 @@ test('the page that a card\'s address is served with has no room and no painting
 test('the link with the site\'s name and the door "Cards" keep a visitor\'s search and filters, add nothing to the history and bring the page to its top', async ({ page }) => {
   const view = '?habitat=wetland&nest=platform'
   await open(page, `./${view}`)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const address = () => page.url().replace(/^.*\/wingsearch\//, '')
   const names = () => tiles(page).locator('.title').allTextContents()
   const heading = page.getByRole('heading', { level: 1 })
@@ -343,7 +339,7 @@ test('the count is told nothing while the band is drawn, the name of the band\'s
   const { page } = told
   const soon = { timeout: 15_000, intervals: [200] }
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   // What a page load says by itself has left, and no control's name is among it.
   await expect.poll(told.views, soon).toEqual(['view-list'])
   await expect.poll(told.languages, soon).toEqual(['language-shown-en'])

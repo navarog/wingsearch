@@ -1,21 +1,18 @@
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { TODAY, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
-import { closeFilters, expect, filtersButton, filtersOpen, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
+import { closeFilters, expect, filtersButton, filtersOpen, languagePanel, languageRow, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { pill, rangeField, setChips, star, step, tile } from './filter-controls'
 
 // A walk through the controls of the site, screen by screen, as a visitor with a pointer makes it.
 //
-// Two tests take it. count-controls.spec.ts takes it under the site's published name and holds
-// what the count without cookies is told on the way: the name of each control, the first time it
-// is used after a page has loaded. analytics-controls.spec.ts takes it at the tests' own address
-// and holds what Google Analytics is told on the way, event for event with its label, for a
-// visitor who accepted, and nothing for any other. Each step of the walk says both before it is
-// made (`press`), so the two lists are written where the control is pressed.
+// count-controls.spec.ts takes it under the site's published name and holds what the count
+// without cookies is told on the way: the name of each control, the first time it is used after
+// a page has loaded. Each step of the walk says that name before it is made (`press`), so the
+// list is written where the control is pressed.
 //
 // The walk finds a control by what a visitor finds it by (its name, its place), never by the
-// attribute the count goes by: the same walk has to be the walk of a build from before the count
-// knew the controls, to show that Google Analytics hears what it heard.
+// attribute the count goes by.
 
 /** A bird whose page has every kind of control a bird's page can have: rulings of its own, related rulings, Robbie's drawing, a plate whose scan is under a licence, and the part about the bird. */
 export const AVOCET = 3
@@ -28,48 +25,35 @@ export const ANATOMIST = 1000
 const BIRDLE_LINK = 'Birdle Guess today\'s bird Play'
 /** The question the walk asks on the rules question page. */
 const QUESTION = 'brown-headed cowbird lay egg'
-/** The id of the first ruling of the list the walk loads (the cowbirds, with the rulings shown), and of the first result of that question: what Analytics is told of their sources. */
-const FIRST_RULING = '20200109a'
-const FIRST_RESULT = '20200109b'
 
 export interface Walked {
-  /** A page is about to be loaded: every control is counted anew after it, and Analytics is told of the page. */
+  /** A page is about to be loaded: every control is counted anew after it. */
   load(): void
   /**
    * A control is about to be used: the name the count is told for it the first time after a page
-   * load (none for a control that is not counted), and what Google Analytics hears of the press,
-   * each event as `name` or `name label=…`.
+   * load, or none for a press that is not counted.
    */
-  press(control: string | null, ...google: string[]): void
-  /** Something else is about to happen that Analytics hears of and that is no press of a control: a page that tells of itself. */
-  hears(...google: string[]): void
+  press(control: string | null): void
 }
 
-/** What a walk said, as the two lists the tests hold the site to. */
+/** What a walk said, as the list the tests hold the site to. */
 export interface Said extends Walked {
   /** The names the count is told, in the order of first use after each page load. */
   names: string[]
-  /** What Google Analytics is told, event by event, a page view for each load. */
-  google: string[]
 }
 
 export function listens(): Said {
   let since = new Set<string>()
   const said: Said = {
-    names: [], google: [],
+    names: [],
     load() {
       since = new Set()
-      said.google.push('page_view')
     },
-    press(control, ...google) {
+    press(control) {
       if (control && !since.has(control)) {
         since.add(control)
         said.names.push(control)
       }
-      said.google.push(...google)
-    },
-    hears(...google) {
-      said.google.push(...google)
     },
   }
   return said
@@ -93,14 +77,14 @@ const button = (page: Page, name: string) => page.getByRole('button', { name, ex
  */
 const rested = (page: Page) => page.waitForTimeout(1200)
 const closeCard = async (page: Page) => {
-  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
 }
 
 /**
  * The groups of tiles of the filters: the name the count has for the group, and the group's tiles,
  * each by what it is called and by what the search form's own query calls it, which is what the
- * count is told the tile by. A tile of the filters tells Google Analytics nothing.
+ * count is told the tile by.
  */
 export const ROWS: [string, [string, string][]][] = [
   ['filter-power', [['brown power', 'brown'], ['pink power', 'pink'], ['white power', 'white'], ['teal power', 'teal'], ['yellow power', 'yellow']]],
@@ -113,8 +97,6 @@ export const ROWS: [string, [string, string][]][] = [
     ['Birds of Canada promo pack', 'promoCA'], ['Birds of Continental Europe promo pack', 'promoEurope'],
     ['Birds of New Zealand promo pack', 'promoNZ'], ['Birds of U.S.A. promo pack', 'promoUS']]],
 ]
-/** An event as the lists of this file write it: its name, and its label where it has one. */
-export const heard = (event: string, label = '') => label ? `${event} label=${label}` : event
 /** The two groups of steps, each by the name the count has for it: a step says that name and no number. */
 export const STEPS: [string, 'eggs' | 'cost'][] = [['filter-eggs', 'eggs'], ['filter-food-cost', 'cost']]
 /**
@@ -150,16 +132,16 @@ export async function pickSets(page: Page, names: string[]) {
 export async function panel(page: Page, said: Walked) {
   said.load()
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
-  // The search field: something typed into it, a press on it, and the button that clears it, which
-  // stands in the field and is a press on the field to Analytics, as it always was.
+  // The search field: something typed into it, a press on it, which is no use of a control, and the
+  // button that clears it, which stands in the field and has a name of its own.
   said.press('search-typed')
   await searchBox(page).pressSequentially('heron')
   await expect(page).toHaveURL(/find=heron/)
-  said.press(null, 'Main search')
+  said.press(null)
   await searchBox(page).click()
-  said.press('search-cleared', 'Main search')
+  said.press('search-cleared')
   await page.getByRole('search').getByRole('button', { name: 'Clear', exact: true }).click()
   await expect(searchBox(page)).toHaveValue('')
 
@@ -176,14 +158,13 @@ export async function panel(page: Page, said: Walked) {
   // put on the field first, which lifts the field's label off the box the press is made on.
   const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
   await bonus.focus()
-  said.press(null, 'Search by bonus cards')
+  said.press(null)
   await bonus.click()
-  // Analytics is told of the field once more at the pick, as it always was.
-  said.press('bonus-filter', 'Search by bonus cards')
+  said.press('bonus-filter')
   await page.locator('mat-option.bonus-card-option').first().click()
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
 
-  // Of each group of tiles its first tile and its last. A tile tells Analytics nothing.
+  // Of each group of tiles its first tile and its last.
   for (const [name, tiles] of ROWS)
     for (const [pressed] of [tiles[0], tiles[tiles.length - 1]]) {
       said.press(name)
@@ -204,7 +185,7 @@ export async function panel(page: Page, said: Walked) {
   // The birds whose wingspan is printed as a star: the wingspan's name once more, which was said.
   await star(page).click()
 
-  said.press('filter-rulings', 'Toggle rulings')
+  said.press('filter-rulings')
   await page.locator('.rulings-toggle').click()
 
   for (const [name] of [KINDS[0], KINDS[2]]) {
@@ -241,7 +222,7 @@ export async function panel(page: Page, said: Walked) {
     await openFilters(page)
   }
 
-  said.press('filter-reset', 'Reset filter')
+  said.press('filter-reset')
   await button(page, 'Reset all filters').click()
 
   // In the list's place the filters have a button at their foot that closes them and shows the
@@ -264,24 +245,23 @@ export async function list(page: Page, said: Walked) {
   // A search that lists a few rulings and, after them, a few birds.
   await page.goto('./?find=cowbird&rulings=on')
   await expect(tiles(page).first()).toBeVisible()
-  // The page scrolled to its end: no control. A list this short shows every card it has, so it takes no
-  // next cards at the scroll, and Analytics, which is told of each time the list does, is told nothing either.
+  // The page scrolled to its end: no control.
   said.press(null)
   await page.mouse.wheel(0, 4000)
   await page.waitForTimeout(400)
-  // A ruling among the cards: its source. Analytics is told the ruling's id with it, as it always was.
-  said.press('link-source', heard('Ruling source', FIRST_RULING))
+  // A ruling among the cards: its source.
+  said.press('link-source')
   await page.locator('app-ruling-card').first().locator('a[target="_blank"]').first().click()
-  // A card the ruling applies to, by its link under the ruling. Analytics is told the card's name with it, as it always was.
+  // A card the ruling applies to, by its link under the ruling.
   const applies = page.locator('app-ruling-card a.card-link').first()
-  said.press('card-link', heard('Ruling card link', (await applies.innerText()).trim()))
+  said.press('card-link')
   await applies.click()
   await expect(page.getByRole('dialog')).toBeVisible()
   await closeCard(page)
 
   // Two tiles of birds, one after the other.
   for (const tile of [0, 1]) {
-    said.press('card-opened-bird', `Bird detail label=${await tiles(page).nth(tile).locator('mat-card').getAttribute('aria-label')}`)
+    said.press('card-opened-bird')
     await tiles(page).nth(tile).click()
     await expect(page.getByRole('dialog')).toBeVisible()
     await closeCard(page)
@@ -291,7 +271,7 @@ export async function list(page: Page, said: Walked) {
   said.load()
   await page.goto('./?kind=hummingbird')
   await expect(tiles(page).first()).toBeVisible()
-  said.press('card-opened-hummingbird', `Hummingbird detail label=${await tiles(page).first().locator('mat-card').getAttribute('aria-label')}`)
+  said.press('card-opened-hummingbird')
   await tiles(page).first().click()
   await expect(page.getByRole('dialog')).toBeVisible()
   await closeCard(page)
@@ -300,7 +280,7 @@ export async function list(page: Page, said: Walked) {
   said.load()
   await page.goto('./?kind=bonus')
   await expect(tiles(page).first()).toBeVisible()
-  said.press('card-opened-bonus', 'Bonus detail label=Bonus')
+  said.press('card-opened-bonus')
   await tiles(page).first().click()
   const card = page.getByRole('dialog')
   await expect(card).toBeVisible()
@@ -313,34 +293,37 @@ export async function list(page: Page, said: Walked) {
   // while the site has that page (src/app/store/rules-page.ts). Without it the list has no such
   // link, and the walk of the list ends here.
   if (!RULES_PAGE) return
-  said.press('rules-link', 'Rules questions')
+  said.press('rules-link')
   await page.getByRole('link', { name: /Rules question\?/ }).click()
   const finder = page.getByRole('dialog', { name: 'Rules questions' })
   await expect(finder).toBeVisible()
-  said.press(null, 'Rules question')
+  said.press(null)
   await finder.getByRole('textbox', { name: 'Ask a rules question' }).click()
   await finder.getByRole('textbox', { name: 'Ask a rules question' }).fill(QUESTION)
   const source = finder.locator('.finder-results a.source').first()
   await expect(source).toBeVisible()
-  said.press('link-source', heard('Ruling source', FIRST_RESULT))
+  said.press('link-source')
   await source.click()
   await finder.getByRole('button', { name: 'Close', exact: true }).click()
   await expect(finder).toHaveCount(0)
 }
 
-/** A bird's page: its folds, the note beside a ruling, and every kind of link that leaves the site. */
+/** A bird's page: the pair of its bar, its fold, the note beside a ruling, every kind of link that leaves the site, and in a wide window the bar's link to the list. */
 export async function birdPage(page: Page, phone: boolean, said: Walked) {
   said.load()
   await page.goto(`./card/${AVOCET}`)
   const sheet = page.getByRole('dialog')
   await expect(sheet.locator('.sheet')).toBeVisible()
 
-  said.press('card-words-fold')
-  await sheet.locator('details.fold > summary').click()
-  await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
-  // Closed again: the same control.
-  said.press('card-words-fold')
-  await sheet.locator('details.fold > summary').click()
+  // The pair of the bar: "Bird" brings the container about the bird up to the bar.
+  const bar = sheet.locator('app-card-page-bar')
+  said.press('card-page-jump')
+  await bar.getByRole('button', { name: 'Bird', exact: true }).click()
+  await expect(sheet.locator('#page-bird')).toBeFocused()
+  // "Card", the other button: the same control.
+  said.press('card-page-jump')
+  await bar.getByRole('button', { name: 'Card', exact: true }).click()
+  await expect(sheet.locator('#page-card')).toBeFocused()
 
   // The species links under the card: two of them.
   const species = sheet.locator('app-species-links a')
@@ -383,6 +366,14 @@ export async function birdPage(page: Page, phone: boolean, said: Walked) {
   await credit.locator('.source a').click()
   said.press('link-source')
   await credit.locator('.licence a').click()
+
+  if (!phone) {
+    // In a wide window the bar begins with the logo's bird and the site's name, a link to the list.
+    // Last, because it leaves the card.
+    said.press('list-link')
+    await bar.getByRole('link', { name: 'Wingsearch: all cards', exact: true }).click()
+    await expect(sheet).toHaveCount(0)
+  }
 }
 
 /** The part about the bird at the end of a bird's page: a name of its row, a small "i", a source and the bird's pages elsewhere. */
@@ -421,7 +412,6 @@ export async function birdPart(page: Page, said: Walked) {
 /** Birdle, from the link on the list: its two sheets, a hint, a game played to its end, and what the solved page offers. */
 export async function birdle(page: Page, said: Walked) {
   const answer = answerOf()['Common name']
-  const number = `puzzle_number=${TODAY}`
   await page.context().grantPermissions(['clipboard-read', 'clipboard-write'])
   await page.clock.install({ time: at() })
   said.load()
@@ -440,7 +430,6 @@ export async function birdle(page: Page, said: Walked) {
   await expect(tiles(page).first()).toBeVisible()
 
   said.press('birdle-link')
-  said.hears(`puzzle_view ${number}`)
   await page.getByRole('link', { name: BIRDLE_LINK, exact: true }).click()
   await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
   // A newcomer is shown how to play, by the page itself.
@@ -453,15 +442,13 @@ export async function birdle(page: Page, said: Walked) {
   await page.locator('.open-stats').click()
   await page.locator('app-daily-stats .done').click()
 
-  said.hears(`puzzle_start ${number}`, ...[1, 2, 3].map(guessed => `puzzle_guess ${number} guess_number=${guessed}`))
   for (const name of wrongGuesses(3)) await guess(page, name)
   said.press('birdle-hint')
   await page.locator('button.hint').click()
 
-  said.hears(`puzzle_guess ${number} guess_number=4`, `puzzle_solved ${number} guesses=4`)
   await guess(page, answer)
   await expect(reveal(page).locator('.result')).toBeVisible()
-  said.press('birdle-share', `puzzle_share ${number}`)
+  said.press('birdle-share')
   await reveal(page).locator('button.share').click()
   await expect(reveal(page).locator('.share-note')).toBeVisible()
   said.press('birdle-sheet')

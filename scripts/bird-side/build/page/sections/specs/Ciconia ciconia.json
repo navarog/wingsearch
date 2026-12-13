@@ -196,6 +196,7 @@
      }
     }
    ],
+   "with": ["habitat"],
    "title": "Food and feeding grounds"
   },
   {

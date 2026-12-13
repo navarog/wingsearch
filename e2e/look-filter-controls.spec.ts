@@ -13,8 +13,7 @@ import { PaintedText, contrast, paintedTexts } from './contrast'
 // of the eggs and of the food cost, a lowest and a highest number that is typed for the points and
 // the wingspan, with "*" for the flightless birds, a chip for each filter that is set and their
 // number on the buttons that show the filters. These tests press them as a visitor does, on a
-// first visit with the cookie question unanswered, and hold the list to the card data the build
-// ships, by a reckoning of their own.
+// first visit, and hold the list to the card data the build ships, by a reckoning of their own.
 //
 // The filters stand beside the list in a window from 1080px wide (src/app/search/filters-beside.ts)
 // and in the list's place in a narrower one, where the list and the chips of what is set are not
@@ -896,8 +895,8 @@ test.describe('the texts, the edges and the ring of the filters\' controls', () 
   })
 })
 
-// A first visit, with the cookie question unanswered: every new control takes a press at its
-// middle and just inside either end, and is a finger's height where a finger presses.
+// A first visit: every new control takes a press at its middle and just inside either end, and is
+// a finger's height where a finger presses.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test.describe(`a first visit at ${width}x${height}`, () => {
     test.skip(({ isMobile }) => isMobile !== (width < 600), 'each size in the project that has its kind of pointer')
@@ -905,7 +904,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
     test('every tile, step, field, pill and switch of the filters takes its own press, and so do the chips and the buttons with the number', async ({ page }) => {
       await start(page)
-      await expect(page.locator('app-consent')).toHaveCount(1)
       // Something of each kind is set, so that the chips and the number are there.
       await tile(page, 'fish').click()
       await step(page, 'eggs', 2).click()
@@ -937,8 +935,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         return box.height < 43.5 || box.width < 43.5 ? [`${name}: ${Math.round(box.width)}x${Math.round(box.height)}`] : []
       }))
       expect(small, 'controls smaller than 44px').toEqual([])
-      // Nothing was stored and no question was answered by any of it.
-      await expect(page.locator('app-consent')).toHaveCount(1)
+      // Nothing was stored by any of it.
       expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
     })
   })

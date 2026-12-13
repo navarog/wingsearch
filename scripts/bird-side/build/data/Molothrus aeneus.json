@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Molothrus aeneus",
+ "common": "Bronzed Cowbird",
+ "card": {
+  "id": 52,
+  "common": "Bronzed Cowbird",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 36,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Cowbirds lay eggs in other birds' nests and often break or push out the host bird's eggs.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on a bird with a [bowl] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Molothrus aeneus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 50,
+  "lines_to_read": 64,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026. Leaf 524 of Coues’s Key of 1903 (volume 1) has the bird under “C. robustus … Brass Cowbird. Bronzed Cowbird. Red-eyed Cowbird”: a short entry of that book’s kind (the plumage and the measures of male, female and young, where it is found, a few lines on the egg and on the nests it is laid in), no account of how the bird lives; a short entry is no account, so the bird is written without a book and the entry is not cited. The other headings the look names are no names of a bird (lines such as “Only one good species.”, which carry the letters of the species word). The lines with the bird’s own name stand in held items that the list of held books marks as catalogues (cu31924000110472, leaves 500 and 501; the British Museum’s Catalogue): a catalogue’s entry is no account."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

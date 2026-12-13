@@ -112,11 +112,6 @@
         <h2 id="daily-legend-title" [appEnglish]="w.english(words.legend)">{{ w(words.legend) }}</h2>
         <app-daily-legend />
       </section>
-      @if (question(); as template) {
-        <div class="question">
-          <ng-container *ngTemplateOutlet="template" />
-        </div>
-      }
     </aside>
   </div>
 

@@ -1,0 +1,822 @@
+{
+ "bird": "Sarcoramphus papa",
+ "slug": "king-vulture",
+ "name": "King Vulture",
+ "sources": {
+  "wikipedia": "King_vulture",
+  "wikidata": "Q192705"
+ },
+ "why": [
+  "The lead is the bird at a carcass: the article gives that habit as one of two reasons for the name king, and it is what sets this vulture apart from the smaller ones around it.",
+  "Its look stands with its size, as the article tells the two together. The heights it lives at are a ruler under Habitat, and the ages of zoo birds a ruler under Behaviour, where the article tells them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The king at the carcass",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Where a King Vulture lands to eat, the smaller vultures have to make room. It is bigger than they are, and its bill is stronger.",
+      "on": [
+       "wp:Feeding/p1/s7",
+       "wp:lead/p2/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "With its bill it rips the first opening into a freshly dead animal.",
+      "on": [
+       "wp:Feeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Smaller vultures have weaker bills and cannot get through the hide. Their turn comes after it has eaten.",
+      "on": [
+       "wp:Feeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It steps back for the Andean condor, which is larger. Where the two meet at a kill, the King Vulture gives way every time.",
+      "on": [
+       "wp:Feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Leaving the two condors aside, no New World vulture is larger. And for its size, none has a stronger bill.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.2–2",
+        "unit": "m",
+        "as": "1.2 to 2 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.7–4.5",
+        "unit": "kg",
+        "as": "2.7 to 4.5 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "67–81",
+         "unit": "cm",
+         "as": "67 to 81 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly white, with a faint rosy-yellow tinge. Its flight feathers, its tail and the thick ruff round its neck are black or dark grey.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds are slate grey all over. By their third year they look much like the adults, but the full adult feathers come only at around five or six.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "head1",
+      "say": "Its head and neck are bare. The skin is yellow at the throat, bright orange down the neck, and purple and red on the head itself.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "head1b",
+      "say": "The bill is orange and black, and just above it sits a fleshy golden lump. The lump is fully formed only in the bird’s fourth year.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is mainly undisturbed tropical forest in the lowlands, and also savannas and grasslands that have such forest close by.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It keeps to the topmost level of the forest, or flies above the canopy.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest it lives",
+        "stat": {
+         "id": "alt1",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "generally do not live above 1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "In some places east of the Andes",
+        "stat": {
+         "id": "alt2",
+         "fig": "2,500",
+         "unit": "m",
+         "as": "at 2,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Rare records",
+        "stat": {
+         "id": "alt3",
+         "fig": "3,300",
+         "unit": "m",
+         "as": "rarely recorded up to 3,300 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ],
+      "note": "Height above the sea."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives on dead animals of every size: lizards, fish washed ashore, monkeys and other mammals of the trees, even cattle.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In thick forest, the mammals it eats probably include many sloths. Elsewhere it has taken well to feeding on farm animals.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It finds its food by sight. Whether its nose helps too has been argued.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It was thought to follow smaller vultures that can smell a carcass. But in a 1991 study it found dead animals in the forest with no other vultures to lead it.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Its tongue is rough like a rasp, good for pulling meat off bones. Mostly it eats just the skin and the tougher parts.",
+      "on": [
+       "wp:Feeding/p1/s11",
+       "wp:Feeding/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "In one state of Venezuela, at times when dead animals were hard to find, it has been seen eating fruit fallen from the moriche palm.",
+      "on": [
+       "wp:Feeding/p1/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "generally lays a single unmarked white egg",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the egg",
+       "stat": {
+        "id": "incub",
+        "fig": "52–58",
+        "unit": "days",
+        "as": "52 to 58 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "As a rule the nest is a hollow of a tree. The parents keep it stinking, to put off animals that might raid it.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is white and has no marks. Mother and father take turns sitting on it, and a pair stays together for life.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A chick hatches helpless, but with open eyes and a coat of down. By its second day it is wide awake; by the third it can beg, wriggle about, preen and peck.",
+      "on": [
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p2/s9"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "From one month old it walks about near the nest. It first flies at around three months.",
+      "on": [
+       "wp:Breeding/p2/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It can soar for hours with no effort, and it seldom flaps.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It flies on flat wings whose tips turn up a little. Seen from far away, a flying bird can look as if it had no head.",
+      "on": [
+       "wp:Ecology_and_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It does not migrate. Mostly it lives alone or in a small family group.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Usually just one or two come down to a carcass. Where there is a great deal to eat, now and then about ten gather, at the most.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "How long it lives in the wild is not known. The ages that are known are those of birds in captivity.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s8",
+       "wp:Ecology_and_behavior/p2/s6",
+       "wp:Ecology_and_behavior/p2/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Known in captivity",
+        "stat": {
+         "id": "age-zoo",
+         "fig": "30",
+         "unit": "years",
+         "as": "up to 30 years",
+         "on": [
+          "wp:Ecology_and_behavior/p2/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "One male in a zoo",
+        "stat": {
+         "id": "age-male",
+         "fig": "47",
+         "unit": "years",
+         "as": "over 47 years old",
+         "on": [
+          "wp:Ecology_and_behavior/p2/s6"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Vivian, in 2022",
+        "stat": {
+         "id": "age-vivian",
+         "fig": "70",
+         "unit": "years",
+         "as": "70 years old",
+         "on": [
+          "wp:Ecology_and_behavior/p2/s7"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikipedia’s article says up to 30 years, and names these two older birds beside it. Vivian is a female at a zoo in Texas."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Venezuela and Ecuador are each filled whole, though the sentence names only a part of each. The Galapagos Islands are coloured with Ecuador.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for the three lands that one sentence of Wikipedia’s names: Colombia, Venezuela and Ecuador. The rest of the range in the first line below is left plain: Mexico and Argentina, which are named only as its two ends, the lands of Central America, and South America as a whole, of which the bird has only a part. Belize, in the third line, is left plain too.",
+    "of": [
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the south of Mexico, through Central America and on into South America, to the north of Argentina.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In South America it lives west of the Andes in three places only: the far north-west of Venezuela, north-western Colombia and western Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In Belize, as many as 12 at a time have been watched drinking and bathing in a pool at the top of a waterfall.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wild birds, an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "10,000–100,000",
+        "unit": "birds",
+        "as": "between 10,000 and 100,000 wild individuals",
+        "on": [
+         "wp:Conservation/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are signs that its numbers are falling. The main causes are poaching and the destruction of the land it lives in.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is a hard bird to keep count of, for it perches in tall trees and flies very high.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its only natural enemies are snakes and big cats. Snakes take eggs and chicks. A jaguar or another big cat may surprise a grown bird at a carcass and kill it.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To cool down, it lets its droppings fall on its own legs.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It has no voice box. Still, it croaks low and wheezes when courting, and snaps its bill when it feels threatened.",
+      "on": [
+       "wp:Ecology_and_behavior/p2/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A bare head stays clean. Germs from rotting meat find no feathers to spoil, and the sun gets at the skin and kills germs there.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and legends",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Why king? There are two ideas. One: at a carcass it pushes the smaller vultures aside and eats its fill while they have to wait.",
+      "on": [
+       "wp:Etymology,_taxonomy,_and_systematics/p2/s1",
+       "wp:Etymology,_taxonomy,_and_systematics/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The other idea goes back to legends of the Maya, in which this bird is a king and takes messages from people to the gods and back.",
+      "on": [
+       "wp:Etymology,_taxonomy,_and_systematics/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Papa, the second word of its scientific name, is Latin for bishop. The bird’s feathers were thought to look like a bishop’s clothes.",
+      "on": [
+       "wp:Etymology,_taxonomy,_and_systematics/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus described it for science in 1758 and named it Vultur papa. The specimen the name rests on had been collected in Suriname.",
+      "on": [
+       "wp:Etymology,_taxonomy,_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In the Maya codices it is one of the birds shown most often. Its sign there is easy to tell: a knob on the beak, and eyes made of rings inside rings.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Some of the pictures show it as a god: a human body that carries the bird’s head.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A traveller in Florida in the 1770s wrote of a painted vulture much like this bird, but with a white tail; whether such a bird ever lived there has been argued ever since.",
+   "on": [
+    "wp:Bartram's_\"painted_vulture\"/p1/s1",
+    "wp:Bartram's_\"painted_vulture\"/p1/s2",
+    "wp:Bartram's_\"painted_vulture\"/p1/s4"
+   ],
+   "why": "a long quarrel of naturalists over a bird that may never have been; it cannot be told fairly in a line or two, and the article sets its name in quotation marks"
+  },
+  {
+   "say": "A fossil relative, the Kern vulture, is known from one broken bone found in California; another probable relative lived in Peru.",
+   "on": [
+    "wp:Fossil_record_and_evolution/p1/s2",
+    "wp:Fossil_record_and_evolution/p1/s4",
+    "wp:Fossil_record_and_evolution/p1/s7"
+   ],
+   "why": "about extinct relatives, not about this bird; the article itself calls the fossil uncertain"
+  },
+  {
+   "say": "A few scattered reports tell of it killing small lizards, calves just born and animals that were hurt.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "isolated reports; Food already has three tiles on what it eats and how it finds it"
+  },
+  {
+   "say": "Its range is put at 14 million square kilometres.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "too big a number for a child to picture; the map and the first line of Range carry the range"
+  },
+  {
+   "say": "Male and female wear the same feathers and differ little in size.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a plain fact; Size and look has its four tiles"
+  },
+  {
+   "say": "Its eyes have white irises with a bright red rim, and it has no eyelashes.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "a small detail of the look; the head’s colours and the lump over the bill came first"
+  },
+  {
+   "say": "It is ready to breed at four or five, roughly, females a little sooner; it breeds mostly in the dry season; a lost egg is often made good some six weeks later.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "three plain facts of breeding; Nesting has its four tiles, and the chick’s first days are what a child would rather read"
+  },
+  {
+   "say": "Swamps and marshy ground in the forest are places where people often see it.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "adds little to the line on its forest home"
+  },
+  {
+   "say": "Perched in a tree it is hard to notice, for all its size and colours; twice a pair was seen flying in tandem in Venezuela, perhaps as courtship.",
+   "on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s4"
+   ],
+   "why": "Behaviour has its four tiles; the tandem flight is one watcher’s guess at courtship"
+  },
+  {
+   "say": "The Andean condor is its nearest living relative.",
+   "on": [
+    "wp:Etymology,_taxonomy,_and_systematics/p1/s7"
+   ],
+   "why": "the condor already stands in the lead; left out to keep the page to its length"
+  },
+  {
+   "say": "In Nahuatl it had a name made of the words for collar and for bird of prey; the Spanish in Paraguay had another name for it.",
+   "on": [
+    "wp:Etymology,_taxonomy,_and_systematics/p2/s5",
+    "wp:Etymology,_taxonomy,_and_systematics/p2/s4"
+   ],
+   "why": "the name used in Paraguay stands in the article in quotation marks, as other people’s word, and is not shown; the Nahuatl name was left out for length"
+  },
+  {
+   "say": "It has stood on the stamps of six lands of its range between 1963 and 1999, and its blood and feathers were once used against illness.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:Relationship_with_humans/p2/s1"
+   ],
+   "why": "a list of years, and a use the sentence gives no people, place or time for"
+  },
+  {
+   "say": "Old remains were found in Buenos Aires Province, over 700 km south of where it lives today.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "about the bird long ago, and what it means for the land then is called speculation"
+  },
+  {
+   "say": "Young dark birds may be taken for turkey vultures, pale adults from afar for wood storks.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "of use to someone watching birds in the field, less to a child reading"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 2.012 metres.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies at the top of the span the article gives, which the page shows; a second figure for the same thing would add little"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The ages: the article puts the most for birds in captivity at 30 years, and beside that names a male of more than 47 and a female who reached 70 in 2022. The page shows the three on one ruler and says under it that the article gives both.",
+  "The wingspan: the article gives 1.2 to 2 m, Wikidata 2.012 m (its source is a magazine piece), the game card 185 cm. The page shows the article’s span.",
+  "AnAge has a weight (3,405 g), an incubation (57 days) and a longest life (at least 40 years, in captivity) for this bird. None is asked for: the page has a weight, an incubation and the ages of the oldest birds from the article.",
+  "The map, Mexico and Argentina: the opening gives the range by its two ends, each a part of a land. An end is filled only where it joins the other fills. Mexico was first filled so, beside Belize; when Belize went (next note), Mexico would have stood apart, as Argentina does, and both ends are left plain. The line under the map says so.",
+  "The map, Central and South America: the opening names the two together. The list of ruled words has an entry for Central America, but its words do not stand in the sentence in the entry’s form, so the list does not draw them, and the set’s area of that name would fill Mexico whole. South America is named whole in the opening while the body gives only a part of it (east of the Andes, as far as the north of Argentina): the narrower holds and the continent stays plain. The line under the map says both.",
+  "The map, Ecuador: the sentence names its western part. The set has Ecuador whole and as its main part; the land is filled whole, the Galapagos Islands with it, and the line under the legend says so.",
+  "The map, Belize: first filled for the sentence that tells of birds watched at a pool there. A second reader doubted the fill: the sentence names the land in passing and does not say that the bird lives there. The fill was taken out; the line on the pool stays in Range.",
+  "Not filled: Suriname (where the first specimen was collected in the 1700s), Paraguay (named for a name people there gave it), the six lands whose stamps showed it, and Bolívar state, which the set does not have.",
+  "The status: the article states the same status as Wikidata and names no year.",
+  "The second word of the scientific name: the article glosses the Latin word as bishop; the page says so as the article does.",
+  "The pinned text runs two sentences together at the place of the heights (no full stop between the highest record and the level of the forest it lives in); both lines of Habitat and the ruler rest on that one place."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "says only that the fall in numbers is too small for another listing; no other status, no year"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "bird": "Haematopus unicolor",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "far more abundant in New Zealand",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": []
+}

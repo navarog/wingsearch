@@ -1106,6 +1106,77 @@
     "wp:Distribution_and_habitat/p1/s3",
     "wp:lead/p2/s3"
    ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "which",
+   "kind": "say",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The Galápagos Islands are filled whole, as a place where pairs nest. The 1903 book’s words fill nothing.",
+   "key_sha256": "92486207bf78e940409d527930c40b603160d62190f103efda813d1df61e3f26",
+   "note": "The map's legend has Breeds: Galapagos Islands, which rests on \"About half of […]\". The book's \"S. to the Galapagos and Chili\" is only a limit, and the map fills nothing for the book.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "range",
+    "breeds"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The map shows the Galápagos Islands alone, filled for a sentence of Wikipedia’s: about half the pairs nest there. The first line below names more, and none of it is drawn: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.",
+   "key_sha256": "2290e578473da26bdf5be49e9de54e09d090fd71c55d56242cbf4e51cee94d2a",
+   "note": "Only the Galápagos is filled, for the half-of-pairs sentence. The Gulf of California is a sea. The \"western coasts\" are parts that cannot be drawn, so they stay unfilled (T5, T10, T11), and the T13 entry does not force a fill. \"To Peru\" is only a limit of the range, and nothing is filled for the 1903 book.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8db178d2203ecac9a85d27bf1b8f787bb8f91b39934ec39a97b2bcb4bef5f57e",
+   "note": "The title stands over the range sentences, the breeding sentences and the map. All of them say where the bird is found or breeds, so \"Where it lives\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "range",
+    "breeds",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sula nebouxii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "carry5-4",
+   "verdict": "true",
+   "line": "Only the Galápagos Islands are filled, for a sentence of Wikipedia’s: about half the pairs nest there. The land at the right of the picture is the mainland of South America, Ecuador and the land around it, with a stretch of the west coast; none of it is filled. The first line below names more than the islands, and none of it is filled: the Gulf of California, which is no land of the map; the west coasts of Central America and of South America, two wide regions that are not filled whole for a coast; and Peru, an end of the range that would stand apart on the map. Nothing is filled for the 1903 book’s words.",
+   "key_sha256": "00f8b243db98dbf36428d0125d9d4ded1456e566501d26530288d07956a59dee",
+   "note": "The map fills only 'Breeds: Galapagos Islands', from 'About half of […]', and Ecuador's main part is not filled (T13). Leaving the 'western coasts […]' unfilled as parts the map can't draw fits T11/T12, 'to Peru' is only a limit of the range, and nothing is drawn for the 1903 book, which fits T8.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "range",
+    "breeds",
+    "wp:lead/p2/s3"
+   ]
   }
  ]
 }

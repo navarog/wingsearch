@@ -3,7 +3,6 @@ import { Injectable, InjectionToken, inject, signal } from '@angular/core'
 import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Router } from '@angular/router'
 import { Observable, Subject } from 'rxjs'
 import { filter } from 'rxjs/operators'
-import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
 import { pageKind } from './count.service'
@@ -12,7 +11,7 @@ import { Visitor, hasLine, heldBack, visitorOf } from './store/language-choice'
 import { DEFAULT_LANGUAGE, LANGUAGES, Language, languageCode } from './store/languages'
 import { isRulingsUrl } from './store/router'
 import {
-  AddressView, Home, QUESTION, changedFields, fromParams, languageIn, questionIn, searchWithView, searchWithoutView, toParams
+  AddressView, Home, QUESTION, changedFields, fromParams, languageIn, questionIn, searchWithView, toParams
 } from './store/view-address'
 
 /**
@@ -45,13 +44,10 @@ export interface AddressBar {
   search(): string
   /** Puts `search` in the address: as a new history entry, or in place of the current one. */
   write(search: string, how: 'push' | 'replace'): void
-  /** Calls `listener` when the visitor has gone Back or Forward. No other script hears of it afterwards. */
+  /** Calls `listener` when the visitor has gone Back or Forward. */
   onBack(listener: () => void): void
-  /**
-   * Calls `listener` when the browser shows the page again as the visitor left it, before any other
-   * script hears of it. The others hear of it only if the listener answers true.
-   */
-  onShownAgain(listener: () => boolean): void
+  /** Calls `listener` when the browser shows the page again as the visitor left it, having kept it. */
+  onShownAgain(listener: () => void): void
 }
 
 export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
@@ -64,8 +60,7 @@ export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
       search: () => location.search,
       write: (search, how) => {
         const url = location.pathname + search + location.hash
-        // Written with the browser's own functions (ownHistory), so a script that has wrapped the two
-        // on `history` is never called with a view in the address bar.
+        // Written through ownHistory, which is also where an entry gets the mark that the site made it.
         if (how === 'push')
           ownHistory.push(null, url)
         else
@@ -96,12 +91,10 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   `/` without it; after every navigation the view is put back on the entry the router made.
  * - **A visitor's own sets and language** (`home`) are what the plain address shows. They change only
  *   when the visitor changes them; a link's sets and language last for the views that say them.
- * - **The language** a visitor chose is kept in the `language` cookie, English like any other, once
- *   the cookie question has an answer (`choose`). Until then nothing is kept and nothing kept is
- *   read: a pick is written into the address (`?lang=`), which is what holds it over a reload, and
- *   it is kept when the question is answered in the same page view (`answered`). Without a choice
- *   the plain address is shown in the language the site follows the browser to, or in English
- *   (store/language-choice.ts).
+ * - **The language** a visitor chose is kept in the `language` cookie, English like any other, from
+ *   the moment they choose it (`choose`). A language that an address only names is shown and not
+ *   kept. Without a choice the plain address is shown in the language the site follows the browser
+ *   to, or in English (store/language-choice.ts).
  * - **A page view that opens off the list** (a card's own address, the rules question page, the
  *   daily puzzle) has the first visit's line and the picker out of reach. There the language the
  *   site would follow the browser to is held back, and the plain address is English, until the
@@ -109,12 +102,7 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   names are followed on every page.
  * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
  *   in place, on that page's entry only. The router does not know it any more than it knows the view.
- *   It goes the view's way so that everything in the next point holds for it without a line of its own.
- * - **Other scripts.** A script on the page (the Analytics tag, after Accept) can follow the address:
- *   it can wrap the history functions, listen for Back and Forward, and read the address bar when the
- *   browser shows the page again as it was left. None of the three shows it a view: the site writes
- *   with the browser's own functions, Back and Forward end here, and the address is without the view
- *   while a page that is shown again is announced (`browser-history.ts`).
+ *   It goes the view's way: written in place, and read again at Back and Forward.
  */
 @Injectable({
   providedIn: 'root'
@@ -122,21 +110,19 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
 export class ViewAddressService {
   private bar = inject(ADDRESS_BAR)
   private cookies = inject(CookiesService)
-  private analytics = inject(AnalyticsService)
   private router = inject(Router)
   /** The languages the browser asks for. */
   readonly browser = inject(BROWSER_LANGUAGES)
 
   /**
-   * What the site knows of the visitor's language when the page opens: the choice they keep, which
-   * is read only once the cookie question has an answer, and what their browser asks for. By its
-   * code, or by a code the site once used for it: a cookie from when Danish was `dk` and Japanese
-   * `jp` is still that language. A value that names no language of the site is no choice.
+   * What the site knows of the visitor's language when the page opens: the choice they keep and
+   * what their browser asks for. By its code, or by a code the site once used for it: a cookie
+   * from when Danish was `dk` and Japanese `jp` is still that language. A value that names no
+   * language of the site is no choice.
    */
   readonly visitor: Visitor = visitorOf({
     list: inject(SITE_LANGUAGES),
     browser: this.browser,
-    answered: this.cookies.hasConsent(),
     stored: languageCode(this.cookies.getCookie('language')),
   })
 
@@ -171,13 +157,8 @@ export class ViewAddressService {
     // The language they chose; without a choice the one the site follows their browser to, or English.
     // English while that one is held back.
     language: this.held ? DEFAULT_LANGUAGE : this.visitor.own,
-    // Nothing can be kept for a visitor who has not answered the cookie question, so a language the
-    // address names stays in the address, whatever the plain address would show.
-    carried: this.cookies.hasConsent() ? undefined : languageIn(this.bar.search()),
   }
 
-  /** A language picked in this page view that could not be kept: kept when the question is answered. */
-  private picked: string | null = null
   private readonly languageSaid = signal(!!this.visitor.chosen || !!languageIn(this.bar.search()))
 
   /**
@@ -217,10 +198,12 @@ export class ViewAddressService {
   readonly questionMoved = this.questionMovedTo.asObservable()
 
   constructor() {
-    // This service is built while the page starts, after the router and before a tag can be on the
-    // page, so Back and Forward reach the router, then this, and nothing after it.
+    // This service is built while the page starts, after the router: Back and Forward reach the
+    // router, then this.
     this.bar.onBack(() => this.read())
-    this.bar.onShownAgain(() => this.shownAgain())
+    // The visitor went to another site and came Back, and the browser had kept the page: what they
+    // type from here on is a new step, as it is on a page that was loaded again.
+    this.bar.onShownAgain(() => this.lastControl = null)
     // However a navigation ended, the router may have written its own address over the entry.
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd || event instanceof NavigationCancel
@@ -244,7 +227,6 @@ export class ViewAddressService {
           this.seeList()
         }
         this.write('replace')
-        this.analytics.pageAddress()
         if (this.otherQuestion && this.onRulesPage())
           this.questionMovedTo.next(this.asked)
         this.otherQuestion = false
@@ -272,37 +254,14 @@ export class ViewAddressService {
 
   /**
    * The visitor picked a language: in the picker, or with a button of the first visit's line. It is
-   * their own from here on. Kept in the cookie where the cookie question has an answer, English like
-   * any other language; until then the address carries it, and `answered()` keeps it. The caller
-   * shows the view in that language (`show`).
+   * their own from here on, and is kept in the cookie from this moment, English like any other
+   * language. The caller shows the view in that language (`show`).
    */
   choose(language: string) {
     this.home.language = language
     this.held = null
     this.languageSaid.set(true)
-    if (this.cookies.hasConsent()) {
-      this.cookies.setCookie('language', language, KEPT_FOR)
-      this.picked = null
-      this.home.carried = undefined
-    } else {
-      this.picked = language
-      this.home.carried = language
-    }
-  }
-
-  /**
-   * The cookie question was answered, either way. A language picked in this page view is kept now,
-   * and the address no longer has to carry it. A language the address only named is not kept: it was
-   * no pick of this page view.
-   */
-  answered() {
-    if (!this.cookies.hasConsent())
-      return
-    if (this.picked)
-      this.cookies.setCookie('language', this.picked, KEPT_FOR)
-    this.picked = null
-    this.home.carried = undefined
-    this.write('replace')
+    this.cookies.setCookie('language', language, KEPT_FOR)
   }
 
   /** The view the address asks for. The first one is the address the page was opened with. */
@@ -345,7 +304,6 @@ export class ViewAddressService {
     const question = questionIn(this.bar.search())
     this.otherQuestion = question !== this.asked
     this.asked = question
-    this.analytics.pageAddress()
     if (changedFields(before, this.view).length)
       this.movedTo.next(this.current)
   }
@@ -388,42 +346,10 @@ export class ViewAddressService {
     return this.asked && (this.routerUrl === null || this.onRulesPage()) ? [[QUESTION, this.asked]] : []
   }
 
-  /**
-   * The browser shows the page again as the visitor left it: they went to another site and came
-   * Back, and the browser had kept the page. A script on the page hears of that, and a tag may
-   * report a page view of the address bar as it is at that moment, with the page the visitor first
-   * came from. So the address is without the view while the others hear of it, and has it back right
-   * after. Answers false when they must not hear of it at all: the browser would not change the
-   * address, or the page the visitor first came from is a view of this site, which nothing can take
-   * out of what the browser tells a script.
-   */
-  private shownAgain(): boolean {
-    this.lastControl = null
-    if (this.analytics.cameFromView())
-      return false
-    const search = this.bar.search()
-    const plain = searchWithoutView(search)
-    if (plain === search)
-      return true
-    try {
-      this.bar.write(plain, 'replace')
-    } catch {
-      // Refused, as in write() below.
-    }
-    // A browser may also drop the change without a word.
-    if (this.bar.search() !== plain)
-      return false
-    setTimeout(() => this.write('replace'))
-    return true
-  }
-
   private write(how: 'push' | 'replace') {
-    // The daily puzzle's address carries nothing of the list, a language that could not be kept included.
-    const home = isDailyUrl(this.routerUrl) ? { ...this.home, carried: undefined } : this.home
-    const search = searchWithView(this.bar.search(), [...this.questionParams(), ...toParams(this.view, home)])
+    const search = searchWithView(this.bar.search(), [...this.questionParams(), ...toParams(this.view, this.home)])
     if (search === this.bar.search())
       return
-    this.analytics.pageAddress(search)
     try {
       this.bar.write(search, how)
     } catch {

@@ -1,0 +1,773 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Papua New Guinea has this bird as its national bird.",
+   "key_sha256": "2eef6f1f05322f8e5232fd7ce00fa2d527beede4690ff933cc487f456b24617d",
+   "note": "The grounds say \"is the national […].\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It became the emblem of the nation in 1971 and was put on the flag as well.",
+   "key_sha256": "e6bb4a9104845294239ec3e6641506ce46578a3b257119f882d58e339e656584",
+   "note": "The grounds say \"In 1971 ... was made the […].\"",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives its name is kumul. The country’s rugby league side, the national team, is nicknamed “The Kumuls”: Tok Pisin for birds-of-paradise.",
+   "key_sha256": "523b358b66facd8df6d22849213b67de1cfd45cdaf58cee13f35d5ed76ecf7e8",
+   "note": "The grounds say \"where its name […]\" and \"'The Kumuls' ('birds […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of a book of 1875–88 considered it, all in all, the grandest paradise-bird discovered since Wallace sent home the Semioptera.",
+   "key_sha256": "ef145554486a9509d4ade342087240fff76426456c3c7a81086d9e339d7eb42f",
+   "note": "The words match the grounds' \"Taking it all in all, I consider this the grandest Paradise-bird ... since Wallace sent home ... Semioptera.\" But the book has two authors, Gould and Sharpe, so \"the writer\" suggests a single author the grounds do not name; the year 1875–88 is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 34 cm",
+   "key_sha256": "685c1d330fc1c026c667f28797d118806e82f760adeca0da3882bb0de73024b4",
+   "note": "The grounds say \"is 34 centimetres […]\"; the number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s crown is yellow and his throat a dark emerald green. Between that throat and the blackish feathers of the upper breast he wears a yellow collar.",
+   "key_sha256": "0c97c9f039eee3b614509dc1833b064c9357d08e185691f0f3140ed224c2b5c0",
+   "note": "The grounds say \"The male has […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is adorned with two long black wires in the tail and large plumes on the flanks. The long feather of the tail is the male’s alone; the female has none.",
+   "key_sha256": "e506a95c58ceb28a2a1fdcb913cbe9e43d9ae8e935ca51e7b8623aff15ec40c3",
+   "note": "The grounds say \"a pair of […]\" and \"The male has […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is greyish blue, the iris yellow, the feet greyish brown; the colour of the bird overall is a maroon-brown. The female, comparatively drab, is a maroonish-brown bird.",
+   "key_sha256": "8b3ceff5af89f54801463ab6ebf9d50fb73d99ced52079f22da4615c66e4412a",
+   "note": "The grounds say \"overall colour is […]\" and \"The female is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flank plumes are red to orange; the colour depends on the subspecies. A book of 1875–88 found the long flank-feathers a “splendid blood-red”.",
+   "key_sha256": "040b2a9c904f84c55a584d60042eef976e4ab94d3dbc2d0522aed76cbcf13f40",
+   "note": "The grounds say \"flank plumes vary […]\", and the 1875–88 book says \"long flank-feathers splendid blood-red\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is fruit and arthropods.",
+   "key_sha256": "3e170eadc773f6f6b528751c0f80a6be8a051b00d5805ac33210b63e8675574d",
+   "note": "The grounds say \"diet consists mainly […]\"; \"most of what it eats\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest above the ground: 2–11 m",
+   "key_sha256": "fb7f2a1064223e6e13b1352f5a3bfd6ed2f8efa1639388047d4844e36d9f4abb",
+   "note": "The ground says the nest 'is situated 2 […]'. The figure, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "incub-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs, recorded in the wild: 18 days",
+   "key_sha256": "3054033e441f3415bf4c22e6f6badba2f3e3f78258307558852ab87c0d24b0e6",
+   "note": "The ground says 'The incubation period […]'. The name and the figure match, and 'recorded' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "incub-capt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded in captivity: 20 days",
+   "key_sha256": "c3a02385d2fb4655945f06c87b5318658ced58b27e463531a2cb23d2aa02a612",
+   "note": "The ground says the period was recorded as '20 days in captivity'. The figure and its setting match.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest has the shape of a bowl. Ferns, stems, leaves, bits of leaf and other plant fibres go into it.",
+   "key_sha256": "2adf1da9b0589c29e33aed5a6c256c776be4619a35f88fd1c0e150cf1b3be50c",
+   "note": "The ground says 'bowl-shaped structure […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lining is a material like horsehair, and it sits on the branches of a tree.",
+   "key_sha256": "fc1ed52ae8d7ddc5cee0c3e43e62f9cce7ecd1080af0b25eb4d38dfbde9aa3df",
+   "note": "The ground says 'lined with horsehair […] … on tree branches'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pinkish buff. As in all birds-of-paradise that are polygamous, only the female sits on them.",
+   "key_sha256": "6af23fcbf47ae17ebcb082f03edfb272cacff7cf73d3a2e56bfc8ed0279fa62e",
+   "note": "The grounds say 'pinkish buff eggs' and 'As in all […]'. The line adds nothing to these.",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1875–88 wished that a traveller would send word of the nesting and of the colour of the eggs.",
+   "key_sha256": "ab6c516676ca9138ab8f4ebb2eb17a48665b4419e0f6fa09ffd41a975bfc404c",
+   "note": "The book is Gould and Sharpe, The Birds of New Guinea, 1875–88, so the line names the right kind of source and span. 'Would that this enterprising traveller could … [let] us know something of the nidification, colouring of the eggs' supports the line.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males gather at leks: arenas where they display, and where females come to visit.",
+   "key_sha256": "6f22d37055ea25713c1c5c7d4d3a7bdeae7ebaae773a3060e7d2efcba153bd84",
+   "note": "The ground says 'Males congregate in […])'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lek",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How wide a lek can be: 30–100 m",
+   "key_sha256": "4ca97e863fd017d85723e1d9470daa804a44cdb47933dd9c0b4ee28626b79c9f",
+   "note": "The ground says 'Leks can be […]'. 'How wide … can be' fits 'diameter' and keeps the 'can'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside a lek, tall slender trees stand in a group. On them the males compete for the perches that stand out, and defend those against rivals.",
+   "key_sha256": "a1ea93422a633f69d7c012aaae3ee693c7903d9b3a9ca4ad4a36cf5d43a55e36",
+   "note": "The ground says 'a group of […]'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On such a perch a male puts on a display that involves clapping his wings and shaking his head.",
+   "key_sha256": "a3812496182305ad8c79c3a4e61e4f0c57e489bda47fe566a40844c89207ed52",
+   "note": "The ground says \"On these perches […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nomap",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a land that the map can fill. Read for it: Wikipedia, “Raggiana bird-of-paradise”, the revision of 17 October 2026. Its sentences place the bird in parts of New Guinea (the south, the north-east, the east), and New Guinea is not a name of the map’s set: the set’s Guinea is another land. Papua New Guinea, which is a name of the set, stands twice: in the opening (paragraph 3, sentence 1) as the country whose national bird this is, and in a caption under Description for its flag; neither says that the bird lives there. Germany stands in the Description (sentence 8) only inside a second name of a subspecies. A caption of the box names a national park, no area of the set. Gould and Sharpe, 1875–88, vol. 1, the unnumbered page of the bird’s account: New Guinea and its southern parts, and no name of the set.",
+   "key_sha256": "07de0f7793d0f8564562f14a5f16bc9c0ddc819d6d2e0b77e2ae946671069043",
+   "note": "No sentence names an area of the set as a place where the bird lives. Papua New Guinea stands only as the country of the national bird (lead/p3/s1) and in the flag caption; Germany stands only in a subspecies' second name; Varirata National Park is no area of the set. The book's passages name only New Guinea and its south, and New Guinea is not in the set."
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely across the south and the north-east of New Guinea.",
+   "key_sha256": "3eff6572ab0d0193ab4f41bfb85bcd60abd2ebe1d030dcd64993b3c52e0cdfe4",
+   "note": "The ground says \"distributed widely in […]\"; leaving out the name kumul is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of tropical forests.",
+   "key_sha256": "0826df05cf43e689d0fe7e2c40f547da9889518bd96389df3107c1f19ef7b78a",
+   "note": "The ground says \"Widespread and common […] line keeps only that it lives in tropical forests.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1875–88 says the bird stayed totally unknown until Signor d’Albertis visited the southern parts of New Guinea.",
+   "key_sha256": "a353b85f53b97c7bbffea1b451d56bd10f9bdb3e67ba6bb190641bd219028ff4",
+   "note": "The book (vol. 1, 1875–88) says \"remained totally unknown up to the period of Signor d’Albertis’s visit to the southern parts of New Guinea\"; the line's source and years are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book holds it quite certain that the bird is equally common in all the parts d’Albertis, Captain Moresby and other travellers had yet visited.",
+   "key_sha256": "f348fffb153b426db0fa32f4e041ff159ff73e7bc764e513f1d5e4788d513fa8",
+   "note": "The book says \"quite certain that it is a bird equally common in all the parts yet visited by Signor d’Albertis, Captain Moresby, and other travellers\"; the line says the same.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the book’s words it “holds a place in the south of New Guinea”, as P. papuana does in the north.",
+   "key_sha256": "66588aabe49ab86457d44404a0a92dabeb791295f45736315ad189cfc9a3d923",
+   "note": "The quotation \"holds a place in the south of New Guinea, as the P. papuana does in the north\" matches the book's words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eastern New Guinea it is common and widespread, all through the tropical forests.",
+   "key_sha256": "eb560b4f10c93dde833128e7b489ba415c2099325c23f9dd7b8f4f292b051aa7",
+   "note": "The ground says \"Widespread and common […] line says the same.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumes are cropped heavily for the headdresses that people wear at ceremonies.",
+   "key_sha256": "336d0141c9a489a7e107aa1551c8fc2329b392070325e733c1c10d77753b91d2",
+   "note": "The ground says \"plumes ... heavily cropped by […]\"; \"people\" for \"natives\" is only a plainer word.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, this is no threat to the bird’s survival in the long run.",
+   "key_sha256": "2153f4f82a63b95cb7cf51b9573835212690977c283927338111f472aeb69119",
+   "note": "The ground says \"the practice is […]\"; \"in the long run\" keeps that.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an important spreader of seeds for some fruit-bearing trees of New Guinea. For some kinds of mahogany and nutmeg it is the main spreader of their fruit.",
+   "key_sha256": "b840f57f0d72c1042ceebe65de3dd7e01417378a06ac22c51b7dd60b21060a7e",
+   "note": "The line matches \"an important seed […]\". Both \"some\" hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people disturb the nests, a nest may sit higher up.",
+   "key_sha256": "c122f80e407777b082d15010a35ef40d86fe33a3a33debb0022187e543b1a2f7",
+   "note": "The line matches \"The position of […]\". The \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That so large and splendid a bird had stayed totally unknown until then shows, a book of 1875–88 says, that other treasures probably remain for future explorers.",
+   "key_sha256": "99420b727386e27510b878fac2b8238cd70c834f00db161ba029c596151b6dea",
+   "note": "The line rests on \"should have remained totally unknown up to the period of Signor d'Albertis's visit … serves to show the probability that other treasures remain for future explorers\". \"Until then\" leaves out the visit but adds nothing, and \"probably\" keeps the book's hedge. The kind of source and the years 1875–88 match the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls New Guinea “this great unknown land”.",
+   "key_sha256": "be42662c24ed2e51c148b0ec9d1ace597f2884d777c4899b58045ecb9bc0e58f",
+   "note": "The sentence speaks of \"the southern parts of New Guinea\" and then of \"this great unknown land\", which plainly means New Guinea.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word raggiana in its scientific name remembers a man of Genoa, the Marquis Francesco Raggi. Count Luigi Maria D’Albertis had asked for that.",
+   "key_sha256": "c3362cf58e5f1c724ce492a5cf9cbca7de72738e286a96e745db18806a281064",
+   "note": "The line matches \"As requested by […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1875–88 heads its account “Marquis de Raggi’s Bird of Paradise” and spells the scientific name Paradisea raggiana.",
+   "key_sha256": "a8d025c999f45f6afb819f0da2d3bde72594683a9d796dd97290d49bb83e3149",
+   "note": "The passage reads \"PARADISEA RAGGIANA, Sclater. Marquis de Raggi's Bird of Paradise.\", which is the heading of the account. It gives the spelling Paradisea, and the book's years are 1875–88.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Count Raggi’s is one name for this bird-of-paradise; Raggiana is another.",
+   "key_sha256": "54f9fa68815ac468acce647a2e4050fcc1569fba23b832f26e46dd7bb85d8fda",
+   "note": "The grounds give both names: \"The Raggiana bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another of its names is cenderawasih.",
+   "key_sha256": "db78d2597928e888d596b6f93adb115f12c91b88ae77b3b0c49c175cd0ec1744",
+   "note": "The line matches \"It is also […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, of north-east New Guinea, has apricot-orange plumes. It is also known by a name that begins “Empress of Germany’s”.",
+   "key_sha256": "3b137d7156e0bedb7a7a664efa09133d1fe3a7861cd383a8da0867c4f5108de5",
+   "note": "The grounds say \"the subspecies P […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Raggiana bird-of-paradise”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q749577, as it stood on 14 November 2026: no wingspan. Gould and Sharpe, 1875–88, vol. 1, the unnumbered page of the bird’s account: the only measure of a wing is “wing 7”; no spread of the wings is given.",
+   "key_sha256": "258f5f7947c305682309b432ca9630629ed76e232cf5e01cc7778975e7c1c913",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement. The book gives only \"wing 7\", with no spread of the wings."
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book, of 1875–88, gives 14 inches from bill to tail and 7 for the wing; the ruler shows them in centimetres.",
+   "key_sha256": "ed7fe2780b85692639292ab0d3bd882a5f983084d5ca95e232a8a4df06951ef7",
+   "note": "The book says \"Total length from bill to tail 14 inches, wing 7\". 14 in is 35.6 cm and 7 in is 17.8 cm, which match the ruler, and the book is dated 1875–88.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wing"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s figures.",
+   "key_sha256": "c3b5b5f437db516945b1f276006113dc442e26cfc4ce0349d1334b60f1fcba75",
+   "note": "Both 272 g (male) and 185 g (female) are stated in Wikidata's item Q749577 as adult weights.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A cherry stands for “fruits” and a beetle for “arthropods”; both words are Wikipedia’s.",
+   "key_sha256": "982bb7ec657d31f483658c5be452ba4282bd10e7941c4ab190124107d5d71af2",
+   "note": "\"fruits\" and \"arthropods\" are Wikipedia's words, and the cherry was read as cherries. The picture under \"arthropods\" went unread, so only its name, \"flying-beetle\", shows that it is a beetle.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3d55bf13e774f0b1b48f24830ea45479a4aa505eb3abf61290584d559a87ab5d",
+   "note": "The sentence says only \"evaluated as Least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nation’s bird",
+   "key_sha256": "10998dfa8e323a0ee4f8a7d40db7337811e6f9aa9cb32dee042e2b4fe5cfaa64",
+   "note": "The part rests on \"the national bird […] the national rugby team's nickname. The heading claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p3/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill to tail, in an old book",
+   "key_sha256": "9b7047403c6a56fe4a27725ca97f0b4dd245a9ab02fceb4742b8ee8a8e753452",
+   "note": "The row stands over \"Total length from bill to tail 14 inches\" from the 1875–88 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing, in that book",
+   "key_sha256": "e362b005ad3bcf14f90cc6120a11e339968494ebdb4dce4322c0512036041330",
+   "note": "The row stands over \"wing 7\" from the same Gould and Sharpe book.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult male",
+   "key_sha256": "82dd2e722c8278a7964ccdbd492586f5e26373caf53a532899179aeedcd18f31",
+   "note": "Wikidata gives 272 gram, marked \"male organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female",
+   "key_sha256": "f314b652c78b37091c319e664c04d52805d445dd5cb887dc2ee050ad03818ccf",
+   "note": "Wikidata gives 185 gram, marked \"female organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a7e9694bb44d926947b937286542dce97226f6dee2947f6557996ace6f7346e4",
+   "note": "The part holds the length, wing and weights, and the plumage, bill, iris and feet colours from the article and the book. The title \"Size and look\" fits these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wing",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "e307d12382e94667f0eb71a2388048c2ca09d98e0abb235689ba50cc04bc0fa0",
+   "note": "The title only names what stands under it, \"one to two […])\". The source says the female lays \"a clutch […]\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under words that attribute it to the game card.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "64e8ab95c7140f02c44d936b312740eb42bfd93a4c7191d91e01e08f1ba6a201",
+   "note": "The lines under the title are about range and habitat: \"distributed widely in […]\" and the book's \"holds a place in the south of New Guinea\". The d'Albertis line is about discovery but still names where the bird was found, so the title does not overclaim. The whole article was not given, so I judged only by the grounds shown.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "range1",
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1875–88 calls it, all in all, the grandest paradise-bird discovered since Wallace sent home the Semioptera.",
+   "key_sha256": "ee3a08e48ae0b649648a0f776335d6f05a2f283a8ac569bc94ef06c2bd88f2a2",
+   "note": "The grounds say 'Taking it all in all, I consider this the grandest Paradise-bird that has been discovered since Wallace sent home the … Semioptera'. The book is Gould and Sharpe's work of 1875–88, so the kind of source and the years match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1875–88 wishes that a traveller would send word of the nesting and of the colour of the eggs.",
+   "key_sha256": "e9bf105eca23cf7c43d7c1f5f3faa9b2b50930b26709ffa8e0210454db8f318a",
+   "note": "The grounds say 'Would that this enterprising traveller could set our minds at rest by letting us know something of the nidification, colouring of the eggs'. The line keeps that wish, in plainer words, and names the 1875–88 book rightly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, which is Wikipedia’s word.",
+   "key_sha256": "f395478e5158193ae4b2ce8eb5e2b77f43cf805423610b6d25981c48e5716ffe",
+   "note": "The page word 'fruits' is Wikipedia's ('Its diet consists […]'). The cherry picture is judged a stand-in, and the line says only that it stands for that word.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Paradisaea raggiana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A nation’s bird",
+   "key_sha256": "1b1ac4b1692f804aab73c8a557d3b37f34557b2b6bd1576eac836bb6d713a057",
+   "note": "The title rests on 'The Raggiana bird […]' and on the 1971 national emblem and flag. It claims nothing beyond these, and the other lines under it (kumul, the 1875–88 quote) do not go against it.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p3/s3",
+    "voice1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psophodes olivaceus",
+ "common": "Eastern Whipbird",
+ "card": {
+  "id": 285,
+  "common": "Eastern Whipbird",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This secretive bird’s call is a long note followed by a whipcrack-like noise.",
+  "power": "Choose 1 other player. You both gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 326,
+   "page": "312",
+   "lines": [
+    [
+     326,
+     21
+    ],
+    [
+     326,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "312",
+     "text_layer": "Sp. 182. PSOPHODES CREPITANS, Vig. and Horsf. CoACH-WHIP-BIRD.",
+     "text": "Sp. 182. PSOPHODES CREPITANS, Vig. and Horsf. Coach-whip-bird.",
+     "differences": [
+      {
+       "text_layer": "CoACH-WHIP-BIRD.",
+       "scan": "Coach-whip-bird."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Psophodes crepitans, Vig. and Horsf.”, “Coach-whip-bird”; the heading’s list of older names has “Corvus auritus et olivaceus, Lath.” and “Pica olivacea, Vieill.”: the card’s bird under an older species name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n325/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 326,
+   "page": "312",
+   "lines": [
+    [
+     326,
+     26
+    ],
+    [
+     326,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "312",
+     "text_layer": "Djou, Aborigines of New South Wales.",
+     "text": "Djou, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 326,
+   "page": "312",
+   "lines": [
+    [
+     326,
+     33
+    ],
+    [
+     327,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 326,
+     "page": "312",
+     "text_layer": "This bird, so renowned for the singularity of its note, is very ee",
+     "text": "This bird, so renowned for the singularity of its note, is very",
+     "differences": [
+      {
+       "text_layer": "is very ee",
+       "scan": "is very"
+      }
+     ]
+    },
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "abundant in many parts of New South Wales, to which portion of the Australian continent it appears to be confined.",
+     "text": "abundant in many parts of New South Wales, to which portion of the Australian continent it appears to be confined.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n325/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     3
+    ],
+    [
+     327,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "It is to be found only in dense brushes, such as those at Maitland, Manning, Illawarra, and the cedar-brushes of the Liverpool range; in fact, the localities that are suitable to the Menura and the Wattled Talegalla are congenial to the habits of the Coach-whip-bird.",
+     "text": "It is to be found only in dense brushes, such as those at Maitland, Manning, Illawarra, and the cedar-brushes of the Liverpool range; in fact, the localities that are suitable to the Menura and the Wattled Talegalla are congenial to the habits of the Coach-whip-bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     7
+    ],
+    [
+     327,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "Its loud full note ending sharply like the cracking of a whip, with which the woods are constantly reverberating, appeared to me to be analogous to the peculiar call of the JZenura; besides this peculiar whistle, it also gives utterance to a low inward song of considerable melody.",
+     "text": "Its loud full note ending sharply like the cracking of a whip, with which the woods are constantly reverberating, appeared to me to be analogous to the peculiar call of the Menura; besides this peculiar whistle, it also gives utterance to a low inward song of considerable melody.",
+     "differences": [
+      {
+       "text_layer": "JZenura",
+       "scan": "Menura"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     13
+    ],
+    [
+     327,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "It is a shy and recluse species, rarely exposes itself to view, but generally keeps in the midst of the densest foliage and among the thickest climbing plants, frequenting alike those that have intertwined themselves with the branches of the tallest trees, and those that form almost impenetrable masses near the ground.",
+     "text": "It is a shy and recluse species, rarely exposes itself to view, but generally keeps in the midst of the densest foliage and among the thickest climbing plants, frequenting alike those that have intertwined themselves with the branches of the tallest trees, and those that form almost impenetrable masses near the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     24
+    ],
+    [
+     327,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "The food consists of msects of various kinds, obtained almost entirely from the ground, and sought for by scratching up the leaves and turning over the small stones, precisely after the manner of the Menura superba.",
+     "text": "The food consists of insects of various kinds, obtained almost entirely from the ground, and sought for by scratching up the leaves and turning over the small stones, precisely after the manner of the Menura superba.",
+     "differences": [
+      {
+       "text_layer": "msects",
+       "scan": "insects"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 328,
+   "page": "314",
+   "lines": [
+    [
+     328,
+     13
+    ],
+    [
+     328,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 328,
+     "page": "314",
+     "text_layer": "In some specimens the markings assume the form of commas, small oblique dashes, and crooked Hebrew-like characters, reminding one somewhat of the markings of the eggs of the Buntings.",
+     "text": "In some specimens the markings assume the form of commas, small oblique dashes, and crooked Hebrew-like characters, reminding one somewhat of the markings of the eggs of the Buntings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 328,
+   "page": "314",
+   "lines": [
+    [
+     328,
+     17
+    ],
+    [
+     328,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 328,
+     "page": "314",
+     "text_layer": "The male has the head, ear-coverts, chin, and breast black; a large patch of white on each side of the neck, all the upper surface, wings, flanks, and base of the tail-feathers olive-green; the remaining portion of the tail-feathers black, except that the three lateral feathers on each side are tipped with white; under surface olive-brown, some of the feathers on the centre of the abdomen tipped with white, and forming a conspicuous irregular patch; irides brownish red; bill, side and out, and base of the tongue black; feet reddish brown.",
+     "text": "The male has the head, ear-coverts, chin, and breast black; a large patch of white on each side of the neck, all the upper surface, wings, flanks, and base of the tail-feathers olive-green; the remaining portion of the tail-feathers black, except that the three lateral feathers on each side are tipped with white; under surface olive-brown, some of the feathers on the centre of the abdomen tipped with white, and forming a conspicuous irregular patch; irides brownish red; bill, inside and out, and base of the tongue black; feet reddish brown.",
+     "differences": [
+      {
+       "text_layer": "bill, side and out",
+       "scan": "bill, inside and out"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 328,
+   "page": "314",
+   "lines": [
+    [
+     328,
+     4
+    ],
+    [
+     328,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 328,
+     "page": "314",
+     "text_layer": "More recently some eggs of this bird (which is said to lay two) have been sent to me from New South Wales, and may be thus described:— They are lengthened and elegant in form, about an inch and an eighth in length by thirteen-sixteenths of an inch in breadth, and are greenish white, sparingly dotted with black and greyish black, the latter colour appearing as if beneath the surface of the shell, and the spots being most numerous at the larger end.",
+     "text": "More recently some eggs of this bird (which is said to lay two) have been sent to me from New South Wales, and may be thus described:— They are lengthened and elegant in form, about an inch and an eighth in length by thirteen-sixteenths of an inch in breadth, and are greenish white, sparingly dotted with black and greyish black, the latter colour appearing as if beneath the surface of the shell, and the spots being most numerous at the larger end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n327/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     28
+    ],
+    [
+     327,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "The sexes are much alike in colour, but may be readily distinguished by the more obscure plumage and smaller size of the female.",
+     "text": "The sexes are much alike in colour, but may be readily distinguished by the more obscure plumage and smaller size of the female.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 327,
+   "page": "313",
+   "lines": [
+    [
+     327,
+     30
+    ],
+    [
+     327,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "313",
+     "text_layer": "The young of the first year are of a much browner hue, a character of plumage that soon gives place to adult livery.",
+     "text": "The young of the first year are of a much browner hue, a character of plumage that soon gives place to adult livery.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n326/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "habits1",
+     "voice2",
+     "habits2",
+     "food2",
+     "nest1",
+     "size3",
+     "eggs1",
+     "sexes1",
+     "young1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 326,
+   "parts": [
+    "Coach-whip Honey-eater, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 326,
+   "parts": [
+    "Orn., vol. i. p. 160, and Suppl. p- XXvl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 326,
+   "parts": [
+    "Nat., tom. xxix. p. 119. gularis, Wagl."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 326,
+   "parts": [
+    [
+     "Psophodes crepitans, Gould,",
+     "os pl. 15."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 327,
+   "parts": [
+    [
+     "These actions become",
+     "great volubility."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 327,
+   "parts": [
+    [
+     "On its nidification",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 327,
+   "parts": [
+    "It con-",
+    {
+     "leaf": 328,
+     "p": [
+      "tained two young",
+      "larger end."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "habits1",
+  "voice2",
+  "habits2",
+  "food2",
+  "nest1",
+  "size3",
+  "eggs1",
+  "sexes1",
+  "young1"
+ ]
+}

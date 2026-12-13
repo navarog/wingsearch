@@ -1,0 +1,160 @@
+{
+ "about": "The patterns by which a line is made from the cells of a row of AnAge (dataset/anage_rule.py). They are this site’s own wording of what a column holds, and no line is written in any other way. Each pattern is read once by a second reader in a fresh context, who is given the pattern, the name of its column and ten lines drawn by a seed, each with the cells it is made of (dataset/anage_read.py hand), and who answers yes or no with a reason (dataset/anage_read.py take). The test holds every pattern of the rule to the SHA-256 kept here, and every line of the record to its pattern and its cells. A verdict counts on the words it was given on and on no others (read_sha256): a pattern whose words have changed since has not been read. While a pattern has no verdict “true” on its present words, the record of a line made by it says “not read yet”, and the checker of the pages lets no page show such a line.",
+ "read": "10 Dec 2026, round 1: each of the fourteen patterns once, by a second reader in a fresh context, on a sheet drawn with the seed 20261210 (dataset/anage_read.py hand). Twelve answered yes, two no (“life-least-captivity” and “life-least-unknown”: the words “at least” stand in no cell).",
+ "patterns": [
+  {
+   "pattern": "weight",
+   "line": "AnAge lists an adult weight of {figure} g{also}.",
+   "sha256": "762b250692e6f57d69f6db89087158829c4722f69a8484f56e28890d2244ec39",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten sentences give the figure exactly as the \"Adult weight (g)\" cell holds it, with only a thousands comma added, and in grams, the unit the column name states. Lines 1 to 5 add a bracketed figure in kilograms, and each is the same weight divided by 1,000: 1475.5 g to 1.48 kg (rounded, and marked \"about\"), 6350 to 6.35, 1030 to 1.03, 5470 to 5.47, 47300 to 47.3. Lines 6 to 10 are all under 1,000 g and carry no second figure. No sentence says anything the cells do not hold; the \"Data quality: acceptable\" cell is simply not mentioned, which adds nothing false. The wording \"AnAge lists an adult weight of ... g\" is a fair plain-English reading of a column named \"Adult weight (g)\", and it attributes the figure to the table without claiming more.",
+   "read_sha256": "762b250692e6f57d69f6db89087158829c4722f69a8484f56e28890d2244ec39",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-unknown",
+   "line": "AnAge lists the longest life on record as {figure} {unit}.",
+   "sha256": "e082fed621c7ea7a10f5a200c36dccebba2a751bf877d7938647e441c429691f",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten lines give the figure exactly as the \"Maximum longevity (yrs)\" cell holds it (24, 10.2, 15.3, 18, 7, 7.5, 20, 43, 10.3, 15.9), and the unit \"years\" matches the \"(yrs)\" in the column name. No line gives a second figure in brackets, so there is no conversion to check. The sentences say nothing about specimen origin, sample size or data quality, so they claim nothing the cells do not hold; with the origin \"unknown\" in every row, the wording rightly says neither wild nor captive. \"The longest life on record\", attributed to AnAge, is a fair plain-English reading of a column named \"Maximum longevity (yrs)\".",
+   "read_sha256": "e082fed621c7ea7a10f5a200c36dccebba2a751bf877d7938647e441c429691f",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-wild",
+   "line": "AnAge lists the longest life on record as {figure} {unit}, in the wild.",
+   "sha256": "20e0bd743323b3b3847c17c5781f254699df02f3006b6521cef95570d7a1da8f",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten lines give the number exactly as the \"Maximum longevity (yrs)\" cell holds it (19.8, 8.8, 5, 37.5, 9.9, 23.6, 17.1, 22.8, 14.6, 34.9). The unit \"years\" matches the column's \"(yrs)\". \"In the wild\" is backed in every row by \"Specimen origin: wild\". No line carries a second figure in brackets, so there is no conversion to check. The sentences say nothing about sample size or data quality, so they add nothing the cells do not hold. \"The longest life on record\", attributed to AnAge, is a fair plain-English reading of a column named \"Maximum longevity (yrs)\"; because the record specimen is wild in each row, reading it as the wild record is also true.",
+   "read_sha256": "20e0bd743323b3b3847c17c5781f254699df02f3006b6521cef95570d7a1da8f",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-captivity",
+   "line": "AnAge lists the longest life on record as {figure} {unit}, in captivity.",
+   "sha256": "95558702828336c6a17c5598a2a8d82594acc499f7a71b3a150560caaa7aaef1",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten lines give the figure exactly as the \"Maximum longevity (yrs)\" cell holds it (79, 20.5, 40, 46, 30, 14.3, 7, 32, 12.4, 20), with the unit \"years\" that the column name states. Each line's \"in captivity\" is backed by a \"Specimen origin: captivity\" cell in its row. No line gives a second figure in brackets, so there is no conversion to check. The sentences say nothing beyond the cells: the sample size and data quality cells are left unmentioned, which is omission, not addition. \"The longest life on record\" is a fair plain-English reading of a column named \"Maximum longevity (yrs)\", and \"AnAge lists\" attributes the figure to the table rather than asserting it as fact. I checked this against the sheet alone; whether the cells match the real AnAge table I could not tell and was not asked.",
+   "read_sha256": "95558702828336c6a17c5598a2a8d82594acc499f7a71b3a150560caaa7aaef1",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-least-unknown",
+   "line": "AnAge lists the longest life on record as at least {figure} {unit}.",
+   "sha256": "0bce64741dad4a0e5db5ac56ee7ac51b0452b513e1279c29dbc2c7749298fe80",
+   "verdict": "false",
+   "plain": "",
+   "round": "1",
+   "note": "The sheet has no sentences on it, so there is no line to check against cells, no bracketed second figure to compare, and nothing untrue on it. The doubt is in the pattern's wording (line 3 of the file) against the column (line 7 of the file). - **What reads fairly:** \"the longest life on record\" is a fair plain-English reading of a column named \"Maximum longevity (yrs)\". - **What I could not tell:** the pattern says AnAge lists that figure \"as at least\" so much. A column of that name holds a figure in years and nothing about a lower bound. The qualifier must come from some other cell, perhaps the \"unknown\" in the sheet's name, and with no row shown I cannot see that cell or judge whether it warrants \"at least\". - **Unit:** I also could not confirm that `{unit}` comes out as years, since no filled-in sentence shows it. No numbered sentence decides this, because there are none.",
+   "read_sha256": "0bce64741dad4a0e5db5ac56ee7ac51b0452b513e1279c29dbc2c7749298fe80",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-least-wild",
+   "line": "AnAge lists the longest life on record as at least {figure} {unit}, in the wild.",
+   "sha256": "c55bd0e6b17f6cbd26229e3644c18a56a6ea74a0d932599bee05bab3ba209397",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten sentences carry the figure exactly as the \"Maximum longevity (yrs)\" cell holds it (14.9, 31, 5.5, 33.8, 12.8, 4.6, 8.1, 0.6, 8.9, 16.5), and the unit \"years\" matches the column's \"(yrs)\". \"In the wild\" is held by the \"Specimen origin: wild\" cell on every row. No line gives a second figure in brackets, so that check does not arise. \"The longest life on record\" is a fair plain-English reading of a column named \"Maximum longevity (yrs)\". The one judgement call is \"at least\": no cell says those words. I accepted it because it claims less than the cell, not more, since a record of X years is at least X years. It also sits on rows whose \"Sample size\" cell is small (tiny on line 8), which is the table's own sign that the figure is a floor. The \"Data quality: acceptable\" cell is left unsaid, which is an omission and not a false statement.",
+   "read_sha256": "c55bd0e6b17f6cbd26229e3644c18a56a6ea74a0d932599bee05bab3ba209397",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "life-least-captivity",
+   "line": "AnAge lists the longest life on record as at least {figure} {unit}, in captivity.",
+   "sha256": "ebdde423aae276e0e7745c454a7a3e188dd2077d8ef8d4ac955052b66c3f69ff",
+   "verdict": "false",
+   "plain": "",
+   "round": "1",
+   "note": "The words \"at least\" in the pattern, and so in all ten lines (1 to 10), say something that no cell on the sheet holds. Each row gives Maximum longevity (yrs) as a plain figure, with no lower-bound mark, yet the sentence has AnAge listing the record \"as at least\" that figure. If \"at least\" is drawn from \"Sample size: small\", that is an inference about how long the species might live, not about the longest life on record, which is exactly the figure listed. I could not tell from the sheet alone whether AnAge itself states these figures as minimums. Everything else is true to the cells: - **Figures:** each matches its cell exactly, including the plain 40 in line 5. - **Unit:** \"years\" is right for a column in yrs. - **Captivity:** \"in captivity\" matches Specimen origin in every row. - **Wording:** \"the longest life on record\" is a fair reading of a column named Maximum longevity. - **Bracketed figures:** no line gives one, so there is nothing to check there.",
+   "read_sha256": "ebdde423aae276e0e7745c454a7a3e188dd2077d8ef8d4ac955052b66c3f69ff",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "clutch",
+   "line": "AnAge lists a clutch of {figure} {unit}.",
+   "sha256": "3cf8924bb2fa28db13ce265aa8d3f935a2043d5cb1f6e62c3d29c68860e59588",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten sentences carry the figure exactly as the \"Litter/Clutch size\" cell has it (12, 11, 1, 7, 3, 14, 43, 16, 15, 9), with nothing rounded or altered. The unit is the right one for a clutch count: \"eggs\", and the singular \"egg\" on line 3 where the figure is 1. No line gives a second figure in brackets, so there is no conversion to check. No sentence adds anything beyond the cell: each says only that AnAge lists the figure, and the \"Data quality\" cell is not turned into a claim. The wording \"AnAge lists a clutch of N eggs\" is a fair plain-English reading of a column named \"Litter/Clutch size\" for an egg-laying animal. Two things rest outside the sheet. It shows no class or species cell, so \"clutch\" and \"eggs\" rather than \"litter\" and \"young\" rest on your statement that these are bird rows. And the 43 on line 7 is high for a bird, but the sentence matches its cell and attributes the figure to AnAge, so the line is faithful whether or not the source value is sound.",
+   "read_sha256": "3cf8924bb2fa28db13ce265aa8d3f935a2043d5cb1f6e62c3d29c68860e59588",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "incubation",
+   "line": "AnAge lists an incubation of {figure} {unit}.",
+   "sha256": "41550469f55f2c22f24b0458a7c7e443926a650f718af79842ab44a90fae5a38",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "All ten lines give the same number as their `Gestation/Incubation (days)` cell (26, 63, 65, 51, 31, 36, 28, 14, 13, 23), and the unit \"days\" is the one the column name states. No line adds anything beyond that figure and its attribution to AnAge; the `Data quality` cell is simply left unused, so nothing is misstated. No line carries a second figure in brackets, so there is no conversion to check. Reading the column as \"incubation\" is fair plain English for a bird, since the column holds gestation for live-bearing animals and incubation for egg-layers. The sheet does not show the species cell, so that reading rests on the stated premise that every row is a bird.",
+   "read_sha256": "41550469f55f2c22f24b0458a7c7e443926a650f718af79842ab44a90fae5a38",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "clutches",
+   "line": "AnAge lists {figure} {unit} a year.",
+   "sha256": "b5eabadd63e86a77191838ebebfc35e38923adc2237f9f4415ac7a419f68ca48",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "Each of the five lines gives the figure exactly as its cell holds it (5, 2, 3, 4 and 1 in lines 1 to 5). The unit is \"clutches\", which is the right half of \"Litters/Clutches per year\" for a bird, and it is correctly singular in line 5 (\"1 clutch\"). \"A year\" matches the column's \"per year\", and \"AnAge lists\" claims only that the table holds the figure. No line adds anything the cells do not hold; the \"Data quality: acceptable\" cell is simply left unsaid. No line has a bracketed second figure, so there is no conversion to check. The pattern \"AnAge lists {figure} {unit} a year\" is a fair plain-English reading of a column of that name.",
+   "read_sha256": "b5eabadd63e86a77191838ebebfc35e38923adc2237f9f4415ac7a419f68ca48",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "maturity-same",
+   "line": "AnAge lists maturity at {figure} {unit}{also}, for females and for males.",
+   "sha256": "37f7706a1539c4fd828f05cc87e3cfee38416d281459647026dd2e451f3e9f8b",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "Every one of the ten sentences gives the number its cells hold, in days as the column name says, and the thousands comma is the only change to it. In each row the female and male cells are equal, so \"for females and for males\" is held by the cells. The bracketed figures in lines 1 to 5 are the same quantity in years at 365 days to the year, and each is exact: 1825 is 5, 1460 is 4, 1095 is 3, 2190 is 6, 2920 is 8. Lines 6 to 10 (669, 75, 912, 2009, 300) do not divide into whole years and rightly give no second figure. No sentence adds anything the cells lack; the data-quality cell is left unsaid, which is an omission and not a claim. \"AnAge lists maturity at N days\" is a fair plain reading of columns named \"Female maturity (days)\" and \"Male maturity (days)\": it attributes the figure to the source and uses the column's own word. The sheet does not say what kind of maturity is meant, and the sentence does not say either, so it claims no more than the column name does.",
+   "read_sha256": "37f7706a1539c4fd828f05cc87e3cfee38416d281459647026dd2e451f3e9f8b",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "maturity-both",
+   "line": "AnAge lists maturity at {figure} {unit}{also} for females and at {figure2} {unit2}{also2} for males.",
+   "sha256": "6f5b0e5655eddb3487884b01c9284d4ec514b2f330c8ea288b4dbbb3d191c269",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "Every one of the ten sentences gives the female and male figures exactly as the cells hold them (only a thousands comma added), in days, which is the unit the column names carry, and with female and male the right way round. The bracketed figures appear only on lines 1, 2, 3, 4 and 5, and each is the same quantity restated in years at 365 days to the year: 1,825 = 5 × 365, 1,460 = 4 × 365, 1,095 = 3 × 365 and 365 = 1 × 365. Figures that are not whole multiples of 365 (1,643, 1,093, 364, 548 and the rest) rightly carry no bracket. No sentence adds anything the cells do not hold; the \"Data quality: acceptable\" cell is simply left unsaid, which is an omission, not a claim. The wording \"AnAge lists maturity at … days for females and at … for males\" is a fair plain reading of columns named \"Female maturity (days)\" and \"Male maturity (days)\": it attributes the figure to the source and keeps the column's own word \"maturity\" without adding to it.",
+   "read_sha256": "6f5b0e5655eddb3487884b01c9284d4ec514b2f330c8ea288b4dbbb3d191c269",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "maturity-female",
+   "line": "AnAge lists maturity at {figure} {unit}{also} for females.",
+   "sha256": "ae00607c6b18d41659128bcca2c11f9a36889b9ead0423628680b38825c57473",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "Every one of the ten lines gives the figure exactly as its \"Female maturity (days)\" cell holds it, with only a thousands comma added (365, 1454, 1363, 1096, 3652, 1461, 3671, 2192, 2181, 243), and the unit \"days\" is the one the column name states. Each line says \"for females\", which matches the column, and none says anything about males or data quality, so nothing is claimed beyond the cells. The only bracketed second figure is on line 1, \"365 days (1 year)\", which is the same quantity in a second unit. The other lines carry no bracket, which omits nothing the cells hold. The pattern's wording, \"AnAge lists maturity at N days for females\", is a fair plain reading of a column named \"Female maturity (days)\": it attributes the figure to the table, keeps the column's own word \"maturity\", and does not add a claim (such as the kind of maturity) that the column name does not state.",
+   "read_sha256": "ae00607c6b18d41659128bcca2c11f9a36889b9ead0423628680b38825c57473",
+   "seed": "20261210"
+  },
+  {
+   "pattern": "maturity-male",
+   "line": "AnAge lists maturity at {figure} {unit}{also} for males.",
+   "sha256": "968df6e4a881f14e4b464c6f3ab7a9f459cb17d3c36e55aa9be8be888739068b",
+   "verdict": "true",
+   "plain": "",
+   "round": "1",
+   "note": "Both lines say only what their cells hold. Line 1 gives 1,095 days, and the cell for Male maturity (days) holds 1095; line 2 gives 1,096 days, and the cell holds 1096. The comma is formatting only, and the unit, days, is the one the column name gives. The bracket in line 1, 3 years, is the same quantity in a second unit, since 3 times 365 is exactly 1,095. Line 2 rightly has no bracket, since 1,096 days is not a whole number of years. \"For males\" matches the male column, \"AnAge lists\" matches the table named, and neither sentence draws on the empty female cell or the data-quality cell. The wording \"maturity at N days for males\" is a fair plain reading of a column named \"Male maturity (days)\": it reads the figure as an age at which maturity is reached and adds no qualifier, such as \"sexual\", that the column name does not carry.",
+   "read_sha256": "968df6e4a881f14e4b464c6f3ab7a9f459cb17d3c36e55aa9be8be888739068b",
+   "seed": "20261210"
+  }
+ ]
+}

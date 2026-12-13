@@ -1,9 +1,8 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
 import {
-  test, expect, searchBox, tiles, birdTile, birdCount, openFilters, closeFilters, showList, filtersButton, filtersFrame, pressesMissed, pickLanguage,
+  test, expect, searchBox, tiles, firstPage, birdTile, birdCount, openFilters, closeFilters, showList, filtersButton, filtersFrame, pressesMissed, pickLanguage,
 } from './fixtures'
-import { QUESTION } from './count-lines'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { group, setNumber, tile, tileState } from './filter-controls'
 
@@ -12,7 +11,7 @@ import { group, setNumber, tile, tileState } from './filter-controls'
 // beside the rest of the search form: the view in the address, Enter in the field, the guess for a
 // misspelt name, the filters and the word `images`. The guard in fixtures.ts applies here too.
 //
-// The chips are a row above the list, across the list's width. The filters stand beside the list in
+// The chips are a row above the list, across the list's column. The filters stand beside the list in
 // a window from 1080px wide (src/app/search/filters-beside.ts), where they are shown when the page
 // opens. In a narrower one they are hidden then, and shown they stand in the list's place: the list
 // and the chips above it are not drawn until they are hidden again.
@@ -84,7 +83,7 @@ async function settled(page: Page) {
 
 test('a sentence becomes chips for its filters and a text search for the rest', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(row(page)).toHaveCount(0)
 
   await searchBox(page).fill(SENTENCE)
@@ -111,9 +110,9 @@ test('a chip is big enough to tap and sits under the search box', async ({ page,
   expect(wetland.y + wetland.height).toBeLessThan(page.viewportSize().height)
 })
 
-test('a row of chips stands above the cards, across the list\'s width, and the cards start under it', async ({ page }) => {
+test('a row of chips stands above the cards, across the list\'s column, and the cards start under it', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const round = (n: number) => Math.round(n * 10) / 10
   const before = (await tiles(page).first().boundingBox()).y
 
@@ -126,8 +125,7 @@ test('a row of chips stands above the cards, across the list\'s width, and the c
   const after = (await tiles(page).first().boundingBox()).y
 
   // The row is in the flow of the page at every width: it begins the list's column and is as wide
-  // as it, and the cards start lower by the row's height. So does what stands between the row and
-  // the cards, which on a first visit is the cookie question.
+  // as it, and the cards start lower by the row's height.
   expect(round(chips.y), 'the row begins where the list\'s column begins').toBe(round(column.y))
   expect([round(chips.x), round(chips.width)], 'the row is as wide as the list\'s column').toEqual([round(column.x), round(column.width)])
   expect(round(after - before), 'how far the first card went down').toBe(round(chips.height))
@@ -160,25 +158,22 @@ test('twelve chips, which take more than one line, push the cards down, with the
   }).toBeGreaterThanOrEqual(0)
 })
 
-// The row of chips and the list under it, with every chip taking its own presses, for a visitor who
-// has answered the cookie question: with the filters hidden and with the filters shown, at the
-// project's size and at a width between 850 and 1080px, where the filters stand in the list's place.
-// The links that stood under the search form are doors of the band at the page's head now, far from
-// the row, and take their presses beside it. chips-first-visit.spec.ts has the row with the question
-// unanswered, and chips-and-links.spec.ts the row and the question's buttons at more widths.
+// The row of chips and the list under it, with every chip taking its own presses: with the filters
+// hidden and with the filters shown, at the project's size and at a width between 850 and 1080px,
+// where the filters stand in the list's place. The links that stood under the search form are doors
+// of the band at the page's head now, far from the row, and take their presses beside it.
+// chips-and-links.spec.ts has the row and the doors at more widths.
 for (const size of [null, { width: 900, height: 700 }]) {
-  test.describe(`the row of chips and the list under it, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
+  test.describe(`the row of chips and the list under it${size ? ', at 900px wide' : ''}`, () => {
     if (size) test.use({ viewport: size })
 
     const round = (n: number) => Math.round(n * 10) / 10
     // The doors of the band: the list's and the daily puzzle's, and the rules question page's while the site has it.
     const DOORS = 'app-site-band .doors a'
 
-    async function answered(page: Page) {
+    async function opened(page: Page) {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
-      await expect(page.locator('app-consent')).toHaveCount(0)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
     }
 
@@ -201,7 +196,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
     }
 
     test('with the filters hidden the list is under the row, and goes down by the row\'s height when chips appear', async ({ page }) => {
-      await answered(page)
+      await opened(page)
       // Beside the list the filters are shown when the page opens: they are hidden first there.
       await closeFilters(page)
       const before = await tiles(page).first().boundingBox()
@@ -217,7 +212,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
     })
 
     test('with the filters shown the row is above the list beside them, or is drawn with the list once they are hidden', async ({ page }) => {
-      await answered(page)
+      await opened(page)
       await openFilters(page)
       await searchBox(page).fill(TWELVE)
       await expect(row(page).locator('button')).toHaveCount(12)
@@ -311,7 +306,7 @@ test('a search that already finds cards is left alone', async ({ page }) => {
 test.describe('a sentence and the address', () => {
   test('the address holds the sentence as it was typed: one step however many letters, and no filter of the panel', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     // Letter by letter: on the way the box is read as other sentences, as a name and as nothing.
     await searchBox(page).click()
     await page.keyboard.type(SENTENCE)
@@ -340,7 +335,7 @@ test.describe('a sentence and the address', () => {
     await expect.poll(() => address(page)).toBe('')
     await expect(row(page)).toHaveCount(0)
     await expect(searchBox(page)).toHaveValue('')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.goForward()
     await expect.poll(() => address(page)).toBe(FIND)
     await sentenceListed(page)
@@ -378,10 +373,10 @@ test.describe('a sentence and the address', () => {
       await expect(chip(page, 'pink power')).toBeVisible()
       await expect.poll(() => address(page)).toBe('?find=1x%20zwischen%20deinen%20Z%C3%BCgen&lang=de')
       await expect.poll(() => birdCount(page)).toBe(51)
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       const mine = await shown(page)
 
-      expect(await seenBySomeoneElse(browser, baseURL, page.url(), 18))
+      expect(await seenBySomeoneElse(browser, baseURL, page.url(), firstPage(page)))
         .toEqual({ ...mine, url: page.url(), typed: '1x zwischen deinen Zügen' })
     })
 
@@ -542,7 +537,7 @@ test.describe('a sentence and the address', () => {
     await expect.poll(() => address(page)).toBe('')
     await expect(row(page)).toHaveCount(0)
     await expect(searchBox(page)).toHaveValue('')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.goForward()
     await expect(chip(page, 'Wetland')).toBeVisible()
     await sentenceListed(page)
@@ -693,7 +688,7 @@ test.describe('a sentence beside filters of the panel', () => {
     await expect(row(page)).toHaveCount(0)
     // The forest birds with a bowl nest, and the bonus cards.
     await expect.poll(() => birdCount(page)).toBe(110)
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     expect(await switchedOff(page, 'cavity')).toBe(true)
   })
 

@@ -491,8 +491,8 @@ function saidWith(code) {
 const IGNORED_CALL = new RegExp('^(console\\.|querySelector|getElementById|addEventListener|removeEventListener|matchMedia|setAttribute'
   + '|getAttribute|removeAttribute|classList\\.|closest$|matches$|createElement$|inject$|select$|createAction$|createEffect$|ofType$'
   + '|props$|InjectionToken$|Error$|TypeError$|RegExp$|URL$|fetch$)');
-// The same by the name of what is called on something: what the page is asked for, and the name of an event told to analytics.
-const IGNORED_METHOD = /^(querySelector(All)?|closest|matches|(set|get|has|remove|toggle)Attribute|sendEvent)$/;
+// The same by the name of what is called on something: what the page is asked for.
+const IGNORED_METHOD = /^(querySelector(All)?|closest|matches|(set|get|has|remove|toggle)Attribute)$/;
 const THROUGH = /(^|\.)(phrase|words|transform|inEnglish)$/;
 // A parameter that is the lookup, handed in by whoever calls: `words: (text: string) => string`.
 const LOOKUP_TYPE = '(text: string) => string';
@@ -800,8 +800,8 @@ test('the reader finds a text written in each way a template or the code can wri
     + '  heading() { return this.t(this.count ? COUNT.visits : \'May we count your visit?\') + this.t(this.line) + this.t(\'\') }\n}'),
   { keys: ['Edited for the site: {what}', 'Every visit is counted.', 'Every page too.', 'May we count your visit?'], bare: [] });
   forget();
-  // What is asked of the page and the name of an event are no texts.
-  assert.deepEqual(read('link.setAttribute(\'rel\', \'noopener noreferrer\'); this.analytics.sendEvent(\'Ruling source\', {})').bare, []);
+  // What is asked of the page is no text.
+  assert.deepEqual(read('link.setAttribute(\'rel\', \'noopener noreferrer\')').bare, []);
 });
 
 // A title is names with words between them, `Birdle – a daily Wingspan puzzle | Wingsearch`. It is

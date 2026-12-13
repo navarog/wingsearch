@@ -1,0 +1,854 @@
+{
+ "bird": "Gallinula chloropus",
+ "slug": "common-moorhen",
+ "name": "Common Moorhen",
+ "sources": {
+  "wikipedia": "Common_moorhen",
+  "wikidata": "Q18847"
+ },
+ "why": [
+  "The lead is the bird as people meet it: a common bird of ponds and canals that the article and the 1899 book both know by a second name, the waterhen. Its red shield and its colours stand under Size and look.",
+  "Where the sources give numbers they are shown: the length against the spread wings on one ruler, and the clutch, the weeks on the eggs and the days to fledging as figures. The 1899 book is at its best on the nest and the young, so two of the three fun facts are its. The map is the book’s for Europe and the Atlantic islands; Asia and Africa are filled for a sentence of Wikipedia’s, and Palau for another."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf801",
+  "alt": "An old black-and-white engraving of one dark bird seen from the side, striding to the left on long legs with very long toes. It has a short pointed bill and a short tail, and grass and leafy plants stand around it.",
+  "credit": "From Saunders, 1899, p. 517, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The waterhen",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The moorhen lives around ponds, canals, marshes and other wet places with plenty of plants. Generally it is among the commonest rails, its bird family, of the Old World.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Another old name for it is waterhen, which tells more of where it lives. An 1899 book knows it as the Water-hen too, and calls it a familiar species.",
+      "on": [
+       "wp:Taxonomy/p3/s3",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Moorhens often keep themselves hidden, yet in some areas they can turn tame.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–38",
+        "unit": "cm",
+        "as": "30 to 38 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "50–62",
+        "unit": "cm",
+        "as": "50 to 62 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "192–500",
+        "unit": "g",
+        "as": "192 to 500 g",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mainly black and brown. It is white under the tail and has white streaks along its flanks, and its legs are yellow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book gives it greenish-yellow legs, with a red “garter” above the joint.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has a red shield at the front of its head. The bill is red as well, tipped with yellow.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds are browner, with no red shield.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a common bird of marshes, rivers and plant-rich lakes, and even of city parks; it breeds there and stays.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Moorhens put up very well with places that people have changed, and even thrive there.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1899 book: in winter some leave the northern districts, where the cold is severe and lasting. Elsewhere it gets through frosts very well: when ponds freeze over it goes to running streams, and it shelters in plantations, hedge-rows and thick bushes.",
+      "on": [
+       "name1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Grain” and “insects” are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "fd1",
+      "say": "It eats many kinds of plant matter, and small creatures of the water too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fd2",
+      "say": "It looks for food in the water or beside it. Sometimes it walks over lily pads; sometimes, to feed, it tips up in the water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fd3",
+      "say": "An 1899 book counts slugs, worms and grass among its usual food too, and says it will also devour the young of other water-fowl.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually, early in the season",
+       "stat": {
+        "id": "clutch",
+        "fig": "8",
+        "unit": "eggs",
+        "as": "About 8 eggs are usually laid",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "7–9 in number",
+         "to": "7–9 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "about three weeks",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "The young fledge after",
+       "stat": {
+        "id": "fledge",
+        "fig": "40–50",
+        "unit": "days",
+        "as": "40–50 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a basket for a nest, on the ground where the plants grow thick.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nest is generally in wet places among reeds and sedge, but often on branches over water, even twenty feet or more from the ground.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are buffish-white, speckled with reddish-brown, says an 1899 book.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Mother and father both sit on the eggs, and both feed the young.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At breeding time moorhens hold a territory. To drive others out of it they will fight their own kind, and ducks and other water birds as well.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are of many kinds, and they gargle. A threatened moorhen hisses loudly.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book says its call-note is loud and is repeated several times, especially towards evening.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Moorhens are known to lay eggs in nests of other moorhens and of other kinds of bird. Their eggs have been found in nests of mallards, grey partridges and common coots, among others.",
+      "on": [
+       "wp:Nest_parasitism/p1/s1",
+       "wp:Nest_parasitism/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Throughout the rest of Europe it is more or less common",
+       "to": "Throughout the rest of Europe it is more or less common"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "name1",
+       "from": "generally distributed throughout the British Islands",
+       "to": "generally distributed throughout the British Islands"
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "name1",
+       "from": "generally distributed throughout the British Islands",
+       "to": "as a rule, stationary"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "su-PMD",
+       "su-PAZ"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "resident in the Canaries, Madeira and the Azores",
+       "to": "resident in the Canaries, Madeira and the Azores"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "Africa north of the Sahara",
+       "to": "Africa north of the Sahara"
+      },
+      "why": "a part of a continent, told by a direction from a desert; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "From Ceylon and the Philippines northward",
+       "to": "Lake Baikal in Siberia"
+      },
+      "why": "limits (“from … northward”, “up to”, “as far north as”): the book gives the ends of its range in Asia, and the map’s one area for Asia holds lands beyond them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. The book’s Asia, which has ends, is not drawn for the book: Asia is filled for a word of Wikipedia’s. “About this map” lists what is not drawn.",
+    "on": [
+     "name1",
+     "range1",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Asia"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Africa"
+     }
+    },
+    {
+     "area": "PLW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Status_and_population/p1/s4",
+      "from": "Palau"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe and three groups of Atlantic islands are filled from a book of 1899; a sentence of Wikipedia’s adds Asia and Africa, each whole, and another adds Palau, which the lines below do not name. The polar regions and the tropical rainforests that the first line below speaks of are not taken out of the map.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the Old World, in many parts of it, across Europe, Asia and Africa. It is missing from the polar regions and from many of the tropical rainforests.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Moorhens from places where the waters freeze, eastern Europe for one, migrate to milder climates.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In China, moorhens south of the river Yangtze largely stay where they are, while those of the north migrate when winter comes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In the United Kingdom, a society that protects birds puts it among 103 species of moderate concern, because its numbers have lately gone down.",
+      "on": [
+       "wp:Status_and_population/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is still plentiful and widespread, although it has lost living space in parts of the range.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Small populations may be in danger of dying out. On Palau the bird is very rare, and it seems that local people hunt it.",
+      "on": [
+       "wp:Status_and_population/p1/s3",
+       "wp:Status_and_population/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Young moorhens in danger may cling on to a parent’s body. The grown bird then flies off to safety, carrying them along.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says the young of the first nest help their parents build another, and even help take care of the second brood.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says the birds have been known to raise their nest higher when a flood threatened.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The “moor” in its name is the word’s old sense: marsh. The bird is not usually found on what people now call moorland.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "As “mor-hen” the name is on record in English from the 13th century on.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Gallinula is Latin and means “little chicken” or “little hen”. Chloropus is made of two Ancient Greek words, for “green” and for “foot”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The common gallinule of the New World was formerly often counted as the same species. Now all the bird authorities treat it as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Early on in the season, a female usually lays about 8. A brood that comes later usually holds just 5–8 eggs, or fewer.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the name over the clutch now says “usually” and the time of the season; the later brood’s smaller number is a detail, and the page ran long"
+  },
+  {
+   "say": "In the UK the count of breeding pairs is at its lowest since 1966. A law of 1981, called Wildlife and Countryside Act, protects the bird.",
+   "on": [
+    "wp:Status_and_population/p2/s3"
+   ],
+   "why": "the page ran long, and the article’s sentence is not clear on what the Act protects; the falling numbers in the United Kingdom stand beside the status"
+  },
+  {
+   "say": "Abdul Hamid II, an Ottoman sultan of the past, was known to take a special interest in moorhens. The Yildiz Palace is recorded as having kept and raised more than fifty of them.",
+   "on": [
+    "wp:In_history/p1/s1",
+    "wp:In_history/p1/s2"
+   ],
+   "why": "about people more than about the bird, and the page ran long"
+  },
+  {
+   "say": "An 1899 book calls it “very pugnacious” (quick to fight) towards other water-fowl and towards its own species.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on its fights says as much of today"
+  },
+  {
+   "say": "Usually the young are on their own a few weeks after they fledge. They may raise a first brood of their own the following spring.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page ran long; the days to fledging stand as a figure"
+  },
+  {
+   "say": "An 1899 book says the name began at a time when “moor” meant the same as mire or “marsh”.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "says what the article’s line on the old sense of the word says already"
+  },
+  {
+   "say": "The bird called “watercock” is no male of the waterhen. It is another rail, not closely related.",
+   "on": [
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "about another bird’s name; Its names has four tiles"
+  },
+  {
+   "say": "Laying begins in spring; in temperate lands of the northern half of the world that is from the middle of March to the middle of May.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Nesting has its four tiles; the months hold for one belt of the range only"
+  },
+  {
+   "say": "A nest may be used again by another female.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Egg-laying in another moorhen’s nest grows more frequent where places to nest run short; why the birds lay in nests of other species is little known.",
+   "on": [
+    "wp:Nest_parasitism/p1/s2"
+   ],
+   "why": "hard for a child of ten; the line on the eggs in other nests tells the thing itself"
+  },
+  {
+   "say": "An 1899 book: sitting lasts three weeks and sometimes starts in March; two broods, if not three, are raised in the season.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the three weeks agree with the article’s figure, which is shown; the helpers of the same passage stand among the fun facts"
+  },
+  {
+   "say": "An 1899 book: an egg measures 1·65 by 1·2 inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure in inches that the book’s data does not give as a number; the egg’s colour is shown"
+  },
+  {
+   "say": "An 1899 book: the nest is made of dry reed-flags and sedge, matted together.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "the page ran long; the same passage’s flood stands among the fun facts"
+  },
+  {
+   "say": "An 1899 book: above it is chiefly dark olive-brown, with head, neck and under parts dark iron-grey and the lower tail-coverts white.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s colours stand on the face; the book’s legs are shown under them"
+  },
+  {
+   "say": "An 1899 book: the folded wing is 6·75 inches.",
+   "on": [
+    "size3"
+   ],
+   "why": "a wing, not a wingspan, and no number of the book’s data"
+  },
+  {
+   "say": "An 1899 book: in winter migrants from the north add to its numbers in Africa north of the Sahara.",
+   "on": [
+    "range1"
+   ],
+   "why": "Range has three lines under its map already"
+  },
+  {
+   "say": "On Palau most of the birds are on Angaur and Peleliu, and from Koror the bird has probably gone; no survey there met as many as 100 adults.",
+   "on": [
+    "wp:Status_and_population/p1/s5",
+    "wp:Status_and_population/p1/s6"
+   ],
+   "why": "detail of one small group of islands; the line on Palau says that the bird is very rare there"
+  },
+  {
+   "say": "Other local groups of moorhens are beginning to be threatened.",
+   "on": [
+    "wp:Status_and_population/p2/s1"
+   ],
+   "why": "it names no place and no cause; the two lines on the United Kingdom say what is known"
+  },
+  {
+   "say": "Linnaeus described the bird in 1758 and named it Fulica chloropus.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "Its names has four tiles; the meaning of the two words is the better line for a child"
+  },
+  {
+   "say": "Five subspecies are accepted today.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "needs “subspecies” explained, and the article says most are hard to tell apart"
+  },
+  {
+   "say": "The red shield of the adult is round at the top; the American gallinule’s is fairly straight there.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ],
+   "why": "a fine point for telling two species apart, not for a child of ten"
+  },
+  {
+   "say": "A flatworm that lives as a parasite was first described from this bird and the coot, and a flea is named for the moorhen.",
+   "on": [
+    "wp:Status_and_population/p3/s1",
+    "wp:Status_and_population/p3/s2"
+   ],
+   "why": "about its parasites more than about the bird; the three fun facts are things the bird does"
+  },
+  {
+   "say": "A form without a name, from the early Ice Age, is on record from a site in Turkey.",
+   "on": [
+    "wp:Subspecies/p1/s4"
+   ],
+   "why": "about a fossil, not the living bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 30 to 38 cm, the 1899 book 13 inches, which is 33.0 cm and lies inside that span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 50 to 62 cm stands alone. Wikidata’s 52 cm (its source is a page of the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 53.",
+  "The weight: Wikipedia’s 192 to 500 g stands alone. Wikidata’s 348 gram, marked as an adult’s weight, lies inside it and is not shown.",
+  "The clutch: Wikipedia has about 8 as the usual number early in the season and 5–8 or fewer for a later brood; the 1899 book has 7–9. Wikipedia’s 8 and the book’s span are shown; the later brood is among the candidates. A second reader doubted the bare name over the figure, so the name now carries “usually” and the time of the season. Wikidata’s “litter size” is 5.8: a number with a fraction, by its look a mean, and not shown.",
+  "The legs: the article calls them yellow, the 1899 book greenish-yellow with a red garter; the scientific name means green foot. The page shows the article’s word and the book’s under it.",
+  "The nest: the article has it on the ground among dense plants; the 1899 book has it generally in wet places among water plants but often on branches over water, high up. Both are shown, each as its source’s.",
+  "The time on the eggs: the article says about three weeks, the 1899 book three weeks. The article’s stands as the figure.",
+  "The red shield: the article’s term is a frontal shield; the page says a shield at the front of the head, which is this site’s reading of the term.",
+  "The sultan of the article’s history section is not on the page (among the candidates); the article writes his second name with a small letter.",
+  "The law: in the article’s sentence it is, by the grammar, the number of pairs that the Act protects; a first wording read it as the bird and was read true, but the line was cut for length and stands among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s sentence on a British society’s list (moderate concern, for falling numbers) is shown beside it as the article’s: it is no Red List status. I was not sure whether a society’s list counts as a country’s own listing; it is shown rather than left unsaid.",
+  "The map, Europe: the book’s words for the rest of Europe (more or less common in suitable localities) fill the continent of the map’s set whole, the northern islands included; no sentence names one of them as a land without the bird.",
+  "The map, the British Islands: “All year” is drawn for the United Kingdom alone, for the book’s “as a rule, stationary”. A second reader would not take the fill for Ireland, which the book does not name by itself; Ireland keeps the “Lives” of the filled Europe. The same passage has some birds leave the northern districts in hard winters, which the book’s line under Habitat tells.",
+  "The map, Asia: the book has the bird resident in Asia between ends (from Ceylon and the Philippines north to the main island of Japan, breeding as far as Lake Baikal). A first try filled the continent for those words; a second reader refused it, because the map’s one area for Asia holds lands south of those ends. The book’s words are now listed as not drawn, and Asia is filled whole as “Lives” for the article’s opening, which names the continent (clause “named”).",
+  "The map, Africa: the book’s “Africa north of the Sahara” is not drawn (a part of a continent told by a direction, as on the robin’s page). Africa is filled whole as “Lives” for the article’s opening, which names the continent (clause “named”), though the same opening says the bird is missing from many tropical rainforests. The Canaries, Madeira and the Azores keep the book’s “All year”.",
+  "The map, Palau: filled as “Lives” for the article’s sentence on the birds of that land (clause “named”). The sentence calls the bird very rare there, and a land where a source has the bird rare is still a place of the bird. An earlier form of this page left Palau plain as a small population far from the rest; the sentence itself does not say that the birds are cut off, so the land is drawn and the place was given to a second reader.",
+  "The map, lands not added: China (inside the filled Asia, and “Lives” already), Turkey (named in a sentence about a sultan’s palace), Guam (named only to compare numbers with Palau’s), eastern Europe (a part of a continent that is filled). The card lists Oceania; no source in hand names a land there but Palau and Guam.",
+  "The map, for whoever looks at maps next: Asia and Africa are each filled whole for the article’s opening, which places the bird in a great part of the Old World, not in all of it, and has it missing from the polar regions and many rainforests; the 1899 book gives Africa only north of the Sahara and Asia only between ends. The ends of the book’s Asia (Ceylon, the Philippines, the main island of Japan, Lake Baikal) are not drawn as places of their own. Ireland is not drawn as “All year” with the United Kingdom. The Canaries, Madeira and the Azores are drawn for the book alone. None of this was changed here.",
+  "The voice: the 1899 book writes its call-note out in letters. The page says only what the passage tells of the call (loud, repeated, towards evening); the box behind that line shows the book’s passage as the book prints it.",
+  "AnAge: the longest life stands in Conservation and maturity under a line of Nesting; the page had nothing of either. The weight, the clutch and the incubation are not asked for (the page has each as a figure of the article’s). The clutches of a year were asked for and refused by the generator, because the fun fact on the young helpers speaks of a second brood.",
+  "The lead: the bird of ponds with its second name is taken as what it is known for; the red shield stands under Size and look.",
+  "Not used from Wikidata: the range map image (its only source is the Wikimedia project it came from, and a page reads nothing from a map of someone else’s).",
+  "The American bird: the article’s Taxonomy speaks of the New World, its Description of the Americas; the page uses the first.",
+  "Length: 58 statements and about 1,120 words on the face (two of the statements are lines of AnAge, one a place of the map), above the guide’s aim; the map’s legend, with the book’s words for each place and two lines under it, takes over 230 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_population/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -2,42 +2,145 @@
  "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
  "entries": {
   "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Fringilla Leucophrys, Gmel.",
+     "picture_has": "Fringilla leucophrys, Gmel.",
+     "class": "capital"
+    }
+   ],
+   "note": "The second line is set in capitals and small capitals: FRINGILLA has a full capital F, but the L of LEUCOPHRYS is a small capital of the same height as the letters after it, so the print has a small l. The rest agrees: THE WHITE-CROWNED FINCH. / PLATE CXCII.—MALE AND FEMALE. with full capitals M and F. A speck stands above the first T of THE.",
+   "words": "THE WHITE-CROWNED FINCH. Fringilla Leucophrys, Gmel. PLATE CXCII.—Male and Female.",
+   "then": "corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the L of “LEUCOPHRYS” is a small capital of the height of the letters after it, where the F of “FRINGILLA” is a full capital, so the reader was right and the pick’s fix now reads “Fringilla leucophrys”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Three printed lines: 'THE WHITE-CROWNED FINCH.' in capitals, 'FRINGILLA LEUCOPHRYS, Gmel.' in small capitals with a larger F and italic 'Gmel.', 'PLATE CXCII.—MALE AND FEMALE.' with small capitals after M and F; letters, hyphen, comma, full stops and the long dash agree with the words. Places not fully certain: the full stop after 'FINCH' stands at the very right edge of the cut-out and is only partly seen; the two last letters of 'CXCII' stand so close that their serifs touch, and they read as 'II' (no middle bar as an 'H' would have). Before 'FRINGILLA' stands a cross '+' with a slanting, uneven stroke; it looks like a reader's pencil mark, not print, and is not in the words. A tiny speck stands between 'T' and 'H' of 'THE' near the top; it looks like a spot on the paper.",
+    "words": "THE WHITE-CROWNED FINCH. Fringilla leucophrys, Gmel. PLATE CXCII.—Male and Female."
+   }
+  },
+  "voice2-1": {
    "same": true,
-   "note": "Print: Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) WHITE-BROWED CROWN SPARROW. Name in capitals and small capitals (type style), the b of 'browed' a small capital; 'White-browed' is divided at the line end after 'WHITE-', so the picture cannot show whether the hyphen belongs to the word. The stress mark after 'leuco' is a slanted prime-like stroke in print, a straight apostrophe in the words. Uncertain: the Greek marks are only a few dots high. The letters of both Greek words agree; over the omicron of λευκός stands one slanting stroke that looks like an acute; over the omicron of ὀφρύς stands one small curved mark that looks like a smooth breathing; over the upsilon stands one slanting stroke that looks like an acute. Whether the breathing is smooth or rough, and whether the strokes are acute or grave, cannot be read for certain at this size; not vouched for.",
-   "words": "Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) White-browed Crown Sparrow."
+   "note": "White-crowned stands across a line end (White-/crowned); the words keep the hyphen, as the heading and voice4-1 print it inside a line.",
+   "words": "Thus it was with me, when, some time after I had been landed on the dreary coast of Labrador, I for the first time heard the song of the White-crowned Sparrow."
   },
   "range1-1": {
    "same": true,
-   "note": "'intermedia' is in italics (its semicolon too); 'California' is divided at a line end (Cali-fornia). All five semicolons present.",
-   "words": "N. Am., especially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico."
+   "note": "The print has visiter with an e, as the words. A speck stands over the o of opinion; it looks like a spot on the paper, not an accent.",
+   "words": "I then thought it the handsomest bird of its kind, and my opinion still is that none other known to me as a visiter or inhabitant of the United States, exceeds it in beauty."
   },
-  "range2-1": {
+  "size1-1": {
    "same": true,
-   "note": "'albicollis' is in italics. The n of the second 'in' ('sections in winter') is broken at the top but reads as n.",
-   "words": "Not nearly so abundant in the U. S. as albicollis, but common in many sections in winter and during migrations."
+   "note": "A small speck stands under the last s of bunches at the line end; a spot, not a mark of punctuation.",
+   "words": "The nest was placed in the moss, near the foot of a low fir, and was formed externally of beautiful dry green moss, matted in bunches like the coarse hair of some quadruped, internally of very fine dry grass, arranged with great neatness, to the thickness of nearly half an inch, with a full lining of delicate fibrous roots of a rich transparent yellow."
   },
-  "habitat1-1": {
+  "nestsize1-1": {
    "same": true,
-   "note": "Comma after 'also' present; 'Sierras Nevadas' as in the words.",
-   "words": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas."
+   "note": "The fraction after the second 2 is very small; it reads as 1 over 4. The other is a clear 3 over 4.",
+   "words": "It was 5 inches in diameter externally, 2 in depth, 2¼ in diameter within, although rather oblong, and 1¾ deep."
   },
-  "nest1-1": {
+  "size3-1": {
    "same": true,
-   "note": "'albicollis' is in italics.",
-   "words": "Nesting same as that of albicollis, and eggs indistinguishable."
+   "note": "A faint stain lies between five and in; nothing is hidden.",
+   "words": "The eggs, five in number,"
   },
-  "crown-1": {
+  "size3-2": {
    "same": true,
-   "note": "Both sex signs before the colon; 'fellow' is divided at a line end the second time (fel-low); 'Or,' begins with a capital after the full stop. Uncertain: the n of 'and' in 'behind eye and curves' is closed at the foot and looks like a u ('aud'); read as n but not vouched for.",
-   "words": "Adult ♂ ♀: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level of eyes, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head."
+   "words": "are proportionally broad, of a light sea-green colour, mottled toward the larger end with brownish spots and blotches, a few spots of a lighter tint being dispersed over the whole."
   },
-  "len-1": {
+  "nest7-1": {
    "same": true,
-   "words": "Length 6.25–7.00"
+   "words": "We found many nests, which were all placed on the ground, or among the"
   },
-  "ext-1": {
+  "nest7-2": {
    "same": true,
-   "words": "extent 9.20–10.20"
+   "words": "moss, and were all constructed alike."
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "They deposit their eggs from the beginning to the end of June."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In the beginning of August, I saw many young that were able to fly, and by the 12th of that month the birds had already commenced their southward migration."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "shell-fish stands across a line end (shell-/fish), so the picture alone cannot show whether the hyphen belongs to the word; the words keep it.",
+   "words": "The food of this species, while in Labrador, consists of small coleopterous insects, grass-seeds, and a variety of berries, as well as some minute shell-fish, for which they frequently search the margins of ponds or the sea-shore."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "A small low dot stands close after 'to' in 'to a short distance'; it looks like a spot on the paper, not a full stop.",
+   "words": "At the approach of autumn, they pursue insects on the wing, to a short distance, and doubtless secure some in that manner."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "The song of the White-crowned Finch consists of six or seven notes, the first of which is loud, clear, and musical, although of a plaintive nature; the next broader, less firm, and seeming merely a second to the first; the rest form a cadence diminishing in power to the last note, which sounds as if the final effort of the musician."
+  },
+  "voice5-1": {
+   "same": true,
+   "words": "These notes are repeated at short intervals during the whole day, even on those dismal days produced by the thick fogs of the country where it breeds, and where this species is of all the most abundant."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "protracted is divided pro-/tracted at the line end.",
+   "words": "The flight of this interesting bird is usually low, swift, and greatly protracted."
+  },
+  "migrate1-1": {
+   "same": true,
+   "note": "The second mostly is in italics; accomplish is divided accom-/plish at the line end. The dash after day is a long one, as in the words.",
+   "words": "They migrate mostly by day—I say mostly, because while crossing a great arm of the sea, like the Gulf of St. Lawrence, they perhaps may not always be able to accomplish their transit in one day."
+  },
+  "voice6-1": {
+   "same": true,
+   "words": "I have met with this bird in almost every portion of the United States during early spring and autumn, but always either single or in very small groups."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "Newfoundland is divided Newfound-/land at the line end. The print has Magdeleine, as the words.",
+   "words": "They reach the Magdeleine Islands, Newfoundland, and the coast of Labrador, about the first of June."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "Those which I have seen on their passage through the United States were perfectly silent, and usually frequented low bushes and grape-vines, the fruit of which they eagerly eat, but never entering the woods."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "Breeds from Newfoundland and Labrador northward."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "Passes southward in autumn beyond the Texas."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Bill reddish-orange, tipped with brown. Iris reddish-brown. Feet pale brown. The head is marked with three stripes of white, and four of deep black."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction is a stacked 1 over 2; the print goes on with a semicolon after inches.",
+   "words": "Length 7½ inches"
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Same line as number1-1; the fraction is a stacked 1 over 2.",
+   "words": "Length 7½ inches"
+  },
+  "number2-2": {
+   "same": true,
+   "note": "10 with a stacked 1 over 2, followed in the print by a semicolon.",
+   "words": "extent of wings 10½"
+  },
+  "female1-1": {
+   "same": true,
+   "note": "Adult Female. stands on its own line above the sentence. reddish-brown stands across a line end (reddish-/brown); the words keep the hyphen, as look1-1 prints it inside a line.",
+   "words": "Adult Female. In its summer dress, the female resembles the male at that season; but in winter the white lines on the head are less pure, the dark lines are reddish-brown, but the tints of the other parts are nearly similar, these circumstances being the same in the male."
+  },
+  "number3-1": {
+   "same": true,
+   "note": "The cut-out is small and the fraction soft; it reads as 1 over 4. The print ends with a full stop after inches.",
+   "words": "Length 7¼ inches"
   }
  }
 }

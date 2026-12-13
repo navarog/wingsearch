@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, firstPage } from './fixtures'
 
 // A card of the list asks for its bird's picture when the card comes near the screen
 // (src/app/near-screen.ts): within a window's height above or below the window. The list draws
@@ -59,7 +59,7 @@ const shownOf = (picture: string) => {
 async function visit(page: Page, width: number, height: number) {
   await page.setViewportSize({ width, height })
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
   await page.waitForLoadState('networkidle')
 }
@@ -71,12 +71,11 @@ async function choseSilhouettes(context: BrowserContext, baseURL: string) {
     .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
 }
 
-// At 1280x800 the first eighteen cards are three rows, all within a window's height of the first
-// screen. The lower window and the two phones have cards that are far. Beside the open filters,
-// where the list stands in a window this wide, the cards are smaller than across the whole page,
-// so the lower window is as low as it takes for the third row to be far.
-const SIZES = [[1280, 800], [1280, 300], [390, 844], [320, 568]]
-const WITH_FAR_CARDS = [[1280, 300], [390, 844]]
+// At 1280x800 the list stands beside the open filters, and its first page is twenty cards in five
+// rows of four: four rows are within a window's height of the first screen, and the fifth is far.
+// The lower window and the two phones have more cards that are far.
+const SIZES = [[1280, 800], [1280, 450], [390, 844], [320, 568]]
+const WITH_FAR_CARDS = [[1280, 450], [390, 844]]
 
 for (const [width, height] of SIZES) {
   test(`a first visit asks for the pictures of the cards within a window's height of the window, and for no other, at ${width}x${height}`,
@@ -84,7 +83,7 @@ for (const [width, height] of SIZES) {
       test.skip(isMobile !== (width < 600), 'a phone\'s sizes in the phone project, the desktop\'s in the desktop project')
       await visit(page, width, height)
       const list = await cards(page)
-      expect(list.length).toBe(18)
+      expect(list.length).toBe(firstPage(page))
 
       // Every card that is near is painted, with the bird's plate where it has one; no card that is far is.
       const [nearby, farAway] = [list.filter(tile => near(tile, height)), list.filter(tile => far(tile, height))]
@@ -93,7 +92,7 @@ for (const [width, height] of SIZES) {
       expect(nearby.filter(tile => tile.picture !== shownOf(tile.picture)).map(tile => tile.picture), 'pictures that are not the display\'s').toEqual([])
       expect(nearby.filter(tile => /birds-plates/.test(tile.picture)).length, 'cards near the window that show a plate').toBeGreaterThan(0)
       expect(farAway.filter(tile => tile.picture).map(tile => tile.name), 'cards far from the window that are painted').toEqual([])
-      if (width === 1280 && height === 800) expect(farAway.length, 'at this size every card of the first eighteen is near').toBe(0)
+      if (width === 1280 && height === 800) expect(farAway.length, 'at this size the fifth row of four is far, and no other card').toBe(4)
       else expect(farAway.length, 'cards far from the window').toBeGreaterThan(2)
 
       // What was asked for is what is painted: each picture once, and nothing of a card that waits.
@@ -121,10 +120,10 @@ for (const [width, height] of WITH_FAR_CARDS) {
 
       // One screen down: the cards that are near now are painted, and those still far are not.
       await page.evaluate(() => window.scrollBy(0, innerHeight))
-      await expect.poll(async () => (await cards(page)).slice(0, 18).filter(tile => near(tile, height) && !tile.picture).map(tile => tile.name),
+      await expect.poll(async () => (await cards(page)).slice(0, before.length).filter(tile => near(tile, height) && !tile.picture).map(tile => tile.name),
         'cards near the window that are not painted, one screen down').toEqual([])
       await page.waitForLoadState('networkidle')
-      const after = (await cards(page)).slice(0, 18)
+      const after = (await cards(page)).slice(0, before.length)
       expect(after.filter(tile => far(tile, height) && tile.picture && !before.find(card => card.name === tile.name).picture)
         .map(tile => tile.name), 'cards far from the window that were painted by the scroll').toEqual([])
       expect(after.filter(tile => tile.picture).length, 'cards painted after the scroll').toBeGreaterThan(before.filter(tile => tile.picture).length)
@@ -133,10 +132,18 @@ for (const [width, height] of WITH_FAR_CARDS) {
       // A picture that arrives moves nothing: every card is where it was in the page.
       expect(after.map(tile => [tile.name, tile.at])).toEqual(before.map(tile => [tile.name, tile.at]))
 
-      // Down to the last of the first eighteen: all of them are painted, and no picture was asked for twice.
-      await tiles(page).nth(17).scrollIntoViewIfNeeded()
-      await expect.poll(async () => (await cards(page)).slice(0, 18).filter(tile => !tile.picture).map(tile => tile.name),
-        'cards of the first eighteen that are not painted at the end of them').toEqual([])
+      // Down to the last card of the first page, a screen at a time, as a list is read: all of them are
+      // painted, and no picture was asked for twice. One jump to the last card would pass the rows between,
+      // which were never near the window, where the first page is more than three windows tall.
+      const last = tiles(page).nth(before.length - 1)
+      for (let screens = 0; screens < 40 && !await last.evaluate(tile => tile.getBoundingClientRect().top < innerHeight); screens++) {
+        await page.evaluate(() => window.scrollBy(0, innerHeight))
+        await expect.poll(async () => (await cards(page)).slice(0, before.length).filter(tile => near(tile, height) && !tile.picture).map(tile => tile.name),
+          'cards near the window that are not painted, on the way down the first page').toEqual([])
+      }
+      await last.scrollIntoViewIfNeeded()
+      await expect.poll(async () => (await cards(page)).slice(0, before.length).filter(tile => !tile.picture).map(tile => tile.name),
+        'cards of the first page that are not painted at the end of them').toEqual([])
       // The list has gone on by now, and the cards it added are painted as they come near, so the
       // page and the requests are read until they agree: what was asked for is what is painted.
       await expect.poll(async () => {

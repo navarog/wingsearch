@@ -10,7 +10,7 @@
     <!-- The two names are bound and not said with appLabel: this panel is also drawn where the
          site's directives are not at hand. -->
     @if (card.source.startsWith('http')) {
-      <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id" appCount="link-source" countOf="ruling"
+      <a appCount="link-source" countOf="ruling"
         [href]="card.source" target="_blank" rel="noopener noreferrer"
         [attr.aria-label]="words('Ruling source: {source}', { source: card.source | rulingSource })"
         [appEnglish]="english('Ruling source: {source}')">
@@ -24,8 +24,7 @@
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
-    <!-- The link in the note is the same source, so it is counted as the icon's link is. -->
-    <app-ruling-note class="in-row" [ruling]="card" [counted]="true"></app-ruling-note>
+    <app-ruling-note class="in-row" [ruling]="card"></app-ruling-note>
   </div>
   <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(card.text)" [innerHTML]="rulingTexts.text(card.text) | iconize | safe" appLinkWatcher></div>
   <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
@@ -36,7 +35,7 @@
     <div class="ruling-cards">
       <span class="label" appWords="Applies to" after=":"></span>
       @for (applies of shownCards; track applies.id) {
-        <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(applies)"
+        <a class="card-link" appCount="card-link"
           routerLink="/card/{{applies.id}}" [innerHTML]="cardName(applies) | iconize" [appEnglish]="nameInEnglish(applies)"></a>
       }
       @if (hiddenCount) {

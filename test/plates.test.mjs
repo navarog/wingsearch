@@ -488,6 +488,21 @@ const CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT = ['313', '361', '432', '618', '671'
 // their file pages, of 9 Dec, and two renditions, of 10 Dec.
 const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706', '2032',
     '219', '332', '470', '606', '623', '626', '635', '651', '682']
+// And the files whose pictures were cut on 11 Dec 2026: they are held with the files found by the bird's name, their
+// file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CUT_ON_11_DECEMBER = ['646']
+// And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
+// file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CUT_ON_12_DECEMBER_FROM_CARD_465 = ['465', '612']
+// And the files whose pictures were cut on 10 Dec 2026: they are held with the files found by the bird's name, their
+// file pages are of 9 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CUT_ON_10_DECEMBER_CARDS_354_562_649 = ['354', '562', '649']
+// The files told under "The plates that were edited on 11 and 12 December 2026" in the folder's README:
+// their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 5 and 11 December.
+const EDITED_ON_11_AND_12_DECEMBER = ['296', '436', '631', '668', '680', '684', '687', '695']
+// The files told under "The plate that was edited on 12 December 2026: card 321" in the folder's README:
+// their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 11 December.
+const EDITED_ON_12_DECEMBER = ['321']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -2140,6 +2155,31 @@ test('the Masked Lapwing\'s credit names the one its print is signed by, and its
     assert.match(run.stderr, /"read\.artist": the words quoted do not name Martinet, whom the credit names/)
 })
 
+// A ground that rests on the artist's year needs someone who drew the plate. The Great Potoo's file (card 631) names
+// two men in its page's Author field, Alfred Brehm and Thomas Rymer Jones, the page's title of the book says that the
+// book is from the text of Dr. Brehm, and the print letters nobody as its maker. Nothing that was read says who drew
+// the plate, so the line under it would say of a writer that he is the artist who died more than 100 years ago. The
+// import reads the record and no print and takes it. So this holds the one plate, by name: for as long as its record
+// names the people of the page's Author field, and nobody the print letters, on that ground, the plate is held back to
+// be looked at again and the site shows nothing of it. A record that names who drew the plate, or that stands on
+// another ground, is no longer held here. So is the plate on the site owner's answer that a page's author field is
+// enough for this ground where a print letters nobody: this test then goes with the plate's line under `held`.
+test('the Great Potoo\'s plate is held back while its record names the people of its page\'s author field on the ground that rests on the artist', () => {
+    const id = '631'
+    const plate = everything[id]
+    assert.ok(plate, 'the record is kept')
+    const fromTheAuthorField = plate.read.artist.filter(entry => entry.field === 'Author')
+    const stands = plate.ground === 'artist' && plate.read.artist.length > 0
+        && fromTheAuthorField.length === plate.read.artist.length && !plate.read.artist.some(entry => entry.on === 'plate')
+    if (!stands) return
+    assert.ok(id in held, 'the plate is held back')
+    assert.match(held[id].why, /^The plate is to be looked at again\. /, 'to be looked at again')
+    assert.match(held[id].why, /Author field/, 'and its line says what is to be looked at: whom the credit names')
+    assert.equal(id in manifest, false, 'the site shows no credit of it')
+    assert.equal(existsSync(join(packDir, `${id}.webp`)), false, 'and no picture')
+    assert.equal(existsSync(join(packDir, 'large', `${id}.webp`)), false, 'and no larger picture')
+})
+
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
 // such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
 // other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.
@@ -2164,10 +2204,10 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.deepEqual(notTakenProblems(guide), [])
     // The check is tried on the guide as it was: with the sentence that said of all fifteen that they are not in the
     // pack, with a bird less in a sentence, with a bird that did not come in, and with another count.
-    const stale = guide.replace(/were not taken then \(five of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
+    const stale = guide.replace(/were not taken then \(eight of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
         'are not in the pack; none of them gets a record or a picture.')
     assert.notEqual(stale, guide)
-    assert.equal(notTakenProblems(stale).length, 5)
+    assert.equal(notTakenProblems(stale).length, 8)
     assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
@@ -3870,6 +3910,9 @@ const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name =>
 const other = Object.fromEntries(languages.map(language => [language, json(`src/assets/data/i18n/${language}`).other]))
 const platesDir = join(root, 'src/app/plates')
 const read = path => readFileSync(join(root, path), 'utf8')
+// The page that has the whole account of the plates, which the front README links to: the sentences with the
+// pack's numbers and the days of the fetch stand there.
+const PLATES_PAGE = 'docs/plates.md'
 // Where the pack's strings are shown: its own components, the plate on a card's page, and the
 // "Bird display" select with the dialog that opens when a pack is chosen there.
 // The first three are the plates' own; the dialog is every pack's.
@@ -4274,7 +4317,7 @@ test('no text says that nothing else of the site is under a ShareAlike licence: 
 // the pack says that nothing of the bird was changed, or that nothing is faded or blended, and the texts that give
 // the measure give it as a share.
 test('no text says more of a plate whose painted scene was left out than was done and measured', () => {
-    const texts = ['README.md', 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
+    const texts = ['README.md', PLATES_PAGE, 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
         'scripts/plates/decisions.json', 'src/app/plates/plate-credits-dialog.component.html', 'e2e/plates.spec.ts', 'e2e/README.md']
     const tooMuch = [/nothing of the bird (was|is) changed/i, /no pixel of the bird was changed/i, /(is|are) faded,? (or )?blended/i,
         /by a second reader/i]
@@ -4668,16 +4711,16 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.equal(Number(row[1]), Object.values(plates).filter(plate => plate.ground === ground).length, `scripts/plates/README.md, ${ground}`)
     }
 
-    const front = read('README.md').match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
-    assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
-    assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
+    const front = read(PLATES_PAGE).match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
+    assert.ok(front, `${PLATES_PAGE} no longer has the sentences with the pack's numbers`)
+    assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], PLATES_PAGE)
     // The same paragraph says on which days the files were fetched: the first and the last day of the fetch table.
     // It said "from 4 to 9 December" while the table had rows of 10 December, because nothing held it.
-    const fetchedFrom = read('README.md').match(/were fetched from (\d+) to (\d+) December 2026,/)
-    assert.ok(fetchedFrom, 'README.md no longer says on which days the files were fetched')
+    const fetchedFrom = read(PLATES_PAGE).match(/were fetched from (\d+) to (\d+) December 2026,/)
+    assert.ok(fetchedFrom, `${PLATES_PAGE} no longer says on which days the files were fetched`)
     const fetchedOn = table.map(row => row.log_time_utc.slice(0, 10)).sort()
     assert.deepEqual(fetchedFrom.slice(1).map(day => `2026-12-${day.padStart(2, '0')}`), [fetchedOn[0], fetchedOn.at(-1)],
-        'README.md: the days on which the files were fetched are the first and the last day of scripts/plates/fetched.tsv')
+        `${PLATES_PAGE}: the days on which the files were fetched are the first and the last day of scripts/plates/fetched.tsv`)
 
     const megabytes = (ids.reduce((sum, id) => sum + fileOf(plates[id]).bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
@@ -4736,10 +4779,42 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_9_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 9 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_10_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file found by the bird\'s name')
     assert.deepEqual(difference(CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, forBirdsWithoutAPlate), [], 'a plate cut on 10 December whose row names a fault that stays, and that is no file of Wikimedia Commons outside the first import')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT])
+    assert.deepEqual(difference(CUT_ON_11_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 11 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_ON_12_DECEMBER_FROM_CARD_465, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CUT_ON_10_DECEMBER_CARDS_354_562_649, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
+    assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')))
+    const fetchedLater = commonsFiles.filter(row => !CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id))
+    // The files told under "The plate that was edited on 12 December 2026: card 321": what the table has of them that is not of 4 December is of 11 December, and of no other day.
+    const filesOfEditedOn12December = commonsFiles.filter(row => EDITED_ON_12_DECEMBER.includes(row.card_id) && !row.log_time_utc.startsWith('2026-12-04T'))
+    assert.deepEqual(filesOfEditedOn12December.filter(row => !/^2026-12-(?:11)T/.test(row.log_time_utc)).map(row => row.address), [],
+        'a file of a plate told under "The plate that was edited on 12 December 2026: card 321" that is of another day than 4 December or 11 December')
+    // The files of the plates whose pictures were cut on 10 Dec 2026 are held here, each row with its day, and are left out of the
+    // rows above: their file pages are of 9 Dec 2026, and a rendition is of that day or of the day this list gives.
+    const fetchedForCards354And562And649 = commonsFiles.filter(row => CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id))
+    assert.deepEqual(fetchedForCards354And562And649.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: White-Breasted Woodswallow, rendition', '2026-12-05: Marsh Seedeater, rendition', '2026-12-09: Marsh Seedeater, page', '2026-12-09: Ruddy Turnstone, page',
+            '2026-12-09: White-Breasted Woodswallow, page', '2026-12-10: Ruddy Turnstone, rendition'],
+        'the files of the plates whose pictures were cut on 10 December: these are the rows the fetch table has of them, each with its day')
+    // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are left out of the
+    // rows above: their file pages are of 11 Dec 2026, and a rendition is of that day or of the day this list gives.
+    const fetchedForThePlatesCutOn12DecemberFromCard465 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id))
+    assert.deepEqual(fetchedForThePlatesCutOn12DecemberFromCard465.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-09: Blue-Grey Tanager, rendition', '2026-12-10: Nicobar Pigeon, rendition', '2026-12-11: Blue-Grey Tanager, page', '2026-12-11: Nicobar Pigeon, page'],
+        'the files of the plates whose pictures were cut on 12 December: these are the rows the fetch table has of them, each with its day')
+    // The files of the plates whose pictures were cut on 11 Dec 2026 are held here, each row with its day, and are left out of the
+    // rows above: their file pages are of 11 Dec 2026, and a rendition is of that day or of the day this list gives.
+    const fetchedForThePlatesCutOn11December = commonsFiles.filter(row => CUT_ON_11_DECEMBER.includes(row.card_id))
+    assert.deepEqual(fetchedForThePlatesCutOn11December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: Little Tinamou, rendition', '2026-12-11: Little Tinamou, page'],
+        'the files of the plates whose pictures were cut on 11 December: these are the rows the fetch table has of them, each with its day')
+    // The files told under "The plates that were edited on 11 and 12 December 2026": what the table has of them that is not of 4 December is of 5 and 11 December, and of no other day.
+    const filesOfEditedOn11And12December = commonsFiles.filter(row => EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id) && !row.log_time_utc.startsWith('2026-12-04T'))
+    assert.deepEqual(filesOfEditedOn11And12December.filter(row => !/^2026-12-(?:05|11)T/.test(row.log_time_utc)).map(row => row.address), [],
+        'a file of a plate told under "The plates that were edited on 11 and 12 December 2026" that is of another day than 4 December or 5 and 11 December')
     // The files of the plates whose pictures were cut on 10 Dec 2026 and whose rows name a fault that stays are held here, each row with its
     // day, and are left out of the rows above: their file pages are of 9 Dec 2026, and a rendition is of the day this list gives.
     const fetchedForThePlatesCutOn10DecemberWithANamedFault = commonsFiles.filter(row => CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id))
@@ -4802,15 +4877,30 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
             + 'and of the files found after the first nineteen [^()]*; and on 9 December the file pages of the (\\d+) files that came into the pack that day[^();]*; '
             + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th'
-            + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December and whose rows? names? a fault that stays[^()]*\\),'),
+            + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December and whose rows? names? a fault that stays[^()]*'
+            + '; (\\w+) files on 5 and 11 December, of the (\\w+) plates told under "The plates that were edited on 11 and 12 December 2026" in the folder\'s README'
+            + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 11 December[^()]*'
+            + '; (\\w+) file pages? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
+            + '; (\\w+) file pages? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 10 December[^()]*'
+            + '; (\\w+) files on 11 December, of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" in the folder\'s README\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
-                fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
+                fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length,
+                filesOfEditedOn11And12December.length, EDITED_ON_11_AND_12_DECEMBER.length,
+                fetchedForThePlatesCutOn11December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_11_DECEMBER.length,
+                fetchedForThePlatesCutOn12DecemberFromCard465.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_12_DECEMBER_FROM_CARD_465.length,
+                fetchedForCards354And562And649.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length,
+                filesOfEditedOn12December.length, EDITED_ON_12_DECEMBER.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
             + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
             + 'and those of the (\\w+) that came on 10 December on that day'
-            + ', and on 10 December those of the (\\w+) files? whose rows? names? a fault that stays\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length]],
+            + ', and on 10 December those of the (\\w+) files? whose rows? names? a fault that stays'
+            + ', and those of the (\\w+) plates told under "The plates that were edited on 11 and 12 December 2026" on 11 December'
+            + ', and those of the (\\w+) files? that follows? on 11 December'
+            + ', and those of the (\\w+) files? that follows? on 12 December'
+            + ', and those of the (\\w+) files? that follows? on 10 December'
+            + ', and that of the (\\w+) plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.

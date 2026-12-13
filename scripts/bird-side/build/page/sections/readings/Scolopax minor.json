@@ -1,0 +1,1168 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Scolopax minor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring a male calls from an opening, flies high into the air and comes down singing: at dawn, at dusk, and on moonlit nights that are bright enough.",
+   "key_sha256": "6bee7452a5d5b04b0ddf67215a920d9ada387a60e456dd27b35c035aa5e1768e",
+   "note": "Grounds: 'openings near […]', 'flies ... into the air' and 'He descends ... while singing'. The light-level hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high he flies: 46–91 m",
+   "key_sha256": "9c2e838d387f5a2ca8bee058c130bf9349567ab807acd11b5f496454244b7f04",
+   "note": "Grounds: 'flies from 50 […]'. The number, unit and span match, and the figure is the male's flight height.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "months",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Months a male may keep it up: up to 4 months",
+   "key_sha256": "387f8fd83e8310eee50addb2f10dcd0c84e3d2cd3b26a01473b6c64a2199b1cf",
+   "note": "Grounds: 'Males may continue […]'. 'May' and 'up to' keep the source's hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "First, on the ground, he gives a short, buzzing call over and over: “peent”, or “meep”.",
+   "key_sha256": "211f4fcba7c1ecc73b8bc5640216b9603d40d93a499d82dd07080a03b26f025d",
+   "note": "Grounds: 'The male's ground […]' and 'a series of […]'. 'Over and over' fairly renders 'a series'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then he takes off. On the way down he zigzags and banks, and his song is liquid and chirping.",
+   "key_sha256": "f8c05effa5955eb0c1b1247cce159ddee1d1f818642765627ca6a953c3774f3d",
+   "note": "Grounds: 'the male takes […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A twittering is heard as well: air rushing through the outer primary feathers of his wings makes it.",
+   "key_sha256": "0ccabc70a73697f6749c15cfe40c7d9e9c629d43085b2d3369933f495f2589bd",
+   "note": "Grounds: 'produces a melodious […].' The line adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 25–30 cm",
+   "key_sha256": "23314ea196c437344f2310abca33b23900f89781ba7008071e82c57a9c7f805e",
+   "note": "Grounds: 'Adults are 10 […]'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 140–230 g",
+   "key_sha256": "a78883aa55e9d622f58ff08fbf5f54606d91477c8248d215c4b347af544d40d2",
+   "note": "Grounds: 'weigh 5 to […])'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 42–48 cm",
+   "key_sha256": "72b2f676cb7e2c4b1228b3c029c36457448a4fbb2e3d538ee4cf606bd64ba4f4",
+   "note": "Grounds: 'Wingspans range from […])'. 'Wings spread' names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 6.4–7.1 cm",
+   "key_sha256": "a2a83a513b216e313e70e16c902ecd5d520baca2120930a27cfa649c69c47692",
+   "note": "Grounds: 'The bill is […].' The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a plump bird with short legs and a big round head. Its bill is long and straight. Females are a good deal bigger than males.",
+   "key_sha256": "fe03d5b192e3e30d8e79e78e0b7b181abec19d532a699eb5927325b3ca72c807",
+   "note": "The grounds say 'plump body, short […]' and 'Females are considerably […].' The line drops 'prehensile', which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers mix browns, greys and black, which hides it well against leaves and earth.",
+   "key_sha256": "9d4c7c5777e67f38242b145fa09dfb942b2f3850f973c008ffca5125f4d15fa8",
+   "note": "The grounds say 'cryptic mix of […]' and 'provides camouflage against […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is wet thickets, damp woods and swamps full of brush.",
+   "key_sha256": "26970877096851cb82f9bea457f13d75d2658425f067ef3f531421d8454ec3df",
+   "note": "The grounds say 'live in wet […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it stays on the ground, where young forest is thick with brush.",
+   "key_sha256": "46db24a74996c1895ffc216e4453afa1e15e1f1bcc4034e79f74ecb7111196f7",
+   "note": "The grounds say 'spend most of […].' The hedge 'most' is kept as 'Mostly'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is classed with the sandpipers and other shorebirds, yet it lives mainly on upland ground.",
+   "key_sha256": "c517af92a319af39128d5360a788e0f3711808b34de89d16491a4243d0b48a48",
+   "note": "The grounds say 'classified with the […].' The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly invertebrates (animals without backbones), earthworms above all, and a little plant food, mostly seeds.",
+   "key_sha256": "bf9e2ab01e23aa5f6067e902ee3357ff7c6f762ef3b34d17758588046884a741",
+   "note": "The grounds say 'eat mainly invertebrates […]' and 'A small amount […].' The hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mostly on moist ground. In thickets, where it usually stays well hidden, it pushes its long bill into the soft soil.",
+   "key_sha256": "bdd75eb7b4dca68a0bf3709b2b47730518e8356f0b2a13569afd3b0d86563b82",
+   "note": "The grounds say 'most of their […]' and 'probing in soft […]', and the bill is 'long'. The hedges 'most' and 'usually' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "bill1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its bill deep in the ground, it can still open and shut the tip of the bill’s upper half.",
+   "key_sha256": "356acb7b7026cf3ec97cf1dd4fc1be7b2f5642adab0f3313b38ff6ea19386e1f",
+   "note": "The grounds say 'open and close […].' 'Upper half' is a plain-word rendering of 'upper bill'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "leaves1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of another way: in the woods it turns over the dead leaves and picks up the worms beneath.",
+   "key_sha256": "6c811fab34d0be0433cf13208f7cebfef37da53ac674b8468fc3e7932055021b",
+   "note": "The ground is Audubon's The Birds of America, vol. 6, 1840–44, which says 'also by turning the dead leaves in the woods, and picking up the worms that lie beneath them.' The line names the right kind of source and the right years.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 20–22 days",
+   "key_sha256": "6abb3783768bdab769932a0c428eb7ef593546db392b07aea508003d861a35aa",
+   "note": "The ground says 'Incubation takes 20 […].' The number, span and unit match, and 'days the eggs are sat on' is incubation.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hen makes the nest: shallow and simple, on the ground among fallen leaves and twigs, usually no more than 140 m from a singing ground.",
+   "key_sha256": "21175c209c962c1b3e9ab289643ad2202b1838ba642297819006e0144e70df5f",
+   "note": "The grounds say 'The hen makes […]'. The hedge 'usually' and the figure are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls the eggs smooth and of a dull yellowish clay colour, with patches of dark brown and of purple.",
+   "key_sha256": "f6260e2cc56795bec8969babd1eaed58a83f74b66cfad64c50307159c8569bb5",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44, says the eggs 'are smooth, of a dull yellowish clay colour … marked with patches of dark brown, and others of a purple tint'. The kind of source and the year match.",
+   "rests_on": [
+    "nest9",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within hours of hatching the downy young are out of the nest. The hen broods and feeds them.",
+   "key_sha256": "5855da9c8ec46e16d64f5a6d7dea3d5199912354447b476445083ec7a0a900b0",
+   "note": "The grounds say the young 'leave the nest […]' and 'The female broods […]'. 'Within hours' says no more than this.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "fly1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Can make short flights: 2 weeks",
+   "key_sha256": "a78f3e7cfe7a91f9044869da0dd5f0b5767207aea0ad43a0f976ecd8b8ad849f",
+   "note": "The grounds say the young 'can make short […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s9"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its own: about 5 weeks",
+   "key_sha256": "6998d4e588023279510c17a92c302688768a2e30d67c121f216954de190a50cc",
+   "note": "The grounds say the young 'are independent after […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s9"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dawn and dusk are when it is most active.",
+   "key_sha256": "85410fbfc143a2bb732a461f90323c295257bae016a33893b055de3ad3974c0c",
+   "note": "The grounds say 'most active at […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a woodcock walks slowly while its body rocks back and forth in rhythm.",
+   "key_sha256": "1f2904643a79e8a5d9552e4b365e8264c150137c5bd6a5030d26375f6485d8b8",
+   "note": "The grounds say they 'occasionally perform a […]'. 'Now and then' keeps the 'occasionally'.",
+   "rests_on": [
+    "wp:Rocking_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rock1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual explanation: it coaxes earthworms nearer the surface. Some biologists think instead that it tells a possible predator the bird has noticed it.",
+   "key_sha256": "26f29a83d9654b0b24eb77afa3cbdbd188f9160c4191b567bcba89d96124ef5c",
+   "note": "The grounds say 'The foraging theory […]' and speak of 'coaxing invertebrates […]'. The alternative is 'proposed by some biologists' and is a 'display […]'. Naming only earthworms narrows but does not add.",
+   "rests_on": [
+    "wp:Rocking_behavior/p1/s2",
+    "wp:Rocking_behavior/p1/s3",
+    "wp:Rocking_behavior/p2/s1",
+    "wp:Rocking_behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying on migration: 26–45 km/h",
+   "key_sha256": "8add9626e1b7a4f17f2dace534e5f1d509a793942f91bb4fa2b901002de8bc34",
+   "note": "The grounds say 'Flight speeds of […])'. The span and unit match.",
+   "rests_on": [
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "slowest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Slowest bird flight on record: 8 km/h",
+   "key_sha256": "cd89ff0c44112ef6a8c83cbf87859acc55b92ce417bcc29df61ee0ffeed5c177",
+   "note": "The grounds say 'the slowest flight […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen drawn by the display lands near him. He courts her by walking on stiff legs, wings held straight up, bobbing and bowing.",
+   "key_sha256": "e5d25daa7b2362ec8919eb58ed43a9ffc854a582bb6d32c84f1a360d3dc87dc6",
+   "note": "Grounds: hens 'are attracted […]', and he courts by 'walking stiff […]'. The line matches all three.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "court1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several females may mate with one male.",
+   "key_sha256": "953d59f708e3e547ec136f6d13e50c673a17ecc656c7a25e93f8c7206bcfd478",
+   "note": "'A male may […]' says the same thing turned round, and the line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for “the Southern States”. The Districts and the interior that the book also names are not drawn.",
+   "key_sha256": "97271a5271d0d93d471bd22f056ff2d7b63d96cf45ca0521e4d11d8cc64e8cf9",
+   "note": "The book says 'Equally abundant in winter in the Southern States', so the bird winters there; 'Southern States' names the South of the United States, which fits the Winters fill. The map grounds list 'the Middle and Eastern Districts, as well as in the interior' as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "range4",
+    "range3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main breeding range runs from Atlantic Canada (Nova Scotia, New Brunswick, Newfoundland, Prince Edward Island) west to the south-east of Manitoba, and south into the United States.",
+   "key_sha256": "4d52e11fc981b9747d45fbb955627b7c9549b67530fcc9e6dfc7439cbce33bcb",
+   "note": "'The primary breeding […]...'. The line leaves out the named states, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives mainly in North America’s eastern half; no other woodcock lives on that continent.",
+   "key_sha256": "306cffa5de38d56fd2843a911027c687b1b89b600595a55d160fbc785eb1587f",
+   "note": "'found primarily in […]' keeps its hedge as 'mainly', and 'the only species […]' carries 'no other woodcock lives on that continent'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most winter in the states of the Gulf Coast and the south-eastern Atlantic Coast, above all in Georgia, Alabama, Mississippi and Louisiana.",
+   "key_sha256": "96543d2676aa7599f86cfa1c571170f22df6e22028f1a3c1de6626d46cc65ce0",
+   "note": "'most woodcocks spend […]' and 'The core of […]' carry 'above all' in those four states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates by night, flying low. Most set off in October and reach the winter range by mid-December; in February they turn north again.",
+   "key_sha256": "0cbfe1200a548fb8e41c413ae08bd02ffcf3b1839ec18ece819118688377115f",
+   "note": "Grounds: 'migrate at night', 'fly at low altitudes', 'Most woodcocks start […]' and 'head north again […]'. The line keeps 'most' for both the start and the arrival.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimated 5 million are alive, which makes it the most common sandpiper of North America.",
+   "key_sha256": "fe7f07a291aec780a8892ab7bd1c89f29f0d9d0ab45fa94aecd61214d91bcfe2",
+   "note": "'The estimated population […]'. The line keeps 'estimated'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some 133,000 hunters kill about 540,000 of them a year in the United States.",
+   "key_sha256": "ee2a234ebaac780d1679d4d5d1bebe3c7cb315095fe21f36a06434bf4939c85d",
+   "note": "'About 540,000 are […]'. The line keeps both hedges, 'about' and 'some'.",
+   "rests_on": [
+    "wp:As_game/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Average yearly fall that the data suggest: 1.1%",
+   "key_sha256": "d063728e2fcb5adb0a542c3f994adde01665aa809000a98e2afdfe7508c04d7a",
+   "note": "The sentence says the population 'has fallen […]'. The figure keeps 1.1% and 'data suggest' but drops the four-decade frame, so it can be read as a current yearly fall.",
+   "rests_on": [
+    "wp:Population_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have fallen since the 1960s. Most experts blame lost habitat: forests have grown old and towns have spread.",
+   "key_sha256": "ab9121edfd11803be28414f57e6ef564347076bb64d8c251693d78361409ed4f",
+   "note": "The grounds say the population \"has fallen ... since the 1960s\" and \"Most authorities attribute […]\". Dropping the yearly rate of about 1% is a leaving-out, not a fault.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its big eyes sit high on its head. Probably no bird sees more around it: 360° in the level plane, and in the upright one 180°.",
+   "key_sha256": "c016fd8851d988bed8d41b37b01a2ccaafad76ee3aa1a42c54d7ab776b3d3390",
+   "note": "The grounds give \"large eyes located […] a field \"probably the largest […]\". The line keeps the hedge \"probably\" and both figures.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says that in one night a woodcock swallows as many large earthworms as would equal its own weight.",
+   "key_sha256": "0f8204fd1c68dc55be49e76b9accaa1c450baec0cf165bc788c7049e620fe655",
+   "note": "Audubon, Birds of America vol. 6, 1840–44, says \"large earthworms, of which it swallows as many in the course of a night as would equal its own weight\". The kind of source and the year match.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some observers suggest that a frightened chick may cling to its mother’s body, and that she then flies off with it to safety.",
+   "key_sha256": "b4e816f29f18a67dfba4ff4fa2043876509ee5ca2d92d8e872e829a3847831e4",
+   "note": "The grounds say \"Some observers suggest […]\". The line keeps both \"some observers suggest\" and \"may\".",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has many nicknames, such as Labrador twister, night partridge, brush snipe, mudbat and timberdoodle.",
+   "key_sha256": "b77f610290df412b37f6e43ed1e34cd4ec334be27dccb99cea85c64e89da9217",
+   "note": "The grounds say \"sometimes colloquially referred […]\". All five names in the line are among these, and \"many nicknames, such as\" does not overclaim.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “The American Woodcock, or Bogsucker”, and says Bogsucker is its name in New Brunswick.",
+   "key_sha256": "9df6f060d64627b8dbb91a868e7a032fc29d0dfe73ac884eaa1e8606f70e0ef1",
+   "note": "The 1840–44 book heads its account \"THE AMERICAN WOODCOCK, OR BOGSUCKER\". It also says \"which in New Brunswick is named the Bogsucker\".",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”. The three words are Wikipedia’s.",
+   "key_sha256": "bfd3ba663712dae17c9903e8645c673f5e2ef9a817107912a58a4566e0237fd2",
+   "note": "The reader saw the beetle picture as \"an Egyptian scarab\", and it was judged a \"stand-in\" for \"beetles\". The three words \"insect larvae\", \"beetles\" and \"ants\" all come from the Wikipedia diet sentence.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Middle and Eastern Districts, as well as in the interior”, and the map does not draw it: no area of the map’s set has the name of these Districts, and “the interior” is a part told without a land’s name.",
+   "key_sha256": "efc6398c8c7c022c434eb736203999cad8c6685856fe05a6b9c6de1222aef578",
+   "note": "The book says \"Extremely abundant in the Middle and Eastern Districts, as well as in the interior, where it breeds\". These Districts are not a name of the map's set, and \"the interior\" names no land.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “even in the Middle Districts”, and the map does not draw it: no area of the map’s set has that name; the book finds the bird there in winter only now and then.",
+   "key_sha256": "f643b851d28707c550d8b15c985d532be1295aa4c608184dd7486f0051c02402",
+   "note": "The book says \"found dispersed in abundance during winter over the southern parts of the Union, and now and then, in warm and sequestered places, even in the Middle Districts\". That is a winter find, and only now and then.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a book of 1840–44: the South of the United States. From a sentence of Wikipedia’s: four provinces of Atlantic Canada. Canada and the United States are filled in these parts only. Manitoba, an end of the breeding range that would stand apart, is not filled, nor is the land between the two fills.",
+   "key_sha256": "e9468a455e19c24430f3c7eff5b81533d443f30e4ea2391d9f060f1ceb75d3b8",
+   "note": "The map fills Breeds for the four Atlantic provinces from the Wikipedia sentence and Winters for South (United States) from \"Equally abundant in winter in the Southern States\". The sentence names \"southeastern Manitoba\" as the western end, which is left unfilled, so the note's account matches the map as described.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Equally abundant in winter in the Southern States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e77dad23e215999a2c254ef92ad95fc920b37fe3cd5b0ddf92a46d430b689b1",
+   "note": "Audubon's 'Equally abundant in winter in the Southern States' names the South as a place where the bird spends the winter, so the 'Winters' fill fits. The book's 'though many migrate southward' does not deny wintering there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Newfoundland and Labrador”, “Nova Scotia”, “Prince […]” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Newfoundland, Nova Scotia […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "225f0068e1bdc9db0173ec0c6141fab2134e801beb7156e5835b384b7656d655",
+   "note": "The sentence names 'Newfoundland', which may mean the island only, while the area 'Newfoundland and Labrador' also holds Labrador, which the words do not cover. Also, 'extends from Atlantic Canada' reads partly as a limit of the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "815d8305802fa9252003914133e520f637171ceb3115fb399f364a77d5d5a23f",
+   "note": "'Not considered globally […]' agrees with least concern. It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c253019232eac1708b58b113c9e504f5085111fe08adafa1d7a59934fbc88d26",
+   "note": "'Species of greatest […] is a state listing, not a Red List status. No other Red List status or year is stated.",
+   "rests_on": [
+    "wp:Population_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spiralling song flight",
+   "key_sha256": "97131744930bb1ff395dbda003c06d337db1346d03583ad879713036a66a90f4",
+   "note": "The grounds speak of 'This high spiralling flight' with the male 'singing a liquid […]' as he descends, which carries the title.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "44d07ab4cc0c722e7bd8b7dd1ed6629060a60dc19934628018771c8d121a8be5",
+   "note": "'Adults are 10 […]' is a length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "82708f1fb95b0dc43ec0a22b18ca911f7f173360617ac9e3ff00d53e35648b72",
+   "note": "'Wingspans range from […])' is the span of the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1fd776f3d1b7ecf2977a13dcc673c6b22dc9ef2c2d8f94a8353ee59abded4ba3",
+   "note": "What stands under the title is length, weight, wingspan, bill, body shape and plumage, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "07c6d223517e0d75621447544ef1dd5030b28478448641f57086019841b6fab7",
+   "note": "'Most hens lay […]' is the number of eggs in a clutch, and the hedge is kept in the figure.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the whole range, in the past four decades.",
+   "key_sha256": "35c0c473b4ee55d58d452154469e8361fbe93d9365a8955487783b3b761195d3",
+   "note": "The sentence says the population \"has fallen […]\". \"Rangewide\" carries \"for the whole range\", \"last four decades\" carries \"past four decades\", and the figure's own name keeps the hedge \"data suggest\".",
+   "rests_on": [
+    "wp:Population_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It feeds mostly on moist ground, pushing its long bill into the soft soil of thickets, where it usually stays well hidden.",
+   "key_sha256": "1fb5ba2db61b61f2fdd715dc48ffc4118b05ae42486959745fa0156c19507e4a",
+   "note": "The grounds say \"do most of […]\" and \"probing in soft […]\", and they name the \"long … bill\". The line keeps both hedges, \"mostly\" and \"usually\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "leaves1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1840–44 adds that in the woods it turns over the dead leaves and picks up the worms beneath.",
+   "key_sha256": "c6aca579ef874a5e92e2b92537e1fe165aa765b7184677cd10992bf220b7fa47",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44, says \"also by turning the dead leaves in the woods, and picking up the worms that lie beneath them\". \"A book of 1840–44\" names the source and its years rightly.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for “the Southern States”, Illinois and Kansas whole for “northern Illinois” and “eastern Kansas”.",
+   "key_sha256": "539a815bc85b1b92813312a0d08ee353a31f9d1fa0d6146002ee7f51b7227e3b",
+   "note": "The map's legend fills \"South (United States of America)\" for \"Equally abundant in winter in the Southern States\". It also fills Illinois and Kansas as whole areas for \"northern Illinois\" and \"eastern Kansas\", which is what the line says.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its main breeding range runs from Atlantic Canada (Nova Scotia, New Brunswick, Newfoundland, Prince Edward Island) west to the south-east of Manitoba, and south to a row of states from northern Virginia to eastern Kansas.",
+   "key_sha256": "5d975a4e0504545c70973f40fc2ce5f6fb7b450ef006c743a30e80b1cf41dacc",
+   "note": "The sentence names \"Atlantic Canada (Newfoundland […] … and eastern Kansas\". Calling that list of states a row from northern Virginia to eastern Kansas is a fair summary.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It migrates by night, flying low. Most set off in October; in February they turn north again.",
+   "key_sha256": "85993fbe89b9a531c2b01a6dfe5852cf6dfac8192e7c78985f6b13f6a0259872",
+   "note": "The grounds say \"migrate at night\", \"fly at low altitudes\", \"Most woodcocks start […]\" and \"head north again […]\". The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Average yearly fall over four decades, as data suggest: 1.1%",
+   "key_sha256": "db7f2dac350fe59a4a8661affe219a18b753c2b6177e9997252db0853b039837",
+   "note": "\"Data suggest … fallen rangewide by […]\". The figure, its unit and the hedge \"data suggest\" all match.",
+   "rests_on": [
+    "wp:Population_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "d36d4a14ca7b8908559cba1e4017d59ef9eb46f71c5a7404915966946cc940a8",
+   "note": "The reader saw the picture under \"beetles\" as \"it looks like an Egyptian scarab\", and the picture was judged a \"stand-in\". That supports the note.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The South of the United States is the winter land of a book of 1840–44. A sentence of Wikipedia’s adds three provinces of Atlantic Canada and, at the southern end of the breeding range, Illinois, Missouri and Kansas; Virginia, at that end too, stays “Winters”. Canada and the United States are filled in these parts only. Manitoba, an end that would stand apart, is not filled; nor is Newfoundland, which the map has only together with Labrador; nor the land between the fills.",
+   "key_sha256": "6ad70b57a3667bd3607f6b875452f74cb8564c57851f318e908fd1560a20a82b",
+   "note": "Most of the note matches the map's rule: Breeds in Nova Scotia, Prince […], New Brunswick, Illinois, Missouri and Kansas, Winters in the South, and no fill for Manitoba. But the claim that the map has Newfoundland \"only together with Labrador\" is not shown in any of the grounds.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Nova Scotia”, “Prince […]” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Nova Scotia, Prince […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e689ec6060d94773cd9679e9c88c323abbe7c73691a48663511a2220e2fa024f",
+   "note": "\"The primary breeding […])\" names these provinces as breeding range with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Illinois”, “Missouri” and “Kansas” are filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Illinois, Missouri, and eastern Kansas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f3d22b91bf917569a8a416fe453aa0805d65aedc447725e2a16e50591cc2bea7",
+   "note": "The breeding range extends \"south to … northern Illinois, Missouri […]\", which names these lands as the southern end of the breeding range. The sentence means only parts of Illinois and Kansas, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the whole range.",
+   "key_sha256": "bce32c9aae84653d88e535bdea5dad740c2a405c9bbb205d38c97d99d178d07e",
+   "note": "The source says the population \"has fallen […], so \"For the whole range\" says no more than \"rangewide\".",
+   "rests_on": [
+    "wp:Population_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The South of the United States is the winter land of a book of 1840–44. A sentence of Wikipedia’s adds three provinces of Atlantic Canada and, at the southern end of the breeding range, Illinois, Missouri and Kansas; Virginia, at that end too, stays “Winters”. Canada and the United States are filled in these parts only. Manitoba, an end that would stand apart, is not filled; nor is Newfoundland, which the same sentence names; nor the land between the fills.",
+   "key_sha256": "a591ace44c7bc81674ff77b99f729921d466e0175f5d6b6f6281943c874fd8a8",
+   "note": "The map's own words carry most of the note: 'Breeds: Nova Scotia, Prince […], New Brunswick, Illinois, Missouri, Kansas. Winters: South (United States of America)' and Audubon's 'Equally abundant in winter in the Southern States'. Manitoba and Newfoundland are rightly unfilled. But the grounds never say which states 'South' holds, so the claim that Virginia 'stays Winters' is not shown; North Carolina, Kentucky and Tennessee, also at that end, go unmentioned.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The South of the United States is the winter land of a book of 1840–44. A sentence of Wikipedia’s adds three provinces of Atlantic Canada and, at the southern end of the breeding range, Illinois, Missouri and Kansas. Canada and the United States are filled in these parts only. Manitoba, an end that would stand apart, is not filled; nor is Newfoundland, which the same sentence names; nor the land between the fills.",
+   "key_sha256": "d3c7293a5dca664ed70f6e4764c13711305935dc61620524c2f41d063d938b76",
+   "note": "The book's \"Equally abundant in winter in the Southern States\" carries the South as winter land. The Wikipedia sentence names \"Nova Scotia, Prince […]\", \"Newfoundland\", \"southeastern Manitoba\" as the western limit and \"south to … northern Illinois, Missouri […]\". What the note says is filled and left unfilled matches the map description.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "First, on the ground, he gives a short, buzzing call over and over.",
+   "key_sha256": "15487e295073e46b0a64c3282a3a7b217d3e7b501631b99e5cf5eaee193fabde",
+   "note": "'a short, buzzy […]' and 'after sounding a […]' carry a short, buzzing call given over and over on the ground before he takes off.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for “the Southern States”, Illinois and Kansas whole for “northern Illinois” and “eastern Kansas”.",
+   "key_sha256": "75bea452dac41cdd25cc950b88a0d9b205e2ec62fecf6159399376f3afe2d686",
+   "note": "The map fills South (United States of America) under Winters for the book's 'Equally abundant in winter in the Southern States', and Illinois and Kansas whole under Breeds for 'northern Illinois' and 'eastern Kansas'. T4, T5 and T11 allow a named part to be filled whole, so the line says truly what the map does.",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The South of the United States is the winter land of a book of 1840–44. A sentence of Wikipedia’s adds three provinces of Atlantic Canada and, at the southern end of the breeding range, Illinois, Missouri and Kansas. Canada and the United States are filled in these parts only. Manitoba, an end that would stand apart, is not filled; nor is Newfoundland, which the same sentence names; nor the land between the fills.",
+   "key_sha256": "d58101b849d9a4cbdf68d117efeffa820fd03f26efa7c7a9647d9a09f861c0ee",
+   "note": "The map's list holds Breeds: PEI, New Brunswick, Nova Scotia, Illinois, Missouri, Kansas and Winters: South. Newfoundland and Manitoba, which the sentence names ('from Atlantic Canada (Newfoundland, …) west to southeastern Manitoba'), are not filled, and the land between is unfilled, so the note matches the map and its sources (Audubon 1840–44; the Wikipedia sentence).",
+   "rests_on": [
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Prince Edward Island”, “New Brunswick” and “Nova Scotia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Nova Scotia, Prince Edward Island, and New Brunswick”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b2034df7a12d7f5688ccbf0b5064775ad71e1550dee5a4f78e3d8f860245a3b9",
+   "note": "'The primary breeding […])' names the three provinces as within the breeding range, with no hedge. Filling each whole under Breeds accords with T4 and T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The spiralling song flight",
+   "key_sha256": "608480b7738997b49348140e06d46a9c33a929aa2b21a19a9ec4dbcb18943bd6",
+   "note": "'This high spiralling […]' and 'descends … while singing a […]' carry the title over the display-flight lines beneath it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "wings1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Its wings, spread wide, measure 42 to 48 cm across.",
+   "key_sha256": "02b0284cb583424d15d775c401be249be1d9e0e3060bddd8683ad136ea2d928d",
+   "note": "The grounds say \"Wingspans range from […])\"; the line gives the same span in the same metric units, and it is said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Scolopax minor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9d1b78a652058e19251585fe7159e29ca63bcb1ee148d0a7e03aed56b6076209",
+   "note": "Everything under the title is size (length, weight, bill, wingspan, the sexes' sizes) or look (shape, plumage, camouflage), and each line rests on its grounds. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

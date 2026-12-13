@@ -1,0 +1,453 @@
+{
+ "bird": "Polioptila caerulea",
+ "slug": "blue-gray-gnatcatcher",
+ "name": "Blue-Gray Gnatcatcher",
+ "sources": {
+  "wikipedia": "Blue-gray_gnatcatcher",
+  "wikidata": "Q883006"
+ },
+ "why": [
+  "The lead is how small the bird is and how it hunts: the article opens with the first and is at its liveliest on the second.",
+  "Its measures and the days on the eggs stand in lines of the page’s own, and the clutch is AnAge’s line: the article is short, and the names of the ten lands on the map take nearly all of the few words of Wikipedia’s own that the page may show. The map is filled from the two sentences that name its lands. No source in hand tells of its names, so that part is not written."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A tiny insect hunter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This North American bird is very small: it weighs only 5 to 7 g.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It may hover over leaves to snatch its prey, or fly out to catch an insect in the air.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "From end to end it measures 10 to 13 cm, and its wings span 16 cm.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is blue-gray above and white below. His bill is thin and dark; his long tail is black with white edges.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Young birds are greenish-gray, and the female has less blue than the male.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "Male and female alike wear a white ring round the eye.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests in shrubland and in open woods of deciduous trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers woodland, humid places where the leaves are large, and sandy ground that is more open, with few trees.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_behaviour/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats insects and their eggs, and spiders too.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "anage-clutch",
+      "ds": "clutch"
+     }
+    },
+    {
+     "line": {
+      "id": "incub",
+      "say": "The eggs are sat on for 10 to 15 days.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a cone and sits on a level branch of a tree, often a long way out.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Diet_and_behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both parents build it, and both feed the young.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The male often helps to sit on the eggs. In one season the bird can raise as many as two broods.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While it looks for food or guards its territory, its tail often points up.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Where it breeds, people often hear it sing and call, usually away from the nest; in the rest of the year it is heard only now and then.",
+      "on": [
+       "wp:Sounds/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Ontario is filled whole, though the sentence names only its south. The United States is filled whole, without Alaska and Hawaii, though the sentence names only its east and its south-west.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the south of Ontario, in the east and the south-west of the United States, and in Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates to the south of the United States, to Mexico, and to Honduras, Guatemala and Belize in the north of Central America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It also migrates to islands: Cuba, the Cayman Islands, the Bahamas, and Turks and Caicos.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s article. Lands the bird migrates to are drawn as “Lives”: the sentence names no season. The south of the United States and Mexico are drawn as “Breeds” only, though the bird migrates there too.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ontario"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "BHS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Bahamas"
+     }
+    },
+    {
+     "area": "TCA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Turks and Caicos Islands"
+     }
+    },
+    {
+     "area": "CUB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Cuba"
+     }
+    },
+    {
+     "area": "CYM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Cayman Islands"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Guatemala"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Honduras"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other gnatcatcher nests in the east of North America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Spider silk and lichen often hold its nest together.",
+      "on": [
+       "wp:Diet_and_behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Gnatcatchers are common, growing in number and spreading to the north-east.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the sentence says it of gnatcatcher species, not of this bird by itself; the page keeps to what is said of this bird"
+  },
+  {
+   "say": "The article writes its calls and its songs out in letters.",
+   "on": [
+    "wp:Sounds/p1/s2"
+   ],
+   "why": "a sound written out in letters is not shown on a page, and no sentence says in plain words what the sounds are like"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s sentence says 4–5 eggs, Wikidata’s litter size is 3 (its reference is a study of clutch sizes), and AnAge lists 4. The page shows AnAge’s line alone. The article’s 4 to 5 eggs and Wikidata’s 3 have left the page: with ten lands named on the map, the article’s figure does not fit among the 16 words of Wikipedia’s own that this short article allows, and AnAge’s line of a clutch is shown only where no other line or figure of the page tells the clutch.",
+  "The days on the eggs: the article’s 10 to 15 days stand in a line of the page’s own words and not as a figure with a bar, for the same want of room. AnAge’s line of an incubation (13 days) is not asked for, because the line tells the days.",
+  "The length, the wingspan and the weight are told in lines and not as figures: the article’s sentence on them carries a footnote to a site of the Cornell Lab, and the page shows no word of that sentence as Wikipedia’s own. Whether a figure of such a sentence may stand as a figure was not sure; the lines are the narrower way.",
+  "The weight: the lead tells Wikipedia’s 5 to 7 g, so AnAge’s line of an adult weight (6.5 g) is not asked for. The two agree.",
+  "The game card prints a wingspan of 15 cm, the article 16 cm. Only the card’s nest type is shown from the card.",
+  "The nest: the card calls it a bowl, the article a nest like a cone. Each stands as its source’s.",
+  "Who sits on the eggs: one sentence gives the days of incubation as being for both sexes, another says the males often help to incubate. The page says only that the male often helps.",
+  "The sentence on gnatcatchers being common and growing in number speaks of gnatcatcher species; it is kept as a candidate and no line of Conservation rests on it.",
+  "The map, Ontario: the sentence names its south, a part the map’s set does not have; Ontario is filled whole (clause “part”) and the line beside the map says so. Southern Ontario may be a small part of the province, in which case the land could have been left plain; the sentence does not say how large it is.",
+  "The map, the United States: the sentence names its east and its south-west together. The set has no area for either (its four regions are the Northeast, the South, the Midwest and the West), so the land is filled whole as its main part, clause “part”. The case of several parts of a land that the set cannot draw is for a decision.",
+  "The map, the words Eastern North America in the next sentence: they would fill Canada and the main part of the United States. No place rests on them: the first sentence names the lands more closely, and of Canada only a part that the set has, Ontario.",
+  "The map, the words Central America: the sentence says its north and names three lands in brackets; the three are filled, not the seven of the region.",
+  "The map, North America in the opening: the continent is not filled, because the body of the article gives narrower lands.",
+  "The map, the lands the bird migrates to (Cuba, the Cayman Islands, the Bahamas, Turks and Caicos, Belize, Guatemala, Honduras): the sentence names no season, so they are drawn as “Lives” and not as “Winters”. Mexico and the main part of the United States keep “Breeds” from the first sentence, though the bird also migrates to Mexico and to the south of the United States.",
+  "The map, the Bahamas, the Cayman Islands and Turks and Caicos: the sentence names each outright as a land the bird migrates to, as it names Cuba, and each is filled whole as “Lives”. In the legend each name stands without the word “the” that the sentence sets before it; the United States is written so too. The map now fills ten areas."
+ ],
+ "status_read": []
+}

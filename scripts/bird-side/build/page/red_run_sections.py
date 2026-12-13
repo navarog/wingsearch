@@ -22,6 +22,11 @@ Red-winged Blackbird (the one page with a figure in Wikipedia's words): it is le
 the build, and run by its name on a build of that page alone. The checker on all twenty is run on its own
 (build/red/ says with what).
 
+The changes in the lines of a data set (the folder dataset/; kind `ds`) are made on the Peregrine's page: no page of the
+build shows such a line, so each change first asks for two in the copy's spec, as a writer would, and has their patterns
+read in the copy. They need the pinned archive, which lies in no folder of the build: ANAGE_ARCHIVE names its place, and
+without it the run ends at once and says so (name the changes to run, and those of the data set are left out).
+
 Standard library only, but for one change: the list of what the font files hold, changed by hand, is answered by
 page/test_sections_fonts.py, which needs fontTools and brotli (run with uv, offline; see that file).
 """
@@ -51,6 +56,8 @@ def copy():
     os.makedirs(build)
     for d in ('page', 'tools', 'data', 'figures'):
         shutil.copytree(os.path.join(WS, d), os.path.join(build, d), ignore=shutil.ignore_patterns('__pycache__', 'second'))
+    if os.path.isdir(os.path.join(WS, 'dataset')):           # the rule, the pin and the readings of a data set's lines (the archive lies in no folder of the build)
+        shutil.copytree(os.path.join(WS, 'dataset'), os.path.join(build, 'dataset'), ignore=shutil.ignore_patterns('__pycache__'))
     if os.path.isdir(os.path.join(WS, 'lists')):             # the two files the list of ties is made from: the checker holds the list against them
         os.makedirs(os.path.join(build, 'lists'))
         for name in ('THE-44.tsv', 'THE-44-ANSWERS.md'):
@@ -886,11 +893,51 @@ def c_fixed_line_changed(top):
 
 
 def c_thin_page(top):
-    """B1: a page with fewer statements than the fewest a page may have: every part but the first two taken out of the Wrybill."""
+    """A page with less than the least a page must have: every part but the lead taken out of the Wrybill. (A thin page is
+    built: no number of statements is asked of it.)"""
     path = os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')
     sp = json.loads(slurp(path))
-    sp['parts'] = sp['parts'][:2]
+    sp['parts'] = sp['parts'][:1]
     spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_no_range(top):
+    """The Range taken out of the Wrybill: it stands on every page, as a map or as the note in its place."""
+    path = os.path.join(top, 'build', 'page', 'sections', 'specs', W + '.json')
+    sp = json.loads(slurp(path))
+    sp['parts'] = [p for p in sp['parts'] if p['part'] != 'range']
+    spit(path, json.dumps(sp, indent=1, ensure_ascii=False) + '\n')
+
+
+# ---- a part that is not written: its heading and one fixed line (the Frogmouth has no Habitat, and its page is one of
+# the five that every run of these changes is given) ----
+def c_line_in_other_words(top):
+    edit(page(top, 'sri-lanka-frogmouth'), sections.E(sections.UNWRITTEN), 'Coming soon: this part is being written.')
+
+
+def c_line_without_its_mark(top):
+    edit(page(top, 'sri-lanka-frogmouth'), ' data-unwritten="habitat"', '')
+
+
+def c_line_on_a_part_that_stands(top):
+    edit(page(top, 'peregrine-falcon'), '<section class="part sx-part sx-food" id="food" data-top="food">',
+         '<section class="part sx-part sx-food" id="food" data-top="food"><p class="sx-unwritten-line"><span data-label>%s</span></p>' % sections.E(sections.UNWRITTEN))
+
+
+def c_line_taken_off(top):
+    with open(page(top, 'sri-lanka-frogmouth'), encoding='utf-8') as f:
+        s = f.read()
+    cut = re.sub(r'<section class="[^"]*" id="habitat" data-unwritten=.*?</section>', '', s, count=1, flags=re.S)
+    if cut == s:
+        raise SystemExit('red run: the Frogmouth’s page shows no line in the place of its Habitat; the change cannot be made')
+    spit(page(top, 'sri-lanka-frogmouth'), cut)
+
+
+def c_line_changed_in_the_generator(top):
+    """The generator's constant in other words, and those words put on the approved list: every page is made with them."""
+    edit(os.path.join(top, 'build', 'page', 'sections.py'), "UNWRITTEN = 'Not written yet: no free source was found for this part.'",
+         "UNWRITTEN = 'Not written yet: this part will be added.'")
+    approve(top, 'Not written yet: this part will be added.')
 
 
 def c_map_credit(top):
@@ -921,10 +968,143 @@ def c_wikipedias_words_unmarked(top):
     edit(page(top, 'red-winged-blackbird'), '<p class="whose" data-label>%s</p>' % sections.E(sections.WIKIPEDIAS_WORDS), '')
 
 
+# ---- a line of a data set (dataset/): the faults of its own red run that concern a page, each made on the Peregrine's page ----
+THE_DATA_SETS_LINES = 'test_every_line_of_a_data_set_is_made_of_the_pinned_cells_by_a_pattern_that_was_read'
+DS_TILE = {'line': {'id': 'anage-clutches', 'ds': 'clutches'}, 'more': {'id': 'anage-maturity', 'ds': 'maturity'}}
+
+
+def ds_read(top):
+    """Every pattern of the copy's rule gets a reader's “yes” on the words it has, in the copy's own file of readings."""
+    tool = os.path.join(top, 'build', 'dataset', 'anage_read.py')
+    with open(os.path.join(top, 'build', 'dataset', 'anage-patterns-read.json'), encoding='utf-8') as f:
+        names = [p['pattern'] for p in json.load(f)['patterns']]
+    for name in names:
+        r = subprocess.run([sys.executable, '-I', '-B', tool, 'take', name, 'yes', '--reason', 'read in a copy, for the red run', '--round', '1'],
+                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True)
+        if r.returncode != 0:
+            raise SystemExit('red run: the copy’s pattern “%s” could not be marked as read: %s' % (name, r.stdout.strip()[-200:]))
+
+
+def ds_unread(top):
+    """No pattern of the copy's rule has a reader's answer: every verdict in the copy's own file of readings is taken
+    back. (The build holds the answers its patterns were given; a change that wants them unread must say so.)"""
+    path = os.path.join(top, 'build', 'dataset', 'anage-patterns-read.json')
+    held = json.loads(slurp(path))
+    if not any(p.get('verdict') == 'true' for p in held['patterns']):
+        raise SystemExit('red run: no pattern of the copy is read; the change cannot be made')
+    for p in held['patterns']:
+        p['verdict'] = 'not read yet'
+    spit(path, json.dumps(held, indent=1, ensure_ascii=False) + '\n')
+
+
+def ds_lines(top, read=True, build=True):
+    """The Peregrine's Nesting asks for two lines of the data set, the way a writer would: a tile with the clutches of a
+    year and, under it, the age of maturity. Their patterns are read in the copy; page and record are made again."""
+    def change(o):
+        if o.get('part') == 'nesting' and 'tiles' in o:
+            o['tiles'].insert(next(i for i, t in enumerate(o['tiles']) if 'card' in t), json.loads(json.dumps(DS_TILE)))
+            return True
+        return False
+    spec(top, P, change)
+    if read:
+        ds_read(top)
+    else:
+        ds_unread(top)
+    if build:
+        code, out = run(top, 'sections.py')
+        if code != 0:
+            raise SystemExit('red run: the copy’s page with two lines of the data set is not built: %s' % out.strip().split('\n')[-1])
+
+
+def ds_record(top, fid, change):
+    """The lines of one statement in the copy's record (FACTS.tsv), each changed as text."""
+    path = os.path.join(top, 'out', 'FACTS.tsv')
+    lines = slurp(path).split('\n')
+    hit = [i for i, line in enumerate(lines) if '\t%s\tds\t' % fid in line]
+    if not hit or any(change(lines[i]) == lines[i] for i in hit):
+        raise SystemExit('red run: the copy’s record has no line of %s for this change' % fid)
+    for i in hit:
+        lines[i] = change(lines[i])
+    spit(path, '\n'.join(lines))
+
+
+def c_ds_lines_alone(top):
+    ds_lines(top, build=False)
+
+
+def c_ds_pattern_not_read(top):
+    ds_lines(top, read=False, build=False)
+
+
+def c_ds_recorded_cell(top):
+    ds_lines(top)
+    ds_record(top, 'anage-clutches', lambda line: re.sub(r'(Litters/Clutches per year: )([0-9]+)', lambda m: m.group(1) + str(int(m.group(2)) + 1), line, 1))
+
+
+def c_ds_another_birds_key(top):
+    def change(line):
+        key = re.search(r'\tds:anage:[^:\t]+:([0-9]+):', line).group(1)
+        other = '%0*d' % (len(key), int(key) + 1)
+        return line.replace(':%s:' % key, ':%s:' % other).replace('entry %s' % key, 'entry %s' % other)
+    ds_lines(top)
+    ds_record(top, 'anage-clutches', change)
+
+
+def c_ds_pin_of_another_build(top):
+    ds_lines(top, build=False)
+    path = os.path.join(top, 'build', 'dataset', 'anage.pin.json')
+    pin = json.loads(slurp(path))
+    pin['release']['build'] = str(int(pin['release']['build']) - 1)
+    spit(path, json.dumps(pin, indent=1, ensure_ascii=False) + '\n')
+
+
+def c_ds_word_of_a_pattern(top):
+    ds_lines(top, build=False)                     # read first, on the words the pattern had; then the word changes
+    edit(os.path.join(top, 'build', 'dataset', 'anage_rule.py'), "'clutches': 'AnAge lists {figure} {unit} a year.'", "'clutches': 'AnAge gives {figure} {unit} a year.'")
+
+
+def c_ds_line_not_its_patterns(top):
+    was = []
+
+    def change(line):
+        cells = line.split('\t')
+        was.append(cells[5])
+        return '\t'.join(cells[:5] + [cells[5].replace(' lists ', ' lists about ', 1)] + cells[6:])
+    ds_lines(top)
+    ds_record(top, 'anage-clutches', change)
+    edit(page(top, 'peregrine-falcon'), sections.E(was[0]), sections.E(was[0].replace(' lists ', ' lists about ', 1)), -1)
+
+
+def c_ds_line_beside_the_pages_figure(top):
+    def change(o):
+        if o.get('line', {}).get('id') == 'bigger' and 'more' not in o:
+            o['more'] = {'id': 'anage-weight', 'ds': 'weight'}
+            return True
+        return False
+    spec(top, P, change)
+    ds_read(top)
+
+
+def c_ds_line_with_words(top):
+    def change(o):
+        if o.get('id') == 'anage-clutches':
+            o['say'] = 'It lays once a year.'
+            return True
+        return False
+    ds_lines(top, build=False)
+    spec(top, P, change)
+
+
+OF_THE_DATA_SET = (c_ds_lines_alone, c_ds_pattern_not_read, c_ds_recorded_cell, c_ds_another_birds_key, c_ds_pin_of_another_build, c_ds_word_of_a_pattern,
+                   c_ds_line_not_its_patterns, c_ds_line_beside_the_pages_figure, c_ds_line_with_words)
+# a change that must leave a test green: the lines alone, their patterns read, are held by the test of the data set's lines
+STAYS_GREEN = {c_ds_lines_alone: [THE_DATA_SETS_LINES]}
+
 # a change that needs a page the usual copies do not hold is run only on a build that has it
 NEEDS = {c_wikipedias_words_unmarked: RWB, c_new_birds_fill_unread: ROBIN, c_new_birds_picture_unread: ROBIN, c_new_birds_name_not_the_cards: ROBIN,
          c_new_birds_note_without_its_kind: ROBIN,
          c_no_book_bird_rests_on_a_passage: SEA_EAGLE, c_no_book_bird_given_a_picture: SEA_EAGLE}
+NEEDS.update({c: P for c in OF_THE_DATA_SET})
 
 CHANGES = [
     ('a fetched file: one word of the pinned Wikipedia article of the Wrybill', c_fetched_article, False, None,
@@ -1061,7 +1241,19 @@ CHANGES = [
      'the generator refuses'),
     ('the Frogmouth’s Range without its map and a note that no land of the map’s set was found, though the article names Sri Lanka, made again',
      c_no_map_where_a_land_is_named, True, None, 'the generator refuses'),
-    ('the Wrybill’s page cut down to two parts, fewer statements than a page may have, made again', c_thin_page, True, None, 'the generator refuses'),
+    ('the Wrybill’s page cut down to its lead, less than the least a page must have, made again', c_thin_page, True, None, 'the generator refuses'),
+    ('the Range taken out of the Wrybill’s spec, made again', c_no_range, True, None, 'the generator refuses'),
+    # what the build of 9 Dec 2026 added: a part that is not written shows its heading and one fixed line
+    ('the fixed line of the Frogmouth’s Habitat, which is not written, in other words on the page (“Coming soon: …”)', c_line_in_other_words, False, None,
+     ['test_a_part_that_is_not_written_says_so_in_the_one_fixed_line', 'test_each_page_is_what_the_generator_makes_today']),
+    ('the mark of a part that is not written taken off the Frogmouth’s Habitat', c_line_without_its_mark, False, None,
+     ['test_a_part_that_is_not_written_says_so_in_the_one_fixed_line', 'test_the_parts_keep_one_order_and_are_short']),
+    ('the fixed line set into the Peregrine’s Food, a part that stands', c_line_on_a_part_that_stands, False, None,
+     ['test_a_part_that_is_not_written_says_so_in_the_one_fixed_line']),
+    ('the line taken off the Frogmouth’s page, which has no Habitat: nothing stands in the part’s place', c_line_taken_off, False, None,
+     ['test_a_part_that_is_not_written_says_so_in_the_one_fixed_line', 'test_a_landed_page_is_the_bytes_that_landed']),
+    ('the fixed line in other words in the generator and on the approved list (“… this part will be added.”), made again', c_line_changed_in_the_generator, True, None,
+     ['test_a_part_that_is_not_written_says_so_in_the_one_fixed_line']),
     ('a page that has landed (the Wrybill’s) made again with two lines of its Behaviour in the other order: page, record and generator agree', c_landed_page_changed, True, None,
      ['test_a_landed_page_is_the_bytes_that_landed']),
     ('a line feed added at the end of a landed page on the disk', c_landed_page_changed_on_the_disk, False, None,
@@ -1092,6 +1284,17 @@ CHANGES = [
     ('new bird: a note of “not found” in the Robin’s spec written with “kind” where “what” belongs, made again', c_new_birds_note_without_its_kind, True, None, 'the generator refuses'),
     ('new bird without a book: the Sea-Eagle’s first line made to rest on a passage of a book, made again', c_no_book_bird_rests_on_a_passage, True, None, 'the generator refuses'),
     ('new bird without a book: the Robin’s figure set over the Sea-Eagle’s page, made again', c_no_book_bird_given_a_picture, True, None, 'the generator refuses'),
+    # the lines of a data set (dataset/), on the Peregrine's page; they need ANAGE_ARCHIVE
+    ('data set: two lines of AnAge asked for in the Peregrine’s Nesting, their patterns read, made again: a landed page that changed, and the test of such lines holds it',
+     c_ds_lines_alone, True, None, ['test_a_landed_page_is_the_bytes_that_landed']),
+    ('data set: the same two lines, and no reader has read their patterns, made again', c_ds_pattern_not_read, True, None, [THE_DATA_SETS_LINES]),
+    ('data set: a cell changed in the record of the Peregrine’s line on its clutches', c_ds_recorded_cell, False, None, [THE_DATA_SETS_LINES]),
+    ('data set: the record of the Peregrine’s line names the key of another row', c_ds_another_birds_key, False, None, [THE_DATA_SETS_LINES]),
+    ('data set: the pin names the build before, made again', c_ds_pin_of_another_build, True, None, 'the generator refuses'),
+    ('data set: a word of a pattern changed after it was read (“gives” for “lists”), made again', c_ds_word_of_a_pattern, True, None, [THE_DATA_SETS_LINES]),
+    ('data set: the page and the record show a line that is not its pattern’s (“lists about 1 clutch”)', c_ds_line_not_its_patterns, False, None, [THE_DATA_SETS_LINES]),
+    ('data set: AnAge’s weight asked for on the Peregrine’s page, which has a weight, made again', c_ds_line_beside_the_pages_figure, True, None, 'the generator refuses'),
+    ('data set: a line of AnAge that carries words of the writer’s, made again', c_ds_line_with_words, True, None, 'the generator refuses'),
 ]
 
 
@@ -1103,6 +1306,10 @@ def main():
     record, only = sys.argv[1], sys.argv[2:]
     lines, answered, total = [], 0, 0
     base = os.environ.get('SECTIONS_ONLY', '')
+    if (any(c in OF_THE_DATA_SET and (not only or any(o in what for o in only)) and not (base and NEEDS[c] not in base) for what, c, _, _, _ in CHANGES)
+            and not os.path.isfile(os.environ.get('ANAGE_ARCHIVE') or '')):
+        raise SystemExit('red run: the changes in the lines of a data set need its pinned archive, which lies in no folder of the build. '
+                         'Set ANAGE_ARCHIVE to its place (dataset/README.md), or name the changes to run')
     for what, change, again, more, want in CHANGES:
         if only and not any(o in what for o in only):
             continue
@@ -1137,9 +1344,11 @@ def main():
                 else:
                     code, out = run(top, 'test_sections.py', more)
                     red = red_tests(out)
-                    ok = code != 0 and all(t in red for t in want)
+                    ok = code != 0 and all(t in red for t in want) and not any(t in red for t in STAYS_GREEN.get(change, ()))
                     lines.append('%s  %s\n         red: %s%s' % ('RED    ' if ok else 'NOT RED', what, ', '.join(red) or 'nothing',
                                                                 ('' if ok else '\n         wanted: ' + ', '.join(want))))
+                    if STAYS_GREEN.get(change) and not ok:
+                        lines[-1] += '\n         and green: ' + ', '.join(STAYS_GREEN[change])
             answered += ok
         finally:
             shutil.rmtree(top, ignore_errors=True)

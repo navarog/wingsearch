@@ -1,14 +1,351 @@
 {
- "about": "Words of a book that name a region for which the map’s set has no area, and that the map fills by a ruling instead of by the rule of names (RULE.md, “Words filled by a ruling”). Each with the areas the ruling fills, the area the rule of names would fill, who ruled it and when, and the words a second reader is given with each of its places.",
+ "about": "Words of a source that name a region for which the map’s set has no area, or that a ruling draws otherwise than the rule of names would, and how each is drawn (RULE.md, “Words filled by a ruling”). “words”: one entry for each ruled word, with the areas it fills (none for a word that is ruled not drawn), the area the rule of names would fill, the other spellings of the same words, who ruled it and when, and the words a second reader is given with each of its places. “kinds”: the rows of a ruling that have no fixed words (a land a book calls rare; a visitor of a season): they are given to the second readers. “rulings”: every ruling on the map, word for word, which a second reader of a place or of a line of the map is given. A spec names the ruled word a place rests on (\"ruled\"); the generator refuses that unless the words stand in the place’s own words and the areas are the entry’s (tools/map_ruled.py). An entry may stand before a page uses it. An entry whose “ruled” does not name the owner is not the owner’s ruling, and says whose reading it is. “ruling”: the answer that ruled a row, cut to its ruling; words in square brackets stand in the place of words of the answer that are left out.",
  "words": {
   "interior North America": {
+   "drawn": "filled",
    "fills": [
     "CAN",
     "su-USB"
    ],
    "by_the_rule_of_names": "con-north-america",
+   "filled_for_its_words_alone": true,
    "ruled": "the owner of the pages, 6 Dec 2026",
    "says": "The book’s words name the inner part of a continent, and the map’s set has no area of that name. By the rule of names the whole continent would be filled, from Greenland to Panama. The map’s owner has ruled that for these words Canada and the United States (main part) are filled, each whole, and no other land."
+  },
+  "Eastern N. Am.": {
+   "spellings": [
+    "E. N. Am.",
+    "Eastern North America"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "CAN",
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "con-north-america",
+   "table": "Canada and the United States",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 1)",
+   "open": "The table says “the United States” and does not say whether whole or its main part. Built: the main part, without Alaska and Hawaii, as every page made so far has it and as “interior North America” was ruled.",
+   "says": "The source’s words name the eastern part of a continent, and the map’s set has no area of that name. By the rule of names the whole continent would be filled, from Greenland to Panama. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Canada and the United States”: Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land."
+  },
+  "Temperate N. Am.": {
+   "spellings": [
+    "Temperate North America"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "CAN",
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "con-north-america",
+   "table": "Canada and the United States",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 2)",
+   "open": "The table says “the United States” and does not say whether whole or its main part. Built: the main part.",
+   "says": "The source’s words name the temperate part of a continent, and the map’s set has no area of that name. By the rule of names the whole continent would be filled, from Greenland to Panama. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Canada and the United States”: Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land."
+  },
+  "North America east of the Rocky Mountains": {
+   "spellings": [
+    "N. Am. east of the Rocky Mts.",
+    "North America east of the Rocky Mts.",
+    "North America east of the Rockies"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "CAN",
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "con-north-america",
+   "table": "Canada and the United States",
+   "ruling": "\"North America east of the Rocky Mountains\": Canada and the United States.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words)",
+   "open": "The table says “the United States” and does not say whether whole or its main part. Built: the main part.",
+   "says": "The source’s words name the part of a continent that lies east of a range of mountains, and the map’s set has no area of that name. By the rule of names the whole continent would be filled, or nothing, since a range of mountains is not drawn. The map’s owner has ruled (7 Dec 2026): “North America east of the Rocky Mountains”: Canada and the United States. Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land."
+  },
+  "Western U. S.": {
+   "spellings": [
+    "W. U. S.",
+    "Western United States"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "USA",
+   "table": "the United States",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 3)",
+   "open": "The table says “the United States” and does not say whether whole or its main part. Built: the main part.",
+   "says": "The source’s words name the western part of the United States, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “the United States”: the United States (main part, without Alaska and Hawaii) is filled whole, and no other land."
+  },
+  "Southern Russia": {
+   "spellings": [
+    "South Russia",
+    "S. Russia",
+    "the south of Russia"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "su-RUE"
+   ],
+   "by_the_rule_of_names": "RUS",
+   "table": "Russia in Europe",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 4)",
+   "says": "The source’s words name the southern part of Russia. By the rule of names all of Russia would be filled, Siberia with it. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Russia in Europe”: the part of Russia that lies in Europe is filled whole, and no other land."
+  },
+  "the Spanish Peninsula": {
+   "spellings": [
+    "Spanish Peninsula"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "su-ESX",
+    "su-PRX"
+   ],
+   "by_the_rule_of_names": null,
+   "table": "Spain and Portugal, main parts",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 5)",
+   "says": "The source’s words name a peninsula that two lands share, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Spain and Portugal, main parts”: the main part of Spain and the main part of Portugal are filled, each whole, without their islands in the Atlantic, and no other land."
+  },
+  "Scandinavia": {
+   "drawn": "filled",
+   "fills": [
+    "su-NOR",
+    "SWE"
+   ],
+   "by_the_rule_of_names": null,
+   "table": "Norway's main part and Sweden",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 6)",
+   "says": "The source’s words name a peninsula that two lands share, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Norway's main part and Sweden”: the main part of Norway (without Svalbard and Jan Mayen) and Sweden are filled, each whole, and no other land."
+  },
+  "Asia down to the Himalayas": {
+   "drawn": "not drawn",
+   "fills": [],
+   "by_the_rule_of_names": "con-asia",
+   "table": "not drawn, with the line under the map",
+   "ruling": "Row 9: not drawn, with the line under the map.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 9)",
+   "says": "The source’s words give the bird a continent as far as a limit. By the rule of names the whole continent would be filled, India and Arabia with it, which says more than the source. The map’s owner has ruled (7 Dec 2026): “Row 9: not drawn, with the line under the map.” No area is filled for these words; they are listed as not drawn, and the line under the map names them."
+  },
+  "Throughout Europe … abundant in summer": {
+   "drawn": "filled",
+   "fills": [
+    "con-europe"
+   ],
+   "by_the_rule_of_names": "con-europe",
+   "table": "Europe, with the Faroe Islands named under the map",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 10)",
+   "says": "The source’s words give the bird the whole of Europe, and in the same breath set a land of it apart. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “Europe, with the Faroe Islands named under the map”: the continent of Europe is filled, and the line under the map names the land that the source sets apart."
+  },
+  "Siberia": {
+   "drawn": "filled",
+   "fills": [
+    "su-RUA"
+   ],
+   "by_the_rule_of_names": null,
+   "table": "Russia in Asia, as the first pages drew it",
+   "ruling": "\"Siberia\" and \"Palestine\": as drawn.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words)",
+   "says": "The source’s word names the part of Russia that lies in Asia; the map’s set has a district of today under a like name (“Siberian (Russia)”), which is not that land. The map’s owner has ruled (7 Dec 2026): “Siberia” as drawn, which is Russia in Asia. The part of Russia that lies in Asia is filled whole, and no other land."
+  },
+  "Palestine": {
+   "drawn": "not drawn",
+   "fills": [],
+   "by_the_rule_of_names": "PSX",
+   "table": "not drawn, as the first pages drew it",
+   "ruling": "\"Siberia\" and \"Palestine\": as drawn.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words)",
+   "says": "An old book’s Palestine may be wider than the area that the map’s set has under that name (“State of Palestine”). The map’s owner has ruled (7 Dec 2026): “Palestine” as drawn, which is not drawn. No area is filled for this word; it is listed as not drawn."
+  },
+  "Western N. Am.": {
+   "spellings": [
+    "W. N. Am.",
+    "Western North America"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "CAN",
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "con-north-america",
+   "follows": "Eastern N. Am.",
+   "ruled": "not the owner’s ruling: the mirror of the row “Eastern N. Am.”. That words of the same kind follow their row is a reading of the ruling of 7 Dec 2026 by those who wrote the pages, and the owner has not ruled it.",
+   "says": "The source’s words name the western part of a continent, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that “Eastern N. Am.” is drawn as “Canada and the United States”. These words are the mirror of that row and are drawn as it is, by a reading of that ruling which the owner has not ruled himself: Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land."
+  },
+  "Eastern U. S.": {
+   "spellings": [
+    "E. U. S.",
+    "Eastern United States"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "su-USB"
+   ],
+   "by_the_rule_of_names": "USA",
+   "follows": "Western U. S.",
+   "ruled": "not the owner’s ruling: the mirror of the row “Western U. S.”. That words of the same kind follow their row is a reading of the ruling of 7 Dec 2026 by those who wrote the pages, and the owner has not ruled it.",
+   "says": "The source’s words name the eastern part of the United States, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that “Western U. S.” is drawn as “the United States”. These words are the mirror of that row and are drawn as it is, by a reading of that ruling which the owner has not ruled himself: the United States (main part, without Alaska and Hawaii) is filled whole, and no other land."
+  },
+  "Central America": {
+   "drawn": "filled",
+   "fills": [
+    "BLZ",
+    "GTM",
+    "SLV",
+    "HND",
+    "NIC",
+    "CRI",
+    "PAN"
+   ],
+   "by_the_rule_of_names": "sub-central-america",
+   "ruled": "not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it.",
+   "says": "The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama."
+  },
+  "Mainland South America": {
+   "spellings": [
+    "mainland South American"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "ARG",
+    "BOL",
+    "BRA",
+    "su-CHL",
+    "COL",
+    "su-ECD",
+    "su-GUF",
+    "GUY",
+    "PER",
+    "PRY",
+    "SUR",
+    "URY",
+    "VEN"
+   ],
+   "less_what_the_sentence_names": true,
+   "by_the_rule_of_names": "con-south-america",
+   "ruled": "not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it.",
+   "says": "The source’s words give the bird the mainland of a continent, often less the lands that the same sentence excepts. By the rule of names the continent would be filled as the map’s set has it, with the Galápagos and the Falkland Islands. By a reading of those who wrote the pages, which the owner has not ruled, for these words the thirteen lands of the mainland are filled, each whole, less every land that the sentence itself excepts by name: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador (main part), French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela."
+  },
+  "the Guianas": {
+   "spellings": [
+    "Guianas"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "GUY",
+    "SUR",
+    "su-GUF"
+   ],
+   "by_the_rule_of_names": null,
+   "ruled": "not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it.",
+   "says": "The source’s words name three lands by one name, and the map’s set has no area of that name. By a reading of those who wrote the pages, which the owner has not ruled, for these words Guyana, Suriname and French Guiana are filled, each whole, and no other land."
+  },
+  "the Yucatán Peninsula": {
+   "spellings": [
+    "Yucatán Peninsula",
+    "the Yucatan Peninsula",
+    "Yucatan Peninsula"
+   ],
+   "drawn": "filled",
+   "fills": [
+    "MX-YUC",
+    "MX-CAM",
+    "MX-ROO"
+   ],
+   "by_the_rule_of_names": "MX-YUC",
+   "ruled": "not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it.",
+   "says": "The source’s words name a peninsula, and the map’s set has a state that shares its name and is one part of it. By the rule of names that state alone would be filled. By a reading of those who wrote the pages, which the owner has not ruled, for these words the three states of Mexico that lie on the peninsula are filled, each whole: Yucatán, Campeche and Quintana Roo."
+  }
+ },
+ "kinds": {
+  "a land the book calls rare": {
+   "example": "rare in Egypt",
+   "table": "filled: rare is not a straggler",
+   "ruling": "Row 7: filled (rare is not a straggler).",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 7)",
+   "says": "A land of which the source says that the bird is rare, scarce or uncommon there is a place of the bird and is filled. The map’s owner has ruled (7 Dec 2026): “Row 7: filled (rare is not a straggler).” A land stays unfilled only where the source’s own words make the bird a straggler there (“only a straggler”, “has occurred”, “accidental”, one or two birds on record)."
+  },
+  "a visitor of a season": {
+   "example": "an almost annual summer-visitor to Italy",
+   "table": "filled, with the season as the legend's word",
+   "ruling": "Rows 1 to 8 and 10: as [the table] proposes.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (the table of words, row 8)",
+   "open": "The legend has the words Lives, Breeds, Winters and All year, and none for a summer, an autumn or a passage. A winter visitor’s land is filled as “Winters”; which word a summer visitor’s land takes is not ruled.",
+   "says": "A land to which the source has the bird come as a visitor of a season is a place of the bird and is filled. The map’s owner has ruled (7 Dec 2026) that such words are drawn as “filled, with the season as the legend's word”. The legend has a word for winter (“Winters”) and none for a summer, an autumn or a passage: which word such a visitor’s land takes is not ruled, so a fill under “Lives” (or under “Breeds” where the source says that the bird nests there) is no fault by itself, and the line under the map says how the page drew it."
+  }
+ },
+ "rulings": {
+  "a named land": {
+   "words": "Fill a named land whole, as the maps already do, and give the writers that rule.",
+   "ruled": "the owner of the pages, 6 Dec 2026",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "parts": {
+   "words": "Where a sentence names parts, fill the parts; where it names only the land, fill the whole land.",
+   "ruled": "the owner of the pages, 6 Dec 2026",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "a land of Europe": {
+   "words": "A European land is drawn as its main part where the source speaks of the bird in Europe.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (map question 1)",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "a far land": {
+   "words": "A far land named only by an old book is not filled; the book's words stay as a line under the map.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (map question 2)",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "B": {
+   "words": "Keep the map and its line.",
+   "of": "Asked of a map that shows far less than the page says, because only some lands are named one by one in its sources: such a map is kept, with its line.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (B)",
+   "told": [
+    "line"
+   ]
+  },
+  "C": {
+   "words": "Apply it only where the article itself says the bird of that land is counted apart.",
+   "of": "“It”: where an old book’s species took in birds that are counted apart today, a land the article does not name for the bird is not filled for the book.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (C)",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "a part the map cannot draw": {
+   "words": "A part the map can't draw stays unfilled, with the source's words under the map.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (M1)",
+   "read_with": "a small part",
+   "told": [
+    "place",
+    "line"
+   ]
+  },
+  "a small part": {
+   "words": "The owner's Brazil answer and the rule of 6 Dec stand. A small part may be left unfilled, with the line under the map saying which.",
+   "of": "The answer to how the ruling on a part that the map cannot draw is read: a writer fills the land whole for a named part, or leaves it unfilled where the part is small beside the land, and the line under the map says which.",
+   "ruled": "the owner of the pages, 7 Dec 2026 (reading 1)",
+   "told": [
+    "place",
+    "line"
+   ]
   }
  }
 }

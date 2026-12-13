@@ -1,0 +1,675 @@
+{
+ "bird": "Aechmophorus clarkii",
+ "slug": "clarks-grebe",
+ "name": "Clark's Grebe",
+ "sources": {
+  "wikipedia": "Clark%27s_grebe",
+  "wikidata": "Q432327"
+ },
+ "why": [
+  "The lead is the bird as the western grebe’s pale look-alike, counted with it until the 1980s: most of the article is about telling the two apart.",
+  "No book and no row of AnAge: the figures are the article’s three, the map is filled from two sentences alone, and Conservation holds Wikidata’s status and nothing else, because the article has no word on threats."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The pale look-alike",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Until the 1980s, people took this bird for a pale form of the western grebe.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1m",
+      "say": "The two are alike in how big they are, where they live and how they behave.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its back is paler than a western grebe’s, and the white of its face reaches up above the eyes, not just below them.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2m",
+      "say": "In the United States Clark’s grebe has a bill of bright yellow, and the western grebe a greenish-yellow one.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A study of 1979 watched pairs courting and nesting. Pale and dark birds were together much less often than if they had paired by chance.",
+      "on": [
+       "wp:History/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3m",
+      "say": "Even so, the two can breed with each other, and birds that look in between are known.",
+      "on": [
+       "wp:History/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Size",
+       "stat": {
+        "id": "len",
+        "fig": "56–74",
+        "unit": "cm",
+        "as": "56–74 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wingspan",
+       "stat": {
+        "id": "wingspan",
+        "fig": "61",
+        "unit": "cm",
+        "as": "61 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Size",
+        "of": "len"
+       },
+       {
+        "label": "Wingspan",
+        "of": "wingspan",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight",
+        "stat": {
+         "id": "weight",
+         "fig": "720–1,260",
+         "unit": "g",
+         "as": "720–1,260 g",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its neck is long and slender.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1m",
+      "say": "Males and females look nearly alike. What tells them apart best is the slight crest of the male’s head.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It needs water that gives it food and shelter. Usually that is a lake or a suitable wetland.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To breed in the USA and Canada, the grebes tend to pick larger waters and to gather there in big flocks.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It dives for its food, and small fish are what it likes best.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats many other things, as long as they fit its bill: insects, salamanders, crustaceans and polychaete worms.",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Early in the 20th century it passed for a fish specialist, because of what its pellets and stomachs held. By 1962 it was shown to be an opportunist that is less picky than people had thought.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1979 study found that each of the two grebes prefers to nest beside its own kind.",
+      "on": [
+       "wp:History/p6/s1",
+       "wp:History/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1m",
+      "say": "Both are found in the same colonies, but a colony is mostly of one kind or the other.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:History/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "After the young hatch, a male stays with his mate for a few weeks at least.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Courtship and calls",
+   "tiles": [
+    {
+     "line": {
+      "id": "court1",
+      "say": "Before the birds choose a partner and mate, they court in two ceremonies. One is called the rushing ceremony, the other the weed ceremony.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "court1m",
+      "say": "The first is a string of shows and dances with the partner. In the second, one bird offers the other a bundle of weeds; the dances are different then.",
+      "on": [
+       "wp:Reproduction/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court2",
+      "say": "The courting takes place on the spring migration and soon after the birds reach their breeding grounds.",
+      "on": [
+       "wp:Reproduction/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "court2m",
+      "say": "The western grebe’s display is just as elaborate: it is the same one.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court3",
+      "say": "Males without a mate far outnumber the females, so in the end it is the female who decides whether a pair mates.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "court3m",
+      "say": "A bird seems to keep to one mate, but perhaps only for one season, as far as is known.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "To attract a mate, a courting Clark’s grebe gives one long, drawn-out call. The western grebe’s call has two notes.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-NV",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Nevada"
+     }
+    },
+    {
+     "area": "MX-BCN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p3/s1",
+      "from": "Baja California"
+     }
+    },
+    {
+     "area": "MX-SON",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p3/s1",
+      "from": "Sonora"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Arizona, California and Nevada are each filled whole, though the sentence adds in brackets the valley of the lower Colorado River. Sonora is filled whole, though the sentence follows its coast only as far as the south of the state.",
+    "on": [
+     "wp:lead/p2/s2",
+     "wp:Distribution/p3/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. The opening’s words western North America name a region. The lines below are narrower: they speak of the west of Canada and the United States and name single provinces and states. So the map fills only states that a sentence names, of the United States Arizona, California and Nevada, and does not colour the two lands from coast to coast. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+    "of": [
+     "mapw1",
+     "mapw4",
+     "mapw5",
+     "mapw2",
+     "mapw3",
+     "range1",
+     "range2",
+     "range3",
+     "range3m"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "range1",
+      "say": "It breeds inland, on big lakes in the west of North America, and spends the winter on the Pacific coast.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "range1m",
+      "say": "Local groups stay all year in Arizona, Nevada and California, in the valley of the lower Colorado River, and also in central Mexico.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "range2",
+      "say": "British Columbia and Saskatchewan are as far north as it goes. It breeds across a large part of the west of Canada and the USA, between British Columbia and Texas.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "range2m",
+      "say": "It keeps out of the cold: central USA and Canada have it only in summer, when it breeds.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "range3",
+      "say": "In Mexico its range runs south in two strips. One follows the Pacific coast through Baja California, then over the gulf down to southern Sonora. A second strip is inland and higher: it starts at the Big Bend region and runs down central Mexico’s mountains.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "range3m",
+      "say": "The inland strip has the most birds at its southern end, between Jalisco, Puebla and the north of Oaxaca. There the range stops suddenly.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "fun1",
+      "say": "It belongs to an order of birds that is related to flamingos.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "fun2",
+      "say": "A global biodiversity database holds almost 100,000 records for this bird.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "fun2m",
+      "say": "Not one of them is from south of northern Oaxaca, in Mexico.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "name1",
+      "say": "Both its English name and the word clarkii in its scientific name honour John Henry Clark.",
+      "on": [
+       "wp:Etymology_and_common_names/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "name1m",
+      "say": "He was an American surveyor of the 19th century, and a naturalist and collector too.",
+      "on": [
+       "wp:Etymology_and_common_names/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "name2",
+      "say": "Aechmophorus, the name of its genus, is put together from two words of Ancient Greek. It means bearer of a spear point.",
+      "on": [
+       "wp:Etymology_and_common_names/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "name2m",
+      "say": "That points to the bird’s long bill, which is like a dagger.",
+      "on": [
+       "wp:Etymology_and_common_names/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "name3",
+      "say": "People in Mexico know the bird as achichilique pico naranja.",
+      "on": [
+       "wp:Etymology_and_common_names/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "name3m",
+      "say": "Its look-alike, the western grebe, goes by achichilique pico amarillo there.",
+      "on": [
+       "wp:Etymology_and_common_names/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "name4",
+      "say": "George N. Lawrence was the first to describe it, in 1858, as a species of Mexico and California. He called it Podiceps clarkii.",
+      "on": [
+       "wp:History/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "name4m",
+      "say": "Dickerman moved it to the name Aechmophorus clarkii in 1963.",
+      "on": [
+       "wp:History/p5/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "fact": "Trees near the water, which the article says the birds can use for nesting.",
+   "on": [
+    "wp:Habitat/p1/s1"
+   ],
+   "why": "The writer was unsure of it, and no second sentence of the article says where the nest is; left out."
+  },
+  {
+   "fact": "A 1992 work claims a slightly upturned bill, against a straight one in the western grebe.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "The article itself adds that earlier studies did not note it."
+  },
+  {
+   "fact": "Young birds are paler than the greyer young of the western grebe.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "The part Size and look has its four tiles."
+  },
+  {
+   "fact": "Southern birds are smaller than northern ones, whatever their colour.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "Tangled with an older view of which birds are Clark’s grebes; too much for a child’s page."
+  },
+  {
+   "fact": "Mexico’s pale birds reportedly have orange bills, darker ones yellow bills.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "A hearsay of the article’s (“are said to”); the page keeps to the bill as it is in the United States."
+  },
+  {
+   "fact": "In one study area its share among the two grebes grew in three years from around 12% to a third.",
+   "on": [
+    "wp:History/p6/s3"
+   ],
+   "why": "One study area; not a thing a child would repeat."
+  },
+  {
+   "fact": "A name put forward in Spain: achichilique de Clark.",
+   "on": [
+    "wp:Etymology_and_common_names/p2/s2"
+   ],
+   "why": "The Mexican name is enough for Its names."
+  },
+  {
+   "fact": "The type is a smaller bird from a lagoon in Chihuahua, chosen in 1961 among the three birds of 1858.",
+   "on": [
+    "wp:History/p2/s3",
+    "wp:History/p2/s4"
+   ],
+   "why": "A matter for specialists."
+  },
+  {
+   "fact": "Two subspecies were recognised in 1986.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:History/p7/s1"
+   ],
+   "why": "The article gives their names in a list only, and says later workers did not plainly follow them."
+  },
+  {
+   "fact": "A 1992 work claims Central America as a wintering place too.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "The article calls the claim dubious; see doubts."
+  },
+  {
+   "fact": "The bird is missing from the Atlantic coast.",
+   "on": [
+    "wp:Distribution/p3/s3"
+   ],
+   "why": "The sentence stands in the paragraph on Mexico and does not say which land’s coast it means."
+  },
+  {
+   "fact": "A male has several partners in his life.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "Behaviour has its four tiles; the line on one mate for a season says the nearer thing."
+  },
+  {
+   "fact": "Hybrids of the two grebes have bred and had fertile young.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "The lead already says that the two can breed with each other."
+  }
+ ],
+ "not_found": [
+  {
+   "id": "noclutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia’s article as it stood on 28 May 2026, with its lists and its box. Wikidata’s item Q432327 has a litter size of 3.5: a count with a fraction, which a page does not show."
+  },
+  {
+   "id": "nothreats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia’s article as it stood on 28 May 2026, with its box: the box gives a status, and no sentence names a threat to the bird."
+  }
+ ],
+ "doubts": [
+  "Wikidata gives a litter size of 3.5 (a count with a fraction, by its look a mean) and an incubation of 23 days whose only source is a link-only work. Neither is shown; Nesting carries the note that no clutch was found.",
+  "The article says that the bird’s size beside the western grebe’s is confused, and that some works call the pale birds slightly smaller. The page shows the article’s own figures and compares nothing.",
+  "The game card lists Central America among the bird’s continents. The article calls a 1992 claim of wintering there dubious and says no record lies south of northern Oaxaca. The page shows neither the card’s continents nor the claim.",
+  "The map, filled: Arizona, California and Nevada as All year (clause: part, since the sentence adds a river valley in brackets); Baja California (named) and Sonora (an end that joins the other fills) as Lives. Mexico is filled in those two states and not whole, because a sentence names states of it. Baja California is drawn as the state of that name, the smallest area that holds the name, though the sentence may mean the whole peninsula; Baja California Sur is not filled. For a decision.",
+  "The map, not filled: British Columbia, Saskatchewan and Texas are named only as ends of the range and would stand apart from the other fills. Jalisco, Puebla and Oaxaca are the ends of the stretch where the article has the most birds in Mexico; they too would stand apart, so none of the three is filled, although a part of Oaxaca is named. Canada and the USA are not filled whole, because sentences name states and provinces of them. Chihuahua is named only for a specimen. For a decision.",
+  "The map, two ruled words on which no place rests. The opening names the west of North America as where the bird nests; the list of ruled words would draw that as Canada and the main part of the United States, each whole (a row that is not the owner’s own ruling). It is not drawn so: other sentences name provinces and states of the two lands, and the writers’ guide has a land whose parts are named filled in those parts and not whole, the narrower ruling holding where two meet. A second reader of the line under the map, who is given the ruling on parts in its short form, read it sentence by sentence and doubted that reason (round 602); the line now says that the lines under the map are narrower than the opening’s words and name single provinces and states, that only states which a sentence names are filled, and that the two lands are not coloured from coast to coast. Central America is named only in a claim that the article calls dubious, a hedge, and is not filled. For a decision: whether the row should be drawn here.",
+  "The map, a part the set has and that was not used. One sentence has the birds breed over much of the two countries’ west. The set has a West of the United States and a Western Canada, but its West takes in Alaska and Hawaii, which no sentence names for the bird; so neither region is filled, and the breeding range is told in the lines only. For a decision.",
+  "The map, three places for one row of names. Arizona, California and Nevada first stood as one place under the sentence’s own row of the three names. The record of that place’s reading then held a row of five words of the article: the three names, and after them the first word of the fixed words that follow in the record, which is also the next word of the sentence. The checker refuses such a reading, so each state now has a place of its own. The old reading of round 601 stays in the bird’s file until the readings are written again in the form that is handed over.",
+  "The article says trees near the water are used for nesting. The writer was unsure of that and left it out; nothing else in the article says where the nest is.",
+  "The article reports two views of what the species is: an older one that kept the name for small birds of Mexico, and the one of 1992 for the pale birds of the United States and Canada. The page keeps to the marks the article gives for birds in the United States.",
+  "No sentence of the article was found that speaks of a Red List status.",
+  "Wikipedia’s box gives the same status as Wikidata (Least Concern, with the mark IUCN 3.1) and no year; it is no sentence, so it is not cited and not listed among the sentences read for a status."
+ ],
+ "status_read": []
+}

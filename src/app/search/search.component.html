@@ -7,17 +7,15 @@
 <div class="fieldrow" #fieldRow [class.is-docked]="docked()" [class.filters-open]="filtersOpen()">
   <div class="fieldrow-in">
     <div class="perch" role="search" (keydown)="onKeyDown($event)">
-      <span class="typed" appAnalyticsEvent="Main search">
-        <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
-          [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
-          aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
-        @if (query.main) {
-          <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
-            (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
-            <mat-icon>close</mat-icon>
-          </button>
-        }
-      </span>
+      <input #mainInput class="main-field" type="text" autocomplete="off" spellcheck="false" enterkeyhint="search" appCount="search-typed"
+        [attr.placeholder]="words('Search birds and bonus cards')" [attr.aria-label]="words('Search birds and bonus cards')"
+        aria-describedby="main-search-hint" [(ngModel)]='query.main' (ngModelChange)="onQueryChange('field')">
+      @if (query.main) {
+        <button type="button" class="fieldbtn" appLabel="Clear" appCount="search-cleared"
+          (click)="query.main=''; onQueryChange('field'); mainInput.focus()">
+          <mat-icon>close</mat-icon>
+        </button>
+      }
       <!-- Always in the page, and drawn only while it has something to do, so that the keyboard can
            be handed back to it when the filters it opened are closed again. -->
       <button #dockToggle type="button" class="dockbtn" aria-controls="site-filters" aria-expanded="false"
@@ -42,7 +40,7 @@
       (click)="toggleFilters(rowToggle)"><span [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></span><ng-container
         [ngTemplateOutlet]="howMany"></ng-container></button>
     <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
-    <button type="button" class="textbtn row-reset" appAnalyticsEvent="Reset filter" appCount="filter-reset"
+    <button type="button" class="textbtn row-reset" appCount="filter-reset"
       (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
   </div>
   <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
@@ -201,7 +199,7 @@
             <h3 id="fg-bonus" appWords="Fits a bonus card"></h3>
             <span class="now" [class.is-set]="of('bonus').length"><app-filter-chips [line]="true" [set]="of('bonus')"></app-filter-chips></span>
           </div>
-          <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
+          <mat-form-field appearance="fill" class="long-field" [class.by-keys]="bonusByKeys()">
             <mat-label>
               <picture>
                 <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
@@ -282,7 +280,7 @@
           <!-- A button that is a switch: on while the rulings are in the list. Its name is its count
                and "Official rulings", in that order, and its tooltip, which says what the next press
                does, is its description. It says "on" and "off" and not "pressed". -->
-          <button type="button" role="switch" appAnalyticsEvent="Toggle rulings" appCount="filter-rulings" class="switch rulings-toggle"
+          <button type="button" role="switch" appCount="filter-rulings" class="switch rulings-toggle"
             [attr.aria-checked]="!!query.stats.rulings" (click)="toggleRulings()" (keydown.enter)="once($event)"
             [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
             <span class="switch-n">{{rulingCards | async}}</span>
@@ -294,7 +292,7 @@
                (store/fan-art-filter.ts): no room, no Tab stop and no word for a screen reader. -->
           @if (hasFanArtFilter) {
             <div class="fan-art-wrapper">
-              <span appAnalyticsEvent="Toggle fan art" class="switch fan-art-toggle" role="button" tabindex="0"
+              <span class="switch fan-art-toggle" role="button" tabindex="0"
                 [attr.aria-pressed]="!!query.fanArt"
                 (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
                 (keydown.space)="$event.preventDefault(); toggleFanArt()"
@@ -318,7 +316,7 @@
                 <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
                 @for (pack of assetPacks; track pack) {
                   <mat-option class="assetPack-option"
-                    [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value" appCount="bird-display" [countOf]="pack.value">
+                    [value]="pack.value" appCount="bird-display" [countOf]="pack.value">
                     <span [appWords]="pack.display"></span>
                   </mat-option>
                 }
@@ -332,7 +330,7 @@
       <div class="dock">
         <button type="button" class="btn primary show-cards" appCount="filters-show-cards" (click)="showCards()"
           [appEnglish]="showEnglish()">{{ showLine() }}</button>
-        <button type="button" class="textbtn dock-reset" appAnalyticsEvent="Reset filter" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
+        <button type="button" class="textbtn dock-reset" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
           (click)="clearFilter()" appTip="Reset all filters (except expansions)"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
       </div>
     </aside>
@@ -348,9 +346,6 @@
           <!-- The one line of a first visit about its language, above the chips in the row's box. -->
           <app-first-visit (pick)="languageChange($event)"></app-first-visit>
         </app-understood>
-        <!-- The cookie question of a first visit (app.component.html). It is laid out here, after the
-             row of chips, so that the two can never share room. -->
-        <ng-content select="app-consent"></ng-content>
       </div>
       <!-- The list (app.component.html). -->
       <ng-content></ng-content>

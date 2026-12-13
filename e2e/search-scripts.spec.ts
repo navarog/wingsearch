@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, firstPage } from './fixtures'
 
 // The text search in a script other than the Latin one, on the build. The index used to know the
 // letters a to z and no others: a Japanese word was no word, and a Ukrainian word with an о in it was
@@ -75,7 +75,7 @@ async function openIn(page: Page, baseURL: string, language: string) {
   ])
   await page.goto('./')
   await expect(page.locator('html')).toHaveAttribute('lang', language)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
 }
 
@@ -160,7 +160,7 @@ test('a Japanese name is found by its start and by letters inside it, and a text
   expect(names.length).toBeGreaterThan(FIRST_SCREEN)
   await ask(page, 'この鳥', { birds: names.length, hummingbirds: 0, bonus: 0 })
   const listed = await shown(page)
-  expect(listed.length).toBe(FIRST_SCREEN)
+  expect(listed.length).toBe(firstPage(page))
   expect(listed.filter(name => !names.includes(name)), 'cards on screen whose text does not have the characters').toEqual([])
 })
 
@@ -174,25 +174,25 @@ test('an English word finds the cards it found, in their order', async ({ page }
   const hummingbirds = named('hummingbirds.json', 'Common name')
   const bonus = named('bonus.json', 'Bonus card')
   const nameOf = (id: number) => birds.get(id) || hummingbirds.get(id) || bonus.get(id)
-  expect(ids.length).toBeGreaterThan(18)
+  expect(ids.length).toBeGreaterThan(firstPage(page))
   expect(ids.map(nameOf).filter(name => !name)).toEqual([])
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'tuck', {
     birds: ids.filter(id => birds.has(id)).length,
     hummingbirds: ids.filter(id => hummingbirds.has(id)).length,
     bonus: ids.filter(id => bonus.has(id)).length,
   })
-  // The first screen of the list: the first eighteen, as they were.
-  expect(await shown(page)).toEqual(ids.slice(0, 18).map(nameOf))
+  // The first page of the list, as its cards were and in their order.
+  expect(await shown(page)).toEqual(ids.slice(0, firstPage(page)).map(nameOf))
 })
 
 test('a Cyrillic word finds nothing among the English cards', async ({ page }) => {
   // It used to find nearly every card, here as in every language: no English card has the letters.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'чорновола', { birds: 0, hummingbirds: 0, bonus: 0 })
   await expect(tiles(page)).toHaveCount(0)

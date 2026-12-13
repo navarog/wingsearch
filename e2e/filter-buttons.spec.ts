@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, closeFilters, showList, filtersButton, filtersFrame, countTile } from './fixtures'
 import { Group, chipsSay, filtersForm, group, groupSays, rangeField, setChip, setChips, tile, tileName } from './filter-controls'
-import { QUESTION } from './count-lines'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The groups of tiles among the filters. A player who wants the birds with a yellow power clicks
@@ -303,7 +302,7 @@ test('what the old way reached with one click is reached by keeping the others',
 // tile of its own, and a click on the beak that is on takes the filter off, as in every other group.
 test('the beaks keep the one that was clicked, and "Neither" lists the birds whose beak points neither way', async ({ page }) => {
   const neither = BIRDS.filter(bird => bird['Beak direction'] === 'N')
-  expect(neither.length).toBe(29)
+  expect(neither.length).toBe(30)
   await openPanel(page)
 
   await tile(page, LEFT).click()
@@ -957,13 +956,9 @@ test.describe('an address from before', () => {
   })
 })
 
-// A first visit has the cookie question on the page, above the list: beside the filters in a wide
-// window, and out of sight with the list while the filters stand in the list's place. Every tile
-// here must take its own taps with the question still unanswered: a point at the middle of each
-// belongs to that tile. So must every chip of what is set: the chips are drawn with the list,
-// above the question.
-test.describe('with the cookie question unanswered', () => {
-  const question = (page: Page) => page.getByRole('region', { name: QUESTION })
+// Every tile here must take its own taps on a first visit: a point at the middle of each belongs
+// to that tile. So must every chip of what is set: the chips are drawn with the list.
+test.describe('on a first visit', () => {
   /** Two colours, two foods, a nest and a beak, and what the chip of each says, in the chips' order. */
   const CLICKED = ['yellow power', 'pink power', 'fish', 'seed', 'platform nest', LEFT]
   const SET = ['seed', 'fish', 'platform nest', 'pink power', 'yellow power', 'beak facing left']
@@ -993,11 +988,7 @@ test.describe('with the cookie question unanswered', () => {
   async function everyTileTakesItsTaps(page: Page) {
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
-    await expect(question(page)).toBeVisible()
     await openFilters(page)
-    // Beside the filters the question stays in sight; in the list's place the filters stand where it was.
-    if (beside(page)) await expect(question(page)).toBeVisible()
-    else await expect(question(page)).toBeHidden()
     // 39 tiles, the six with the counts of the list among them.
     expect(await missed(page.locator(TILES)), 'as the filters open').toEqual({ checked: 39, found: [] })
 
@@ -1005,10 +996,8 @@ test.describe('with the cookie question unanswered', () => {
     for (const name of CLICKED) await tile(page, name).click()
     await expect.poll(() => pressed(page, CLICKED)).toEqual(CLICKED)
     expect(await missed(page.locator(TILES)), 'with a tile on in each of them').toEqual({ checked: 39, found: [] })
-    // The chips are drawn with the list, and the question is there with them: beside the filters,
-    // or back with the list once the filters are hidden.
+    // The chips are drawn with the list: beside the filters, or back with the list once the filters are hidden.
     await showList(page)
-    await expect(question(page)).toBeVisible()
     await expect.poll(() => chipsSay(page)).toEqual(SET)
     expect(await missed(setChips(page)), 'with a chip for each filter that is set').toEqual({ checked: SET.length, found: [] })
 
@@ -1019,9 +1008,6 @@ test.describe('with the cookie question unanswered', () => {
     }
     await expect.poll(() => pressed(page, [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS])).toEqual([])
     await expect.poll(() => address(page)).toBe('')
-    // The question is still there, unanswered.
-    await expect(question(page)).toBeVisible()
-    await expect(question(page)).toHaveCount(1)
   }
 
   test('every tile, and every chip of what is set, takes its own taps', async ({ page }) => {
@@ -1059,15 +1045,15 @@ test.describe('with the cookie question unanswered', () => {
       await showList(page)
       for (const says of SET) await expect(setChip(page, says), `the chip "${says}" at ${width}px`).toBeVisible()
       expect(await missed(setChips(page)), `the chips at ${width}px`).toEqual({ checked: SET.length, found: [] })
-      // A chip never covers the middle of another control: of the row with the count, of the
-      // question, or of the filters beside the list.
+      // A chip never covers the middle of another control: of the row with the count, or of the
+      // filters beside the list.
       const tags = await setChips(page).evaluateAll(chips => chips.map(chip => {
         const { left, right, top, bottom } = chip.getBoundingClientRect()
         return { left, right, top, bottom }
       }))
       const covered = await page.evaluate(tags => {
         const others = Array.from(document.querySelectorAll(
-          'app-search .found > button, app-search .found h1, app-search app-consent button, app-search aside.filters button, '
+          'app-search .found > button, app-search .found h1, app-search aside.filters button, '
           + 'app-search aside.filters input, app-search aside.filters mat-form-field'))
         return others.filter(el => {
           const box = el.getBoundingClientRect()

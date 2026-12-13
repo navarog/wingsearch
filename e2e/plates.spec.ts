@@ -4,11 +4,10 @@ import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/te
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
-import { QUESTION } from './count-lines'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // what a visitor who has chosen nothing is shown, and the last option of the "Bird display" select
@@ -60,8 +59,8 @@ const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard Un
 const OYSTERCATCHER = { id: 9, credit: 'John Gerrard Keulemans · 1896' }
 // A hummingbird with a plate. Hummingbird cards print no beak direction.
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
-// The Coppersmith Barbet: its page is one of the few on which the plate's column is the tallest of
-// the three where that column is 320px wide (in English on 37 of the pack's cards, by the most here).
+// The Coppersmith Barbet: a page that has little beside its plate, so that the plate's column is
+// taller than the parts beside it.
 const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
@@ -366,7 +365,7 @@ async function visitAgain(page: Page) {
   await expect(page).toHaveURL(url => !url.searchParams.has('find'))
   await page.evaluate(() => window.scrollTo(0, 0))
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 }
 
 /** The language file's words for the pack's strings. A string nobody has translated shows in English. */
@@ -375,7 +374,7 @@ async function wordsOf(request: APIRequestContext, language: string) {
   return (string: string): string => other[string]?.Translated || string
 }
 
-/** Shows the site in `language`, which is kept in a cookie and only read once the banner has been answered. */
+/** Shows the site in `language`, which is kept in a cookie. */
 async function setLanguage(context: BrowserContext, baseURL: string, language: string) {
   if (language === 'en') return
   const { hostname } = new URL(baseURL)
@@ -412,9 +411,7 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   const seen = watch(context)
   const withPlate = new Set(Object.keys((await (await request.get('assets/data/plates.json')).json()).plates))
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeVisible()
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
   // The first 18 cards, each looked at where it stands: the plate where the bird has one, with the
@@ -484,8 +481,7 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none').not.toContain(String(BOOBY.id))
   expect(seen.credits.length, 'the credits file is fetched once, by the page of the bird that has a plate').toBe(1)
   expect(seen.sources).toEqual([])
-  // The question is still there to answer, and nothing was kept.
-  await expect(question).toBeVisible()
+  // Nothing was kept.
   expect(await context.cookies()).toEqual([])
 })
 
@@ -497,7 +493,7 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
   await chose(context, baseURL, 'silhouette')
   const seen = watch(context)
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await expect(packField(page)).toHaveText('Silhouettes')
   // The plates had a switch and a question mark of their own here.
@@ -508,7 +504,8 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
 
   // More than the first screen: three more pages of the grid. No card of them is painted with a
   // plate, and nothing of the pack is asked for.
-  for (const count of [36, 54, 72]) {
+  // Three pages of cards more, each made up to whole rows as the first is.
+  for (const count of [2, 3, 4].map(pages => pages * firstPage(page))) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await expect(tiles(page)).toHaveCount(count)
   }
@@ -557,7 +554,7 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
 
 test('the "Bird display" list offers the silhouettes first and the historical plates last, which is what is chosen', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openPackList(page)
 
   await expect(page.getByRole('option')).toHaveText(['Silhouettes', 'Robbie\'s birds', PLATES_NAME])
@@ -633,7 +630,7 @@ for (const language of ['en', 'de'] as const) {
       const words = await wordsOf(request, language)
       await setLanguage(context, baseURL, language)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // The field of the panel names what is shown, in the site's language.
       await openFilters(page)
       await expect(packField(page)).toHaveText(words(PLATES_NAME))
@@ -730,12 +727,12 @@ test('after a reload, the field and the list name the plates in the site\'s lang
     const names = ['Silhouettes', 'Robbie\'s birds', words(PLATES_NAME)]
     await setLanguage(context, baseURL, 'de')
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
 
     await page.reload()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(languageName(page)).toHaveText('Deutsch')
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
@@ -759,7 +756,7 @@ test('the field and the list follow a change of language made in the same panel'
     return names.map(name => name.trim())
   }
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await expect(packField(page)).toHaveText(PLATES_NAME)
 
@@ -1205,9 +1202,8 @@ test('a plate whose painted scene was left out says that it was edited, on its p
 // American Coot's of the first. Two more plates have a sentence after their ground that no plate of
 // the pack had before them: the Double-Crested Cormorant's, that the book's name for the bird was
 // first given to another bird, and the Orange-Breasted Bunting's, that the source states no rights.
-// A visitor who has not answered the cookie question has the question on the page too, so
-// each of them is tried there: at 1280x800, at a width between 850 and 1100px where the question is
-// pulled up under the closed panel, and at 390x844. Every line of the credit under the plate, its
+// Each of them is tried on a first visit: at 1280x800, at a width between 850 and 1100px,
+// and at 390x844. Every line of the credit under the plate, its
 // link and its button, and the lines of the bird's row in the list are hit at their middle, line by
 // line, and have to be what is there.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
@@ -1217,14 +1213,12 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     { ...CORMORANT, kind: ', on a plate whose book gives the bird another bird\'s name', scene: [] as string[], after: [] as string[] },
     { ...BUNTING, kind: ', on a plate whose source states no rights', scene: [] as string[], after: [] as string[] },
   ]) {
-    test(`with the cookie question unanswered, every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
+    test(`on a first visit every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
     async ({ page, context, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: QUESTION })
-      await expect(question).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // A visitor who has chosen nothing is shown the plates.
       const tile = await find(page, bird.scientific)
       await expect(art(tile)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
@@ -1279,10 +1273,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await creditsList(page).getByRole('button', { name: 'Close' }).click()
       await expect(creditsList(page)).toHaveCount(0)
 
-      // The question is still there to answer once the page is closed, and nothing was kept.
+      // Nothing was kept.
       await page.keyboard.press('Escape')
       await expect(dialog).toHaveCount(0)
-      await expect(question).toBeVisible()
       expect(await context.cookies()).toEqual([])
     })
   }
@@ -1318,11 +1311,10 @@ test('on a phone the page\'s plate is put in when its place comes into view: the
 
 // The file of credits is fetched when the first plate is shown, so on a card's own address it
 // arrives after the page is drawn. The plate's place is there from the start, and where the plate
-// has a column of its own (from 1200px) the room of its credit is too: that column is often the
-// tallest of the three, and without the room the bonus cards and the rulings under it moved down
-// when the credit came. Below 1200px the plate comes after everything the card says. On most pages
-// nothing is under it there and no room is held; a page that goes on with the bird side holds the
-// room of the 270px column there too (e2e/bird-side.spec.ts).
+// has a column of its own (from 860px, in the page's container "Bird") the room of its credit is
+// too: without the room what stands under the column moved down when the credit came. Below 860px
+// the plate comes after the fan art. On most pages nothing is under it there and no room is held;
+// a page that goes on with the bird side holds the column's room there too (e2e/bird-side.spec.ts).
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -1336,20 +1328,19 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         await route.continue()
       })
       /** Where every part of the sheet begins and how tall the sheet is, from the sheet's own top. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
           frame: sheet.querySelector('app-page-plate .frame').getBoundingClientRect().height,
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
       // A bird with a short text beside its card, a bird with a long credit, the bird with the
       // longest (a plate from a book, with a sentence after its ground), one whose library is named
-      // by a citation, a hummingbird, and the Coppersmith Barbet: from 1424px the plate's column is
-      // wider and seldom the tallest, and on its page it is, by the most.
+      // by a citation, a hummingbird, and the Coppersmith Barbet, whose page has little beside its plate.
       for (const id of [GRACKLE.id, 497, WOODPECKER.id, TOUCAN.id, WOODSTAR.id, BARBET]) {
         await page.goto(`card/${id}`)
         const dialog = page.getByRole('dialog')
@@ -1376,7 +1367,7 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 
 // The room held for a credit is the height of the longest one, so no credit may be taller: it
 // would push down what is under the column after all. The longest credits, in every language
-// that has words for them, at both widths of the plate's column.
+// that has words for them, in the plate's column, at the least window that has it and at a wide one.
 //
 // A test a language: none is long, and a red one names its language. A language's first card is
 // loaded from its address. The page then goes on to each next card the way Back and Forward do,
@@ -1384,9 +1375,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 // the other size (open-page.ts says why those are the same looks as a load for each). A card is
 // first seen in the window the card before it was left in, so each column is the first for some
 // cards and the second for the others.
-const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+const COLUMNS = [[860, 800, 320], [1424, 900, 320]]
 for (const language of WORDED) {
-  test(`the room held for a credit beside the card is enough for the longest credits, in a column 270px and 320px wide (${language})`,
+  test(`the room held for a credit in the plate's column is enough for the longest credits, at 860px and at 1424px of window (${language})`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
       // 10 s for the language's one load and a second a look, which is a card in a column. On 7 Dec 2026
@@ -1422,7 +1413,7 @@ for (const language of WORDED) {
           expect(room.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
           expect(room.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
           if (room.taken > room.held + 0.5 || room.lines > room.held + 0.5)
-            found.push(`card ${id} in ${language}, in a column ${column}px wide: `
+            found.push(`card ${id} in ${language}, in a window ${COLUMNS[window][0]}px wide: `
               + `a credit ${Math.round(room.lines)}px tall in ${room.held}px`)
         }
       }
@@ -1510,7 +1501,7 @@ for (const language of ['en', 'de'] as const) {
 
       await setLanguage(context, baseURL, language)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(page.getByRole('dialog')).toHaveCount(0)
 
       // The silhouettes and the plates, each picked by hand: no note. Robbie's birds: their note.
@@ -1546,7 +1537,7 @@ for (const language of ['en', 'de'] as const) {
 // icon goes, a bird with five or six eggs left it no room and it ran into the power text.
 test('the printed beak direction stays clear of the eggs, the wingspan and the power text on a bird with six eggs', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const tit = await find(page, COAL_TIT.scientific)
   await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${COAL_TIT.id}\\.webp`))
@@ -1570,7 +1561,7 @@ test('the printed beak direction stays clear of the eggs, the wingspan and the p
 // that can be seen, two beak icons say "both ways", which scores the opposite.
 test('a bird that faces neither way shows both beak icons, faded, under a stroke thick enough to see', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const owl = await find(page, BARN_OWL.scientific)
   await expect(art(owl)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${BARN_OWL.id}\\.webp`))
@@ -1591,12 +1582,10 @@ test('a bird that faces neither way shows both beak icons, faded, under a stroke
   expect(look.icon, 'the icons are faded').toBeLessThan(0.6)
 })
 
-// Kept in the `assetPack` cookie, which like every preference is only written once the cookie
-// question has been answered, either way. What is stored is a choice that is not what a visitor
+// Kept in the `assetPack` cookie, from the pick on. What is stored is a choice that is not what a visitor
 // who chose nothing sees: the silhouettes are stored like any other pack, and the plates are not.
 test('the choice is remembered on the device, both ways', async ({ page, context }) => {
   await page.goto('./')
-  await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
   await expect(platesInGrid(page).first()).toBeVisible()
   // The silhouettes: no note, no plate left on the page, and the choice is kept.
   await choosePack(page, 'Silhouettes')
@@ -1636,7 +1625,7 @@ for (const [pack, name, folder] of [['plates', PLATES_NAME, 'birds-plates'], ['r
   }) => {
     await chose(context, baseURL, pack)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.getByRole('dialog')).toHaveCount(0)
     // American Robin has a plate and one of Robbie's drawings.
     const robin = await find(page, ROBIN.scientific)
@@ -1647,50 +1636,22 @@ for (const [pack, name, folder] of [['plates', PLATES_NAME, 'birds-plates'], ['r
   })
 }
 
-test('before the cookie question is answered, the choice lasts for the visit only', async ({ page, context }) => {
-  await page.goto('./')
-  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-  await expect(platesInGrid(page).first()).toBeVisible()
-  await choosePack(page, 'Silhouettes')
-  await expect(page.getByRole('dialog')).toHaveCount(0)
-  // The list in whole pages of cards: its first, and those it took while the page was brought to
-  // the field. Beside the filters the list takes a page at a small scroll. None is a plate.
-  await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(18)
-  expect(await tiles(page).count() % 18, 'cards in the list beyond whole pages of eighteen').toBe(0)
-  await expect(platesInGrid(page)).toHaveCount(0)
-  expect(await context.cookies()).toEqual([])
-
-  // The next visit is a visit of someone who has chosen nothing.
-  await visitAgain(page)
-  await expect(platesInGrid(page).first()).toBeVisible()
-  await openFilters(page)
-  await expect(packField(page)).toHaveText(PLATES_NAME)
-  expect(await context.cookies()).toEqual([])
-})
-
-// On a first visit the cookie question is part of the page: above the first row of cards, under the
-// row with the count of cards, at every width. Whatever it lay
-// over would lose its presses to it, and no other test of this file would notice: they answer the
-// question first, or press where it is not. So this walks, with the question unanswered, the way a
+// This walks, on a first visit, the way a
 // visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
 // it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
 // three options, the note of Robbie's birds, the cards that show a plate with the printed beak
 // direction on them, the page's plate with its credit (the link to the scan's page and, where the
 // scan is under a licence that asks for credit, the link to the licence's text), the list of
-// credits, which the page leads to, with the same links in its rows, and the question's own two
-// buttons, beside the open filters (or, where the filters stand in the list's place, once the list
-// is shown again) and again at the end. (The footer's line about the pictures and its
+// credits, which the page leads to, with the same links in its rows. (The footer's line about the pictures and its
 // button are tried in default-display.spec.ts.) For each it asks the browser what a press would land on, at the part's middle and just
 // inside each of its four edges (two things that overlap by a part can each still own their
-// middle: a question that stood too low would lie over a strip along the upper edge of the first
-// row of cards), as the part stands and again scrolled to the lower edge of the window, which is
+// middle), as the part stands and again scrolled to the lower edge of the window, which is
 // where scrolling down to it, or tabbing to it, leaves it. Then it presses the part there for
 // real, at its middle, with the mouse or with a finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
 // does. Some presses would end the walk, so that listener stops them once it has heard them: a
-// link to a scan's page or to a licence's text would open another site in a new tab, and either
-// button of the question would answer it. Every other press goes on to do what it does, and the
+// link to a scan's page or to a licence's text would open another site in a new tab. Every other press goes on to do what it does, and the
 // walk checks that.
 interface Walk {
   describe: (el: Element | null) => string
@@ -1712,8 +1673,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await page.addInitScript(() => {
     const walk: Walk = {
       describe: el => !el ? 'nothing'
-        : `<${el.tagName.toLowerCase()}${typeof el.className === 'string' && el.className ? ` class="${el.className}"` : ''}>`
-          + (el.closest('app-consent') ? ', a part of the cookie question' : ''),
+        : `<${el.tagName.toLowerCase()}${typeof el.className === 'string' && el.className ? ` class="${el.className}"` : ''}>`,
       wanted: null,
       landed: null,
     }
@@ -1832,7 +1792,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     // The mouse goes on, as a visitor's does. Left on Reset, or on the Fan Art toggle, it keeps
     // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
     // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
-    // (known, and another matter than the question: the tooltip goes when the mouse does).
+    // (known: the tooltip goes when the mouse does).
     if (!hasTouch) await page.mouse.move(0, 0)
     // A tap brings such a tooltip up as well, for a tenth of a second: the browser sends a
     // mouse's events after a tap, and the tests' phone has a desktop's user agent, by which
@@ -1847,9 +1807,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   }
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: QUESTION })
-  await expect(question).toBeVisible()
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
   // credits (the test asks for it, not the page): their credits have a second link.
   const credits: Record<string, { licence?: unknown }> = (await (await page.request.get('assets/data/plates.json')).json()).plates
@@ -1864,13 +1822,6 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await openFilters(page)
   await page.evaluate(() => document.fonts.ready)
   await reach(field, 'the "Bird display" field')
-  // The question stands above the list. Beside the open filters it is in sight, and its buttons are
-  // its own there too; where the filters stand in the list's place it is out of sight with the list,
-  // and its buttons are tried once the list is shown again.
-  const besideTheList = page.viewportSize().width >= FILTERS_BESIDE
-  const answers = ['Accept', 'Decline'].map(name => ({ name, button: question.getByRole('button', { name }) }))
-  if (besideTheList) for (const { name, button } of answers) await reach(button, `the cookie question beside the open filters: ${name}`)
-  else await expect(question).toBeHidden()
   await picture('field')
   await expect(fanArt, 'the Fan Art toggle is in the panel').toHaveCount(FAN_ART_FILTER ? 1 : 0)
   if (FAN_ART_FILTER) {
@@ -1913,11 +1864,28 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   // the others.
   await showList(page)
   await page.evaluate(() => window.scrollTo(0, 0))
+  // A card of the list is painted once it has been near the screen, and on a phone a visit begins
+  // with some of the first 18 far from it: of their nine rows five are near, with a card's name
+  // under each card. So the cards that still wait are brought near once, by a scroll to the
+  // eighteenth, and the page is put back to its top: the walk then has every card of the first 18
+  // that has a plate, at every size. The list takes its next cards at that scroll, under the
+  // first 18, which stay where they stood.
+  const waiting = () => page.locator('.card-grid .card-tile:nth-child(-n+18) .content-wrapper')
+    .evaluateAll(cards => cards.filter(card => !/\/cards\/birds/.test(card.getAttribute('style') ?? '')).length)
+  if (await waiting()) {
+    const tops = () => page.locator('.card-grid .card-tile:nth-child(-n+18)')
+      .evaluateAll(tiles => tiles.map(tile => Math.round(tile.getBoundingClientRect().top + scrollY)))
+    const stood = await tops()
+    await page.locator('.card-grid .card-tile:nth-child(18)').scrollIntoViewIfNeeded()
+    await expect.poll(waiting, 'cards of the first 18 that still wait for their picture').toBe(0)
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await expect.poll(() => page.evaluate(() => scrollY)).toBe(0)
+    expect(await tops(), 'where the first 18 cards stand, after the scroll to the eighteenth and back').toEqual(stood)
+  }
   await expect(platesInGrid(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
-  if (!besideTheList) for (const { name, button } of answers) await reach(button, `the cookie question with the list shown again: ${name}`)
-  // Of the first 18, which a visit begins with (the list may have grown on the way here), the cards
-  // that are painted with a plate: a card of the list is painted once it has been near the screen.
+  // Of the first 18, which a visit begins with (the list has grown on the way here where it was
+  // scrolled), the cards that are painted with a plate.
   const withPlate = page.locator('.card-grid .card-tile:nth-child(-n+18) mat-card')
     .filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
   const cards = await Promise.all((await withPlate.all()).map(async card => ({
@@ -1968,9 +1936,6 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
   await press(list.getByRole('button', { name: 'Close' }), 'the list of credits over the page: Close')
   await expect(list).toHaveCount(0)
-  // Behind the page the question is still there. Not asked for by its role: behind an open dialog
-  // the page is hidden from a screen reader, and the question with it.
-  await expect(page.locator('app-consent button')).toHaveCount(2)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   // A second page, opened by a press on the card itself: the first of these cards whose scan is
@@ -1989,27 +1954,25 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // The question's own two buttons take their presses too, and nothing on the way has answered it.
-  for (const { name, button } of answers) await press(button, `the cookie question: ${name}`, true)
-  await expect(question).toBeVisible()
   expect(context.pages().length, 'tabs: a press on a link to a scan was not followed').toBe(1)
-  expect(await context.cookies(), 'cookies written on the way').toEqual([])
+  // The last pick was the plates, which are stored as nothing.
+  expect(await context.cookies(), 'cookies kept at the end of the way').toEqual([])
   return checked
 }
 
 for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
-  test(`with the cookie question unanswered, everything the plates add takes its own press, at ${width}x${height}`,
-    async ({ page, context, hasTouch, isMobile, guard }) => {
+  test(`on a first visit everything the plates add takes its own press, at ${width}x${height}`,
+    async ({ page, context, hasTouch, isMobile }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
       test.setTimeout(120_000)
       await page.setViewportSize({ width, height })
       const checked = await expectEverythingOfThePackTakesItsPress(page, context, hasTouch)
-      expect(guard.blockedAnalytics, 'requests to an analytics host').toEqual([])
       // Enough parts were on screen as they stood for that half of the walk to mean something.
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
       expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
-      // One of the presses is the Fan Art toggle's, while the site has that filter.
-      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 20 : 19)
+      // One of the presses is the Fan Art toggle's, while the site has that filter. The walk made two
+      // presses more while the site asked a cookie question: the question's two buttons.
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 18 : 17)
     })
 }
 
@@ -2017,7 +1980,7 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
 test('choosing another display changes no search result, and Reset leaves the choice alone', async ({ page }) => {
   const titles = () => tiles(page).locator('.title').allTextContents()
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(platesInGrid(page).first()).toBeVisible()
   const before = { titles: await titles(), birds: await birdCount(page) }
   const hawks = async () => {
@@ -2030,7 +1993,7 @@ test('choosing another display changes no search result, and Reset leaves the ch
   await choosePack(page, 'Silhouettes')
   expect(await hawks()).toEqual(hawksBefore)
   await searchBox(page).fill('')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect({ titles: await titles(), birds: await birdCount(page) }).toEqual(before)
   await expect(platesInGrid(page)).toHaveCount(0)
 
@@ -2040,9 +2003,9 @@ test('choosing another display changes no search result, and Reset leaves the ch
   // a scroll near the list's end: the list may take its second page with it. So the list is held to
   // being the whole list from its first card, in whole pages, and not to its first page alone.
   await page.getByRole('button', { name: 'Reset all filters' }).click()
-  await expect.poll(async () => (await titles()).slice(0, 18), 'the list\'s first page after Reset').toEqual(before.titles)
+  await expect.poll(async () => (await titles()).slice(0, before.titles.length), 'the list\'s first page after Reset').toEqual(before.titles)
   expect(await birdCount(page), 'birds in the list after Reset').toBe(before.birds)
-  expect([18, 36], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
+  expect([firstPage(page), 2 * firstPage(page)], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
   await expect(platesInGrid(page)).toHaveCount(0)
   await expect(packField(page)).toHaveText('Silhouettes')
   await openPackList(page)

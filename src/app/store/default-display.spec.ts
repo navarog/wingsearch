@@ -4,7 +4,6 @@ import { MatDialog } from '@angular/material/dialog'
 import { Router } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { NEVER } from 'rxjs'
-import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
 import { SearchComponent } from '../search/search.component'
 import { TranslatePipe } from '../translate.pipe'
@@ -64,7 +63,6 @@ describe('the bird display a visitor is shown', () => {
         provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
         CookiesService,
         { provide: MatDialog, useValue: dialog },
-        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'setLanguage']) },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         { provide: Router, useValue: { events: NEVER } },
         { provide: ChangeDetectorRef, useValue: jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck']) },
@@ -86,7 +84,7 @@ describe('the bird display a visitor is shown', () => {
   afterEach(() => expect(pictures()[1]).toBe(`assets/cards/birds/${booby}.webp`))
 
   describe('for a visitor who never chose', () => {
-    it('is the plates while the cookie question is unanswered, with nothing opened and nothing stored', () => {
+    it('is the plates on a first visit, with nothing opened and nothing stored', () => {
       load()
 
       expect(storeStartsWith()).toBe('plates')
@@ -98,8 +96,9 @@ describe('the bird display a visitor is shown', () => {
       expect(document.cookie).toBe('')
     })
 
+    // A browser can still hold an answer to the cookie question the site once asked. It means nothing.
     for (const answer of ['granted', 'denied'])
-      it(`is the plates once the question is answered (${answer}), and nothing is stored for it`, () => {
+      it(`is the plates where the browser still holds an answer to the old question (${answer}), and nothing is stored for it`, () => {
         keep('consent', answer)
         load()
 
@@ -161,7 +160,7 @@ describe('the bird display a visitor is shown', () => {
       expect(dialog.open).not.toHaveBeenCalled()
     })
 
-    // Taking a stored value away needs no answer to the cookie question.
+    // The same whether or not the browser still holds an answer to the cookie question the site once asked.
     for (const question of ['answered', 'unanswered'])
       it(`is the plates for one whose stored choice is a pack the site no longer has, which is taken away (question ${question})`, () => {
         if (question === 'answered') keep('consent', 'granted')
@@ -185,38 +184,11 @@ describe('the bird display a visitor is shown', () => {
   })
 
   describe('for a visitor who chooses "Silhouettes"', () => {
-    // Nothing is stored before an answer, as with every preference: the choice lasts as long as the page.
-    it('is the silhouettes on that page and the plates on the next while the cookie question is unanswered', () => {
-      load()
-      form.assetPackChange('silhouette')
-
-      expect(told()).toEqual(['silhouette'])
-      expect(pictures()[0]).toBe(SILHOUETTE)
-      expect(form.currentAssetPackDisplay()).toBe('Silhouettes')
-      expect(dialog.open).not.toHaveBeenCalled()
-      expect(document.cookie).toBe('')
-
-      load()
-      expect([storeStartsWith(), form.assetPack]).toEqual(['plates', 'plates'])
-      expect(pictures()[0]).toBe(PLATE)
-    })
-
-    // An answer stores what is chosen after it, not what was chosen before.
-    it('does not have the choice stored by answering the question afterwards', () => {
-      load()
-      form.assetPackChange('silhouette')
-      keep('consent', 'denied')
-
-      expect(stored()).toBe('')
-      expect(pictures()[0]).toBe(SILHOUETTE)
-
-      load()
-      expect([storeStartsWith(), form.assetPack]).toEqual(['plates', 'plates'])
-    })
-
-    for (const answer of ['granted', 'denied'])
-      it(`is the silhouettes on that page and on the next once the question is answered (${answer})`, () => {
-        keep('consent', answer)
+    // The choice is stored from the pick, as every preference is: nothing is asked first. A browser
+    // that still holds an answer to the cookie question the site once asked is no different.
+    for (const answer of ['', 'granted', 'denied'])
+      it(`is the silhouettes on that page and on the next (${answer ? `old answer ${answer}` : 'a first visit'})`, () => {
+        if (answer) keep('consent', answer)
         load()
         form.assetPackChange('silhouette')
 

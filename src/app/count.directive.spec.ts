@@ -25,7 +25,7 @@ const WORD = 'zzyzxq'
     @if (!gone) {
       <a id="leaves" href="#" appCount="card-link" (click)="$event.preventDefault(); leave()">{{word}}</a>
     }
-    <details><summary id="fold" appCount="card-words-fold">{{word}}</summary><p>inside</p></details>
+    <details><summary id="fold" appCount="related-rulings-fold">{{word}}</summary><p>inside</p></details>
     <div id="stops" (click)="$event.stopPropagation()">
       <span id="inner" appCount="filter-habitats" (click)="$event.stopPropagation()">3</span>
     </div>
@@ -152,7 +152,7 @@ describe('CountDirective', () => {
     expect(handed()).toEqual([['link-source']])
 
     element('#fold').click()
-    expect(handed()).toEqual([['card-words-fold']])
+    expect(handed()).toEqual([['related-rulings-fold']])
   })
 
   it('hands the name over at every click: once for a page load is the service\'s to keep', () => {

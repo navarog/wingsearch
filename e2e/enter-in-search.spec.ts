@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, birdTile, openFilters, closeFilters, filtersButton, filtersFrame, filtersOpen } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, closeFilters, filtersButton, filtersFrame, filtersOpen, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The search field stands in a row of its own at the window's top, with the button that clears it.
@@ -52,7 +52,7 @@ async function typeInSearch(page: Page, text: string) {
 for (const filters of ['hidden', 'shown'] as const) {
   test(`Enter in the search field leaves the filters ${filters} and the result where it was`, async ({ page, hasTouch }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await setFilters(page, filters === 'shown')
     // The list is in sight beside the filters and while they are hidden, and not drawn while they stand in its place.
     const listInSight = filters === 'hidden' || beside(page)
@@ -103,7 +103,7 @@ for (const filters of ['hidden', 'shown'] as const) {
 
 test('Space in the search field types a space', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const shown = await filtersOpen(page)
   await typeInSearch(page, 'common')
   await page.keyboard.press('Space')
@@ -118,7 +118,7 @@ test('Space in the search field types a space', async ({ page }) => {
 for (const key of ['Enter', 'Space']) {
   test(`${key} on the clear button clears the search and leaves the filters as they were, hidden or shown`, async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const opened = await filtersOpen(page)
 
     // As the page opened them, and then the other way.
@@ -132,7 +132,8 @@ for (const key of ['Enter', 'Space']) {
       await page.keyboard.press(key)
 
       await expect(searchBox(page)).toHaveValue('')
-      await expect(tiles(page)).toHaveCount(18)
+      // A first page of cards: 20 beside the filters, and 18 across the page where they are hidden.
+      await expect(tiles(page)).toHaveCount(firstPage(page, shown ? 'as the page opens' : 'hidden'))
       // The button is gone with the text, and the keyboard is in the field it cleared.
       await expect(clearButton(page)).toHaveCount(0)
       await expect(searchBox(page)).toBeFocused()
@@ -147,7 +148,7 @@ for (const key of ['Enter', 'Space']) {
 // click on its arrow. The button of the row under the search row shows and hides the filters now.
 test('the filters\' own button shows and hides them: Tab to it, Enter, Space, and a click', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const button = filtersButton(page)
   const opened = await filtersOpen(page)
   expect(opened, 'the filters are open as the page opens where they stand beside the list').toBe(beside(page))

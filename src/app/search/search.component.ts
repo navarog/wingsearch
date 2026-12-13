@@ -21,7 +21,6 @@ import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
 import { MAT_TOOLTIP_DEFAULT_OPTIONS } from '@angular/material/tooltip'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
-import { AnalyticsService } from '../analytics.service'
 import { CountService } from '../count.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
@@ -75,7 +74,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
 }>>(Store)
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
-  private analytics = inject(AnalyticsService)
   private count = inject(CountService)
   private host: ElementRef<HTMLElement> = inject(ElementRef)
   private injector = inject(Injector)
@@ -486,11 +484,11 @@ export class SearchComponent implements OnInit, AfterViewInit {
   // only a local build has now. The visitor is back on the default display, in the store as well,
   // and the choice is taken away. The select wrote it on the folder of the list's address, which
   // is the base path; a visit that starts at a card's address is in another folder, so the cookie
-  // is deleted on both. Taking a stored value away needs no answer to the cookie question.
+  // is deleted on both.
   private forgetAssetPack() {
     const base = new URL('.', document.baseURI).pathname.replace(/(.)\/$/, '$1')
-    this.cookies.deleteCookie('assetPack', true)
-    this.cookies.setCookie('assetPack', '', -1, true, base)
+    this.cookies.deleteCookie('assetPack')
+    this.cookies.setCookie('assetPack', '', -1, base)
     this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))
   }
 
@@ -845,8 +843,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
 
   /**
    * The visitor picked a language: in the picker, or with a button of the first visit's line.
-   * English is a choice like any other. It is kept where the cookie question has an answer, and
-   * carried by the address until then (ViewAddressService.choose).
+   * English is a choice like any other. It is kept from this moment (ViewAddressService.choose).
    */
   languageChange(language: string) {
     // The visitor's own choice from here on, and not a step that Back should undo.
@@ -857,7 +854,6 @@ export class SearchComponent implements OnInit, AfterViewInit {
       this.showLanguage(language)
     }
 
-    this.analytics.setLanguage(language)
     // The count without cookies is told the pick, by the site's code for the language: a row of the
     // picker, or a button of a first visit's line, which also says which button it was.
     this.count.used('language-picked', language)
@@ -868,8 +864,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   // Only a choice that differs from the default is stored, so the default can change later for
   // everyone who never chose.
   // A choice is stored when it is not what a visitor who chose nothing sees, the silhouettes among
-  // them, and once the cookie question is answered; choosing that default again takes the stored
-  // choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
+  // them; choosing that default again takes the stored choice away. The pack's note opens for a pack that is neither the default nor the silhouettes:
   // the display every visitor starts with is no pack somebody "just selected".
   assetPackChange(assetPack: string) {
     this.assetPack = assetPack

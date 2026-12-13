@@ -1,0 +1,905 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "This hummingbird gets its English name from its tail, which is mostly chestnut-brown.",
+   "key_sha256": "b27551850b59e2501079d9c4cef2681cf983cb819ad1cf8403159ce0d23e2ba3",
+   "note": "The ground says the tail is 'mostly chestnut-brown […] line keeps 'mostly'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The tips of the tail feathers are bronze green, and so is the outer side of each feather.",
+   "key_sha256": "21ed6cc06527d59e9d39c8597ea609ae40a6c845cc06b05cb2e793b559534887",
+   "note": "The ground says 'the feathers' outer […]'. 'Outer side of each feather' is a plain rendering of outer webs.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Chestnut-brown again are the small feathers that cover the base of the tail, on top and underneath.",
+   "key_sha256": "35db754abb5924c2c7087e9b9f5fee6064616510eec5a72e7a687316cb1280a7",
+   "note": "The ground gives chestnut-brown uppertail and undertail coverts only for 'the adult male […]'. The line states it without that limit, so it can be read as true of every bird.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is a middle-sized hummingbird and belongs to a group called the emeralds.",
+   "key_sha256": "483d9bf89fe5c90709f49e022ae433750b71b8167279cbda10f8744255bc0c9c",
+   "note": "The ground says it is 'a medium […]\"'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How long: 9–11 cm",
+   "key_sha256": "27c3ade62b4945eb27963fc4b2fda787c255eb54c47ab31f47d42eaaf0c2a00e",
+   "note": "The ground says it 'is 9 to […] ... long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How heavy: about 5 g",
+   "key_sha256": "dc4178c75471ac5ebd40d2fdba0f843fc7928d93429f1dead15763e10d973965",
+   "note": "The ground says it 'weighs approximately 5 g'. 'About' keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A grown male of the first-named form is green on his head and upper side, and green again on his sides, his upper breast and his throat.",
+   "key_sha256": "8e56bb176d450c028bb07e7cda9a828043d0fa6fc67d34a54938eeac60508d2a",
+   "note": "The grounds say the adult male […]', and 'throat, upper breast […] line leaves out the chestnut lores and uppertail coverts, which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Lower down, his breast is grey and his belly white.",
+   "key_sha256": "8b716fbc5e34588f2a030994dcb5944a016e3ad96e686326bd214c4dddeca3eb",
+   "note": "The ground says 'The lower breast […]', in the context of the male.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "look2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The bill is two-coloured. Its upper half is black towards the tip and red towards the face; its lower half is red and black-tipped.",
+   "key_sha256": "e00839b1203c0029eeacb1ad68f4455a394d6559bf3445428bcfeedb7804a845",
+   "note": "The ground says 'outer half of […]'. The line renders this faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A grown female has a paler grey lower breast than the male, and the scaly pattern on her throat is stronger.",
+   "key_sha256": "b02f22adf0ec387ef53ecb96a4aa428ab410e90bdd3cb6f3fb55057520a22bb6",
+   "note": "The ground says 'adult female's lower […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It keeps to open country that is not forest: gardens, clearings and the edges of woods.",
+   "key_sha256": "327138f317b9a8f4c830eb3140c093f7c6b1be843e548d718967fe5771f71bf1",
+   "note": "The grounds say it 'inhabits open, non […]'. 'Keeps to' does not claim it is found only there, since the page goes on to name secondary forest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It also turns up in low, bushy young forest that has grown back.",
+   "key_sha256": "de749439448cf292722cb6933d770fc7799a641e0ba534f9fc53961371ab8dd8",
+   "note": "The grounds say 'It is also […].' 'Bushy young forest that has grown back' is a plain rewording of that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Coffee and banana farms are places where people often see it.",
+   "key_sha256": "81748f4fbd1c34568a6f4887533ea37dd69c6e312c0db9486c532ab92f79428d",
+   "note": "The grounds say it is 'often seen in […] that it 'frequents coffee and […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "high-mexico",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mexico: 1,200 m",
+   "key_sha256": "d9aa9875078f0897abca8a0c171ec0c9dc3bad87bf144d94f23bc6af998657d8",
+   "note": "The grounds say it ranges 'from sea […]'. The number and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "high-costa-rica",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Costa Rica: 1,850 m",
+   "key_sha256": "7d09ffd393a8cfa0c4504aee9f25e7c70ba56877c025e0e8a1627f9eecf3b401",
+   "note": "The grounds give 'to 1,850 m […]'. The number and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "high-colombia",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Colombia: 1,800 m",
+   "key_sha256": "6ff743ef893b38fe461ed267f40ac541d36c9e2c199900451f9042a81a44b959",
+   "note": "The grounds give '1,800 m (5,900 […]'. The number and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "high-venezuela",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Venezuela: 1,700 m",
+   "key_sha256": "4e000cb17666e950a60ac7bb56c16367ad3a731e2e9e7f1d15a20035eda2260d",
+   "note": "The grounds give '1,700 m (5,600 […]'. The number and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "high-ecuador",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Ecuador: up to 2,500 m",
+   "key_sha256": "7b7a8ec7117711124b1d7ce9e88af66e5bd41aa18ac6a9fe6e11a3b3de5dc0aa",
+   "note": "The grounds say 'as high as […]'. The line keeps the figure but drops the hedge that this height is local or seasonal.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It feeds on nectar and on small insects, as most hummingbirds do.",
+   "key_sha256": "18173256b2815f91569eff51f516fd4c45a3efd1884eb71b50efb1fb5cc699db",
+   "note": "The grounds say 'Like most hummingbirds […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It feeds at patches of flowers, and it is common at feeders filled with sugar water.",
+   "key_sha256": "aecccad082648fbd0e6781408b80cdf2cbdd0253ae2f4545ef83a6ae17fb8a53",
+   "note": "The grounds name 'feeding sites such […]' and say 'It is common […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "41c0d0361e724c3d3a5129db1c4e9d09da8dd36b082e3c83850e68220284a6cb",
+   "note": "\"She lays two […]\" supports a clutch of 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days on the eggs: 15–19 days",
+   "key_sha256": "67afbbbd00059b0b362127bb650b6bf21890c756e36b605f699037ab88377b32",
+   "note": "\"Incubation takes 15 […]\" matches the number, the unit and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days until the young fly: 18–22 days",
+   "key_sha256": "04d6341d4e631780377df36ea25f664f36dc42ab15601d59c168912864e85ec4",
+   "note": "\"fledging another 18 […]\" matches; \"until the young fly\" is a plain word for fledging.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest is a tight little cup. Spiderwebs, leaves and plant fibres go into it, and mosses and lichens cover it.",
+   "key_sha256": "b6f19c2c3c9b8ece7bba90069801827740615552908acae842c1f0170927f0a9",
+   "note": "\"compact cup nest […]\": the line reads the covering as the nest's, which the sentence allows, and keeps all the materials.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It usually sits on a thin, level twig, as high as 6 m up.",
+   "key_sha256": "05443828837296d8f4d3621efcdeefbcecfc844310aaef2a7156eda02df2808f",
+   "note": "\"typically placed up […]\": the line keeps the hedge as \"usually\" and the limit as \"as high as 6 m\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The eggs are white. The female does all the work alone: building the nest, sitting on the eggs and caring for the chicks.",
+   "key_sha256": "3b8c63fa319b394cf01124cb7970fc6ac262886123ed7aaeac14ecf6325f71c7",
+   "note": "\"two white eggs\" and \"The female is […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Nesting time differs widely from place to place, but it always falls between February and November.",
+   "key_sha256": "10f4ea04b15c37aeb93d379556e4a9800beae495bd7259c8e31600892f42d05d",
+   "note": "\"varies widely across […]\" carries both \"differs widely\" and \"always falls between February and November\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "At its feeding places it is extremely fierce and guards them as its own.",
+   "key_sha256": "edb41caadaf6f82a4cebefea454eb10880fb3263f6470aedf10515e13a7b5e48",
+   "note": "\"extremely territorial and […]\" carries \"extremely fierce and guards them as its own\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "From flower patches and feeders it drives away other hummingbirds, and big insects too.",
+   "key_sha256": "9b776aa19154d5e4a85e910d03588e5969cf9329b972ab0507edb91b2ca4f4a1",
+   "note": "\"feeding sites such […]\" matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "All the same, several of these birds sometimes nest near one another, in a loose colony.",
+   "key_sha256": "c838761e8506fd5f7f0946b4c914784696b3c83449c577babfab282207e9df29",
+   "note": "\"Though it is […]\": the line keeps the hedge \"sometimes\" and the contrast.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its song is a changing run of high, squeaky chirps.",
+   "key_sha256": "33d074edb80e0c36a540b3e929e375a979d25674b9ed795648248309368bc989",
+   "note": "The source says \"varied, high, thin […]\". \"A changing run of high, squeaky chirps\" says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Its calls are hard, dry notes; at times they are repeated again and again, or run on into a rattle.",
+   "key_sha256": "0104b3e0faee99bdafa53950f658299a75da0c4b32cd881562ab7a025d76953d",
+   "note": "The first call is only \"fairly hard, smacking\" and is not called dry; only the second is \"dry, hard chips\". \"Its calls are hard, dry notes\" drops the hedge \"fairly\" and lends \"dry\" to both calls.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The bird is polygynous: a male mates with more than one female.",
+   "key_sha256": "81fb1163bbae2715f7060dd26aaecbc0299a2ed990f526a43af351d692d09496",
+   "note": "The source says \"The rufous-tailed […].\" The line adds only the plain meaning of the word.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Central America is drawn as seven lands, from Belize to Panama, each filled whole. Colombia, Venezuela and Ecuador are filled whole too, though the article gives the bird only the lower heights there.",
+   "key_sha256": "5ff76cbc0dd0be1509ff531e9c04ed776523b43583c99da229f43024882706a2",
+   "note": "The legend fills Belize to Panama for \"Central America\" and fills Colombia, Venezuela and Ecuador. I judged the seven lands by entry T2, which is not the owner's ruling; T5 and T6 rule a named land filled whole. The article's heights (to 1,800 m in Colombia, 1,700 m in Venezuela, 2,500 m in Ecuador, thought local or seasonal) bear out \"only the lower heights\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its range begins in east-central Mexico. It runs on through Colombia and the lands of Central America, and ends in Venezuela and Ecuador.",
+   "key_sha256": "1dcf0acb6f15a37c536caeaf918e7d3c2044e3e22167262c76979252d88f6c75",
+   "note": "The source says \"from east-central […]\". The line keeps the start, the lands passed through and the ends.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "One committee of bird scientists, known as the SACC, adds Peru to the range, for the form called jucunda.",
+   "key_sha256": "0f4016e0e72faeeb94ef3e459cf6e84552b93030af767389e697d10e8788b059",
+   "note": "The source says the SACC of the […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "By one estimate there are over five million grown birds.",
+   "key_sha256": "0aa00090560e125c7d404aa6b00df0d72b0913d834691f6c8b31376736afadbe",
+   "note": "The source says \"a population estimated […]\". The line keeps the estimate as a hedge and the figure.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "That number is believed to be going down.",
+   "key_sha256": "72ee8a428b3f42cea37c100a5d4923433864d5d285f7a7373bda00133ddf287d",
+   "note": "The source says \"that number is […]\". \"Believed to be going down\" keeps the hedge.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "con2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It lives over a very large area.",
+   "key_sha256": "1cad449a0a52855a8d54b68ceb538114fbb9f408927496c72f7339a2939d7259",
+   "note": "The source says \"It has a […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "con3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "People may even be helping it: where forest is cut down, open ground is left, and open ground is what it lives on.",
+   "key_sha256": "17ce4b01fa00895a96e6e3858f80ebdf16aab042588667ea4adf0fd3f9ce67bf",
+   "note": "\"Might actually benefit […]\" becomes \"may even be helping it\", with the hedge kept. The bird \"inhabits open, non […]\", which carries \"open ground is what it lives on\".",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The first half of its scientific name, Amazilia, comes from a heroine: an Inca woman in a novel by Jean-François Marmontel.",
+   "key_sha256": "ea5bc7c637c9301a6879c8f4e28e7b155fa41d007d0e345bd109eefe950e2569",
+   "note": "The grounds say \"The genus name […]\" and that it is \"now placed […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The second half, tzacatl, is the name of a warrior chief in the myths of the Aztecs.",
+   "key_sha256": "29cc3f6abacf632903d0ec93885ce9287b101f2339ba5cd2cbe62782bfa6139e",
+   "note": "The grounds say \"The specific epithet […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Pablo de La Llave, a naturalist from Mexico, described it for science in 1833.",
+   "key_sha256": "1517a572cc9498f4e0084b2670ef06dac54d99ec9fa7c32df98b5137146c8bf3",
+   "note": "The grounds say \"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The name he gave it was Trochilus tzacatl; today its genus is Amazilia.",
+   "key_sha256": "b05fdd55f89db6171b961a89fa47d143949080d24e8c6b7c89ffbac91b2e92b2",
+   "note": "The grounds say \"coined the binomial […]\" and \"now placed in […]\". The source's misspelling \"Trochlilus\" for the genus does not touch the binomial.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Five forms of it (subspecies) are recognised.",
+   "key_sha256": "d51a7c3a5cc7637a522e183ea6121fca21c340c73e5b8b25c646fd876ddad9c3",
+   "note": "The grounds say \"has these five […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "One of them, handleyi, was first described as a species of its own, the Escudo hummingbird.",
+   "key_sha256": "017cba389778589962052bf470aef2211fa3561e15ebdcc21b50a088740860fb",
+   "note": "The grounds say \"A. t. handleyi […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "That form has the same pattern of colours as the first-named one, but it is clearly bigger and darker.",
+   "key_sha256": "66ec6b2863ec4ab898d3bbc0e0beb98d53608ab234ded3c048ef1781f5fc752f",
+   "note": "The grounds say \"same color pattern […]\". \"First-named one\" and \"clearly bigger\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufous-tailed hummingbird”, the revision of 6 September 2026: no sentence gives one. Wikidata, item Q901824, revision 2576138032: no wingspan.",
+   "key_sha256": "40836d2350b17c54816e2289776692070846ede648da1fae3c1ecfab9021d933",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The bars show how high up the bird is found in each land, counted from sea level. The height for Ecuador is thought to hold only in some places or at some seasons.",
+   "key_sha256": "5c1d03adf2f8747d745e683d5ab25d013d38b0738d2567dc67e8f013d13b2f9a",
+   "note": "The bar figures match the elevation sentences, and \"counted from sea level\" reads as height above sea level. The Ecuador note renders \"thought to be […]\" with its hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; the article speaks of small ones.",
+   "key_sha256": "60d19865c81c4ba25dfa9bcef7b2146f3b4273afc2bcb45b9f38c8db2d212f57",
+   "note": "The grounds say \"feeds on nectar […]\", and the beetle picture is a stand-in for the word \"insects\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The second span begins when the eggs hatch.",
+   "key_sha256": "add28b79c566533732010c50ea851a1690ebcfab07df8f90c507595d558cd91e",
+   "note": "\"Incubation takes 15 […]\": the word \"another\" puts the fledging span after incubation, which ends when the eggs hatch.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s article, for the lands they name. Mexico is left plain: the range only begins in its east-central part, a part the map cannot draw by itself. Peru, which one committee adds for one form, is left plain too.",
+   "key_sha256": "6a4337f26d5bc86ab8053c8f3ca8ef24478edaaafa241e8d0aaf3c3b5df47cf9",
+   "note": "\"from east-central […] … into Ecuador and Venezuela\" and \"SACC … extends the range […]\" carry what the line says. Leaving Mexico plain as a part the map cannot draw is what T11 and T12 allow, and the line says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "236fdfc0e720e208ac92e12ebb469986c1751e27438cb8484e126d2775768c84",
+   "note": "\"It is found […] … in Ecuador\" names Ecuador as a place of the bird. The hedge \"thought to be […]\" is said of the elevation, not of the bird's presence. Filling the land whole follows T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3edd15811f11ba1d57a3106d0082b969e461146563fcd542c2adaf6f275735f9",
+   "note": "\"ranges from sea […]\" names Venezuela as a place where the bird ranges, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0a9a7b1f05afe71b64c7e163080a7b3b5dc4b472a6ac91d5c7b5eae75df76b28",
+   "note": "\"ranges from sea […]\" names Colombia as a place where the bird ranges, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the areas “Panama”, “Costa Rica”, “Nicaragua”, “Honduras”, “El Salvador”, “Guatemala” and “Belize” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "047039c1171c44f59546a4b2b530733cd9abf6b6b6e8dd89c2588c62df62955e",
+   "note": "\"found from east […]\" gives Central America as part of the range, not as a limit. The seven lands are filled by the entry in T2, which is the writers' reading and not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d5a0fc1ededb87389b29de4157d72ef0866a0bde5702771f72b9c87a52010a49",
+   "note": "\"The IUCN has […]\" states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "The chestnut-brown tail",
+   "key_sha256": "4634dde7d6abfdca8d23bdd2331c07d700c4906eb32d2307bdcf12c10ea4ce6a",
+   "note": "The grounds say the tail is \"mostly chestnut-brown\", with \"outer webs and tips … bronze green\". The title drops \"mostly\" and can be read as a wholly chestnut-brown tail.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "75fe4ea9d94fef784129ddb23215f52353b5c7e6ea6d5182847668e405d5c26b",
+   "note": "\"9 to 11 cm … long\": the figure under the row is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and colours",
+   "key_sha256": "354470c035b3c5b28f6852ddfd80305eccc2b37eba3903e3e67034cb7fb846d0",
+   "note": "What stands under the title is length, weight (\"approximately 5 g\") and plumage and bill colours, so it covers size and colours.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "On a grown male of the first-named form, the small feathers that cover the base of the tail, on top and underneath, are chestnut-brown as well.",
+   "key_sha256": "b05845d9adf538e2e92d202fc3075892b273713f05ad8af03c7aeece18b134b3",
+   "note": "The grounds give chestnut-brown 'uppertail coverts' for the adult male […] and chestnut-brown 'undertail coverts'. That is what the line says of the coverts on top and underneath.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "In Ecuador it goes higher still, to 2,500 m, but only in some places or at some seasons, it is thought.",
+   "key_sha256": "d566bfbdd9d161367ea31a24d46cefa17bee472597c57279d4f11fbd4f9a5af6",
+   "note": "'as high as […]': the line keeps both the figure and the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "One call is a rather hard, smacking note, sometimes given over and over. Another is a string of hard, dry chips, often running together into a rattle.",
+   "key_sha256": "115181f4df7463698ce63f5cea4ee87580f21288123171fdfcc8a0d58a7360da",
+   "note": "'a fairly hard […]': the line keeps 'at times' as 'sometimes' and keeps 'often'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The bars show how high up the bird is found in each land, counted from sea level.",
+   "key_sha256": "63a9ad02fe06e2334d8a50eb95b3e5623e433037265961b2840a709dcd0869d9",
+   "note": "'ranges from sea […] … in Venezuela'. The bars match these heights, all counted from sea level.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s article, for the lands they name. Mexico is left plain: the range only begins in its east-central part, a part the map cannot draw by itself. Peru, which one committee adds for one form, is left plain too. Ecuador is filled as a whole land, so its Galapagos Islands are coloured with it, though the sentence names only Ecuador.",
+   "key_sha256": "923c8b455e48447dbc6ad8e1e66f4fe900f061b3224d3030a8eab19846945f41",
+   "note": "'from east-central Mexico': Mexico is left unfilled as a part the map cannot draw, which agrees with T11 and T12. Peru may be left out (T1), and T13 confirms Ecuador's fill holds the Galapagos Islands. The Central America fill rests on T2, which is not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia tzacatl",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Named for its tail",
+   "key_sha256": "43950ce39892d3cc13c140944fd6f9c206deab87a62eabdc73a070d534b7ad93",
+   "note": "'The tail is […] title claims only that the bird is named for its tail.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

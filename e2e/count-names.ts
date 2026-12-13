@@ -64,6 +64,7 @@ const VALUES: Record<string, (string | number)[]> = {
   'bird-part-jump': SECTIONS.filter(section => section !== 'sources'),
   'bird-part-box': SECTIONS,
   'bird-map-switched': ['seen', 'range'],
+  'card-page-jump': new Function(`return ${/export const PAGE_PARTS = (\[[^\]]*\]) as const/.exec(read('src/app/bird-card/card-page-parts.ts'))[1]}`)(),
   'search-typed': ['text', 'names', 'sentence', 'nothing'],
   'bird-display': ['silhouette', 'robbie', 'plates'],
   'language-picked': json('i18n/languages.json').map((language: { code: string }) => language.code),

@@ -1,0 +1,23 @@
+{
+ "bird": "Ardeola ralloides",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "small crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front and a little from above: a wide domed shell, two round eyes, two big claws held in front; no walking legs drawn (could also be: the front end of a lobster or crayfish, or at a quick glance a cap or helmet; crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab, and a single icon cannot show size, so it is the thing the words name.",
+   "round": "701"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top of the head, a wide mouth line, bent hind legs at the sides, front legs between them, webbed feet (could also be: a toad; frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting frog seen from the front, with bulging eyes and webbed feet.",
+   "round": "701"
+  }
+ ]
+}

@@ -1,0 +1,1017 @@
+{
+ "bird": "Scolopax minor",
+ "slug": "american-woodcock",
+ "name": "American Woodcock",
+ "sources": {
+  "wikipedia": "American_woodcock",
+  "wikidata": "Q694319"
+ },
+ "why": [
+  "The article tells the male’s display flight step by step and with numbers: how high he climbs and for how many months he may go on. Nothing else the bird does is told so fully, so the lead is that flight, with the two figures right under its first line.",
+  "The page has no picture: the leaves of the book’s account hold none. Where the sources give numbers they are drawn: the bird against its bill, a chick’s weeks of growing up, the speed on migration against the slowest flight on record. The bill and the worms stand under Food; the map is the book’s Southern States as winter land, with three provinces of Atlantic Canada and three states at the southern end of the breeding range added from one sentence."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The spiralling song flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In spring a male calls from an opening, flies high into the air and comes down singing: at dawn, at dusk, and on moonlit nights that are bright enough.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high he flies",
+       "stat": {
+        "id": "height",
+        "fig": "46–91",
+        "unit": "m",
+        "as": "46 to 91 m",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Months a male may keep it up",
+       "stat": {
+        "id": "months",
+        "fig": "4",
+        "unit": "months",
+        "as": "as many as four months",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "First, on the ground, he gives a short, buzzing call over and over.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Then he takes off. On the way down he zigzags and banks, and his song is liquid and chirping.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "A twittering is heard as well: air rushing through the outer primary feathers of his wings makes it.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25–30",
+        "unit": "cm",
+        "as": "25 to 30 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "140–230",
+        "unit": "g",
+        "as": "140 to 230 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "6.4–7.1",
+         "unit": "cm",
+         "as": "6.4 to 7.1 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a plump bird with short legs and a big round head. Its bill is long and straight. Females are a good deal bigger than males.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "wings1",
+      "say": "Its wings, spread wide, measure 42 to 48 cm across.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its feathers mix browns, greys and black, which hides it well against leaves and earth.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is wet thickets, damp woods and swamps full of brush.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is classed with the sandpipers and other shorebirds, yet it lives mainly on upland ground.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly invertebrates (animals without backbones), earthworms above all, and a little plant food, mostly seeds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "It feeds mostly on moist ground, pushing its long bill into the soft soil of thickets, where it usually stays well hidden.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "bill1b",
+      "say": "With its bill deep in the ground, it can still open and shut the tip of the bill’s upper half.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "leaves1",
+      "say": "A book of 1840–44 adds that in the woods it turns over the dead leaves and picks up the worms beneath.",
+      "on": [
+       "food5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s2",
+        "from": "four eggs, sometimes one to three",
+        "others": [
+         {
+          "id": "clutch-book",
+          "word": "nest9",
+          "from": "usually four",
+          "to": "five in a nest"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "20–22",
+        "unit": "days",
+        "as": "20 to 22 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The hen makes the nest: shallow and simple, on the ground among fallen leaves and twigs, usually no more than 140 m from a singing ground.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1840–44 calls the eggs smooth and of a dull yellowish clay colour, with patches of dark brown and of purple.",
+      "on": [
+       "nest9",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "Within hours of hatching the downy young are out of the nest. The hen broods and feeds them.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Can make short flights",
+        "stat": {
+         "id": "fly1",
+         "fig": "2",
+         "unit": "weeks",
+         "as": "two weeks",
+         "on": [
+          "wp:Breeding/p3/s9"
+         ]
+        }
+       },
+       {
+        "label": "On its own",
+        "other": true,
+        "stat": {
+         "id": "indep",
+         "fig": "5",
+         "unit": "weeks",
+         "as": "about five weeks",
+         "on": [
+          "wp:Breeding/p3/s9"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Dawn and dusk are when it is most active.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rock1",
+      "say": "Now and then a woodcock walks slowly while its body rocks back and forth in rhythm.",
+      "on": [
+       "wp:Rocking_behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rock1b",
+      "say": "The usual explanation: it coaxes earthworms nearer the surface. Some biologists think instead that it tells a possible predator the bird has noticed it.",
+      "on": [
+       "wp:Rocking_behavior/p1/s2",
+       "wp:Rocking_behavior/p1/s3",
+       "wp:Rocking_behavior/p2/s1",
+       "wp:Rocking_behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Flying on migration",
+        "stat": {
+         "id": "speed",
+         "fig": "26–45",
+         "unit": "km/h",
+         "as": "26 to 45 km/h",
+         "on": [
+          "wp:Migration/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Slowest bird flight on record",
+        "other": true,
+        "stat": {
+         "id": "slowest",
+         "fig": "8",
+         "unit": "km/h",
+         "as": "8 km/h",
+         "on": [
+          "wp:Migration/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "court1",
+      "say": "A hen drawn by the display lands near him. He courts her by walking on stiff legs, wings held straight up, bobbing and bowing.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "Equally abundant in winter in the Southern States",
+       "to": "Equally abundant in winter in the Southern States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "in the Middle and Eastern Districts",
+       "to": "in the interior"
+      },
+      "why": "no area of the map’s set has the name of these Districts, and “the interior” is a part told without a land’s name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "name1",
+       "from": "even in the Middle Districts",
+       "to": "even in the Middle Districts"
+      },
+      "why": "no area of the map’s set has that name; the book finds the bird there in winter only now and then"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South of the United States is filled whole for “the Southern States”, Illinois and Kansas whole for “northern Illinois” and “eastern Kansas”.",
+    "on": [
+     "range4",
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-PE",
+      "CA-NB",
+      "CA-NS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Nova Scotia",
+      "to": "New Brunswick"
+     }
+    },
+    {
+     "area": [
+      "US-IL",
+      "US-MO",
+      "US-KS"
+     ],
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "northern Illinois",
+      "to": "eastern Kansas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The South of the United States is the winter land of a book of 1840–44. A sentence of Wikipedia’s adds three provinces of Atlantic Canada and, at the southern end of the breeding range, Illinois, Missouri and Kansas. Canada and the United States are filled in these parts only. Manitoba, an end that would stand apart, is not filled; nor is Newfoundland, which the same sentence names; nor the land between the fills.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its main breeding range runs from Atlantic Canada (Nova Scotia, New Brunswick, Newfoundland, Prince Edward Island) west to the south-east of Manitoba, and south to a row of states from northern Virginia to eastern Kansas.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It lives mainly in North America’s eastern half; no other woodcock lives on that continent.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most winter in the states of the Gulf Coast and the south-eastern Atlantic Coast, above all in Georgia, Alabama, Mississippi and Louisiana.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates by night, flying low. Most set off in October; in February they turn north again.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2",
+       "wp:Migration/p2/s3",
+       "wp:Migration/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimated 5 million are alive, which makes it the most common sandpiper of North America.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Average yearly fall over four decades, as data suggest",
+       "stat": {
+        "id": "fall",
+        "fig": "1.1",
+        "unit": "%",
+        "as": "1.1%",
+        "on": [
+         "wp:Population_status/p3/s2"
+        ]
+       },
+       "whose": "For the whole range."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its numbers have fallen since the 1960s. Most experts blame lost habitat: forests have grown old and towns have spread.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its big eyes sit high on its head. Probably no bird sees more around it: 360° in the level plane, and in the upright one 180°.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1840–44 says that in one night a woodcock swallows as many large earthworms as would equal its own weight.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some observers suggest that a frightened chick may cling to its mother’s body, and that she then flies off with it to safety.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It has many nicknames, such as Labrador twister, night partridge, brush snipe, mudbat and timberdoodle.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam1b",
+      "say": "A book of 1840–44 heads its account “The American Woodcock, or Bogsucker”, and says Bogsucker is its name in New Brunswick.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1840–44: the nest is made of dried leaves and grass, without much apparent care, in some secluded part of the woods, at the foot of a bush or beside a fallen trunk.",
+   "on": [
+    "nest8"
+   ],
+   "why": "the page ran long; the article’s line says where the nest lies and who makes it"
+  },
+  {
+   "say": "A book of 1840–44: the eggs are laid from February to the first of June, according to the latitude.",
+   "on": [
+    "nest9"
+   ],
+   "why": "the page ran long; a span of dates from one writer of the 1840s"
+  },
+  {
+   "say": "A book of 1840–44 gives the eggs’ average size as one inch and five and a half eighths long, by one inch and an eighth broad.",
+   "on": [
+    "size3"
+   ],
+   "why": "a measure in eighths of an inch, hard for a child; the book’s colours of the egg are shown"
+  },
+  {
+   "say": "A book of 1840–44 says that on migration it passes along with great speed.",
+   "on": [
+    "habits3"
+   ],
+   "why": "against the article, which calls its migrations leisurely and gives the speeds on the ruler; told in the doubts"
+  },
+  {
+   "say": "A book of 1840–44 calls the Woodcock more nocturnal than the Snipe, though both see at night.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "a comparison with another bird; the article’s line on dawn and dusk stands"
+  },
+  {
+   "say": "A book of 1840–44: though it probes the mire, it often alights deep inside large forests where little moisture can be seen.",
+   "on": [
+    "food1"
+   ],
+   "why": "the line under Food on turning the dead leaves tells the same habit from the book’s other passage"
+  },
+  {
+   "say": "The book of 1840–44 says its digestion is so strong that whole worms are not often found in its stomach.",
+   "on": [
+    "food4"
+   ],
+   "why": "the fun fact keeps to the weight of worms eaten in a night"
+  },
+  {
+   "say": "It is known to charm worms, so that they come up to the surface.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the rocking walk, told under Behaviour, is explained the same way"
+  },
+  {
+   "say": "Also in its diet: spiders, snails, snipe flies, millipedes and centipedes.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "a list; three foods of that sentence stand under pictures"
+  },
+  {
+   "say": "Its long tongue and the underside of its upper bill are rough, to grip slippery prey.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long; the line on the tip of the bill is the more surprising one"
+  },
+  {
+   "say": "The best habitat mixes forest with abandoned farmland and land that is just growing back.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the page ran long; Habitat keeps three plain lines"
+  },
+  {
+   "say": "Some spend late-summer nights roosting in big openings where plants are thin and patchy.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Florida and Texas have a few breeding birds too, the farthest south.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "both states lie inside the book’s winter fill; the line on breeding keeps to the main range"
+  },
+  {
+   "say": "The winter journey ends at the Gulf Coast, Mexico’s included.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the sentence names Mexico only as the far end, and of Mexico only the Gulf Coast, a small part of the land: the map does not fill it and no line names it"
+  },
+  {
+   "say": "Sightings reach York Factory in Manitoba in the north, and Newfoundland and Labrador in the east.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "sightings at the edges, not the range"
+  },
+  {
+   "say": "Some may stay the winter as far north as the south of Maryland and of New Jersey, and the east of Virginia.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "said with “may”; a hedged land is not filled, and the line on winter keeps to where most birds are"
+  },
+  {
+   "say": "Ohio sees its first woodcocks in February and most of them in March and April.",
+   "on": [
+    "wp:Migration/p3/s2"
+   ],
+   "why": "one state as an example of dates, named in passing; the page gives the dates of the whole range"
+  },
+  {
+   "say": "Most are back on the breeding grounds of the north between the middle of March and the middle of April.",
+   "on": [
+    "wp:Migration/p2/s6"
+   ],
+   "why": "the page ran long; the line on migration ends with the turn north in February"
+  },
+  {
+   "say": "On migration it flies singly or in loose little flocks, and is thought to steer by sight along coasts and wide river valleys.",
+   "on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s5"
+   ],
+   "why": "the page ran long; the second half is told as a thought"
+  },
+  {
+   "say": "A male may still be displaying when the hens’ broods are hatched and gone from the nest.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the figure of four months in the lead says how long he goes on"
+  },
+  {
+   "say": "He takes no part in picking the nest site, sitting on the eggs or raising the young.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; the line on the nest says that the hen makes it"
+  },
+  {
+   "say": "In the north of its range it may breed earlier in the year than any other bird that nests on the ground.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "said with “may”, and Nesting is full"
+  },
+  {
+   "say": "The young begin to probe for worms by themselves when a few days old; at three weeks they fly fairly well.",
+   "on": [
+    "wp:Breeding/p3/s8",
+    "wp:Breeding/p3/s9"
+   ],
+   "why": "the page ran long; the ruler keeps the first flights and the age of independence"
+  },
+  {
+   "say": "A young bird in danger usually hides and keeps still, trusting its colours.",
+   "on": [
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "the fun fact on chicks carried off tells the more surprising thing"
+  },
+  {
+   "say": "The oldest wild bird known lived 8 years.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "a record by itself is no fun fact"
+  },
+  {
+   "say": "Rocking has been seen on hard roads and in deep snow, where nothing can be probed for; that does not fit the worm idea.",
+   "on": [
+    "wp:Rocking_behavior/p1/s4"
+   ],
+   "why": "the page ran long; the two explanations stand"
+  },
+  {
+   "say": "A rocking bird now and then flashes its tail feathers, which draws eyes to it.",
+   "on": [
+    "wp:Rocking_behavior/p2/s3"
+   ],
+   "why": "a detail from one writer’s field notes; the page ran long"
+  },
+  {
+   "say": "From about 2024 it went viral on social media for its rocking walk and its buzzing call.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "about people more than about the bird; the walk and the call are both on the page"
+  },
+  {
+   "say": "In April 2026 crowds came to Bryant Park in New York City hoping to see one.",
+   "on": [
+    "wp:In_popular_culture/p1/s2"
+   ],
+   "why": "about people; the place is named in passing"
+  },
+  {
+   "say": "It bears the cutting of forests better than snipes and other woodcocks: with some sheltered woods left to breed in, it can do well in farming country.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the numbers"
+  },
+  {
+   "say": "A plan of 2008 gives figures for how much young, regrowing land must be made and kept in Canada and the United States to hold its numbers steady.",
+   "on": [
+    "wp:lead/p4/s1"
+   ],
+   "why": "the page ran long; a plan of people, not a fact about the bird"
+  },
+  {
+   "say": "Young forest made for woodcocks helps over 50 other kinds of wildlife.",
+   "on": [
+    "wp:Conservation/p3/s1"
+   ],
+   "why": "about other animals; the page ran long"
+  },
+  {
+   "say": "Its numbers stayed high in the early and middle 1900s, when abandoned farms grew up in brush; later the brush became older forest or was built over.",
+   "on": [
+    "wp:Population_status/p2/s1",
+    "wp:Population_status/p2/s2"
+   ],
+   "why": "the line on why the numbers fall says it shortly"
+  },
+  {
+   "say": "Three or four bars of buff or rufous cross the black nape; the small, weak feet are brownish grey to reddish brown.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "details of colour; Size and look has two lines"
+  },
+  {
+   "say": "Its genus, Scolopax, dates from Linnaeus in 1758; in Latin the word means a snipe or a woodcock.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "Wikidata calls its daily rhythm crepuscular.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article’s sentence says it in plain words and stands on the page; Wikidata names its source only by an item number"
+  },
+  {
+   "say": "The book’s heading gives the scientific name Microptera americana.",
+   "on": [
+    "H:s"
+   ],
+   "why": "an old scientific name, of little use to a child"
+  },
+  {
+   "say": "It is hunted as a game bird: in the United States some 133,000 hunters kill about 540,000 a year. Roasting it whole, gut and all, was once common.",
+   "on": [
+    "wp:As_game/p1/s1",
+    "wp:As_game/p1/s2",
+    "wp:As_game/p1/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the count of birds alive and the yearly fall"
+  },
+  {
+   "say": "Mostly it stays on the ground, where young forest is thick with brush.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; the first line of Habitat names the same kind of place"
+  },
+  {
+   "say": "Several females may mate with one male.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Most have reached the winter range by the middle of December.",
+   "on": [
+    "wp:Migration/p2/s4"
+   ],
+   "why": "the page ran long; the line on migration keeps the start and the turn north"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article has four eggs for most hens, with one to three now and then; the book of 1840–44 says usually four, and that its writer found five not very unfrequently. The article’s words stand on the face; the book’s are behind the “i” of the figure.",
+  "The flight on migration: the book of 1840–44 says the bird passes along with great speed. The article gives 26–45 km/h, calls both migrations leisurely, and has the slowest flight on record for any bird measured on this species. The article’s figures are on the ruler; the book’s words are among the candidates.",
+  "The fall in numbers: the opening of the article says a little over 1% a year since the 1960s, the part on the population 1.1% a year over four decades. They agree; the figure shown is the second, and the line under it rests on the first.",
+  "The wingspan: the article’s 42 to 48 cm is told in a line under Size and look, not as a figure or a bar; the card prints 46 cm, which lies inside it.",
+  "Wikidata’s “diel cycle: crepuscular” has a source given only as an item number. The line on dawn and dusk rests on the article’s sentence alone. Not used either: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The book’s year: the citation gives 1840–44 for the volume, so the page says “a book of 1840–44”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the IUCN does not count the bird as threatened worldwide and names no year. Another sentence says many states give it a label of their own, which is no Red List status. Both are in status_read.",
+  "The map, the book’s winter land: “the Southern States” is taken for the area “South (United States of America)”, the smallest area of the set that holds the name, and filled as “Winters”. The book’s other words for the same winter birds, “the southern parts of the Union”, hold an old name of the United States; by themselves they would fill the whole land. The page fills the part and not the whole: the book names a part that the set has, and the map draws that part.",
+  "The map, the book’s Districts: “the Middle and Eastern Districts”, “the interior” and “the Middle Districts” are not drawn, since no area of the set has those names. They hold no name of a land either, so nothing wider is drawn for them. With them the book’s own breeding land is missing from the map.",
+  "The map, Atlantic Canada: the book names Nova Scotia after “as far as”, a limit, and fills nothing by it. The article’s sentence lists four provinces in brackets as Atlantic Canada, where the main breeding range begins. A first form of the place filled all four as lands that the sentence names for the bird; a second reader doubted it, because “Newfoundland” would fill Labrador too and because the words can be read as a limit. Now Nova Scotia, New Brunswick and Prince Edward Island are filled (the range begins in them, so they lie inside it), and Newfoundland is left out: the set has it only together with Labrador, much the larger part of that province. On the map the three stand north to south, in another order than the sentence has them, so that the map’s words for a screen reader do not run along the sentence.",
+  "The map, the southern end: the same sentence runs the breeding range south to seven states. Illinois, Missouri and Kansas touch the book’s winter land and are filled as “Breeds”, as an end of the range that joins the other fills, Illinois and Kansas whole though only their north and east are named. Virginia, North Carolina, Kentucky and Tennessee lie inside the winter land and keep the book’s mark. So the breeding land is drawn as two patches with nothing between, and the line under the map says that the land between is not filled.",
+  "The map, a range told by its ends: the sentence on the main breeding range names the lands at its ends and none between. Of the lands at those ends the map leaves Newfoundland and Manitoba plain and keeps Virginia, North Carolina, Kentucky and Tennessee as the book’s winter land. Drawn by the ends alone, Newfoundland and those four states would be marked “Breeds” as well. The map was not changed for it: the line under the map says truly what is filled and what is not.",
+  "The map, what is left out. Manitoba: the western end of the breeding range, which would stand apart, and of it only the south-east is named. Florida and Texas (a few breed there) lie in the winter fill and are named in no line. Mexico: only its Gulf Coast, as the far end of winter journeys (“as far south as”), a small part; no line names it. Maryland, Virginia and New Jersey as winter lands: said with “may”. Ohio (“In Ohio, for example”, of the dates on which the birds come back), the United States (of its hunters, and with Canada of a plan for habitat) and New York City (of crowds in a park): each is named for its birds in a sentence on another matter, taken as named in passing and not filled.",
+  "The line under the map: two wordings were doubted by second readers. One said why Newfoundland is left out (the set has it only with Labrador), one said that Virginia stays “Winters”; neither stands in the grounds a reader is given. Both clauses were taken out of the line; the facts are kept in these notes.",
+  "The map, the article’s opening, which places the bird mainly in North America’s eastern half, and its part on the population, which speaks of eastern North America in the time before settlement: words for a stretch of the continent, which taken widely would fill Canada and the United States whole. The article names provinces and states of both lands, so both are filled in those parts and not whole, and the line under the map says so.",
+  "The ground call: the article writes the sound out in letters. The page says what the call is like, short and buzzing, and writes no sound out.",
+  "The longest life: the article gives 8 years as the most an adult lives in the wild; AnAge lists 20.9 years, in the wild. The two differ widely. The page had no figure of the kind, so AnAge’s line stands under Conservation, named as AnAge’s; the article’s figure stays among the candidates and is not set beside it. A pair for a person to read.",
+  "AnAge: the packet offers six lines. The weight, the clutch and the incubation stand on the page as the article’s figures, so those three lines are not asked for. The longest life is asked for under Conservation and the clutches of a year under Nesting, each as the smaller line under a line, since both parts have their four tiles. Maturity at 300 days found no place: Nesting has one line without a smaller line under it, and that place went to the clutches of a year.",
+  "The lead: the display flight is taken as what the bird is known for. The bill and the worms, for which the book calls it a bogsucker, stand under Size and Food; the rocking walk stands under Behaviour.",
+  "The book’s sentence that one of the two birds, Woodcock and Snipe, is much the gentler does not say by itself which is which; it is not used.",
+  "Length: 57 statements, two of them AnAge’s lines, and about 1,000 words on the face, at the top of the guide’s span for a page with a map and three rulers; the map with its legend and its lines takes about 240 of them. What was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "says the IUCN does not count the bird as threatened worldwide: no other Red List category than Wikidata’s Least Concern, and no year"
+  },
+  {
+   "on": "wp:Population_status/p2/s3",
+   "why": "a label that many states of the United States give the bird, not a Red List status; no year"
+  }
+ ]
+}

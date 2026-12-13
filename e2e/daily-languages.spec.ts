@@ -4,7 +4,6 @@ import { Page } from '@playwright/test'
 import { BrowserContext } from '@playwright/test'
 import { DAILY_TITLE, SHELL_WORDS } from '../src/app/daily/daily-route'
 import { WORDS } from '../src/app/daily/daily-words'
-import { leave, visitor } from './analytics-stand-in'
 import { TODAY, ZONE, answerOf, birdNamed, guessBox, helpSheet, openDaily, reveal, rows, stored, wrongGuesses } from './daily'
 import { test, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -47,14 +46,14 @@ const germanWith = (context: BrowserContext, rows: { [text: string]: string } = 
     const response = await fromOwnServer(route)
     if (!response) return
     const file = await response.json()
-    // With them the name of the cross of a card's page, which a guessed bird's card has in its bar.
-    for (const text of [...SENTENCES, 'Close']) file.other[text] = { Translated: null }
+    // With them the word of the way out of a card's page, which a guessed bird's card has in its bar.
+    for (const text of [...SENTENCES, 'Back']) file.other[text] = { Translated: null }
     for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
     await route.fulfill({ response, json: file })
   })
 const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
-/** The site in German, for a visitor who has answered the cookie question (the language cookie is read only then). */
+/** The site in German, for a visitor who keeps German (and whose browser still holds an answer to the cookie question the site once asked). */
 const inGermanFor = (page: Page, baseURL: string) =>
   page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'de', url: baseURL }])
 
@@ -156,15 +155,16 @@ test(marked, async ({ page, context, baseURL }) => {
   // A row's button holds a picture and no word: its name, English words round the bird's name, says its language.
   await expect(rows(page).first().locator('button.open')).toHaveAttribute('aria-label', `Open the card of ${inGerman(NAMED)}`)
   await expect(rows(page).first().locator('button.open')).toHaveAttribute('lang', 'en')
-  // A guessed bird's card, opened over the puzzle: its bar has one control, the cross, and no way
-  // back in words. The cross's name is a row the language lacks, and says that it is English.
+  // A guessed bird's card, opened over the puzzle: its bar has one way out, "Back", which does not
+  // name the puzzle. The word is a row the language lacks, and says that it is English.
   await rows(page).first().locator('button.open').click()
-  const cross = page.locator('.card-page-panel app-card-page-bar button.close')
-  await expect(page.locator('.card-page-panel app-card-page-bar button')).toHaveCount(1)
-  await expect(cross).toHaveAttribute('aria-label', 'Close')
-  await expect(cross).toHaveAttribute('lang', 'en')
-  await expect(cross).toHaveAttribute('dir', 'ltr')
-  await cross.click()
+  const back = page.locator('.card-page-panel app-card-page-bar button.back')
+  await expect(page.locator('.card-page-panel app-card-page-bar button')).toHaveText(['Back', 'Card', 'Bird'])
+  await expect(page.locator('.card-page-panel app-card-page-bar')).not.toContainText('Birdle')
+  await expect(back).toHaveText('Back')
+  await expect(back).toHaveAttribute('lang', 'en')
+  await expect(back).toHaveAttribute('dir', 'ltr')
+  await back.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   // The results.
@@ -214,7 +214,7 @@ test('a sentence of the puzzle the language has is shown in it and is not called
 }) => {
   await germanWith(context, {
     [TITLE_WORDS]: 'ein tägliches Wingspan-Rätsel', [WORDS.guessButton]: 'Raten', [WORDS.guessNumber]: 'Versuch {n}',
-    [WORDS.shareHint]: '1 Tipp', Close: 'Schließen',
+    [WORDS.shareHint]: '1 Tipp', Back: 'Zurück',
   })
   await inGermanFor(page, baseURL)
   await refuseToCopy(page)
@@ -230,12 +230,12 @@ test('a sentence of the puzzle the language has is shown in it and is not called
   await expect(rows(page).first().locator('.label')).toHaveText('Versuch 3')
   await expect(rows(page).first().locator('.label')).not.toHaveAttribute('lang')
 
-  // The cross of a guessed bird's card has its name in the language, and is not called English.
+  // The way out of a guessed bird's card has its word in the language, and is not called English.
   await rows(page).first().locator('button.open').click()
-  const cross = page.locator('.card-page-panel app-card-page-bar button.close')
-  await expect(cross).toHaveAttribute('aria-label', 'Schließen')
-  await expect(cross).not.toHaveAttribute('lang')
-  await cross.click()
+  const back = page.locator('.card-page-panel app-card-page-bar button.back')
+  await expect(back).toHaveText('Zurück')
+  await expect(back).not.toHaveAttribute('lang')
+  await back.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   await page.locator('button.hint').click()
@@ -250,11 +250,9 @@ test('a sentence of the puzzle the language has is shown in it and is not called
   await expect(box).not.toHaveAttribute('lang')
 })
 
-test('in German as in English, nothing says which bird it is before the game is over', async ({ browser, baseURL }) => {
-  const told = await visitor(browser, baseURL, 'granted', ZONE)
-  const { page, context } = told
+test('in German as in English, nothing says which bird it is before the game is over', async ({ page, context, baseURL }) => {
   await germanWith(context)
-  await context.addCookies([{ name: 'language', value: 'de', url: baseURL }])
+  await inGermanFor(page, baseURL)
   const requests: string[] = []
   context.on('request', request => requests.push(decodeURIComponent(request.url())))
 
@@ -263,20 +261,13 @@ test('in German as in English, nothing says which bird it is before the game is 
   const ofTheAnswer = [ANSWER['Common name'], inGerman(ANSWER), ANSWER['Scientific name']]
   const holds = (text: string, words: string[]) => words.filter(word => text.toLowerCase().includes(word.toLowerCase()))
 
-  /** What the visit has told anyone so far: its requests, its address, its title and what the stand-in for the tag was sent. */
+  /** What the visit has told anyone so far: its requests, its address and its title. */
   async function expectNothingTold(when: string) {
     const languageFiles = requests.filter(url => /\/assets\/data\/i18n\//.test(url)).map(url => url.split('/').pop())
     expect(languageFiles, `${when}: language files`).toEqual(['de.json'])
     const address = new URL(page.url())
     expect([address.pathname, address.search, address.hash], `${when}: the address`).toEqual(['/wingsearch/birdle', '', ''])
     expect(await page.title(), `${when}: the title`).toBe(DAILY_TITLE)
-    for (const hit of told.hits) {
-      expect(hit.get('dt'), `${when}: the title in ${hit.get('en')}`).toBe(DAILY_TITLE)
-      expect(hit.get('dl'), `${when}: the address in ${hit.get('en')}`).toBe('http://127.0.0.1/wingsearch/birdle')
-      for (const [field, value] of hit) expect(holds(value, names), `${when}: ${field} of ${hit.get('en')}`).toEqual([])
-    }
-    for (const url of told.attempts)
-      expect(holds(decodeURIComponent(url), names), `${when}: a request to an analytics host`).toEqual([])
   }
 
   await openDaily(page)
@@ -284,7 +275,7 @@ test('in German as in English, nothing says which bird it is before the game is 
   for (const bird of guesses) await guessAs(page, inGerman(bird) || bird['Common name'])
   await page.locator('button.hint').click()
   await expect(page.locator('.hints li')).toHaveCount(1)
-  await expect.poll(() => told.hits.filter(hit => hit.get('en') === 'puzzle_guess').length).toBe(3)
+  await expect(rows(page)).toHaveCount(3)
 
   // The game is still on: the bird is in no request, not on the page and not in what the browser keeps.
   await expectNothingTold('before the end')
@@ -299,8 +290,6 @@ test('in German as in English, nothing says which bird it is before the game is 
   await page.locator('.give-up').click()
   await page.locator('.give-yes').click()
   await expect(reveal(page).locator('.name')).toHaveText(inGerman(ANSWER))
-  await expect.poll(() => told.hits.filter(hit => hit.get('en') === 'puzzle_gave_up').length).toBe(1)
   await page.waitForLoadState('networkidle')
   await expectNothingTold('after the end')
-  await leave(told)
 })
