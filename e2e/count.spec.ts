@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { GOOGLE, test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { GOOGLE, test, expect, searchBox, tiles, openFilters, pressesMissed, firstPage } from './fixtures'
 import { fromOwnServer } from './own-server'
 import { device } from './device'
 import {
@@ -57,7 +57,7 @@ const named = (told: Counted, name: string) => told.counts.filter(({ fields }) =
 /** What the address of the rules question page is counted as: the page while the site has it (src/app/store/rules-page.ts), the list otherwise. */
 const RULES = RULES_PAGE ? 'rulings' : 'list'
 /** The links under the search panel: the puzzle's, and the rules question page's while the site has that page. */
-const LINKS = RULES_PAGE ? 2 : 1
+const DOORS = RULES_PAGE ? 3 : 2
 
 /** The page has loaded and nothing more is on its way: what was counted by now is what the visit counts. */
 async function settled(told: Counted) {
@@ -515,7 +515,7 @@ test.describe('where nothing is counted', () => {
 
   test('on a local address, through a whole visit: no request to the counter', async ({ page, guard }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await searchBox(page).fill('osprey')
     await expect(tiles(page)).toHaveCount(1)
     await tiles(page).first().click()
@@ -725,9 +725,11 @@ test.describe('what is never sent', () => {
     await settled(told)
 
     expect(told.plain(), 'everything counted through all of that, but for the names of the controls').toEqual([visit, view('list')])
-    // The search field, the panel and the row of power colours each said that they were used, once.
+    // The search field and the row of power colours each said that they were used, once. The filters
+    // stand open beside the list when the page opens in this window, so no press opened them and
+    // nothing was said for them (count-controls.spec.ts holds the press that opens them, on both screens).
     // A chip that was taken away, Back and Forward and a page shown again said nothing.
-    expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power'])
+    expect(told.controls()).toEqual(['search-typed', 'filter-power'])
     // The row of power colours also said which colour: the button's own, a value of the site's
     // list. And the search field what the typing came to once it rested, which is one of four words.
     expect(told.members().filter(name => !name.startsWith('search-typed-'))).toEqual(['filter-power-brown'])
@@ -869,7 +871,7 @@ test.describe('with the service worker', () => {
 
     // The second visit is the worker's: the page comes from its store, and the count goes through it.
     await page.reload()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => told.counts.length).toBe(2 * each)
     await settled(told)
     const first = inOrder(told.counts.slice(0, each))
@@ -908,7 +910,7 @@ test.describe('with the service worker', () => {
     await open(told)
     await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller), { timeout: 30_000 }).toBe(true)
     await page.reload()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(() => told.counts.length).toBe(2 * each)
     await settled(told)
 
@@ -1137,8 +1139,8 @@ test.describe('the links under the search panel on a first visit', () => {
           await expect(page.locator('html')).toHaveAttribute('lang', language)
           await page.evaluate(() => document.fonts.ready)
 
-          const { tried, missed } = await pressesMissed(page, '.list-links a')
-          expect(tried).toBe(LINKS * 3)
+          const { tried, missed } = await pressesMissed(page, 'app-site-band nav.doors a')
+          expect(tried).toBe(DOORS * 3)
           expect(missed).toEqual([])
           expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth),
             'the page does not scroll sideways').toBe(0)
@@ -1146,11 +1148,11 @@ test.describe('the links under the search panel on a first visit', () => {
         })
 })
 
-// A site that counts nothing says nothing of a count and sends nothing, and the links under its
-// search panel take their presses as on a site that counts.
+// A site that counts nothing says nothing of a count and sends nothing, and the doors of its band
+// take their presses as on a site that counts.
 test.describe('with no visits address', () => {
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]] as const)
-    test(`${width}x${height}: every link under the search panel takes its press, the footer has no line about a count, and nothing is sent`, async ({ browser, baseURL, isMobile }) => {
+    test(`${width}x${height}: every door of the band takes its press, the footer has no line about a count, and nothing is sent`, async ({ browser, baseURL, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'each size in the project that has its kind of screen')
       const told = await counted(browser, baseURL, { visits: '', views: VIEWS, more: { viewport: { width, height } } })
       const { page } = told
@@ -1160,8 +1162,8 @@ test.describe('with no visits address', () => {
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth),
         'the page does not scroll sideways').toBe(0)
 
-      const { tried, missed } = await pressesMissed(page, '.list-links a')
-      expect(tried).toBe(LINKS * 3)
+      const { tried, missed } = await pressesMissed(page, 'app-site-band nav.doors a')
+      expect(tried).toBe(DOORS * 3)
       expect(missed).toEqual([])
       await settled(told)
       expect(told.counts, 'requests to the counter').toEqual([])

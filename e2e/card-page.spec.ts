@@ -1,5 +1,5 @@
 import { Locator, Page, Request } from '@playwright/test'
-import { test, expect, expectPath, searchBox, tabToBack, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, tabToBack, tiles, firstPage } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
@@ -358,7 +358,7 @@ test('what the card says stands open under its heading: a label over every value
 // and fold line of the page takes a press of its own.
 async function expectPageTakesItsPresses(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
@@ -1139,7 +1139,7 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 // the list, with nothing kept.
 async function expectBackTakesItsPresses(page: Page, isMobile: boolean) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await tiles(page).first().locator('mat-card').click()
   await expect(dialog(page)).toHaveCount(1)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)

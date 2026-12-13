@@ -20,9 +20,9 @@
     letter-spacing: inherit;
 }
 
-// Up to 460px every button of the form's last column stands 4px lower (search.component.scss),
+// In a narrow form every button of the form's last column stands 4px lower (search.component.scss),
 // which was written for Reset. The switch stands where it stood, with no margin.
-@media screen and (max-width: 460px) {
+@container filters (max-width: 412px) {
     .flex-column:last-child .rulings-toggle {
         margin-top: 0;
     }
@@ -65,12 +65,6 @@ button[mat-icon-button]:focus-visible {
 mat-icon[matChipRemove]:focus-visible {
     outline-offset: 0;
     border-radius: 50%;
-}
-
-// The panel's header: inside its own edge, because the panel cuts off what reaches out of it.
-mat-expansion-panel-header:focus-visible {
-    outline: 2px solid $ring;
-    outline-offset: -2px;
 }
 
 ::ng-deep {

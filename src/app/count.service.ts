@@ -113,7 +113,10 @@ export type GameEnd = keyof typeof END_NAMES
 export const CONTROL_NAMES = [
   // The search and the filter panel.
   'search-typed',
+  'search-cleared',
   'filters-opened',
+  'filters-hidden',
+  'filters-show-cards',
   'bonus-filter',
   'filter-power',
   'filter-food',
@@ -149,7 +152,9 @@ export const CONTROL_NAMES = [
   'link-species',
   'link-source',
   'fan-art-submit',
-  // The two links under the search panel, and Birdle's own controls.
+  // The band at the page's head: its link to the list and its doors. Then Birdle's own controls.
+  'home-link',
+  'cards-link',
   'rules-link',
   'birdle-link',
   'birdle-sheet',

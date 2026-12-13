@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, openFilters, searchBox } from './fixtures'
+import { test, expect, tiles, openFilters, showList, searchBox, firstPage } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { PaintedText, contrast, paintedTexts, rgb } from './contrast'
 
 // The page's own text has to stand out from its ground: 4.5 to 1, and 3 to 1 for large type and for
@@ -36,9 +37,15 @@ const faint = (texts: PaintedText[]) => texts.filter(text => !text.face && text.
 const at = (texts: PaintedText[], place: string) => texts.filter(text => text.where.includes(place))
 const symbol = (texts: PaintedText[], name: string) => texts.filter(text => text.icon && text.text.endsWith(name))
 
-// The switches of the panel that are a symbol and words, and their symbols.
+// The switches of the filters that are a symbol and words, and their symbols.
 const SWITCHES = FAN_ART_FILTER ? ['rulings-toggle', 'fan-art-toggle'] : ['rulings-toggle']
 const SYMBOLS = FAN_ART_FILTER ? ['gavel', 'palette'] : ['gavel']
+
+// The filters, with the six counts of the list at their head. They stand beside the list in a window
+// from 1080px wide (src/app/search/filters-beside.ts) and in the list's place in a narrower one,
+// where the list is not drawn while they are shown.
+const FILTERS = 'app-search aside.filters'
+const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 
 /** Nothing is still fading or sliding: a text half-way through a fade measures fainter than it is. */
 async function settled(page: Page) {
@@ -50,7 +57,7 @@ async function settled(page: Page) {
  * The list with the cookie question answered, so that the question is not what a test reads.
  * `cards`: the list's first page, which is eighteen cards made up to whole rows.
  */
-async function openList(page: Page, baseURL: string, cards = 18) {
+async function openList(page: Page, baseURL: string, cards = firstPage(page)) {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(cards)
@@ -64,7 +71,7 @@ const strength = (page: Page, n: number) => stat(page, n).locator('picture').eva
 async function expectSwitchedOffReadable(page: Page) {
   await openFilters(page)
   await settled(page)
-  const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
+  const texts = await paintedTexts(page, { root: FILTERS })
 
   // What this is about is on the page: the three habitats nobody has filtered by, and the switches.
   expect(at(texts, 'stats-entry.inactive'), 'habitat counts that are switched off').toHaveLength(3)
@@ -77,25 +84,25 @@ async function expectSwitchedOffReadable(page: Page) {
   return texts
 }
 
-test('switched off, the counts and the two switches of the filter panel can be read', async ({ page, baseURL }) => {
+test('switched off, the counts and the two switches of the filters can be read', async ({ page, baseURL }) => {
   await openList(page, baseURL)
   const texts = await expectSwitchedOffReadable(page)
 
-  // In a window wide enough the counts stand in the panel's header, and the keyboard that opened the
-  // panel is still on it: the header is darker then, and that is the ground the counts were just
-  // held to.
-  if (await page.locator('mat-expansion-panel-header app-stats').count())
-    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'rulings-toggle')[0].ground)
+  // The counts stand among the filters at every width, on the ground the switches stand on.
+  await expect(page.locator('app-stats')).toHaveCount(1)
+  await expect(page.locator(`${FILTERS} app-stats`)).toHaveCount(1)
+  expect(at(texts, 'stats-entry.inactive')[0].ground).toBe(at(texts, 'rulings-toggle')[0].ground)
 })
 
-test.describe('at 720px wide, where the panel is white and the counts are in its header', () => {
+test.describe('at 720px wide, where the filters stand in the list\'s place and the counts at their head', () => {
   test.use({ viewport: { width: 720, height: 800 } })
 
   test('switched off, the counts and the two switches can be read', async ({ page, baseURL }) => {
     // Four cards stand in a row at this width, so the first page is twenty.
     await openList(page, baseURL, 20)
-    await expect(page.locator('mat-expansion-panel-header app-stats')).toHaveCount(1)
+    await expect(page.locator(`${FILTERS} app-stats`)).toHaveCount(1)
     await expectSwitchedOffReadable(page)
+    await expect(page.locator('app-display')).toBeHidden()
   })
 })
 
@@ -103,7 +110,7 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   await openList(page, baseURL)
   await openFilters(page)
   await settled(page)
-  const off = await paintedTexts(page, { root: 'mat-expansion-panel' })
+  const off = await paintedTexts(page, { root: FILTERS })
   // A count's picture is what says "off": it is at half strength, the number is not.
   expect(await strength(page, FOREST)).toBe('0.5')
   expect(await strength(page, BONUSES)).toBe('1')
@@ -120,10 +127,16 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   expect(await strength(page, GRASSLAND), 'a habitat birds must not have').toBe('1')
   expect(await strength(page, BONUSES), 'bonus cards filtered out').toBe('0.5')
 
-  // The whole page this time: the rulings are now in the list.
-  const on = await paintedTexts(page)
-  expect(at(on, 'app-ruling-card').length, 'texts of the rulings in the list').toBeGreaterThan(50)
+  // The filters with their switches on, and then the whole page: the rulings are now in the list.
+  // Beside the list the filters leave it in sight. In the list's place they are hidden first, as a
+  // visitor hides them to see what was found.
+  const on = await paintedTexts(page, { root: FILTERS })
   expect(faint(on)).toEqual([])
+  await showList(page)
+  await settled(page)
+  const whole = await paintedTexts(page)
+  expect(at(whole, 'app-ruling-card').length, 'texts of the rulings in the list').toBeGreaterThan(50)
+  expect(faint(whole)).toEqual([])
 
   // The switches have no picture, only a colour. On and off are as far apart as two greys can
   // be told apart at a glance: 2 to 1 between them, measured the way text is measured against a ground.
@@ -143,7 +156,7 @@ test('with the birds switched off, the habitat counts can still be read', async 
   await stat(page, BIRDS).click()
   await expect(page.locator('app-stats .stats-entry.ignore')).toHaveCount(3)
   await settled(page)
-  const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
+  const texts = await paintedTexts(page, { root: FILTERS })
   expect(at(texts, 'stats-entry.inactive.ignore')).toHaveLength(3)
   expect(faint(texts)).toEqual([])
 })
@@ -173,24 +186,18 @@ test('the name of an expansion that is switched off can be read', async ({ page,
   expect(contrast(rgb(off.color), rgb(on.color)), `off (${off.color}) beside on (${on.color})`).toBeGreaterThanOrEqual(2)
 })
 
-test('the list as it opens, a search that finds nothing', async ({ page, isMobile }) => {
+test('the list as it opens, a search that finds nothing', async ({ page }) => {
   // A first visit.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await settled(page)
   const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
   expect(faint(opened)).toEqual([])
-
-  // Under the pointer the closed panel's header is a shade darker.
-  if (!isMobile) {
-    await page.locator('mat-expansion-panel-header').hover({ position: { x: 5, y: 5 } })
-    await settled(page)
-    const hovered = await paintedTexts(page, { root: 'mat-expansion-panel' })
-    expect(at(hovered, 'stats-entry')).toHaveLength(6)
-    expect(at(hovered, 'stats-entry')[0].ground).not.toBe(at(opened, 'stats-entry')[0].ground)
-    expect(faint(hovered)).toEqual([])
-  }
+  // What opens with the page is read with it: the band at the page's head, the search row, the row
+  // under it with the number of cards, and beside the list the filters, which are shown there.
+  expect(at(opened, 'h1.count').map(text => text.text), 'the number of cards, in the row under the search row').toEqual(['808 cards'])
+  expect(at(opened, 'stats-entry').length, 'the six counts, where the filters are shown as the page opens').toBe(beside(page) ? 6 : 0)
 
   await searchBox(page).fill('ospray')
   await expect(page.locator('.suggestion-note')).toBeVisible()

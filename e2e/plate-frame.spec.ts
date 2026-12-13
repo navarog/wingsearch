@@ -1,6 +1,6 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, searchBox, tiles, PARTS_OF_A_PAGE } from './fixtures'
+import { test, expect, searchBox, tiles, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
 // the card's picture box, 446 by 684 pixels, and the bird fills a part of it. The page draws the
@@ -185,7 +185,7 @@ test('the box of every plate is the box of what a browser draws of its picture',
   expect(Object.keys(boxes), 'a box for every plate that has a credit, and for no other').toEqual(Object.keys(plates))
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const read = await page.evaluate(async ids => {
     const found: Record<string, { size: number[], box: number[] | null }> = {}
     for (const id of ids) {
@@ -475,7 +475,7 @@ test('the file of boxes is asked for with the credits, once a visit, by the firs
   // The silhouettes chosen. The list asks the pack for nothing, and neither does the page of a card that has no plate.
   await withPlates(context, baseURL, 'silhouette')
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.waitForLoadState('networkidle')
   await page.goto('card/263')
   await complete('Abbott\'s Booby')
@@ -498,7 +498,7 @@ test('the file of boxes is asked for with the credits, once a visit, by the firs
   await context.clearCookies({ name: 'assetPack' })
   expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.locator('.card-grid .content-wrapper[style*="birds-plates/"]').first()).toBeVisible()
   await page.waitForLoadState('networkidle')
   expect([asked(BOXES), asked(CREDITS)]).toEqual([2, 2])
@@ -545,7 +545,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await searchBox(page).fill('Anthus spragueii')
