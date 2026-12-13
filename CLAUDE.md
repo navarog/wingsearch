@@ -2635,6 +2635,9 @@ the first time and again,
 and is whole on one sheet with its credit under it,
 on fourteen of the pages that go to paper whole and have a plate,
 spread evenly over their list;
+that the six prints of a page are held to one place,
+and only a plate that the spec serves as upscaled to beginning the next sheet from the screen with its larger picture,
+on made-up places;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -6933,6 +6936,9 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     with its frame at that sheet's top,
     and to being as far from the sheet's sides and as tall from both.
     The Purple Finch's page (card 591) is such a page: from two device pixels its plate begins the fourth sheet, and from one it stands on the third.
+    Which pages the test prints follows the list of the birds that have the part,
+    so no printed page need be such a page,
+    and a test of its own tries the rule for the six prints of a page on made-up places.
     Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
     **On paper the plate stays whole on one sheet, with its credit under it** (`break-inside: avoid` on the plate's `figure`).
     A page that is printed whole, which is one with the bird side, was cut where a sheet ended: through the plate, which was then drawn on two sheets, or between the plate and its credit.
