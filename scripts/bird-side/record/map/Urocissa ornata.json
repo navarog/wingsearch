@@ -1,0 +1,23 @@
+{
+ "bird": "Urocissa ornata",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Peculiar to Ceylon",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the detached Muneragala range",
+   "why": "a range of mountains, not a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale, and the summits of the Knuckles",
+   "why": "forests, a plateau, a wilderness, a part of Haputale and summits; no area of the map’s set has any of these names",
+   "fact": "nd2"
+  }
+ ]
+}

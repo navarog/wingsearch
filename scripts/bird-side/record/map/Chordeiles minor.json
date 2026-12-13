@@ -1,0 +1,50 @@
+{
+ "bird": "Chordeiles minor",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Temperate N. Am.",
+   "fact": "map1",
+   "why": "the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Temperate N. Am.",
+   "fact": "map1",
+   "why": "the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "BHS",
+   "kind": "winters",
+   "words": "winters beyond, in the Bahamas, Central, and much of South America",
+   "fact": "map2"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "winters beyond, in the Bahamas, Central, and much of South America",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "The N. limit is reached in Labrador, the region immediately S. of Hudson’s Bay and N. of Lake Winnipeg, and farther N. W. to lat. 65°",
+   "why": "limits: the book says how far north the bird goes; the map draws whole areas and no line of latitude",
+   "fact": "nd1"
+  },
+  {
+   "words": "British Columbia, Washington, Oregon, and California",
+   "why": "these four lie inside Canada and the main part of the United States, which are already filled, as “Breeds”",
+   "fact": "nd2"
+  },
+  {
+   "words": "Central",
+   "why": "the book’s one word for Central America, a region of several lands; it names none of those lands here",
+   "fact": "nd3"
+  }
+ ]
+}

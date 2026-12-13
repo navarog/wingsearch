@@ -1,0 +1,815 @@
+{
+ "bird": "Laterallus jamaicensis",
+ "slug": "black-rail",
+ "name": "Black Rail",
+ "sources": {
+  "wikipedia": "Black_rail",
+  "wikidata": "Q1268977"
+ },
+ "why": [
+  "The article opens with the bird’s size, that of a mouse, and comes back more than once to how seldom anyone sees it. So the lead is its smallness, with the bird on one ruler beside its spread wings and beside the one length an 1840s book gives; the page has no picture, because the packet names no figure of the book.",
+  "The book (Audubon, 1840–44) is short, and its writer says that all he knew came from another man’s letter. It is used for the old name, the colours, the one measure, the downy young and a letter about birds shot near New Orleans. Its words for the range give two ends of a stretch, so the map is filled from sentences of the article alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A rail the size of a mouse",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This rail is the size of a mouse. Marshes and wetlands are its common home, yet it is rarely seen.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "No rail of North America is smaller than the eastern black rail.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, typically",
+        "stat": {
+         "id": "len",
+         "fig": "10–15",
+         "unit": "cm",
+         "as": "10–15 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1840s book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number2"
+        }
+       },
+       {
+        "label": "Wings spread, typically",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "22–28",
+         "unit": "cm",
+         "as": "22–28 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "An 1840s book by John James Audubon calls it the Least Water Rail. All he knew of “this pretty little species” came from Titian Peale, who wrote him a letter in 1836.",
+      "on": [
+       "H:s",
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "29–35",
+        "unit": "g",
+        "as": "typically weigh 29–35 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "shape",
+      "say": "The eastern black rail, as described, is like a small chicken: bill and wings short, legs strong.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1",
+      "say": "Grown birds are dark grey or black, speckled white on the lower parts of wings and tail feathers.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Bill and legs are usually dark.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1840s book: bill black, eyes red, feet “bright yellowish-green”, the back of the neck dark chestnut.",
+      "on": [
+       "size5",
+       "size6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "A young bird has fewer white marks and brown eyes, which slowly turn red at around three months old.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "young-b",
+      "say": "The 1840s book: a chick still in down is “black all over”, with a bright yellow bill marked with black.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It usually lives in salt marshes by the coast, but some freshwater marshes have it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1840s book has it “From Louisiana to New Jersey, in fresh-water meadows and marshes, difficult of access”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "High marsh suits it best: wide stretches of grass with open patches of salt panne, ground that is usually dry for most of the year. There it stays hidden among the plants most of the time.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s9",
+       "wp:Distribution_and_habitat/p1/s10",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It keeps to the drier parts, but picks spots next to low marsh that spring tides flood now and then: there it can find mud-living animals without backbones.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "The dry parts keep its nests safe from flooding at high tide.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is said to take what it can get. Records name insects of different types, commonly water beetles, and also snails, spiders and small crustaceans.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter it turns more to plants, notably bulrush seeds and the seeds of other marsh plants.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually feeds in the shallow parts of a marsh, walking along the plants and picking prey from water, ground or plants.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s3",
+        "from": "usually consists of four to thirteen"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16–20",
+        "unit": "days",
+        "as": "16 to 20 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground, among dense swampy plants or flooded grass: a bowl loosely woven of plants.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy white with reddish-brown specks, roundish, and around 23 by 17 mm.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Both parents sit on the eggs, in turns of roughly an hour, and both care for the young.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "In North America a male has a call that is easy to tell from others. Or he growls, an angry sound that is presumably about his territory.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It calls mostly at night. The calling peaks in early May, in the month’s first two weeks, as do courting and breeding.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A female may call too.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The males are extremely territorial: they stake out their grounds from late winter on, through spring. Some sing day and night, others mainly at night.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2",
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Being so small, it is easy prey for owls, northern harriers, great egrets and great blue herons.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Snakes, cats, foxes and raccoons have preyed on its eggs.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each of the four states is filled whole, though the sentences tell only of populations in them.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s13",
+     "wp:Breeding/p3/s1",
+     "wp:Breeding/p4/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-FL",
+      "US-CA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s13",
+      "from": "Florida",
+      "to": "California"
+     }
+    },
+    {
+     "area": "US-SC",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding/p3/s1",
+      "from": "South Carolina"
+     }
+    },
+    {
+     "area": "US-LA",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding/p4/s1",
+      "from": "Louisiana"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of North America and of the United States, only these four states are filled. South America and the Caribbean stay plain: the first line below has the bird in scattered places there, and does not say which. New Jersey, one end of an 1840s book’s “From Louisiana to New Jersey”, stays plain too; so does Jamaica, named under Its names.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3",
+     "hab1b",
+     "con1b",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in scattered places: in North America, in South America and in the Caribbean.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Florida and California are home to North America’s biggest populations.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In South Carolina a breeding population was found again in 2015, by camera traps. In 2023 such cameras found Louisiana’s first-ever breeding population.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "State of the Birds, in 2025, put this rail among its “Red Alert Tipping Point” birds.",
+      "on": [
+       "wp:Threats/p1/s7"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grown birds, Red List estimate",
+        "stat": {
+         "id": "pop-rl",
+         "fig": "10,000–50,000",
+         "unit": "birds",
+         "as": "between 10,000 – 50,000 mature individuals",
+         "on": [
+          "wp:Threats/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Breeding birds worldwide, another estimate",
+        "other": true,
+        "stat": {
+         "id": "pop-br",
+         "fig": "52,000",
+         "unit": "birds",
+         "as": "roughly 52,000 breeding individuals",
+         "on": [
+          "wp:lead/p1/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Exact counts are hard: the bird keeps to itself and the data are scattered."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its populations are shrinking. Eight main threats face the eastern black rail, among them the breaking up of its home, climate change, pollution, disease and disturbance by people.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Since the 1780s, more than half of the United States’ wetlands have been destroyed; those this rail depends on were drained to build and to farm.",
+      "on": [
+       "wp:Threats/p1/s4",
+       "wp:Threats/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is hard to watch, and little studied: one of the least-studied marsh birds of North America.",
+      "on": [
+       "wp:Threats/p2/s1",
+       "wp:Threats/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Fossils and genes suggest its roots go back roughly 3.3 to 3.5 million years, to when its genus first shows up.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A draft plan of the United States’ Fish and Wildlife Service, of August 2025, reckons it would take 60 years and $433 million to stop the eastern black rail dying out.",
+      "on": [
+       "wp:Threats/p1/s9",
+       "wp:Threats/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1840s book tells of a letter from Dr J. Trudeau, whose father shot “a considerable number of these Rails” near New Orleans in one winter.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789, as Rallus jamaicensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Gmelin went by the “Least water hen” described in 1760 by George Edwards, an English naturalist. Edwards had got hold of a preserved bird that had come to London from Jamaica; hence jamaicensis.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Laterallus, introduced by George Robert Gray in 1855; twelve other small crakes and rails share it.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Five subspecies are recognised. The brown Junín rail has been thought a species in its own right rather than a subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threats/p1/s1",
+   "why": "the same status as Wikidata’s (endangered); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The young hatch in the state that the article calls precocial.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the article does not say what the word means, and the page may not add a meaning of its own"
+  },
+  {
+   "say": "Wikidata gives a clutch of 7.2, from a study of clutch sizes.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; the generator refuses it as a count"
+  },
+  {
+   "say": "In the marshes of Florida’s Gulf Coast it favours marsh-hay cordgrass, a very common grass of the high marsh there.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s11"
+   ],
+   "why": "left out for length; Florida is on the map for another sentence"
+  },
+  {
+   "say": "A male defends the nest area hard: he goes at intruders, rattles, spreads his wings, opens his bill, hisses and calls angrily. Rival males growl low at each other in the breeding season.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "left out for length; Behaviour already says that the males are extremely territorial"
+  },
+  {
+   "say": "As it is usually loud at night, it feeds by day, by the water lines, once a high tide or a low one has passed.",
+   "on": [
+    "wp:Diet/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Galapagos crake belongs to the same group of close kin; its line and the North American black rail’s parted some 1.2 million years back.",
+   "on": [
+    "wp:Taxonomy/p3/s6",
+    "wp:Taxonomy/p3/s7"
+   ],
+   "why": "about another bird; and the Galapagos Islands are an area of the map’s set where this bird is not said to live"
+  },
+  {
+   "say": "The subspecies of South America sound noticeably different from the black rails that live in North America.",
+   "on": [
+    "wp:Description/p2/s6",
+    "wp:Taxonomy/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Hawks, egrets, herons, foxes and cats prey on it; it relies on thick marsh plants for cover, and is in danger when the tide is high.",
+   "on": [
+    "wp:Threats/p3/s1",
+    "wp:Threats/p3/s2"
+   ],
+   "why": "Behaviour gives the fuller list of its enemies from another sentence"
+  },
+  {
+   "say": "Many populations the United States once had have dwindled or died out, and in many places the bird is gone or threatened because its habitat is lost.",
+   "on": [
+    "wp:Threats/p1/s8",
+    "wp:Distribution_and_habitat/p1/s12"
+   ],
+   "why": "left out for length; Conservation tells of the wetlands destroyed"
+  },
+  {
+   "say": "In Louisiana the researchers twice recorded grown birds with a chick or more.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1840s book writes the scientific name Ortygometra jamaicensis and names a plate of the male, the female and the young.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the lead gives the book’s English name; the plate is not among the figures in hand"
+  },
+  {
+   "say": "The 1840s book: the wing-coverts and the tail-feathers are reddish-brown with white spots, and the rest of the back is greyish-black, barred with white.",
+   "on": [
+    "size6"
+   ],
+   "why": "left out for length; the line of the book’s colours keeps the bill, the eyes, the feet and the chestnut neck"
+  },
+  {
+   "say": "The 1840s book gives the downy young dull yellowish-green feet and dusky claws.",
+   "on": [
+    "size4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It looks for food on foot, through shallow water or over the ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "Food says the same from a fuller sentence"
+  },
+  {
+   "say": "The article’s opening gives the length and the spread of the wings in inches alone.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "a page shows metric figures; the centimetres of the Description stand on the ruler"
+  },
+  {
+   "say": "Only extreme spring tides flood a salt panne, from time to time.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s10"
+   ],
+   "why": "left out for length; Habitat says that a salt panne is usually dry for most of the year"
+  },
+  {
+   "say": "Most studies find that black rails keep to one mate, though now and then a male takes two females or more.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One subspecies, the Junín rail, differs from the rest in its pale legs; its calls differ a little, and it is isolated in one habitat.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "left out for length; Its names says that it is brown and has been thought a species"
+  },
+  {
+   "say": "Flooding of their marshes puts the birds and their nests more at risk from the animals that hunt them.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Audubon dates the letter he had from Titian Peale, of Philadelphia, to October 1836.",
+   "on": [
+    "habits2"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book: Audubon (1840–44) heads the account “Least Water Rail” and says that all his knowledge of the bird came from Titian Peale, who wrote to him in October 1836. Peale’s letter itself is not among the passages in hand; the passages used (the range in one line, the colours, the length, the downy young, the letter from Dr Trudeau) are told as the book’s. The page says “an 1840s book”, as an earlier page with this book does.",
+  "The map, the book: its one line on the range is “From Louisiana to New Jersey”. By the rule of names the two ends of a stretch are limits and are not filled, though both are states of the map’s set; an earlier page (Trumpeter Swan, “winters from Washington to Arizona”) did the same. “In the vicinity of New Orleans” names a town, which is no area of the set. So the book fills nothing and the map is filled from sentences alone. A first form of this spec listed the two under “Named in the book, not drawn”; the checker refuses a box that speaks of a book on a map that no book fills, so the spec has no map of the book’s: the book’s words stand in the line under the map and, whole, under Habitat.",
+  "The map, the article: three sentences name states of the United States outright as places of the bird: Florida and California (the largest populations of North America: Lives), South Carolina (a breeding population found again in 2015: Breeds) and Louisiana (a breeding population found in 2023: Breeds). Each is filled by the clause “named”. Louisiana is so filled for the article, not for the book.",
+  "The map, the wider lands: the opening has the bird commonly found over North and South America, and the section on distribution has it only in scattered parts of three regions: North America, South America and the Caribbean. North America and the United States are filled in their parts only (the four states), by the ruling of 6 Dec 2026 on parts that the set has. For South America and the Caribbean two clauses meet: the opening names South America outright, the body names only scattered parts of both, which are no areas of the set and are small beside the lands. The narrower clause is drawn: both stay plain, and the line under the map says so. A question for the builder.",
+  "Jamaica: three sentences under Taxonomy name it, as the place an early specimen was brought from, in the title of a book, and as the source of the word jamaicensis. None says that the bird lives there, so it is not filled; the line under the map names it. A question for the builder.",
+  "New Jersey is named by the book alone, as an end of its stretch; it is no far land (the ruling on far lands of 7 Dec 2026 does not apply), and it stays plain by the rule of names.",
+  "The size: the Description gives 10–15 cm for the length and 22–28 cm for the spread wings, both after one “typically” that stands before the weight; the hedge is kept in the names of the two rows. The opening gives inches only, which turned into centimetres would be about 12 to 15 and 22 to 26: a little narrower. The Description’s figures stand. The 1840s book has 6 inches to the end of the tail (15.2 cm), just over the top of Wikipedia’s span, and stands as a row of its own. The card’s wingspan of 25 cm lies inside the span and is not shown.",
+  "The clutch: the sentence gives it in words, with “usually”, and its upper number is one the generator does not read as a number; so it stands as Wikipedia’s words under “Eggs in a clutch”. Wikidata’s 7.2 is no whole number and is not shown.",
+  "The legs: the article has bill and legs typically dark; the 1840s book has the feet bright yellowish-green. Both are on the page, each with its source.",
+  "How many birds: the article gives two estimates, one in its opening (roughly 52,000 breeding birds in the world) and one with the Red List’s status (10,000 to 50,000 mature birds). They stand on one ruler, each named for what its sentence says.",
+  "S3: one sentence names the IUCN Red List and gives the same status as Wikidata’s, without a year: it is in status_read, and its count of birds stands on the ruler. Another sentence tells of a listing in State of the Birds, dated 2025: a listing with a year, so it stands under the status as what the article says. It is no Red List status. The article does not say what the report’s category means, and the page does not either.",
+  "Several things the article says only of the eastern black rail: that it is the smallest rail of North America, its shape, the eight threats and the draft plan. The page keeps “eastern” in each.",
+  "The article’s opening has the bird commonly found over North and South America; its body has it in scattered parts. The lead says that marshes and wetlands are its common home; Range says scattered places.",
+  "Louisiana: the 1840s book tells of a good many of these rails shot near New Orleans in one winter; the article has the first breeding population of Louisiana found in 2023. The two do not disagree (winter birds, breeding birds); the page tells each with its source and draws no link between them.",
+  "Food pictures: “beetles” under the flying beetle (a stand-in, named under the pictures) and “seeds” under the grain were both read before; no new pair. The build has no picture of a spider, a snail or a crustacean; they are said in the line.",
+  "“Salt panne” is the article’s word. The page tells it with the one thing the article says of it: ground that is usually dry for most of the year. That extreme spring tides flood it now and then is under candidates.",
+  "Wikidata’s range map image (P181) is a file without a source and is not used.",
+  "Length: 56 statements and about 1,110 words on the face, above the 500 to 800 words aimed at (the legend, the status, the two rulers and the long line under the map are counted too). Twenty further facts were weighed and stand under candidates; a reader may rule that more should go.",
+  "New Orleans, in the third fun fact, is a town and no area of the map’s set; the line under the map does not name it."
+ ]
+}

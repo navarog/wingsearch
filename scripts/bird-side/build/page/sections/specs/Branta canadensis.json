@@ -1,0 +1,919 @@
+{
+ "bird": "Branta canadensis",
+ "slug": "canada-goose",
+ "name": "Canada Goose",
+ "sources": {
+  "wikipedia": "Canada_goose",
+  "wikidata": "Q26733"
+ },
+ "why": [
+  "The lead is the V of the travelling flocks: the article says the goose is known for its migrations and has it flying in a V, with two heights of flight, which stand on a ruler. A child can look up and see it.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the weights of male and female beside one very large male, and the span of a life beside the oldest goose on record, which stands under Conservation. The page has no picture: the figure on the leaf of the book’s account is another bird’s. The map is filled from the 1903 book and from three sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The V in the sky",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This goose is known for the journeys it makes as the seasons change. A travelling flock flies in a formation shaped like the letter V.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Flying at the front of the V uses up the most energy, so the geese take turns in that place.",
+      "on": [
+       "wp:Migration/p2/s3",
+       "wp:Migration/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high a migrating flock flies",
+        "stat": {
+         "id": "alt",
+         "fig": "1",
+         "unit": "km",
+         "as": "1 km",
+         "on": [
+          "wp:Migration/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A height reported for them",
+        "other": true,
+        "stat": {
+         "id": "alt-max",
+         "fig": "9",
+         "unit": "km",
+         "as": "reported at 9 km",
+         "on": [
+          "wp:Migration/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "How high these geese can fly at the most is not known."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "75–110",
+        "unit": "cm",
+        "as": "75 to 110 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size3",
+         "from": "Length 3 feet or more",
+         "to": "Length 3 feet or more"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "127–185",
+        "unit": "cm",
+        "as": "127–185 cm",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male",
+        "stat": {
+         "id": "w-m",
+         "fig": "2.6–6.5",
+         "unit": "kg",
+         "as": "usually weighs 2.6–6.5 kg",
+         "on": [
+          "wp:Description/p4/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.4–5.5",
+         "unit": "kg",
+         "as": "2.4–5.5 kg",
+         "on": [
+          "wp:Description/p4/s2"
+         ]
+        }
+       },
+       {
+        "label": "One exceptionally large male",
+        "stat": {
+         "id": "w-max",
+         "fig": "10.9",
+         "unit": "kg",
+         "as": "10.9 kg",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       }
+      ],
+      "note": "A female looks nearly the same as a male and is slightly lighter."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The body is brown; the head and the neck are black. The cheeks are white, and it is white under the chin as well.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is often on fresh water or close by. Lagoons, estuaries and brackish marshes commonly have it too.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It gets on well in places that people have changed. It has founded breeding colonies in towns and on farmed land, which give it food and hold few of the animals that would hunt it.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "This park bird has done so well that people often count it as a pest: for its droppings and its noise, for eating crops, and for the fierce way it guards its ground.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which the goose eats only sometimes. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly plants. On land that means grasses of many kinds: the goose takes a blade in its bill, then tears it off by jerking its head.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In water it slides its bill along the bottom to get at water plants. It eats seaweed too.",
+      "on": [
+       "wp:Diet/p1/s6",
+       "wp:Diet/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "In towns, lawn grass is what it likes best. It is known to take food out of rubbish bins there, too.",
+      "on": [
+       "wp:Diet/p2/s3",
+       "wp:Diet/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–9",
+        "unit": "eggs",
+        "as": "two to nine eggs",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       },
+       "whose": "On average, five.",
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 5–9, usually 5 or 6",
+         "to": "Eggs 5–9, usually 5 or 6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "24–32",
+        "unit": "days",
+        "as": "24–32 days",
+        "on": [
+         "wp:Reproduction/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest usually lies on a raised spot close to water: a stream, a lake, a pond. Sometimes the spot is a beaver lodge.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says that it sometimes breeds in trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs lie in a shallow hollow that has a lining of down and plant material.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls the eggs smooth, and “pale dull greenish or whitish”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A Canada goose finds a mate during its second year. Most pairs stay together for life; when one of the two dies, the one left may take another mate.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A gosling can walk, swim and find its own food as soon as it has hatched.",
+      "on": [
+       "wp:Reproduction/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "People often see the parents lead their young in single file, usually one adult first and the other last.",
+      "on": [
+       "wp:Reproduction/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "To guard their goslings, parents often drive off whatever comes near, be it a small blackbird or a person walking alone. They hiss a warning first; after that they bite, and hit with their wings.",
+      "on": [
+       "wp:Reproduction/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male and the female each have a call of their own. The two calls are alike, but hers is shorter and higher in pitch.",
+      "on": [
+       "wp:Description/p4/s3",
+       "wp:Description/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "It breeds in various parts of the northern U. S.",
+       "to": "It breeds in various parts of the northern U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "many individuals pass farther north to nest",
+       "to": "many individuals pass farther north to nest"
+      },
+      "why": "a direction (“farther north”): the book names no land there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “North America at large”, and the map fills the whole continent for it. The main part of the United States is marked “Breeds” whole, though the book says only that the bird breeds in various parts of the north of it. Where the book says that many go farther north to nest, it names no land, and nothing is drawn for that.",
+    "on": [
+     "range1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "northern Mexico"
+     }
+    },
+    {
+     "area": [
+      "su-FXX",
+      "su-ENG",
+      "su-SCT",
+      "su-WLS",
+      "IRL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Eurasia/p2/s3",
+      "from": "France and Great Britain and also in Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled whole for a 1903 book’s “North America at large”, and the main part of the United States is marked “Breeds” for the same book. Canada, Mexico, the main part of France, Great Britain and Ireland are marked for sentences of Wikipedia’s; to the last three, people brought the bird. Each of these areas is filled whole. The lines below say less: they have the goose breeding in the north of the United States and wintering over most of that land, and of Mexico they name the north. The map has no “All year”, though the first line below has geese that stay. New Zealand is not filled: its sentence tells that the bird was brought there in 1905, not that it lives there now.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native home is North America, in the Arctic and in temperate regions. Canada and the north of the United States are where it breeds; in the south of that breeding range, geese stay all year.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book calls it the most widely spread goose of the writer’s own country and, on the whole, the most plentiful.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In winter its range is the United States, or most of it. Across the southern United States, from California to South Carolina, and in northern Mexico it is mainly a winter visitor that has come from farther north.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People took this goose across the seas. It had settled in France, Great Britain and Ireland by the mid-1700s. New Zealand got it in 1905, as a bird to hunt.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Eurasia/p2/s3",
+       "wp:New_Zealand/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Early in the 1600s King Louis XIII of France was given several pairs; the explorer Samuel de Champlain had sent them.",
+      "on": [
+       "wp:Eurasia/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By the early 1900s far fewer of these geese were left in their native range: too many had been hunted, and places for them to live had been lost.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 2000 North America was reckoned to have between 4 and 5 million of them.",
+      "on": [
+       "wp:Population/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the 1950s people believed that the largest kind, the giant Canada goose, had died out. Then a small flock turned up in 1962, wintering at Rochester in Minnesota.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Life in the wild, once grown up",
+        "stat": {
+         "id": "life",
+         "fig": "10–24",
+         "unit": "years",
+         "as": "10 to 24 years",
+         "on": [
+          "wp:Survival/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "The oldest goose on record",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "33",
+         "unit": "years",
+         "as": "33-year-old",
+         "on": [
+          "wp:Survival/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The oldest was a female. Ohio is where she first got her tag, in 1969."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No wild goose of any species on record was larger than one male giant Canada goose: his spread wings measured 2.24 m.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4",
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In summer the adults moult and lose their flight feathers, so for 20–40 days they cannot fly. They fly again at about the time their goslings first take to the air.",
+      "on": [
+       "wp:Reproduction/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2009 US Airways Flight 1549 hit a flock of migrating Canada geese after take-off and lost the power of both engines. The crew set the plane down in the Hudson River, and no one died.",
+      "on": [
+       "wp:Aircraft_strikes/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second half of its scientific name, canadensis, means “from Canada” in Neo-Latin. The first half, Branta, goes back to an Old Norse name for a “burnt (black) goose”.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists many more names for it, among them Common Wild Goose, Cravat Goose, Bay Goose, Reef Goose and Honker.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In everyday speech it also goes by “Canadian goose”.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The cackling goose was at first counted as the same species, or as several of its subspecies. In July 2004 a committee of the American Ornithologists’ Union split the two, and the cackling goose became a full species.",
+      "on": [
+       "wp:Relation_to_the_cackling_goose/p1/s1",
+       "wp:Relation_to_the_cackling_goose/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "To get through extremely cold winters the geese like towns better than green places, because industrial areas keep their heat.",
+   "on": [
+    "wp:Survival/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the water and the land people have changed"
+  },
+  {
+   "say": "Big flocks calling overhead in their V are a sign that spring or autumn is beginning.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps the V, the taking of turns and the two heights"
+  },
+  {
+   "say": "Golf courses and town parks often have the geese now; before, such places had only migrating geese, and rarely.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s2"
+   ],
+   "why": "Habitat already says towns and farmed land"
+  },
+  {
+   "say": "Beans are food for it too, and grains: corn, rice, wheat, when it can get them.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page ran long; grains stand under a food picture"
+  },
+  {
+   "say": "Now and then it eats fish.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "a food taken only sometimes; the note under the pictures says as much of insects"
+  },
+  {
+   "say": "In parks people sometimes feed it grains and other food by hand.",
+   "on": [
+    "wp:Diet/p2/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "The young become fledglings when six to nine weeks old.",
+   "on": [
+    "wp:Reproduction/p5/s1"
+   ],
+   "why": "needs the word fledgling explained, and the page ran long"
+  },
+  {
+   "say": "The female sits on the eggs while the male stays close; both guard the nest, she for more of the time.",
+   "on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour has the parents guarding their goslings"
+  },
+  {
+   "say": "The geese have ten kinds of call, each for its own sort of situation.",
+   "on": [
+    "wp:Description/p4/s6"
+   ],
+   "why": "the page ran long; the line on the voice tells of the two calls the article names, the male’s and the female’s"
+  },
+  {
+   "say": "Several goslings with a few grown geese may gather in groups called crèches.",
+   "on": [
+    "wp:Reproduction/p4/s4"
+   ],
+   "why": "the page ran long, and the word needs explaining"
+  },
+  {
+   "say": "Where winters are mild, part of the geese have stopped migrating: winter food is enough, and their former predators are missing.",
+   "on": [
+    "wp:Behavior/p1/s4"
+   ],
+   "why": "the page ran long; the first line of Range says that geese of the south of the breeding range stay all year"
+  },
+  {
+   "say": "In the 1900s it was taken to more lands of Europe, Sweden first, in 1929.",
+   "on": [
+    "wp:Eurasia/p2/s4"
+   ],
+   "why": "a list of lands that the sentence names only as lands the bird was brought to; each would have to be filled or explained under the map"
+  },
+  {
+   "say": "Late in the 1600s it came to Great Britain, for the waterfowl collection of King James II in St James’s Park.",
+   "on": [
+    "wp:Eurasia/p2/s2"
+   ],
+   "why": "the page ran long; the gift to the king of France is the story a child would repeat"
+  },
+  {
+   "say": "One count put the geese of the British Isles at 2,670–3,482 in 1953; in 2017 an estimated 165,000 spent the winter.",
+   "on": [
+    "wp:Eurasia/p3/s3",
+    "wp:Eurasia/p3/s5"
+   ],
+   "why": "the sentence of 2017 does not itself name the land, and the two figures are not counts of the same kind"
+  },
+  {
+   "say": "Ohio lost its Canada geese after the American Civil War; 10 pairs were brought back in 1956, and in 2015 there were roughly 130,000.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s4",
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "one state’s story; Conservation keeps the whole of North America and the giant kind"
+  },
+  {
+   "say": "In Wichita, Kansas, the winter flock inside the city grew from 1,600 birds to more than 18,000 in a study of 1983 to 2003.",
+   "on": [
+    "wp:Population/p1/s2"
+   ],
+   "why": "one city; the page ran long"
+  },
+  {
+   "say": "When 1981 ended, over 6,000 geese of the giant kind had been set free in North Dakota.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "the page ran long; Conservation tells how the giant kind was found again"
+  },
+  {
+   "say": "It now counts among the commonest waterfowl of North America, because it copes so well with land that people have changed.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s3"
+   ],
+   "why": "Habitat says how well it does beside people, and Conservation gives the count of 2000"
+  },
+  {
+   "say": "The law of Canada, and that of the United States, protects the geese from hunting outside the hunting seasons.",
+   "on": [
+    "wp:Relationship_with_humans/p6/s1"
+   ],
+   "why": "about laws; Conservation is full"
+  },
+  {
+   "say": "Eggs and goslings are taken by coyotes, foxes, raccoons, big gulls, ravens, crows and bears.",
+   "on": [
+    "wp:Predators/p1/s1"
+   ],
+   "why": "a long list of animals; the page ran long"
+  },
+  {
+   "say": "Some Canada geese have reached the north of Europe by themselves; rings found again proved it.",
+   "on": [
+    "wp:Eurasia/p1/s1"
+   ],
+   "why": "needs the ringing of birds explained; and such stray birds are no place of the map"
+  },
+  {
+   "say": "On average it is the largest of the true geese alive today.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "needs “true geese” explained; the fun fact on the largest wild goose on record tells more"
+  },
+  {
+   "say": "Among aircraft strikes by birds in the United States, only the turkey vulture’s do more damage.",
+   "on": [
+    "wp:Aircraft_strikes/p1/s3"
+   ],
+   "why": "the fun fact on the flight of 2009 is the story a child would repeat"
+  },
+  {
+   "say": "The Oxford English Dictionary’s oldest citation of the name “Canada goose” is of 1772.",
+   "on": [
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "Its names is full"
+  },
+  {
+   "say": "A 1903 book: the white patch on the chin is a “cravat” that mounts the sides of the head behind the eyes.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page ran long; the name Cravat Goose stands under Its names"
+  },
+  {
+   "say": "A 1903 book: the general colour is brownish-gray, paler below, and the lower belly definitely white.",
+   "on": [
+    "look2"
+   ],
+   "why": "the article’s colours stand on the face; the book’s list is long"
+  },
+  {
+   "say": "A 1903 book: the spread wings measure 5 feet, the folded wing 18–20 inches, and the tail normally has 18–20 feathers.",
+   "on": [
+    "size3",
+    "size1"
+   ],
+   "why": "the book’s spread of 5 feet (152.4 cm) lies inside the article’s span; the other two are measures for a museum drawer"
+  },
+  {
+   "say": "A 1903 book also gives the name Bustard, from outarde, an old Canadian-French word.",
+   "on": [
+    "H:s"
+   ],
+   "why": "Its names is full, and the bustards are other birds"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 75 to 110 cm; the 1903 book says 3 feet or more, which is 91.4 cm or more and lies inside it. Wikipedia’s stands on the face, the book’s under it in the book’s own words.",
+  "The spread wings: Wikipedia’s 127–185 cm stands alone. The book’s 5 feet (152.4 cm) and Wikidata’s 1.69 m (from a paper on flight speeds) lie inside it and are not shown; the card prints 132.",
+  "The weight: Wikipedia’s spans for male and female stand on a ruler. Wikidata has 3.814 kg for a male and 3.314 kg for a female (adult weights from a paper on body sizes) and a maximum of 5 kg from a French website; the last is below the upper ends the article gives, and none of the three is shown.",
+  "The clutch: Wikipedia has two to nine eggs, five on average; the 1903 book 5–9, usually 5 or 6. Both are shown.",
+  "The nest: the article puts it on a raised place by water; the 1903 book says the bird sometimes breeds in trees. Both are shown, the book’s as the book’s.",
+  "Numbers in 1903: the article has a serious decline by the early 1900s, while the book of 1903 calls the bird the most abundant goose of its country on the whole. Both are shown, in different parts; the page does not weigh them.",
+  "The book’s other measures (tail 7.00, tarsus 3.00–3.50, bill about 2.00, the egg about 3.50 × 2.50) are written without a unit and are not shown.",
+  "The map, North America: the book’s “North America at large” names the continent, so the continent is filled whole, from Greenland to Panama with the Caribbean islands, as the rule of names says and as an earlier page does for “N. Am.”. The rows ruled for “Temperate N. Am.” and “Eastern N. Am.” (Canada and the main part of the United States) were not taken as the same kind of words: those name a part of the continent. The article speaks only of the continent’s Arctic and its temperate regions; the line under the map says that each area is filled whole.",
+  "The map, the United States: the main part is marked “Breeds” for the book’s breeding “in various parts of the northern U. S.”. The article has the bird breeding in the north, staying all year in the south of the breeding range and wintering over most of the land; the map shows one kind for a land, and the line under it says so. Alaska keeps the “Lives” of the continent.",
+  "The map, Wikipedia’s places: Canada as “Breeds” (named); Mexico as “Winters”, whole, for its north (a part); France as its main part, England, Scotland and Wales for “Great Britain”, and Ireland, as “Lives”, for the sentence on populations established by the mid-1700s (named).",
+  "The map, lands left out: New Zealand was filled as “Lives” at first, for the sentence on 1905; a second reader doubted it, since that sentence says only that the bird was brought there, and the fill was taken out. The line under the map says so. The same holds for the other lands the article lists as lands the bird was brought to (Scandinavia, Japan, Chile, Argentina, the Falkland Islands, the Netherlands, Belgium, Germany, Finland, Sweden): no line of the page names them, and they are not filled. Kamchatka and eastern China, where one sentence has geese found naturally, and the north of Europe, reached now and then by birds that cross the ocean, are not filled either: stray birds, and no line of the page names them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; the generator found no sentence of it that speaks of one.",
+  "The lead: the V of the migrating flocks is taken as what the bird is known for, on the article’s word that it is known for its migrations. The call, which gave it the name Honker in the 1903 book, is told under Behaviour, and the name under Its names.",
+  "The species then and now: the 1903 book’s Canada Goose was written before the cackling goose was split off in 2004. The article does not say that the goose of some land is counted apart today, so no land is left out for that.",
+  "The fun fact on the largest wild goose: the article gives the weight and the wingspan of one male of the giant kind and says in the next sentence that no larger wild goose of any species is on record. The weight stands on the ruler under Size, the wingspan in the fun fact.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}
