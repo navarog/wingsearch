@@ -13582,6 +13582,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   quoted as it is lettered,
   is the title of the French article in the entry that `scripts/species/wikidata.json` has for the card's species.
   That file is the repository's, so the test holds both steps, and fails on a file whose page gives neither name that way.
+  **The second step may rest on Wikispecies** (answered on 13 December 2026).
+  An entry of that file without a title of an article can never be met by a name lettered on a print.
+  For such a file the record quotes,
+  under `read.name`,
+  words of the page Wikispecies has for the card's scientific name that hold the older name the file's page gives,
+  and the line under `species` says that the tie rests on Wikispecies.
+  The line still names the older name, the card's scientific name, the species' entry and what the print is lettered with.
+  The test fails on words of Wikispecies that do not hold the older name, on a quote from the page of another species, and without the quote.
   That print letters no name of anyone who drew it,
   so its credit says "artist not named",
   and its record quotes the lettering of the sheet that was read,

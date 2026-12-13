@@ -470,6 +470,15 @@ test('the plates of the first import are the files and the pictures the first im
 // under another genus; and a name the print itself is lettered with, quoted as read on the plate, is a title that
 // the entry of scripts/species/wikidata.json for the card's species has. That file is the repository's, so both
 // steps are held here. That the older name is the card's bird is still a judgement, written down in the line.
+//
+// An entry without a title of an article can never be met that way. The second step may then rest on the page
+// Wikispecies has for the card's scientific name (answered on 13 December 2026): the record quotes, under "read.name"
+// with that page's address under "in", words of the page that hold the older name the file's page gives, and the line
+// under "species" says that the tie rests on Wikispecies. The line still names the older name the page gives, the
+// card's scientific name and the species' entry, and it names what the print is lettered with. The page is a "species"
+// row of the fetch table, where check-fetched.py finds the words, and the test of the fetch table holds every quote of
+// Wikispecies to the page of the card's species and to such a line. A quote of the page of another species, words that
+// do not hold the older name, and a line that does not say what the tie rests on are no tie.
 const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
 const speciesEntries = json('scripts/species/wikidata.json').items
 const olderNameProblems = (id, plate, ofThePage, line, entries) => {
@@ -486,8 +495,20 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
     const lettered = (plate.read.name ?? []).filter(quote => quote.on === 'plate').map(quote => quote.words)
     const titles = Object.values(entry?.wiki ?? {}).filter(title => title !== plate.scientific)
     const printed = titles.filter(title => lettered.some(words => words.includes(title)))
-    if (printed.length === 0) found.push(`${id}: no name lettered on the plate is a title that the entry of the card's species has`)
-    else if (!printed.some(title => line.why.includes(title))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
+    // The second step by the page of Wikispecies for the card's scientific name, where the line says that the tie rests on it.
+    const ofWikispecies = (plate.read.name ?? []).filter(quote => /^https:\/\/species\.wikimedia\.org\//.test(quote.in ?? ''))
+    const speciesPage = `https://species.wikimedia.org/wiki/${plate.scientific.replaceAll(' ', '_')}`
+    const listed = ofWikispecies.some(quote => quote.in === speciesPage && older.some(name => quote.words.includes(name)))
+    const restsOnWikispecies = /rests on Wikispecies/.test(line.why ?? '')
+    // A name as the print letters it, without the number of its figure and the full stop that ends its caption.
+    const asLettered = lettered.map(words => words.replace(/^\d+\.\s*/, '').replace(/[.,;:]+$/, ''))
+    if (printed.length > 0) {
+        if (!printed.some(title => line.why.includes(title))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
+    } else if (restsOnWikispecies && listed) {
+        if (!asLettered.some(name => name !== '' && line.why.includes(name))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
+    } else if (restsOnWikispecies && ofWikispecies.length > 0)
+        found.push(`${id}: the line under "species" says that the tie rests on Wikispecies, and no words quoted from the page Wikispecies has for ${plate.scientific} hold the older name the file's page gives`)
+    else found.push(`${id}: no name lettered on the plate is a title that the entry of the card's species has`)
     return found
 }
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
@@ -614,6 +635,33 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     const item = lines[older].why.match(/\bQ\d+\b/)[0]
     const untitled = { ...speciesEntries, [item]: { ...speciesEntries[item], wiki: { en: speciesEntries[item].wiki.en } } }
     assert.match(broken(() => {}, lines, untitled), /no name lettered on the plate is a title that the entry of the card's species has/)
+    // The second step by Wikispecies (answered on 13 December 2026), where the entry has no such title: words quoted
+    // from the page Wikispecies has for the card's scientific name that hold the older name the file's page gives,
+    // under a line that says that the tie rests on Wikispecies. And it can fail: words of that page that do not hold
+    // the older name, a quote from the page Wikispecies has for another species, the quote taken out (the message of
+    // before comes back), a line that does not say what the tie rests on, and a line that does not name what the
+    // print is lettered with.
+    const speciesPage = `https://species.wikimedia.org/wiki/${everything[older].scientific.replaceAll(' ', '_')}`
+    const pageName = everything[older].read.name.map(entry => entry.words.trim())
+        .find(words => new RegExp(`^[A-Z][a-z]+ ${everything[older].scientific.split(' ').pop()}$`).test(words))
+    const quoting = (words, page = speciesPage) => plate => { plate.read.name.push({ in: page, words }) }
+    const resting = lineOf(line => ({ ...line, why: `${line.why} That the page's name is an earlier name of the card's bird rests on Wikispecies.` }))
+    const NOT_LISTED = new RegExp(`^${older}: the line under "species" says that the tie rests on Wikispecies, and no words quoted from the page Wikispecies has for `
+        + `${everything[older].scientific} hold the older name the file's page gives$`)
+    const NO_TITLE = new RegExp(`^${older}: no name lettered on the plate is a title that the entry of the card's species has$`)
+    assert.equal(broken(quoting(`${pageName} (Linnaeus, 1766)`), resting, untitled), '')
+    assert.match(broken(quoting('Pipra aureola Linnaeus, 1758'), resting, untitled), NOT_LISTED)
+    assert.match(broken(quoting(`${pageName} (Linnaeus, 1766)`, 'https://species.wikimedia.org/wiki/Passer_domesticus'), resting, untitled), NOT_LISTED)
+    assert.match(broken(() => {}, resting, untitled), NO_TITLE)
+    assert.match(broken(quoting(`${pageName} (Linnaeus, 1766)`), lines, untitled), NO_TITLE)
+    assert.match(broken(quoting(`${pageName} (Linnaeus, 1766)`, 'https://commons.wikimedia.org/wiki/Category:Pipra'), resting, untitled), NO_TITLE)
+    assert.match(broken(plate => { quoting(`${pageName} (Linnaeus, 1766)`)(plate); plate.read.name.find(entry => entry.on === 'plate').words = 'Le Manakin rouge' }, resting, untitled),
+        new RegExp(`^${older}: the line under "species" names the name lettered on the plate$`))
+    assert.match(broken(plate => { quoting(`${pageName} (Linnaeus, 1766)`)(plate); plate.read.name = plate.read.name.filter(entry => entry.on !== 'plate') }, resting, untitled),
+        new RegExp(`^${older}: the line under "species" names the name lettered on the plate$`))
+    // The first step stands beside it: a line that rests on Wikispecies and does not name the older name is refused as before.
+    assert.match(broken(quoting(`${pageName} (Linnaeus, 1766)`), lineOf(line => ({ ...resting[older], why: resting[older].why.replaceAll(everything[older].scientific, 'the card\'s name') })), untitled),
+        /names the older name the page gives and the card's scientific name/)
     // Such a file can be tied by a list of names instead (answered on 12 December 2026): a note that quotes the page
     // of Wikispecies for the card's bird, where the name the plate letters is listed. Then the entry's titles and the
     // line under "species" are not asked for. A note of another kind is no such tie, and neither is a line alone.
