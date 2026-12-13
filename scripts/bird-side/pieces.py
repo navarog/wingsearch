@@ -97,21 +97,29 @@ SHEET_TAKES_MORE = 28
 # title has a long word, so that the title fits a narrow screen (build/page/sections.py: TITLE_RULE, with `%s` in the
 # place of its one number, and title_rule, which says which page gets it and with which number). It is a rule for the
 # title in the handed-over page's own frame (`.head h1`), which the site does not draw: so it stays in the skeleton,
-# where rebuild() finds it, and no file the site serves has it. Which rule that is, is read from the generator that
-# made the page: take-in.py hands cut() the line of the hand-over's own generator. Nothing is taken for the rule that
-# is not that line with one number in it, and no line is taken for the generator's that is not of this shape: the size
-# of the frame's title under a width of the window. A rule that reached the part would be lost on the site, which is
-# given the part and the build's style sheets and nothing else of a page's style.
+# where rebuild() finds it, and no file the site serves has it. Which rule that is, is read from the repository's copy
+# of the generator: cut() takes nothing for the rule that is not that line with one number in it, so a hand-over whose
+# generator has another line for it is refused until this tool takes that line on purpose. And no line is taken for
+# the generator's that is not of this shape: the size of the frame's title under a width of the window. A rule that
+# reached the part would be lost on the site, which is given the part and the build's style sheets and nothing else of
+# a page's style.
 GENERATOR = BUILD + '/page/sections.py'
 TITLE_RULE_LINE = re.compile(r"^TITLE_RULE = '([^'\\\n]*)'[ \t]*(?:#.*)?$", re.M)
 A_RULE_FOR_THE_FRAMES_TITLE = re.compile(r'@media \(max-width:[0-9]+(?:\.[0-9]+)?em\)\{\.head h1\{font-size:%srem\}\}')
 PLACE = '%s'
 
 
-def generators_title_rule(generator):
+def generators_title_rule(generator=None):
     """The rule for a long word in a title as a generator has it, `%s` in the place of its number: read from the text
-    of the generator (build/page/sections.py). None where the generator has no such line, has it twice, or has one that
-    is not the size of the frame's title under a width of the window: no rule is then taken for the build's."""
+    of a generator, which is the repository's copy of the build's (build/page/sections.py) where none is given. None
+    where the generator has no such line, has it twice, or has one that is not the size of the frame's title under a
+    width of the window: no rule is then taken for the build's."""
+    if generator is None:
+        path = os.path.join(REPO, *GENERATOR.split('/'))
+        if not os.path.isfile(path):
+            return None
+        with open(path, encoding='utf-8') as f:
+            generator = f.read()
     found = TITLE_RULE_LINE.findall(generator)
     return found[0] if len(found) == 1 and A_RULE_FOR_THE_FRAMES_TITLE.fullmatch(found[0]) else None
 
@@ -156,12 +164,10 @@ def has_map(part):
     return A_MAP.search(part) is not None
 
 
-def cut(page, fonts, sheets, figures, block, title_rule=None):
+def cut(page, fonts, sheets, figures, block):
     """A handed-over page in pieces.
 
     fonts {name: bytes}, sheets {name: text} and figures {name: bytes} are the build's files; block is the base's.
-    title_rule is the build's rule for a long word in a title, as its generator has it (generators_title_rule);
-    where none is given, a page's style is the style sheets and nothing else.
     Gives (skeleton, part, boxes, the names of the style sheets in the page's order, the names of the pictures).
     """
     if '{{' in page:
@@ -179,9 +185,10 @@ def cut(page, fonts, sheets, figures, block, title_rule=None):
             head = head.replace(sheets[name], '{{css:%s}}' % name)
     styles = re.findall(r'<style>(.*?)</style>', head, re.S)
     # ... the style sheets, one after the other, and after them nothing, or the build's one rule for a long word in the
-    # title: that rule once, whole, in the generator's form. It is kept where it stands, in the skeleton.
+    # title: that rule once, whole, as the repository's copy of the generator has it. It is kept where it stands, in
+    # the skeleton.
     own = re.fullmatch(r'((?:\{\{css:[^}]+\}\})+)(.*)', styles[1], re.S) if len(styles) == 2 else None
-    if not own or (own.group(2) and not is_title_rule(own.group(2), title_rule)):
+    if not own or (own.group(2) and not is_title_rule(own.group(2), generators_title_rule())):
         raise Refused('the page’s style is not the build’s style sheets, one after the other')
     used = re.findall(r'\{\{css:([^}]+)\}\}', own.group(1))
 

@@ -7315,9 +7315,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   The way in keeps that rule where it stands,
   in the page's skeleton (`record/pages/<bird>.html`),
   and takes nothing else after the style sheets:
-  the line of the hand-over's own generator,
+  the line of the repository's copy of the generator,
   which may set the size of the title in the page's frame under a width of the window and nothing else,
   with one number written as the generator writes one.
+  A hand-over whose generator has another line for the rule is refused, in the words for a style that is not the build's style sheets, until `pieces.py` takes that line on purpose.
   The rule is for the handed-over page's own frame, which the site does not draw, so no file the site serves has it and the part's style sheet is made from the build's style sheets alone.
   The check holds each skeleton to the rule the generator gives the card's name, and to nothing after the style sheets where it gives none.
   No page of the repository has such a title, and the tests give a page one in memory.

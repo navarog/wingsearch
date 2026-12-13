@@ -42,15 +42,16 @@ on that folder and on changed copies of it:
 
 A group of its own follows them, for a page whose title has a long word:
 
-  the generator's rule       a page that carries, after its style sheets, the one rule the hand-over's generator
-                             gives a page whose title has a long word: taken, exit 1; of the files the way in writes
-                             only the page's skeleton and the list of what was taken in change, and the page comes
-                             back byte for byte from its pieces. The rule twice, a rule of another shape, the rule
-                             before the style sheets, its number in another form: each refused, exit 2, in the words
-                             the way in has for a style that is not the build's style sheets. The rule is the
-                             hand-over's own generator's: with another rule in that generator, the page that carries
-                             that one is taken and the page that carries the repository's is refused. (No page of
-                             the repository need carry the rule: a page of the hand-over is given it here.)
+  the generator's rule       a page that carries, after its style sheets, the one rule the build's generator gives a
+                             page whose title has a long word: taken, exit 1; of the files the way in writes only
+                             the page's skeleton and the list of what was taken in change, and the page comes back
+                             byte for byte from its pieces. The rule twice, a rule of another shape, the rule before
+                             the style sheets, its number in another form: each refused, exit 2, in the words the
+                             way in has for a style that is not the build's style sheets. The rule is the one the
+                             repository's copy of the generator has: a hand-over that brings a generator with
+                             another rule, and a page that carries that one, is refused in the same words, until
+                             pieces.py takes the new rule on purpose. (No page of the repository need carry the
+                             rule: a page of the hand-over is given it here.)
 
 So a change to take-in.py or to pieces.py that breaks the way in fails in `npm run test:data`
 (test/bird-side.test.mjs runs this), and not on the day a newer hand-over comes. What this test cannot see is a
@@ -152,10 +153,10 @@ def a_page_with_a_map(folder):
 # The rule of a page whose title has a long word. The build's generator puts it at the end of the page's own style,
 # after the style sheets, so that the title fits a narrow screen (page/sections.py: TITLE_RULE, with `%s` in the place
 # of its one number, and title_rule, which says which page gets it and with which number). The way in keeps it where it
-# stands, in the page's skeleton, and asks of it only its form: the line of the hand-over's own generator, with one
-# number as the generator writes one. That the rule stands on the page whose title has such a word, with the number
-# the generator gives that word, is the check's to hold (test_check.py, which also holds every number the generator
-# can give to the form the way in takes).
+# stands, in the page's skeleton, and asks of it only its form: the line of the repository's copy of the generator,
+# with one number as the generator writes one. That the rule stands on the page whose title has such a word, with the
+# number the generator gives that word, is the check's to hold (test_check.py, which also holds every number the
+# generator can give to the form the way in takes).
 THE_SHEETS_END = '</style>\n</head>'
 THE_SHEETS_BEGIN = '</style>\n<style>'
 NOT_THE_SHEETS = 'the page’s style is not the build’s style sheets, one after the other'
@@ -188,8 +189,9 @@ def other_shapes(rule):
 
 
 def other_generators(text, form):
-    """[(what a generator's line of the rule is changed to, the rule the way in then reads from it)]: a rule is read
-    from one line of this shape, the size of the frame's title under a width of the window, and from nothing else."""
+    """[(what a generator's line of the rule is changed to, the rule that is then read from the generator, the rule
+    that should be)]: a rule is read from one line of this shape, the size of the frame's title under a width of the
+    window, and from nothing else."""
     line = "TITLE_RULE = '%s'" % form
     if text.count(line) != 1:
         raise SystemExit('test_take_in: the generator does not have its rule for a long word in a title as this test knows it')
@@ -215,10 +217,10 @@ def the_pieces_of(slug):
     return REPO.fonts(), REPO.sheets(), figures, pieces.base_block(REPO.text(pieces.MAP_BASE))
 
 
-def cut_says(page, at_hand, form):
+def cut_says(page, at_hand):
     """What cut() says of a page: None where it cuts it, and otherwise the words it refuses it in."""
     try:
-        pieces.cut(page, *at_hand, title_rule=form)
+        pieces.cut(page, *at_hand)
     except pieces.Refused as e:
         return str(e)
     return None
@@ -444,13 +446,13 @@ def cases(given):
     slug = BIRDS[0]
     generator = pieces.GENERATOR[len(pieces.HOME) + 1:]
     page = read(given, 'sections/%s.html' % slug)
-    form = pieces.generators_title_rule(read(given, generator))
+    form = pieces.generators_title_rule()
     rule = (form or '%s') % A_NUMBER_OF_THE_BUILDS
     with_rule = after_the_sheets(page, rule)
     at_hand = the_pieces_of(slug)
     plain = pieces.cut(page, *at_hand)
     try:
-        cut = pieces.cut(with_rule, *at_hand, title_rule=form)
+        cut = pieces.cut(with_rule, *at_hand)
         back = pieces.rebuild(*cut[:3], *at_hand)
     except pieces.Refused as e:
         cut, back = None, str(e)
@@ -460,26 +462,25 @@ def cases(given):
            and cut[1:] == plain[1:] and rule not in cut[1] + cut[2],
            back if cut is None else 'the pieces are not the pieces of the page without the rule, with the rule in the skeleton')
 
-    # ---- ... and nothing but that rule: each other thing after the sheets is refused, and so is the rule where no generator gives one
-    wrong = ['%s: %s' % (words, cut_says(after_the_sheets(page, more), at_hand, form) or 'cut')
-             for words, more in other_shapes(rule) if cut_says(after_the_sheets(page, more), at_hand, form) != NOT_THE_SHEETS]
-    wrong += ['the number written “%s”: %s' % (n, cut_says(after_the_sheets(page, form % n), at_hand, form) or 'cut')
-              for n in OTHER_NUMBERS if cut_says(after_the_sheets(page, form % n), at_hand, form) != NOT_THE_SHEETS]
-    wrong += ['%s: %s' % (words, said or 'cut') for words, said in (
-        ('the rule before the style sheets', cut_says(before_the_sheets(page, rule), at_hand, form)),
-        ('the rule, and a generator that has none', cut_says(with_rule, at_hand, None)),
-        ('the rule, and a generator that has another', cut_says(with_rule, at_hand, form.replace('22.5em', '24em')))) if said != NOT_THE_SHEETS]
-    wrong += ['the generator’s number “%s”: %s' % (n, cut_says(after_the_sheets(page, form % n), at_hand, form))
-              for n in ('2.375', '2.1875', '2', '1.9375', '0.0625') if cut_says(after_the_sheets(page, form % n), at_hand, form) is not None]
-    yield ('after a page’s style sheets nothing is cut but the generator’s rule: %d other rules, the rule’s number in %d other forms, the rule before the '
-           'style sheets and the rule of another generator are each refused, as a style that is not the build’s style sheets'
-           % (len(other_shapes(rule)), len(OTHER_NUMBERS)), not wrong and cut_says(page, at_hand, None) is None, '\n'.join(wrong))
+    # ---- ... and nothing but that rule: each other thing after the sheets is refused, in the words the way in had
+    wrong = ['%s: %s' % (words, cut_says(after_the_sheets(page, more), at_hand) or 'cut')
+             for words, more in other_shapes(rule) if cut_says(after_the_sheets(page, more), at_hand) != NOT_THE_SHEETS]
+    wrong += ['the number written “%s”: %s' % (n, cut_says(after_the_sheets(page, form % n), at_hand) or 'cut')
+              for n in OTHER_NUMBERS if cut_says(after_the_sheets(page, form % n), at_hand) != NOT_THE_SHEETS]
+    wrong += ['the rule before the style sheets: %s' % (said or 'cut') for said in [cut_says(before_the_sheets(page, rule), at_hand)] if said != NOT_THE_SHEETS]
+    wrong += ['the generator’s number “%s”: %s' % (n, cut_says(after_the_sheets(page, form % n), at_hand))
+              for n in ('2.375', '2.1875', '2', '1.9375', '0.0625') if cut_says(after_the_sheets(page, form % n), at_hand) is not None]
+    yield ('after a page’s style sheets nothing is cut but the generator’s rule: %d other rules, the rule’s number in %d other forms and the rule '
+           'before the style sheets are each refused, as a style that is not the build’s style sheets' % (len(other_shapes(rule)), len(OTHER_NUMBERS)),
+           not wrong and cut_says(page, at_hand) is None, '\n'.join(wrong))
 
-    # ---- which line of a generator is its rule: the size of the frame's title under a width of the window, once
+    # ---- which line of a generator is its rule: the size of the frame's title under a width of the window, once;
+    #      and a rule is the rule of a generator only where it is that generator's line
     read_as = other_generators(read(given, generator), form)
     yield ('the rule is read from a generator’s one line of it, and a line that reaches the part, sets something else or stands twice is no rule '
-           'the way in keeps (%d generators)' % len(read_as), all(got == rule for _, got, rule in read_as),
-           '\n'.join('%s: read as %r' % (words, got) for words, got, rule in read_as if got != rule))
+           'the way in keeps; the repository’s rule is the rule of no generator that has another line or none (%d generators)' % len(read_as),
+           all(got == should and pieces.is_title_rule(rule, got) == (got == form) for _, got, should in read_as),
+           '\n'.join('%s: read as %r' % (words, got) for words, got, should in read_as if got != should or pieces.is_title_rule(rule, got) != (got == form)))
 
     # ---- such a page in a hand-over: taken, and no file that the site serves changes
     folder = copy_of(given)
@@ -491,6 +492,7 @@ def cases(given):
            and 'No statement, no other text and no place of a map changed on a page that was here before.' in said, said)
 
     # ---- ... the rule twice, a rule of another shape, the rule before the sheets, its number in another form
+    refused = '%s: %s' % (slug, NOT_THE_SHEETS)
     passed = []
     for words, changed in (('the rule twice', after_the_sheets(page, rule + rule)),
                            ('a rule of another shape', after_the_sheets(page, rule.replace('rem}}', 'rem;color:red}}'))),
@@ -498,24 +500,22 @@ def cases(given):
                            ('the rule’s number in another form', after_the_sheets(page, form % '2.50'))):
         write(folder, 'sections/%s.html' % slug, changed)
         code, said = take_in(folder)
-        if not (code == 2 and 'refused, and nothing written' in said and '%s: %s' % (slug, NOT_THE_SHEETS) in said):
+        if not (code == 2 and 'refused, and nothing written' in said and refused in said):
             passed.append('%s: exit %d\n%s' % (words, code, said[-400:]))
     yield ('such a page with the rule twice, with a rule of another shape, with the rule before its style sheets and with the rule’s number in '
            'another form: each refused, in the words for a style that is not the build’s style sheets', not passed, '\n'.join(passed))
 
-    # ---- the rule is the hand-over's own generator's: a hand-over whose generator has another rule
+    # ---- the rule is the one the repository's copy of the generator has: a hand-over that brings a generator with
+    #      another rule, and a page that carries that one, is refused until pieces.py takes the new rule on purpose
     theirs = form.replace('22.5em', '24em')
     write(folder, generator, read(folder, generator).replace("TITLE_RULE = '%s'" % form, "TITLE_RULE = '%s'" % theirs))
     write(folder, 'sections/%s.html' % slug, after_the_sheets(page, theirs % A_NUMBER_OF_THE_BUILDS))
+    brought = theirs != form and pieces.generators_title_rule(read(folder, generator)) == theirs
     code, said = take_in(folder)
-    taken = (theirs != form and pieces.generators_title_rule(read(folder, generator)) == theirs and code == 1
-             and '  changed: %s' % pieces.GENERATOR in said and 'take-in: 3 files would be written, 0 would be taken out' in said)
-    write(folder, 'sections/%s.html' % slug, with_rule)
-    code, refused = take_in(folder)
     shutil.rmtree(folder)
-    yield ('a hand-over whose generator has another rule for a long word: the page that carries that rule is taken, and the page that carries the '
-           'repository’s is refused',
-           taken and code == 2 and 'refused, and nothing written' in refused and '%s: %s' % (slug, NOT_THE_SHEETS) in refused, said + refused)
+    yield ('a hand-over that brings a generator with another rule for a long word, and a page that carries that rule: refused, because the rule '
+           'the way in keeps is the one the repository’s copy of the generator has',
+           brought and code == 2 and 'refused, and nothing written' in said and refused in said, said)
 
 
 def main():

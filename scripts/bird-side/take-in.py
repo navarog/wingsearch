@@ -14,9 +14,7 @@ nothing about a bird. It
   1. copies the files of the build that the repository keeps (TAKE below), unchanged, to scripts/bird-side/;
   2. cuts the record into one file for each bird (scripts/bird-side/record/);
   3. cuts every page into its pieces (pieces.py): the skeleton to the record, the part and its boxes to the file
-     the site's page is given, the pictures and the map base to files the site serves. A page's own style is the
-     build's style sheets, one after the other, and after them at most the one rule that the hand-over's generator
-     gives a page whose title has a long word, which stays in the skeleton as it is written;
+     the site's page is given, the pictures and the map base to files the site serves;
   4. makes the part's style sheet for the site from the pages' own style sheets;
   5. writes scripts/bird-side/taken-in.json: every file it wrote with its SHA-256, and the SHA-256 of every page
      as handed over;
@@ -280,15 +278,12 @@ def plan(handover):
     if set(lists_at_hand) - set(order):
         raise Refused('a list for the map is of no bird the record names: %s' % ', '.join(sorted(set(lists_at_hand) - set(order))))
 
-    # After its style sheets a page may carry the one rule that this hand-over's own generator gives a page whose title
-    # has a long word (pieces.py): the generator's line, with one number in it, and nothing else.
-    title_rule = pieces.generators_title_rule(text(pieces.GENERATOR[len(pieces.HOME) + 1:]))
     cuts, used_by_page = {}, []
     for name in order:
         slug = slug_of[name]
         page = text('sections/%s.html' % slug)
         try:
-            skeleton, part, boxes, used, pictures = pieces.cut(page, fonts, sheets, figures, block, title_rule)
+            skeleton, part, boxes, used, pictures = pieces.cut(page, fonts, sheets, figures, block)
             again = pieces.rebuild(skeleton, part, boxes, fonts, sheets, figures, block)
         except Refused as e:
             raise Refused('%s: %s' % (slug, e))
