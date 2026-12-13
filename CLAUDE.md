@@ -13312,7 +13312,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
     One plate of the pack has the first: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Internet Archive has no field that speaks of rights.
-    The site owner allows such a plate where its ground rests on a year that was read on the plate itself, and this one prints its year, 1841.
+    Such a plate is allowed where the year of its ground was read and quoted,
+    in one of two ways (the second answered on 13 December 2026):
+    on the plate itself,
+    as this one prints its year,
+    1841;
+    or in a field of the Internet Archive's record of the plate's own scanned volume,
+    quoted under `read.date` with its field,
+    where no line read on the plate holds a later year.
+    A year quoted from another text carries no such plate, and neither does one that somebody typed; `test/plates.test.mjs` holds each such plate to that.
     No plate of the pack has the third today:
     the 0 records with such a painter are held back,
     since no record names such a painter any more (the ones that did came into the pack on the ground `died-by-1955`),

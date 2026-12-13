@@ -5900,6 +5900,27 @@ test('a record with a licence is refused when its fetched page states the licenc
 // The READMEs and the project notes say how many plates the pack holds and how many are held
 // back, and for which reason. Those numbers are typed there, so they are held to the records
 // here: a plate added, held back or brought back fails until the texts say so.
+// A plate whose source states no rights stands on its year and on nothing the source says, so the year of its ground
+// is one that was read and quoted under "read.date", never one that somebody typed. It is quoted from the plate itself;
+// or (answered on 13 December 2026) from a field of the Internet Archive's record of the plate's own scanned volume: an
+// entry with its "field" and with neither "on" nor "in", which check-fetched.py finds in the record that is the plate's
+// own row of the fetch table. Then no entry read on the plate may hold a later year. A year quoted from another text
+// (an entry with "in"), or from a page that is not the record of the volume the leaf is of, carries no such plate.
+const noRightsYearProblems = (id, plate) => {
+    const year = String(plate.evidence.latest)
+    const dates = plate.read.date ?? []
+    const onThePlate = dates.filter(entry => entry.on === 'plate')
+    if (onThePlate.some(entry => entry.words.includes(year))) return []
+    const volume = plate.fetched?.page?.address.match(/^https:\/\/archive\.org\/metadata\/([^/?#]+)$/)?.[1]
+    const ofItsOwnScan = volume !== undefined && plate.scan?.page?.startsWith(`https://archive.org/details/${volume}/`)
+    const ofTheRecord = dates.filter(entry => entry.field !== undefined && entry.on === undefined && entry.in === undefined && entry.words.includes(year))
+    if (!ofItsOwnScan || ofTheRecord.length === 0)
+        return [`${id}: the source states no rights, and the record does not quote the year of its ground from the plate itself or from the record of its own scanned volume`]
+    const later = onThePlate.flatMap(entry => [...entry.words.matchAll(/(?<!\d)\d{4}(?!\d)/g)].map(([read]) => Number(read))).filter(read => read > plate.evidence.latest)
+    return later.length === 0 ? []
+        : [`${id}: the source states no rights, and the plate itself bears a later year (${later.join(', ')}) than the year of its ground, which the record of its scanned volume gives`]
+}
+
 test('the numbers the READMEs and the project notes give for the pack are the records\' numbers', () => {
     const hummingbirds = Object.keys(plates).filter(id => Number(id) >= 2000).length
     const total = Object.keys(plates).length
@@ -6347,14 +6368,44 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             '2026-12-09: Brahminy Starling, page', '2026-12-09: Brazilian Merganser, page', '2026-12-09: Eurasian Coot, page', '2026-12-09: Great Eared Nightjar, page', '2026-12-09: Great Kiskadee, page', '2026-12-09: Greater Rhea, page', '2026-12-09: Inca Tern, page', '2026-12-09: Italian Sparrow, page', '2026-12-09: Large-Billed Crow, page', '2026-12-09: Olive-Backed Sunbird, page', '2026-12-09: Paradise Tanager, page', '2026-12-09: Pheasant Coucal, page', '2026-12-09: Red-Vented Bulbul, page', '2026-12-09: Sunbittern, page', '2026-12-09: Wattled Jacana, page', '2026-12-09: Zebra Dove, page'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
-    // card. The site owner allows such a plate where its ground rests on a year that was read on the plate itself, so
-    // each of them quotes that year from its plate. No plate of the pack names a painter who died less than 100 years ago.
+    // card. Such a plate is allowed where its ground rests on a year that was read and quoted, never on one that somebody
+    // typed: the year of the ground is quoted from the plate itself, or (answered on 13 December 2026) from a field of the
+    // Internet Archive's record of the plate's own scanned volume, where no entry read on the plate holds a later year
+    // (noRightsYearProblems, above). No plate of the pack names a painter who died less than 100 years ago.
     const noRights = Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none')
     for (const id of noRights) {
         assert.ok(notes.includes(`the ${plates[id].bird}'s (card ${id})`), `CLAUDE.md does not name card ${id}, whose source states no rights`)
         assert.ok(['us-before-1929', 'printed-by-1849'].includes(plates[id].ground), `${id}: the source states no rights, and the ground does not rest on a year`)
-        assert.ok(plates[id].read.date.some(entry => entry.on === 'plate' && entry.words.includes(String(plates[id].evidence.latest))),
-            `${id}: the source states no rights, and the record does not quote the year of its ground from the plate itself`)
+        assert.deepEqual(noRightsYearProblems(id, plates[id]), [])
+    }
+    {
+        // And the rule can fail, on a record of the test's own: a leaf of a volume whose record gives the year of the
+        // ground in its field "volume", with an earlier year under the signature on the print.
+        const leaf = {
+            evidence: { latest: 1909 }, scan: { page: 'https://archive.org/details/avolume11/page/n21/mode/1up' },
+            fetched: { page: { address: 'https://archive.org/metadata/avolume11' } },
+            read: { date: [{ on: 'plate', words: '- 1908 -' }, { field: 'volume', words: 'v. 11 (1909)' }] },
+        }
+        const tried = change => { const plate = structuredClone(leaf); change(plate); return noRightsYearProblems('1', plate).join('\n') }
+        const NOT_QUOTED = /^1: the source states no rights, and the record does not quote the year of its ground from the plate itself or from the record of its own scanned volume$/
+        assert.equal(tried(() => {}), '')
+        // As before: the year of the ground read on the plate itself, whatever else the record quotes.
+        assert.equal(tried(plate => { plate.read.date = [{ on: 'plate', words: 'Published 1909.' }] }), '')
+        assert.equal(tried(plate => { plate.read.date = [{ on: 'plate', words: 'Published 1909.' }, { in: 'https://archive.org/stream/another/another_djvu.txt', words: '1909' }] }), '')
+        // The year quoted from another text than the record of the plate's own scan: an entry with "in", a field of a
+        // page that is no record of the Archive's, and the record of another volume than the one the leaf is of.
+        assert.match(tried(plate => { plate.read.date[1] = { in: 'https://archive.org/stream/another/another_djvu.txt', words: 'v. 11 (1909)' } }), NOT_QUOTED)
+        assert.match(tried(plate => { plate.read.date[1].in = 'https://archive.org/metadata/another' }), NOT_QUOTED)
+        assert.match(tried(plate => { plate.fetched.page.address = 'https://commons.wikimedia.org/wiki/File:A_plate.jpg' }), NOT_QUOTED)
+        assert.match(tried(plate => { plate.fetched.page.address = 'https://archive.org/metadata/avolume12' }), NOT_QUOTED)
+        // An entry read on the plate that holds a later year than the record's.
+        assert.match(tried(plate => { plate.read.date[0].words = '- 1910 -' }),
+            /^1: the source states no rights, and the plate itself bears a later year \(1910\) than the year of its ground, which the record of its scanned volume gives$/)
+        assert.match(tried(plate => { plate.read.date.push({ on: 'plate', words: 'Copyright 1911, 1912' }) }), /the plate itself bears a later year \(1911, 1912\)/)
+        // A year that no entry of "read.date" holds, and a record without the entry.
+        assert.match(tried(plate => { plate.evidence.latest = 1907 }), NOT_QUOTED)
+        assert.match(tried(plate => { plate.read.date = [{ on: 'plate', words: '- 1908 -' }] }), NOT_QUOTED)
+        assert.match(tried(plate => { delete plate.read.date }), NOT_QUOTED)
     }
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].evidence?.painter), [])
     // "The plates that came in this way": they are every plate of the pack whose credit names CC BY 2.0, and every
