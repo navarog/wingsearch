@@ -2262,6 +2262,46 @@ test('the Great Potoo\'s plate is held back while its record names the people of
     assert.equal(existsSync(join(packDir, 'large', `${id}.webp`)), false, 'and no larger picture')
 })
 
+// The same ground counts everyone a plate prints as its maker. The Emu's print (card 286) letters two at its lower
+// left, the one who drew it and the one who put it on stone ("J.G Keulemans, del" and "H. Grönvold, lith.", read on
+// the fetched rendition), and its record quotes neither line: it names the one whom the page's Author field gives,
+// with his year, and stands on the ground that rests on the artist. The import reads the record and no print and
+// takes it. So this holds the one plate, by name: for as long as its record stands on that ground and quotes nobody
+// as read on the plate, the plate is held back, its line says what the print letters, and the site shows nothing of
+// it. A record that quotes the print's lines for its makers, or that stands on another ground, is no longer held here.
+const emuMakersProblems = (plate, lines, credits, hasFile) => {
+    const stands = plate.ground === 'artist' && !plate.read.artist.some(entry => entry.on === 'plate')
+    if (!stands) return []
+    if (!('286' in lines)) return ['the Emu\'s plate is not held back, and its record stands on the artist\'s ground with no line of the print quoted for its makers']
+    return [
+        ...(/J\.G Keulemans, del/.test(lines['286'].why) && /H\. Grönvold, lith\./.test(lines['286'].why) ? [] : ['the Emu\'s line of the held list does not say which two makers the print letters']),
+        ...('286' in credits ? ['the site shows a credit of the Emu\'s plate'] : []),
+        ...(hasFile('286.webp') ? ['the pack has a picture of the Emu\'s plate'] : []),
+        ...(hasFile(join('large', '286.webp')) ? ['the pack has a larger picture of the Emu\'s plate'] : []),
+    ]
+}
+test('the Emu\'s plate is held back while its record stands on the ground that rests on the artist and quotes no line of the print for its makers', () => {
+    const plate = everything['286']
+    assert.ok(plate, 'the record is kept')
+    const inThePack = name => existsSync(join(packDir, name))
+    assert.deepEqual(emuMakersProblems(plate, held, manifest, inThePack), [])
+    // And it can fail, on records and lines of the test's own: the record as the page's Author field gives it, in the
+    // pack; held back by a line that does not say what the print letters; held back with a credit and a picture left.
+    const fromThePage = { ground: 'artist', read: { artist: [{ field: 'Author', words: 'artwork by John Gerrard Keulemans (1842-1912)' }] } }
+    const line = { bird: 'Emu', why: 'The print letters two makers (J.G Keulemans, del; H. Grönvold, lith.).' }
+    const nothing = () => false
+    assert.deepEqual(emuMakersProblems(fromThePage, { 286: line }, {}, nothing), [])
+    assert.match(emuMakersProblems(fromThePage, {}, { 286: {} }, () => true).join('\n'), /^the Emu's plate is not held back, and its record stands on the artist's ground with no line of the print quoted for its makers$/)
+    assert.match(emuMakersProblems(fromThePage, { 286: { bird: 'Emu', why: 'Its page names another bird.' } }, {}, nothing).join('\n'),
+        /^the Emu's line of the held list does not say which two makers the print letters$/)
+    assert.deepEqual(emuMakersProblems(fromThePage, { 286: line }, { 286: {} }, name => name === '286.webp'),
+        ['the site shows a credit of the Emu\'s plate', 'the pack has a picture of the Emu\'s plate'])
+    // A record that quotes the print's own lines for its makers, or that stands on another ground, is not held here.
+    const fromThePrint = { ground: 'artist', read: { artist: [{ on: 'plate', words: 'J.G Keulemans, del' }, { on: 'plate', words: 'H. Grönvold, lith.' }] } }
+    assert.deepEqual(emuMakersProblems(fromThePrint, {}, { 286: {} }, () => true), [])
+    assert.deepEqual(emuMakersProblems({ ...fromThePage, ground: 'died-by-1955' }, {}, { 286: {} }, () => true), [])
+})
+
 // The guide's lists of the plates that were looked at with a batch and not taken say what was so then. A plate of
 // such a list that came into the pack since is named in the list's first sentence as one that came in later, and no
 // other plate is: it is in the pack, or it is held back to be looked at again, which only a plate of the pack is.

@@ -50,7 +50,8 @@ const CONDOR = {
 }
 // A plate was found for the Willow Tit and is held back (scripts/plates/decisions.json): the page of
 // its scan says that the plate shows another bird than the card's. It keeps its silhouette.
-// (The Emu's plate was this example until it came into the pack, with a credit that names the other bird.)
+// (The Emu's plate was this example until its record had the note that lets a credit name the other bird;
+// it is held back for another thing, its ground, and would do here as well.)
 const WILLOW_TIT = { id: 445, scientific: 'Poecile montanus', names: { en: 'Willow Tit', de: 'Weidenmeise' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
