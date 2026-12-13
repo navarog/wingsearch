@@ -19,7 +19,7 @@ const plain = key => key.replace(/[  ᠎ - ​  　]/g, ' ')
 
 test('every sentence of the daily puzzle is a row of every language file', () => {
   assert.ok(strings.length > 100, `only ${strings.length} strings found`)
-  assert.equal(languages.length, 11)
+  assert.equal(languages.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English')
   for (const language of languages) {
     const other = new Set(Object.keys(JSON.parse(read(`src/assets/data/i18n/${language}`)).other).map(plain))
     const missing = strings.filter(string => !other.has(string))

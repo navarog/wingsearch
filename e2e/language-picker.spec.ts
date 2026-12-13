@@ -5,10 +5,11 @@ import {
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // The language picker: a button among the filters, where the language select stood, and the panel
-// it opens. It is made for sixty languages and more, and the site's own list has twelve, so these
-// tests show the build with a list of 72 (made-up-languages.ts): the site's twelve as they are and
-// sixty more that are only listed. language-in-filters.spec.ts has the build as it is: the rows
-// above the filters, which hold nothing of the language, and the flags.
+// it opens. It is made for sixty languages and more, so these tests show the build with a list of
+// 72 (made-up-languages.ts), whatever the site's own list holds: the twelve languages the site had
+// when the picker was built, as they were listed then, and sixty more that are only listed.
+// language-in-filters.spec.ts has the build as it is: the rows above the filters, which hold nothing
+// of the language, and the flags.
 //
 // The filters stand beside the list in a window from 1080px wide (src/app/search/filters-beside.ts),
 // at the page's left, and in the list's place in a narrower one.

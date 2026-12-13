@@ -1,5 +1,8 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tabToBack, tiles, firstPage } from './fixtures'
+import { LISTED } from './languages-today'
 import { type Frame, holdBack, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
@@ -24,7 +27,7 @@ const WREN = { id: 672, name: 'Rufous-Naped Wren' }
 const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
 const BOOBY_POWER = 'Draw 3 bonus cards, then discard 2. You may discard bonus cards you did not draw this turn.'
 // A bird of a fan-designed pack, and one that has no power.
-const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
+const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher', scientific: 'Empidonax virescens' }
 const SWAN = { id: 235, name: 'Trumpeter Swan' }
 // Thirteen rulings and a card in the Fan Art Pack: every part a page can have, and one of the longest pages.
 const VULTURE = { id: 237, name: 'Turkey Vulture' }
@@ -807,6 +810,75 @@ for (const [width, height] of [[390, 844], [1280, 800]]) {
 // A line that is longer than the card is wide is set in smaller letters: the three links of most
 // birds on the narrowest card, which a phone 320px wide has (253px; from 761px the card is as wide
 // as it gets, 400px), and in another language a "Wikipedia (English)" on wider ones too.
+//
+// The longest line the site has is three links of which the last leads to the English article, in a
+// language that has no article of its own on the bird: the flycatcher's, for one. The link's label is
+// a text of the language, "Wikipedia (English)" until the language has words for it. So the line is
+// looked at in the language of the build under test whose label is the longest, among those that
+// link the flycatcher's English article; with labels of one length that is Danish.
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const built = (file: string) => JSON.parse(readFileSync(join(SITE, 'assets', 'data', file), 'utf8'))
+const ENGLISH_ARTICLE = 'Wikipedia (English)'
+const labelIn = (code: string): string => built(`i18n/${code}.json`).other[ENGLISH_ARTICLE]?.Translated || ENGLISH_ARTICLE
+const LONGEST_LABEL = LISTED
+  .filter(language => language.code !== 'en' && built(`species/${language.code}.json`)[FLYCATCHER.scientific]?.en)
+  .map(language => ({ code: language.code, label: labelIn(language.code) }))
+  .reduce((longest, next) =>
+    next.label.length > longest.label.length || (next.label.length === longest.label.length && next.code === 'da') ? next : longest)
+
+// How small the letters of such a line may be: 11px, which is what the English label for the English
+// article comes to on the narrowest cards. A language whose own label is longer has its line set
+// smaller there. It is named here with the size, by the width of the window, and is held to it from
+// both sides: no smaller than that, and still under 11px, so that a label that was made shorter takes
+// its language out of this list.
+const LEAST_LETTERS = 11
+const SMALLER: { [code: string]: { [width: number]: number } } = {
+  // "Wikipedia (englanniksi)"
+  fi: { 320: 10.25 },
+  // "Wikipedia (in inglese)"
+  it: { 320: 10.5 },
+  // "Vikipedija (engleski)"
+  sr: { 320: 10.75 },
+  // "Wikipedia (engelska)"
+  sv: { 320: 10.75 },
+  // "Vikipeedia (inglise keeles)"
+  et: { 320: 9.75 },
+  // "Wikipedia (Englisch)"
+  de: { 320: 10.75 },
+  // "Wikipedia (po angielsku)"
+  pl: { 320: 10 },
+  // "Вікіпедія (англійською)"
+  uk: { 320: 10 },
+  // "Wikipedie (anglicky)"
+  cs: { 320: 10.75 },
+  // "Уикипедия (английски)"
+  bg: { 320: 10.25 },
+}
+const lettersOf = (code: string, width: number, letters: number, what: string) => {
+  const smaller = SMALLER[code]?.[width]
+  if (smaller === undefined) return expect(letters, what).toBeGreaterThanOrEqual(LEAST_LETTERS)
+  expect(letters, `${what}, which SMALLER names with ${smaller}px at ${width}px`).toBeGreaterThanOrEqual(smaller)
+  expect(letters, `${what}: SMALLER names it at ${width}px, and it is no longer under ${LEAST_LETTERS}px`).toBeLessThan(LEAST_LETTERS)
+}
+
+const linksRow = (page: Page) => sheet(page).locator('.species-links')
+const linksLine = (row: Locator) => row.evaluate(el => {
+  const card = el.closest('.card-wrapper').querySelector('.card-content').getBoundingClientRect()
+  const rect = (part: Element) => part.getBoundingClientRect()
+  const links = [...el.querySelectorAll('a')].map(rect)
+  return {
+    height: rect(el).height,
+    // One line: every link starts at the same height, each after the one before.
+    tops: new Set(links.map(link => Math.round(link.top))).size,
+    inOrder: links.every((link, i) => !i || link.left >= links[i - 1].right),
+    inside: links[0].left >= card.left && links[links.length - 1].right <= card.right + 0.5,
+    title: rect(el.querySelector('.title')).bottom <= links[0].top + 0.5,
+    letters: parseFloat(getComputedStyle(el.querySelector('.links')).fontSize),
+    full: parseFloat(getComputedStyle(el).fontSize),
+  }
+})
+const ONE_LINE = { height: LINKS_PLACE, tops: 1, inOrder: true, inside: true, title: true }
+
 for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]]) {
   test(`the species links are a title and one line of links under the card, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -814,44 +886,60 @@ for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]])
     await page.setViewportSize({ width, height })
     // A visitor who has answered the cookie question: only such a visitor has a language of their own.
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-    const row = sheet(page).locator('.species-links')
-    const measured = () => row.evaluate(el => {
-      const card = el.closest('.card-wrapper').querySelector('.card-content').getBoundingClientRect()
-      const rect = (part: Element) => part.getBoundingClientRect()
-      const links = [...el.querySelectorAll('a')].map(rect)
-      return {
-        height: rect(el).height,
-        // One line: every link starts at the same height, each after the one before.
-        tops: new Set(links.map(link => Math.round(link.top))).size,
-        inOrder: links.every((link, i) => !i || link.left >= links[i - 1].right),
-        inside: links[0].left >= card.left && links[links.length - 1].right <= card.right + 0.5,
-        title: rect(el.querySelector('.title')).bottom <= links[0].top + 0.5,
-        letters: parseFloat(getComputedStyle(el.querySelector('.links')).fontSize),
-        full: parseFloat(getComputedStyle(el).fontSize),
-      }
-    })
-    const oneLine = { height: LINKS_PLACE, tops: 1, inOrder: true, inside: true, title: true }
+    const row = linksRow(page)
 
     await open(page, KINGFISHER)
     await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia'])
-    const english = await measured()
-    expect(english).toMatchObject(oneLine)
+    const english = await linksLine(row)
+    expect(english).toMatchObject(ONE_LINE)
     // Smaller letters only where the card is too narrow for the line, and never unreadably small.
     if (width === 320) expect(english.letters).toBeLessThan(english.full)
     else expect(english.letters).toBe(english.full)
     expect(english.letters).toBeGreaterThanOrEqual(13)
 
-    // The longest line the site has: three links, the last of them "Wikipedia (English)".
-    await context.addCookies([{ name: 'language', value: 'da', url: baseURL }])
-    const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
+    // The longest line the site has: three links, the last of them to the English article.
+    await context.addCookies([{ name: 'language', value: LONGEST_LABEL.code, url: baseURL }])
     await page.goto(`card/${FLYCATCHER.id}`)
     await expectPath(page, `card/${FLYCATCHER.id}`)
-    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia (English)'])
+    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', LONGEST_LABEL.label])
     await page.evaluate(() => document.fonts.ready)
-    const danish = await measured()
-    expect(danish).toMatchObject(oneLine)
-    expect(danish.letters).toBeGreaterThanOrEqual(11)
+    const longest = await linksLine(row)
+    expect(longest, `${LONGEST_LABEL.code}: "${LONGEST_LABEL.label}"`).toMatchObject(ONE_LINE)
+    lettersOf(LONGEST_LABEL.code, width, longest.letters, `${LONGEST_LABEL.code}: "${LONGEST_LABEL.label}", the size of its letters`)
   })
+}
+
+// The same line in every language, at two widths: on a phone 320px wide, which has the narrowest
+// card, and in a window 761px wide. A language's longest line is on the first bird of its file of species links
+// that has the two other links and the English article. The test above looks at one language, the
+// one with the longest label among those that link the flycatcher's English article; a language
+// with an article of its own on the flycatcher has such a line on other birds.
+const BIRDS: { id: number, 'Scientific name': string }[] = [...built('master.json'), ...built('hummingbirds.json')]
+const withEnglishArticle = (code: string) => {
+  const species = built(`species/${code}.json`)
+  return BIRDS.find(bird => { const links = species[bird['Scientific name']]; return links?.e && links.a && links.en })
+}
+for (const { code } of LISTED.filter(language => language.code !== 'en')) {
+  for (const [width, height] of [[320, 640], [761, 800]]) {
+    test(`in ${code} the longest line of species links is one line under the card, ${width}px wide`,
+      async ({ page, context, baseURL, isMobile }) => {
+      test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the other on the desktop')
+      const bird = withEnglishArticle(code)
+      test.skip(!bird, 'the language has an article of its own on every bird that has the two other links')
+      await page.setViewportSize({ width, height })
+      await context.addCookies([{ name: 'language', value: code, url: baseURL }])
+      await page.goto(`card/${bird.id}`)
+      await expectPath(page, `card/${bird.id}`)
+      const row = linksRow(page)
+      const label = labelIn(code)
+      await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', label])
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+      await page.evaluate(() => document.fonts.ready)
+      const line = await linksLine(row)
+      expect(line, `${code}: "${label}" on the page of card ${bird.id}`).toMatchObject(ONE_LINE)
+      lettersOf(code, width, line.letters, `${code}: "${label}", the size of its letters`)
+    })
+  }
 }
 
 // ---- the bar ----

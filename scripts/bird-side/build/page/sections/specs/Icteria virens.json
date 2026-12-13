@@ -378,7 +378,7 @@
     {
      "line": {
       "id": "beh1",
-      "say": "Its calls are a harsh “chak”.",
+      "say": "Its calls are a harsh sound.",
       "on": [
        "wp:Description/p3/s2"
       ]
