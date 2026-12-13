@@ -2562,6 +2562,16 @@ English and says so. What a sentence puts in its place (the other bird, the part
 what the page says a person is, the name a plate letters) is the record's own, and is the same in
 every language.
 
+**Three more kinds** were answered on 13 December 2026, for what a visitor has to be told of a plate and no kind
+could say: a line of the print, where such a print names who made it, of which neither of two readers
+could read a piece (`maker-line-unread`; `maker-unsure` asks for a piece that both read alike); a
+sheet that letters a male and a female where nothing says which of the two the picture shows
+(`sex-not-told`; `sex-from-plumage` is for a plate that shows the female alone); and a name tied in
+two steps, through an older name that the file's own page gives and the page of Wikispecies for the
+card's bird lists (`name-tie-older`, under "How a name is tied", below). Each has its form and one
+sentence, like the others; the last has its sentence in a second wording, with a second place, for
+a note that names another bird. No plate came in with the three kinds themselves.
+
 Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
 plate's own page (`field`) or the address of another fetched page (`in`), as the words under
 `read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
@@ -2571,13 +2581,16 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `another-bird` | its own page says that it shows another bird than the card's | the page's words, quoted | "The page of this plate says that it shows another bird than this card's: …", with the other bird in the page's words |
 | `scan-cuts-figure` | the scan ends before the figure does | a measure: the size of the scan and the box of the figure in it, which touches the scan's edge | "The scan ends before the bird does, and what is beyond its edge is not shown: …", with the part of the bird |
 | `sex-from-plumage` | it shows the female alone, and neither the sheet nor a fetched page says so | what the figure shows, in plain words, and a description of the two sexes where one was found, quoted | "The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so." |
+| `sex-not-told` | its sheet letters a male and a female, and nothing that was read says which of the two the picture shows | the sheet's words for the two birds, as each of two readers read them | "The sheet letters a male and a female, and nothing that was read says which of the two this picture shows." |
 | `maker-unsure` | the print letters who made it, in a line that could not be read for certain | the two readings of that line, piece by piece, and the page's words for the one the credit names | "The print names its maker in a line that could not be read for certain, so the credit names the … its page gives.", with what the page says that one is |
+| `maker-line-unread` | the print has a line where such a print names its maker, and no piece of it could be read | where the line stands on the print, what each of two readers made of it, with no name, and the page's words for the one the credit names | "The print's small lettering where a print names its maker could not be read, so the credit names the … its page gives.", with what the page says that one is |
 | `year-not-known` | no fetched page and no lettering gives its year | what was read for the year, named | "year not known", where the year stands in the credit's first line; no sentence |
 | `name-tie-list` | it letters another name than its card's, and the page of Wikispecies for the card's bird lists that name | the name as each of two readers read it on the plate, and the words of that page, quoted | "The plate letters this bird …, a name that Wikispecies, which volunteers write, lists for this card's bird." |
 | `name-tie-page` | it letters another name, and its own page gives the card's scientific name in its own words | the two readings, and the words of a field of the file's page that is no category, quoted | "The plate letters this bird …, and the page of this plate gives it this card's scientific name." |
 | `name-tie-category` | it letters another name, and only a category of its own page gives the card's scientific name | the two readings, and the category, quoted whole | "The plate letters this bird …, and the page of this plate files it under this card's bird." |
 | `name-tie-book` | it letters another name, and its own book gives that name and the card's scientific name | the two readings, and words of a text of the plate's own book, quoted | "The plate letters this bird …, and its own book also gives it this card's scientific name." |
 | `name-tie-unlettered` | the leaf letters no name; its own book names the bird, and the page of Wikispecies for the card's bird lists that name | what each of two readers found lettered on the leaf, and the words of a text of its own book and of that page, quoted | "The plate bears no name. Its book names the bird …, which Wikispecies, written by volunteers, lists for this card's bird." |
+| `name-tie-older` | it letters a name that is in no list that was read; its own page gives it another, older name, and the page of Wikispecies for the card's bird lists that older name | the lettered name as the record quotes it from the plate, and the words of a field of the file's page and of that page of Wikispecies that hold the older name, quoted | "The page of this plate names it …, which Wikispecies, which volunteers write, lists for this card's bird.", after the sentence that says which name the plate prints; where the words of Wikispecies say so, it goes on "and says was also used for another bird, …." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2644,6 +2657,20 @@ without `shows`. A page that such a note quotes is a row of the fetch table like
 record quotes, and the note is what reads it: `test/plates.test.mjs` takes the row for read
 where a note's `quotes` name its address, and refuses the note where the table has no such row.
 
+**`sex-not-told`: the sheet letters a male and a female, and nothing says which the picture shows.**
+
+```json
+"notes": [{ "kind": "sex-not-told", "readings": ["Male 1. Female 2.", "Male, 1. Female, 2."] }]
+```
+
+`readings` are the sheet's words for its two birds as each of two readers read them, and each
+reading has the sheet's word for the male and its word for the female (male, mas, mâle, Männchen,
+mannetje, cock or ♂; female, fem, femina, foemina, femelle, Weibchen, wijfje, hen or ♀). The note
+is for a picture that shows one of the two, where neither the lettering nor a fetched page says
+which: a record that says what its plate shows (`shows`) has no such note, and the import
+refuses the two together, a reading that lacks either word, one reading, and anything else in
+the note. The credit's sentence has no place. No plate came in with the kind itself.
+
 **`maker-unsure`: the print's own line on its maker could not be read for certain.** A credit
 names the one the plate prints as its maker (the hand review's line for card 603, under `credit`
 in `decisions.json`). The import holds that: where a record quotes a line of the print that says
@@ -2671,6 +2698,29 @@ print that says who made it. Two plates of the pack have the note, the Many-Colo
 the Inca Dove's (card 154: "The plates that were cut on 12 December 2026 and mended on an answer of
 that day: cards 38, 154 and 213", below); another that needed it, the file the Laughing Kookaburra (card
 303) had from the first import, is no record of the pack any more ("The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303", below), and the rule is shown on a made-up record.
+
+**`maker-line-unread`: no piece of the print's line on its maker could be read.** Answered on
+13 December 2026. Where a print has small lettering at the place where such a print names who
+drew or engraved it, and neither of two readers could read a piece of it on the scan, the record
+quotes no line of the print and says so:
+
+```json
+"artist": "Ann Example",
+"notes": [{ "kind": "maker-line-unread", "where": "in the frame under the picture",
+            "readings": ["one word of about eight letters, not readable letter for letter", "a guess: one small sloping word"],
+            "role": "author", "quotes": [{ "field": "Author", "words": "<the page's words that name Ann Example>" }] }]
+```
+
+`where` says in at most twelve plain words where on the print the line stands. `readings` say in
+plain words, small letters throughout, what each of two readers made of the line, and neither
+holds a name: a name that was not read is not given, in a note either, so the import refuses a
+reading with a capital letter or with a name of the credit. `role` and `quotes` are as for
+`maker-unsure`: what the page says the one the credit names is, and the page's words that name
+that one. The import refuses the note where the record quotes a line of the print that says who
+made it (`read.artist`, marked `"on": "plate"`): such a line was read, and the credit names that
+one. It refuses it beside the note `maker-unsure`, which is for a line of which both readers read
+a piece alike, and with anything else in it. No plate came in with the kind itself, and the
+rule is shown on a made-up record.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 
@@ -2796,6 +2846,43 @@ a text of the plate's own book holds the name, and a quote of the page Wikispeci
 card's bird holds it too. The record quotes no name as read on the plate. That the account or the
 entry of the list is the one of this leaf is read by a person and can be written down in the
 plate's line under `species`; the note holds the words it rests on.
+
+**`name-tie-older`: the file's own page gives an older name, which Wikispecies lists for the card's bird.**
+Answered on 13 December 2026: a credit says what the tie of a name rests on. It is for a name
+tied in two steps. The print letters a name that is in no list that was read. The file's own
+page gives the plate another, older name, and the page Wikispecies has for the card's
+scientific name lists that older name ("The plates found by the bird's name", below, has the two
+steps and the line under `species` that says what the tie rests on).
+
+```json
+"scientific": "Leistes militaris",
+"printedName": "Agelaius militaris",
+"read": { "name": [{ "on": "plate", "words": "Agelaius militaris." },
+                   { "in": "https://species.wikimedia.org/wiki/Leistes_militaris", "words": "Sturnella militaris (Linnaeus, 1758)", "note": "…" }] },
+"notes": [{ "kind": "name-tie-older", "name": "Agelaius militaris", "older": "Sturnella militaris", "another": "Leistes defilippii",
+            "quotes": [{ "field": "New Latin name", "words": "Sturnella militaris" },
+                       { "in": "https://species.wikimedia.org/wiki/Leistes_militaris", "words": "Sturnella militaris (Linnaeus, 1758)" },
+                       { "in": "https://species.wikimedia.org/wiki/Leistes_militaris", "words": "see discussion re Leistes defilippii sometimes called S. militaris." }] }]
+```
+
+It is none of the kinds above: the credit gives the name the print letters as it gives any
+printed name (`printedName`, "The plate names this bird …"), and the note's sentence follows it
+and says what the two pages say and no more. It does not say that the print's own name was
+found in a list. `name` is the name the print letters, which the record quotes as read on the
+plate and which is its `printedName`. `older` is the older name: words quoted from a field of
+the file's page that is no category hold it, and so do words quoted from the page of Wikispecies
+for the card's scientific name, which the record quotes under `read.name` too. `another` is
+there only where those words of Wikispecies also say that the older name was used for another
+bird: it is that bird's scientific name, which the words quoted hold, and the credit then says
+the sentence in its second wording, with both names. The import refuses the note on a record
+whose credit does not give the lettered name, with an older name that is the card's
+scientific name or the lettered one, without words of the file's page or of Wikispecies that
+hold the older name, with the page of another species, on a record that does not quote that
+page of Wikispecies, with another bird that the words quoted do not hold, beside a note of one of
+the kinds above (`name-tie-list` for one), beside `nameOfAnother` or `another-bird`, on a plate
+from a book, and with anything else in it. The note is allowed only on a record whose line under
+`species` says that the tie rests on Wikispecies: the import reads no such line, so
+`test/plates.test.mjs` holds the pack's records to it. No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

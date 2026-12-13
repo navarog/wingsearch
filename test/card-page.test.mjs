@@ -91,12 +91,16 @@ test('the page takes its words from the translation, and the test finds them', (
     'The scan ends before the bird does, and what is beyond its edge is not shown: {part}.',
     'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.',
     'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.',
+    'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.',
+    'The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.',
     'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
     'The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.',
     'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.',
     'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.',
-    'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.'],
-    'the nine sentences of a credit\'s notes');
+    'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.',
+    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.',
+    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.'],
+    'the thirteen sentences of a credit\'s notes, one of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

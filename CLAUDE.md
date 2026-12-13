@@ -1882,6 +1882,21 @@ a name in the note on a maker's line that was not read for certain;
 and a year that is not known on a ground that rests on the year,
 beside a year and without its note.
 It holds the import's check of the credits file to failing on a credit that has lost a note of its record.
+It runs the import on the three kinds of 13 December 2026 as well:
+a line of the print of which no piece could be read,
+in its form and refused on a record that quotes a maker's line read on the plate,
+beside the note for a line of which a piece was read,
+with a name in a reading and without where the line stands;
+a sheet that letters a male and a female,
+refused where a reading lacks the sheet's word for one of the two birds and beside a record that says what the plate shows;
+and a name tied in two steps,
+on a file of the pack that prints another name and quotes the page of Wikispecies,
+with and without another bird that the older name was also used for,
+refused without the printed name in the credit,
+with an older name that no quoted words hold,
+with the page of another species,
+beside a tie that rests on a list of names and with a sentence typed into it.
+It holds the pack's records with that last note to a line under `species` that says that the tie rests on Wikispecies, and tries that rule on a made-up record without such a line.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -15171,6 +15186,47 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The import refuses a kind it does not know, a note without what its kind rests on and anything else in a note; `check-fetched.py` finds the words a note quotes on their fetched page.
   The notes' sentences are rows of the translators' sheets that no language has translated, so every other language shows them in English and says so.
   No plate came in with the rule itself.
+  **Three more kinds of note say what a visitor has to be told of a plate** (answered on 13 December 2026).
+  `maker-line-unread`:
+  the print has a line where such a print names its maker,
+  and neither of two readers could read a piece of it;
+  the note says in plain words where the line stands and what each of the two made of it,
+  with no name in either,
+  and quotes the page's words for the one the credit names,
+  with what the page says that one is,
+  as `maker-unsure` does;
+  the import refuses it where the record quotes a maker's line read on the plate and beside `maker-unsure`.
+  `sex-not-told`:
+  the sheet letters a male and a female,
+  and nothing that was read says which of the two the picture shows;
+  the note has the sheet's words for the two birds as each of two readers read them,
+  each reading with the sheet's word for the male and its word for the female,
+  and the import refuses it beside a record that says what the plate shows (`shows`).
+  `name-tie-older`:
+  a name tied in two steps (a credit says what the tie of a name rests on);
+  the print letters a name that is in no list that was read,
+  which the credit gives in its sentence for a printed name (`printedName`),
+  the file's own page gives the plate another,
+  older name,
+  and the page of Wikispecies for the card's scientific name lists that older name;
+  the note has the lettered name,
+  the older name in words quoted from a field of the file's page that is no category,
+  and the words of that page of Wikispecies that hold it,
+  which the record quotes under `read.name` as well;
+  where those words also say that the older name was used for another bird,
+  the note names that bird (`another`) and the sentence says so,
+  in a second wording of the kind's one sentence that has a place for each of the two names;
+  the sentence says what the two pages say and no more,
+  and never that the print's own name was found in a list.
+  The import refuses that note beside a note of another kind that says how a name is tied (`name-tie-list` for one),
+  on a plate from a book and on a record that does not quote that page of Wikispecies,
+  and `test/plates.test.mjs` holds it to a record whose line under `species` says that the tie rests on Wikispecies,
+  which the import does not read.
+  Each of the three has one sentence,
+  a row of the translators' sheets that no language has translated (`NOTE_MAKER_LINE_UNREAD`,
+  `NOTE_SEX_NOT_TOLD`,
+  `NOTE_NAME_TIE_OLDER` and its second wording `NOTE_NAME_TIE_OLDER_ALSO` in `plates.service.ts`).
+  No plate came in with the three kinds themselves.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

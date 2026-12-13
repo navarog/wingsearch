@@ -193,13 +193,24 @@ const letteredFemale = plate => (plate.read?.shows ?? []).some(entry => entry.on
 // The kinds that say how a name is tied where the plate letters another name than the card's, or none (answered on
 // 12 December 2026): what the tie rests on is in the kind's name, and each gives the credit the name.
 const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered']
-const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'maker-unsure', 'year-not-known', ...NAME_TIES]
-const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])) }
+// Three more kinds (answered on 13 December 2026): a sheet that letters a male and a female where nothing says which of
+// the two the picture shows; a line of the print, where such a print names its maker, of which no piece could be read; and
+// a name tied in two steps, through the older name the file's own page gives, which the page of Wikispecies for the card's
+// bird lists. The last gives the credit the older name and, where the note has one, the other bird that name was used for.
+const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older']
+const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
+    ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older' }
 const notesOf = plate => Array.isArray(plate.notes) ? plate.notes : []
 // The note of a record that says how its plate's name is tied to the card's bird, where it has one.
 const tieOf = plate => notesOf(plate).find(note => NAME_TIES.includes(note.kind))
 const noteOf = (plate, kind) => notesOf(plate).find(note => note.kind === kind)
-const noteCredit = note => ({ kind: note.kind, ...(NOTE_GIVES[note.kind] ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}) })
+const noteCredit = note => ({ kind: note.kind, ...(NOTE_GIVES[note.kind] ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
+    ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}) })
+// A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
+// 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
+const olderTieProblems = (records, species) => Object.entries(records)
+    .filter(([id, plate]) => noteOf(plate, 'name-tie-older') && !/rests on Wikispecies/.test(species[id]?.why ?? ''))
+    .map(([id, plate]) => `${id} ${plate.bird}: the note "name-tie-older" is for a record whose line under "species" says that the tie rests on Wikispecies`)
 const creditOf = plate => ({
     artist: plate.artist,
     ...(plate.work === undefined ? {} : { work: plate.work }),
@@ -1095,7 +1106,7 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     for (const [id, plate] of Object.entries(everything))
         for (const note of notesOf(plate))
             for (const quote of (note.quotes ?? []).filter(entry => /species\.wikimedia\.org/.test(entry.in ?? ''))) {
-                assert.ok(['name-tie-list', 'name-tie-unlettered'].includes(note.kind), `${id}: Wikispecies is quoted by a note on how a name is tied, not by the note ${note.kind}`)
+                assert.ok(['name-tie-list', 'name-tie-unlettered', 'name-tie-older'].includes(note.kind), `${id}: Wikispecies is quoted by a note on how a name is tied, not by the note ${note.kind}`)
                 assert.equal(quote.in, `https://species.wikimedia.org/wiki/${plate.scientific.replaceAll(' ', '_')}`, `${id}: the page of the card's species`)
                 assert.ok(ofWikispecies.some(row => row.address === quote.in), `${id}: ${quote.in} is no row of the table`)
             }
@@ -3702,8 +3713,9 @@ test('a plate that shows the female alone says so in its record, with the words 
 // fetched page ("quotes", each with the field of the plate's own page or the address of another fetched page), a
 // measure, or the two readings of a lettering. The import writes each note into the plate's credit, and the site has
 // one sentence for each kind but one: that the year is not known is said where the year stands.
-// The made-up plate of the tests with one note of each kind, each in the form the import takes. Two kinds have none
-// here: they are for a file of Wikimedia Commons, and the test of a name's ties tries them on files of the pack.
+// The made-up plate of the tests with one note of each kind, each in the form the import takes. Three kinds have none
+// here: they are for a file of Wikimedia Commons. The test of a name's ties tries two of them on files of the pack, and
+// the test of the notes' form tries the third, a name tied in two steps, on a file of the pack.
 const MADE_UP_SPECIES_PAGE = `https://species.wikimedia.org/wiki/${MADE_UP_RECORD.scientific.replaceAll(' ', '_')}`
 const MADE_UP_BOOK_TEXT = `${MADE_UP_RECORD.source.page.replace('/details/', '/stream/')}/${MADE_UP_RECORD.source.page.split('/').pop()}_djvu.txt`
 const MADE_UP_NOTES = {
@@ -3714,6 +3726,12 @@ const MADE_UP_NOTES = {
         quotes: [{ field: 'description', words: 'The male has a black stripe down the side of the neck; the female is brown and has none' }] },
     'maker-unsure': { kind: 'maker-unsure', readings: [['del.', 'lith.'], ['del. et lith.', 'del.']], role: 'creator',
         quotes: [{ field: 'creator', words: 'Example, Ann, 1815-1890' }] },
+    // What could not be read at all: where the line stands, what each of two readers made of it, and whom the page names;
+    // and the sheet's words for its two birds, as each of two readers read them.
+    'maker-line-unread': { kind: 'maker-line-unread', where: 'in the frame under the picture',
+        readings: ['one word of about eight letters, not readable letter for letter', 'a guess: one small sloping word'], role: 'creator',
+        quotes: [{ field: 'creator', words: 'Example, Ann, 1815-1890' }] },
+    'sex-not-told': { kind: 'sex-not-told', readings: ['Male 1. Female 2.', 'Male, 1. Female, 2.: the marks not settled'] },
     'year-not-known': { kind: 'year-not-known', read: ['the date of the book\'s record', 'the lettering under the picture'] },
     // How a name is tied: the name the plate letters as each of two readers read it, and the words that tie it: of the
     // page Wikispecies has for the card's bird, or of a text of the plate's own book. The last is a leaf that letters
@@ -3726,8 +3744,8 @@ const MADE_UP_NOTES = {
         quotes: [{ in: MADE_UP_BOOK_TEXT, words: 'List of plates. 12. Ardea minor' }, { in: MADE_UP_SPECIES_PAGE, words: 'Ardea minor Wilson, 1814' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
-// plumage; it quotes no line of the print where that line was not read for certain, so its artist is the one the
-// page names; and it says "year not known" where the year stands and quotes no year.
+// plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
+// is the one the page names; and it says "year not known" where the year stands and quotes no year.
 const MADE_UP_NOTE_RECORD = {
     'another-bird': () => {},
     'scan-cuts-figure': () => {},
@@ -3737,6 +3755,12 @@ const MADE_UP_NOTE_RECORD = {
         plate.evidence.names = 'one'
         plate.pageSays.artist = 'Ann Example'
     },
+    'maker-line-unread': plate => {
+        plate.read.artist = [{ field: 'creator', words: 'Example, Ann, 1815-1890' }]
+        plate.evidence.names = 'one'
+        plate.pageSays.artist = 'Ann Example'
+    },
+    'sex-not-told': () => {},
     'year-not-known': plate => {
         plate.date = 'year not known'
         delete plate.read.date
@@ -3776,13 +3800,19 @@ const NOTE_SENTENCES = {
     'another-bird': ['NOTE_ANOTHER_BIRD', 'The page of this plate says that it shows another bird than this card\'s: {bird}.'],
     'scan-cuts-figure': ['NOTE_SCAN_CUTS_FIGURE', 'The scan ends before the bird does, and what is beyond its edge is not shown: {part}.'],
     'sex-from-plumage': ['NOTE_SEX_FROM_PLUMAGE', 'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.'],
+    'sex-not-told': ['NOTE_SEX_NOT_TOLD', 'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.'],
     'maker-unsure': ['NOTE_MAKER_UNSURE', 'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.'],
+    'maker-line-unread': ['NOTE_MAKER_LINE_UNREAD', 'The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.'],
     'name-tie-list': ['NOTE_NAME_TIE_LIST', 'The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.'],
     'name-tie-page': ['NOTE_NAME_TIE_PAGE', 'The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.'],
     'name-tie-category': ['NOTE_NAME_TIE_CATEGORY', 'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.'],
     'name-tie-book': ['NOTE_NAME_TIE_BOOK', 'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.'],
     'name-tie-unlettered': ['NOTE_NAME_TIE_UNLETTERED', 'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.'],
+    'name-tie-older': ['NOTE_NAME_TIE_OLDER', 'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.'],
 }
+// The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
+// the older name was also used for. It has a second place, for that bird.
+const NOTE_NAME_TIE_OLDER_ALSO = 'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.'
 
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
@@ -3802,13 +3832,22 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         assert.ok(service.includes(`case '${kind}': return { text: ${name}${place} }`), `${kind}: the site does not say the note with ${name}`)
         assert.equal(sentence.includes(`{${NOTE_GIVES[kind]}}`), NOTE_GIVES[kind] !== undefined, `${kind}: the place of what the note gives`)
     }
+    // The second wording of the one kind that has two: a string of the pack with both places, written in one piece, and
+    // the site says it for a note that names another bird.
+    assert.ok(strings.includes(NOTE_NAME_TIE_OLDER_ALSO), 'the second wording of a name tied in two steps is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_OLDER_ALSO = phrase('${NOTE_NAME_TIE_OLDER_ALSO.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_OLDER_ALSO is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-older\' && note.another !== undefined)\n'
+        + '    return { text: NOTE_NAME_TIE_OLDER_ALSO, place: \'{older}\', fill: note.older, second: { place: \'{another}\', fill: note.another } }'),
+        'the site does not say a name tied in two steps with its second wording where the note names another bird')
+    assert.ok(NOTE_NAME_TIE_OLDER_ALSO.startsWith(NOTE_SENTENCES['name-tie-older'][1].slice(0, -1)) && NOTE_NAME_TIE_OLDER_ALSO.includes('{another}'),
+        'the second wording is the first with what Wikispecies says of another bird after it')
     // The year that is not known has no sentence: the credit says it where the year stands, in the import's words.
     assert.match(source, /^YEAR_NOT_KNOWN = 'year not known'$/m)
     assert.doesNotMatch(service, /case 'year-not-known'/)
 
     await onTheMadeUpPlate(async ({ tried, refused, pictures, whole }) => {
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
-        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category'], 'the kinds that are for a file of Wikimedia Commons')
+        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older'], 'the kinds that are for a file of Wikimedia Commons')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -3849,8 +3888,36 @@ test('a note of a credit has one form for every kind: its kind and what the kind
                 /"notes" \(maker-unsure\): "readings", the pieces of the print's line that each of two readers read for certain: two lists/],
             ['a year that is not known, without what was read for it', withNote('year-not-known', note => delete note.read),
                 /"notes" \(year-not-known\): "read", where a year was looked for and not found: the fields of the page and the lettering, each named/],
+            // The kinds of 13 December 2026. A line of the print of which no piece could be read: refused where the record
+            // quotes a maker's line read on the plate, beside the note for a line of which a piece was read, with a name in
+            // a reading and without where the line stands.
+            ['a line that could not be read, on a record that quotes a maker\'s line read on the plate',
+                withNote('maker-line-unread', (note, plate) => { plate.read.artist.push({ on: 'plate', words: 'Ann Example del. et lith.' }) }),
+                /"notes" \(maker-line-unread\): the record quotes a line of the print that says who made it \("read\.artist", "on": "plate"\), so the line was read: the credit names that one, and the note is left out/],
+            ['a line that could not be read, beside the note for a line of which a piece was read', plate => { withNote('maker-line-unread')(plate); plate.notes.push(structuredClone(MADE_UP_NOTES['maker-unsure'])) },
+                /"notes" \(maker-line-unread\): the record also has the note "maker-unsure", which is for a line of which both readers read a piece alike: one note says what was read of the print's line on its maker/],
+            ['a line that could not be read, with a name in a reading', withNote('maker-line-unread', note => { note.readings[1] = 'perhaps Example del.' }),
+                /"notes" \(maker-line-unread\): 'perhaps Example del\.' has a capital letter or a name of the credit: a reading says in plain words, small letters throughout, what the reader made of the line, and a name that was not read is not given, in a note either/],
+            ['a line that could not be read, with one reading', withNote('maker-line-unread', note => { note.readings.pop() }),
+                /"notes" \(maker-line-unread\): "readings", what each of two readers made of the line, in plain words: two readings/],
+            ['a line that could not be read, without where it stands', withNote('maker-line-unread', note => delete note.where),
+                /"notes" \(maker-line-unread\): "where", where on the print the line stands, in plain words/],
+            ['a line that could not be read, with words of the page that do not name the one the credit names', withNote('maker-line-unread', note => { note.quotes = [{ field: 'creator', words: 'Sample, Will, 1800-1870' }] }),
+                /"notes" \(maker-line-unread\): the words quoted do not name Ann Example as the creator: the credit names whom the page names, with what the page says they are/],
+            // A sheet that letters a male and a female: refused where a reading lacks the sheet's word for one of the two
+            // birds, and beside a record that says what the plate shows.
+            ['a sheet of two birds, where a reading lacks the sheet\'s word for the male', withNote('sex-not-told', note => { note.readings[1] = 'Female 2.' }),
+                /"notes" \(sex-not-told\): "readings", the sheet's words for the two birds as each of two readers read them: two readings, each with the sheet's word for the male and its word for the female/],
+            ['a sheet of two birds, where a reading lacks the sheet\'s word for the female', withNote('sex-not-told', note => { note.readings[0] = 'Male 1.' }),
+                /"notes" \(sex-not-told\): "readings", the sheet's words for the two birds as each of two readers read them: two readings, each with the sheet's word for the male and its word for the female/],
+            ['a sheet of two birds, on a record that says what the plate shows', withNote('sex-not-told', (note, plate) => { plate.shows = 'female' }),
+                /"notes" \(sex-not-told\): the record says what the plate shows \("shows"\), and the note says that nothing tells which of the sheet's two birds the picture shows: one or the other/],
             // And nothing else: a note holds what its kind rests on, and no sentence of the record's own.
             ['a sentence typed into a note', withNote('scan-cuts-figure', note => { note.sentence = 'The tail is cut.' }), /"notes" \(scan-cuts-figure\): the kind, "edge", "part" and "measure", and nothing else/],
+            ['a sentence typed into the note of a line that could not be read', withNote('maker-line-unread', note => { note.sentence = 'The line is too small to read.' }),
+                /"notes" \(maker-line-unread\): the kind, "where", "readings", "role" and "quotes", and nothing else/],
+            ['a sentence typed into the note of a sheet of two birds', withNote('sex-not-told', note => { note.sentence = 'Which goose is which is not known.' }),
+                /"notes" \(sex-not-told\): the kind and "readings", and nothing else/],
         ])
 
         // A record whose note the credit does not say: the credits file is the import's, and the check of it fails on
@@ -3875,6 +3942,67 @@ test('a note of a credit has one form for every kind: its kind and what the kind
             rmSync(folder, { recursive: true, force: true })
         }
     })
+    // A name tied in two steps is for a file of Wikimedia Commons (answered on 13 December 2026): tried on a file of the
+    // pack that prints another name than its card's and quotes the page Wikispecies has for the card's bird. The older
+    // name is one that page lists; that the file's own page gives it is made up for the test, which runs the import alone.
+    const olderOf = id => (everything[id].read.name ?? []).filter(entry => WIKISPECIES_PAGE.test(entry.in ?? ''))
+        .map(entry => [entry.words.match(/^[A-Z][a-z]+ [a-z]+/)?.[0], entry]).find(([name]) => name && ![everything[id].scientific, everything[id].printedName].includes(name))
+    const twoSteps = foundByName.find(id => id in plates && everything[id].printedName && olderOf(id)
+        && everything[id].read.name.some(entry => entry.on === 'plate' && entry.words.includes(everything[id].printedName)))
+    assert.ok(twoSteps, 'no file of the pack to try a name tied in two steps on')
+    const [olderName, listedAs] = olderOf(twoSteps)
+    const olderNote = { kind: 'name-tie-older', name: everything[twoSteps].printedName, older: olderName,
+        quotes: [{ field: 'New Latin name', words: olderName }, { in: listedAs.in, words: listedAs.words }] }
+    const usedFor = { in: listedAs.in, words: `see discussion re Ardea minor sometimes called ${olderName}.` }
+    const onAFile = (change = () => {}) => runImport(changed(twoSteps, plate => { plate.notes = [structuredClone(olderNote)]; change(plate.notes[0], plate) }), { mode: [] })
+    const [inTwoSteps, withAnother] = await Promise.all([onAFile(), onAFile(note => { note.another = 'Ardea minor'; note.quotes.push(usedFor) })])
+    assert.equal(inTwoSteps.code, 0, inTwoSteps.stderr)
+    assert.deepEqual(inTwoSteps.written.credits[twoSteps].notes, [{ kind: 'name-tie-older', older: olderName }])
+    assert.equal(inTwoSteps.written.credits[twoSteps].printedName, everything[twoSteps].printedName, 'the credit gives the name the print letters beside the note')
+    assert.equal(withAnother.code, 0, withAnother.stderr)
+    assert.deepEqual(withAnother.written.credits[twoSteps].notes, [{ kind: 'name-tie-older', older: olderName, another: 'Ardea minor' }])
+    const scientific = everything[twoSteps].scientific.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const inTwoStepsRefused = [
+        ['a name tied in two steps, on a record whose credit does not give the name the print letters', (note, plate) => { delete plate.printedName },
+            /"notes" \(name-tie-older\): the credit gives the name the print letters in a sentence of its own: "printedName" is '.+', the name of the note, and the note's sentence says what the two pages say/],
+        ['a name tied in two steps, with a name the record does not quote as read on the plate', note => { note.name = 'Ardea minor' },
+            /"notes" \(name-tie-older\): "read\.name" quotes no lettering of the plate \("on": "plate"\) that holds 'Ardea minor': the name of the note is a name the record quotes as read on the plate/],
+        ['a name tied in two steps, without the older name', note => delete note.older, /"notes" \(name-tie-older\): "older", the older name the file's own page gives the plate, which the credit gives/],
+        ['a name tied in two steps, whose older name is the name the print letters', (note, plate) => { note.older = plate.printedName },
+            /"notes" \(name-tie-older\): '.+' is the card's scientific name or the name the print letters, and the note is for another, older name that the file's page gives/],
+        ['a name tied in two steps, with no words of the file\'s page that give the older name', note => { note.quotes[0].words = 'Passer domesticus' },
+            /"notes" \(name-tie-older\): no words quoted from a field of the file's page that is no category give '.+', the older name the note says the page gives/],
+        ['a name tied in two steps, whose older name stands in a category alone', note => { note.quotes[0].field = 'category' },
+            /"notes" \(name-tie-older\): no words quoted from a field of the file's page that is no category give '.+', the older name the note says the page gives/],
+        ['a name tied in two steps, with words of Wikispecies that do not hold the older name', note => { note.quotes[1].words = 'Passer domesticus (Linnaeus, 1758)' },
+            new RegExp(`"notes" \\(name-tie-older\\): the words quoted from the page of Wikispecies for ${scientific} do not hold '.+', the older name the file's page gives: the list ties no other name to the card's bird`)],
+        ['a name tied in two steps, with the list of names of another species', note => { note.quotes[1].in = 'https://species.wikimedia.org/wiki/Ixobrychus_exilis' },
+            /"notes" \(name-tie-older\): the words quoted are of the file's own page, each with its field \("field"\), and of the page Wikispecies has for the card's bird \("in": https:\/\/species\.wikimedia\.org\/wiki\/.+\), and of no other page/],
+        ['a name tied in two steps, on a record that does not quote the page of Wikispecies', (note, plate) => { plate.read.name = plate.read.name.filter(entry => !WIKISPECIES_PAGE.test(entry.in ?? '')) },
+            new RegExp(`"notes" \\(name-tie-older\\): "read\\.name" quotes no words of the page Wikispecies has for ${scientific} that hold '.+': the note is for a record whose tie rests on that page, and quotes its words as the record does`)],
+        ['a name tied in two steps, with another bird that the words of Wikispecies do not hold', note => { note.another = 'Ardea minor' },
+            new RegExp(`"notes" \\(name-tie-older\\): the words quoted from the page of Wikispecies for ${scientific} do not hold 'Ardea minor', the other bird the note says the older name was also used for`)],
+        ['a name tied in two steps, with a sentence as the other bird', note => { note.another = 'another bird of the same genus'; note.quotes.push(usedFor) },
+            /"notes" \(name-tie-older\): "another" is 'another bird of the same genus': the scientific name of the other bird that the words of Wikispecies say the older name was also used for; leave the field out where they say no such thing/],
+        ['a name tied in two steps, beside a tie that rests on a list of names', (note, plate) => { plate.notes.push({ kind: 'name-tie-list', name: note.name, readings: [note.name, `${note.name}.`], quotes: [note.quotes[1]] }) },
+            /"notes" \(name-tie-older\): one note on how the plate's name is tied: beside "name-tie-list" this note is left out/],
+        ['a sentence typed into the note of a name tied in two steps', note => { note.sentence = 'The older name is the same bird.' },
+            /"notes" \(name-tie-older\): the kind, "name", "older", "quotes" and, where the page of Wikispecies says that the older name was also used for another bird, "another", and nothing else/],
+    ]
+    const inTwoStepsRuns = await Promise.all(inTwoStepsRefused.map(([, change]) => onAFile(change)))
+    inTwoStepsRefused.forEach(([what, , message], at) => {
+        assert.notEqual(inTwoStepsRuns[at].code, 0, `${what}: the import took it`)
+        assert.match(inTwoStepsRuns[at].stderr, message, what)
+    })
+    // The line under "species" (answered on 13 December 2026): the pack's records with the note have one that says that the
+    // tie rests on Wikispecies. And the rule can fail: the note on a record without a line, and with a line that does
+    // not say what the tie rests on.
+    assert.deepEqual(olderTieProblems(everything, decisions.species), [])
+    const tiedSo = { 9001: { bird: 'A Made-Up Bird', notes: [{ kind: 'name-tie-older' }] }, 9002: { bird: 'Another Made-Up Bird', notes: [{ kind: 'name-tie-list' }] } }
+    const refusedSo = ['9001 A Made-Up Bird: the note "name-tie-older" is for a record whose line under "species" says that the tie rests on Wikispecies']
+    assert.deepEqual(olderTieProblems(tiedSo, {}), refusedSo)
+    assert.deepEqual(olderTieProblems(tiedSo, { 9001: { bird: 'A Made-Up Bird', why: 'The file\'s page gives an older name, which a list of names has.' } }), refusedSo)
+    assert.deepEqual(olderTieProblems(tiedSo, { 9001: { bird: 'A Made-Up Bird', why: 'That the older name is a name of the card\'s bird rests on Wikispecies.' } }), [])
     // The pack's own records: every note of a plate of the pack is in its credit ("the credits the site shows are what
     // the records give", above, holds the whole credit), and no record has a note of a kind the site cannot say.
     for (const [id, plate] of Object.entries(everything))
@@ -5332,12 +5460,15 @@ test('the strings of the switch and of the info button the plates once had, and 
 // edited plate says what was done to it, and that line falls back to English too. `{bird}`, `{part}` and `{role}` are
 // where the sentence of a credit's note says what the note gives: the other bird that the plate's page names, the
 // part of the bird beyond the scan's edge, and what the page says the named person is; those fall back to English too.
+// `{older}` and `{another}` are the older name that a plate's page gives it and the other bird that name was also used
+// for, in the sentence of a name tied in two steps: a translation that has lost either falls back to English as well.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
+        ['{role}'], ['{older}'], ['{another}', '{older}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

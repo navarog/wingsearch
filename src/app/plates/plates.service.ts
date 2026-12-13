@@ -66,18 +66,29 @@ export interface PlateLicence {
  * or the plate's own book (`name-tie-book`). `name-tie-unlettered` is for a leaf of a book that
  * letters no name at all: `name` is then the name its own book gives the bird, which the list of
  * Wikispecies ties to the card's bird.
+ * Three kinds came on 13 December 2026. `sex-not-told`: the sheet letters a male and a female, and
+ * nothing that was read says which of the two the picture shows. `maker-line-unread`: the print
+ * has a line where such a print names its maker, of which nothing could be read, so the credit
+ * names whom the page names, and `role` is what the page says that one is. `name-tie-older`: the
+ * print letters a name that is in no list that was read (the credit gives it as `printedName`);
+ * the plate's own page gives it an older name, `older`, which Wikispecies lists for the card's
+ * bird; and `another` is there where Wikispecies says that the older name was also used for
+ * another bird.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
   | { kind: 'scan-cuts-figure', part: string }
   | { kind: 'sex-from-plumage' }
+  | { kind: 'sex-not-told' }
   | { kind: 'maker-unsure', role: string }
+  | { kind: 'maker-line-unread', role: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string }
   | { kind: 'name-tie-page', name: string }
   | { kind: 'name-tie-category', name: string }
   | { kind: 'name-tie-book', name: string }
   | { kind: 'name-tie-unlettered', name: string }
+  | { kind: 'name-tie-older', older: string, another?: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -277,8 +288,8 @@ export const SHOWS_FEMALE = phrase('The plate shows the female.')
  * said. They stand last, in the order the record has its notes. One sentence a kind; where a
  * sentence has braces, the note gives what goes there: the other bird in the words of the plate's
  * page, the part of the bird that lies beyond the scan's edge, what the page says the named
- * person is, the name the plate letters. The note that a plate's year is not known has no
- * sentence: the credit says "year not known" where the year stands.
+ * person is, the name the plate letters, the older name the plate's page gives. The note that a
+ * plate's year is not known has no sentence: the credit says "year not known" where the year stands.
  */
 export const NOTE_ANOTHER_BIRD = phrase('The page of this plate says that it shows another bird than this card\'s: {bird}.')
 export const NOTE_SCAN_CUTS_FIGURE = phrase('The scan ends before the bird does, and what is beyond its edge is not shown: {part}.')
@@ -286,6 +297,16 @@ export const NOTE_SEX_FROM_PLUMAGE =
   phrase('The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.')
 export const NOTE_MAKER_UNSURE =
   phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.')
+/**
+ * Two more of what is not known (answered on 13 December 2026): the sheet letters a male and a
+ * female and nothing says which the picture shows; and the print has lettering where such a print
+ * names its maker, of which nothing at all could be read, where the sentence above is for a line
+ * of which a piece was read.
+ */
+export const NOTE_SEX_NOT_TOLD =
+  phrase('The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.')
+export const NOTE_MAKER_LINE_UNREAD =
+  phrase('The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.')
 /**
  * How a name is tied, where the plate letters another name than the card's: the name the plate
  * letters goes where the braces are, and each sentence says what ties that name to the card's
@@ -303,19 +324,41 @@ export const NOTE_NAME_TIE_BOOK =
   phrase('The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.')
 export const NOTE_NAME_TIE_UNLETTERED =
   phrase('The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.')
+/**
+ * A name tied in two steps (answered on 13 December 2026): the print letters a name that is in no
+ * list that was read, which the credit gives in the sentence of a printed name, and this sentence
+ * says what the two pages say and no more: the plate's own page gives it an older name, which
+ * goes where the first braces are, and Wikispecies lists that name for the card's bird. It does
+ * not say that the print's own name was found in a list. The kind has its one sentence in a
+ * second wording, for a note that names another bird: Wikispecies also says that the older name
+ * was used for that bird, whose name goes where the second braces are.
+ */
+export const NOTE_NAME_TIE_OLDER =
+  phrase('The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.')
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_OLDER_ALSO = phrase('The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.')
 
-/** The sentence of one note and what fills its place, or null for a note that has no sentence. */
-const noteSentence = (note: PlateNote): { text: string, place?: string, fill?: string } | null => {
+/**
+ * The sentence of one note and what fills its place, or null for a note that has no sentence. One
+ * sentence has a second place: the wording of a name tied in two steps that names another bird.
+ */
+type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
+const noteSentence = (note: PlateNote): NoteSentence | null => {
+  if (note.kind === 'name-tie-older' && note.another !== undefined)
+    return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
     case 'sex-from-plumage': return { text: NOTE_SEX_FROM_PLUMAGE }
+    case 'sex-not-told': return { text: NOTE_SEX_NOT_TOLD }
     case 'maker-unsure': return { text: NOTE_MAKER_UNSURE, place: '{role}', fill: note.role }
+    case 'maker-line-unread': return { text: NOTE_MAKER_LINE_UNREAD, place: '{role}', fill: note.role }
     case 'name-tie-list': return { text: NOTE_NAME_TIE_LIST, place: '{name}', fill: note.name }
     case 'name-tie-page': return { text: NOTE_NAME_TIE_PAGE, place: '{name}', fill: note.name }
     case 'name-tie-category': return { text: NOTE_NAME_TIE_CATEGORY, place: '{name}', fill: note.name }
     case 'name-tie-book': return { text: NOTE_NAME_TIE_BOOK, place: '{name}', fill: note.name }
     case 'name-tie-unlettered': return { text: NOTE_NAME_TIE_UNLETTERED, place: '{name}', fill: note.name }
+    case 'name-tie-older': return { text: NOTE_NAME_TIE_OLDER, place: '{older}', fill: note.older }
     default: return null
   }
 }
@@ -547,8 +590,14 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
     const translated = words(sentence.text)
     if (!sentence.place)
       facts.push(translated)
-    else
+    else if (!sentence.second)
       facts.push((translated.split(sentence.place).length === 2 ? translated : sentence.text).replace(sentence.place, () => sentence.fill))
+    else {
+      // Two places: a translation is used only where it has each of them once.
+      const whole = [sentence.place, sentence.second.place].every(place => translated.split(place).length === 2)
+      facts.push((whole ? translated : sentence.text).replace(sentence.place, () => sentence.fill)
+        .replace(sentence.second.place, () => sentence.second.fill))
+    }
   }
   return facts
 }
