@@ -842,7 +842,7 @@ test('what a page met is told by a few calls, each with a name written out and a
   assert.match(families, /\nexport const CARD_FILES: readonly FileKind\[\] = \['bird-part', 'sightings', 'plates', 'fan-art', 'species', 'rulings'\]\n/)
   assert.match(families, /\nexport const CARDS_MEMBERS: readonly Family\[\] = \['link-source', 'link-species', 'bird-page-form'\]\n/)
   assert.match(families,
-    /\nexport const SOME_CARDS_CONTROLS = \[\n {2}'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',\n\] as const\n/)
+    /\nexport const SOME_CARDS_CONTROLS = \[\n {2}'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',\n {2}'art-wanted-sign', 'art-wanted-form',\n\] as const\n/)
   const service = read('src/app/count.service.ts')
   assert.match(service, /\n {2}namesCards\(\): boolean \{\n {4}return !this\.fromPuzzle\n {2}\}\n/)
   assert.match(service, /if \(state === 'error-file' && OF_A_CARD\.files\.has\(member\) && !\(asked === true && this\.namesCards\(\)\)\)\n {6}return\n/)

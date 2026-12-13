@@ -376,6 +376,33 @@ describe('AppComponent and the count without cookies', () => {
       .toEqual(['list', 'card', 'card', 'list', 'rulings', 'card', 'rulings', 'birdle', 'list'])
   })
 
+  // The place that says what a hand-made picture is asked to be lies over a card's page, at the
+  // card's own address with a name after it. The card never left: the way there and the way back
+  // are no view of a card, as a card that closes over the page it was opened from is none.
+  it('tells the count of no page for the place over a card\'s page: '
+    + 'the card\'s address with something after it is that card\'s page', async () => {
+    const { count, router } = startAt('')
+
+    for (const url of ['/card/182', '/card/182#draw-this-bird', '/card/182', '/card/183#draw-this-bird', '/card/183', '/'])
+      await router.navigateByUrl(url)
+
+    expect(count.page.calls.allArgs().map(([kind]) => kind)).toEqual(['card', 'card', 'list'])
+    // What is drawn is told at every arrival, as before: the service sends a name once for a page load.
+    expect(count.drawn.calls.allArgs().slice(1))
+      .toEqual([['card', 182], ['card', 182], ['card', 182], ['card', 183], ['card', 183], ['list', undefined]])
+  })
+
+  it('counts a place that the visit started on as the card\'s page, and the card\'s page after it as no second view', async () => {
+    const { count, router } = startAt('/card/182#draw-this-bird')
+    expect(count.visit.calls.allArgs()).toEqual([['card']])
+    expect(count.met).not.toHaveBeenCalled()
+
+    for (const url of ['/card/182#draw-this-bird', '/card/182', '/'])
+      await router.navigateByUrl(url)
+
+    expect(count.page.calls.allArgs().map(([kind]) => kind)).toEqual(['card', 'list'])
+  })
+
   it('hands the count one of four words and never anything of the address', async () => {
     const { router, told } = startAt(`/card/182?find=${WORD}&q=${WORD}&plain=${WORD}&other=${WORD}`)
 

@@ -1,24 +1,27 @@
 import {
   AfterViewChecked, ChangeDetectorRef, Component, ElementRef, Injector, NgZone, OnDestroy, OnInit, ViewChild,
-  afterNextRender, inject, signal
+  afterNextRender, computed, inject, signal
 } from '@angular/core'
-import { MAT_DIALOG_DATA } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA, MatDialog, MatDialogRef } from '@angular/material/dialog'
+import { NavigationEnd, Router } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, forkJoin, Observable, Subscription } from 'rxjs'
-import { map, take, tap } from 'rxjs/operators'
+import { filter, map, take, tap } from 'rxjs/operators'
 import { mapsOf } from '../../count-part'
 import { CountService } from '../../count.service'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { artWanted } from '../../art-wanted/art-wanted'
+import { DrawAskComponent, openDrawAsk } from '../../art-wanted/draw-ask.component'
+import { PLACE_FRAGMENT } from '../../art-wanted/draw-ask-words'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { communityRecords } from '../../fan-art/fan-art'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { PagePart } from '../card-page-parts'
-import { CardPageData, headingWatcher, scrollKeysTo } from '../card-page-dialog'
+import { CardPageData, headingWatcher, scrollKeysTo, wishesToLeave } from '../card-page-dialog'
 import { RulingTexts } from '../../ruling-texts.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe, phrase } from '../../translate.pipe'
@@ -67,6 +70,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
+  private router = inject(Router)
+  private dialog = inject(MatDialog)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef)
 
   // The whole page: it is what scrolls, at every width.
   @ViewChild('content', { read: ElementRef })
@@ -159,14 +165,31 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // Whether the press and the release that a click is made of were on the page's own background.
   private pressedOnBackground = false
   private releasedOnBackground = false
+  /** The page's card, for what lies over the page and goes on with it to the next card. */
+  private readonly shownCard = signal<BirdCard>(this.data.card)
+  /** The place that says what a hand-made picture is asked to be, while it lies over the page. */
+  private place: MatDialogRef<DrawAskComponent> | null = null
+  private placeAsked: Subscription | null = null
+  /** Whether the page itself has gone: what closes after it hands the keyboard to nothing of it. */
+  private gone = false
 
   ngOnInit(): void {
     this.phone = this.media.matches
     this.media.addEventListener('change', this.onMedia)
     this.show()
+    // A page of the list's is open by its card's address, and so is the place over it: the page
+    // follows the address. A page over the daily puzzle has no address of its card: its sign leads
+    // to the card's own address, where the list's page opens the place.
+    if (!this.data.leave) {
+      this.placeAsked = this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe(() => this.followPlace())
+      this.followPlace()
+    }
   }
 
   ngOnDestroy(): void {
+    this.gone = true
+    this.placeAsked?.unsubscribe()
+    this.place?.close()
     this.media.removeEventListener('change', this.onMedia)
     this.linksAnswer?.unsubscribe()
     this.creditAnswer?.unsubscribe()
@@ -198,6 +221,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   private show(again = false) {
     this.cards = [this.data.card]
+    this.shownCard.set(this.data.card)
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id).pipe(tap(plate => this.plate = plate))
     const bird = this.data.card['Scientific name']
@@ -470,6 +494,60 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   sentByPlayer(card: BirdCard): boolean {
     return communityRecords(this.communityArt.answer(), card.id).length > 0
+  }
+
+  /**
+   * The place that says what a hand-made picture of the page's bird is asked to be is open exactly
+   * while the address names it: the card's own address with `PLACE_FRAGMENT` after it. The sign
+   * under the card leads there, and so does a copied address, for any bird or hummingbird, with a
+   * sign or without. Back, or the address of the card alone, closes it. Asked when the page opens
+   * and whenever the router has arrived somewhere.
+   */
+  private followPlace() {
+    const url = this.router.url
+    const asked = url.startsWith('/card/') && this.router.parseUrl(url).fragment === PLACE_FRAGMENT
+    if (asked && !this.place)
+      this.showPlace()
+    else if (!asked)
+      this.place?.close()
+  }
+
+  // The place lies over the page, and the page stays as it is under it: its scroll, its card, the
+  // sign. It does not close itself. "Close", Escape and a click beside it ask to leave it, which is
+  // a step back to the card's entry of the history, or, where the visit started on the place, the
+  // card's address in the place's stead (WayBackService); the address that step ends at closes it.
+  private showPlace() {
+    const leave = (by?: Event) => this.wayBack.leaveOver(`/card/${this.data.card.id}`, by)
+    const place = openDrawAsk(this.dialog, {
+      card: this.shownCard,
+      sent: computed(() => this.sentByPlayer(this.shownCard())),
+      leave,
+    })
+    this.place = place
+    wishesToLeave(place).subscribe(leave)
+    place.afterClosed().subscribe(() => {
+      if (this.place === place)
+        this.place = null
+      if (this.gone)
+        return
+      // The keyboard comes back to the sign. The dialog has handed it back to what had it by now,
+      // which is the sign after a press on it; a place that was opened by its address had no sign
+      // before it, and the page's own sign is where its way back begins.
+      const sign = this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
+      if (sign) {
+        if (document.activeElement !== sign)
+          sign.focus()
+        return
+      }
+      // A page without a sign (a bird with a plate, a visitor with another display) whose place was
+      // opened by its address: the place opened while the page was opening, so nothing of the page
+      // had the keyboard before it, and the dialog hands it to the document, behind the page, where
+      // the keys that scroll do nothing and Tab goes on to the list's band. The page's own dialog
+      // takes it, as when a page opens. A control of the page that had it keeps it.
+      const dialog = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
+      if (dialog && !dialog.contains(document.activeElement))
+        dialog.focus({ preventScroll: true })
+    })
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.

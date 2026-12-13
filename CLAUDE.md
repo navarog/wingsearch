@@ -198,6 +198,11 @@ a step back for a card that was opened on the site,
 the list in the card's place for a card the visit started on,
 one step for a wish that is made twice,
 and the list when the step back is not heard of.
+It also holds where a place that lies over a card's page leads when it is left (see "The sign that asks for hand-made art"):
+a step back where the place was opened on the site,
+the card's own address in its stead where the visit started on the place,
+one step for a wish that is made twice,
+and nothing where the address is no longer the card's.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
 and a list that begins anew to taking a page of cards anew (see "One reducer does everything"),
 and the list behind a card's page to being pinned once more when the list has been drawn,
@@ -744,28 +749,49 @@ a card of the list that has no plate,
 with the plates as the display and with no other,
 and with a list of the spec's own a card of the list that has a plate,
 which carries none;
-the sign as one link to the bird-art form with the card's English name and its id,
-in a tab of its own,
-named by its words,
-the bird and what the link does;
+the sign as one link that stays on the site,
+to the card's own address with the place's name after it,
+in the same tab,
+named by its words and the bird and by no word of another site,
+with its own name for the count;
 its words in a language that has them and the mark on them in one that has not;
 the list's template,
-where the sign follows the card's control in the tile and no link stands inside a control;
+where no tile holds a sign or a link and no tile is a positioned box;
 a bird's page,
-where it follows the card in the card's place and is gone once the players' file has a picture of the bird;
-the tile and the card's place of a card that hand-made art is asked for,
-which are a positioned box,
-and of every other card,
-which are none;
+where the sign follows the card's place and stands before the links to the species,
+where the card's place holds the card alone and is no positioned box,
+and where the sign is gone once the players' file has a picture of the bird;
+the place opened by the page while the address names it and closed when it does not,
+the keyboard handed back to the sign,
+and on a page without a sign to the page's own dialog where nothing of the page has it,
+and no place opened by a page that the daily puzzle opens over itself;
 and a card that is drawn by itself,
 as the daily puzzle draws one,
 which has none.
+`src/app/art-wanted/draw-ask.spec.ts` holds the place the sign opens:
+its one heading with the bird's name in it,
+its texts in their order,
+the sentence that the site has no painted picture of the bird said only of a card that is asked for,
+that Robbie has not drawn and that no player has sent,
+its one link,
+to the form with the card's English name and its id,
+in a tab of its own,
+named by its words and by what the link does,
+with its own name for the count,
+"Close" as its one button,
+which asks to leave the place and is pressed once by an Enter that is held,
+and in a German that has none of its rows each text saying that it is English and the bird's German name saying nothing.
 `src/app/app.component.spec.ts` holds the footer's line about the painted birds:
 its sentence,
 which is said whatever the display,
 its place,
 the button that ends it opening the list of plate credits,
 and in another language the sentence saying that it is English beside a button that is translated.
+It also holds the shell to telling the count of a page only when the router has come to another path:
+the place that the sign under a card opens,
+there and back,
+is no second view of its card,
+and a visit that starts on the place's address is one view of a card.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -1518,12 +1544,53 @@ and the number it prints;
 the app imports the list and nothing fetches it,
 no build copies it as a file,
 and only a spec can try another list;
-the sign is one link of its own,
-drawn by the list's template and by a bird's page and by nothing else,
-never inside a card's control,
-with nothing of it counted;
-its words are a row of every language file;
+the sign is one link of its own that stays on the site,
+drawn by a bird's page and by nothing else,
+and not by the list's template,
+which holds no link;
+it tells the count its own name and stands inside no other element that counts a press;
+its words are a row of every language file,
+listed for the script that adds it;
 and this guide names the list and its commands.
+`test/draw-ask.test.mjs` holds the place that the sign opens to the files beside the app (see "The sign that asks for hand-made art"):
+what the place says of a picture,
+of its file,
+of the rights and of the review to the form a picture is sent with,
+`.github/ISSUE_TEMPLATE/bird-art.yml`,
+read together with the place's words,
+and that the form needs a GitHub account to CONTRIBUTING.md;
+it tries that on the form and on the words with one thing changed each (a number of the file,
+a licence's name,
+a licence's words,
+a licence more or less,
+a statement,
+the review,
+a promise that a picture is shown) and fails on a change that is not named;
+the list of the strings to the app's words,
+each with a note for its translator,
+to a row of the template and of every workbook and to a key of every language file,
+with no translation brought;
+the sign's first words to standing in no workbook,
+no language file,
+no translation memory and no file of the app;
+the front README's bullet on the sign and the guide of `scripts/` to the sign as it is:
+its words as the app has them,
+under the card of a bird's page,
+none in the list,
+and a note on the site before the form,
+with the words the sign had in no guide for readers;
+`i18n/README.md` to telling translators of each row;
+the place's template to one heading,
+one link that leaves the site,
+with the form's address,
+a tab of its own and its name,
+one button,
+no picture,
+and every text through the lookup on an element of its own;
+the texts above the link to 136 words at the most;
+the sign's template to one link of the router with the place's name as its fragment;
+and the count's list to the two names,
+each handed over by its own element.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the heading over the card in words translated in all eleven and the tiles saying their labels through the lookup,
@@ -3108,9 +3175,10 @@ and one on the page that card opens;
 on a first visit at 1280x800,
 1000x800 and 390x844,
 a press on a mark opening its card's page and Tab stopping on no mark,
-with the sign that asks for hand-made art as the one stop between two cards;
-a card that carries that sign with the sign clear of its beak mark,
-in the list with a beak filter on and on the bird's page,
+with nothing between two cards;
+a card that hand-made art is asked for with no sign in the list while a beak filter is on,
+and on the bird's page with its sign under the card,
+clear of its beak mark,
 on a low card of the page too;
 and with a beak filter on,
 at 320x568,
@@ -3138,8 +3206,9 @@ German and Japanese,
 as the name the tile says,
 hidden from a screen reader and part of what a press opens;
 an Automa card's name in words;
-the sign that asks for hand-made art in its room on the card,
-from 26% to 49% of the card's height,
+the tile of a card that hand-made art is asked for holding its card and nothing else,
+no sign,
+no link and no box of its own,
 with the card's name under the card and without,
 at eight widths;
 the line over the window's foot that says how many of the cards are shown,
@@ -3163,53 +3232,110 @@ each card of the first row taking a press wherever the window shows it,
 and nothing stored.
 `e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
 on cards it finds by the list and by the files of the build:
-a bird and a hummingbird of the list that have no plate carrying the sign in the list,
-with the form's address,
-the link's name and a tab of its own;
-no sign on a bird without a plate that is not on the list,
-on a bird with a plate,
-or on a bird of the list that has a plate,
+a bird and a hummingbird of the list that have no plate having no sign in the list,
+where the tile of each is its card and nothing else,
+no link and no positioned box;
+every card that carries the sign on its page held to that in the list,
+at two sizes of the desktop and at four of the phone,
+the smallest cards under a finger in a window 990px wide and a phone 320px wide among them,
+and at each of those sizes the list after it has taken its next cards twice;
+no sign on the page of a bird without a plate that is not on the list,
+of a bird with a plate,
+or of a bird of the list that has a plate,
 for which the test answers the request for the site's script with another list in it;
-the tile and the card's place of a bird without the sign being no positioned box;
-the sign after the card's control in the tile,
-and no link inside a card's control;
-a bird's page with the sign on its card,
-and without it once a made-up player's picture of the bird is there,
-while the bird's card in the list keeps it;
+a bird's page with the sign under its card,
+between the card's place and the links to the species,
+as a link to the card's own address with the place's name after it,
+in the same tab,
+named by its words and the bird,
+with the card's place holding the card alone and the "Fan art" part's link to the form as it was;
+the page without the sign once a made-up player's picture of the bird is there,
+and the next bird of the list on the same open page with its sign;
 no sign with the silhouettes or Robbie's birds chosen,
 by a stored choice and by a choice made in the panel;
-a press and Enter on the sign opening the form in a tab of its own,
-in a browser profile of the test's own where the form's address is answered by the test,
-with the list left where it is,
-and a press at the card's middle or beside the sign opening the bird's page;
-Tab reaching the card and then its sign,
-which shows a ring;
+a press and Enter on the sign opening the place over the page,
+in the same tab,
+with nothing asked of any server for it,
+the ring the keyboard shows on the sign,
+and Tab going on from the sign to the links under the card;
 every card that carries the sign,
-in the list and on its page,
+on its page,
 at two sizes of each project,
-and in the list under a finger in a window 990px wide,
-where the list draws its smallest cards,
-with the sign and that ring on none of the card's marks,
-the sign not on the card's middle,
-inside the card,
+with the sign under the card and clear of it,
+also with that ring,
+on no letter and no picture of the links under it,
+inside the card's column,
+painted on no more than half of what it took on the card,
 of a size for a mouse or a finger and with all of its words;
+that look tried on a sign that is laid over the card again and on one that is too low for a finger;
 the words standing out from their ground;
 in German the English words saying that they are English,
-and a long made-up translation staying on the card;
+and a long made-up translation staying under the card and in its column;
 on a first visit at 1280x800,
-1000x800 and 390x844 the sign taking a press at its middle and just inside each end,
+1000x800 and 390x844 no sign in the list and the sign of a bird's page taking a press at its middle and just inside each end,
+which opens the place,
 with no cookie written;
-a first visit asking for the same files with the sign on its first screen as without it,
-and the build holding no file of the list;
-under the published name,
-with the counter answered by a stand-in,
-a press on the sign telling the count without cookies nothing,
-beside a card whose own press is counted;
+a first visit to the list asking for the same files whatever the list of those birds holds,
+and the build holding no file of the list,
+of the sign or of the place;
 the daily puzzle with no sign in a row or on the card of its reveal;
 and a guessed bird's card that the puzzle opens over itself,
 which is that bird's page,
-with the sign on its card where the bird carries it and none where the bird has a plate,
+with the sign under its card where the bird carries it and none where the bird has a plate,
 at the puzzle's address.
+`e2e/draw-ask.spec.ts` holds the place that the sign opens on the build (the same section):
+what the place holds,
+for a bird and for a hummingbird:
+one heading with the bird in it,
+its texts in their order,
+the first of them only where the site has no painted picture of the bird,
+one link to the form with the bird filled in,
+in a tab of its own,
+named by its words and "(opens GitHub in a new tab)",
+"Close",
+the line about a GitHub account,
+no picture and no field,
+and no more than 136 words above the link;
+every text of it standing out from its ground;
+"Close",
+Escape and a press on the veil beside the place each leading back to the card's page with no entry added,
+and Back from the place being the card's page and Forward the place again;
+a card that was opened from the list left for the list as it was once its place was opened and closed;
+an open page that goes on to another card,
+with the place following its address there and back;
+the place's address on a fresh visit,
+answered with status 200 and the card's own title,
+where "Close" leaves the card's page at the card's own address with no entry added and "Back" then leads to the list;
+that address with a view after the card's number;
+the address for a bird with a plate,
+whose place lacks its first sentence,
+for a visitor who chose the silhouettes,
+each with the keyboard on the page's own dialog once the place has closed,
+where Page Down scrolls the page and Tab comes to the page's bar,
+for a bonus card,
+which shows the card and no place,
+and for a number that is no card,
+which shows the list;
+the keyboard going to the place,
+staying inside it and coming back to the sign,
+and an Enter that is held on "Close" closing the place and nothing after it;
+a press and Enter on "Continue on GitHub" opening the form in a tab of its own that cannot reach the page,
+in a browser profile of the test's own where the form's address is answered by the test,
+with nothing leaving the site before that press;
+nothing asked of any server between the press on the sign and the place at rest;
+in German every text of the place saying that it is English,
+the bird named as the visitor's cards print it,
+and the form's address with the English name;
+on a first visit at 1280x800,
+1000x800,
+390x844 and 320x568 the place inside the window,
+scrolling by itself where it is taller,
+its link within two screens of its top,
+its link and its button each taking a press at the middle and just inside each end,
+and no cookie written;
+and over the daily puzzle the sign of a guessed bird's card leaving the puzzle for the place at the card's address,
+with "Close" leading back to the puzzle with the card open over it and the game as it was.
+`e2e/draw-ask.ts` is what those two share: the cards they take, by the list and by the files of the build, and how they find the sign and the place.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -6707,6 +6833,18 @@ or the card before this one.
   because a press anywhere else closes a note.
   A place of the part about the bird that is opened by its address (`card/<id>#range`) is a card the visit started on: "Back" and Escape put the list in its place, at the list's own address.
   Every link of a page that leaves the site opens a tab of its own, so none is a step of the card's tab.
+- **The place that the sign under a card opens is a step, and is left by one.**
+  The place has an address, the card's own with `draw-this-bird` after the `#`, and a press on the sign adds its entry (see "The sign that asks for hand-made art").
+  "Close",
+  Escape and a press beside the place ask `WayBackService.leaveOver()`,
+  which is `leave()` for what lies over a card's page:
+  the browser's own step back where the entry was written by the site,
+  and otherwise the card's address in the place's stead,
+  with no entry added,
+  because a visit that started on the place's address has nothing of the site behind it.
+  The rule of one wish is the card's, and a step back that is not heard of within the same second ends at the card's address.
+  While the place is open Escape is the place's, and the next Escape leaves the card.
+  The card's page under a place that the visit started on is a card the visit started on.
 - **The count without cookies is told what it is told at Back.**
   A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by "Back" in the bar and by Escape as by the browser's Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
@@ -9207,11 +9345,13 @@ Birdle's page has no band and is as it was.
     153.3px at 1000px and 200px at 1280px,
     each measured beside a build without the frame.
     Inside the frame's sides a card was up to 12px narrower (173px at 390px, 146px at 660px, 146.7px at 1000px).
-    That is too narrow in some windows for the sign that asks for hand-made art:
-    under a finger the sign is 44px tall,
+    That was too narrow in some windows for the sign that asks for hand-made art,
+    while that sign lay on a card of the list:
+    under a finger the sign was 44px tall,
     and on a hummingbird's card 147px wide,
     in a window 330px wide,
     its foot lay 0.6px under its room.
+    The list has no sign any more (see "The sign that asks for hand-made art"), and its sides are as they were made then.
     Beside the filters the list's left side is the room after the sidebar, and its right side is 5px from the window's as everywhere.
 - **Inside the frame is the form**, a column of groups of tiles, steps and typed ranges (see "The filters: tiles, steps, typed ranges and what is set").
   The six counts of the list are the tiles of its first two groups: the three kinds of card and the three habitats.
@@ -9938,7 +10078,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 63 names of controls,
+  the 65 names of controls,
   the 7 names of screens,
   the 8 names of what a page meets and a name for every member of the 33 families),
   and holds the service to it whatever it is handed.
@@ -9997,7 +10137,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 63 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 65 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
   **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no number a field or a step was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
@@ -10145,6 +10285,14 @@ Those requests are the whole count: no script of the counter's is loaded.
   "Plate credits",
   wherever it stands;
   and the footer's links.
+  **Counted since 13 Dec 2026**: the sign that asks for hand-made art under a card (`art-wanted-sign`), and the link "Continue on GitHub" in the place that the sign opens (`art-wanted-form`).
+  Until then the sign lay on the card, led to the form itself and told the count nothing.
+  Neither name has a family: the card is told by its page's own name, and a second name with the card's number would be a request more for a press.
+  The place is no screen and has no name among the screens:
+  it is a panel over a card's page,
+  whose opening the sign's name says,
+  and the shell tells the count of a page only when the router has come to another path,
+  so the place there and back is no second view of its card (see "The sign that asks for hand-made art").
   **The second way of the two forms of a bird's page stands inside the part's element**,
   where the part's one listener would take it for a link that leaves the site and count it as a source,
   so that listener leaves alone what the page puts after the part,
@@ -10180,7 +10328,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
   **The list of fixed names is to stay short.**
   `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under seventy and write the names of screens and of what a page meets out.
-  **The list has 63 names.**
+  **The list has 65 names.**
   The limit was "under sixty" while the list had 59 names,
   and was raised by one,
   on purpose,
@@ -10190,6 +10338,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   Nothing sends them any more, so a number beside one of them in the counter is from the days between 11 Dec 2026 and the day the question left the site.
   That left 57, and the limit was raised to seventy, on purpose and in both tests, when the band's two links and the three buttons of the filters' frame got their names.
   The sixty-third is the chip of what is set.
+  The sixty-fourth and the sixty-fifth are the sign that asks for hand-made art under a card and the link to the form in the place that the sign opens (see "The sign that asks for hand-made art").
   The next time the list meets the limit, the limit is raised on purpose again, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
@@ -10314,7 +10463,15 @@ Those requests are the whole count: no script of the counter's is loaded.
   as before,
   and `bird-page-form`,
   which a bird's page has with the part about the bird and without it.
-  And five controls that only some cards' pages have say nothing there: `plate-credits`, `translation-note`, `translation-english`, `ruling-original` and `correction-link` (`SOME_CARDS_CONTROLS`).
+  And seven controls that only some cards' pages have say nothing there (`SOME_CARDS_CONTROLS`):
+  `plate-credits`,
+  `translation-note`,
+  `translation-english`,
+  `ruling-original`,
+  `correction-link`,
+  and `art-wanted-sign` and `art-wanted-form`,
+  the sign under the card of a bird for which no free painted plate was found and the link to the form in the place it opens.
+  That sign leaves Birdle for the card's own address, where the place lies over the card's page, and that card is one the router came to from Birdle: neither press says anything there.
   The service is told a name and not where its control stands, so the footer's "Plate credits" says nothing either while Birdle is on the screen.
   **What a press there said before that day is said as it was**,
   and some of it is something of the card:
@@ -10550,7 +10707,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   and what it leaves unsaid where a card's own number is not sent:
   each kind of file that a card's page asks for,
   when it was asked for there and when it fails there,
-  the second name of a link of a card's page and the five controls that only some cards' pages have,
+  the second name of a link of a card's page and the seven controls that only some cards' pages have,
   and `src/app/count-part.spec.ts` which site a link of the part leads to and which maps a page has.
   `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page to handing the count one name for a card that is opened over it,
   whichever card and from wherever,
@@ -10767,6 +10924,8 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
 | `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird, the one who drew Robbie's birds | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits, the note of Robbie's birds | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
+| `art-wanted-sign` | The sign "Draw this bird?" under the card, which opens the place that says what is asked | A bird's page, where no free painted plate was found for the bird and the display is the historical plates | `src/app/art-wanted/art-wanted.component.html` |
+| `art-wanted-form` | The link "Continue on GitHub", which leads to the form a picture is sent with | The place that the sign opens over a bird's page | `src/app/art-wanted/draw-ask.component.html` |
 | `home-link` | The link with the site's name, which leads to the list | The band at the page's head, in a window from 1024px wide | `src/app/band/band.component.html` |
 | `cards-link` | The door "Cards", which leads to the list | The band at the page's head | `src/app/band/band.component.html` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
@@ -12623,7 +12782,7 @@ a card that has a plate is painted with it,
 in the list,
 on the card of its page and in the daily puzzle,
 and a card without one keeps its silhouette (see "The historical plates" for how many cards have one).
-Where no free painted plate was found for a bird, that silhouette carries a sign that asks for hand-made art (see "The sign that asks for hand-made art").
+Where no free painted plate was found for a bird, the bird's page has a sign under that silhouette's card that asks for hand-made art (see "The sign that asks for hand-made art").
 Until December 2026 it was the silhouettes, and the plates were a pack to be chosen.
 `DEFAULT_ASSET_PACK` in `asset-packs.ts` is the one constant that says so.
 
@@ -12760,7 +12919,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   with its `routerLink`,
   `appPressToOpen`,
   its name for a screen reader and `appCount` (see "Routing and card detail").
-  On a card that hand-made art is asked for the tile holds the sign as well, after the control (see "The sign that asks for hand-made art").
+  The tile holds that control and nothing else, on every card: the sign that asks for hand-made art is on a bird's page alone (see "The sign that asks for hand-made art").
   The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
   It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
   **The card's place gives the card what the `mat-card` gave it**:
@@ -12837,13 +12996,9 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   From 660px the name is not drawn (`display: none`).
   **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
-  **A sign on such a card keeps to the card.**
-  The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"),
-  and under 660px the tile is taller than its card by the name.
-  So there the list's stylesheet measures the sign's room from the tile's top by the tile's width, which is the card's: 26% of the card's height down, and 70% of the width by 23% of the height.
-  By the tile's height the room stood 6px lower on the card under a name of one line and 11px under a name of two,
-  and on a phone 330px wide the sign of the hummingbird card that carries one reached 3.6px past the card's middle,
-  where a press is the card's.
+  **Nothing is laid over a card of the list.**
+  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where the name stands under the card.
+  That rule is gone with the sign, and no tile is a positioned box.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
   It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
@@ -12884,15 +13039,17 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
 
 ### The sign that asks for hand-made art
 
-A bird for which no free painted plate was found keeps its silhouette,
-and the silhouette carries a sign:
-"Draw this bird for Wingsearch?",
-a link to the bird-art form with the bird filled in ([src/app/art-wanted/](src/app/art-wanted/)).
-It is shown to a visitor whose display is the historical plates, in the list and on the bird's page, and nowhere else.
+A bird for which no free painted plate was found keeps its silhouette, and the bird's page has a sign under its card: "Draw this bird?"
+([src/app/art-wanted/](src/app/art-wanted/)).
+The sign is a link that stays on the site:
+it opens a place over the card's page that says what a hand-made picture of the bird is asked to be,
+and from that place one link leads on to the bird-art form with the bird filled in.
+It is shown to a visitor whose display is the historical plates, on the bird's page, and nowhere else.
+**The list has no sign.**
 
 - **Which birds: a list in the repository, and the plates.**
   `src/app/art-wanted/art-wanted.json` lists the cards for which no free painted plate was found: their ids, and each card's English name by its id.
-  A card carries the sign where it is on the list and the historical plates have no picture of it (`artWanted()` in `art-wanted.ts`).
+  A card carries the sign on its page where it is on the list and the historical plates have no picture of it (`artWanted()` in `art-wanted.ts`).
   So a card that gets a plate loses its sign by that alone.
   A bird without a plate that is not on the list has no sign, and the site says nothing of such a bird: not that a plate was looked for, and not that none was found.
   A plate that is held back is no plate of the pack, so a bird with such a record can be on the list, and then carries the sign.
@@ -12915,133 +13072,201 @@ It is shown to a visitor whose display is the historical plates, in the list and
   `--check` changes nothing and names each fault, and `test/art-wanted.test.mjs` fails on the same faults, with the command.
   `node scripts/art-wanted/art-wanted.mjs --count` prints how many cards carry the sign.
   The script is plain Node, with no package and no request.
-- **The list travels in the bundle, and a visit asks for nothing because of the sign.**
+- **The list travels in the bundle, and a visit asks for nothing because of the sign or of its place.**
   `art-wanted.ts` imports the list's ids by name (`import { ids }`),
   so the site's script holds the ids alone,
   and neither the names nor what the file says of itself,
-  and the first cards of the list have their signs when the page is first drawn.
-  The sign is words in the site's own text face: it has no picture and no icon, which would be a file.
+  and a bird's page knows when it is drawn whether its card carries the sign.
+  The sign and the place are words in the site's own text face: neither has a picture, and the one icon of the place is the site's mark of a link that leaves it, which the page has drawn before.
+  The place is a part of the script that the first load has, and no file is fetched for it.
   **Do not move the list under `src/assets`, and do not fetch it.**
 - **With the plates as the display, and with no other** (`showsArtSign()`).
   There a silhouette among the plates is a bird without one, which is what the sign is about.
-  A visitor who chose the silhouettes or Robbie's birds, or a local build's pack, is shown every card as it was.
+  A visitor who chose the silhouettes or Robbie's birds, or a local build's pack, is shown every page as it was.
   The link previews are drawn for a visitor whose stored choice is the silhouettes, so no preview has a sign.
   The daily puzzle draws a bird's picture in a row and a card by itself in its reveal, and the sign is no part of a card: neither has one.
-  A guessed bird's card that the puzzle opens over itself is that bird's page (see "The daily puzzle"), and has the sign on its card as the bird's page has it anywhere.
+  A guessed bird's card that the puzzle opens over itself is that bird's page (see "The daily puzzle"), and has the sign under its card as the bird's page has it anywhere.
   It goes by the guessed bird alone, so it says nothing of the day's bird.
-  Neither has a bonus card's dialog, or the page a card's address is served with before the app starts.
-- **The sign is a link of its own, beside the card's control and never inside it.**
-  A card of the list is one control that opens the bird's page (a `mat-card` with `role="button"`),
-  and a link inside a button is a control that a screen reader and the keyboard cannot tell from the button.
-  So `display.component.html` draws `app-art-wanted` in the card's tile after the card's control,
-  and the sign lies over the silhouette:
-  a press on the sign opens the form,
-  a press anywhere else on the card opens the page,
-  and Tab comes to the card and then to its sign.
-  On a bird's page `bird-card-detail.component.html` draws it after the card, inside `.card-content`.
-  **After the card, in both**: `tools/card-pages/card-previews.mjs` copies the first thing in `.card-content` into a link's preview picture, and that has to be the card.
-  The link opens a tab of its own with `rel="noopener noreferrer"`,
-  and its address is `submitArtUrl()`,
-  the address of the link in the "Fan art" part:
-  the card's English name and its id,
-  and nothing of the visitor.
-  Its name for a screen reader is its words, the bird's name as the visitor's cards print it, and "(opens GitHub in a new tab)".
-- **The sign's room is a share of the card that no mark of a card reaches, above the card's middle.**
-  Whoever draws the sign gives it a box that is the card's:
-  the card's tile in the list and the card's place on a bird's page are a positioned box where the card is one that hand-made art is asked for (the class `asks-for-art`),
-  and the sign's element is laid out in shares of that box:
-  from 25% to 95% of its width and from 26% to 49% of its height.
-  In the list under 660px the tile is taller than its card,
-  by the card's name under it,
-  and the list's stylesheet measures the room by the tile's width,
-  so that it is the same share of the card (see "The list on the page's ground").
-  Measured on every card of the list,
-  in the list and on its page,
-  in windows from 320 to 1280px wide:
-  the left column of a bird card (points, nest, eggs, beak) ends at 19.2% of the width,
-  the name box of a bird card at 22.4% of the height at the most,
-  and that of a hummingbird card at 27.3%.
-  The sign stands at the top of that room, under the card's name, as wide as its words and never wider or taller than the room.
-  On a hummingbird card it begins at 30% of the height, under that card's taller name box.
-  **The room ends above the card's middle, because a card of the list is a control, and a control takes a press at its middle.**
-  The sign stood at the foot of a taller room at first, over the card's middle, and a press on the card as a whole opened the form and not the bird's page.
-  The room takes no press (`pointer-events: none`), so a press beside the sign is the card's.
-  The letters follow the card's height (`cqh` of the room) between 11 and 16px, and on a small card the words take two lines.
-  **The words give way and the target does not**:
-  a longer translation takes more lines,
-  up to three on a bird card and two on a hummingbird card,
-  which is what the room holds on the smallest card,
-  and then ends in dots,
-  while the link keeps 44px of height below 600px and on a coarse pointer,
-  and 24px elsewhere.
-  The words are `#33627a` on white, 6.63 to 1, inside a dashed line of the same colour, so that the sign reads as the site's own and not as a part of the printed card.
-  The keyboard shows on it as a ring of 3px,
-  2px away,
-  with white inside it;
-  the room's edges keep that ring off the card's marks,
-  by 3.3px on the smallest bird card the list draws (151.7px wide) and by 1.3px on a hummingbird card of that size.
-  The sign ends 11.9px or more above the middle of a bird card and 2.6px or more above the middle of a hummingbird card.
-  Both numbers are of the smallest cards the list draws, 151.7px wide, under a finger in a window 990px wide, where the sign is a finger's 44px tall.
-  On a phone 330px wide, where a card is 155px wide, they are 13.1 and 3.6px, and under a mouse on a card 151.7px wide, where the sign is 36px tall, 19.8 and 10.5px.
-  **A mark that is added to a card,
-  or moved,
-  and reaches into the room fails `e2e/art-wanted.spec.ts`**,
-  which reads every card that carries the sign at two sizes of the desktop and at three of the phone,
-  the third a finger in a window 990px wide;
-  so does a sign that reaches its card's middle.
-- **Only the box of a card that carries the sign is a positioned one.**
-  A browser paints a positioned box in a later pass than what follows it on the page.
-  While the card's place on every bird's page was positioned,
-  the card's shadow lay over the tops of the letters under the card,
-  the species links' title,
-  a few pixels a shade off on every bird's page,
-  whatever the display.
-  So the class `asks-for-art` is on the tile and on the card's place of a card that hand-made art is asked for and on no other, and a card without the sign is laid out and painted as it was.
-  The same file's rule for a page that waits (`:host:has(> .arriving)`) tells of a like effect of a positioned box on a phone's browser.
-  Measured on 11 Dec 2026 against a build without the sign,
-  on the page and the list as they then were,
-  with no threshold:
-  the page of a bird that is not on the list,
-  with a plate and without,
-  at 1280x800 and on a phone 390px wide,
-  and the list with the silhouettes and with Robbie's birds chosen,
-  differ in no pixel.
-  The page of a bird of the list keeps its positioned box whatever the display: with the silhouettes chosen it has no sign, and 40 pixels of that strip differed at 1280x800, by 2 of 255 at the most.
-  On a card's page as it looks since,
-  where the card is 400px wide at 1280x800,
-  the strip was read again on 12 Dec 2026,
-  with the class taken off the card's place by hand:
-  824 pixels differ at 1280x800,
-  by 6 of 255 at the most,
-  and 689 on a phone 390px wide,
-  by 4.
-- **The list follows the list alone; a bird's page follows what the page knows.**
-  The list asks for no file to learn whether a player has sent a picture of a bird.
+  Neither has a bonus card's page, or the page a card's address is served with before the app starts.
+- **The list has no sign** (answered on 13 December 2026).
+  Until then the sign lay over the silhouette in the list as well: in the card's tile, after the card's control, in a room that was a share of the card.
+  A card of the list is its control and nothing else now, for every card: `.card-tile` holds one `mat-card`, no tile holds a link, and no tile is a positioned box.
+  `e2e/art-wanted.spec.ts` holds every card that carries the sign on its page to that in the list, at the sizes the sign was held to its card at, and the list to it after it has taken its next cards.
+- **On a bird's page the sign is a line of its own under the card.**
+  `bird-card-detail.component.html` draws `app-art-wanted` in `.card-wrapper`, after the card's place, `.card-content`, and before the links to the species.
+  The card's place holds the card and nothing else, and is a positioned box on no card.
+  `tools/card-pages/card-previews.mjs` copies the first thing in `.card-content` into a link's preview picture, and that is the card.
+  The line is drawn only on the page of a card that carries the sign: 8px and the sign's height, which is 32px for a mouse and 52px for a finger.
+  **It is under the card because no place on the card is free.**
+  Until 13 December 2026 the sign lay on the card, between 26% and 49% of the card's height, right of the left column.
+  It lay on no printed mark there,
+  and on the silhouette's bird:
+  on painted pixels of the bird on 29 of the 35 cards that carried it at 1280x800,
+  and on all 35 at 1000x800,
+  860x800,
+  390x844 and 320x568 (measured on the build before, where a pixel of the bird is one whose colour is more than 10 of 255 from the picture's paper).
+  The birds of the 34 bird cards' silhouettes fill the card's picture between them, from 20% to 98% of its width and from 20% to 70% of its height.
+  So no room of a sign's size on the card is free of every bird, and a sign that changed its place from card to card would be a sign to look for.
+  Under the card it lies on no mark and on no pixel of any card, and stands at one place on every page.
+- **What is painted is small, and what takes a press is a finger's size.**
+  The link, `a.art-wanted`, is what takes a press: 24px tall, and 44px below 600px and on a coarse pointer, and never under 44px wide.
+  What is painted is the box inside it,
+  `.painted`:
+  the words in the page's accent on the page's surface,
+  inside a dashed line of the accent,
+  24px tall with the English words on one line,
+  in letters of 13px.
+  That box is 116 by 24px, 2,784 px², in every window that was measured.
+  On the card the sign was painted on 7,683 px² at 1280x800,
+  12,133 at 1000x800,
+  10,212 at 860x800,
+  11,378 at 390x844 and 9,153 at 320x568,
+  so it is 36% of what it was at the first of those sizes and under a third at the others.
+  The words are 6.06 to 1 on their ground, by the two tokens.
+  The keyboard shows on the sign as a ring of 3px, 2px away, round what is painted.
+  The ring stays clear of the card above the sign, and where it reaches the species links' own box under the sign it lies on none of their letters.
+  **The words give way and the target does not**: a longer translation takes more lines inside the card's column, and what takes a press keeps its height.
+  **A mark,
+  a letter or a link that comes to lie under the sign's painted box,
+  with its ring,
+  fails `e2e/art-wanted.spec.ts`**,
+  which reads every card that carries the sign at two sizes of the desktop and at two of the phone,
+  the narrowest 320px wide;
+  so does a painted box of more than 3,841 px² with the English words,
+  which is half of the least the sign took on the card.
+  The spec tries its look on a sign that is laid over the card again and on one that is too low for a finger.
+- **The sign is a link, and it stays on the site.**
+  It is a `routerLink` to the card's own address with `draw-this-bird` after a `#` (`PLACE_FRAGMENT` in `draw-ask-words.ts`).
+  It opens no tab.
+  Its name for a screen reader is its words and the bird's name as the visitor's cards print it, and says nothing of another site.
+  Tab comes to it after what stands before it on the page and goes on from it to the links to the species.
+- **The place** (`DrawAskComponent`, `src/app/art-wanted/draw-ask.component.*`) is a panel over the card's page:
+  a Material dialog,
+  560px wide and never wider than the window less 24px,
+  on the page's surface,
+  with the card's page dimmed behind it.
+  It is named by its one heading, an `h2` that holds the sign's words and under them the bird's name as the visitor's cards print it.
+  Under the heading it says what a picture is for,
+  what it has to be,
+  what its maker keeps and gives,
+  and what happens next,
+  in nine short texts (`PLACE_TEXTS`):
+  136 English words,
+  and 128 where the first is not said.
+  The first,
+  "Wingsearch has no painted picture of this bird.",
+  is said only where it is true of the card (`noPaintedPicture()`):
+  the card is one that hand-made art is asked for,
+  Robbie has not drawn the bird,
+  and the page knows of no picture that a player sent.
+  The second says where a picture is shown as the site shows one today: on the bird's page, under "Fan art", with the name its maker gives, which is public.
+  It does not say that a picture takes the silhouette's place on the card: the site does not do that.
+  **Then comes the one link that leaves the site,
+  "Continue on GitHub"**:
+  the form's address for this bird (`submitArtUrl()`, the address of the link in the "Fan art" part: the card's English name and its id, and nothing of the visitor),
+  in a tab of its own with `rel="noopener noreferrer"`,
+  named for a screen reader by its words and "(opens GitHub in a new tab)".
+  Beside it is "Close", the one control that leads back to the card, and under them the line "You need a GitHub account."
+  The place holds no other link, no field and no picture.
+  - **It is open exactly while the address names it.**
+    A bird's page looks at the address when it opens and at every arrival of the router (`followPlace()` in `BirdCardDetailComponent`),
+    and opens the place where the address is a card's with the place's name after the `#`,
+    and closes it where not.
+    So a press on the sign, a copied address, Back and Forward are one path.
+    The address opens the place for any bird or hummingbird card, with a sign or without, whatever the display: for a bird that has a plate the place lacks its first sentence.
+    A bonus card's address with the place's name shows the bonus card's page and nothing over it, and a number that is no card shows the list, as that address always did.
+    **The place has no route, no file of the build and no kind of page of its own.**
+    What follows a `#` is never sent to a server, so the file that answers a copied address is the card's page as the build writes it, with status 200 and the card's own title.
+    The router has no route for it either: the place's name is the fragment of the card's route.
+  - **It closes when the address leaves it, and in no other way.**
+    The dialog closes nothing by itself (`disableClose`).
+    "Close",
+    Escape and a press on the veil beside the place each ask `WayBackService.leaveOver()`:
+    the browser's own step back where the place's entry was written by the site,
+    which is where the sign was pressed,
+    and otherwise the card's address in the place's stead,
+    with no entry added,
+    which is where a visit started on the place's address.
+    So Back from the place is the card's page, Forward is the place again, and none of the three adds an entry.
+    The card's page under a place that the visit started on is a card the visit started on: its "Back" puts the list in its place (see "Leaving a card").
+    An Enter that is held on "Close" presses it once (`enterPressesOnce()`).
+    While the place is open Escape is the place's, and the next Escape leaves the card.
+  - **The keyboard goes to the place when it opens and back to the sign when it closes**, and Tab stays inside the place while it is open.
+    Where the page has no sign, as on the page of a bird with a plate, a control of the page that had the keyboard before the place opened has it again.
+    Where nothing of the page had it,
+    which is a place that was opened by its address while the page was opening,
+    the page's own dialog takes it,
+    as when a page opens (`showPlace()` in `BirdCardDetailComponent`).
+    Left to the dialog that closes, the keyboard was on the document behind the page there: Page Down scrolled nothing, and Tab went on to the band of the list.
+  - **It scrolls by itself where it is taller than the window.**
+    Its height limit is a length of the window (`calc(100dvh - 24px)`).
+    Material hands the limit down to what scrolls with `max-height: inherit`,
+    and a share (`calc(100% - 24px)`) handed down is a share of a box without a height:
+    with it,
+    on a phone 320px wide the link and "Close" lay under the window's edge,
+    out of reach.
+    Measured on the build:
+    the place is 560 by 529px at 1280x800,
+    1000x800 and 860x800,
+    and 366 by 644px at 390x844,
+    whole in the window at each;
+    at 320x568 it is 787px tall in a panel of 544px and scrolls by 243px.
+    The link ends 478px under the place's top at the desktop's sizes, 601px at 390x844 and 688px at 320x568, which is 1.2 of that window's height.
+  - **A card that is open over the daily puzzle has the sign as any bird's page has it**,
+    and the sign leads to the place's address,
+    which is the card's:
+    the puzzle is left for it,
+    as it is for a ruling's link to a card (see "The daily puzzle").
+    "Close" and Back lead back to the puzzle with the card open over it and the game as it was.
+    The page that the puzzle opens over itself does not follow the address: only a page that is open because the address names its card does.
+- **What the place says of a picture is what the form says, and a test holds the two together.**
+  The words are `src/app/art-wanted/draw-ask-words.ts`, a file that imports nothing.
+  `test/draw-ask.test.mjs` reads the form,
+  `.github/ISSUE_TEMPLATE/bird-art.yml`,
+  and the words together:
+  what a picture is for,
+  how it is made,
+  the file's kind and every number of it,
+  the two licences by the form's own names and words,
+  whose the picture stays,
+  the three statements word for word,
+  the review,
+  the answer in the public issue,
+  and from CONTRIBUTING.md that the form needs a GitHub account.
+  A number, a licence or a statement that is changed on one side fails there until the other has followed.
+  **Where the form says nothing, the place says nothing**: no promise that a picture is used, nothing of how long a review takes, nothing of the game's publisher or of where the plates come from.
+  The place says less than the form in one thing: the form says that the maintainer reviews a picture "with the help of an AI assistant", and the place says that the maintainer reviews it.
+- **The page follows what it knows.**
   A bird's page has the players' file (see "The Fan art part of a bird's page"),
-  and where that file has a picture of the bird the page's card carries no sign (`sent`),
-  while the bird's card in the list keeps its sign until the list is written again.
-  While the file has not answered, and when it could not be fetched, the page's card has the sign.
+  and where that file has a picture of the bird the page has no sign and no line for one (`sent`),
+  and the place does not say that the site has no painted picture of the bird.
+  While the file has not answered, and when it could not be fetched, the page has the sign.
+  A file that answers once the page is shown,
+  which is later than the page's three seconds,
+  with a picture of the bird takes the sign's line away in sight,
+  and what stands under the card moves up by it,
+  as the "Fan art" part changes in sight then.
 - **The page's "Fan art" part is as it was.**
-  It says that there is no fan art of the bird yet, and has the link "Submit your art" to the same address.
-  At 1280x800 and at 390x844 the two do not stand in one window:
-  on every page that carried the sign when that was measured (12 Dec 2026, on a card's page with its bar and its two containers),
-  the part's link ends 1261px or more below the sign's top at 390x844,
-  and 1039px or more at 1280x800.
-  At 1920x1080 and at 768x1024 they stand in one window on none of those pages either.
-  In a taller window they can.
-  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on six of the 38 pages, and they are both in sight as the page opens on none.
-  At 1920x1200 a scroll brings both into sight on one page.
-  Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
-- **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
-  No language has the row translated,
-  so every other language shows it in English,
-  marked as English on the words' own element:
-  the link's name holds the bird's name in the visitor's language,
-  so the mark cannot stand on the link.
-  `i18n/README.md` tells translators what the sign is, and to promise nothing in it.
-- **Nothing is counted**: the sign carries no `appCount` and stands inside no element that carries one.
-  The count without cookies is told nothing of it.
-  The card beside it is counted when it is opened, and so is a press on the link of the "Fan art" part, which leads to the same form.
+  It says that there is no fan art of the bird yet, and its link "Submit your art" leads to the form itself, not to the place.
+- **The words are rows of the `Other` sheet**: the sign's, the place's nine texts, "Continue on GitHub" and the line about the account.
+  `scripts/art-wanted/strings.json` lists them,
+  each with a note for its translator,
+  and `scripts/art-wanted/add-strings.py` adds the ones a workbook lacks to the template and to every workbook and makes the language files again.
+  The sign's first words, "Draw this bird for Wingsearch?", are retired there: the script took their row out of the template and of every workbook, where no language had translated it.
+  No language has one of the rows translated,
+  so every other language shows them in English,
+  each marked as English on its own element;
+  the bird's name is the visitor's cards' and says nothing of its language where the language has it.
+  `i18n/README.md` tells translators what the sign and the place are, and to promise nothing that the English does not.
+  `test/draw-ask.test.mjs` holds the list to the app's words, to every workbook and to every language file, and the retired row to standing nowhere.
+- **Two presses are counted**: the sign, by `art-wanted-sign`, and "Continue on GitHub", by `art-wanted-form`, each once for a page load (see "The count without cookies").
+  Neither has a second name after it, and neither says anything of the bird or of the form.
+  The place is no screen to the count:
+  it has no name among the screens,
+  and the shell tells the count of a page only when the router has come to another path,
+  so the place opened and closed is no second view of its card.
+  Where a card's own number is not sent, as on a card the router came to from Birdle, neither press says anything.
+  "Close" is not counted, like every "Close" of the site.
 
 ### The AI-made pack is for a local build only
 
@@ -13457,10 +13682,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under less than a fiftieth of the mark's box.
   Under the eggs the mark's place is free of the picture on every card, in the list and on a page.
   **The sign that asks for hand-made art and the mark do not meet** (see "The sign that asks for hand-made art").
-  The sign's room begins at 25% of the card's width and lies from 26% to 49% of its height.
-  A mark in the left column ends left of that room, and a mark beside the eggs begins at 61.4% of the height, under it.
+  The sign is a line under the card of a bird's page, and the list has none: no mark of a card is near it.
   A bird that carries the sign and faces neither way draws both icons under a stroke on its page, where its silhouette card drew no mark before.
-  `e2e/art-wanted.spec.ts` holds the sign to lying on none of its card's marks on every card that carries it, and `e2e/beak-mark.spec.ts` holds the two apart with a beak filter on.
+  `e2e/art-wanted.spec.ts` holds the sign to lying clear of the card on the page of every card that carries it,
+  and `e2e/beak-mark.spec.ts` holds a card that hand-made art is asked for to having no sign in the list with a beak filter on and to its sign under the card on its page.
   **The mark is no control.**
   It takes a press as the card around it does, Tab does not stop on it, and its title is "Beak direction", a row the sheets had.
   The credit under the page's plate says in words that the plate may face the other way and that the beak icon shows the printed direction,
@@ -15369,7 +15594,8 @@ because it leaves a link for every SVG it reads where it keeps its temporary fil
 
 Players send a picture of a bird through an issue form, `.github/ISSUE_TEMPLATE/bird-art.yml`.
 A bird's page shows the pictures in its "Fan art" part, which also has the link to the form (see "The Fan art part of a bird's page"); the pack holds none yet.
-The sign on the silhouette of a bird for which no free painted plate was found leads to the form as well (see "The sign that asks for hand-made art").
+The sign under the card of a bird for which no free painted plate was found leads to a place of the site that says what is asked,
+and from there to the form (see "The sign that asks for hand-made art").
 What is here is the form, where the pictures go, and the only way in.
 
 - **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.
