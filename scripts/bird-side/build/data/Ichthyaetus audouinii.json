@@ -1,0 +1,260 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ichthyaetus audouinii",
+ "common": "Audouin's Gull",
+ "card": {
+  "id": 18,
+  "common": "Audouin's Gull",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 132,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "The population of Audouin's gulls is recovering nicely, from a low of about 1,000 pairs in the 1960s.",
+  "power": "Draw 2 [card] from the deck. Tuck 1 behind this bird and keep the other.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-5",
+   "leaf": 383,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     383,
+     0
+    ],
+    [
+     383,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "unnumbered page",
+     "text_layer": "AUDOUIN’S GULL. Larus Audouini, Temm. La Mouette d’Audouin.",
+     "text": "AUDOUIN’S GULL. Larus Audouinii, Temm. La Mouette d’Audouin.",
+     "differences": [
+      {
+       "text_layer": "Larus Audouini,",
+       "scan": "Larus Audouinii,"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Audouin’s Gull”, “Larus Audouinii, Temm.”: the card’s bird under its older scientific name; the English name is the card’s",
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 383,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     383,
+     11
+    ],
+    [
+     383,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "unnumbered page",
+     "text_layer": "It is probable that independently of those of the Mediterranean the whole of the coasts of Northern and Western Africa constitutes its native habitat.",
+     "text": "It is probable that independently of those of the Mediterranean the whole of the coasts of Northern and Western Africa constitutes its native habitat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "local1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 383,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     383,
+     8
+    ],
+    [
+     383,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "unnumbered page",
+     "text_layer": "From our knowledge of birds, we should say that the present species is extremely local, and we have never observed it in any of the many foreign collections we have had opportunities of examining.",
+     "text": "From our knowledge of birds, we should say that the present species is extremely local, and we have never observed it in any of the many foreign collections we have had opportunities of examining.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 383,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     383,
+     16
+    ],
+    [
+     383,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "unnumbered page",
+     "text_layer": "Head, neck, all the under surface and tail pure white; mantle and wings pale silvery grey; primaries black, tipped with white; bill and legs red, the former crossed near the tip with two stripes of black.",
+     "text": "Head, neck, all the under surface and tail pure white; mantle and wings pale silvery grey; primaries black, tipped with white; bill and legs red, the former crossed near the tip with two stripes of black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "gould1837-5",
+   "leaf": 383,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     383,
+     18
+    ],
+    [
+     383,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "unnumbered page",
+     "text_layer": "We have figured a male in the summer plumage nearly of the natural size.",
+     "text": "We have figured a male in the summer plumage nearly of the natural size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeVGoul/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "local1",
+     "look1",
+     "plate1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habits1",
+  "local1",
+  "look1",
+  "plate1"
+ ]
+}

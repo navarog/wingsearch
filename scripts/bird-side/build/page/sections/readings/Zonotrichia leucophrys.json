@@ -1,0 +1,1562 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow is known for a kind of sleep that lets it stay half awake. On migration it can go on like that for as long as two weeks.",
+   "key_sha256": "ad47f9ef98243433afad7f1b81a9181d8831e9ed5a48f98722877ec1fb3666e4",
+   "note": "The grounds say 'known for its […]'. 'For as long as two weeks' keeps the 'up to' hedge.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long name for it is unihemispheric slow-wave sleep.",
+   "key_sha256": "b83b4023214cdda9e5f4ac626548df4985ab7e1690a39d1d45e394cf32d2fe31",
+   "note": "The grounds name the sleep as 'unihemispheric slow-wave sleep'.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "awake",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Half awake, on migration: up to 2 weeks",
+   "key_sha256": "cb08fb1ef65dd766ded8a02ba1cdb83df01ec653959490e3a7dcafb357f47f9b",
+   "note": "The grounds say 'stay half-awake […]'. The figure, its unit, the hedge and the name all match.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have looked into this as a possible help for humans who must stay alert, on shift work or when driving a truck.",
+   "key_sha256": "174e08d6fa10006d48cddf5c0e9178d50bd02c5157fd42df5ebdb19a008cb06e",
+   "note": "The grounds say 'studied for possible […]'. The line keeps 'possible' and names both uses.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s head is striped black and white, and its face is grey.",
+   "key_sha256": "95f1d54219be9c19db828570cd9afd7b06fe6154de6e32d755d9763276e54473",
+   "note": "The grounds say 'Adults have black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is brown with streaks, and underneath it is grey. Its brown wings have bars, its tail is long, and its bill is either pink or yellow.",
+   "key_sha256": "8d6e50af19585d4500a2c8646410f468501909c32c0300d270ada7e9a57cc5f6",
+   "note": "The grounds give 'brown streaked upper […]' and 'Their bill is […]'. Every part of the line is matched.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s head has stripes too: auburn-brown, tan or rusty-brown ones, taking turns with greyish or buff ones.",
+   "key_sha256": "566abcf069d15fef272791e0a40dee4f334852d578c97188e96cdc16810334e6",
+   "note": "The grounds say 'Juveniles have rusty […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white-throated sparrow looks much the same, but the white-crowned has neither that bird’s white throat marks nor its yellow lores.",
+   "key_sha256": "81fb3a2ae9df2219b37a137151fc35b39606fb929c1abc63d052c18b2ee91da0",
+   "note": "The grounds say 'similar in appearance […]'. 'Looks much the same' is a plain rendering of 'similar in appearance'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open or bushy country, such as tundra, high mountain meadows and the edges of forests.",
+   "key_sha256": "cbacd55918c4a985f5609c44f5ef7ca3ca771fc46f6b051731c79cfdc2ae29ef",
+   "note": "The grounds say 'breeding habitat is […]'. Leaving out the regions is no fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration and through the winter, backyards, roadsides, farmland, weedy fields and thickets are important to it.",
+   "key_sha256": "5547133b95c9030d26f7c200ca184436067f9269e6250c8b8592e49e8d136ac6",
+   "note": "The grounds say 'Thickets, weedy fields […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and insects are its main food, along with other parts of plants.",
+   "key_sha256": "42d67a7932c65e06c51b2f36aa786bccbc4689bd0d44ee1a77173a4caeda2bd8",
+   "note": "\"They mainly eat […]\": the line keeps \"mainly\" as \"main food\" and names the same three foods.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on the ground or among low plants. Sometimes it makes a short flight to catch an insect in the air.",
+   "key_sha256": "f442aeebfa0d8773bd3288a01d3963632fb02f5929046273bd232f14bf2e7b5e",
+   "note": "\"forage on the […]\": the line keeps \"sometimes\" and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often feeds in a flock.",
+   "key_sha256": "418fee5548c6925d487fb5701f2263f6a690fa5fc94592d1dc3d0fd4e145ba1a",
+   "note": "\"In winter, they […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits low in a bush, or on the ground with a shrub over it.",
+   "key_sha256": "2b203502412d9ccf9433362a16152b869d2fc9f2b90b474ef12179a9afbb5f9a",
+   "note": "\"nest either low […]\": \"with a shrub over it\" is a plainer way of saying \"under shrubs\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that it nests as a bird it calls albicollis does, and that the eggs of the two cannot be told apart.",
+   "key_sha256": "eda79ad1126979be2b07d4a28b2d3f3c5d6b18461bc2aa0ab1f52205f068f2cc",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"Nesting same as that of albicollis, and eggs indistinguishable.\" The book and year match the ground.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: grey or greenish-blue, with brown marks.",
+   "key_sha256": "786ce3145e44f7f6a2fb02134d728c8c0d9deaa3c3d6cfbfb45583709b55fa4c",
+   "note": "\"brown-marked gray […]\": the line gives the same colours and marks.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “N. Am., especially eastern and rather northerly”; the map fills North America whole. For “Labrador” the area Newfoundland and Labrador is filled whole. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "dadc601dde4bcf697874d501a58e458bb957198d559fa5ec676d4d4a2357329d",
+   "note": "The legend gives Lives \"N. Am., especially eastern and rather northerly\" as North America and Breeds \"plentifully in Labrador\" as Newfoundland and Labrador, and the map lists \"Named in the book, not drawn\". The line describes this as it stands.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is its home. It nests in the continent’s far north, in the taiga and on the tundra; the Pacific coast and the Rocky Mountains have nesting birds too.",
+   "key_sha256": "b75a7ff7d3d8c050796f77975bb46ceb09c8f1d935696383a8b4d58f9a6717cd",
+   "note": "\"native to North America\" and \"breeds in brushy […]\": the line leaves out \"brushy areas\" but adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of the north migrate: in winter or on passage they can be met over most of the continent, as far south as central Mexico. Southern birds of the Rocky Mountains and the coast largely stay where they are.",
+   "key_sha256": "156e9dd508860a82db0d06f9f16383b0cc71695fb7c8b76ec03fe572903d4e54",
+   "note": "\"southerly populations in […]\": the line keeps \"largely\" and \"most\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The south of the United States and the north of Mexico are where northern birds go.",
+   "key_sha256": "e7390f82865a9cd87a41ea5e6ab164f2f16e0dd767128ce18bd902957a15bc23",
+   "note": "\"Northern birds migrate […]\": the line says the same.",
+   "rests_on": [
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five subspecies are recognised today. Birds of one, nuttalli, stay in California all year; birds of another may migrate all the way to the Arctic Circle for the breeding season in summer.",
+   "key_sha256": "a872ad3853004d5777c765bca691d4c928167156a4cafa8bfb123f4c7cec5f3a",
+   "note": "The grounds say 'five currently recognized subspecies', that nuttalli are 'permanent […]', and that gambelli 'may migrate […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it common in many parts of the United States in winter and on migration, though not nearly as abundant there as a bird it calls albicollis.",
+   "key_sha256": "3a14d6198a844cdc1cf83775e996f6af457b030d3eef78a932c8c6a52d3d2378",
+   "note": "Coues 1903 says 'Not nearly so abundant in the U. S. as albicollis, but common in many sections in winter and during migrations', and the line matches it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Labrador, the book says, it breeds plentifully and is one of the commonest sparrows.",
+   "key_sha256": "2a3fda701cc00116fa8fc1e3542b70d7de877b1dcc9269ad1ffcb87473b81975",
+   "note": "Coues says it breeds 'plentifully in Labrador, where it is one of the commonest Sparrows'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2008 one was seen in Norfolk, England, at a place called Cley next the Sea. To mark the visit, the bird was pictured in a window of St Margaret’s Church.",
+   "key_sha256": "79234d7efd52ec197f9206576337127d6326a9da963fe82028dc71cfea0f183d",
+   "note": "The grounds say 'In 2008 a […]' and 'To commemorate the […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it is a very rare stray visitor. People have sighted it in Norway, Ireland, Scotland and England.",
+   "key_sha256": "b2eae8a736c2bd8826adc336f864bbde9fbff642007fa435ed0a8d76412c6700",
+   "note": "The grounds say 'a very rare […]' and 'sighted in England […]'. The line changes only the order of the lands.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recent studies have shown that what people do, and the noise they make, affects the songs of these sparrows.",
+   "key_sha256": "50dff6de4410c07b7e17c118d7d0b19b85858c8b5d21bc0790b5835862d205d1",
+   "note": "The grounds say 'Recent studies ... have shown that […]'. The line leaves out the name of the ornithologist, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the crown twice: first as pure white with black stripes on either side, then, the other way round, as black with three white stripes that all join on the back of the head.",
+   "key_sha256": "53281f5dcdacef4edcef9891e85df187b4fc0184834eb21027bf83081a2772d4",
+   "note": "Coues gives 'Crown pure white, enclosing on either side a broad black stripe' and then 'Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head'. That is three white stripes joining on the hind head, as the line says.",
+   "rests_on": [
+    "crown"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name comes from Ancient Greek. Zonotrichia is built from the words for “band” and “hair”.",
+   "key_sha256": "1249ba113612a532556ace64bb7bf6aa42123207def06285f70de59953a2224b",
+   "note": "The grounds say 'The scientific name […]' and that Zonotrichia comes from ζώνη (band) and θρίξ (hair).",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leucophrys, the species name, joins the words for “white” and “eyebrow”.",
+   "key_sha256": "59d28d8935d62205911f23934467ebc0188ba057083ba0357352537f24d65ca7",
+   "note": "The grounds say leucophrys comes from λευκός (white) and ὀφρῡ́ς (eyebrow).",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the weight. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The weights on the page are Wikidata’s (item Q686673, as it stood on 3 November 2026): one for a male and one for a female. Coues, 1903, vol. 1, p. 439: no weight.",
+   "key_sha256": "255e8b8425f31a7f8689cd7ea8c5c059061f309335de02fc971116903d87cf7d",
+   "note": "The article gives the weight only in the list under Description ('Weight: 0.9–1.0 oz (25–28 g)'), after the sentence 'Measurements:', and in no running sentence. Wikidata has two adult weights, male 30.7 g and female 27.1 g, and the Coues passages give no weight."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The spread of the wings on the page is the “extent” of Coues, 1903, vol. 1, p. 439. Wikidata, item Q686673, as it stood on 3 November 2026: no wingspan.",
+   "key_sha256": "d7c86b284bf0a4dfa8efe7f09631e8b342f5b26f3eb47ea899c1fa4ae716aa01",
+   "note": "The article's wingspan stands only in the list under Description after \"Measurements:\" (\"Wingspan: 8.3–9.4 in (21–24 cm)\"). No sentence gives it, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: no sentence speaks of either; one says that people’s activity and noise affect its songs, and names no harm to the bird. Wikidata, item Q686673, as it stood on 3 November 2026: the status and two weights, nothing on either. Coues, 1903, vol. 1, p. 439: how common it was in 1903, nothing on a threat or a change in numbers.",
+   "key_sha256": "5e8c6177ffe6a262a8ffa0fa7231e90456c9bcc51bfaca112241b86f0bdb32dc",
+   "note": "No sentence, list or box row names a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\", a status. The last sentence says only that songs \"are affected […]\". Wikidata holds a status, weights, a map and the diel cycle, and Coues says only \"Not nearly so abundant… but common\"."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Both are a 1903 book’s measures, turned from inches.",
+   "key_sha256": "ab88c8beb86818ab2350edf585339b9bfc6198193912f884b61f223cb2683a66",
+   "note": "The figures convert rightly if the book's \"Length 6.25–7.00\" and \"extent 9.20–10.20\" are in inches (15.9–17.8 cm, 23.4–25.9 cm). The passages as given print no unit, so \"turned from inches\" is not shown by the grounds.",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are Wikidata’s weights of a grown bird.",
+   "key_sha256": "98565ff99ec40b5f9b3fdc6b361f675c723896870f4d22fa7607cf06b838f311",
+   "note": "Both Wikidata statements are marked \"object of statement has role: adult weight\", one for a male and one for a female, matching the page's 30.7 g and 27.1 g.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "cb1e86aa9c197620d407ae3a4e8adff7bb0e1003d004d36a6eacc262ab4435a0",
+   "note": "\"seeds\" and \"insects\" both stand in \"They mainly eat […].\" The insect picture is a scarab beetle, judged a stand-in.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. in the Rocky Mts.”, and the map does not draw it: a direction and a range of mountains, which the map cannot fill.",
+   "key_sha256": "e2ea8b4029f61e033770cfd0013fd66ec0372406b10beecadc25951d807ca59a",
+   "note": "\"W. in the Rocky Mts.\" is a direction and a mountain range, which the rules say the map cannot fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Cape St. Lucas”, and the map does not draw it: a cape; no area of the map’s set has that name.",
+   "key_sha256": "f76dbe918d0c5151afb36c9043506a5cf4983e64f4bf9ddbc732da1b5efc9c4c",
+   "note": "\"Cape St. Lucas\" is a cape. The map's area set is not among the grounds, but nothing in them suggests an area of that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally in northern New England”, and the map does not draw it: no area of the map’s set has the name New England.",
+   "key_sha256": "a06566497ff8871cb50d53067f987d1538c63c50941c6990c4e121f21d2ed073",
+   "note": "The book's words are \"Breeds occasionally in northern New England\". The line keeps the hedge \"occasionally\" and says only that no area of the map's set is named New England.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Rocky […] the Sierras Nevadas”, and the map does not draw it: ranges of mountains, which the map cannot fill.",
+   "key_sha256": "8e4196c4da16c799e5ecb06fcac42a02b7d38e11812083cc0fbcf46826a352c6",
+   "note": "\"in the Rocky […] the Sierras Nevadas\" names mountain ranges, which cannot be filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. It names North America as a whole, so the fill takes in Greenland and runs on south of Mexico, past the range the second line below gives. Northern Canada is marked “Breeds” for a sentence of Wikipedia’s. The Rocky Mountains and the Pacific coast, where the first line says it breeds too, are not drawn.",
+   "key_sha256": "12256571990133d80df9018bc3e01f2a082f996a1577b9470c9510a26194d50b",
+   "note": "The map fills \"North America\" from the book's \"N. Am.\", which runs past Wikipedia's \"south to central Mexico\". Northern Canada as Breeds rests on \"breeding habitat is […] stand as named but not drawn.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range1",
+    "habitat1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am., especially eastern and rather northerly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bd0182303d2e3dac8d2def41f24bab6cee12551b4f5e1119f046bbdade22cb38",
+   "note": "The book's words \"N. Am., especially eastern and rather northerly\" place the bird in North America. Filling the whole continent is allowed by the rule even though the book stresses the eastern and northern parts.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82c762d67ca48947f5d608ee9740fc412cc638dfd9548098bfb4e2b3b37369be",
+   "note": "\"Not nearly so abundant in the U. S. … but common in many sections in winter and during migrations\" says the bird is found in the U.S. It is found only in some sections, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "716b52208ecc3bc567833b70f4d352b26a3018fb0b5bcbab86de16f0a9890fbd",
+   "note": "\"California\" is listed among the places of the range in \"…; California; Greenland; …\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b636ac093c8b492fb6d57960238ba01cc6b0468547b6af43de252fdf49ba73c9",
+   "note": "\"Greenland\" is listed among the places of the range in the book's words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Newfoundland and Labrador” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “plentifully in Labrador”. The legend’s word rests on: “Breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "415e810b4a5379598894e5ecb8b85525060544f5c993d8504cb93589a21515f4",
+   "note": "\"Breeds … plentifully in Labrador\" names Labrador, a part of Newfoundland and Labrador, as a breeding place. The book covers only part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “S. in winter in Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6ac26cd6504b99d2fcba369014aed1a2e6f6b4b2c71da681799979054a749de7",
+   "note": "\"S. in winter in Mexico\" says the bird spends the winter in Mexico.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36a2da365211f6dbbf771e8cd3a32012f73dfbb0f4ee244a336c1a404b59d39b",
+   "note": "\"Their breeding habitat […]\" names northern Canada as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sleeping half awake",
+   "key_sha256": "e70412f2bec9eb8d78bdd65e6d98e75b36044a9d9ffe402160b56b5b440c9394",
+   "note": "\"known for its […]\" carries the title.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0bdbe4384a2635fcaef4da6b95d73313359d641fd198ca49c8f81259a0dded19",
+   "note": "The book's \"Length 6.25–7.00\" is the bird's length in inches, which is 15.9–17.8 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "340d9ba8bd03e6bff8f4e5e01505ee9c205153c496adfedd09f22480dd2efa41",
+   "note": "The book's \"extent 9.20–10.20\" is the spread of the wings in inches, which is 23.4–25.9 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "90fd2bc82e698c76f22426e124d49abc1d1e742bac0ac04bf7be6cf0e0fcfe13",
+   "note": "Wikidata gives mass 30.7 gram marked 'sex or gender: male organism', so the row name is carried.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "e0cc93f1a21ee91e39316bfd7852b8a845f198e9d827f210d393fe3a61d19304",
+   "note": "Wikidata gives mass 27.1 gram marked 'sex or gender: female organism', so the row name is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3f11e18ab4442ff6e8b56a52171fb7fb865c0e332d9dee0cc88b654138f133b6",
+   "note": "The part holds length, extent, mass and the plumage lines ('black and white […]…'). 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and feeding",
+   "key_sha256": "5452af682078589a9e99f3c42fd3dfb9b0ca721080cd7215d5438cf832ae95e3",
+   "note": "Everything under the title rests on 'They mainly eat seeds…' and 'forage on the […]…', so the title fits.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "dd88c734211eb0d03b33ee5bbbb6a8c97836e655af93e91e307858c227de8869",
+   "note": "'lay three to five … eggs' is the number laid per nesting, which is what the name 'Eggs in a clutch' says.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Both are a 1903 book’s measures.",
+   "key_sha256": "79d9bc521da48248c74a92629189b73cf59bc1b0a6146acf5b3100466b2dd84c",
+   "note": "Both figures cite Coues, Key to North American Birds, vol. 1, 1903, p. 439, which is a book of 1903. 'Length 6.25–7.00' converts to 15.9–17.8 cm, and 'extent 9.20–10.20' converts to 23.4–25.9 cm, so the page's measures match the book's.",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "The book says “N. Am., especially eastern and rather northerly”; the map fills North America whole. For “Labrador” the area Newfoundland and Labrador is filled whole. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "5a4c61209d1f7840168b3154dfed5a670fed5e5e003de926898f1923730ddd36",
+   "note": "The legend gives “N. Am., especially eastern and rather northerly” as North America, and “plentifully in Labrador” (Breeds) as Newfoundland and Labrador. The ‘not drawn’ list holds all the book places left off the map: Rocky Mts, Cape St. Lucas, northern New England, Sierras Nevadas. Labrador is only part of the area, which the rule allows.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Its scientific name comes from Ancient Greek.",
+   "key_sha256": "984bf459ccc60e5260ebbc1e05a1995d82e9949112d1665484dd017461f1a464",
+   "note": "The ground says “The scientific name […].”",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "It belongs to the family of the New World sparrows.",
+   "key_sha256": "169e4d2811145ab489a60beaf7e678cc43a47740b3d4dc4988ae51f6daa81aef",
+   "note": "The ground says “A medium-sized […]”.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "The book names “the Rocky Mountains, and the Sierras Nevadas”, and the map does not draw it: ranges of mountains, which the map cannot fill.",
+   "key_sha256": "c68c3430a8757bb3685cadf13ae157d411dad6cca2f018a020d002f7fabb8f32",
+   "note": "The book names “the Rocky Mountains, and the Sierras Nevadas”, which are mountain ranges, and the map record lists them as named in the book, not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. It names North America as a whole, so the fill takes in Greenland and runs on south of Mexico, past the range the second line below gives. Northern Canada is marked “Breeds” for a sentence of Wikipedia’s. The Rocky Mountains and the Pacific coast, where the first line says it breeds too, are not drawn.",
+   "key_sha256": "4315edcfb08c566bfa4bf29a4523344d8bc8192adcc2c509871fa840af5d4f21",
+   "note": "The book is dated 1903. The North America fill reaches 1° N, past “south to central Mexico”, and Greenland is filled. Northern Canada is Breeds from Wikipedia's “northern Canada”. The Rocky Mountains […], given as nesting areas in the first line, are not drawn as breeding areas.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range1",
+    "range1",
+    "habitat1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In Labrador, says an 1840 book, it eats small beetles, grass seeds, many kinds of berries and some tiny shellfish, which it often seeks at the edges of ponds or on the seashore.",
+   "key_sha256": "9e8759a4caf6cc8e97521c2673d25ffd6bd3058a4d8ef9b4a3c2bfe8424ba63c",
+   "note": "Matches 'small coleopterous insects, grass-seeds, and a variety of berries, as well as some minute shell-fish, for which they frequently search the margins of ponds or the sea-shore'; 'often' keeps 'frequently'. The grounds date the volume 1840–44, so '1840 book' fits its first year.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest1c",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1840 book found many nests, each on the ground or among the moss. The one it describes was dry green moss outside and very fine dry grass inside, lined with delicate yellow roots.",
+   "key_sha256": "ca0077a00307eccf7ae37105d533301b4448b20efdd5d30dec48bed301181d56",
+   "note": "Matches 'many nests, which were all placed on the ground, or among the moss' and 'externally of beautiful dry green moss … internally of very fine dry grass … lining of delicate fibrous roots of a rich transparent yellow'.",
+   "rests_on": [
+    "nest7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The 1840 book has the eggs laid from the beginning to the end of June; early in August its writer saw many young that could fly.",
+   "key_sha256": "59e9fdfa767dfbcc24f883210378f6d3c38f953339a45cb2b157dea34fad4fd0",
+   "note": "Matches 'deposit their eggs from the beginning to the end of June' and 'In the beginning of August, I saw many young that were able to fly'.",
+   "rests_on": [
+    "nest8",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1840 book counts six or seven notes in its song: the first loud, clear and musical, though sad in tone; the next broader and less firm; the rest fading to the last.",
+   "key_sha256": "eb90990345cab9107042fdd528270e8e3ba5080b444766c0d93c54d14dcfdced",
+   "note": "Matches 'six or seven notes, the first of which is loud, clear, and musical, although of a plaintive nature; the next broader, less firm … the rest form a cadence diminishing in power to the last note'.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book says it repeats them at short intervals all day, even in the thick fogs of the country where it breeds.",
+   "key_sha256": "161fb476c2e599d645fc43c70293584badaa71788dd5c13dbde08e8603b5112a",
+   "note": "Matches 'repeated at short intervals during the whole day, even on those dismal days produced by the thick fogs of the country where it breeds'.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its flight, the 1840 book says, is usually low and swift, and lasts a long time.",
+   "key_sha256": "07698f5735b223207d00c582aedf1a622068c2aec8c19fda067868ff3ef1b0cf",
+   "note": "Matches 'usually low, swift, and greatly protracted'; the hedge 'usually' is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "It migrates mostly by day, the book says: a great arm of the sea, like the Gulf of St. Lawrence, perhaps cannot always be crossed in one day.",
+   "key_sha256": "c45fdf63586082c3fde31bf1802e160b1b91ee30ef924d6237467f5088e3275e",
+   "note": "Matches 'They migrate mostly by day' and 'they perhaps may not always be able to accomplish their transit in one day'; the hedges 'mostly' and 'perhaps' are kept.",
+   "rests_on": [
+    "migrate1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In early spring and autumn the book’s writer met it in almost every part of the United States, always alone or in very small groups, and perfectly silent.",
+   "key_sha256": "fcf201f0fc4f3e3bcc3f924ee9f1eab2ecf3ed6435aa3b6ce762bad1ece66986",
+   "note": "Matches 'almost every portion of the United States during early spring and autumn, but always either single or in very small groups'. 'Perfectly silent' is said of the birds 'seen on their passage through the United States', which is the same spring and autumn sighting.",
+   "rests_on": [
+    "voice6",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The birds reach Newfoundland and the coast of Labrador about the first of June, the book says, and by 12 August they had already begun to move south.",
+   "key_sha256": "b2e5f6d845fb22daeac904e0ddbc6ad0d64c9ce2f9941eb59632bcfebfa97473",
+   "note": "Matches 'reach … Newfoundland, and the coast of Labrador, about the first of June' (leaving out the Magdeleine Islands is allowed) and 'by the 12th of that month the birds had already commenced their southward migration'.",
+   "rests_on": [
+    "range5",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "false",
+   "line": "The 1840 book has the bird breed “from Newfoundland and Labrador northward”: the area of that name is filled whole, and the direction is not drawn. The United States, where the book met it only in early spring and autumn, and Texas, which the birds pass beyond in autumn, are not filled.",
+   "key_sha256": "95ec57ecff385b0dd90c67555044381a3b4c3775bed2b88e8a7660db33283a73",
+   "note": "Filling Newfoundland and Labrador whole and not drawing 'northward' fit T5, T6 and the legend. But the line says the United States and Texas 'are not filled'. The legend fills 'United States (main part)' under Breeds for Wikipedia's 'the western United States' (T2, T14), and that area holds Texas. Of the US the map only leaves the book's words undrawn ('Named in the book, not drawn').",
+   "rests_on": [
+    "range9",
+    "voice6",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The writer of an 1840 book thought it the handsomest bird of its kind: none that the writer knew in the United States was more beautiful.",
+   "key_sha256": "2e93692561fd215db99cfde1278ac9a28a04ea8445c9ca47277db7fe82a2dc5c",
+   "note": "The grounds say \"the handsomest bird of its kind\" and that none \"known to me as a visiter or inhabitant of the United States, exceeds it in beauty\". The grounds date the volume 1840–44, and \"1840\" is its first year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff4b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book counts the stripes on its head: three of white and four of deep black.",
+   "key_sha256": "200d6b1c30ea26b70bde1ebc7e5777fb684837e138782f1e63a8d8d382b882f9",
+   "note": "The grounds say \"The head is marked with three stripes of white, and four of deep black.\"",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1840 book calls it the White-crowned Finch and gives it the scientific name Fringilla leucophrys.",
+   "key_sha256": "4ceb0538390ebdac7972d41c539745133051c8ab89920286086222626f8e1001",
+   "note": "The grounds say \"THE WHITE-CROWNED FINCH. Fringilla leucophrys, Gmel.\" Leaving out the authority is no fault. The year is the first of the 1840–44 the grounds show.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the weight. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The weights on the page are Wikidata’s (item Q686673, as it stood on 3 November 2026): one for a male and one for a female. Audubon, 1840, vol. 3, pp. 157–160: no weight.",
+   "key_sha256": "82d1782b235edbeed18510209d7cd01a6184ad1a2c4f0eb354dd943e44cd5cf9",
+   "note": "The weight stands only in the list under Description: \"Weight: 0.9–1.0 oz (25–28 g)\". Wikidata has two P2067 masses, one male and one female. The Audubon passages give no weight."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The spread of the wings on the page is the “extent of wings” of a grown male in Audubon, 1840, vol. 3, p. 160. Wikidata, item Q686673, as it stood on 3 November 2026: no wingspan.",
+   "key_sha256": "38984a6573fda2cf7a83df2188019b60553942bb536960b62b5a0abc272ce74f",
+   "note": "The wingspan stands only in the Description list: \"Wingspan: 8.3–9.4 in (21–24 cm)\". Wikidata has no P2050. Audubon gives \"extent of wings 10½\"."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "801",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: no sentence speaks of either; one says that people’s activity and noise affect its songs, and names no harm to the bird. Wikidata, item Q686673, as it stood on 3 November 2026: the status and two weights, nothing on either. Audubon, 1840, vol. 3, pp. 157–160: how abundant it was where it breeds, nothing on a threat or a change in numbers.",
+   "key_sha256": "f3c7fe6f4a23304dd588029309ce9858b912843435a1c2b38afbfcba2bff56b5",
+   "note": "No sentence, list or box entry names a threat or a population trend. The box gives only \"Least Concern\", and the article says songs \"are affected […]\". Audubon says \"of all the most abundant\" where it breeds, nothing more."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Both are an 1840 book’s measures of a grown male.",
+   "key_sha256": "484fb2ff890a1dc535472d9a26471a7930678fa4c3446cd6551c28ac27209725",
+   "note": "The grounds give \"Length 7½ inches … extent of wings 10½\" but do not say the bird measured is an adult male. Only the page's labels say \"a male\", so \"a grown male\" is not shown by the grounds.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "801",
+   "verdict": "false",
+   "line": "The book names “almost every portion of the United States”, and the map does not draw it: the book met the bird there only in early spring and autumn, on its passage; a land named only for birds passing through is not filled.",
+   "key_sha256": "2acd55ca571a40b99ee3d1fb700742dfe7cc12e8b49d5d62b1a782cac3710be6",
+   "note": "The sentence has the bird met \"during early spring and autumn\", which makes it a visitor of a season. T3 rules such a land filled and names \"a passage\" among the seasons whose legend word is left open. The line's rule that a land of birds passing through \"is not filled\" goes against T3.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “beyond the Texas”, and the map does not draw it: a limit that the birds pass in autumn, not a land the book gives the bird.",
+   "key_sha256": "16e861839e211fc3957db40fd9157f62e7427b00fc359ef647d5a27ea5507c88",
+   "note": "\"Passes southward in autumn beyond the Texas\" is a limit of a journey. Such words are not drawn, as T1 and the rules say.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book names “the Magdeleine Islands”, and the map does not draw it: islands; no area of the map’s set has that name.",
+   "key_sha256": "a77b9847c066886591d9bb36b2853dd89b2bc9e2a8cf22be8855c0a5b6874492",
+   "note": "\"They reach the Magdeleine Islands\" names a group of islands, which is not ground for a fill. Nothing told (T12, T13) shows an area of that name in the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Newfoundland and Labrador is filled from a book of 1840; the other places are marked for sentences of Wikipedia’s. The map has no area for the west of the United States alone, so the country’s main part is filled whole as “Breeds”, east and west alike. Mexico, which its sentence names only as the southern end of the winter range, is filled whole. The south of the United States, where the second line has northern birds go, is not marked apart; the Rocky Mountains and the Pacific coast of the first line are not drawn by themselves.",
+   "key_sha256": "09fbf96cf323994c75277937db0549d9606733ed39e90a3bc1507799c9590f25",
+   "note": "The line reports the map accurately: Mexico filled whole, the main part of the United States filled for “western United States”, the Rockies and the coast not drawn by themselves. But Mexico rests on “south to central Mexico”, a limit that by T2 and the rule is not drawn, and the line presents that fill without flagging it. The book is dated 1840–44 in the grounds, so “a book of 1840” is only partly carried.",
+   "rests_on": [
+    "range9",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Newfoundland and Labrador” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Breeds from Newfoundland and Labrador northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f99e8f3783f63869098f1d445602244825ae9097fb062756cfc26444174a4d2a",
+   "note": "“Breeds from Newfoundland and Labrador northward” names the area as the starting point of the breeding range, so the bird nests there. It is not a “north to” or “as far as” limit. By the rule and T5 the whole area is filled, though the book may mean only a part of it.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. This place rests on an entry of the map’s list of ruled words, “Western U. S.”, and not on the rule of names. The source’s words name the western part of the United States, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “the United States”: the United States (main part, without Alaska and Hawaii) is filled whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words, row 3). Judge the place by the entry.",
+   "key_sha256": "379e593f344e28a56cdbaf7a45e74d978f19ca3352b71c51940fe20f08685c11",
+   "note": "“Their breeding habitat is … across northern Canada […]” gives the land as a breeding place. By entry T2 (owner, 7 Dec 2026) “Western U. S.” fills the United States (main part) whole, under “Breeds”.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “All year”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "139532864a174d838880a2032565f50de2eed2221693ef2e8fb8781c96a9a21d",
+   "note": "“Birds of the […]” says the bird stays there the whole year. No hedge is given and no cut-off population is meant, so “All year” is carried.",
+   "rests_on": [
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "false",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “central Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "82c8516ef94fedb93e733bd32a69810571f38c91fc26fc14b8d243ff790dabe7",
+   "note": "“can be found […]” names Mexico only as a limit (“south to …”). Such words are not drawn (rule; T2), so filling Mexico under “Winters” is at fault.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Length, a male",
+   "key_sha256": "4d9cf5e05fe0dd0fdae13f8aafa5a10a39ca161fa6e5d5813bb8d992d93ea693",
+   "note": "The book says only “Length 7½ inches” (19.1 cm is right). Nothing in the grounds says the bird measured was a male.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Wings spread, a male",
+   "key_sha256": "34c922a504e67eed0fea780e6aa046eb5c1fe254c739999223731e642fc9ced3",
+   "note": "The book says only “extent of wings 10½” (26.7 cm is right). Nothing in the grounds says the bird measured was a male.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e9e2e098625fef4236969b2a9e2198c1f6de1de11f057834cbcef3bd4228ab65",
+   "note": "Everything under the title is length, wingspan, weights, plumage, bill and likeness to the white […]. That is all size and look.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Food and feeding",
+   "key_sha256": "157ec49093c8ffb2e56a9a7eda89b28d0170c50608170da77e8520b3642148c9",
+   "note": "Everything under the title is what the bird eats (“mainly eat seeds […]”, the Labrador food) and how it forages. That is all food and feeding.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "food2",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "The 1840 book has the bird breed “from Newfoundland and Labrador northward”: the area of that name is filled whole, and the direction is not drawn. The book’s words on the United States, where it met the bird only in early spring and autumn, and on Texas, which the birds pass beyond in autumn, fill nothing; the United States is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "54eb4b0ee68a44fb21cf51647acbc0cde2c14fccfc82bfe32a82fd656c1054e3",
+   "note": "The grounds date the work only as vol. 3, 1840–44, so calling it \"the 1840 book\" names a single year they do not fix. The book says it met the bird in the United States \"during early spring and autumn\" and never says \"only\". The rest agrees with the map's words: Newfoundland and Labrador filled whole, \"beyond the Texas\" not drawn, and the United States (main part) filled for \"the western United States\".",
+   "rests_on": [
+    "range9",
+    "voice6",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "Both are an 1840 book’s measures.",
+   "key_sha256": "516d33f4cd92df104510092798b4a44a97a522dc9e01b65d58696b7fc30d6ea3",
+   "note": "The measures agree with the book: 7½ inches is 19.1 cm and \"extent of wings 10½\" is 26.7 cm. But the grounds date the book 1840–44, so \"an 1840 book\" names a year they do not fix.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "The book names “almost every portion of the United States”, and the map does not draw it: the book met the bird there only in early spring and autumn, and the main part of the United States is already filled, under “Breeds”, for a sentence of Wikipedia’s.",
+   "key_sha256": "3d55688dfbc13b017dfe68ef110b558f2edc806901490444f9e2238f6531c050",
+   "note": "The book says \"I have met with this bird in almost every portion of the United States during early spring and autumn\". It does not say \"only\", so the line strengthens it. The claim that the main part is already filled under \"Breeds\" for Wikipedia's \"the western United States\" agrees with the map's words and T2.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled from a book of 1840–44; the other places are marked for sentences of Wikipedia’s. The map has no area for the west of the United States alone, so the country’s main part is filled whole as “Breeds”, east and west alike. Mexico is filled whole as “Lives” for a sentence that sends northern birds to its north and names no season; central Mexico, which the second line names as the southern end of the winter range, is a limit and is not drawn. The south of the United States is not marked apart, and the Rocky Mountains and the Pacific coast of the first line are not drawn by themselves.",
+   "key_sha256": "137b912740da52eeaf0bbae79e4f4c5dc4312eff4f3e71449043583dbe869731",
+   "note": "Each claim agrees with the grounds. Newfoundland and Labrador comes from the book of 1840–44. T2 has the main part filled whole for \"the western United States\". \"Northern birds migrate […]\" names no season, and T12 lets a named part fill the land. \"south to central Mexico\" is a limit, and the Rocky Mountains and the Pacific coast are not drawn as places of their own.",
+   "rests_on": [
+    "range9",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:Subspecies/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1030bc02557dbdbf164b1ba526444585a261d15ed47cccb4f70753655ae22dd5",
+   "note": "\"Northern birds migrate […]\" names where the birds go. Filling Mexico whole for a named part is allowed by T12. But the rule gives \"migrating in winter to …\" as the limit of a journey, which is not drawn, so it is unclear whether these words carry a fill.",
+   "rests_on": [
+    "wp:Subspecies/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7ce9396bdcd01b122922833fc36aaab3e5530be9bce7307ccfcc1f3c150a06a4",
+   "note": "\"Length 7½ inches\" is the bird's length, and 19.1 cm is the same figure in metric.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f72a7c16be12947814b1bc1d999a5105b4c3919db9823b8dd9b4d4972116ccb2",
+   "note": "\"extent of wings 10½\" is the spread of the wings, and 26.7 cm is the same figure in metric. The unit is the inches of the length given beside it.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "true",
+   "line": "The book of 1840–44 has the bird breed “from Newfoundland and Labrador northward”: the area of that name is filled whole, and the direction is not drawn. The book’s words on the United States, where it met the bird in early spring and autumn, and on Texas, which the birds pass beyond in autumn, fill nothing; the United States is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "80747fa448b1bfdc221b83a6f40af3c88153816a46eebf92dc3a318fee8be8dd",
+   "note": "The book's words are “Breeds from Newfoundland and Labrador northward”, which name the land as where breeding begins, and the legend fills that area under Breeds. The words on the United States (“early spring and autumn”) and on Texas (“Passes southward in autumn beyond the Texas”) are listed as not drawn, and the legend fills the United States (main part) for Wikipedia's “the western United States”.",
+   "rests_on": [
+    "range9",
+    "voice6",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "Both are measures from a book of 1840–44.",
+   "key_sha256": "326f5ed748474378f259b2a5b5af51f22f2d1c3233c42d1655cc35014b600372",
+   "note": "The 1840–44 book gives “Length 7½ inches”, which is 19.1 cm, and “extent of wings 10½”, which is 26.7 cm. Both figures carry the right names: the length, and the wings spread.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "The book names “almost every portion of the United States”, and the map does not draw it: the book met the bird there in early spring and autumn, and the main part of the United States is already filled, under “Breeds”, for a sentence of Wikipedia’s.",
+   "key_sha256": "f4a09193bb4617c5d582579846a0f6eb4165158bc60b44c83d9fd1010e521a05",
+   "note": "The book says “I have met with this bird in almost every portion of the United States during early spring and autumn”, and the map lists those words as not drawn. The legend already fills the United States (main part) under Breeds for Wikipedia's “the western United States”.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "Newfoundland and Labrador is filled from a book of 1840–44; the other places are marked for sentences of Wikipedia’s. The map has no area for the west of the United States alone, so the country’s main part is filled whole as “Breeds”, east and west alike. Mexico is not filled: the sentences name its north only as where northern birds go, and central Mexico only as the southern end of the winter range. The south of the United States is not marked apart, and the Rocky Mountains and the Pacific coast of the first line are not drawn by themselves.",
+   "key_sha256": "78b17eb9c8ddeb8be7a0193a1499ca612d4a6f13765486db976f18e18cd6722d",
+   "note": "Under T2 “the western United States” is drawn as the whole main part, and the legend matches the line's account of the other places. The sentences name northern Mexico only in “Northern birds migrate to … northern Mexico” and central Mexico only in “south to central Mexico”, both limits of a journey, which are not drawn. The Rocky Mountains, the coast and the southern United States are not marked apart.",
+   "rests_on": [
+    "range9",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Subspecies/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "In Labrador, says a book of 1840–44, it eats small beetles, grass seeds, many kinds of berries and some tiny shellfish, which it often seeks at the edges of ponds or on the seashore.",
+   "key_sha256": "572a294cfd2c129080ff61b27845825b7064dc6c2209f69dd068258807798286",
+   "note": "The source has 'small coleopterous insects, grass-seeds, and a variety of berries, as well as some minute shell-fish', and these are sought 'frequently' at 'the margins of ponds or the sea-shore', all 'while in Labrador'. The line keeps the place, the hedge 'frequently' as 'often', and the year 1840–44.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest1c",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "A book of 1840–44 found many nests, each on the ground or among the moss. The one it describes was dry green moss outside and very fine dry grass inside, lined with delicate yellow roots.",
+   "key_sha256": "84646ee52e7d780ef4f1fbdbf400a6d593d4ad4acfd095f3edfa130939ad23e0",
+   "note": "'many nests, which were all placed on the ground, or among the moss' carries the first part. 'externally of beautiful dry green moss … internally of very fine dry grass … lining of delicate fibrous roots of a rich transparent yellow' carries the description of the one nest.",
+   "rests_on": [
+    "nest7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "The book of 1840–44 has the eggs laid from the beginning to the end of June; early in August its writer saw many young that could fly.",
+   "key_sha256": "2486a4f5f45b4e82e8224a667bc6d49bb284f092b0bf3a55141d84950c2a8b20",
+   "note": "The line matches 'They deposit their eggs from the beginning to the end of June' and 'In the beginning of August, I saw many young that were able to fly'.",
+   "rests_on": [
+    "nest8",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "A book of 1840–44 counts six or seven notes in its song: the first loud, clear and musical, though sad in tone; the next broader and less firm; the rest fading to the last.",
+   "key_sha256": "d61ba62b8e319fddab5e3550884b25e1a3f04ac4d19b5b3ac89f17ee0006dcd9",
+   "note": "The source has 'six or seven notes', the first 'loud, clear, and musical, although of a plaintive nature', the next 'broader, less firm', and the rest 'a cadence diminishing in power to the last note'. The line says no more than this.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "Its flight, the book of 1840–44 says, is usually low and swift, and lasts a long time.",
+   "key_sha256": "e735ca055fbe0d6786505e5f45b8d483b4eeb0ac6b332f9c69828d0c438ea5d0",
+   "note": "'usually low, swift, and greatly protracted': the line keeps the hedge 'usually' and renders 'protracted' as lasting a long time.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "ff4",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "The writer of a book of 1840–44 thought it the handsomest bird of its kind: none that the writer knew in the United States was more beautiful.",
+   "key_sha256": "e09703e8eb571fe00531ec014b79d5594e7598607834a660fd231c3d701df2c4",
+   "note": "The source has 'I then thought it the handsomest bird of its kind' and 'none other known to me as a visiter or inhabitant of the United States, exceeds it in beauty'. The line is a fair plain rendering of both.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "821",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it the White-crowned Finch and gives it the scientific name Fringilla leucophrys.",
+   "key_sha256": "0839f603696481d0dc0a1b5ecfa6ce39924b0b9aa2c5b4d0c19bde597c125189",
+   "note": "The book's heading reads 'THE WHITE-CROWNED FINCH. Fringilla leucophrys, Gmel.', which gives both names in the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "821",
+   "verdict": "true",
+   "line": "Food and feeding",
+   "key_sha256": "99a29310a99e87a1ae803e32dc41e0e8a6f006bdb2068b9d4a5007cf467e9a2e",
+   "note": "Every line under the title speaks of what the bird eats or how it forages, so 'Food and feeding' claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "food2",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "823",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the weight. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The weights on the page are Wikidata’s (item Q686673, as it stood on 3 November 2026): one for a male and one for a female. Audubon, 1840–44, vol. 3, pp. 157–160: no weight.",
+   "key_sha256": "cdd4a1c6f989d48e291c4467cc3aed775d4d7728e153111f41db64d950e14bc4",
+   "note": "The article's weight stands only in the list under Description (\"Weight: 0.9–1.0 oz (25–28 g)\"), which follows \"Measurements:\". Wikidata gives two weights, 30.7 g for a male and 27.1 g for a female. The Audubon passages give no weight."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "823",
+   "verdict": "true",
+   "line": "Not shown: Wikipedia’s own figure for the wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The spread of the wings on the page is the “extent of wings” of a grown male in Audubon, 1840–44, vol. 3, p. 160. Wikidata, item Q686673, as it stood on 3 November 2026: no wingspan.",
+   "key_sha256": "266f478c2f1c4f30e894f189211f0afd323bbede2e1f7ed44146b022e5ea024d",
+   "note": "The wingspan stands only in the Description list (\"Wingspan: 8.3–9.4 in (21–24 cm)\"), and Wikidata has no P2050 statement. Audubon's \"extent of wings 10½\" (p. 160) does not itself say \"male\", but it comes before the \"Adult Female\" passage, so reading it as the male's figure fits the order of the excerpts."
+  },
+  {
+   "bird": "Zonotrichia leucophrys",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "823",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: no sentence speaks of either; one says that people’s activity and noise affect its songs, and names no harm to the bird. Wikidata, item Q686673, as it stood on 3 November 2026: the status and two weights, nothing on either. Audubon, 1840–44, vol. 3, pp. 157–160: how abundant it was where it breeds, nothing on a threat or a change in numbers.",
+   "key_sha256": "bba7cd4dfcd3088f5b87440e3c15131aa6842feb684ca5bda03520459f362591",
+   "note": "No sentence or list item names a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\", and Behaviour/p4/s1 says only that songs \"are affected […]\". Wikidata has nothing on threat or trend, though it also holds a range map and a diel cycle that the line does not name. Audubon says only that the species is \"of all the most abundant\" where it breeds."
+  }
+ ]
+}

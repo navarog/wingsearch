@@ -427,7 +427,7 @@ describe('appReducer', () => {
       const birds = allResults(search({ beak: { left: false, right: false } }))
         .filter(isBirdOrHummingbirdCard)
 
-      expect(birds.length).toBe(29)
+      expect(birds.length).toBe(30)
       birds.forEach(card => expect(card['Beak direction']).toBe('N'))
     })
 

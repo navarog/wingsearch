@@ -1,0 +1,1009 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male builds a bower and paints it. He mixes the paint in his own mouth; it comes out a muddy grey-blue, or as green as a pea.",
+   "key_sha256": "f9f62988d9529d2dd23a30eb8bba508850c4b660f4fc7cc6e0921b2352a1e51f",
+   "note": "The grounds say \"Regent bowerbirds… mix… 'saliva paint' in […]\". They do not say it is the male who paints, so \"He mixes the paint in his own mouth\" is inferred from \"The male… builds a bower\". The line also drops the hedge \"are known to\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sometimes he takes a wad of greenish leaves for a brush, which helps him to spread the paint.",
+   "key_sha256": "f48d70d2af87879524bc02edfe4856eba3863efa88e3901b6597b9d854ba212d",
+   "note": "The grounds say \"Regents will sometimes […]\" of the birds in general. The line makes the user the male (\"he\"), which the grounds do not state.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only a few cases are known of a bird using a tool. This is one of them.",
+   "key_sha256": "81ece99568bcacfa9cbd5d82db816c8b15b2cce33e20297176c62000ecd704fe",
+   "note": "\"representing one of […]\" carries both sentences.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His bower is of the avenue kind: it has two walls, made of sticks. He decorates it with leaves, berries, seeds and shells.",
+   "key_sha256": "8a4d3811b0770dadd8e21cdc5654b7c81b34d73344a082de7774c8a414504089",
+   "note": "\"avenue-type bower […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among bowerbirds every male makes a bower: it is there to attract a mate. A bower can be a simple clearing on the ground or an elaborate structure.",
+   "key_sha256": "705cc80317a50b9388de91ed08c3e7537f516246b1fc0c5f27b4c1c9f77d2731",
+   "note": "\"All male bowerbirds […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: up to 25 cm",
+   "key_sha256": "eb48da11fa43a380d7b64936151fbac54b8d30285e2081d099fd45dd94c11e1d",
+   "note": "\"up to 25 […]\": the number, unit, hedge and measure all match.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black, with a crown and mantle of golden orange-yellow and wing feathers tipped with black. His bill is yellow and so is the iris of his eye; his feet are black.",
+   "key_sha256": "989afb14dd401db42b4f540d01bf943cb4feb2e6e8512f15b5ac215a8c5d00be",
+   "note": "\"black with a […]\" and \"yellow bill, black […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "look-mq",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the grown male’s colours a “gorgeous livery of golden yellow and deep velvety black”.",
+   "key_sha256": "df24a91822ccdfe0eccdc5a74e87ee95db1b8ded03315fc9d3edfba5154c0a3f",
+   "note": "Gould, The Birds of Australia, 1848, of the \"fully-plumaged male\": \"gorgeous livery of golden yellow and deep velvety black\". The quote matches.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown, marked with whitish or fawn. Her bill is grey; her feet and her crown are black.",
+   "key_sha256": "f8f2523b2a9288da440c1160c8dc2ac0f1e314f03015966a641dae09ce452a60",
+   "note": "\"a brown bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "look-fb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book describes her bill as black, and her eyes as brown.",
+   "key_sha256": "3bebcbee4515dafb4fae6a6512a667708d5710152f8826e89088810e7fdbd4cf",
+   "note": "Gould 1848 on the female: \"irides brown; bill and feet black\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young males look like females at first, an 1848 book says. Then their colours go on changing until they wear the grown male’s dress.",
+   "key_sha256": "e4e55b2f837d8a94293fe50f085c332c65b58cfa6aca4dadf32232cf88801e3a",
+   "note": "The 1848 book says \"The young males at first resemble the females, but their hues are continually changing until they gain the livery of the adult.\" The line says this faithfully.",
+   "rests_on": [
+    "young1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "young2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer believed that the fine plumage comes only in the second or third year, and is never lost again.",
+   "key_sha256": "7bedca97dc33604921136b72443fc827a1637868b997384ca3e7c901adfa3237",
+   "note": "\"I believe that the fine plumage ... is not assumed until the second or third year, and when once acquired is not afterwards thrown off\". The hedge \"believe\" is kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in rainforests and at their margins.",
+   "key_sha256": "219d5e40b3d6ea077be72fb343406651f7360e2a1e02a102f9a712b7db4ae2ba",
+   "note": "\"distributed to rainforests […]\". The line only leaves out the region.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book met it in “the brushes” at Maitland, feeding in the same trees as the Satin Bird, the Cat Bird and Oriolus viridis.",
+   "key_sha256": "03c6e8682000fc2b9320d860ecad2fcbdb1ad4c5d6ae65f666bfe5dae7b20f19",
+   "note": "\"I met with it in the brushes at Maitland in company and feeding on the same trees with the Satin and Cat Birds and the Oriolus viridis\". Saying \"the book met it\" is loose for \"its writer met it\", but it adds nothing.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s plate shows a male and a female on a branch of a wild fig, a tree “of the brushes of New South Wales”.",
+   "key_sha256": "6e8daaaba529f75b6f170afb142c3d69ff0b364cd1ae08069971432b04db5303",
+   "note": "\"The Plate represents a male and a female on a branch of one of the wild figs of the brushes of New South Wales\". The quoted words match the source.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is mainly berries, fruits and insects.",
+   "key_sha256": "15d481e333daae54e17a931ee333952fe8c4739cd6553325ebc1a0286903b738",
+   "note": "\"The diet consists […].\" The line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book looked into the stomachs of some. They held the remains of wild figs, berries and seeds, “but no trace of insects”.",
+   "key_sha256": "535e2228f4457904e35cf912bb1324dea897530e0e689932e9a17de5bedd8a91",
+   "note": "\"The stomachs of those dissected contained the remains of wild figs, berries and seeds, but no trace of insects.\" \"Some\" fairly renders \"those dissected\".",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On an island with a fine garden, the same book says, it was one of the greatest pests the owner had. In the summer months, when the peaches and other fruits were ripening, it did the crops serious harm.",
+   "key_sha256": "5a421f56cea9fe45608357fac5eb107e738efb364bba61c85f8f6a665c7fb790",
+   "note": "\"particularly Baker’s Island, where there is a fine garden, and where it is one of the greatest pests the proprietor has to contend with; for during the summer months, when the peaches and other fruits are ripening, it commits serious injury to the crops\". The line matches this.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her nest is shaped like a saucer and made of twigs. She often builds it at a distance from the male’s bower.",
+   "key_sha256": "fee382a8709cd224e4e7aae65f54c415d624ab107a1104f94633b4a99ec169fa",
+   "note": "\"The female builds […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1848 book never found a nest, and could learn nothing about it from anyone.",
+   "key_sha256": "6168d1684df120fb128a9aa575b91c3bdcf4fb8cbbc564c10064609b236869be",
+   "note": "\"I did not succeed in discovering the nest, or in obtaining any information respecting it.\" The line says the same.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s height: 30 cm",
+   "key_sha256": "1ee7d481c31db1ee089b456ce9c34d8b0eb6fd01ff44ebe4efc23d86858a4d55",
+   "note": "The sentence gives \"30 cm high\" for the nest, and the line has the same figure, unit and name.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s width: 15–20 cm",
+   "key_sha256": "17e2fc2f34f4572723b335823e751770f8e820ebc783b02716c425505adc8239",
+   "note": "The sentence gives \"15–20 cm wide\" for the nest, and the line has the same span and unit.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikidata’s figure, a clutch is two eggs.",
+   "key_sha256": "5b1c9abff2557c6c6238718bb854e95bd9918f9b129fc15b0d5b6e9504fb871b",
+   "note": "Wikidata gives \"litter size: 2\" from a source on clutch size, and the line credits the figure to Wikidata.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "young3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male takes no part in raising the young.",
+   "key_sha256": "3215a77422071cd038ce13e78f1050d3b7764956da0067edd3f6d4632ab97823",
+   "note": "The grounds say \"The male bird […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male in his full colours is extremely shy, an 1848 book says. He is usually very quiet, and mostly keeps to the topmost branches of the trees.",
+   "key_sha256": "05d48cd20a5964d86e63a12b25db53ae5b3d823c9b4b15c9e054bf27d9c1e4b4",
+   "note": "The book says \"usually therefore very quiet in its actions\", but the line drops \"in its actions\" and can be read as vocally silent. Its other words (\"extreme shyness\", \"mostly resorts to the topmost branches\", 1848 book) match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s guess: it is as if he knew that his beauty makes him easy to see, and might be the end of him.",
+   "key_sha256": "86fedc90c75427bc8f4730105bab05f438852eeea2216b1712a4de443835c524",
+   "note": "The book says \"as if conscious that its beauty, rendering it a conspicuous object, might lead to its destruction\", and the line keeps the \"as if\" hedge.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young males, the book goes on, are very tame. Feeding among the leaves, they seem too busy to heed a person coming near.",
+   "key_sha256": "8a8a09a910d4e673e94187e475361a209cfd8b169e1daf93f0ac3a1396514605",
+   "note": "The book says \"females and immature males are very tame\" and \"appear to be so intent upon their occupation as not to heed the approach of an intruder\", and the line keeps the hedge \"appear\" as \"seem\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When two brightly coloured males meet, the same book says, they often fight.",
+   "key_sha256": "65b872c18c4686df9b9a7d600093ae1ace7e4454f2dff6506f38160da339adbe",
+   "note": "The book says \"when two gay-coloured males encounter each other, frequent conflicts take place\", and the line matches it.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male will take several females as mates.",
+   "key_sha256": "dc953fb16c8373ef0e8ed8ced65f58caab79dfd2efd5a3e1234831ce64561577",
+   "note": "The grounds say the male \"will mate with […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though to the 1848 book the country near Sydney seemed the end of the range to the south and west, and the book was told the bird is never seen at Illawarra. Queensland is filled whole too, though the article’s sentence names only central Queensland, as one end of the range. “About this map” lists the book’s places that are not drawn.",
+   "key_sha256": "8335b68f0ec29f9b30992f635a469db3c6e8eaf01d2e387a13e779f819de981f",
+   "note": "The book says Sydney \"appears to be the extent of its range to the southward and westward\" and \"was informed that it is never seen there\" (Illawarra), and the article names only \"from central Queensland […]\". The legend lists both lands as Lives, and the map lists the book's places as not drawn; the note states all of this rightly.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "food2",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but in Australia, in the east. Its range begins in central Queensland and reaches to New South Wales.",
+   "key_sha256": "4db3dd82e8d841dd0c32b42656121c096636bc7a8f16241b4e7148c23d72ae03",
+   "note": "\"An Australian endemic ... distributed to rainforests […]\" carries every part of the line; leaving out the habitat is no fault.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book believed it was confined to the east of the country. Now and then it was seen near Sydney, which seemed to be as far south and west as it went.",
+   "key_sha256": "b78730e2a21b21d8fdf329e728b07c63c8a342349ffdf89b4a1e505fb0b24fd8",
+   "note": "Gould 1848: \"I believe, exclusively confined to the eastern portion of the country; it is occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward.\" The line keeps both hedges, \"believed\" and \"seemed\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever it lives, it is a common bird.",
+   "key_sha256": "ab4c62a02648fb5c6fe05d82098308a7b5830796cbc0ff4ee32a90924071bfed",
+   "note": "\"A common species […]\" says the same as \"Wherever it lives, it is a common bird.\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book, too, called it abundant in the places it names.",
+   "key_sha256": "0708b863c25ee1c9da22e0ccfd322d86a9729a88356d07cdaf32dcea951c488d",
+   "note": "\"I have spoken of this bird as abundant in the various localities referred to\", and the book names Maitland, the Manning, Port Macquarrie and Moreton Bay as places where it is abundant.",
+   "rests_on": [
+    "habits1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book now and then stood under a low tree, not more than fifteen feet high, while at least ten of these birds fed greedily right above him.",
+   "key_sha256": "6649272ccf931777149b900a5c2a5b5e5fc2ac0be76f57663ea0a8fd9d5e7e92",
+   "note": "\"I have occasionally stood beneath a low tree, not more than fifteen feet high, with at least ten feeding voraciously above me.\" The line keeps \"occasionally\" as \"now and then\" and keeps the figures and their hedges.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For every male in full plumage, the 1848 book reckons, at least fifty birds “out of colour” may be seen.",
+   "key_sha256": "9c188f2a1fd89364fdcc0c5299a628ed812164ad131bb02fc8cf4e34de8b64d6",
+   "note": "\"at least fifty out of colour may be observed to one fully-plumaged male\": the ratio, \"at least\" and \"may\" are all kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A regent bowerbird and a satin bowerbird can, rarely, produce a hybrid in the wild. It has a name of its own: Rawnsley’s bowerbird.",
+   "key_sha256": "75d4fdd602e4788b619bc8f28a971fc2cabb8d9f75017c929a3e5c9a5417a4cf",
+   "note": "\"A rare natural […]\": \"rare\" becomes \"rarely\" and \"natural\" becomes \"in the wild\".",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name is a tribute to a prince regent in the United Kingdom.",
+   "key_sha256": "51d26ef9e6e058555101065333a0d341fae7fc45f9cb29a6a827e0bfa6ddad65",
+   "note": "\"The name commemorates […]\": the line keeps the indefinite \"a prince regent\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book heads its account Sericulus chrysocephalus, the Regent Bird.",
+   "key_sha256": "a4e504acdbff27257712ad52e61c4e7dd7fed923845779529e8b3964d0a8969b",
+   "note": "The book's heading reads \"SERICULUS CHRYSOCEPHALUS. Regent Bird.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts this beautiful species among the finest birds of Australia.",
+   "key_sha256": "568c368f54b511a4f8590001bee795960e56f4cbe1deffaa5b74c97c45d082e6",
+   "note": "\"This beautiful species, one of the finest birds of the Australian Fauna\" is matched by \"among the finest birds of Australia\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Regent bowerbird”, the revision of 8 October 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q853470, as it stood on 15 November 2026: one mass, 13.8 gram, marked “birth weight”; none of a grown bird. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none.",
+   "key_sha256": "74e18fb45d65621248ed62d749a4cf551729d72a3117074f42b37ba209cfa3cd",
+   "note": "No sentence, list, caption or box of the article gives a weight. Wikidata's only mass is \"13.8 gram\" with the role \"birth weight\", and none of Gould's passages gives a weight."
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Regent bowerbird”, the revision of 8 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q853470, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none.",
+   "key_sha256": "9660cf60015366aa3e42228f931651a56c42a2bde69703a152256790c5988353",
+   "note": "No part of the article, no Wikidata statement (no P2050) and no Gould passage gives a wingspan."
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Regent bowerbird”, the revision of 8 October 2026: one sentence calls the species common and gives its status; no sentence names a threat or says how its numbers change. Wikidata, item Q853470, as it stood on 15 November 2026: the status alone. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: the bird is a pest of one garden and the writer shot several; no threat to the species and no change in its numbers is named.",
+   "key_sha256": "d888af793b3531217e3b457bfa75c8378402c4623fe4f401cb0802cdaaefe2d5",
+   "note": "The article says only \"A common species […] … 'least concern'\" and names no threat or trend. Wikidata gives only P141. Gould says it is \"one of the greatest pests the proprietor has to contend with\" at a garden on Baker's Island and \"I shot several\", but names no threat to the species."
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Fruits” and “insects” are Wikipedia’s words: a cherry stands for the one, a beetle for the other. “Berries” and “seeds” are an 1848 book’s words.",
+   "key_sha256": "07cc1b3f45e3f2e9548d9cdc5a76e8d83f300e9fe94c6e0b484cd4cd9e3cebb7",
+   "note": "Wikipedia has \"fruits, berries and insects\" and Gould has \"wild figs, berries and seeds\". The cherry and the beetle pictures are marked stand-in. That Wikipedia also says \"berries\" does not make the line wrong.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "food3",
+    "food3",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the article gives them: the nest is higher than it is wide.",
+   "key_sha256": "505f791671d7d9ad17f131fa2b60c941a9af193b4e51314e061c97e7c2433867",
+   "note": "The article says \"30 cm high […]\", so the nest is higher than it is wide, as given.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the eastern portion of the country”, and the map does not draw it: a part of the country told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "223655296fd03f1336884876087b56fb0cdeda4e246e9fe114ef0935a7688073",
+   "note": "\"exclusively confined to the eastern portion of the country\" is a part of the country told by a direction, not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward”, and the map does not draw it: the country round a town, named as the limit of the range to the south and west; no area of the map’s set has that name.",
+   "key_sha256": "eb4c7c3e9e0df10e62f27c99869a2193ec3e639b31200c0d224503ba3b13c7b8",
+   "note": "\"occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward\" names a limit of the range, not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the brushes at Maitland”, and the map does not draw it: a town; no area of the map’s set has that name.",
+   "key_sha256": "1aacec3709280253809b38f3e633f5e653b4db2500e29ed7840bdc1575e8a0e4",
+   "note": "\"I met with it in the brushes at Maitland\" names a local place, not an area of the map's set. That Maitland is a town is the note's own gloss; the grounds do not contradict it.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Manning, at Port Macquarrie, and at Moreton Bay”, and the map does not draw it: a river, a port and a bay; no area of the map’s set has any of these names.",
+   "key_sha256": "3fde073c7465b642484caaf1c7f22e928fef0ef100445765bd09b9e816ecba99",
+   "note": "\"on the Manning, at Port Macquarrie, and at Moreton Bay\" are local places, not areas of the map's set. \"on the Manning\" reads as a river, though the grounds do not say so outright.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Illawarra, but did not encounter it, and was informed that it is never seen there”, and the map does not draw it: the book says the bird is never seen there; a district, and no area of the map’s set has that name.",
+   "key_sha256": "d1b23c389490c38dde88c7e8dc83465cb3b623e696b6244058951e6819cd495c",
+   "note": "The book says \"was informed that it is never seen there\" and calls Illawarra \"the district\"; it is not an area of the map's set.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Mosquito Island, near the mouth of the river Hunter”, and the map does not draw it: a small island at a river’s mouth; no area of the map’s set has that name.",
+   "key_sha256": "31b69c6ca556bd6327efe7bf4c50b2779953d95dbe9c8483cb35eb2f40590b1a",
+   "note": "The book says only \"Mosquito Island, near the mouth of the river Hunter\". It does not call the island \"small\", and \"near the mouth\" has become \"at a river's mouth\". The map's set of names is not given here, so \"no area of the set has that name\" cannot be checked.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the neighbouring islands, particularly Baker’s Island”, and the map does not draw it: small islands near the first; no area of the map’s set has their names.",
+   "key_sha256": "dbc9a40b2e89fa76d94a677bdc11661b16087ff3f3012008151a03206a175e82",
+   "note": "The book says \"the neighbouring islands, particularly Baker's Island\" and does not call them small. The map's set of names is not given here to confirm that none has their names.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848, Queensland for a sentence of Wikipedia’s. Of Australia only these two lands are filled, each of them whole, though the first line below has the bird in the east only, and its range begin in central Queensland.",
+   "key_sha256": "3cab148045ddc86376c3090e5fcd659ea7d4cc7c4619743a9816d73a813d9735",
+   "note": "The map lists \"Lives: New South Wales, Queensland\". NSW rests on Gould 1848 (\"the brushes of New South Wales\") and Queensland on the Wikipedia sentence \"from central Queensland […]\". The page line below has the bird \"in the east\" with a range beginning in central Queensland.",
+   "rests_on": [
+    "range2",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the brushes of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "394754f97ddf6db280597cea4c1521967c230a9cfd29b4512fb458d1eea1097a",
+   "note": "The words \"the brushes of New South Wales\" describe the setting of the Plate: a male and female \"on a branch of one of the wild figs of the brushes of New South Wales\". It is unclear whether this sentence by itself says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0aa45c5624606f9de686a0cd45ec04af80892d189d6689559d7f58816a28463a",
+   "note": "The sentence says the bird \"is distributed to […]\". That range includes a part of Queensland, which fills the land whole under the stated clause.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0156ea716398c36907f6c1652a215329a559db7e485dedda879ae889753aab8a",
+   "note": "The sentence says only \"evaluated as 'least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The painted bower",
+   "key_sha256": "fb321fde4912d92dfc5ecbc57c5953a5267cf1e816dff014040d6f375d844c0f",
+   "note": "The part rests on \"Regent bowerbirds in […] ... 'saliva paint' ... which they use […]\". The rest of what stands under it concerns the bower and its painting.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9e26d007cae25ec5f0f152bc7c478a186ba1d7a1fc21d62738e3b3a00caea0a0",
+   "note": "What stands under it gives the length \"up to 25 cm\" and describes the plumage, bill, iris and feet of male, female and young, so the title fits.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "habits1",
+    "wp:lead/p1/s4",
+    "size3",
+    "young1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c174bafe4c19894785bad06c1a3e5e47ded093074cfb307f47ac90ce4fed3d08",
+   "note": "Wikidata gives \"litter size: 2\", stated in \"The worldwide variation in avian clutch size across species and space\". That is a clutch size, so \"Eggs in a clutch\" fits.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "73f803523df75fbbe18269ce8ea08061445ad44c305ac91d7735381f46ef7fce",
+   "note": "The figure 2 comes from Wikidata's item Q853470 (\"litter size: 2\").",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label \"On the game card, the nest is:\" stands over \"bowl\". It claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Regent bowerbirds are known to paint their bowers. They mix the paint in their mouths: a muddy grey-blue, or as green as a pea.",
+   "key_sha256": "2cea8c45e05bba7e4ac537825bec2e31a8b09ad0f3c6fbff8917dc6bc5e21d2d",
+   "note": "The source says they are 'known to […]'. The line carries this; dropping 'in particular' is only an omission.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sometimes they take wads of greenish leaves for brushes, which help to spread the paint.",
+   "key_sha256": "8de8d25cb2091f4defb874a2e3f110b948c03d5d337a3567fbb60358b7ef256a",
+   "note": "The source says 'will sometimes use […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male builds the bower. It is of the avenue kind, with two walls made of sticks, and he decorates it with leaves, berries, seeds and shells.",
+   "key_sha256": "04e41a16569a885be2ad4073e258d01bee0d83beac7c24385cfa2b6316297a6d",
+   "note": "The source says 'The male builds […]'. The line matches it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male in his full colours is extremely shy, an 1848 book says. He is usually very quiet in his actions, and mostly keeps to the topmost branches of the trees.",
+   "key_sha256": "50aa4940196c8f50d6a1f7caf2458fe7237507e39fb82b9debb038c19c2c61da",
+   "note": "Gould 1848 says a 'fully-plumaged male … exhibits an extreme shyness … it is usually therefore very quiet in its actions, and mostly resorts to the topmost branches'. The hedges 'usually' and 'mostly' are kept, and the source and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Queensland and New South Wales are each filled whole, though the article’s sentence gives the bird only the east and has its range begin in central Queensland. Of Australia nothing else is filled.",
+   "key_sha256": "76854b4e10cb7067aebc0e3efcead7eba515ccbd844a2bab76d2e334bca43efa",
+   "note": "The map's legend lists Lives: Queensland and New South Wales only. The sentence says 'eastern Australia, from […]', so the line's caveat is accurate.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book found it still more plentiful on the Manning, at “Port Macquarrie” and at Moreton Bay than at Maitland, and was told that it is never seen at Illawarra.",
+   "key_sha256": "33d391d503e2e900e03651e6ec1fe2af13f63ac07436c5f6637bcc82a2dba89f",
+   "note": "Gould says 'met with it … at Maitland … it is still more abundant on the Manning, at Port Macquarrie, and at Moreton Bay'. He also says he 'was informed that it is never seen' at Illawarra.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "“Berries” and “seeds” are an 1848 book’s words. “Insects” is Wikipedia’s word, and a beetle stands for it.",
+   "key_sha256": "0f031d3855c274e2a8d16e86aa2a3feffc5f0061042a8869b09d8474076b3589",
+   "note": "'berries' and 'seeds' stand in Gould 1848's 'wild figs, berries and seeds'. 'insects' stands in Wikipedia's 'fruits, berries and insects', and the beetle picture is judged a stand-in.",
+   "rests_on": [
+    "food3",
+    "food3",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s, on which the first line below rests. The 1848 book’s places in the other lines are not drawn: none is an area of the map’s set. All New South Wales is filled, though that book saw the bird no further south and west than near Sydney, and was told it is never seen at Illawarra.",
+   "key_sha256": "8d7fb04f6cb4cbaa4d0590e8506fdc66dac5761f138c36374b54c9cc1d3062a9",
+   "note": "Both fills rest on the one Wikipedia sentence, and none of the book's places (Sydney, Manning, Port Macquarrie, Moreton Bay, Maitland, Illawarra) is a map area. The book reports it 'occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward' and says 'it is never seen' at Illawarra. The line speaks only of where it was seen, so the book's 'appears' is not overstated.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “New South Wales”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1f4135b06c1994095b209b15c7f3568e094e507fb959cedf8c082246627f395c",
+   "note": "'distributed to … eastern Australia, from […]' names New South Wales as an end of the range where the bird lives.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The painted bower",
+   "key_sha256": "dea21c8f3f2c990394e5e7772271ab0754dc90a54de91ad771d259b4a77fa857",
+   "note": "The part under the title speaks of the 'saliva paint' used 'to decorate their bowers', leaf 'paintbrushes', and the male's bower. 'The painted bower' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Filled for one sentence of Wikipedia’s, on which the first line below rests: Queensland whole, though the range begins only in central Queensland, and all New South Wales, though the 1848 book saw the bird no further south and west than near Sydney and was told it is never seen at Illawarra. That book’s places in the other lines are not drawn: none is an area of the map’s set.",
+   "key_sha256": "44656c40fc486525a1c90bfeb62a1a17eaf6e8ff7d3782013b0971fef6ce48c0",
+   "note": "Most of the note holds. The Wikipedia sentence gives \"from central Queensland […]\", Gould says he \"was informed that it is never seen\" at Illawarra, and none of the book's places is a state of the map. But Gould does not say he saw the bird no further than near Sydney: he says it \"is occasionally seen in the neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward\", so \"saw\" claims more than he says.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s, on which the first line below rests: Queensland whole, though the range begins only in central Queensland, and all New South Wales, though to the 1848 book the country near Sydney seemed to be the end of the range to the south and west, and the book was told the bird is never seen at Illawarra. That book’s places in the other lines are not drawn: none is an area of the map’s set.",
+   "key_sha256": "8e2f6d8af36377b24b5093bcb905cc6a7b54328ebcf45b879f9fe79e6f5594fe",
+   "note": "The map fills Queensland and New South Wales for \"from central Queensland […]\". The note's caveats match Gould's words: \"neighbourhood of Sydney, which appears to be the extent of its range to the southward and westward\" and \"informed that it is never seen there\" (Illawarra). The book's places (Sydney, Maitland, Manning, Port Macquarrie, Moreton Bay, Illawarra, the islands) and its \"eastern portion of the country\" are localities or a direction, not areas like the states the map fills.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "range1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sericulus chrysocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a1cd6e2d565ce9ef9a5038a58c2773c4778af37314804c098f1c72c86110e2d4",
+   "note": "The title stands over the length (\"up to 25 […]\"), the plumage of male, female and young from the article and Gould's 1848 book, and AnAge's adult weight of 100 g. All of these are size and appearance, so it claims nothing more than they say.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "habits1",
+    "wp:lead/p1/s4",
+    "size3",
+    "young1",
+    "ds:anage:15:01242:Adult weight (g)"
+   ]
+  }
+ ]
+}

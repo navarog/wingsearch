@@ -1,0 +1,41 @@
+{
+ "bird": "Aechmophorus clarkii",
+ "fills": [
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "Arizona",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NV",
+   "kind": "all-year",
+   "words": "Nevada",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "Baja California",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-SON",
+   "kind": "lives",
+   "words": "Sonora",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

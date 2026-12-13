@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Peucaea cassinii",
+ "common": "Cassin's Sparrow",
+ "card": {
+  "id": 66,
+  "common": "Cassin's Sparrow",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Ornithologist Josh Cassin died from years of handling arsenic-preserved birds.",
+  "power": "Lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Peucaea cassinii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 28,
+  "lines_to_read": 53,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading in a volume of the build is this bird’s: “P. cassini. (To John Cassin.) Cassin’s Summer Finch.” in Coues’s Key (1903), vol. 1, leaf 481, a short entry of the Key: the plumage at length, the measures, two lines of where it is found, and the words “Habits, nest, and eggs as in” another sparrow of its group. It tells nothing of its own on how the bird lives, and it is not cited. The bird’s row of the list names no leaf of the Key (the Key sets the genus as “P.” and the species word as “cassini”). Further headings of the bird stand in texts that the list of held books marks as catalogues and that are no volumes of the build: the British Museum’s Catalogue of Birds, vol. 12, leaf 732 (“2. Peucaea cassini.”); Ridgway’s Birds of North and Middle America, part 1 (1901), leaves 288 and 289 (“Aimophila cassinii (Woodhouse).”); the Reports of Explorations and Surveys, vol. 10 (1855), leaf 726, “Peucaea cassinii, Baird”, with a description and, under it, some sentences on the bird’s song in flight and the country it was met in. Every other line the look names is another bird’s heading (birds under other genera named for Cassin, among them Cassin’s Purple Finch; other sparrows under the genus’s older names in the catalogues, in Fisher and in Elliot) or a line of an index or of a list. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

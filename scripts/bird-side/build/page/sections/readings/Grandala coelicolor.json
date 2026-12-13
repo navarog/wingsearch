@@ -1,0 +1,756 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male grandala is an intense dark blue, with blacker wings and tail. The species lives mostly at great heights in the Himalayas and on the Tibetan Plateau.",
+   "key_sha256": "44858cec68fce9a9ac7c3cb2e703bfe84b6abce5098412b84a7d88458cb54013",
+   "note": "The grounds say \"intense dark blue […]\" and \"existing primarily at […]\". \"Mostly\" keeps the hedge of \"primarily\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 marvels that so beautiful a bird should live on the lofty, snow-clad ranges of the Himalayas.",
+   "key_sha256": "da204bdaa7c3f613256f57eefbd5f524240efb4500ad695a1c3cadf633f29f5a",
+   "note": "The book asks \"Who for a moment would suppose that this beautiful bird is an inhabitant of the lofty snow-clad ranges of the Himalayas\". The book (Gould, Birds of Asia, 1850–83) and its years match the line.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says that it never leaves those icy regions, and that the temperate valleys hold no temptation for it.",
+   "key_sha256": "ee170726f61c6f0eace91ea9999995f10879acc8126ebd520d28860e09f178e2",
+   "note": "The book says \"it never leaves these icy regions, neither the temperate valleys nor the hot terai having any temptation for it\". Leaving out the terai is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1850–83 calls the male’s body feathers a rich, shining blue; his wings, tail, bill and feet it calls black.",
+   "key_sha256": "c2ab0c8059c953be2246f8beacc0eabc5652457d7e38d9cc7dc44be27b07a7ba",
+   "note": "The book says \"body-plumage of the […] rich, shining, lazuline blue; the wings, tail, bill and feet being black\". Leaving out \"lazuline\" is no fault.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book notes that now and then brilliantly coloured birds are found living in regions so high that snow covers them almost always.",
+   "key_sha256": "fa4f922c002fa4fc553a3edefd3702a6a0ed7dfa43c591bbd898d89884dd8b4b",
+   "note": "The book says \"we occasionally find brilliantly coloured birds inhabiting regions so elevated that they are almost perpetually clothed with snow\". The hedges \"occasionally\" and \"almost\" are kept.",
+   "rests_on": [
+    "snow1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grandala’s body is 19 to 23 centimetres long.",
+   "key_sha256": "6e33644f52d93483db6bb876166d690bdce1c4a6d1a375a3e367e32183e7a322",
+   "note": "The grounds say \"The body length […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives its weight as 38 to 52 grams.",
+   "key_sha256": "7a851edbdb350389ee2a0c2d6655f938f2d837d2c3254a76cd34960e0feec0c8",
+   "note": "The grounds say \"it weighs from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is greyish brown. Her underparts are finely streaked with white, her rump is greyish blue, and her wing feathers are white at the tip and on the underside.",
+   "key_sha256": "6ad4bd994e4f9c8a17a5315b3dd307b8f8a2b3cc7cd18ffd54fa7e907d6ed26f",
+   "note": "The grounds say \"greyish-brownish with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are feathered much like females, but their rump has no bluish tint.",
+   "key_sha256": "674617f96479d3ece08854b46d381ed4d2a316b540755704a2f111bb44f12f45",
+   "note": "The grounds say the plumage is […]\". Leaving out the upper tail coverts is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 describes the female as brown all over, streaked with white on the head, neck, upper back, chin, throat and underside.",
+   "key_sha256": "8ff269334b97603295cf85ef14b1922532926d6149c9a350cece2128816830f7",
+   "note": "The book says \"the entire plumage is brown, striated with white on the head, neck, upper part of the back, chin, throat, and under surface\".",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives her a broad white band across the primaries and secondaries (wing feathers), near their bases; her bill, legs and eyes are as the male’s.",
+   "key_sha256": "d66325ad054c3e78255b87a21ec5f67bf49428156830983beee859eb1c159273",
+   "note": "Gould: 'a broad band of white crosses the primaries and secondaries, near their bases; the bill, legs, and eyes are the same as in the male.'",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is partly a migrant, by altitude: for the winter it descends to between 2,000 and 4,300 metres.",
+   "key_sha256": "df27f316384ae731b931af57b3b68fa8e8660d7ab671260dbce05af05f20e4bf",
+   "note": "'a partial altitudinal migrant … descending to 2,000 […]'; the span and unit match.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, orchards are among the places where one can find it.",
+   "key_sha256": "b4abb9e187d6feb9e968a9c7dd277b24cffc9adfa0d0023067c5be1c53fca964",
+   "note": "'in winter, when […]'; 'among the places' adds nothing beyond the source.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says that it frequents the most rocky and barren places, as the rock thrushes and the stonechats do.",
+   "key_sha256": "ef103a2e09c2df96fcd3ee34d960f9f6a00a240e55da7c470bbd626afbb6a6fa",
+   "note": "Gould: 'like the Rock Thrushes … and Stone Chats …, frequents the most rocky and sterile places'; 'barren' is a plain rendering of 'sterile', and the book and its years are named correctly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and also small fruit, for example Vaccinium berries.",
+   "key_sha256": "433b900f79204df6123a7b3027e804bf8aa05471f718d24ffb4b16e717df4f99",
+   "note": "'they feed on […].'",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In two long words, it is an insectivore (an insect eater) and a frugivore (a fruit eater).",
+   "key_sha256": "766d3d56254bd8f40617c8fe53e8aec6b582cb0e1e8b67a457ca7b23b53ba77b",
+   "note": "'It is an […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grandalas nest in summer at heights of 3,900 to 5,500 metres, among high alpine meadows and scrub.",
+   "key_sha256": "143fff691fda2671bc01c9089c0a5814f6206f1c86500add2ceb6afeb514ef23",
+   "note": "'breeding in high […]'; 'nest' is a plain word for breeding here.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two eggs are what Wikidata calls a litter size of 2. The source it names is a work on how the clutch size of birds varies across the world.",
+   "key_sha256": "ba5111b1e5ebb22e0a20e9af6a8b9012ebad0df9cb041587ec10388f1d150063",
+   "note": "Wikidata gives 'litter size: 2', and the work it names is 'The worldwide variation in avian clutch size across species and space'; the line describes that source fairly.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grandalas are social birds.",
+   "key_sha256": "7b0f5c09a9ab12720f2d6f2b823969b3220bffb5c0084395a6878f8b2bf5ba01",
+   "note": "'Grandala is a […].'",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual sounds are written down as dew-ee and dewee.",
+   "key_sha256": "1edb29a92e8de98c8c436d827f1d9417df234ef5f56df939d6b23c7e465dd6c8",
+   "note": "'Birds usually make […]\"'; the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land in the list is filled whole, though the sentences place the bird in the Himalayas and mostly at great heights. Of India, only the five parts that one sentence names are filled, and of China, only Tibet.",
+   "key_sha256": "9f312234f5ecb2e042446a314b217d12e49a1cacb2c8121948c86bd7ca8faf35",
+   "note": "The map fills whole lands. In India it fills the five parts the India sentence names (Kashmir, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh), and in China only Xizang (Tibet). The sources say the bird is 'primarily at high […]', which carries 'mostly at great heights'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in Nepal, Bhutan, India and Myanmar, in Tibet, and in other parts of China as far north as south-east Gansu.",
+   "key_sha256": "b7621640b0ef24b75106fbe0f925cfe548a1d145359059339782021ad2eaf532",
+   "note": "This restates 'found in Bhutan […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within India the bird is found along the Himalayas: from Kashmir, by way of Himachal Pradesh, Uttarakhand and Sikkim, east to Arunachal Pradesh.",
+   "key_sha256": "fd3f0e45706fdaf91ed9c800cccd2c96ad4e2237408aaefd94122f00f576535b",
+   "note": "This follows 'In India it […]'. Leaving out Nepal and the valleys is no fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 reports a Mr. Blyth: the bird occurs in Simla, and probably frequents the whole of the high Himalayas, from east to west.",
+   "key_sha256": "4aa82f2acbb9dbe0ae4bd4231e34062cca61de909bcb9ca7d2c8c141382a2691",
+   "note": "'Mr. Blyth states that it occurs in Simla, and probably frequents the whole of the elevated portions of the Himalayas, from east to west'. The hedge 'probably' is kept, and Gould's Birds of Asia 1850–83 matches.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is a common bird along the Himalayas from Kashmir to Arunachal Pradesh, and yet no scientific study of it has been carried out.",
+   "key_sha256": "508c618f43a436e8ab092f226ad769f1302d9e93fe0f5f7af1893f78ebc08cd6",
+   "note": "The grounds say only 'common bird in […]' without naming the region. The line ties 'common' to the Himalayas from Kashmir to Arunachal Pradesh, which the grounds do not clearly carry.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 says it is never seen in the wild except by people who cross the lofty passes or climb into the alpine districts of its mountains.",
+   "key_sha256": "9af31fa380378d265416f14f8ae73dc638183505c67367fdf8c61c14bd6d743c",
+   "note": "'never seen in a state of nature, except by those who traverse the lofty passes, or ascend the alpine districts, of the magnificent range of mountains which afford it a congenial habitat'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the book of 1850–83 would not describe at length how male and female differ in colour: the eye, the book says, will see it at once in the drawing.",
+   "key_sha256": "6c1bed9afed7d039780920f162d6807227ace50af03d1b1f6355104d26c873c7",
+   "note": "'these differences will be readily seen on reference to the accompanying drawing; I need not, therefore, trouble my readers with a lengthened description of what the eye will at once detect'.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s plate shows the two sexes at the size of life.",
+   "key_sha256": "f132ed44cf464beaaaf0f89abd1892f4f24af336c53e3bef1f3880f89cc2f843",
+   "note": "'The Plate represents the two sexes, of the size of life.'",
+   "rests_on": [
+    "plate1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 made its figures of this bird from fine specimens, for which its writer thanks two brothers, Robert and Hermann de Schlagintweit, well known for their science among the lofty alpine regions of Europe and Asia.",
+   "key_sha256": "744a0864db495534b86143dc936c00f4d7170f3594123e24bc42e53c32b04701",
+   "note": "'indebted to the brothers Robert and Hermann de Schlagintweit (whose scientific reputation, acquired among the lofty alpine regions of Europe and Asia, is too well known...) for the fine specimens from which my figures were taken'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1850–83 calls the bird the Celestial Grandala, and spells its scientific name Grandala cœlicolor.",
+   "key_sha256": "b3274f1101b36b1459945018aa10e7c8ab9c45cf1b93ee04d1e74240132e11a8",
+   "note": "'GRANDALA CŒLICOLOR, Hodgs. Celestial Grandala.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grandala is one of the thrushes: its family is Turdidae.",
+   "key_sha256": "5086f4b02d46971318128974ef37176c3d8e78628a776862d6b4abad7b2f0ce1",
+   "note": "The grounds say \"a species of […]\", which is what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other species shares its genus, Grandala.",
+   "key_sha256": "52af936cafbad9a1b14415a3fe68850d34b21e3c9986a450f98eeda56ddf80d5",
+   "note": "The grounds say \"It is the […]\"; the line puts this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Grandala”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q2342558, as it stood on 21 August 2026: no wingspan. Gould, 1850–83, vol. 4, the passages of the bird’s account that were kept (an unnumbered page): no measure of the bird.",
+   "key_sha256": "d530f5eb93a088435ce5ba67d2b046037f4f981bdd294f9647626b35a9076a14",
+   "note": "No sentence, list or box of the article gives a wingspan. Wikidata has no P2050, only a status, a litter size and a mass. Gould's kept passages give no measure; \"of the size of life\" speaks of the plate, not a measure."
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Grandala”, the revision of 15 November 2026: no sentence speaks of either; one calls the bird common. Wikidata, item Q2342558, as it stood on 21 August 2026: a status, a weight and a litter size, nothing on either. Gould, 1850–83, vol. 4, the passages of the bird’s account that were kept (an unnumbered page): nothing on either.",
+   "key_sha256": "9a61f60b62bbd837c0944c517896ada73f46f98a9c9dd3d58db548519888aacc",
+   "note": "The article names no threat or trend; it calls the bird \"a common bird […]\". The box's \"Least Concern\" is a status, not a threat or a trend. Wikidata holds only a status, a mass and a litter size, and Gould's passages say nothing on either."
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “berries” are Wikipedia’s words.",
+   "key_sha256": "00d8f249a3e54351b06a9ec437d03cc7d3528ca48d24b64f5d9d7b6d67765b10",
+   "note": "Both words stand in \"they feed on […]\". The picture under \"insects\" is described as a scarab beetle and judged a stand-in, which the line says.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. The book of 1850–83 names the Himalayas, which are mountains, and Simla, which is no area of the map: neither is drawn. India is filled only in the five parts that a sentence names, China only in Tibet; Gansu, named as the northern end of the range, is left plain.",
+   "key_sha256": "d68ee82cffd887fe7226a3061f9381dc7edb54528d6861be72a8336139273880",
+   "note": "The map's list (Jammu and Kashmir, Himachal Pradesh, Uttarakhand, Nepal, Sikkim, Bhutan, Arunachal Pradesh, Xizang, Myanmar) matches the line: five Indian parts named by the Distribution sentence, Xizang for Tibet, and no Gansu. The book's \"Simla\" and \"Himalayas\" have no fill on the map.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:Distribution/p1/s2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kashmir”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d322cacd1ef4789d8d44c9467aac89ba1a5a143b3923305b974812235cbc9b6d",
+   "note": "\"In India it […])\" names Kashmir as the western end of the bird's range in India. Indian Kashmir lies in Jammu and Kashmir, though the sentence speaks only of the Kashmir valleys, not of Jammu.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Himachal Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Himachal Pradesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7e614b34a35e7a29e130e65f2851c7afd9196b122747c1157587e8055e417d8b",
+   "note": "\"In India it […] ..., Himachal Pradesh, ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uttarakhand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uttarakhand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4ae9640ba3d1ebb5ac5ad3afb81e551a4cfb1be11d552b3fa5dcc208afa2f8cd",
+   "note": "\"... Himachal Pradesh, Uttarakhand […] ...\" in a sentence that begins \"it is found\" names Uttarakhand as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ccf890b61d1caf07d851dcd3cee5cc0c228a5f44a092207324e5bd5322a8086",
+   "note": "\"It is found […]\" says plainly that the bird is found in Nepal.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sikkim” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sikkim”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b8010f1bcd06aeb1a83ba11a4b0485e3feb3ba3923153e3ca54c3538a8516c5b",
+   "note": "The sentence lists Sikkim among the places where 'it is found', with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bhutan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bhutan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3c104a3df194c3ce61e120a21f35f11083ed1e7ace51251056f87ca0eabf9c72",
+   "note": "'It is found […]' names the land plainly, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arunachal Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arunachal Pradesh”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "79502175fc27a0af0838177bf9551c198febbeecc6b51ce4ba3e2c7d0232d740",
+   "note": "'found in the […]' puts Arunachal Pradesh inside the range, at its east end.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tibet”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2710efe14e6b6d90325dc33d27420e8e4ddf2ba46ddc45c8764820c503ed563a",
+   "note": "'as well as Tibet' is among the places where 'it is found'. Tibet is the same land as Xizang.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fb99d15eeed6a22ecfe9c3ea38b37e82b48b580211e79c9dc66817c9920b5270",
+   "note": "'It is found […]' names Myanmar plainly as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue feathers, high in the snows",
+   "key_sha256": "b50996a59302bf85f98764ab84f7243430ed3f80cdaa09dec941988e38376431",
+   "note": "The male is […]' and the bird lives 'at high to […]'. Gould places it on 'lofty snow-clad ranges' and says it 'never leaves these icy regions', so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "range1",
+    "range1",
+    "size1",
+    "snow1"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "ed9511df877211ee456303552b45e8da0ad8ca0d6332d881e5bf7a61e951ef27",
+   "note": "Wikidata gives 'mass: 46 gram', marked as adult weight, so 'How heavy' fits the figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult bird.",
+   "key_sha256": "d1b21a6e5c9bb94e7e26dcfb5f56e38b472c786bdebb7c2e700521842f7d1f2c",
+   "note": "The figure is Wikidata's 'mass: 46 gram', with the role 'adult weight'.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e66b05a10b748d9a6e0099686b34c8d1c4d180e54c97f5f124e88d4280130f5",
+   "note": "The part gives body length (19-23 cm), weight (46 g; 38–52 g) and the plumage of male, female and young, all of size and look.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "look2",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "dfa62311b4de6745c5731b64b612865189b111fd4fa34407d3ad033d5139e7d6",
+   "note": "Wikidata's 'litter size: 2' is sourced to a work on 'avian clutch size', so 'Eggs in a clutch' names it fairly.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ee3ebcb4026163f00bcf7ed74df9475e62f6990e8cd62b675fc009eed4424721",
+   "note": "Wikidata's item gives \"litter size: 2\" with a named source, and the page shows 2 under \"Eggs in a clutch\", so calling it Wikidata's figure claims nothing more.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\" and the page shows \"bowl\", so the label matches what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "56edfba196898955585cb87ac07b5076303d8e2fc575842234dff937d346c67b",
+   "note": "Under the title stand \"Grandala is a […]\" (behaviour) and \"Birds usually make […]'\" (voice), so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the region it describes, the article calls the grandala a common bird; and yet, it says, no scientific study has been carried out.",
+   "key_sha256": "320874c3d48399c091bf0aba4fee290d228a5da304c1e35a5f06633957ca8743",
+   "note": "The ground says \"Though grandala is […].\" The line keeps \"common\", ties it to \"that region\" and gives the same contrast with no added scope or hedge lost.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The article names two sounds that the birds usually make.",
+   "key_sha256": "c461524dac9c6efb69bd6229f8b789765e03010020bfa70f70ee131a5a45c2b4",
+   "note": "The grounds say \"Birds usually make […]'\": two named sounds, and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Grandala coelicolor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2b94229156625b675932de7eb063dfc56a08de3ff4b65d3940f5fd85557821cd",
+   "note": "The title stands over \"Grandalas are social birds\" (behaviour) and the two sounds the birds make (voice), so it claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  }
+ ]
+}

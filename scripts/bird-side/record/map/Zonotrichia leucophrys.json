@@ -1,0 +1,49 @@
+{
+ "bird": "Zonotrichia leucophrys",
+ "fills": [
+  {
+   "area": "CA-NL",
+   "kind": "breeds",
+   "words": "Breeds from Newfoundland and Labrador northward",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-region-northern-canada",
+   "kind": "breeds",
+   "words": "northern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "the western United States",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "almost every portion of the United States",
+   "why": "the book met the bird there in early spring and autumn, and the main part of the United States is already filled, under “Breeds”, for a sentence of Wikipedia’s",
+   "fact": "nd1"
+  },
+  {
+   "words": "beyond the Texas",
+   "why": "a limit that the birds pass in autumn, not a land the book gives the bird",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Magdeleine Islands",
+   "why": "islands; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

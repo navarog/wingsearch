@@ -1,0 +1,1077 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On each side of its neck dangles a wattle of pinkish red: the bird’s distinctive mark.",
+   "key_sha256": "f52888777c4568265787eda5d90c11201fb2a3819aed5f98ac216daf0defd7d8",
+   "note": "The grounds give 'distinctive pinkish-red wattles' that 'dangle ... on either side […]'. Calling them 'the bird's distinctive mark' can be read as its one defining mark, which the grounds do not say.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it the Wattled Honey-eater, and says the colonists called it the Wattle Bird. Under the eye it describes silvery white, behind that a bare flesh-coloured spot, and below the spot:",
+   "key_sha256": "c88e1edfe0c1fae9f0d48290cde78d7669e6768c1567e39c6ece249569bb6787",
+   "note": "Gould 1848 gives 'Wattled Honey-eater' and 'Wattle Bird of the Colonists'. It describes 'space under the eye silvery white, bounded behind by an oblong naked flesh-coloured spot, below which is a short pendulous wattle'.",
+   "rests_on": [
+    "H:s",
+    "name8",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s wattles are much less prominent, and its eyes are brown. A grown bird has red eyes.",
+   "key_sha256": "4647238cfbe57be1fc3037d0890b635d580cbbb8291f58fbc797625d23c442f0",
+   "note": "The grounds say 'Juveniles have much […]' and 'It has ... red eyes'.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 33–37 cm",
+   "key_sha256": "4b6b3487657543cf873a7d49801ed64521b1a7299e8891521576ee415e317be7",
+   "note": "The sentence gives '33–37 cm ... in length'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 100–120 g",
+   "key_sha256": "f46d9de9c47d543a913418388c5dea01fdeb61b3f19e0c6327b4a115e3226d0d",
+   "note": "The sentence gives 'an average weight […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are mainly grey-brown. The chest is streaked with white, and low on the belly is a large patch of bright yellow.",
+   "key_sha256": "c0b1abd5f7828f968ba2a8507e3fc13c091bb5103a226c462b71eba25aa69865",
+   "note": "The sentence gives 'mainly grey-brown plumage', 'white streaks on […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the honeyeaters of Australia only the yellow wattlebird is larger. Of all the world’s birds that feed on nectar, it ranks among the largest.",
+   "key_sha256": "48e3c32db670c8add743a9859d40944cbf7dfa9d5a3d64b8295c001fe4b1026b",
+   "note": "The grounds say 'second largest species […]' and 'one of the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most common habitat is open forest and woodland where eucalypts are generally the main trees. Forests with plenty of shrubs or grass under the trees hold more of them.",
+   "key_sha256": "316d2f7dd6d7551acee66a85719f95941c0f6716835059087526e7c051beecd0",
+   "note": "The grounds say 'Open sclerophyll forest […]' and 'more common in […]'. The hedge 'generally' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns it is plentiful: in gardens, parks and reserves, on golf courses, in orchards and vineyards.",
+   "key_sha256": "5877f4d0c89587a7aaae7ba20ceeaa74b6e6178e7e3172fce23965f3ffed12ba",
+   "note": "The sentence says 'Within urban areas […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it goes: up to 1,900 m",
+   "key_sha256": "ebf7fe08b5151b8452e21f3f11274482afa56a383a9040eec7e2cdb0bc0f14f9",
+   "note": "The sentence says it 'has been found […] ... above sea level'. The figure and its 'up to' match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food. It looks for it mostly in trees: it climbs along the branches, not the trunk, and pushes its bill into the flower-heads.",
+   "key_sha256": "d231511d50dc19b432364c2a40d5e835ab0746b9f193aa1f1089732ed3ff0e51",
+   "note": "The ground says 'predominantly a nectar […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually catches insects, with other small creatures, by hawking: taking them on the wing. Berries and other fruit are eaten as well.",
+   "key_sha256": "f6adbeb2dca8f6e127d56e5e862e0404a9099a0234bd9ef7df033081298b5e34",
+   "note": "The ground says 'takes insects and […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill’s length, on average: 23.5 mm",
+   "key_sha256": "117467ee67b6d2bdea380191210a3656465bde614597cc9036d8961156bded30",
+   "note": "The ground says 'average dimensions of […] ... long'. Number, unit and the 'average' hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "brush",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tongue’s bristled part: 17 mm",
+   "key_sha256": "0ef372f5ec1b36f4ed42824d0aeb27df13868bf5832e6c9b13bf37412481e892",
+   "note": "The ground says 'a 17 mm ... long segment bearing […]'. The figure is the length of the bristled segment, as the name says.",
+   "rests_on": [
+    "wp:Feeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tongue can stretch well past the bill’s tip. Its end is split into a kind of brush, whose bristles, more than a hundred of them, soak nectar up.",
+   "key_sha256": "2fbeb369fef44b431c22eda51b9c5211b17c19326d0fd929a945ae65fd948005",
+   "note": "The ground says 'can extend well […]'. Dropping 'capillary action' is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until hatching: 16–21 days",
+   "key_sha256": "193a9858cfb2163934757fc8d91f46b1e8fa519c63f8127c2991496ab7b268d4",
+   "note": "The ground says 'They hatch after […].' The figure matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest has the shape of a cup. Sticks and leaves make the walls; the lining is bark, grass and hair. It sits 2 to 16 metres above the ground, usually in a fork of a tree’s branches, and the tree is generally a eucalypt.",
+   "key_sha256": "16474f83a123f82ccbfed6db10289bdd31f4d1c3f8e5c206bf1a9ce71b773668",
+   "note": "The ground says 'cup-shaped ... from sticks and […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book found nests on the level branches of Angophoras: large and round, made of small sticks and lined with fine grasses.",
+   "key_sha256": "907170e86197788f8e0bb6af0edb6243dda80f352df3890a2b57ebd59530c0fa",
+   "note": "Gould's 1848 book says nests 'placed on the horizontal branches of the Angophoræ ... of a large rounded form, composed of small sticks and lined with fine grasses'. The line leaves out that these were his own Upper Hunter nests and that Gilbert's Western Australian nests were unlined; that is an omission, not a claim against the source.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pinkish with spots of pale brown and lavender, and measure 33 mm by 22 mm.",
+   "key_sha256": "03ffcec32cb718b7ada665b46e92ae44c14f9f2604304497b28710b8076da587",
+   "note": "The grounds say 'pale brown- and […]' and 'measure 33 mm […]'. Colour and size match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Normally both parents sit on the eggs. Once hatched, the young need 15–20 days to fledge; then both parents go on feeding them for 2–3 weeks more.",
+   "key_sha256": "e901d7491f58fc018d96d8fbcef95d3ae7c34526728d08e61278193689e81422",
+   "note": "The grounds say 'normally incubated by […]' (hedge kept), 'fledge 15–20 […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting takes place from July to December, and now and then outside those months when conditions are good. An 1848 book says it breeds in September and October.",
+   "key_sha256": "cde4ec5ec640f4a3a97aab5f6f5a0b305cc6649575dc0e05a396a6ed5dde174b",
+   "note": "\"nesting taking place […]\" matches the line. The book says \"It breeds in September and October\" (Gould, 1848).",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is territorial and aggressive. It defends its nest and its food from other birds: it calls at them, snaps at their tails or flies at them.",
+   "key_sha256": "b6bf42746d6f2c52bab63d3c71ca7af3d23a278459d108c3ce6ac5bc0619a68e",
+   "note": "\"Aggressive and territorial … defends its nest […]\" and \"either calls at […]\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can mob and chase birds larger than itself too: the Australian magpie, the laughing kookaburra, crows, ravens and currawongs, and even small birds of prey.",
+   "key_sha256": "a47a25b8fadb1a70b1387c0c8f98bd75b0a85d41d1b266f92fe3618f904a5ad5",
+   "note": "\"red wattlebirds can […] … currawongs … crows, ravens, the […] … and even small raptors\" carries the line. The line keeps the hedge \"can\" and lists only birds the source names.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding it lives alone, as a pair or as a small family group. For the winter larger groups form: as many as several hundred birds together.",
+   "key_sha256": "14b5a3a1d3942c91d59a7f04998741c4b3963783d38dbd41d5b961555795bc25",
+   "note": "\"found in pairs […]\". \"As many as\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is noisy, with a whole range of raucous calls. A pair appears to duet, above all where there is food: he cackles loudly and she whistles.",
+   "key_sha256": "c3a75617563d89ff3ab6279938cd95c85108cc476ee7a713175049a891eb9983",
+   "note": "\"producing a range […]\" and \"Pairs of birds […]\". The hedges \"appear\" and \"particularly\" are kept.",
+   "rests_on": [
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has it utter, with its throat puffed out, “a harsh disagreeable note”.",
+   "key_sha256": "a8b3a84e5108782357b81eda205bd086f741e1d46a7dbf236f2a5e28bd7c183e",
+   "note": "The book says \"it utters with distended throat a harsh disagreeable note\" (Gould, 1848). The quotation and the paraphrase are faithful.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales, South Australia and Western Australia are each filled whole, though the 1848 book speaks of the southern portion of the continent. Its “Southern … Australia” is drawn as South Australia. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9bc90ce0b82f86a8a26dd3fe37af3c9158fd0c0093d9eae38e262cd904b89c7a",
+   "note": "The legend fills South Australia, Western Australia and New South Wales under the book's words \"equally as abundant in Southern and Western Australia as in New South Wales\". The not-drawn list includes \"the whole of the southern portion of the continent\" and the other named places, so the line describes the map correctly.",
+   "rests_on": [
+    "habits1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to southern Australia: the south-west of Western Australia, South Australia, Victoria, New South Wales, and Queensland’s south-east.",
+   "key_sha256": "688ab968393b27980a171478a7465f1368eb0ff6fcd16024c07a5f0593281601",
+   "note": "\"native to southern Australia\" and \"found in southeast […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tasmania the yellow wattlebird takes its place.",
+   "key_sha256": "7ec0d5a9799fa87902924ca75c6029d611f20baf903cc35b8b147a84b0afebcc",
+   "note": "\"The yellow wattlebird […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1848 book says it does not live in Van Diemen’s Land, as Tasmania was then called, and that nobody had yet found out how far north it went.",
+   "key_sha256": "a44f42b2b78395f33d0c6e2469f229815dc62a6198fa96509355903de8676a22",
+   "note": "\"it does not inhabit Van Diemen’s Land\" and \"how far it may extend to the northward has not yet been ascertained\" carry the rest of the line. The gloss \"as Tasmania was then called\" is not stated in the grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range it seems to stay all year, but little is known of its movements. It seems to travel to where banksias and eucalypts are flowering, to feed.",
+   "key_sha256": "ee8ef73c27107f12142fbfb5ff330d8057c8e29b722972b0c893ef871ccdb1fa",
+   "note": "\"appears to be […]\", \"movements are poorly known\" and \"appear to move […]\". The line keeps the hedges with \"seems\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stray bird has reached New Zealand only rarely: there are two confirmed records, from 1865 and 1885, and an unconfirmed report from 1938.",
+   "key_sha256": "6fbcf8600de2bba1bd219139101044fa10c96b1d3c57fa7ab03799fb9eb1986f",
+   "note": "\"a rare vagrant […]\" carries the two confirmed records and the unconfirmed report.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clearing of land and undergrowth harms it, and it has vanished from some places changed in that way. All the same it lives over a wide range and in large numbers, and its decline is not rapid.",
+   "key_sha256": "d9cc80606db769763c64298b2a8a600d060a0277801a846b1c3847e09c1487ff",
+   "note": "\"adversely impacted by […]\" and \"occur over a […]\". Leaving out the Least Concern status is no fault.",
+   "rests_on": [
+    "wp:Interactions_with_people/p1/s1",
+    "wp:Interactions_with_people/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cats and dogs regularly kill red wattlebirds, and cars hit them on roads.",
+   "key_sha256": "780c9362c2847df5c4ed6bc5da5186285748651a327ea2514bb80ef49ffc0213",
+   "note": "\"regularly killed by […]\".",
+   "rests_on": [
+    "wp:Interactions_with_people/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once shot it widely: to eat, for sport, or because they thought it a pest in orchards or vineyards.",
+   "key_sha256": "b83a069c33f3a7f9ea392d5a1617bd8f55bd3cea47a08d527e5615579907964f",
+   "note": "\"it was shot […]\". The past tense carries \"once\".",
+   "rests_on": [
+    "wp:Interactions_with_people/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the holly-leaved banksia it goes for the yellow flower-heads. They hold much more nectar than the older, red ones.",
+   "key_sha256": "1b8555a6874cb949679d83fe646a8ddc70f251fc2699f3e1759c944ef6eaf955",
+   "note": "\"seeks out yellow […]\". \"Older\" is a plain word for \"more mature\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then red wattlebirds raid orchards and vineyards. They pierce the fruit, grapes, figs or olives for example, and take out the juice or the flesh.",
+   "key_sha256": "3929e2d570ed9a8843b936c8611c7b02cadcfad2b832583a18f4537fe33fda28",
+   "note": "\"On occasion, red […]\". The line's examples are all in the list.",
+   "rests_on": [
+    "wp:Interactions_with_people/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young get manna to eat, which is plant sap that has crystallised. They get insects too: flies, bugs and beetles, for example.",
+   "key_sha256": "996b77d698f50af85d01af5e63b81fa8eb2990022d680dbfa8fcba3d562e9ceb",
+   "note": "\"Young are given […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s10"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first description of it was printed in 1790, in a journal by the surgeon John White. There it is the “wattled bee-eater”.",
+   "key_sha256": "46cb171599fae0c5124af959c18544e98c14d84923c67a18da947f2c193d2d58",
+   "note": "\"first described as […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name joins Greek words for “flower” and “enjoy” with carunculata, from a Latin word for a small bit of flesh.",
+   "key_sha256": "37ec5dafa27547c3b24fb999b0da049aaeb4131f7d99524561fdbb5df97db288",
+   "note": "\"generic name derives […]'\" and \"carunculata ... derived from caruncula […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south-western Australia the local indigenous people gave it names that sound like its calls. Djoongong, doongorok, durdal and wodjalok are four that were recorded.",
+   "key_sha256": "5c6051f41272c509d18ec5d89a279b7fad95bb90d9e93423be1ab8422c744215",
+   "note": "Grounds: names given by local indigenous people in southwestern Australia were onomatopoeic, and 'Names recorded include […]'. The line lists those four and adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been called chock, what’s o clock, muttonbird, barkingbird and gillbird.",
+   "key_sha256": "07a3a75241ec50d589f70913ac21d4e9abc507be94a7c7c784e42c123ea964ab",
+   "note": "All five names (chock, what's o clock, muttonbird, barkingbird, gillbird) stand in 'Other common names include …'. Leaving out gilly warbler and butcherbird is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red wattlebird”, the revision of 26 August 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q607540, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none.",
+   "key_sha256": "a8563ea7d0b09123d29b1d6c9183104039c04a25175c6e6903b5d4de5c559529",
+   "note": "No sentence, list, caption or box of the article gives a wingspan. The Wikidata reader covers P2050 but the item has no such statement, and no Gould passage gives one."
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are Wikidata’s figures; the male’s is the larger.",
+   "key_sha256": "9dbdcb857ed49ac43d38e1fabe9fd515c1a2fec7cbee7349136b8930d9519f3c",
+   "note": "Both weights (114 g male, 99 g female) are Wikidata P2067 statements, and 114 is larger than 99.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three words are an 1848 book’s: it has the bird searching among the flowers for this food, and eating berries occasionally. A beetle stands for “insects”.",
+   "key_sha256": "3cbc8f2683149eac98aef1e9f735869dc22f4d24c2e423dd2d87062c269fd4f0",
+   "note": "Gould 1848: 'searching among the flowers for its food, which consists of honey, insects, and occasionally berries'. The insects picture (a scarab) is held as a stand-in.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "That part of the tongue bears around 120 bristles.",
+   "key_sha256": "e2b468f5de09c5b3d025726022ea2ac842adb07c3d12e3c1ad074fc35ef6e8f2",
+   "note": "'a 17 mm long segment bearing […]': 'around' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s11",
+    "wp:Feeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the whole of the southern portion of the continent”, and the map does not draw it: a part of the continent told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "5ef219508499706e74821097887373b8cffd3359718fba58e31b96636f2236d8",
+   "note": "'the whole of the southern portion of the continent' is a part of the continent told by a direction, not a named area of the set.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it does not inhabit Van Diemen’s Land”, and the map does not draw it: the book says the bird does not live there.",
+   "key_sha256": "9f9c7fe701185167204843031a8af59caf98a0d329d4e14137d819640f0c9c6d",
+   "note": "Gould: 'it does not inhabit Van Diemen's Land', so the book says the bird does not live there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “all the high gum-trees around Adelaide, in most parts of the interior”, and the map does not draw it: a town, and a stretch of country told by where it lies; no area of the map’s set has either name.",
+   "key_sha256": "f6e8d9dc1a3f1950a1994495129687e82500c9a668e74e7004d59584957d722a",
+   "note": "'around Adelaide' names a town and 'in most parts of the interior' a stretch told by where it lies; neither is a named area.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Upper Hunter district”, and the map does not draw it: a district; no area of the map’s set has that name.",
+   "key_sha256": "5789c41f1143521cfd0d2ef014a5f3a5587ff77af19f88b59bd00ae22d570c92",
+   "note": "'The nests observed by myself in the Upper Hunter district': a district, not an area of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales, South Australia and Western Australia are filled from a book of 1848; Victoria, and with it the Australian Capital Territory, for sentences of Wikipedia’s. Each is filled whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania is left plain too, where the yellow wattlebird takes this bird’s place. New Zealand, where it is only a rare vagrant, is not filled.",
+   "key_sha256": "7f241f29646f7e90b18b466fc175d1bc8cf0ff8650ffa6fed78f2b1194ad844d",
+   "note": "The grounds carry each part. Gould names South, Western Australia and New South Wales; Wikipedia gives \"found across Victoria\" and the ACT, and \"southeast Queensland\" and \"southwest Western Australia\". \"The yellow wattlebird […]\" and \"a rare vagrant […]\" match, and the map's Lives list agrees.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “equally as abundant in Southern and Western Australia as in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05bcb3d09240b84ea51ee216b846c60bac61d0395d88205692fcb34243228204",
+   "note": "\"equally as abundant in Southern and Western Australia as in New South Wales\" pairs \"Southern\" with colonies, so it names South Australia as a place where the bird is abundant. Gould may mean only part of it, which is allowed under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “equally as abundant in Southern and Western Australia as in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "55aa2f257465a2b9e2c5ec0f7df83d40b3d2e703671a9b01a1640dbc3a20147f",
+   "note": "\"abundant in ... Western Australia\" says the bird is found there. The book does not say which part, and filling the whole is allowed under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “equally as abundant in Southern and Western Australia as in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b79da00eb12a00a9a02e32b66ca94a58e60eded914b13b1f1407df701ab29cf0",
+   "note": "\"as abundant ... as in New South Wales\" says the bird is found there. The colony of 1848 was larger than today's state, so the area as drawn holds no land the words do not cover.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "db8cd204e6845ecb1adb9c5590280dbf9e7e262cc0d4a5b8de6cdb53139719bd",
+   "note": "\"It is found […]\" names the state as a place of the bird. The rarity in the northwest does not undo this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australian Capital Territory” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australian Capital Territory”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6010dcd80f39f916c9607a605b7c0bdb72de562a7eb0f60804f876e3ef31227a",
+   "note": "\"In southeastern New […]\" speaks of the bird's movements within the ACT, so it is present there. The sentence is chiefly about seasonal movement, not range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6c8da79ce309a5109c3d4b56a346c30c95c9116ea834ec888d937d6cab08b6c5",
+   "note": "\"classified as Least […]\" gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8462662d008b00f039771aad417ab105dcfc95ae74cf19c24470632a0ad5c76a",
+   "note": "\"they are classified […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Interactions_with_people/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red wattles",
+   "key_sha256": "c3477e89d453cadb8bb91317f3921101bbdae745ecb479f764a9001c1830ca7f",
+   "note": "\"distinctive pinkish-red […] Gould's \"pendulous wattle of a pinky blood-red colour\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s8",
+    "H:s",
+    "name8",
+    "look1",
+    "look1",
+    "wp:Description/p3/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "e82b0ef4c111c328e5046dcc88f0438f74f1bc4de89bf4cea528bfe9ccc94aeb",
+   "note": "Wikidata gives \"mass: 114 gram; sex or gender: male organism; role: adult weight\", which matches \"A grown male's weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "472eac0191be5a81a7cbcc6f15a38d04af2905b3c9d2e34e0e0d164fc80d5250",
+   "note": "Wikidata gives mass 99 gram, marked female organism, with the role 'adult weight', which matches 'a grown female's weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3547b489cde53f26a8d17a0585855cc45a6f841b23a9bc40c13bdcc48c345fcb",
+   "note": "Everything under the title is length, weight, plumage ('mainly grey-brown plumage… white streaks… yellow patch') and rank by size, which is size and look.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above sea level.",
+   "key_sha256": "99e719fecc38f23153a22d0e2954cb68ce259dc92fcbc79c622d0268c854243f",
+   "note": "The sentence says 'has been found […]', so the small line 'Above sea level' matches the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "60fbf17980ea612a9ff01714862eba0c986ff17a47000b3f9a5078f37121f75b",
+   "note": "'A clutch of […] … eggs are normally laid' carries the name 'Eggs in a clutch'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is the normal number.",
+   "key_sha256": "ef5eea12d5de7341f0e9b530a94c299e37a1e67bc3608bf15f8ef9f59c0880e0",
+   "note": "'are normally laid' carries 'That is the normal number', which keeps the source's hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "0622b3cb45ff92dedb7bed139fbb8863f63e9a07405591cf7122a7f60abf5898",
+   "note": "The quotation is from John Gould, The Birds of Australia, vol. 4, 1848: a book of 1848.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f5c4a621e850f4a3730f322a9a9d2006ccadf6ae156fbc05f09224b25e664d1d",
+   "note": "Under the title are aggression and territoriality, mobbing, grouping ('alone, in pairs… several hundred over winter'), calls and duets, and Gould's 'harsh disagreeable note': all behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On each side of its neck dangles a distinctive wattle of pinkish red.",
+   "key_sha256": "f90910385412065f2702df8176ac2934038d81ac1a5678c37727f903a147b2eb",
+   "note": "The grounds say \"distinctive pinkish-red […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1848 book says it does not live in Van Diemen’s Land, and that nobody had yet found out how far north it went.",
+   "key_sha256": "699a2d0204790b3a4c0fcaaabc05cbb4fa622ade7a17dcd8555e563cdb1583ed",
+   "note": "Gould's 1848 Birds of Australia says \"how far it may extend to the northward has not yet been ascertained; it does not inhabit Van Diemen’s Land\". The kind of source and the year match.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "New South Wales, South Australia and Western Australia are filled from a book of 1848; Victoria, and with it the Australian Capital Territory, for sentences of Wikipedia’s. Each is filled whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania is left plain too, where the yellow wattlebird takes this bird’s place. New Zealand, where it is only a rare vagrant, is not filled.",
+   "key_sha256": "13c27a5b8f3828f1fd22afe80f4ab2fbaa99f35b47808ec8cf3c95a567c6a563",
+   "note": "Most of the note is carried: the book's \"Southern and Western Australia ... New South Wales\", \"southeast Queensland\", \"replaces it in Tasmania\" and \"rare vagrant to […]\". But \"Victoria, and with it the Australian Capital Territory\" can be read as filling the ACT as part of Victoria, while the ACT rests on its own sentence, \"In southeastern New […]\"; also, whether the book's \"Southern Australia\" means the land of South Australia is not fully clear.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The red wattles",
+   "key_sha256": "12df991a2ce3be46de746714619fc4d9ad2b63cac2e586778293aeb85bd1338f",
+   "note": "Everything under the title is about the wattles: \"distinctive pinkish-red wattles\", Gould's \"short pendulous wattle of a pinky blood-red colour\", and juveniles' \"much less prominent wattles\". The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s8",
+    "H:s",
+    "name8",
+    "look1",
+    "look1",
+    "wp:Description/p3/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales, South Australia and Western Australia are filled from a book of 1848, whose “Southern … Australia” is drawn as South Australia. Victoria is filled for one sentence of Wikipedia’s, the Australian Capital Territory for another. Each is filled whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania is left plain too, where the yellow wattlebird takes this bird’s place. New Zealand, where it is only a rare vagrant, is not filled.",
+   "key_sha256": "c10a31d8d3a4acc457b68e7975afae743a5df485b11d5a1cf113442d2dc94e71",
+   "note": "The note matches the map, which fills South Australia, Western Australia, New South Wales, Victoria and the ACT and leaves out Queensland and Tasmania. It also matches the grounds: Gould 1848 says \"equally as abundant in Southern and Western Australia as in New South Wales\" and \"it does not inhabit Van Diemen's Land\"; Wikipedia says \"found across Victoria\", \"southeast Queensland… southwest Western Australia\", \"The yellow wattlebird […]\" and \"rare vagrant to […]\". The ACT sentence only says the bird moves to lower altitudes there in winter, but the note claims no more than that the ACT is filled for that sentence.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "New South Wales, South Australia and Western Australia are filled from a book of 1848, whose “Southern … Australia” is drawn as South Australia. Victoria is filled for one sentence of Wikipedia’s, the Australian Capital Territory for another. Of Australia only these five lands are filled, each of them whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania is left plain too, where the yellow wattlebird takes this bird’s place. New Zealand, where it is only a rare vagrant, is not filled.",
+   "key_sha256": "5b66d77ccc58f82927cb1f820003778a67c6027ae54a97161eaa3de44f46240a",
+   "note": "The grounds carry each part of the note. Gould's 1848 book says \"equally as abundant in Southern and Western Australia as in New South Wales […] map's Lives list holds exactly those three plus Victoria (\"found across Victoria\") and the Australian […]; Queensland (\"southeast Queensland\"), Tasmania (\"The yellow wattlebird […]\") and New Zealand (\"a rare vagrant\") are not filled.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "New South Wales, South Australia and Western Australia are filled from a book of 1848, whose “Southern … Australia” is drawn as South Australia. Victoria is filled for one sentence of Wikipedia’s, the Australian Capital Territory for another. Of Australia only these five lands are filled, each of them whole, though the bird is one of southern Australia and the first line below names only the south-west of Western Australia. Queensland is left plain: that line names only its south-east. Tasmania, where the yellow wattlebird takes this bird’s place, is not filled; nor is New Zealand, where it is only a rare vagrant.",
+   "key_sha256": "3d005936f9a09627dc8b8b7cb6cf2601499d15147ba4a59e6d914a492e39f423",
+   "note": "Each part of the note is carried by its grounds. The 1848 book has \"equally as abundant in Southern and Western Australia as in New South Wales […] map's 'Lives' shows exactly the five lands named. The line below names \"the south-west of Western Australia\" and \"Queensland's south-east\", Wikipedia says \"The yellow wattlebird […]\", and New Zealand is a \"rare vagrant\".",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anthochaera carunculata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The three words are an 1848 book’s: it has the bird searching among the flowers for this food, and eating berries occasionally. A beetle stands for “insects”.",
+   "key_sha256": "c1947e30bd6c5d21400787fe2a0e72dac30543c091118f870ddf5a4f16cf7c29",
+   "note": "Gould 1848 says the bird is 'searching among the flowers for its food, which consists of honey, insects, and occasionally berries'. The line keeps the hedge 'occasionally' for berries and gives the right year and kind of source, and the beetle is rightly called a stand-in for 'insects'.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Other birds’ nests are where this cowbird lays its eggs.",
+   "key_sha256": "5b56fbedcc997a31864924fad6a9989ecbd6615e1797cf51f9b7c0c2ed1cad72",
+   "note": "The grounds say \"it lays its […].\"",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Such a bird is called an obligate brood parasite, and every cowbird is one.",
+   "key_sha256": "aba9a33b4ae0857a24fe4df131ce87d1cf16b90e1a14a737959cae3087c3888a",
+   "note": "The grounds say \"Like all cowbirds […]\", which carries both the name and \"every cowbird is one\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The birds that own the nest feed the young cowbird, and their own young lose by it.",
+   "key_sha256": "a877240543a6245e1b5f1f02ec47e7e4e59cfe7aed6ad022eaef771888dd8380",
+   "note": "The grounds say \"fed by the […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "By Wikipedia’s article a male is 20 cm long and 68 g in weight. A female is a little smaller: 18.5 cm and 56 g.",
+   "key_sha256": "e2b865c8849460288e52fa49d8d46999d1dd4393acea1bfc9eb2dbe1bae8b933",
+   "note": "Male 20 cm and 68 g, female 18.5 cm and 56 g, as the grounds give them. \"A little smaller\" fits these figures, and Wikipedia is the right source.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male’s plumage is green-bronze and glossy black.",
+   "key_sha256": "74f63bcd186a48cbf568918c655f8984ec16d3dae141959cb5ba2c9d10329cdf",
+   "note": "The grounds say \"with green-bronze […]\" of the male.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Dull black is the female’s colour; her underbelly and her eyes are brown.",
+   "key_sha256": "7c61110cad80ce1ecb18ce75346f6d4f5fc6e11ad2ba46d7fd567fb15c529eeb",
+   "note": "The grounds say \"She is a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Young birds are coloured much like females, but their feathers have grey fringes.",
+   "key_sha256": "c1725f90d6ea372839c9f290f39c880c98d2dd0d607fee4ef1b825d03f7e412c",
+   "note": "The grounds say \"coloring similar to […]\". \"Much like\" does not overstate this.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "You tend to find it on farmland, in brush and at feedlots.",
+   "key_sha256": "d2825484a4ee917375168149def1d3e135dae1fca441154f5a24bbd5ebeedb0a",
+   "note": "The line keeps the hedge of \"They tend to […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When it is not breeding, very open places are where it is found.",
+   "key_sha256": "a8764ecabfc413bd4977a6a6fcdfa26f6b918d4b7d053ad504560adf7e5a0469",
+   "note": "The grounds say \"Outside the breeding […]\". Leaving out the roosting is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Seeds and insects make up most of what it eats.",
+   "key_sha256": "0e7029d5e0a25fc2ace7c3703fc877c14e62124a5190c338230f9c634ecd8b54",
+   "note": "The line keeps the hedge of \"Their diet mostly […]\" as \"most of\". Leaving out the snails is not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nestdays",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days in the nest: 10–12 days",
+   "key_sha256": "f95ce66f6443afa0e75e887ccb8d78a151d74ed15f3c49f68fdfe0e38531ff0c",
+   "note": "The sentence says \"leaving the nest […]\". The number, the unit and the span match, and the name \"Days in the nest\" fits what the figure measures.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The young grow fast, and then they leave the nest.",
+   "key_sha256": "d53aca3744695ddc3860d02cc985a8bc5d1d0044643959b8a96b408e398ea805",
+   "note": "\"They develop rapidly […]\" carries both parts of the line. Leaving out the figure is no fault.",
+   "rests_on": [
+    "wp:Ecology/p1/s4",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Among the birds that get its eggs are the white-naped brush finch and Prevost’s ground-sparrow.",
+   "key_sha256": "abe4209422b3416a6be052138db4f5bd277c787f457442630ae65ba0e1a547c1",
+   "note": "\"Hosts include Prevost's […]\" and \"lays its eggs […]\" carry the line. \"Among\" keeps the open sense of \"include\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It looks for food in the open, and often does so in pastures, close to cattle.",
+   "key_sha256": "a4149d020928a9052d99498851288884b446568a6bc3775dd10d78aedb752a86",
+   "note": "\"forage in open […]\": the line keeps the hedge \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Outside breeding time it goes into thick woods to roost.",
+   "key_sha256": "bccf320f24c59a787a507757c1db1a5b2828c495362e7db245417b5d52cfc7f7",
+   "note": "\"Outside the breeding […] ... roost in thick woods\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole; the sentence names them as the northern start of the breeding range. Central America is drawn as its seven lands, Belize to Panama.",
+   "key_sha256": "4aa2aa8f35392e035dbc899ead837c33b34e091059691f21ff17e86cbf7b879b",
+   "note": "\"They breed from […]\" names the five states as where breeding starts, and the legend shows each filled whole under Breeds (T5, T6). Central America is drawn as the seven lands Belize to Panama, as entry T2 says; I judged by T2 though it is a writers' reading and not the owner's ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its breeding range starts in five U.S. states (Louisiana, Texas, New Mexico, Arizona and California) and runs south through Central America as far as Panama.",
+   "key_sha256": "771666fb1ec4e5c4fada181068777d6d68315d4fccc7b3f829fc9fd2db8962f4",
+   "note": "The line matches \"They breed from […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "North America is its native home.",
+   "key_sha256": "53a2c459b8d2e6d1f7cb4cf0b5916ada80c8fa4d07771fcf5aff9d23bfb7051b",
+   "note": "The ground says \"a small icterid […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male’s eyes are red in the breeding season. For the rest of the year they are brown.",
+   "key_sha256": "afddf90d6d87b3c27ee291e76e7a3f94781c574b81ceb1a4a75ac212849bbfe4",
+   "note": "\"His eyes are […]\" is said of the male, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When it is breeding it adds snails to its food, as a source of calcium.",
+   "key_sha256": "01231473cfc95045592b142f20d4c1ae6f167bdfc2ccd758eedc9bae049fd381",
+   "note": "The ground says \"along with snails […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Another name for it is the red-eyed cowbird.",
+   "key_sha256": "46aaad68eef0ffa6e09010eeb8f6577ec4c25765d886cab844420486e01f5498",
+   "note": "The ground says \"also known as […]\", which the line repeats.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is an icterid, and a small one.",
+   "key_sha256": "49d90fbc20949ec40a897ba12d1ba46bdf7fad0c37bc009eb11846ee184449a2",
+   "note": "The ground says \"is a small icterid\"; the line only reorders this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It has three subspecies.",
+   "key_sha256": "8fe28cd241b1cf488ccaa3a1da85e247df473f6be706b68e6c704c68dbb9f246",
+   "note": "The ground says \"There are three subspecies\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bronze-brown cowbird, found only on Colombia’s Caribbean coast, used to be counted as a cut-off population of this bird.",
+   "key_sha256": "ff148cb45ec841a19342f3eb3b044723d74e2a82abda6ebc84370485c2109f5c",
+   "note": "The ground says \"restricted to the […]\" and \"formerly considered to […]\". \"Found only on\" and \"cut-off population\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: no sentence gives one. Wikidata, item Q1190592, revision 2537795274: no wingspan.",
+   "key_sha256": "4edecf6221ce5c6a38839f38cc4304684878f83a9b66ad60b433642327a479ce",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The article gives only lengths and weights. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: it says that the bird lays in other birds’ nests and gives no number of eggs. Wikidata, item Q1190592, revision 2537795274: no clutch.",
+   "key_sha256": "8bd58f62d79b1050821b8a93721eebfa37ad72a2692a1044846acd966adec95c",
+   "note": "The article says only \"it lays its […]\" and gives no egg count anywhere, box included. Wikidata has no P7725 statement."
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Bronzed cowbird”, the revision of 17 November 2026: no sentence speaks of a threat or of the bird’s numbers. Wikidata, item Q1190592, revision 2537795274: its statements name no threat and no count of birds.",
+   "key_sha256": "8131053156231f616ed60abc9952dfcab19c771be5f27c90a446dca013002247",
+   "note": "No sentence or list item names a threat or a population trend. The box's \"Least Concern (IUCN 3.1)\" is a status, not a threat or a count. Wikidata gives only the status and masses."
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s: five U.S. states and the seven lands of Central America, where the bird breeds. Mexico lies between them, but the sentence does not name it, so the map leaves it plain. The second line below calls the bird native to North America; the map does not fill the whole continent for that.",
+   "key_sha256": "157a845e695c87cd9b129a3caa0edad064d36845786e02d0f97c1ed27ec84454",
+   "note": "The sentence \"breed from the […]\" does not name Mexico, and the map's list matches the five states and the seven lands. The seven-land reading of \"Central America\" follows T2, which is not the owner's ruling; I judged by it all the same. Mexico appears only in the Taxonomy list, which the note does not claim to draw from.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Louisiana”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f28dea71be45a5fcc9b129f7dc309fa80d674c465a39c20c256aee681b3507c8",
+   "note": "\"They breed from […] ... Louisiana\" names Louisiana as where the breeding range starts, so the bird breeds there. A whole fill is what T5/T6 ask (\"fill the whole land\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e78876e8cd03a4c6fec315e7213a1eed92f8acb1817341fd42a58269d351770b",
+   "note": "\"They breed from […] ... Texas\" names Texas as a breeding land at the range's start. A whole fill follows T5/T6.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3fa8e7dd6f87e63bfba0800d4bd7014be3a2b7d13ace17737ef57395f116afa2",
+   "note": "\"They breed from […]…\" names New Mexico as part of the breeding range, at its northern end. Filling the land whole goes against no ruling (T4, T10).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "2325f4b062cfce2fa4071109a7c18d394b1e9cdb37742bfe9e667fda45af9f46",
+   "note": "\"They breed from […] … Arizona …\" names Arizona as the northern end of the breeding range, so it is a breeding land. A whole fill follows T4.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Breeds”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1b23191407d2430bf7e429f6bc17bc1dc3d49247330df18dd3c1f5092330071a",
+   "note": "\"They breed from […] …\" names California as the northern end of the breeding range, so it is a breeding land. A whole fill follows T4.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "57995c6951219d372e0b30bdc5ab0b7f1d082628e1161a6b7f9f69e2190f4c5a",
+   "note": "\"breed … south through Central […]\" gives Central America as land the breeding range runs through, so it is a place of the bird and not only a limit. I judged by the T11 entry filling Belize to Panama without Mexico, as told, though it is the writers' reading and not the owner's ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in other birds’ nests",
+   "key_sha256": "13b6bea074079a26cebef76a2ba77c12d513c72f11e2fac5eb5d195f77ed762a",
+   "note": "\"it lays its […]\" carries the title over all three lines beneath it.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Weight of an adult male",
+   "key_sha256": "6a408eb7a99ea528043cd6d0998a9f6c1103cbb18d73e889371d6bc7dff36dc9",
+   "note": "Wikidata gives \"mass: 68.9 gram; sex or gender: male organism; role: adult weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Weight of an adult female",
+   "key_sha256": "f92de296fff29522fc30f894bbacb082373b52940f28bca8c1b02f87a453b70f",
+   "note": "Wikidata gives \"mass: 56.9 gram; sex or gender: female organism; role: adult weight\", which matches the row name.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a3f063abf3683e5a725bc0973acc4024c722ed250ace114148f2b79f3307ddd7",
+   "note": "The part gives lengths, weights and the plumage of male, female and young birds (\"20 cm … 68 g … green-bronze, gloss […]\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words simply introduce what the game card prints, \"nest: none\", and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Molothrus aeneus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its names and kin",
+   "key_sha256": "44f6288bcc19aa1b303571f39a7059e9b49a63a839da2eb37ba6f6359565b937",
+   "note": "The part covers another name (\"also known as […]\"), its family (\"icterid\"), its \"three subspecies\" and the bronze-brown cowbird once counted with it. All of these are names and kin.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  }
+ ]
+}

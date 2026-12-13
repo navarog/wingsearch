@@ -1,0 +1,932 @@
+{
+ "bird": "Pica hudsonia",
+ "slug": "black-billed-magpie",
+ "name": "Black-Billed Magpie",
+ "sources": {
+  "wikipedia": "Black-billed_magpie",
+  "wikidata": "Q254057"
+ },
+ "why": [
+  "The lead is the bird’s way of going with big animals: the article has it with the bison first, with cattle after them, and behind wolves at a kill. That is the story a child will tell again. The long tail and the roofed nest stand under their own parts.",
+  "Where the sources give numbers they are drawn: male against female on one ruler of weight, and large figures for length, wings, clutch and the world’s count. The article is long, so the page chooses: rank in the flocks, the laws of two countries and most of the history of the bird’s naming are among the candidates. The map is filled from one sentence of Wikipedia’s: the 1903 book’s phrase for the range names no land the map can fill."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Following the herds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Magpies once followed the herds of American bison and picked ticks and other insects off them. They followed the Indigenous tribes who hunted the bison too, to scavenge the carcasses.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In the 1870s the herds of bison were devastated, and magpies switched to cattle instead. By the 1960s the birds had also gone into the towns and cities then springing up in the West.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Nowadays it lands on cattle, on their backs, and picks ticks and insects off them.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It often follows wolves and other large predators, then scavenges from their kills or steals from them.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "45–60",
+        "unit": "cm",
+        "as": "45–60 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "number1"
+       },
+       "whose": "A 1903 book’s measure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "167–216",
+         "unit": "g",
+         "as": "167–216 g",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "141–179",
+         "unit": "g",
+         "as": "141–179 g",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "On average a male is 16–24% heavier than a female, but the two sexes can overlap."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A black and white bird: largely black, with a white belly and white shoulder feathers. Its wings and tail gleam blue-green.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Roosting/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1q",
+      "quote": "look1",
+      "from": "Lustrous black",
+      "to": "tail and wings"
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "The tail is built of long feathers in layers. Its middle pair reaches out past all the others.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "tailq",
+      "quote": "size2",
+      "from": "Length 15 or 20 inches",
+      "to": "a foot or less long"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers country that is mostly open, with clumps of trees. It can commonly be found on farmland and in suburbs too.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "At breeding time its favourite places are riversides with thickets.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats whatever is easy to get. Carrion, which is animals found dead, is on its list, with nuts, berries, seeds and insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In summer it eats mainly animal food, in winter more plants. Chicks get almost nothing but animal food.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually feeds on the ground. There it scratches with feet or bill and turns over the litter.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It has been known to hunt small birds, amphibians, reptiles and rodents, and has been seen eating the eggs of other birds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–7",
+        "unit": "eggs",
+        "as": "usually housing six to seven eggs",
+        "on": [
+         "wp:lead/p3/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 6–9",
+         "to": "usually 7"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16–21",
+        "unit": "days",
+        "as": "16–21 days",
+        "on": [
+         "wp:Breeding_and_nesting/p5/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a big, loose heap of branches and twigs, with mud, grass, rootlets and fur. Almost every nest has a hood or dome, and usually one way in at the side.",
+      "on": [
+       "wp:Breeding_and_nesting/p3/s1",
+       "wp:Breeding_and_nesting/p3/s4",
+       "wp:Breeding_and_nesting/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Each pair nests by itself, often near the top of a tree.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nestq",
+      "quote": "nest1",
+      "from": "The nest is usually placed",
+      "to": "as big as a bushel"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs, greenish grey with brown marks, are 33 mm long; one female may lay as many as thirteen. Only she sits on them, but the male and the female both bring food to the chicks.",
+      "on": [
+       "wp:Breeding_and_nesting/p5/s3",
+       "wp:Breeding_and_nesting/p5/s4",
+       "wp:Breeding_and_nesting/p5/s5",
+       "wp:Breeding_and_nesting/p5/s6"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "A young magpie can fly when it is 3–4 weeks old. For about two months it still feeds with the adults; then it goes off to join other young magpies.",
+      "on": [
+       "wp:Breeding_and_nesting/p5/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its calls have been described in various ways: as squawks, shrills, purrs, coos and tweets. The commonest is an alarm call, known as a chatter.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "With its bill it pushes or hammers a small hole into the ground, or into snow. Into the hole goes the food, which it carried in a little pouch below its tongue.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Such stores are fairly commonly robbed. That is why the bird often digs several false ones first, and only then the real one.",
+      "on": [
+       "wp:Feeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In winter magpies tend to roost together. Each evening they fly to a safe roosting place, often in groups.",
+      "on": [
+       "wp:Roosting/p1/s1",
+       "wp:Roosting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Level flight looks slow and laboured. In wind tunnels the slowest speed a magpie could keep up was 14.5 km/h, the fastest 50 km/h.",
+      "on": [
+       "wp:Flight/p1/s1",
+       "wp:Flight/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "A 1903 book places the bird in “Western N. Am.”, from the Great Plains to the Pacific and north to the Yukon valley, but not in most of California: a part of a continent with its limits, for which no land is filled. The provinces and states on the map are filled for one sentence of Wikipedia’s, each of them whole, though the sentence names only a part of Alaska, of the Yukon, of British Columbia and of Ontario. Canada and the United States are filled in these parts only.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": [
+      "CA-YT",
+      "CA-BC"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southwest Yukon Territory",
+      "to": "central British Columbia"
+     }
+    },
+    {
+     "area": [
+      "CA-MB",
+      "CA-SK",
+      "CA-AB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Alberta",
+      "to": "Manitoba"
+     }
+    },
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "northwestern Ontario"
+     }
+    },
+    {
+     "area": [
+      "US-ID",
+      "US-WY",
+      "US-UT",
+      "US-CO",
+      "US-NM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "New Mexico",
+      "to": "Idaho"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which the first line below rests on too; the 1903 book’s words name no land the map can fill. The other states that the range reaches are not named in the sentence and are left plain. So are Minnesota and Iowa, which the second line below says the range can reach.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is North America’s western half. In the north the range takes in north-western Ontario, Manitoba, Saskatchewan, Alberta, central British Columbia, the south-west of the Yukon and the southern coast of Alaska. Southward it follows the Rocky Mountains into all of their states and some states beside them.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Eastward the range can reach northern Minnesota and Iowa. Heat and damp air are thought to keep it from going further east and south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In California it is absent west of two mountain ranges, the Sierra Nevada and the Cascades. The yellow-billed magpie replaces it there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds in the world, estimated in 2025",
+       "stat": {
+        "id": "pop",
+        "fig": "6,000,000",
+        "unit": "birds",
+        "as": "6,000,000 mature individuals",
+        "on": [
+         "wp:Conservation_status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Through the 20th century’s first half, people trapped or shot magpies systematically. The birds were thought to harm game birds and farm animals.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Many states paid a bounty: one cent for an egg, two cents for a head.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Toxic chemicals harm the magpie population, above all pesticides that are put on livestock’s backs. Magpies sometimes pick ticks off cattle just there.",
+      "on": [
+       "wp:Conservation_status/p4/s1",
+       "wp:Conservation_status/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When a magpie lies dead, others often come together in the trees near its body, excited and calling loudly. This is known as a funeral, and it is poorly understood.",
+      "on": [
+       "wp:Social_interactions/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Biologists climbed to nests to measure the eggs. On later days, they report, the parents knew them personally and mobbed them, and took no notice of other people nearby.",
+      "on": [
+       "wp:Breeding_and_nesting/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In South Dakota, in 1804, Lewis and Clark met these magpies for the first time. The birds were very bold, the two reported: they came into tents and took food from the hand.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The “Mag” in “magpie” is a nickname of the name Margaret. The “pie” was what the Eurasian magpie was called in Middle English.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Joseph Sabine first described it, in 1823, as the “Hudson’s Bay Magpie”. Its scientific name, hudsonia, is from Hudson Bay too.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Formerly it counted as part of the Eurasian magpie’s species, as one subspecies. Genetic studies led to its being split off, in 2000, as a species of its own.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book calls it the American Magpie and finds it extremely like the “notorious” magpie of Europe. Its verdict on the American bird:",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam4q",
+      "quote": "habits1",
+      "from": "quite as much of a rascal",
+      "to": "quite as much of a rascal"
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Now and then it lands on a moose or a deer as well, to get at their ticks.",
+   "on": [
+    "wp:Feeding/p1/s8"
+   ],
+   "why": "the lead already has it on cattle; one more line would say the same of other animals"
+  },
+  {
+   "say": "Near people it also takes garbage, and food set outside for pets or farm animals.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long; Food keeps what it eats in the wild"
+  },
+  {
+   "say": "A rat under the word “rodents” as a fourth food picture.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the sentence gives rodents as prey it has been known to hunt, not as a main food; they stand in the small line under the ground feeding"
+  },
+  {
+   "say": "It covers a finished store with twigs, leaves or grass, then tilts its head and looks hard at the spot, possibly to remember it.",
+   "on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "Behaviour has the hiding and the false stores; a third line on it would crowd the part"
+  },
+  {
+   "say": "It finds its stores again by sight and by smell; the food is usually fetched within several days, or never.",
+   "on": [
+    "wp:Feeding/p2/s7",
+    "wp:Feeding/p2/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Both sexes build the nest, taking 40–50 days from February on, later in the north; old nests are now and then mended and used again.",
+   "on": [
+    "wp:Breeding_and_nesting/p3/s6",
+    "wp:Breeding_and_nesting/p3/s7"
+   ],
+   "why": "the days cannot stand as a figure (the word before them reads as a hedge to the generator), and Nesting is full"
+  },
+  {
+   "say": "Usually 3–4 young fledge from a nest, fewer than the eggs laid: some nestlings often starve.",
+   "on": [
+    "wp:Breeding_and_nesting/p5/s8"
+   ],
+   "why": "a sad figure that needs its reason beside it; Nesting is full"
+  },
+  {
+   "say": "Pairs usually stay together all year and often for life; one study found 8% of pairs parting, another 63% over seven years.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s1",
+    "wp:Breeding_and_nesting/p1/s2"
+   ],
+   "why": "two studies that pull apart, and the word “divorce” would need explaining"
+  },
+  {
+   "say": "A pair defends only its nest tree and the ground right round it, so nests may stand close together.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s2",
+    "wp:Breeding_and_nesting/p2/s3"
+   ],
+   "why": "the page ran long; the line on the nest’s place says each pair nests by itself"
+  },
+  {
+   "say": "A 1903 book describes the eggs as pale drab, sometimes greenish, heavily marked with purplish and brown, and laid April to June or even July.",
+   "on": [
+    "nest2"
+   ],
+   "why": "agrees with the article’s line on the eggs, which stands on the face; the book’s clutch is shown"
+  },
+  {
+   "say": "A 1903 book: the nest bristles with sticks outside and has a covered way in at the side to the nest proper.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line says the same of dome and side entrance; the book’s words on the nest’s place and size are quoted"
+  },
+  {
+   "say": "When not breeding, magpies often go in loose flocks, in which ranks form; fights are rare.",
+   "on": [
+    "wp:Social_interactions/p1/s1",
+    "wp:Social_interactions/p1/s2",
+    "wp:Social_interactions/p1/s6"
+   ],
+   "why": "hard to say shortly for a child of ten; Behaviour has four tiles"
+  },
+  {
+   "say": "At the roost each bird tends to take a tree to itself; they do not huddle.",
+   "on": [
+    "wp:Roosting/p1/s4"
+   ],
+   "why": "the page ran long; the roost has one line"
+  },
+  {
+   "say": "At night it may bring up pellets of what it could not digest, and from them people can tell part of what it ate.",
+   "on": [
+    "wp:Roosting/p1/s6",
+    "wp:Roosting/p1/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "At least one magpie that lived with people has learned to copy human speech.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "one bird, told in one short sentence without more; three fun facts stand already"
+  },
+  {
+   "say": "Mostly it does not migrate, though some birds move in winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "Range has three lines under the map"
+  },
+  {
+   "say": "There are casual records from the north of Wisconsin and from upper Michigan.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "stray records, not part of the range"
+  },
+  {
+   "say": "Canada’s government put the birds in Canada at 500,000 to 5,000,000 adults in 2015.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "a very wide span beside the world’s one figure; and “adults” is no unit word of the build, so it could not stand as a figure"
+  },
+  {
+   "say": "In 1933 bounty hunters shot 1,033 magpies in one valley of Washington.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s8"
+   ],
+   "why": "the page ran long; the bounty itself is told"
+  },
+  {
+   "say": "The United States protect it by an Act, with exceptions for birds that do damage; Canada’s Act does not list it, and Alberta lets it be hunted without a licence.",
+   "on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p3/s1",
+    "wp:Conservation_status/p3/s2"
+   ],
+   "why": "law in three steps; not for a child of ten"
+  },
+  {
+   "say": "Eggs are only a small share of what magpies eat while breeding, and other songbirds do no worse where magpies are.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s2"
+   ],
+   "why": "the page ran long; Conservation says what people believed, as a belief"
+  },
+  {
+   "say": "Here and there it has gained from farming and from forests being broken up; it can catch West Nile virus.",
+   "on": [
+    "wp:Conservation_status/p4/s3",
+    "wp:Conservation_status/p4/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A story of the Great Plains tribes has a magpie help the humans beat the bison in a race, clinging to a bison’s back until near the end.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "a tale about people’s stories, not a fact about the bird; it would suit the lead, which is full"
+  },
+  {
+   "say": "The shiny-things reputation is the Eurasian magpie’s, and a test found it undeserved.",
+   "on": [
+    "wp:Relationship_with_humans/p4/s2"
+   ],
+   "why": "about another species"
+  },
+  {
+   "say": "Its nearest relative is California’s yellow-billed magpie, nearer than the Eurasian one.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p6/s2"
+   ],
+   "why": "Its names has four tiles; the yellow-billed magpie stands under Range"
+  },
+  {
+   "say": "The ancestors of North America’s magpies came over the Bering land bridge some 3–4 million years ago.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p7/s1"
+   ],
+   "why": "the sentence rests on what fossils suggest and uses a short form for the years; hard to say plainly"
+  },
+  {
+   "say": "It lives six to seven years in the wild, or about four to six.",
+   "on": [
+    "wp:lead/p3/s4",
+    "wp:Breeding_and_nesting/p5/s10"
+   ],
+   "why": "the article gives two spans that do not agree; told in the doubts and not shown"
+  },
+  {
+   "say": "A male’s tail is 230–320 mm long, a female’s 232–300 mm.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "the weights already set male beside female; the tail has its line and the book’s words"
+  },
+  {
+   "say": "Young birds shine less on wings and tail, have a shorter tail, grey eyes and a pink mouth lining.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Out of the breeding season it is found in the same places and also round houses and barns, near landfills, grain elevators and feedlots.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps the kind of country and the breeding places"
+  },
+  {
+   "say": "In the early 1400s the name Margaret went with chattiness, and the bird’s calls were heard as a person chattering.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s2"
+   ],
+   "why": "the page ran long; the line on the word keeps where its two halves come from"
+  },
+  {
+   "say": "The book’s heading has “Black-billed” as a second name already in 1903; the article has that name on a checklist only from 1957.",
+   "on": [
+    "H:s",
+    "wp:Taxonomy_and_systematics/p5/s1"
+   ],
+   "why": "a point of the history of lists; the two do not contradict each other, since the article speaks of one union’s checklists"
+  },
+  {
+   "say": "The Eurasian magpie looks very like it, slightly bigger in the body and with shorter tail and wings.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "the page ran long; the book’s opposite word on size is left out of the quotation with it, and the doubts tell both"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 45–60 cm; the 1903 book says 15 or 20 inches, by how far the tail has grown, which is 38 to 51 cm. Wikipedia’s stands as the figure; the book’s words are quoted under the line on the tail, in the book’s own units.",
+  "The wingspan: the article gives none (it has only the folded wing, as a chord). The 1903 book’s extent of about 2 feet is shown as 61.0 cm and named as the book’s. The card prints 64; it is not shown.",
+  "The clutch: the article’s opening has usually six to seven eggs, its breeding part an average of six or seven and up to thirteen; the 1903 book has 6–9, even 10, usually 7. The article’s figure stands large, the book’s words under it, the thirteen in the line on the eggs.",
+  "The nest’s place: the article puts nests often close to the tops of trees; the 1903 book has them usually in thickets or shrubbery and more rarely high in trees. Both are shown, one under the other.",
+  "The size beside the Eurasian magpie: the 1903 book calls the American bird rather larger; the article has the Eurasian one slightly bigger in the body with shorter tail and wings, and quotes the first describer, who found the American bird smaller in all parts but the tail. Neither is shown: the book’s quotation under Its names is cut to its last words, and the article’s comparison is among the candidates.",
+  "The colours: the article has the wings and tail blue-green; the 1903 book has green, purple, violet and even golden gloss. Both are shown.",
+  "The life span: the article’s opening says six to seven years in the wild, its breeding part about four to six. The two do not agree and neither is shown.",
+  "The weights: the male’s span and the female’s are each read in their own sentence. The male’s sentence gives its figures after an average of how much larger and heavier males are; the page takes the gram span as the male’s, as the sentence is built.",
+  "The map, the book: the book’s only words for where the bird lives are a region told by a direction (western North America), with limits (from the Great Plains to the Pacific; north to the valley of the Yukon) and one exception (most of California). They were first drawn by the ruling of 7 Dec 2026 for a region of North America named as a whole: Canada and the main part of the United States, each whole, as “Lives”. Second readers answered “false” to both areas in rounds 601 and 602 (the words name the continent and neither land). So the lands are drawn the other way, from the article. The book then fills nothing, and the checker lets the box of such a map hold no list of a book’s places that are not drawn: the book’s words stand in the line under the legend, which says that no land is filled for them.",
+  "The map, the sentences: the article’s sentence on the range names provinces and states, which the map’s set has. By the rule of 6 Dec (where a sentence names parts, the parts are filled and not the whole land, also where another sentence names the land alone) Canada and the United States are filled in those parts only: three provinces (Manitoba, Saskatchewan, Alberta) and five states (Idaho, Wyoming, Utah, Colorado, New Mexico) by the clause “named”; Alaska (its southern coast), the Yukon (its south-west), British Columbia (its middle) and Ontario (its north-west) by the clause “part”, each whole. Other sentences name Canada and the United States alone (a count of birds, a law, the roosts); they fill nothing.",
+  "The map, not filled: the states the sentence sums up without names (among them the rest of the Rocky Mountain states) have no name to fill, so the map shows less than the range; the line under it says so. Minnesota and Iowa are named as how far east the range can reach, which is a hedge, and Wisconsin and Michigan for casual records: not filled. California is named only for where the bird is absent. South Dakota (the first meeting in 1804, and a study of pairs) and Washington (one valley’s bounty hunt of 1933) are named in sentences about other things and are not filled.",
+  "The map, Alaska and the other lands filled for a part: the ruling of 7 Dec lets a land stay unfilled where the part named is small beside it. Alaska is filled whole for its southern coast all the same: that coast joins the Yukon and British Columbia, which are filled, and the second reader took the place with its clause. The line under the legend says of each of the four lands that only a part is named.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; two sentences of the article say the same and name no year.",
+  "The book treats the bird as a form of the magpie of Europe (its heading gives a name in three parts). Its account, its measures and its range are of the American bird alone, so its passages are used as this bird’s.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The lead: going with big animals is taken as what the bird is known for; the article’s opening tells it right after the look and the habitat. The long tail and the domed nest stand under their parts.",
+  "Length: 58 statements and about 1,295 words on the face, above the 500 to 800 aimed at; the legend with its five places, the two lines of the map, the status and the ruler take about 300 of them. Six lines were moved to the candidates for it.",
+  "The call: the article writes the commonest call out in letters. The page shows no call in letters: the block of Wikipedia’s own words that held them is gone, and a line of the page’s own (call1) says what the same sentence tells of the calls.",
+  "AnAge (Build 15, entry 00839): maturity (a year for females, two for males) stands as AnAge’s line under the line on the nest; the article gives one year or two and names no sex. The longest life on record (20 years, in captivity) was asked for under Conservation, and the generator held it back for the line on the young bird’s first flight (young1), which gives an age in weeks; that line was read true and is not reworded, so the life is not shown. AnAge’s 1 clutch a year found no place: Nesting has its four tiles, and its one line without a smaller line carries maturity. The weight (177 g) and the incubation (18 days) are not asked for: the page has the article’s weights of male and female and its 16–21 days. The clutch gives no line (6.5, a number with a fraction).",
+  "The map, on this build: the build’s list of ruled words now holds the book’s “Western N. Am.” as Canada and the main part of the United States. No place of this map rests on it: the article names provinces and states, those are drawn, and the book’s words stand in the line under the legend. The map is left as it was read; the case is listed for whoever rules on maps."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}
