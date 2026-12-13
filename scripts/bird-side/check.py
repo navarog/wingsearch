@@ -95,11 +95,18 @@ NOT_WRITTEN = re.compile(r'\sdata-unwritten="[a-z]+"')
 # A page that shows no status (Wikidata gives the bird none with a reference): its tile as the build's generator writes
 # it (page/sections.py, no_status), which is the small title, the note that none was found, the line that says where it
 # was looked for and the link to the item as it stood; and the “i” that the generator gives every note of what was not
-# found (page/make.py, info). Each `%s` is a place the generator fills. test_check.py holds both to the generator's lines.
+# found (page/make.py, info). Each `%s` is a place the generator fills. test_check.py holds both to the generator's lines,
+# and the three fixed words below to what the generator fills the places with: the tile's small title, the words of its
+# link and the letter of an “i”.
 NO_STATUS_TILE = '<div class="sx-tile sx-status" data-status="none">%s<p class="sx-means">%s</p><p class="whose">%s <a href="%s" data-label>%s</a></p></div>'
 THE_I_OF_A_NOTE = '<span class="tie">\u00a0<button type="button" class="i" popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>%s</span></button></span>'
-# How an “i” and its box are named: by these words and the first words of what they belong to (page/make.py, info).
+THE_STATUS_TITLE, SEE_THE_ITEM, THE_I = 'Red List status', 'See the item on Wikidata', 'i'
+# The class of the status's tile. A page has one element of it, counted as a browser's reader finds them (elements_of).
+THE_STATUS_CLASS = 'sx-status'
+# How an “i” and its box are named: by these words and the first words of what they belong to, seven at the most, with
+# “…” after them where there are more (page/make.py, info; name_of_an_i below, which test_check.py holds to that line).
 WHERE_THIS_IS_FROM = 'Where this is from: '
+NAMED_BY_ITS_FIRST = 7
 # An item of Wikidata's as it stood: the address the build links (the item's permalink), as it stands in a page's markup.
 AN_ITEM_AS_IT_STOOD = r'https://www\.wikidata\.org/w/index\.php\?title=(Q\d+)&amp;oldid=\d+'
 A_DAY = r'\d{1,2} [A-Z][a-z]+ \d{4}'
@@ -305,6 +312,28 @@ def as_pattern(form, *places):
     if len(letters) != len(places) + 1:
         raise ValueError('the line has %d places, and %d patterns were given for them' % (len(letters) - 1, len(places)))
     return ''.join(re.escape(own) + place for own, place in zip(letters, places + ('',)))
+
+
+def name_of_an_i(shown):
+    """How the build's generator names the “i” of a statement, and its box, by the statement's words (page/make.py, info)."""
+    words = shown.split()
+    return WHERE_THIS_IS_FROM + ' '.join(words[:NAMED_BY_ITS_FIRST]) + ('…' if len(words) > NAMED_BY_ITS_FIRST else '')
+
+
+def elements_of(markup, name):
+    """The opening tags of the elements of a class in a piece of markup, each as it is written, as a browser's reader
+    of HTML finds them: in whichever order and quotes the classes are written, and whatever else the tag holds."""
+    found = []
+
+    class Reader(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            if any(name in (value or '').lower().split() for key, value in attrs if key == 'class'):
+                found.append(self.get_starttag_text())
+
+    reader = Reader(convert_charrefs=True)
+    reader.feed(markup)
+    reader.close()
+    return found
 
 
 def fits(line, present):
@@ -612,7 +641,7 @@ class Check:
         if none and status:
             wrong('source', 'a status, read from Wikidata, and a line in the build’s words that Wikidata gives none: a page shows the one or the other')
         elif none:
-            self.no_status(slug, p, part, facts, none, wrong)
+            self.no_status(slug, p, part, boxes, facts, none, wrong)
         elif len(status) != 1 or status[0]['source_kind'] != 'wikidata':
             wrong('source', 'not one status, read from Wikidata, and no line in the build’s words that Wikidata gives none with a reference')
         else:
@@ -687,17 +716,19 @@ class Check:
         own = re.fullmatch(r'(?:\{\{css:[^}]+\}\})+(.*)', styles[1], re.S) if len(styles) == 2 else None
         return own.group(1) if own else None
 
-    def no_status(self, slug, p, part, facts, none, wrong):
+    def no_status(self, slug, p, part, boxes, facts, none, wrong):
         """A page that shows no status. Where Wikidata's item gives the bird none with a reference, the build writes no
         status: the Conservation part says so, as a thing looked for and not found, in fixed words of the build's, in a
         tile of its own (page/sections.py, no_status). The pinned item is not here: that it has no such statement is
         held where the sources are, by the build's checker. What that checker holds of such a page is held here, from
         the page and its record and in the build's own names: the record has one line that none was found, in the
-        Conservation part, and its note names the item and the day in the build's words; the page has one tile of the
-        status, marked “none”, in its Conservation part, written as the generator writes it and holding nothing else,
-        with the build's two fixed lines and the link to that item as it stood; a box says what the record says was
-        read for it; the page nowhere says what a status means, where one was read or of which year it is; and no
-        line of the page's own states a status. Every other page without a status is a page that lost its status."""
+        Conservation part, and its note names the item and the day in the build's words; the page has one element of
+        the status's class, in its part and its boxes together, which is the tile marked “none” in its Conservation
+        part, written as the generator writes it and holding nothing else: the small title, the build's two fixed
+        lines, the “i” named as the generator names it, and the link to that item as it stood; a box says what the
+        record says was read for it; the page nowhere says what a status means, where one was read or of which year
+        it is; and no line of the page's own states a status. Every other page without a status is a page that lost
+        its status."""
         sections, E = self.sections, html.escape
         row = none[0]
         if len(none) != 1 or row['part'] != 'conservation' or row['source_kind'] != 'none':
@@ -709,12 +740,14 @@ class Check:
             wrong('source', 'no status: the line %s of the record does not say in the build’s words what was read for one (Wikidata’s item and the day)' % row['fact'])
         elif (row['fact'], self.first.norm(looked)) not in p.of('data-looked'):
             wrong('source', 'no status: no box of the page says what the line %s of the record says was read for it' % row['fact'])
-        marked = re.findall(r'<div class="sx-tile sx-status" data-status="([^"]*)">', part)
+        # One tile of the status: every element of the status's class is counted, however its tag is written, so that
+        # no second tile stands beside the one that is read below, marked or not, in the part or in a box.
+        opens = NO_STATUS_TILE.split('%s')[0]
         conservation = re.search(r'<section class="part[^"]*" id="conservation"[^>]*>(.*?)</section>', part, re.S)
-        if marked != ['none'] or not conservation or '<div class="sx-tile sx-status"' not in conservation.group(1):
+        if elements_of(part + boxes, THE_STATUS_CLASS) != [opens] or part.count(opens) != 1 or not conservation or opens not in conservation.group(1):
             wrong('source', 'no status: the page has not one tile of the status, marked “none”, in its Conservation part')
         else:
-            at = part.index('<div class="sx-tile sx-status"')
+            at = part.index(opens)
             tile = part[at:part.find('</div>', at) + len('</div>')]
             link = re.search(r'<a href="%s" data-label>' % AN_ITEM_AS_IT_STOOD, tile)
             fine = True
@@ -728,15 +761,14 @@ class Check:
                 fine = False
                 wrong('source', 'no status: the tile does not link the item the record says was read (%s), as it stood' % item)
             # ... and the tile is those lines as the generator writes them, and nothing beside them: its small title,
-            # the note with its “i”, which is named by the note's first words, the second line and the link.
-            the_i = as_pattern(THE_I_OF_A_NOTE, re.escape('p-%s-%s' % (slug, row['fact'])), '([^"]*)', '[^<]*')
+            # the note with its “i”, which is named as the generator names it by the note's words, the second line and
+            # the link. Only the item's address is the page's own.
+            the_i = THE_I_OF_A_NOTE % ('p-%s-%s' % (slug, row['fact']), E(name_of_an_i(sections.NO_STATUS)), THE_I)
             written = re.compile(as_pattern(
-                NO_STATUS_TILE, '<p class="kicker" data-label>[^<]*</p>',
-                re.escape('<span class="st" data-fact="%s">%s</span>' % (row['fact'], E(sections.NO_STATUS))) + the_i,
-                re.escape('<span data-label>%s</span>' % E(sections.NO_STATUS_FROM)), AN_ITEM_AS_IT_STOOD, '[^<]*')).match(part, at)
-            name = html.unescape(written.group(1)) if written else ''
-            named = name.startswith(WHERE_THIS_IS_FROM) and len(name) > len(WHERE_THIS_IS_FROM) and sections.NO_STATUS.startswith(name[len(WHERE_THIS_IS_FROM):].rstrip('…'))
-            if fine and not (written and named):
+                NO_STATUS_TILE, re.escape('<p class="kicker" data-label>%s</p>' % E(THE_STATUS_TITLE)),
+                re.escape('<span class="st" data-fact="%s">%s</span>%s' % (row['fact'], E(sections.NO_STATUS), the_i)),
+                re.escape('<span data-label>%s</span>' % E(sections.NO_STATUS_FROM)), AN_ITEM_AS_IT_STOOD, re.escape(E(SEE_THE_ITEM)))).match(part, at)
+            if fine and not written:
                 wrong('source', 'no status: the tile is not written as the build writes it: its small title, the note with its “i”, the line that it was '
                                 'looked for on Wikidata alone and the link to the item, and nothing else')
         of_a_status = set(sections.STATUS_MEANS.values()) | {sections.STATUS_FROM, getattr(sections, 'STATUS_READ_NOTE', None), getattr(sections, 'STATUS_ALSO', None)}

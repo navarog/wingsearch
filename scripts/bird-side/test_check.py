@@ -1634,6 +1634,130 @@ def f_no_status_and_a_box_that_says_other_words():
         'no status: no box of the page says what the line %s of the record says was read for it' % NO_STATUS_FACT
 
 
+def a_tile_without_a_mark(made, opens='<div class="sx-tile sx-status">'):
+    """A second tile of the status: an element of the status's class that holds the tile's small title and nothing else."""
+    return opens + re.search(r'<p class="kicker" data-label>[^<]*</p>', made['tile']).group(0) + '</div>'
+
+
+def a_second_tile(opens, in_the_box=False):
+    """A fault: such a tile after the tile that says none, or in the note's box; its tag written in one way or another."""
+    def plant():
+        slug, changed, made = a_page_without_a_status()
+        if in_the_box:
+            changed = on_the_made_page(slug, changed, made['box'], made['box'][:-len('</div>')] + a_tile_without_a_mark(made, opens) + '</div>', key='boxes')
+        else:
+            changed = on_the_made_page(slug, changed, made['tile'], made['tile'] + a_tile_without_a_mark(made, opens))
+        return slug, changed, 'has not one tile of the status, marked “none”'
+    return plant
+
+
+def the_tile_in_another_part(leaving=lambda made: ''):
+    """A fault: the tile that says none stands in another part than the Conservation part, as that part's first thing;
+    where it stood, nothing is left, or what the fault leaves there."""
+    def plant():
+        slug, changed, made = a_page_without_a_status()
+        other = re.search(r'<section class="part[^"]*" id="(?!conservation")[a-z]+"[^>]*>', json.loads(changed[app(slug)])['part'])
+        if not other:
+            raise CannotPlant('the made-up page has no part but its Conservation part')
+        changed = on_the_made_page(slug, changed, made['tile'], leaving(made))
+        return slug, on_the_made_page(slug, changed, other.group(0), other.group(0) + made['tile']), 'has not one tile of the status, marked “none”, in its Conservation part'
+    return plant
+
+
+def an_i_named(name):
+    """A fault: the “i” of the note is named by a beginning of the note's words, by none of them, or by more than them."""
+    def plant():
+        slug, changed, made = a_page_without_a_status()
+        was = re.search(r'<button type="button" class="i" popovertarget="[^"]*" aria-label="([^"]*)">', made['tile'])
+        if html.escape(name) == was.group(1):
+            raise CannotPlant('the “i” of the made-up page is named so already')
+        return slug, on_the_made_page(slug, changed, was.group(0), was.group(0).replace(was.group(1), html.escape(name))), 'the tile is not written as the build writes it'
+    return plant
+
+
+def in_the_tile(place, word='Close'):
+    """A fault: a fixed word of the tile gives way to another fixed word of the pages' list, one that this page shows
+    elsewhere, so that the page's list of its fixed words stays what it is and the tile alone can say it."""
+    def plant():
+        slug, changed, made = a_page_without_a_status()
+        was = [m for m in re.finditer(place, made['tile'])]
+        if len(was) != 1 or 'data-label>%s</' % word not in made['box'] or was[0].group(1) == word:
+            raise CannotPlant('the tile does not hold such a fixed word once, or the page does not show the word “%s” elsewhere' % word)
+        now = made['tile'][:was[0].start(1)] + word + made['tile'][was[0].end(1):]
+        return slug, on_the_made_page(slug, changed, made['tile'], now), 'the tile is not written as the build writes it'
+    return plant
+
+
+def f_no_status_and_what_was_read_in_other_words():
+    """What was read for it in words that are not the build's, in the record's line, in the record's text of the box and
+    in the box alike: the three agree, and the record's line is held to the build's words."""
+    slug, changed, made = a_page_without_a_status()
+    now = made['looked'].replace('it has no statement', 'it holds no statement')
+    if now == made['looked']:
+        raise CannotPlant('the build’s words for what was read are not the words this test changes')
+    changed = on_the_made_page(slug, changed, '>%s</p>' % html.escape(made['looked']), '>%s</p>' % html.escape(now), key='boxes')
+    changed = in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(text=now), rel=texts(slug))
+    return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(note=r['note'].replace(made['looked'], now))), \
+        'no status: the line %s of the record does not say in the build’s words what was read for one' % NO_STATUS_FACT
+
+
+def f_no_status_note_begins_in_other_words():
+    """The record's note has the build's words for what was read, after other words than the record's for a thing not found."""
+    slug, changed, made = a_page_without_a_status()
+    return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(note='it was looked for; read for it: %s' % made['looked'])), \
+        'no status: the line %s of the record does not say in the build’s words what was read for one' % NO_STATUS_FACT
+
+
+def a_line_on_a_status(words):
+    """A fault: a line in fixed words of the build's about a status that was read, written into the tile that says none."""
+    def plant():
+        slug, changed, _ = a_page_without_a_status()
+        sections = check.build().sections
+        line = '<p class="whose"><span data-label>%s</span>' % html.escape(sections.NO_STATUS_FROM)
+        return slug, on_the_made_page(slug, changed, line, '<p class="sx-also"><span data-label>%s</span></p>' % html.escape(words(sections)) + line), 'the page says what a status means'
+    return plant
+
+
+def a_status_and(more):
+    """A fault: a page that shows its status, as the repository has it, and in the tile of its status one thing of a
+    page that shows none."""
+    def plant():
+        slug, _, made = a_page_without_a_status()
+        d = doc(slug)
+        now = more(made['its tile'], check.build().sections)
+        if now == made['its tile']:
+            raise CannotPlant('the tile of the status is not written as this test knows it')
+        d['part'] = d['part'].replace(made['its tile'], now)
+        return slug, {app(slug): as_file(d)}, 'the page says that Wikidata gives no status with a reference, and its record has the status'
+    return plant
+
+
+def f_no_status_line_read_from_wikidata():
+    slug, changed, _ = a_page_without_a_status()
+    return slug, in_the_made_record(slug, changed, NO_STATUS_FACT, lambda r: r.update(source_kind='wikidata')), 'no status: not one line of the record, in the Conservation part, that none was found'
+
+
+def f_no_status_and_the_year_of_a_status():
+    """The line that gives the year of a status, as the page had it in its status's tile, written into the tile that says none."""
+    slug, changed, made = a_page_without_a_status()
+    year = re.search(r'<span data-wd="wd:P141:year">[^<]*</span>', made['its tile'])
+    line = '<p class="whose"><span data-label>%s</span>' % html.escape(check.build().sections.NO_STATUS_FROM)
+    if not year:
+        raise CannotPlant('the tile of the status that the made-up page lost gives no year')
+    return slug, on_the_made_page(slug, changed, line, '<p class="whose">%s</p>' % year.group(0) + line), 'the page says what a status means, where one was read or of which year it is'
+
+
+def f_no_status_and_a_tie_of_a_status():
+    """The line that says where a status was read, tied to Wikidata's statement of one, as the page had it in the box of
+    its status, written into the note's box."""
+    slug, changed, made = a_page_without_a_status()
+    tie = re.search(r'<span data-source="wikidata" data-of="wd:P141">[^<]*</span>', made['its box'])
+    if not tie:
+        raise CannotPlant('the box of the status that the made-up page lost has no line tied to Wikidata’s statement')
+    return slug, on_the_made_page(slug, changed, made['box'], made['box'][:-len('</div>')] + '<p class="src">%s</p></div>' % tie.group(0), key='boxes'), \
+        'the page says what a status means, where one was read or of which year it is'
+
+
 def a_page_without_a_status_is_taken():
     """The other side of the faults below: a page that says in the build's words, in the tile the generator writes for
     it, that Wikidata gives no status with a reference, with the note's line of the record and no line of a status,
@@ -1647,11 +1771,45 @@ def the_tile_is_read_by_the_generators_own_lines():
     return (check.NO_STATUS_TILE, check.THE_I_OF_A_NOTE) == (the_generators_line('sections.py', THE_TILE_BEGINS), the_generators_line('make.py', THE_I_BEGINS))
 
 
+def the_i_is_named_as_the_generator_names_it():
+    """The check's name of an “i” against the line of the repository's copy of the generator that names an “i” and its
+    box (page/make.py, info), for a statement of one word, of seven, of eight and of twelve."""
+    lines = re.findall(r"^ +name = ('Where this is from: ' \+ .+)$", REPO.text('%s/page/make.py' % pieces.BUILD), re.M)
+    if len(lines) != 1:
+        raise CannotPlant('the build’s make.py has not one line that names an “i” and its box')
+    several = (['one'], list('abcdefg'), list('abcdefgh'), ['w%d' % n for n in range(12)])
+    # the line is the repository's own, of a file this test loads and runs as it is (check.build())
+    return all(check.name_of_an_i(' '.join(of)) == eval(lines[0], {'__builtins__': {}, 'len': len}, {'of': of}) for of in several)
+
+
+def the_tiles_fixed_words_are_the_generators():
+    """The tile's small title, the words of its link and the letter of an “i”, which the check knows the tile by, are
+    what the repository's copy of the generator fills its two lines with, as Python reads the two files."""
+    import ast
+
+    def filled(file, line):
+        with_it = [n.right for n in ast.walk(ast.parse(REPO.text('%s/page/%s' % (pieces.BUILD, file))))
+                   if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Mod) and isinstance(n.left, ast.Constant) and n.left.value == line]
+        if len(with_it) != 1 or not isinstance(with_it[0], ast.Tuple):
+            raise CannotPlant('the build’s %s does not fill its line once: %s' % (file, line[:50]))
+        return [ast.unparse(e) for e in with_it[0].elts]
+
+    return (filled('sections.py', check.NO_STATUS_TILE) == ["self.L(%r, 'p', 'kicker')" % check.THE_STATUS_TITLE, 'note', 'self.L(NO_STATUS_FROM)',
+                                                             "E(self.wds['permalink'])", 'E(self._label(%r))' % check.SEE_THE_ITEM]
+            and filled('make.py', check.THE_I_OF_A_NOTE) == ['pid', 'E(name)', 'self._label(%r)' % check.THE_I])
+
+
 FAULTS += (
     ('Wikidata, no status: the record has the line that none was found and a status as well', ('source',), f_no_status_and_a_status_in_the_record),
     ('Wikidata, no status: the page shows the tile that says none, and the record has the status and no line that none was found', ('source',),
      f_no_status_tile_and_the_status_in_the_record),
     ('Wikidata, no status: a page that shows its status, with the tile that says none beside it', ('source',), f_a_status_and_the_tile_that_says_none),
+    ('Wikidata, no status: a page that shows its status, and the tile of the status is marked “none”', ('source',),
+     a_status_and(lambda tile, sections: re.sub(r'data-status="[^"]*"', 'data-status="none"', tile, count=1))),
+    ('Wikidata, no status: a page that shows its status, and in the tile the words that Wikidata gives none', ('source',),
+     a_status_and(lambda tile, sections: tile.replace('<p class="whose">', '<p class="sx-also">%s</p><p class="whose">' % html.escape(sections.NO_STATUS), 1))),
+    ('Wikidata, no status: a page that shows its status, and in the tile the line that it was looked for on Wikidata alone', ('source',),
+     a_status_and(lambda tile, sections: tile.replace('<p class="whose">', '<p class="sx-also"><span data-label>%s</span></p><p class="whose">' % html.escape(sections.NO_STATUS_FROM), 1))),
     ('Wikidata, no status: neither a status nor the words that none was found', ('source',), f_neither_a_status_nor_the_words_that_none_was_found),
     ('Wikidata, no status: the words that none was found changed on the page and in the record alike', ('source',), f_no_status_words_changed_on_both),
     ('Wikidata, no status: the words that none was found changed in the tile', ('source',), f_no_status_words_changed_on_the_page),
@@ -1666,11 +1824,46 @@ FAULTS += (
     ('Wikidata, no status: a line more in the tile, of words the pages’ list approves', ('source',), f_no_status_and_more_in_the_tile),
     ('Wikidata, no status: the “i” of the note named by other words than the note’s', ('source',), f_no_status_and_an_i_named_by_other_words),
     ('Wikidata, no status: the note’s box says other words than the line of the record says were read', ('source',), f_no_status_and_a_box_that_says_other_words),
+    ('Wikidata, no status: what was read for it in other words than the build’s, in the record’s line, its text of the box and the box alike', ('source',),
+     f_no_status_and_what_was_read_in_other_words),
+    ('Wikidata, no status: the record’s note has the build’s words for what was read after another beginning than the record’s', ('source',),
+     f_no_status_note_begins_in_other_words),
+    ('Wikidata, no status: the line that none was found is said to be read from Wikidata', ('source',), f_no_status_line_read_from_wikidata),
+    ('Wikidata, no status: a second tile of the status after the tile, without a mark', ('source',), a_second_tile('<div class="sx-tile sx-status">')),
+    ('Wikidata, no status: such a second tile with another attribute', ('source',), a_second_tile('<div class="sx-tile sx-status" data-status-was="endangered">')),
+    ('Wikidata, no status: such a second tile with its classes in another order', ('source',), a_second_tile('<div class="sx-status sx-tile">')),
+    ('Wikidata, no status: such a second tile with its classes in other quotes', ('source',), a_second_tile("<div class='sx-tile sx-status'>")),
+    ('Wikidata, no status: such a second tile in the note’s box', ('source',), a_second_tile('<div class="sx-tile sx-status">', in_the_box=True)),
+    ('Wikidata, no status: the tile stands in another part than the Conservation part', ('source',), the_tile_in_another_part()),
+    ('Wikidata, no status: the tile stands in another part, and a tile without a mark is left in the Conservation part', ('source',),
+     the_tile_in_another_part(a_tile_without_a_mark)),
+    ('Wikidata, no status: the “i” of the note named by the first letter of the note’s words', ('source',), an_i_named('Where this is from: W')),
+    ('Wikidata, no status: the “i” named by the note’s first three words', ('source',), an_i_named('Where this is from: Wikidata gives no')),
+    ('Wikidata, no status: the “i” named by the note’s first four words and “…”', ('source',), an_i_named('Where this is from: Wikidata gives no status…')),
+    ('Wikidata, no status: the “i” named by “…” alone', ('source',), an_i_named('Where this is from: …')),
+    ('Wikidata, no status: the “i” named by the note’s words and “…” after them', ('source',), an_i_named('Where this is from: Wikidata gives no status with a reference.…')),
+    ('Wikidata, no status: the tile’s small title is another fixed word of the page', ('source',),
+     in_the_tile(r'<p class="kicker" data-label>([^<]*)</p>')),
+    ('Wikidata, no status: the words of the tile’s link are another fixed word of the page', ('source',), in_the_tile(r'<a href="[^"]*" data-label>([^<]*)</a>')),
+    ('Wikidata, no status: the letter of the tile’s “i” is another fixed word of the page', ('source',),
+     in_the_tile(r'<span aria-hidden="true" data-label>([^<]*)</span>')),
+    ('Wikidata, no status: the line that a status was read from Wikidata alone written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_FROM)),
+    ('Wikidata, no status: the line of a status’s box that it was read from Wikidata alone written into the tile', ('source',),
+     a_line_on_a_status(lambda sections: sections.STATUS_READ_NOTE)),
+    ('Wikidata, no status: the small title of what Wikipedia’s article says of a status written into the tile', ('source',), a_line_on_a_status(lambda sections: sections.STATUS_ALSO)),
+    ('Wikidata, no status: the line that gives the year of a status written into the tile', ('source',), f_no_status_and_the_year_of_a_status),
+    ('Wikidata, no status: a line tied to Wikidata’s statement of a status written into the note’s box', ('source',), f_no_status_and_a_tie_of_a_status),
 )
 MEASURES += (
     ('a page that says in the build’s fixed words, in the tile the generator writes for it, that Wikidata gives no status with a reference, with the '
      'note’s line of the record and no line of a status, is named for nothing but its hashes', a_page_without_a_status_is_taken),
     ('the check reads that tile, and the “i” in it, by the lines of the repository’s copy of the generator', the_tile_is_read_by_the_generators_own_lines),
+    ('and it knows the tile’s small title, the words of its link and the letter of an “i” by what that generator fills the two lines with', the_tiles_fixed_words_are_the_generators),
+    ('it names an “i” as the generator’s own line names one: by the first seven words of its statement, and “…” only where there are more',
+     the_i_is_named_as_the_generator_names_it),
+    ('the elements of a class are counted as a browser’s reader finds them: in whichever order and quotes the classes are written, on any tag',
+     check.elements_of('<div class="a b"><p class=\'b a\'>x</p><i CLASS="B">x</i><b class="ab">x</b><u class=b>x</u><s>class="b"</s></div>', 'b')
+     == ['<div class="a b">', "<p class='b a'>", '<i CLASS="B">', '<u class=b>']),
 )
 
 

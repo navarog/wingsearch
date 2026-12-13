@@ -7281,14 +7281,21 @@ The pages come in batches, and nothing here is written for a number of them: a t
   Where Wikidata's item gives a bird no status with a reference, the build writes none, and the page says so in the build's fixed words, in the one tile its generator writes for such a page.
   The check takes a page without a status in that form and in no other.
   The record has one line that none was found, in the Conservation part, whose note names the item and the day in the build's words.
-  The page has one tile of the status,
-  marked "none",
-  written as the generator's own line writes it and holding nothing else,
-  with the link to that item as it stood,
-  and a box that says what the record says was read.
+  The page has one element of the class of a status's tile, counted in its part and its boxes as a browser's reader finds them: the tile, marked "none", in the Conservation part.
+  The tile is written as the generator's own line writes it and holds nothing else:
+  the build's small title,
+  its two fixed lines,
+  the "i" of the note and the link to that item as it stood,
+  under the generator's words for it.
+  The "i" is named as the generator names one, by the first seven words of its statement, with "…" after them only where the statement has more.
+  A box says what the record says was read.
   The page nowhere says what a status means, where one was read or of which year it is, and no line of its own states a status.
   A page that has a status and those words, and a page that has neither, are named as before.
-  Where the repository has no such page, `test_check.py` makes one in memory, of a page that shows a status, by the generator's own lines, and holds the form the check reads the tile by to those lines.
+  `test_check.py` makes such a page in memory,
+  of a page that shows a status,
+  by the generator's own lines,
+  and holds the form,
+  the fixed words and the name of an "i" that the check reads the tile by to those lines.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
