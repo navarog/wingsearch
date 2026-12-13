@@ -75,7 +75,7 @@ const search = text => async page => {
 // which brings the field into the window. The list is shot as it opens, its first rows.
 const bonusList = async page => {
   await openFilters(page)
-  await page.locator('mat-form-field.long-field input').click()
+  await page.locator('mat-form-field.long-field').click()
   await page.locator('mat-option.bonus-card-option').first().waitFor()
 }
 
