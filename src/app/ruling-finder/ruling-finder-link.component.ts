@@ -1,4 +1,4 @@
-import { Component, OnDestroy, inject } from '@angular/core'
+import { Component, OnDestroy, inject, signal } from '@angular/core'
 import { Dialog, DialogRef } from '@angular/cdk/dialog'
 import { Title } from '@angular/platform-browser'
 import { Router } from '@angular/router'
@@ -11,7 +11,8 @@ import { ViewAddressService } from '../view-address.service'
 import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData, RulingFinderPlace } from './ruling-finder.component'
 
 /**
- * The link from the list to the rules question page, and the one place that opens and closes that
+ * The link from the list to the rules question page, a door of the band at the page's head
+ * (src/app/band), and the one place that opens and closes that
  * page's dialog. The dialog follows the address and nothing else: it is open exactly while the
  * address is `/rulings`, with the question the address carries. A click on the link, a shared link,
  * Back and Forward therefore all go the same way, and closing the dialog is leaving the page.
@@ -46,6 +47,8 @@ export class RulingFinderLinkComponent implements OnDestroy {
   private url = ''
   /** The question on the page, or null on every other page. */
   private question: string | null = null
+  /** Whether the address is this page's: its door in the band is then the door of the page a visitor is on. */
+  readonly onPage = signal(false)
   // Where the reader was when the address took the dialog away, for the way back (see open()).
   private place: RulingFinderPlace | null = null
   private subscription: Subscription
@@ -78,6 +81,7 @@ export class RulingFinderLinkComponent implements OnDestroy {
     if (question === null && this.question === null) return
     const leaving = this.question !== null && question === null
     this.question = question
+    this.onPage.set(question !== null)
     // The page has a file of its own (tools/card-pages), served with its own title. As with a
     // card's page, the tab goes back to the title it always had once the person moves on.
     if (leaving && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)

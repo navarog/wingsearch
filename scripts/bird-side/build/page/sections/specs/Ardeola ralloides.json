@@ -1,0 +1,742 @@
+{
+ "bird": "Ardeola ralloides",
+ "slug": "squacco-heron",
+ "name": "Squacco Heron",
+ "sources": {
+  "wikipedia": "Squacco_heron",
+  "wikidata": "Q191394"
+ },
+ "why": [
+  "The lead is the change in flight: the article has a stocky, buff-brown heron that seems very white once it flies, and the 1899 book’s list of the breeding colours ends in white. The page has no picture, so the lead carries a ruler: the bird’s length against its spread wings.",
+  "The article is short (18 sentences), so the 1899 book carries much of the page: its measures in inches, its eggs, its list of food, its voice, its habits and its map. Conservation has the status and two lines on how common the bird is, since no source in hand speaks of a threat."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Very white in flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A stocky heron with a buff-brown back. In flight its look is transformed: it seems very white, because of the colour of its wings.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "44–47",
+         "unit": "cm",
+         "as": "44–47 cm",
+         "on": [
+          "wp:lead/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "80–92",
+         "unit": "cm",
+         "as": "80–92 cm",
+         "on": [
+          "wp:lead/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The spread wings are much wider than the bird is long."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book goes through the colours of an adult in breeding plumage, with buff on the head, the neck and the wing-coverts, and closes with the words:",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "look1",
+      "from": "rest of plumage white",
+      "to": "rest of plumage white"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Its body alone",
+       "stat": {
+        "id": "body",
+        "fig": "20–23",
+        "unit": "cm",
+        "as": "20–23 cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight of an adult",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "body",
+        "label": "The body alone"
+       },
+       {
+        "label": "Its wing in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "The old book’s measures are 20 inches for the length and 9 inches for the wing, turned into centimetres here. Its length is greater than Wikipedia’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Adults have long feathers on the neck in summer.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1899 book counts eight or nine long plumes on the back of a breeding adult’s head, pure white in the middle and edged with black.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "It has a short neck and a bill that is short and thick.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "In an 1899 book the breeding adult’s bill is cobalt-blue at the base and black at the point, its irises are yellow and its legs yellowish-pink.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in warm countries, in wetlands that are marshy.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Its breeding grounds are places with fresh water.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book places its nests in flooded marshes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "small crabs",
+        "to": "small crabs"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects, frogs and fish are its food.",
+      "on": [
+       "wp:Behaviour/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1899 book says its food is largely water-beetles and other insects, small crabs, molluscs, frogs and minute fish, and occasionally small mammals.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "Three to four eggs",
+        "on": [
+         "wp:Behaviour/p3/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in small colonies, which it often shares with wading birds of other kinds. A nest is usually a platform made of sticks, in a tree or a shrub.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: a slight nest of sticks on bushes or trees, built in colonies along with other birds of its family.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs as greenish-blue and gives their measurements as 1·5 by 1·1 inches.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The book adds that they are smaller and darker than the eggs of the Buff-backed Heron.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1899 book calls it somewhat inactive: it passes the greater part of the day in one position, its head drawn in between its shoulders like a Bittern’s.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book says it is usually very silent, though occasionally it utters a harsh call.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1899 book says that where it breeds it is very ready to fight other birds of its own genus.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-southern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "generally distributed",
+       "to": "from spring to autumn"
+      }
+     },
+     {
+      "area": "MDG",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "obtained it in Madagascar",
+       "to": "obtained it in Madagascar"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "numerous and resident in North Africa",
+       "to": "including Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "only a straggler to Poland",
+       "to": "the north of France"
+      },
+      "why": "the book has it in these lands only as a straggler, and a straggler’s land is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the valley of the Loire",
+       "to": "I believe it breeds"
+      },
+      "why": "the valley of a river, which is no area of the map’s set; and the book only believes that it breeds there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "South of that line and of the Alpine ranges",
+       "to": "South of that line and of the Alpine ranges"
+      },
+      "why": "a direction, told by a line and by a range of mountains; not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "Central and Southern Europe",
+       "to": "Central and Southern Europe"
+      },
+      "why": "of these words only Southern Europe is an area of the map’s set, and it is drawn; no area is named Central Europe"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "From the Canaries",
+       "to": "From the Canaries"
+      },
+      "why": "a starting point (“From …”): one end of the stretch where the book finds the bird, not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range3",
+       "from": "it inhabits that vast continent",
+       "to": "Natal"
+      },
+      "why": "a part of a continent, told by a limit (“as far south as”): the three names after it are the southern ends of the range, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range4",
+       "from": "Persia appears to be its eastern limit in Asia",
+       "to": "Persia appears to be its eastern limit in Asia"
+      },
+      "why": "a limit: the book names the land only as the eastern end of the range, and with “appears to be”"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "sub-western-africa",
+      "sub-middle-africa",
+      "ERI",
+      "DJI",
+      "SOM",
+      "ETH",
+      "SDS",
+      "B17",
+      "KEN",
+      "UGA",
+      "RWA",
+      "BDI",
+      "TZA",
+      "SYC",
+      "COM",
+      "su-MYT",
+      "MWI",
+      "ZMB",
+      "MOZ",
+      "ZWE",
+      "MUS",
+      "su-REU",
+      "sub-southern-africa"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Behaviour/p1/s1",
+      "from": "Africa"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The book’s words that the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal fill nothing: Africa south of Northern Africa is filled as winter land for a sentence of Wikipedia’s instead, and of it only Madagascar is shown as the book has it. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range2",
+     "range3",
+     "wp:Behaviour/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Three fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. For the second line the rest of Africa is filled as winter land, from Wikipedia’s sentence that the bird winters in Africa: Western, Middle and Southern Africa and the lands of Eastern Africa. Northern Africa and Madagascar are shown as the book has them. The Greater Middle East, which the first line names, is not drawn at all.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the Greater Middle East and in southern Europe. Its origins are in the Old World.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant: it winters in Africa. From its breeding grounds it later flies south, to the region of Africa below the Sahara.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book finds it generally spread, in places that suit it, through central and southern Europe south of the Alpine ranges, from spring to autumn. In North Africa the book calls it resident.",
+      "on": [
+       "range2",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "North of the lands where it breeds it is rare.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1899 book calls it only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book calls it not uncommon in the valley of the Loire, and numerous in North Africa.",
+      "on": [
+       "range1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book tells of one bird that had an entire shrew in its crop.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Stray birds of this species have been recorded on the islands of Fernando de Noronha and, more rarely, on South America’s mainland.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is a host to Ardeirhynchus spiralis, a parasite that lives in the gut.",
+      "on": [
+       "wp:Behaviour/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The English name “squacco” came by way of Francis Willughby. About 1672 he quoted “sguacco”, a local name from Italy.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "John Hill gave it the spelling used now, in 1752.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The scientific name is built from Latin and Greek. Ardeola is Latin for a small heron; ralloides joins rallus, the Latin for a rail, to a Greek ending that means “resembling”.",
+      "on": [
+       "wp:Etymology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In an 1899 book its scientific name is Ardea ralloídes; today it is Ardeola ralloides.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "When it is not breeding it shares traits with other herons, such as the Malagasy and the Indian pond heron: tawny feathers, lighter streaks, a smaller bill, narrower wing tips.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the sentence does not say than what the streaks are lighter, the bill smaller or the wing tips narrower; too unsure to tell a child"
+  },
+  {
+   "say": "Wikidata gives one wingspan, 0.86 m.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span, which stands on the ruler of the lead; the units differ, so the two cannot share a ruler"
+  },
+  {
+   "say": "An 1899 book: the bare skin before the eye is green, the soles are yellow, the back is more wine-tinted and carries long thread-like plumes.",
+   "on": [
+    "look1"
+   ],
+   "why": "detail of the breeding dress beyond what a child needs; three lines on the look stand already"
+  },
+  {
+   "say": "An 1899 book sets the name Scopoli after the scientific name.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a describer’s name without a year; the year stands only in the article’s box, which a page does not cite"
+  },
+  {
+   "say": "The writer of an 1899 book believed that it bred in the valley of the Loire.",
+   "on": [
+    "range1"
+   ],
+   "why": "a belief of the writer’s; the Loire is named under Conservation and under “About this map”"
+  },
+  {
+   "say": "An 1899 book: the late Sir Edward Newton obtained it in Madagascar.",
+   "on": [
+    "range3"
+   ],
+   "why": "the map’s legend shows these words; Range is full"
+  },
+  {
+   "say": "To an 1899 book Persia appeared to be its eastern limit in Asia.",
+   "on": [
+    "range4"
+   ],
+   "why": "a limit given with a hedge; it stands under “About this map”"
+  },
+  {
+   "say": "An 1899 book: the shrew was found in a bird examined by the late Mr. Rodd.",
+   "on": [
+    "food1"
+   ],
+   "why": "the name says nothing to a child; the fun fact keeps the shrew"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Squacco heron”, the revision of 15 November 2026: no sentence speaks of either; one names a parasite of the gut and says nothing of harm. Wikidata, item Q191394, as it stood on 13 November 2026: the status alone. Saunders, 1899, pp. 377–378: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 44–47 cm, the 1899 book 20 inches, which is 50.8 cm and lies above Wikipedia’s span. Both stand on the ruler under Size and look, and the line under it says that the book’s is the greater.",
+  "The wingspan: Wikipedia’s 80–92 cm stands alone. Wikidata’s 0.86 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 86.",
+  "The weight: no sentence of the article gives one. Wikidata has two masses from one paper: 288 gram, marked as an adult’s weight, which is shown and named as Wikidata’s, and 16 gram, marked as a birth weight, which is not shown.",
+  "The clutch: Wikipedia has three to four eggs, the 1899 book 4–6. Both are shown. Wikidata’s “litter size” is 3.7, by its look a mean; a count with a fraction is not shown.",
+  "The 1899 book’s wing of 9 inches is the wing as old books measure it, not the spread of both wings; the row is named “Its wing in an 1899 book” and says no more.",
+  "Where it breeds: the article’s opening names the south of Europe and a “Greater” Middle East; its last part names Europe whole, and the Middle East without “Greater”. The line under Range follows the opening; the line on fresh water rests on the later sentence.",
+  "Migrant or resident: the article has a migrant that winters in Africa; the 1899 book has the bird resident in North Africa and living in Africa down to the far south, and in Europe from spring to autumn. Both are shown, each as its source’s, and the line under the map says that they differ.",
+  "The map, the book’s fills: Southern Europe (“Lives”: the book has it there from spring to autumn, south of the Alpine ranges), Northern Africa (“All year”: numerous and resident in North Africa, Egypt included) and Madagascar (“Lives”: a bird obtained there). The set’s Southern Europe holds Spain and Portugal as their main parts, so the Canaries, Madeira and the Azores are not painted with it; it does hold the Balearic Islands, Corsica and Italy whole.",
+  "The map, Africa: the book says that the bird inhabits “that vast continent” as far south as Namaqua Land, the Transvaal and Natal. A first spec filled the set’s Africa as “Lives” for those words. The second reader of round 601 doubted it: the words cover the mainland, and the set’s Africa also holds Cape Verde, Madeira, the Comoros, Mayotte and São Tomé and Príncipe. The fill was taken out and the words stand under “About this map”, as a part of a continent told by a limit (a first reason, that the set’s Africa holds far islands, was doubted in round 602: the reader is not given what the area holds). So the book’s words fill nothing. Africa south of Northern Africa is filled all the same, as “Winters”, for a sentence of the article (the note on the map from Wikipedia, below); which lands of the mainland the book’s own words should fill is left open here.",
+  "The map, not drawn from the book: Poland, Northern Germany, Denmark, Holland, Belgium and the north of France (a straggler); the valley of the Loire (a river’s valley, and a belief); Central Europe (no area of that name); the Canaries (a starting point; the islands are not painted, since the set’s Southern Europe holds only the main part of Spain); the continent as far south as Namaqua Land, the Transvaal and Natal (a part of a continent told by a limit; above); Persia (an eastern limit, hedged).",
+  "The map, from Wikipedia: one place is added (mapw1), drawn as “Winters”, for the article’s sentence that has the bird spend the winter in Africa. A fill of the whole continent would paint over the book’s fills of Northern Africa and Madagascar whole, which the generator does not allow; both keep the book’s words, and the place fills the rest of the continent: the set’s Western, Middle and Southern Africa and, in place of the set’s Eastern Africa, that area’s lands one by one without Madagascar (Eritrea, Djibouti, Somalia, Ethiopia, South Sudan, the Ilemi Triangle, Kenya, Uganda, Rwanda, Burundi, Tanzania, the Seychelles, the Comoros, Mayotte, Malawi, Zambia, Mozambique, Zimbabwe, Mauritius, Réunion). These are the areas that make up the region of Africa below the Sahara, to which the article’s last part has the bird fly south after breeding. A first form of the place rested on that later sentence and on its word for the region; the second reader of round 903 read it false: words of a journey, which are not drawn, in a sentence that does not say by itself that the bird winters there. The article’s sentences that name southern Europe and Europe (breeding) add nothing: each would paint over the whole of the book’s fill of Southern Europe. The Greater Middle East is no area of the map’s set. The islands of Fernando de Noronha and South America are named for vagrants only.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; the article’s box gives the same status and no year, and a page does not cite a box.",
+  "The food pictures: a beetle under the book’s “insects” is a pair that a reader of pictures has held (a stand-in). A crab under “small crabs” and a frog under “frogs” are pairs that a reader of pictures has held for this page. Fish, first in the article’s list, has no picture in the build and is said in the line.",
+  "The lead: the white look in flight is taken as what the bird is known for; the article says that its appearance is transformed, and the book’s colours end in white. That the wings themselves are white is not said outright by either source, and the page does not say it.",
+  "The old name: the 1899 book’s heading writes Ardea ralloídes, with an accent on the i that the article’s name does not have; the page keeps the book’s spelling for the book’s name.",
+  "The article’s words on Old World origins are kept nearly as they stand (“Its origins are in the Old World”); what exactly they claim is not clear to this writer.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the wingspan and the litter size (above).",
+  "The card’s nest is “platform”, which agrees with the article’s platforms of sticks."
+ ],
+ "status_read": []
+}

@@ -21,9 +21,14 @@ take-in.py wrote and nothing else, and says of every bird's page:
   the sources   a line of a book is the proved passage, and exact words stand in it; a line of Wikipedia's keeps the
                 revision, the place and the hash of its sentence and none of its words, and its box names both; the
                 status is Wikidata's, with what it means; what the card prints is what the site's card data says;
+                a line of an open data set is made by one of the build's fixed patterns that a second reader read
+                true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
                 nothing but the coast and the rings round small areas can get a stroke; a place that rests on
-                Wikipedia is marked so;
+                Wikipedia is marked so; the box of a map that no book's words fill speaks of a book only where it
+                lists what the bird's book names and the map does not draw; a page whose Range draws no map has no
+                list beside it, and says once, in the map's place, that a land for the map was looked for and not
+                found;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
                 file of its own, and no element or attribute but those the pages are made of; a map's own style
                 sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
@@ -57,6 +62,10 @@ from pieces import Refused, sha256  # noqa: E402
 
 BUILD_PAGE = os.path.join(HERE, 'build', 'page')
 BUILD_TOOLS = os.path.join(HERE, 'build', 'tools')
+# The build's module of an open data set (AnAge): the rule that makes a line of a row's cells, the record of such a
+# line and the readings of the rule's patterns. A build from before the module has no such folder.
+BUILD_DATASET = os.path.join(HERE, 'build', 'dataset')
+DATASET_READINGS = pieces.BUILD + '/dataset/anage-patterns-read.json'
 SPECS_FIRST = pieces.BUILD + '/page/specs'
 READINGS = pieces.BUILD + '/page/sections/readings.json'
 READINGS_FOLDER = pieces.BUILD + '/page/sections/readings'
@@ -69,7 +78,14 @@ CUT_OUT = '[…]'
 SECOND_FIGURE = ': the words before a second figure'
 # How the first sentence of the box “About this map” begins, whoever's words fill the map.
 NO_BORDERS = 'This map draws no borders. '
+# The list of the places that the bird's book names and the map does not draw, in the box “About this map”: its heading
+# and its items, as the build writes them (page/make.py) and as the build's own checker reads them (page/test_sections.py,
+# NOT_DRAWN_LIST; test_check.py holds the two patterns to each other).
+NOT_DRAWN_LIST = re.compile(r'<p class="kicker" data-label>Named in the book, not drawn</p><ul>((?:<li>(?:(?!</?ul>).)*?</li>)+)</ul>', re.S)
 READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
+# How a section says that its part is not written: the mark on the section, beside its id (page/sections.py). Such a
+# section holds the part's heading and one fixed line, and the part has no name in the row of names at the page's top.
+NOT_WRITTEN = re.compile(r'\sdata-unwritten="[a-z]+"')
 
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
 # framework's own cleaner, so this list is the gate: anything else stops the check.
@@ -103,6 +119,20 @@ def build():
             sys.path.insert(0, folder)
     import test_sections as theirs
     return theirs
+
+
+def dataset_record():
+    """The build's record of a line that rests on a row of an open data set (build/dataset/anage_record.py), or None
+    where the build has no such module. It is loaded for its names and its sums alone: which fact rests on which
+    column and stands in which part, the form of an entry and of a passage, the patterns, the fixed sum of a second
+    unit, and whether a pattern was read. The pinned archive is in no repository, and nothing here reads it: the
+    build's own reader of it (page/sections.py, dataset()) is never called."""
+    if not os.path.isfile(os.path.join(BUILD_DATASET, 'anage_record.py')):
+        return None
+    if BUILD_DATASET not in sys.path:
+        sys.path.insert(0, BUILD_DATASET)
+    import anage_record
+    return anage_record
 
 
 class Markup(HTMLParser):
@@ -325,6 +355,19 @@ class Check:
         bird.without_first_layout(name)
         return bird
 
+    def printed(self, card, entry, value):
+        """What a page shows for a value of the card: the card's own word, but for one case. A card of another kind than a
+        bird card (the site's data names the kind: a hummingbird card) prints no nest type at all, and the data has the
+        word “none” in that place, which on a page would read as a word about the bird. Since its fourth build the
+        generator says in fixed words of its own what such a card does (page/sections.py, CARD_PRINTS_NO_NEST), and this
+        check takes those words from there: for such a card, and for no other. A bird card whose nest is “none” (a
+        cuckoo's) prints that, and its page shows the card's word. A build that has no such words shows the card's word
+        on every page."""
+        fixed = getattr(self.sections, 'CARD_PRINTS_NO_NEST', None)
+        if fixed and entry == 'card:nest' and card.get('CardType', 'Bird') != 'Bird' and str(value).lower() == 'none':
+            return fixed
+        return str(value)
+
     def readings(self):
         repo, out = self.repo, []
         for rel in [READINGS] + [r for r in repo.files(READINGS_FOLDER) if r.endswith('.json')]:
@@ -390,7 +433,7 @@ class Check:
         # the site's own words are the ones the site translates: the file names them, and no title of the page among them
         # (the page as it was handed over has a frame of its own around the part, with words the site does not draw)
         named = given.get('labels')
-        if named != pieces.fixed_words(self.repo.text(pieces.LABELS).split('\n'), part, boxes) or not set(named) <= labels:
+        if named != pieces.fixed_words(self.repo.approved_words(), part, boxes) or not set(named) <= labels:
             wrong('label', 'the fixed words the file names for the translation are not the fixed words the part draws')
         opened = set(re.findall(r'popovertarget="([^"]+)"', part))
         if len(opened) != boxes.count('<div popover '):
@@ -408,6 +451,8 @@ class Check:
             first_layout = says_under(repo.json('%s/%s.json' % (SPECS_FIRST, name)).get('lives', {}), 'say')
         except (FileNotFoundError, ValueError):
             first_layout = []
+        # A line that a fixed pattern makes of a row of an open data set (the kind `ds`) has no reading of its own: its
+        # pattern was read once, for every line it makes, and the sources below hold the line to that reading.
         seen = set()
         for r in facts:
             if r['fact'] in seen or r['kind'] not in ('say', 'fig', 'none'):
@@ -500,8 +545,18 @@ class Check:
             elif kind == 'card':
                 card = cards.get(name)
                 value = {'card:nest': (card or {}).get('Nest type')}.get(r['entry'])
-                if card is None or value is None or str(value).lower() != r['shown'].lower():
-                    wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”' % (who, r['shown'], value))
+                printed = None if card is None or value is None else self.printed(card, r['entry'], value)
+                if printed is None or printed.lower() != r['shown'].lower():
+                    wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”%s' % (
+                        who, r['shown'], value, '' if printed in (None, str(value)) else ', and of such a card a page says “%s”' % printed))
+            elif kind == 'dataset':
+                # A fact of two cells has two lines, and its statement is looked at once: at the first of its lines that
+                # is of this kind, wherever that line stands among the statement's lines. Looked at only where the
+                # statement's first line is of this kind, a line of the data set behind a line of another kind was not
+                # looked at at all.
+                of_it = by_fact[r['fact']]
+                if r is next(x for x in of_it if x['source_kind'] == 'dataset'):
+                    self.dataset(who, of_it, part, wrong)
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
@@ -534,12 +589,27 @@ class Check:
                 wrong('path', '%s holds a path of a machine: “%s”' % (where, text[max(0, m.start() - 30):m.end() + 30]))
 
         # the order, and the card
-        ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', part)
+        opened = re.findall(r'<section class="part[^"]*" id="([a-z]+)"([^>]*)>', part)
+        ids = [i for i, _ in opened]
         if not ids or ids[0] != 'lead' or ids[-1] != 'sources' or ids[:-1] != [k for k in sections.ORDER if k in ids]:
             wrong('order', 'the parts do not stand in the one order: %s' % ', '.join(ids))
+        # The row names the parts that stand. A part that is not written has its section in its place, with its heading
+        # and the one fixed line (the mark data-unwritten), and no name in the row: a name there would lead to a line
+        # that says that nothing is written. A part that is told with another (data-with on the part that tells it) has
+        # no section, and asks nothing here.
+        standing = [i for i, marks in opened[:-1] if not NOT_WRITTEN.search(marks)]
         jump = re.search(r'<nav class="sx-jump".*?</nav>', part, re.S)
-        if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != ids[:-1]:
-            wrong('order', 'the row of names at the top is not the parts')
+        if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != standing:
+            wrong('order', 'the row of names at the top is not the parts that stand')
+        # The mark is not taken at its word: a section under it has no statement, and the record has no line in its
+        # part. A part that stands and is given the mark would lose its name in the row with nothing said, and tell
+        # its statements in a section that says that nothing is written.
+        for key, marks in opened[:-1]:
+            if not NOT_WRITTEN.search(marks):
+                continue
+            holds = re.search(r'<section class="part[^"]*" id="%s"[^>]*>(.*?)</section>' % key, part, re.S)
+            if (holds and re.search(r'\sdata-fact="', holds.group(1))) or any(r['part'] == key for r in facts):
+                wrong('order', 'the part “%s” is marked as not written, and it has a statement on the page or a line of the record' % key)
         card = cards.get(name)
         common = [t for i, t in p.of('data-card') if i == 'common']
         if card is None:
@@ -547,16 +617,118 @@ class Check:
         elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
             wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
 
+    def dataset(self, who, lines, part, wrong):
+        """A statement that rests on a row of an open data set, held from its lines of the record and from the page
+        alone: the pinned archive is in no repository, so whether a recorded cell is the cell of the file is for the
+        build's own checker, where the archive is (with-sources.py). What is held here, in the build's own names
+        (dataset/anage_record.py): the lines are of the record's form, of a fact of the data set and of its columns;
+        the fact stands in its part, in the record and on the page; no `Source` that names a person is written out;
+        the line has the words of a pattern of its fact, which a second reader read true on the words the pattern has
+        today, and the record says so; and what stands in brackets after a figure is the fixed sum of that figure's
+        cell, or nothing where no sum gives any."""
+        rec = dataset_record()
+        if rec is None:
+            wrong('source', '%s: a line of an open data set, and the build has no module for one (build/dataset)' % who)
+            return
+        # A statement of the data set is one of the build's patterns around the cells of one row, and rests on that row
+        # alone: every line of it is a line of the data set.
+        if any(r['source_kind'] != 'dataset' for r in lines):
+            wrong('source', '%s: a line of the data set beside a line of another kind of source; a statement of the data set rests on its row alone' % who)
+            return
+        first = lines[0]
+        fid, shown = first['fact'], first['shown']
+        if fid not in rec.NAMED:
+            wrong('source', '%s: “%s” is none of the facts of the data set' % (who, fid))
+            return
+        columns, its_part = rec.NAMED[fid]
+        cells = []
+        for r in lines:
+            place = rec.place_of(r['entry'])
+            said = rec.cells_of(r['passage'], place[3]) if place and place[0] == rec.DATASET else None
+            if r['kind'] != rec.KIND or r['shown'] != shown or said is None or place[3] not in columns or place[3] in [c for c, _ in cells]:
+                wrong('source', '%s: not a line of the data set in the record’s form (its kind, its entry, its passage or its column)' % who)
+                return
+            if r['part'] != its_part:
+                wrong('source', '%s: the record has the fact in the part “%s”, and a fact of its kind stands in “%s”' % (who, r['part'], its_part))
+            if rec.A_PERSON.search(said['cells'].get('Source', '')):
+                wrong('source', '%s: the record writes out a “Source” that names a person (“… pers. comm.”)' % who)
+            cells.append((place[3], said['cells'][place[3]]))
+        section = re.search(r'<section class="part[^"]*" id="%s"[^>]*>.*?</section>' % re.escape(its_part), part, re.S)
+        if not section or 'data-fact="%s"' % html.escape(fid) not in section.group(0):
+            wrong('source', '%s: the statement does not stand in the part “%s” of the page, the part of its fact' % (who, its_part))
+        pattern, gaps = rec.fits(shown, fid)
+        if pattern is None:
+            wrong('source', '%s: the line has not the words of a pattern of its fact: “%s”' % (who, shown[:100]))
+            return
+        # the reading of the pattern, on the words it has today
+        try:
+            read = {p['pattern']: p for p in self.repo.json(DATASET_READINGS)['patterns']}
+        except (FileNotFoundError, ValueError, KeyError, TypeError):
+            read = {}
+        if not rec.read_true(pattern, read) or any(r['second_reader'] != rec.read_words(pattern, read) for r in lines):
+            wrong('reading', '%s: the pattern “%s” of the line was not read true by a second reader on the words it has today (the record says “%s”)'
+                  % (who, pattern, first['second_reader']))
+        # the second unit: one figure for both sexes stands for two cells that are the same
+        figures = [cell for _, cell in cells]
+        if len(figures) == 2 and len(gaps['also']) == 1 and figures[0] == figures[1]:
+            figures = figures[:1]
+        if len(figures) != len(gaps['also']):
+            wrong('source', '%s: the line gives %d figures, and the record has %d cells for it' % (who, len(gaps['also']), len(figures)))
+            return
+        for cell, has in zip(figures, gaps['also']):
+            try:
+                sum_of = rec.second_of(fid, cell)
+            except (ValueError, ZeroDivisionError, ArithmeticError):
+                sum_of = None
+            if has != sum_of:
+                wrong('source', '%s: after the figure of the cell %s the line has %s in brackets, and the fixed sum gives %s' % (
+                    who, cell, '“%s”' % has if has else 'nothing', 'no number' if sum_of is None else '“%s”' % sum_of if sum_of else 'nothing'))
+
+    def no_map(self, name, part, facts, wrong):
+        """A page that draws no map. Where no sentence of the article names a land that the map has, the Range has its
+        lines and, in the map's place, one note that a land for the map was looked for and not found. What the build's
+        own checker holds of such a page is held here from the page and its record: no list for the map lies beside
+        it; nothing of a map is on the page, and its sources credit none; the Range says so once (in the record one
+        line of the kind `none` in the part `range`, on the page the build's fixed words for such a note before its
+        statement, in the Range); and the Range has lines. A page whose Range is not written has neither a map nor
+        the note: its Range shows the fixed line of a part that is not written. Any other page without a map is a
+        page that lost its map."""
+        sections = self.sections
+        if self.repo.has('%s/map/%s.json' % (pieces.RECORD, name)):
+            wrong('map', 'the page has no map, and a list for the map lies beside it')
+        for piece in ('class="rangemap"', pieces.BASE_FROM, 'About this map', 'class="legend"', 'sx-mapnote', 'class="which"'):
+            if piece in part:
+                wrong('map', 'the page has no map, and holds a piece of one: %s' % piece)
+        if 'data-source="naturalearth"' in part:
+            wrong('map', 'the page has no map, and its sources credit one')
+        notes = [r for r in facts if r['kind'] == 'none' and r['part'] == 'range']
+        the_range = re.search(r'<section class="part[^"]*" id="range"([^>]*)>(.*?)</section>', part, re.S)
+        if the_range is None or NOT_WRITTEN.search(the_range.group(1)):
+            if notes:
+                wrong('map', 'the page has no Range, and a line of the record says that no land was found for its map')
+            if the_range is None:
+                wrong('map', 'the page has no map, and no Range that says why')
+            return
+        said = [fid for lead, fid in re.findall(r'<span data-label>([^<]*)</span> <span class="st" data-fact="([^"]+)">', the_range.group(2))
+                if html.unescape(lead) in (sections.NOT_FOUND, sections.NOT_SHOWN)]
+        if len(notes) != 1 or said != [notes[0]['fact']]:
+            wrong('map', 'the page has no map, and its Range does not say once that a land for the map was looked for and not found '
+                         '(%d such lines in the record, %d such notes in the Range)' % (len(notes), len(said)))
+        if not any(r['kind'] == 'say' and r['part'] == 'range' for r in facts):
+            wrong('map', 'a Range without a map and without lines')
+
     def map(self, slug, name, page, part, the_boxes, facts, readings, wrong):
         sections, map_rule, repo = self.sections, self.map_rule, self.repo
+        m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), page, re.S)
+        if not m:
+            self.no_map(name, part, facts, wrong)
+            return
+        if any(r['kind'] == 'none' and r['part'] == 'range' for r in facts):
+            wrong('map', 'the Range has a map, and a line of the record says that no land was found for one')
         try:
             bm = repo.json('%s/map/%s.json' % (pieces.RECORD, name))
         except (FileNotFoundError, ValueError):
             wrong('map', 'the list of the map is missing')
-            return
-        m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), page, re.S)
-        if not m:
-            wrong('map', 'the page has no map')
             return
         svg = m.group(0)
         try:
@@ -591,8 +763,19 @@ class Check:
         for of_a_book, of_a_sentence in sections.MAP_WITHOUT_A_BOOK.items():
             if (html.escape(of_a_sentence) in page) if book_fills else (html.escape(of_a_book) in page):
                 wrong('map', 'the map’s fixed words do not say whose words fill it: “%s …”' % (of_a_sentence if book_fills else of_a_book)[:60])
-        if not book_fills and re.search(r'\bbook', box.replace(html.escape(say(sections.MAP_WIKIPEDIA_NOTE)), '')):
-            wrong('map', 'the box of a map that no book fills speaks of a book')
+        if not book_fills:
+            # … and speaks of a book only where it says that none fills a place (the one sentence on the mark “Wikipedia”)
+            # and, where the bird's book names places and none of them is drawn, in the list of those places: once, with
+            # as many places as the list beside the page names. That is what the build's own checker holds of such a box.
+            rest = box.replace(html.escape(say(sections.MAP_WIKIPEDIA_NOTE)), '')
+            named = bm.get('not_drawn', [])
+            lists = NOT_DRAWN_LIST.findall(rest)
+            if len(lists) != (1 if named else 0):
+                wrong('map', 'the box of a map that no book fills does not list once what the book names and the map does not draw')
+            elif named and lists[0].count('<li>') != len(named):
+                wrong('map', 'the list “Named in the book, not drawn” has other places than the list of the map names')
+            if re.search(r'\bbook', NOT_DRAWN_LIST.sub('', rest)):
+                wrong('map', 'the box of a map that no book fills speaks of a book')
         # the places that rest on a sentence of Wikipedia's
         wiki = [f for f in bm.get('fills', []) + bm.get('not_here', []) if f.get('source') == 'wikipedia']
         ids = {f['fact'] for f in wiki}
@@ -648,7 +831,7 @@ class Check:
         # every list and text that was taken in, the build's working lists among them (the tools' own code names folders
         # of a machine where it says what it refuses, and is not read for this)
         for rel in sorted(manifest['files']):
-            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')):
+            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg', '.sha256')) and repo.has(rel):    # one that is missing is named above
                 m = MACHINE.search(repo.text(rel))
                 if m and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
                     text = repo.text(rel)
@@ -663,7 +846,8 @@ class Check:
             for card in self.repo.json(rel):
                 cards.setdefault(card['Scientific name'], card)
         readings = self.readings()
-        approved = set(self.repo.text(pieces.LABELS).split('\n'))
+        # the pages' own list, and the words that a line of an open data set brings onto a page (pieces.approved_words)
+        approved = set(self.repo.text(pieces.LABELS).split('\n')) | set(self.repo.approved_words())
         with tempfile.TemporaryDirectory(prefix='bird-side-check-') as folder:
             for slug in manifest['birds']:
                 if only and slug not in only:

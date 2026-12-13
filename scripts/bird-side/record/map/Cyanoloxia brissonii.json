@@ -1,0 +1,13 @@
+{
+ "bird": "Cyanoloxia brissonii",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

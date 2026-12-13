@@ -1,0 +1,932 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Outside the nesting season the Surfbird lives on a strip of coast that is longer and thinner than the range of any other North American bird.",
+   "key_sha256": "fbb81dcd3d8107f5a4cf2e45d55108fc5c927f0323f84df3972221cf5ff40ff0",
+   "note": "The ground says 'longest and narrowest […]', which carries 'outside the nesting season' and the comparison. It does not say the range is a strip of coast; that rests on the separate 'few meters from […]' sentence, which is not among this line's grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The strip begins at Kodiak Island in Alaska. It ends at the Straits of Magellan, where South America stops.",
+   "key_sha256": "1dfd9ff218fbf3520a0db29df2df25061199b1daf889287e0d843f3508febf7a",
+   "note": "'from Kodiak Island […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "And it hugs the sea all the way: it is seldom more than a few metres from the water’s edge.",
+   "key_sha256": "46045788ae93819f11e47fcf57b517fcb722b4e8eb27dc4feb6358a862b8eb0d",
+   "note": "'Along that range […]': 'seldom' keeps the hedge 'rarely'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "On the coast it feeds where the waves reach: from the spray at the edge of the water to a little above the line of the tide.",
+   "key_sha256": "4b70a60f861dc501b61d82a968cf2a9d962e629c76c3e1bd34f58066c4df7550",
+   "note": "The ground says 'from the spray […]'. The line's own summary 'where the waves reach' is not in the ground, and it does not fit the part above the tide line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How long: 23–26 cm",
+   "key_sha256": "fb786c68e947abb1867c11c5a220c19a440f5a37335c1aeea290141b7eb8989c",
+   "note": "'It measures 23 […]': same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How heavy: 133–251 g",
+   "key_sha256": "5d34a981f28f03adf3b9d597a84bab4ce73d8b6da29f6e6d542a1425ecbf85c0",
+   "note": "'weighs 133–251 g': same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "size1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A stocky wader with a short dark bill and yellow legs. Its white rump ends in a black band.",
+   "key_sha256": "a306149349c1bc2018a7763f57650d9004b1b0c6f02c816501fe8c71d0d5738f",
+   "note": "'small stocky wader'; 'short dark bill […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Male and female look the same; females are a little bigger on average.",
+   "key_sha256": "573e5625183c988a4236f3080d9172739f605d9e3aec3b2dfc046962783c798f",
+   "note": "'The sexes look […]': the hedge 'on average' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "size2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "From March through August it wears its breeding plumage: the head and breast are streaked with dark, and the white belly is spotted.",
+   "key_sha256": "7d55e97a248f1b59588f1f8b661a32ecc553dcf36b3e330f8ce5b516e952a792",
+   "note": "'breeding plumage from […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "size2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In winter, and when young, it is mainly grey above and on the breast, and white below with streaks.",
+   "key_sha256": "4a981c17c8a471f7673838768ca9379c3ebe6aefc50d2c04594af256d6753b25",
+   "note": "'winter plumage and […]': the hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It nests on mountain tundra. Best of all it likes rocky ridges covered with loose stones, rock fields, lichens and low shrubs.",
+   "key_sha256": "627341290708c15d8d756ed4d24524dc6eae5db194627af0be0800d8181d5d56",
+   "note": "'alpine tundra, preferably […]' is carried. 'Mountain tundra', 'loose stones' and 'low shrubs' are plainer words, and leaving out Dryas is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Tundra of mosses and sedges is used less often.",
+   "key_sha256": "3a16d0a11eb95e8d1b7fddd23b2193f21b80f23121fb2e9abc0915f4a960dfbc",
+   "note": "'less commonly in […]' matches 'used less often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "height",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How high up, in the nesting season: 150–1,800 m",
+   "key_sha256": "9e267698fcb8a226102bcca36bd6b2b4fc1e9dfef20d5d8105b79647217a5a8b",
+   "note": "'During the breeding season ... from 150–1,800 m' matches in number, unit, span and season.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Even ground that would suit it is mostly left alone when forest is close by.",
+   "key_sha256": "0e878a646d1680477cccaf7fcea0c306f2b95cdddcb5d856e8407ba067366268",
+   "note": "'generally found away […]': 'mostly' keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "For the rest of the year it is a specialist of rocky shores: it feeds on rocks, reefs and ledges along the coast.",
+   "key_sha256": "1818f6ee470d5b857baf2c85ec50b9fbce95e152fc8fb7a58bedd496bfb4ad79",
+   "note": "'In the non […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Now and then it also feeds on sandy beaches or mudflats that lie near rocks.",
+   "key_sha256": "770cdb17da9de50f43b4953503c065e0238c56902bbda9cecee66f4f913487a1",
+   "note": "'In some circumstances […]'. 'Now and then' keeps it as an occasional, hedged habit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "share-flies",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Flies: 55%",
+   "key_sha256": "de18204c66ce885a3db4473c3aaf9111091b89251e10229a2be1033ae303cbf8",
+   "note": "'flies (Diptera) ... composed 55% of […]' in one stomach-content study. The figure and its name match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "share-beetles",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Beetles: 36%",
+   "key_sha256": "e8d9087b894f35d6d072f40f7b8782e4fa6957d81179abdb5d1cffdd8eef9e09",
+   "note": "'beetles Coleoptera 36%' of the food in the same study. The figure and its name match.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Where it nests it eats mainly insects. Besides flies and beetles it takes moths, butterflies, bees and wasps.",
+   "key_sha256": "c7d9ac8d1f06ab92dd3ac3d8443d7d26df7bdb8631d2dc27cbc513fa3798c119",
+   "note": "'On the nesting […] ... and bees and wasps' carry the line.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Now and then it eats a snail or some seeds, but that is rare.",
+   "key_sha256": "cb16bc2ffdf3f79ad597c3e7339354179a064816c9566ea9b6830ee48233daba",
+   "note": "'Seeds and snails […]' matches the line, and the line keeps 'rare'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The rest of the year its food is mollusks and crustaceans, picked from rocky coasts right where the surf comes in.",
+   "key_sha256": "59762773e41f364ffeef946a4aff670a5fc0dc589db6d4e417428783987066e7",
+   "note": "Grounds: 'At other times […].' 'The rest of the year' and 'right where the surf comes in' are plain rewordings of these words.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4 eggs",
+   "key_sha256": "a05ef7ad7e691cdc3532bec0874f34f0b6c5ec09c23e959d88b84770c2a75395",
+   "note": "Grounds: 'Clutch size is […].' The line keeps both the figure and the hedge 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days on the eggs, an estimate: 22–24 days",
+   "key_sha256": "c1890af2be2dd2f9ef3f45b3d351bdb64ad80ec02613ed4bb0e9d4d0bf8f6bc2",
+   "note": "Grounds: 'the incubation period […].' The line keeps the span, the unit and the hedge 'estimate'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "egg-long",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "An egg, the longer way: 43 mm",
+   "key_sha256": "13d4a8a96f4b59eaec489b0c572ae27799ff630c69e67b7c01cff663f564cd5b",
+   "note": "Grounds: 'measure 43 mm […]'. The first, larger figure is the egg's length, so 43 mm the longer way is right.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "egg-wide",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "An egg, the shorter way: 31 mm",
+   "key_sha256": "bd2f94f487a723bf29957596df56809cecc64edd9e82a536e81d30b043b80a6c",
+   "note": "Grounds: 'measure 43 mm […] is the egg's breadth, so 31 mm the shorter way is right.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest is a plain hollow in the ground, out in the open. Its lining is lichens, and sometimes mountain avens too.",
+   "key_sha256": "a6b9a0d4187cb97b4b2c0ca44b004c56e6a51b939bb3c3f7ebebe026f643ed72",
+   "note": "Grounds: 'Nests are exposed, and are simple depressions lined […]'. Another ground glosses Dryas as 'mountain avens', and 'depression on the ground' carries 'in the ground'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:lead/p2/s5",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Nests are mostly on slopes that face north or west.",
+   "key_sha256": "73ac06e1b214f854574a77e2f9c422f1ce3dd2d6ce94e6fa15349cfbaa283a78",
+   "note": "Grounds: 'Nesting sites are […].' 'Mostly' keeps the hedge 'typically'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The eggs are buff with grey or purple marks. Father and mother both sit on them.",
+   "key_sha256": "d454654c0d30aec1df1376cae66a339d9a42d3d9a15128bfea291dac13833e62",
+   "note": "Grounds: 'buff-colored with […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Both parents care for the chicks, and the chicks find their own food.",
+   "key_sha256": "4fbccba8ef07828dd1dfdaa518315ab54228dd44a5d32797103c1e512b894b95",
+   "note": "Grounds: 'Both parents look […].' The line matches these words.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Away from the nesting grounds it usually goes about in small flocks, often in the company of turnstones.",
+   "key_sha256": "bac315daa71c15e9f040c9f7521f8aa62937a1f2c3eba996ff2d400e6e322b32",
+   "note": "The grounds say 'At other times […]', which names a time, not a place. The line's 'Away from the nesting grounds' turns this into a place the grounds do not name, though the hedges 'usually' and 'often' are kept.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It travels almost wholly along the coast. Only a very few have been seen inland on migration.",
+   "key_sha256": "03831ebf52b59f7a953b32fd921e73108eaf865e4cfc7570557727171da21bf8",
+   "note": "The line follows 'almost entirely coastal' and 'a very small […]', with the hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "How it breeds is poorly known. It is assumed to keep a territory and to have one mate.",
+   "key_sha256": "de6452b18d5c9d164bfcc8bf4937ee34c396860dd700c50e4c2650217b26e12c",
+   "note": "The line follows 'breeding behavior … is poorly known' and 'assumed to be […]', with 'assumed' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It sings in whistled notes.",
+   "key_sha256": "f37dd6252e71af317c09b7484ba421e789829f598339d72f2fe0e9fbfb6a0cf7",
+   "note": "'The song is […]' carries 'sings in whistled notes'.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Alaska is filled whole, though the bird nests only on its mountains. Peru and Chile are filled whole, though the bird keeps to the shore.",
+   "key_sha256": "060dc9fc353fa5196d2cce037d16822d3cd0ba3c4dd330625d6d1894a9e4c0d0",
+   "note": "The legend fills Alaska (Breeds) and Peru and Chile (Winters) whole, as rulings T4 and T5 have it, and T12 shows Chile filled whole. 'Found on the […]' in the breeding season and 'rarely found more […]' carry the two contrasts the line draws.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It nests in Alaska’s mountains and in the west of the Yukon.",
+   "key_sha256": "b610156c20182d54e2376b626d6b3507e20b68daf964771a2551ebac7a345f05",
+   "note": "'During the breeding […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "After nesting it flies to the coasts of the Pacific, in North and in South America. Its main winter grounds lie in Peru and Chile.",
+   "key_sha256": "59114e526f1974c5de192bdd755e59e5d7a17ef100315e6b57b7f28214573072",
+   "note": "The line follows 'migrate to the […]' and 'main wintering grounds […]'.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Not all of them fly back: some stay where they wintered the whole year through.",
+   "key_sha256": "a8d24df8edfbfe5b1989bf0aa16cadc841e6863c906f43cdac50d5f4b49f3c32",
+   "note": "'Some birds remain […]' carries the line, with 'some' kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The first leave the nesting grounds in July and the last in October. From the middle of August they arrive in the south; early in March they begin to leave South America again.",
+   "key_sha256": "11db8be80702903371285d4d7e439da1c6717c2773991bf1b4df135b9881e848",
+   "note": "The line follows 'starts leaving … from July (the […])', 'begins reaching … in mid August' and 'begins to leave […]'. 'In the south' plainly stands for Chile and Peru.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Now and then one strays far off course: to Florida, to Texas, even to the Falkland Islands.",
+   "key_sha256": "368ab68951d7b2bf80ca83ae586af4d2177d64c9a989d2053e0f66bebc6e95e2",
+   "note": "'Vagrant birds have […]' names the same three places. 'Now and then' is a plain rendering of vagrancy.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The wind clears its nesting places for it. They are so exposed that by early May, when the birds arrive, high winds have usually blown the snow away.",
+   "key_sha256": "42df538c239ae20074c59462e4f34ca87a7ab5ffe6a9f5fa9ded4f66d0430a13",
+   "note": "The line follows 'due to high […] early May. The hedge 'usually' is kept in the second sentence, which spells out the first.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The bird that science first described was collected in Alaska in 1778, on the third of James Cook’s voyages to the Pacific.",
+   "key_sha256": "8ed7aad5a64c1d8cbb96d289847ee657ae7e83c12cc0094656daf17d3c537b9d",
+   "note": "The grounds say Latham described it from 'a specimen […]', and Gmelin based the first formal description on that bird.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its closest relative in its genus is the great knot, which looks very like a Surfbird that is bigger, a little darker and longer in the bill.",
+   "key_sha256": "bb47a759ab4c114cb4c2ee610e827570909f5f3875e6eb7d6b9083165cd2699a",
+   "note": "The line matches 'most closely related […]' and 'looks very much […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Virgata, the second word of its scientific name, comes from a Latin word for something with stripes or streaks.",
+   "key_sha256": "d769bff5648ba5a0bb35d6d25c5825e496ac25c47997f1ab54947f3270e19b04",
+   "note": "The line matches 'from Latin virgatus […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Calidris goes back to an Ancient Greek word. Aristotle used it for some grey birds of the waterside.",
+   "key_sha256": "50cc11b9ac7449f855b99a9c66b41aeff48a67581b5f5827a5f011e601714290",
+   "note": "The line matches 'from Ancient Greek […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, gave it its first scientific name in 1789: Tringa virgata.",
+   "key_sha256": "6586ab5f90fa5b8db3490b3a2633070b76b30493a1fca24eef350c7afd8428f6",
+   "note": "The line matches 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In 1839 John James Audubon moved it into a genus all its own, Aphriza.",
+   "key_sha256": "dcf31bc628e5f038d1946504a975427fe08bdfd1741f92d64990be4a3b775e04",
+   "note": "The grounds say 'moved to the […]'; a monotypic genus is a genus of its own.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "For a long time it was thought to be a relative of the turnstones. Newer data suggest that its genes are very close to those of the red knot and the great knot, and it is now placed with them in the genus Calidris.",
+   "key_sha256": "d36df0c29fb4e29b71adda10f1dff430ac10128906a7d1e1af5110120a7f1898",
+   "note": "The line keeps the hedge 'suggest'. It matches 'long thought to […]' and 'is now placed […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Some even made a bird family of their own out of it and the turnstones.",
+   "key_sha256": "47428993e937d7b91f176bfde43a34db50887e61a1cb2dcecdd87595e1fe6fa3",
+   "note": "The line matches 'With the turnstones […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Surfbird”, the revision of 9 April 2026: no sentence gives one. Wikidata, item Q28070835, revision 2567851576: no wingspan.",
+   "key_sha256": "cf49613aeb6febc9f81cf177b6c6d60e2259de43ad2baa2265b392123f3f63e8",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it has only a length of 23–26 cm and a weight. The Wikidata item has no P2050 statement."
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Surfbird”, the revision of 9 April 2026: no sentence names a threat or a count of birds. Wikidata, item Q28070835, revision 2567851576: the status and nothing more on this.",
+   "key_sha256": "5b13dab9f127bc39873a62f497503e3eacc27b34d9ca21346739ab7ba34568ad",
+   "note": "No part of the article names a threat or a population trend or count; the box gives only 'Least Concern (IUCN 3.1)', and 'a very small […]' is not a count of the population. Wikidata has only the P141 status."
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A beetle in flight stands for “beetles”, and a shrimp for “crustaceans”; both are Wikipedia’s words.",
+   "key_sha256": "562cc34b5488e36176da310037cdb663936508f011c9f903e529022fafc80d20",
+   "note": "The beetle picture shows a beetle with wings spread, so 'in flight' fits, and the shrimp file stands under 'crustaceans'. Both 'beetles' and 'crustaceans' are words of the article's sentences.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Shares of the food in one study that looked into the birds’ stomachs. The flies were counted as eggs, pupae and adults together.",
+   "key_sha256": "0a56b7c91e276d17a65540369d0e53c68868758a86b44063a44ba53edcdb14dd",
+   "note": "'On one study […]%… beetles… 36%' carries both statements.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. Alaska is marked as the land where it nests, Peru and Chile as its main winter grounds. The Yukon is left plain: one sentence names it whole, another only its western part. The long coast between Alaska and the far south, which the article tells only by its two ends, is not filled; nor are the lands where strays were seen.",
+   "key_sha256": "c90295fe30be40fda4bc62930589ba7fac95a26dd95edff1f9afede1ddc33cf0",
+   "note": "'Their breeding habitat […]' names the Yukon whole. T5 ('where it names only the land, fill the whole land') would fill it, and T11 lets only a small part be left unfilled, which western Yukon is not. Leaving it plain for the reason the line gives sits uneasily with these rulings. The rest is borne out: Alaska breeds, Peru and Chile are the main wintering grounds, 'from southern Alaska […]' is a limit of range, and strays are not drawn.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "15c36fd6e6f8382484ac10537587eb7d5f5428d9bc96fa8b895fffaea9abec9a",
+   "note": "'Their breeding habitat […]' says the bird breeds in Alaska, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Winters”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b579aff8c2bebabceb63cb622c56d5e70527f23eac1b332bc6bc31cf3ff0f78f",
+   "note": "'its main wintering […]' says it winters in Peru.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is filled and listed under “Winters”, for these words of Wikipedia’s: “Chile”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bc78d065e816d330a5f670a7e3d2cda0ba9da153c32402f4e92bcca137623349",
+   "note": "'its main wintering […]' says it winters in Chile. Filling the whole land agrees with T4.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "The long, thin coast",
+   "key_sha256": "3f587ae6051f8b4b17eba4a7517b04725282fd86ed60e4a4f0653b5287bcf6d8",
+   "note": "'the longest and […]… from Kodiak Island… to the Straits […]': a long, thin coast.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "459e0649da07888806edf7552a65a6da38b6c0bd991d993ec4db1a2588a38d8c",
+   "note": "'It measures 23 […]' is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e40bd045503e1dbf413cf851ae19b4e29c3337d5acd2239ce439bcc77ee2e002",
+   "note": "What stands under it is measurements, weight and plumage description, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "'The game card: nest: ground.'",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Outside the nesting season the Surfbird lives on a strip of coast that is longer and thinner than the range of any other North American bird.",
+   "key_sha256": "bd8e0f9079df40389ce6920588bae808678730e75f8ca2d50328a6172e485b0b",
+   "note": "The ground says it has \"the longest […]\" and is \"rarely found […]\". That carries a strip of coast longer and thinner than any other North American bird's range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "On the coast it feeds from the spray at the edge of the water to a little above the line of the tide.",
+   "key_sha256": "49f8ba34cec44613a373df5e6e5b9fc27f2db7bb5511da74888e3eb8857e8e70",
+   "note": "The line restates \"It will feed […]\" in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "For the rest of the year, when it is not nesting, it usually goes about in small flocks, often in the company of turnstones.",
+   "key_sha256": "3b0c0a71de92552a6a595bd1550e1253eb1a78557923797062961449fef068ef",
+   "note": "\"At other times […]\". Both hedges, \"usually\" and \"often\", are kept.",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. Alaska is marked as the land where it nests, Peru and Chile as its main winter grounds. The Yukon is not filled: the sentence that tells where in it the bird nests names only the west of the Yukon, a part this map cannot draw. The long coast between Alaska and the far south, which the article tells only by its two ends, is not filled; nor are the lands where strays were seen.",
+   "key_sha256": "c89ebc29d630e35375ec50a7e533b65d16518b910afe0bf22f48ec4d00a1ca2d",
+   "note": "The line gives as the only reason the Yukon is unfilled that the nesting sentence names \"the western Yukon\". But \"Their breeding habitat […]\" names the Yukon whole as breeding land, and T5 says to fill the whole land where a sentence names only the land. The line's account of its sources is therefore incomplete, and T5 against T10/T11 leaves it open. The rest holds: Alaska breeds; Peru and Chile are \"main wintering grounds\"; the coast is given only as limits; vagrants are not drawn.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "The long, thin coast",
+   "key_sha256": "09f78e5ea94e6617372e9accf9aac46e6bdc1aca5cdc357ef15bb922b99f21a0",
+   "note": "The title rests on \"the longest and […]\" and \"rarely found more […]\". It claims nothing beyond the lines under it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. Alaska is marked as the land where it nests, Peru and Chile as its main winter grounds. The Yukon is left plain, though the bird nests there: one sentence names the Yukon whole, a fuller one only its west, which this map cannot draw, and the map keeps to the narrower of the two. The long coast between Alaska and the far south, which the article tells only by its two ends, is not filled; nor are the lands where strays were seen.",
+   "key_sha256": "41b656aebe0ae888e81ce55c1da19960f8a5f23653832a09f50c4123a044e2d3",
+   "note": "Each claim matches the grounds and the map. The map shows 'Breeds: Alaska. Winters: Peru, Chile', and the article says 'main wintering grounds […]'. For the Yukon, one sentence says 'Alaska and the Yukon' and a fuller one 'the western Yukon'; the line truly says the map leaves this part unfilled, as T10 and T11 allow, and the line is not at fault because the map could have been drawn otherwise (T1). The coast 'from southern Alaska […]' is only the two limits of a range, and the Falklands, Florida and Texas are only for vagrants, so neither is filled.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Calidris virgata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "721",
+   "verdict": "true",
+   "line": "A beetle in flight stands for “beetles”, and a shrimp for “crustaceans”; both are Wikipedia’s words.",
+   "key_sha256": "25c2c975ee7843059b99824b04808f7028f52ee226d887b906036f6669cf8c92",
+   "note": "The note's words are in the article: 'beetles Coleoptera 36%' and 'mollusks and crustaceans'. The pictures fit as described: a beetle with wings spread (a stand-in, file flying-beetle) and a shrimp.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:lead/p4/s2"
+   ]
+  }
+ ]
+}

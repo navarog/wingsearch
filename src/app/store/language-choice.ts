@@ -8,8 +8,8 @@ import { DEFAULT_LANGUAGE, Language } from './languages'
  * what these say.
  *
  * - A choice is a pick in the picker, "English", or "Keep <language>". It is kept in the `language`
- *   cookie, English like any other language, and only once the cookie question has an answer. No
- *   cookie means: never chose.
+ *   cookie, English like any other language, from the moment it is made. No cookie means: never
+ *   chose.
  * - Without a choice the site goes by the browser's languages. A language that has shipped with a
  *   printed edition or a reader behind it (`edition`, `read`) is shown by itself, with one line
  *   that says so and offers English. Any other language that has shipped is offered in one line
@@ -80,14 +80,11 @@ export interface Visitor {
     own: string
 }
 
-/**
- * `stored` is what the `language` cookie holds, as a code of the list; it counts only once the cookie
- * question has an answer (`answered`), because nothing kept is read before that.
- */
-export const visitorOf = ({ list, browser, answered, stored }: {
-    list: readonly Language[], browser: readonly string[] | null | undefined, answered: boolean, stored: string | null | undefined,
+/** `stored` is what the `language` cookie holds, as a code of the list. */
+export const visitorOf = ({ list, browser, stored }: {
+    list: readonly Language[], browser: readonly string[] | null | undefined, stored: string | null | undefined,
 }): Visitor => {
-    const chosen = answered && entryOf(list, stored) ? stored : null
+    const chosen = entryOf(list, stored) ? stored : null
     // The first of the browser's languages that the site has whole. English is one of them.
     const first = ofBrowser(browser, list).map(code => entryOf(list, code)).find(language => !partly(language))
     const followed = first && shownByItself(first) ? first.code : null

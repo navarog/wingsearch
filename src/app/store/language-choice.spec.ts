@@ -27,8 +27,8 @@ describe('the language a visitor is shown', () => {
         language('uk', 'українська', 'Ukrainian', { edition: 'Igromag/Tower Rex' }),
     ]
 
-    const visitor = (browser: string[], stored: string | null = null, answered = !!stored) =>
-        visitorOf({ list: LIST, browser, answered, stored })
+    const visitor = (browser: string[], stored: string | null = null) =>
+        visitorOf({ list: LIST, browser, stored })
 
     describe('what a browser asks for', () => {
         it('is matched by the whole tag, then by its first part, in the browser\'s order', () => {
@@ -123,12 +123,8 @@ describe('the language a visitor is shown', () => {
             expect(visitor(['en'], 'pl').own).toBe('pl')
         })
 
-        it('is not read before the cookie question has an answer', () => {
-            expect(visitor(['de'], 'en', false)).toEqual({ chosen: null, followed: 'de', offered: null, own: 'de' })
-        })
-
         it('of a language the site does not have is no choice', () => {
-            expect(visitor(['de'], 'xx', true).chosen).toBeNull()
+            expect(visitor(['de'], 'xx').chosen).toBeNull()
         })
     })
 
@@ -197,11 +193,6 @@ describe('the language a visitor is shown', () => {
             }
         })
 
-        it('holds a language back while a kept choice may not be read: the cookie question has no answer', () => {
-            for (const page of OFF_THE_LIST)
-                expect(heldBack({ visitor: visitor(['de'], 'en', false), page, said: false })).withContext(page).toBe('de')
-        })
-
         it('holds nothing back where the address names a language, on any kind of page', () => {
             for (const page of PAGES)
                 expect(held(page, ['de'], { said: true })).withContext(page).toBeNull()
@@ -256,7 +247,7 @@ describe('the language a visitor is shown', () => {
     // list and in that file, and no line here.
     describe('the site\'s own list', () => {
         const today = Today.languages as { [code: string]: { firstVisit: string } }
-        const of = (code: string) => visitorOf({ list: LANGUAGES, browser: [code], answered: false, stored: null })
+        const of = (code: string) => visitorOf({ list: LANGUAGES, browser: [code], stored: null })
         const which = (kind: string) => LANGUAGES.filter(one => today[one.code]?.firstVisit === kind)
 
         it('says of every language but English what a first visit gets', () => {

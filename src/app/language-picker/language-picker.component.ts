@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy, Component, ElementRef, EventEmitter, HostListener, Input, OnDestroy, Output, ViewChild, computed, inject, signal
 } from '@angular/core'
 import { MatDialog } from '@angular/material/dialog'
+import { CountService } from '../count.service'
 import { LANGUAGE_WORDS } from '../language-words'
 import { LanguageDialogComponent } from '../search/language-dialog/language-dialog.component'
 import { allByName, found, partly, yours } from '../store/language-choice'
@@ -95,6 +96,7 @@ let pickers = 0
 export class LanguagePickerComponent implements OnDestroy {
   private translate = inject(TranslatePipe)
   private dialog = inject(MatDialog)
+  private count = inject(CountService)
   private host = inject<ElementRef<HTMLElement>>(ElementRef)
   private readonly list = inject(SITE_LANGUAGES)
   private readonly browser = inject(BROWSER_LANGUAGES)
@@ -202,6 +204,10 @@ export class LanguagePickerComponent implements OnDestroy {
 
   typed(text: string) {
     this.finding.set(text)
+    // The count is told that a typed text found a language, once for a page load: never the text,
+    // and not which language it found.
+    if (text.trim() && this.all().length)
+      this.count.used('language-searched')
   }
 
   /** The arrow keys go through the rows; above the first row is the search field. */

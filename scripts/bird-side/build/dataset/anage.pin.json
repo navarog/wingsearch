@@ -1,0 +1,101 @@
+{
+ "about": "The pin of one data set that a bird's page may rest on: AnAge, the table of life-history figures of the Human Ageing Genomic Resources. A line of a page that rests on it names a release, a row and a column, and dataset/anage.py refuses a file that is not, byte for byte, the one pinned here. The file itself is in no folder of the build and in no repository: its place is given to every tool by an argument. The sentences quoted here are the host's own, kept as quotations of its terms.",
+ "dataset": "anage",
+ "name": "AnAge",
+ "host": "genomics.senescence.info",
+ "release": {
+  "name": "AnAge Build 15",
+  "build": "15",
+  "date_as_given": "July 3, 2023",
+  "day": "2023-07-03",
+  "entries_as_given": "4,671",
+  "read_in": "release.html",
+  "title_there": "AnAge Build 15: Release Notes",
+  "says_of_the_keys": "As previously, the release of a new build means that HAGRID numbers were reshuffled."
+ },
+ "file": {
+  "url": "https://genomics.senescence.info/species/dataset.zip",
+  "requested": "2026-12-09T15:11:34Z",
+  "bytes": 169150,
+  "sha256": "e3ddb66e32e973a79932859ba53013e8f60d957c6ec01c6eb573e3ea3018d630"
+ },
+ "members": {
+  "anage_data.txt": {
+   "bytes": 786146,
+   "sha256": "98867969fbd4d0bed6bab415c2715bb19079dbd7f92bdc26e5961856aa1c1519"
+  },
+  "release.html": {
+   "bytes": 2452,
+   "sha256": "9187bfbb34abbc659a394a11d69d12ccdd6f7aff95620a1b1ac47374c7964b7b"
+  }
+ },
+ "table": {
+  "member": "anage_data.txt",
+  "encoding": "ascii",
+  "line_end": "\r\n",
+  "separator": "\t",
+  "columns": 31,
+  "rows": 4645,
+  "key": "HAGRID",
+  "birds": {"column": "Class", "value": "Aves", "rows": 1513}
+ },
+ "offered_by": {
+  "url": "https://genomics.senescence.info/download.html",
+  "requested": "2026-12-09T15:11:21Z",
+  "bytes": 20224,
+  "sha256": "b930df2a8b7f20fa3d6ab25eea60cca7a2b4d4587419e1eceda2f06bf082ee6a",
+  "line": 256,
+  "sentences": [
+   "Users can download a tab-delimited ASCII dataset.",
+   "References are cited by number according to AnAge's Bibliographical Database."
+  ]
+ },
+ "robots": {
+  "url": "https://genomics.senescence.info/robots.txt",
+  "requested": "2026-12-09T15:10:46Z"
+ },
+ "licence": {
+  "name": "CC BY 3.0",
+  "full_name": "Creative Commons Attribution 3.0 Unported",
+  "deed": "https://creativecommons.org/licenses/by/3.0/",
+  "stated_at": {
+   "url": "https://genomics.senescence.info/legal.html",
+   "requested": "2026-12-09T15:11:04Z",
+   "bytes": 26775,
+   "sha256": "708d25e725b8cb3625e0a5c03062bbb044985bea283af2d14433739dea9f8690",
+   "line": 251,
+   "sentence": "This work is licensed under a Creative Commons Attribution 3.0 Unported License.",
+   "links_there": "http://creativecommons.org/licenses/by/3.0/"
+  },
+  "copyright": {
+   "url": "https://genomics.senescence.info/legal.html",
+   "line": 249,
+   "sentences": [
+    "The HAGR design and layout, including graphics such as icons and logos, its software, the data sheets in its databases, including the observations in AnAge and descriptions in GenAge, and the HAGR interface are copyrighted.",
+    "Copyright © 2002 - 2026 by João Pedro de Magalhães.",
+    "Some rights are reserved, as detailed in the Creative Commons License."
+   ],
+   "holder": "João Pedro de Magalhães"
+  },
+  "terms_read": "2026-12-09"
+ },
+ "credit": {
+  "the_host_asks": {
+   "url": "https://genomics.senescence.info/legal.html",
+   "line": 253,
+   "sentences": [
+    "In brief, HAGR is free for all purposes, including commercial, educational, and research purposes, provided you mention the use of HAGR in subsequent presentations, publications, etc.",
+    "Although referring the URL might be enough in some cases (e.g., teaching and websites), for scientific publications we ask that you cite HAGR using:"
+   ]
+  },
+  "address": "https://genomics.senescence.info/species/index.html",
+  "address_read_in": "release.html, where the name AnAge links to it",
+  "body": "Human Ageing Genomic Resources",
+  "body_short": "HAGR",
+  "body_read_in": "release.html: “AnAge at the Human Ageing Genomic Resources”",
+  "for_a_scientific_publication": [
+   {"read_in": "legal.html, line 255", "says": "de Magalhaes, J. P., Abidi, Z., Dos Santos, G. A., Avelar, R. A., Barardo, D., Chatsirisupachai, K., Clark, P., De-Souza, E. A., Johnson, E. J., Lopes, I., Novoa, G., Senez, L., Talay, A., Thornton, D., To, P. K. P. (2024) \"Human Ageing Genomic Resources: updates on key databases in ageing research.\" Nucleic Acids Research 52(D1):D900-D908."},
+   {"read_in": "release.html", "says": "Tacutu, R., Craig, T., Budovsky, A., Wuttke, D., Lehmann, G., Taranukha, D., Costa, J., Fraifeld, V. E., de Magalhaes, J. P. (2013) \"Human Ageing Genomic Resources: Integrated databases and tools for the biology and genetics of ageing.\" Nucleic Acids Research 41(D1):D1027-D1033."}
+  ]
+ }
+}

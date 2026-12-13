@@ -1,0 +1,136 @@
+// A tile of the filters. Every colour, face, type size and corner is a token of the new look
+// (src/_tokens.scss); the tile's measures are its own. The words of a tile are the look's
+// smallest type, and its corners the look's corner of a panel: the look has no smaller of either.
+
+:host {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: 66px;
+    margin: 0;
+    padding: 2px 0;
+    border: 0;
+    border-radius: var(--ws-r-panel);
+    background: none;
+    color: var(--ws-ink);
+    font: 500 var(--ws-t-fine)/1.12 var(--ws-f-text);
+    letter-spacing: normal;
+    text-align: center;
+    cursor: pointer;
+}
+
+:host(:focus-visible) {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: 2px;
+}
+
+.tile-pic {
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background: var(--ws-tile);
+    color: var(--ws-tile-ink);
+
+    img {
+        display: block;
+        max-width: 32px;
+        max-height: 32px;
+    }
+}
+
+// A picture of words (a power colour) is wider than it is high: its tile takes the cell's width.
+:host(.wide) .tile-pic {
+    width: min(100%, 96px);
+
+    img {
+        max-width: calc(100% - 10px);
+        max-height: 38px;
+    }
+}
+
+// Words in the picture's place, where the site has no picture.
+.tile-none {
+    font: 600 var(--ws-t-fine)/1.05 var(--ws-f-text);
+}
+
+// On and left out are said in a word on the picture's corner: the picture itself stays as it is.
+.tile-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    min-width: 24px;
+    height: 20px;
+    padding: 0 5px;
+    border: 2px solid var(--ws-surface);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-ink);
+    color: var(--ws-surface);
+    font: 700 var(--ws-t-fine)/1 var(--ws-f-text);
+    letter-spacing: .02em;
+}
+
+.tile-word {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+// The sheet has a word as a card prints it or in small letters: its first letter is a capital here.
+.tile-name {
+    display: block;
+
+    &::first-letter {
+        text-transform: uppercase;
+    }
+}
+
+.tile-small,
+.tile-n {
+    display: block;
+    color: var(--ws-ink-2);
+    font: 400 var(--ws-t-fine)/1.1 var(--ws-f-text);
+}
+
+// What a card prints in capitals before a power is small letters under the colour's name.
+.tile-small {
+    text-transform: lowercase;
+}
+
+:host([aria-pressed="true"]) {
+    .tile-pic {
+        border-width: 3px;
+        border-color: var(--ws-accent);
+        background: var(--ws-tile-on);
+    }
+
+    .tile-name {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+// Left out: a dashed edge, and the word struck through.
+:host([data-state="2"]) {
+    .tile-pic {
+        border-width: 2px;
+        border-style: dashed;
+        border-color: var(--ws-edge);
+        background: var(--ws-tile);
+    }
+
+    .tile-name {
+        text-decoration: line-through;
+    }
+}

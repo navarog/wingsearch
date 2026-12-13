@@ -1,0 +1,340 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Stripe-Throated Hermit",
+ "box": [
+  -1206.1,
+  -329.3,
+  995.1,
+  995.1
+ ],
+ "by_step": [
+  3,
+  6,
+  8,
+  12,
+  4
+ ],
+ "card": 2037,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -72,
+   -8,
+   160
+  ],
+  [
+   -66,
+   -8,
+   4
+  ],
+  [
+   -73,
+   -7,
+   85
+  ],
+  [
+   -71,
+   -7,
+   1378
+  ],
+  [
+   -69,
+   -7,
+   1664
+  ],
+  [
+   -67,
+   -7,
+   12774
+  ],
+  [
+   -70,
+   -6,
+   40
+  ],
+  [
+   -68,
+   -6,
+   6852
+  ],
+  [
+   -66,
+   -6,
+   10480
+  ],
+  [
+   -64,
+   -6,
+   286
+  ],
+  [
+   -65,
+   -5,
+   1914
+  ],
+  [
+   -63,
+   -5,
+   110
+  ],
+  [
+   -64,
+   -4,
+   44056
+  ],
+  [
+   -62,
+   -4,
+   6215
+  ],
+  [
+   -60,
+   -4,
+   5623
+  ],
+  [
+   -58,
+   -4,
+   13
+  ],
+  [
+   -56,
+   -4,
+   447
+  ],
+  [
+   -54,
+   -4,
+   539
+  ],
+  [
+   -52,
+   -4,
+   641
+  ],
+  [
+   -63,
+   -3,
+   13565
+  ],
+  [
+   -61,
+   -3,
+   5169
+  ],
+  [
+   -59,
+   -3,
+   1968
+  ],
+  [
+   -57,
+   -3,
+   2353
+  ],
+  [
+   -55,
+   -3,
+   78
+  ],
+  [
+   -60,
+   -2,
+   10
+  ],
+  [
+   -58,
+   -2,
+   5302
+  ],
+  [
+   -56,
+   -2,
+   399
+  ],
+  [
+   -61,
+   -1,
+   1
+  ],
+  [
+   -59,
+   -1,
+   1067
+  ],
+  [
+   -57,
+   -1,
+   26
+  ],
+  [
+   -62,
+   0,
+   2
+  ],
+  [
+   -60,
+   0,
+   3383
+  ],
+  [
+   -61,
+   1,
+   483
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-south-america",
+ "hexagon_width": 30,
+ "hexagons": 33,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "4FQ2L"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Phaethornis striigularis"
+ ],
+ "records": 127087,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Phaethornis striigularis",
+ "slug": "stripe-throated-hermit",
+ "where": {
+  "countries": [
+   [
+    "Costa Rica",
+    46877
+   ],
+   [
+    "Panama",
+    15905
+   ],
+   [
+    "Guatemala",
+    14876
+   ],
+   [
+    "Colombia",
+    10005
+   ],
+   [
+    "Belize",
+    7234
+   ],
+   [
+    "Honduras",
+    3732
+   ],
+   [
+    "Ecuador (main part)",
+    3698
+   ],
+   [
+    "Mexico",
+    3635
+   ],
+   [
+    "Nicaragua",
+    2244
+   ],
+   [
+    "Venezuela",
+    1117
+   ],
+   [
+    "Peru",
+    1
+   ]
+  ],
+  "records": 127087,
+  "sea": 17763,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 33 hexagons hold 127,087 records. Most records lie in Costa Rica (37%), Panama (13%) and Guatemala (12%). 14% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 110° W to 10° W, 32° N to 59° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Costa Rica (37%), Panama (13%) and Guatemala (12%). 14% lie at sea or on small islands the map does not name."
+ }
+}

@@ -2283,7 +2283,6 @@
 {"kind":"ui","en":"About this map","t":"Om dette kartet","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Om denne teksten","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Om denne oversettelsen","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Godta","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Tilpasset (klippet til kortet) fra en skanning av {author} under {licence}.","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Ekstra asiatiske fugler","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Ekstra relaterte regelavklaringer","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
@@ -2341,7 +2340,6 @@
 {"kind":"ui","en":"Conservation","t":"Bevaring","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinentsymbol","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Bidra til språket ditt","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Innstillinger for informasjonskapsler","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopiert. Lim det inn hvor du vil.","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kunne ikke kopiere. Marker teksten nedenfor og kopier den.","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Antall i alle fugler","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
@@ -2349,7 +2347,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Antall i alle kolibrier","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Laget med 🖤 av {name}","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritisk truet: Rødlistens navn for en art med ekstremt høy risiko for å dø ut i naturen.","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Avslå","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Tegnet av Robbie med hjelp fra {name}","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Hver søyle er en lengde fra en bok, satt på én linjal.","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Hver gjetning får sju brikker som sammenligner den med dagens fugl: habitat, mat, rede, vingespenn, poeng, egg og evnefarge.","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
@@ -2412,8 +2409,6 @@
 {"kind":"ui","en":"How the map is made","t":"Hvordan kartet er laget","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Slik spiller du","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Slik spiller du {name}","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Hvis du godtar, teller Google Analytics besøk og hvilke funksjoner som brukes. Språk- og utvidelsesinnstillingene dine lagres i informasjonskapsler på denne enheten uansett.","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Hvis du godtok informasjonskapsler, teller Google Analytics at du åpnet dagens gåte, nummeret på hver gjetning, og om du løste den, ga opp eller delte den. Det sendes aldri et fuglenavn eller noe du har skrevet.","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Med enkle ord, på engelsk. Nevn kortet hvis det gjelder ett.","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"I bokens ord","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"I spillet","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
@@ -2447,7 +2442,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Sjekket, men ikke funnet:","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Lavest matkostnad","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Tusen takk på forhånd!","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Kan vi telle besøket ditt?","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Mer om språkstøtte","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Flest egg","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Flest poeng","from":"machine","by":"haiku","run":"2026-12-05-nb-01","glossary":1,"mcheck":"ok"}
@@ -2667,7 +2661,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Spørsmålet ditt nevner {card}. Kortets side har én regelavklaring:","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Spørsmålet ditt nevner {card}. Kortets side har {count} regelavklaringer:","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your results","t":"Dine resultater","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Resultatene og rekken dine lagres i denne nettleseren, uansett hva du svarte om informasjonskapsler.","from":"machine","by":"haiku","run":"2026-12-05-nb-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"en daglig Wingspan-gåte","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"eikenøtter","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"tilpasset kortet","from":"machine","by":"haiku","run":"2026-12-08-nb-01","glossary":3,"mcheck":"ok"}

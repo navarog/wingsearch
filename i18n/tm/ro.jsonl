@@ -1832,7 +1832,6 @@
 {"kind":"ui","en":"About this map","t":"Despre această hartă","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Despre acest text","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Despre această traducere","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Accept","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Adaptat (decupat la dimensiunea cărții) după o scanare de {author}, sub {licence}.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Păsări asiatice suplimentare","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Clarificări oficiale conexe suplimentare","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
@@ -1890,7 +1889,6 @@
 {"kind":"ui","en":"Conservation","t":"Conservare","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Indicator de continent","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Contribuie la limba ta","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Setări cookie-uri","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Copiat. Lipește-l oriunde vrei.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nu s-a putut copia. Selectează textul de mai jos și copiază-l.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Include toate păsările","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
@@ -1898,7 +1896,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Include toți colibrii","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Creat cu 🖤 de {name}","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"În pericol critic: denumirea din Lista Roșie pentru o specie cu risc extrem de ridicat de dispariție în sălbăticie.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Refuză","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Desenat de Robbie cu ajutorul lui {name}","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Fiecare bară este o lungime dintr-o carte, așezată pe aceeași riglă.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Fiecare încercare primește șapte pătrățele care o compară cu pasărea de azi: habitat, hrană, cuib, anvergură, puncte, ouă și culoarea puterii.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
@@ -1961,8 +1958,6 @@
 {"kind":"ui","en":"How the map is made","t":"Cum a fost făcută harta","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Cum să joci","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Cum să joci {name}","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Dacă accepți, Google Analytics numără vizitele și funcțiile folosite. Setările de limbă și extensie sunt păstrate în cookie-uri pe acest dispozitiv, indiferent de alegere.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Dacă ai acceptat cookie-urile, Google Analytics contorizează faptul că ai deschis ghicitoarea zilei, numărul fiecărei încercări și dacă ai rezolvat-o, ai renunțat sau ai distribuit-o. Niciodată nu se trimite numele unei păsări sau ceva din ce ai scris.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"În cuvinte simple, în engleză. Numește cartea, dacă întrebarea este despre una.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the book’s words","t":"În cuvintele cărții","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the game","t":"În joc","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
@@ -1996,7 +1991,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Căutat și negăsit:","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Cel mai mic cost în hrană","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Mulțumesc mult dinainte!","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Putem număra vizita ta?","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Mai multe despre suportul pentru limbi","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Cele mai multe ouă","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Cele mai multe puncte","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
@@ -2216,7 +2210,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Întrebarea ta menționează {card}. Pagina ei are o clarificare oficială:","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Întrebarea ta menționează {card}. Pagina ei are {count} clarificări oficiale:","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Rezultatele tale","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Rezultatele și seria ta sunt păstrate în acest browser, indiferent ce ai răspuns la cookie-uri.","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"un puzzle zilnic Wingspan","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"ghinde","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"adaptată pentru a se potrivi cărții","from":"machine","by":"haiku","run":"2026-12-09-ro-02","glossary":1,"mcheck":"ok"}

@@ -1,0 +1,567 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rare1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Few gulls in the world were as rare as this one was during the late 1960s.",
+   "key_sha256": "43ee17c137a9ae843fe7004150a587fd6b6e2e5f1dbcebea78c5f3187444aef0",
+   "note": "The source says \"In the late […]\", and \"few gulls were as rare\" says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "pairs-1960s",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "The late 1960s: 1,000 pairs",
+   "key_sha256": "6b5320c36f7b07941ccc8471af0ec1dcebe284539eec040fa4b097d718685593",
+   "note": "The figure matches \"In the late […]\": same number, unit and time.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "pairs-later",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "With its new colonies: about 10,000 pairs",
+   "key_sha256": "8afa274dc3a738080b2b7c4bb60ae4a7095710ba0674dc70bc9f394ee1f16c87",
+   "note": "The number and hedge (\"about 10,000 pairs\") are right. But the name \"With its new colonies\" can be read to tie the figure to the new colonies, while the sentence only says \"has established new […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rare2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Since then it has founded new colonies, but it is still rare.",
+   "key_sha256": "54641e1e60f0356e9910784df2ff416d5da9aa590102b221200f78259aa7acd9",
+   "note": "\"It has established […]\" follows the late-1960s sentence, so \"since then\" is carried by the order and tense of the two sentences.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rare3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book called it extremely local. Its author had looked through many foreign collections and had never seen it in one.",
+   "key_sha256": "65a5ca24ee0d1738447e59f855b402674fbab5969efead4ef967a4a47d037e11",
+   "note": "Gould, The Birds of Europe, 1837, says \"the present species is extremely local\" and \"we have never observed it in any of the many foreign collections we have had opportunities of examining\". The source is rightly named a book of 1837.",
+   "rests_on": [
+    "local1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a large gull, though an adult looks like a European herring gull, only smaller.",
+   "key_sha256": "d9adf9fa0c777adb69901fc52b9007d14c131acaee4905c46b66fa66d4f1f568",
+   "note": "The grounds say \"is a large gull\" and \"The adult resembles […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The clearest differences are the white tips of its primary wing feathers and its bill, which is red, short and stubby.",
+   "key_sha256": "453fbe444ede12e8f9566dcc880cefe5e8f14b700ef68adb185f84c7f43ac2c9",
+   "note": "The grounds give \"the most noticeable […]\". Leaving out the comparison with the mirrors of other species is no fault.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book describes it: head, neck, underside and tail pure white; mantle and wings pale silvery grey; primaries black with white tips; a red bill crossed near the tip by two black stripes.",
+   "key_sha256": "bdf053f00f3aa98c6483beb879e3921965fe7544c85440e36a09d2c70d892543",
+   "note": "Each detail matches Gould 1837: \"Head, neck, all the under surface and tail pure white; mantle and wings pale silvery grey; primaries black, tipped with white; bill … red, the former crossed near the tip with two stripes of black\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Leg colour: red in that book, grey-green in Wikipedia’s article.",
+   "key_sha256": "419073b0c2c77de607e7f7747e0f0ac561e101f321dc5c8eea02e802658dfa53",
+   "note": "Gould says \"bill and legs red\", and the article says \"The legs are […]\".",
+   "rests_on": [
+    "look1",
+    "wp:lead/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "plum1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A young bird needs four years to get its adult plumage.",
+   "key_sha256": "72126f288955d0ee50104d6c12da410c9600a86556b0ac1501c4a45b9a64ce12",
+   "note": "The ground says \"It takes four […]\".",
+   "rests_on": [
+    "wp:lead/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a bird of the coast and the open sea, and strictly so, because fish are its food.",
+   "key_sha256": "32c7d7d00be0dc9201a57a22aa6f410bcc12c30fac5dc70355e0b6ecbbfa37bb",
+   "note": "The source says it is 'a specialist […]', which carries the line's reason and its 'strictly'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Small islands are where it breeds.",
+   "key_sha256": "9b0ac540087b1d75768fb294e275f1bb3031b1ce4505aad4ec778e87b51a1d55",
+   "note": "The source says 'It breeds on […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It eats fish above all: it is a specialist. Many large gulls scavenge; this one rarely does.",
+   "key_sha256": "50ce2c938dd280dd0677b7b72d168ded385bbee76519d5a1543ae40bc2e2c65a",
+   "note": "The source says 'unlike many large […]'. 'Rarely' is kept.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "0f3ec470a3bca829ade47812ce4d8330889240de63b1b9ffb2787df0864d8cd7",
+   "note": "The source says 'laying 2–3 eggs': the same span, and it is the clutch.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its nest is on the ground, and there it lays its eggs.",
+   "key_sha256": "b639e95253e9a4b4cddd01dfa93738b7efb88bda02f6639c5c8ae424373b7bd1",
+   "note": "The source says 'laying 2–3 […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It breeds in a colony with others, or alone.",
+   "key_sha256": "1826e9f9b5ca7b968d2210188a455ae3584cf9d3b577a10015ff10bdd8131548",
+   "note": "The source says 'breeds … colonially or alone'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It will feed by night, often far out at sea.",
+   "key_sha256": "70a10ed8011d1e86d9da9ce8afcc62405733d8ec5996ba57eb56b2015ed7bffb",
+   "note": "The source says 'will feed at […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Close in to beaches it patrols slowly as well.",
+   "key_sha256": "7a335bcdc51aa8658074493185868b26b6c18a65993db23e704e3e8a431dd18c",
+   "note": "The source says 'but also slowly […]'.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The 1837 book gives the map no land to fill: it speaks of the Mediterranean’s coasts, and of the coasts of Northern and Western Africa only as a probable guess. Spain and Portugal are each filled whole, as their main parts, though the gull is strictly a bird of the coast.",
+   "key_sha256": "bce80828fe0df6a1f56b0e4bde0d4eb4ceb6db9a02cc4b400437eedef59e3fed",
+   "note": "The account of the book is right: the Mediterranean is named and the African coasts are only 'It is probable', so neither gives a land to fill. But 'each filled whole, as their main parts' can be read as all of Spain and Portugal being filled, while T12 and T13 say the Balearic Islands, Canary Islands, Azores and Madeira are not filled with them.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is found nowhere but the Mediterranean, the Iberian Peninsula and Saharan Africa’s western coast.",
+   "key_sha256": "db74a272da7af4f1cc8f828027845bc648adb11da8e50c038585c00822692ea9",
+   "note": "The source says 'restricted to the […]'; 'nowhere but' renders 'restricted to'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "An 1837 book could only guess at its home. It thought it probable that, besides the Mediterranean’s coasts, the whole coasts of Northern and Western Africa were its native ground.",
+   "key_sha256": "778ae0ab28144918cbb72927626deaa52eb004c50a4e0f5a6c89b42dc6b9eb4d",
+   "note": "The book says 'It is probable that…', and the line keeps that hedge. But 'could only guess at its home' says the book had nothing better than a guess, which these words alone do not show.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It seldom wanders from where it breeds. Still, May 2003 brought one record in England and one in the Netherlands, and a bird stayed in Trinidad from December 2016 until April 2017.",
+   "key_sha256": "6e8e488924c7fa30e433bfa1c298fbf1d15c7408360db0a1de4b6f4b74eb494b",
+   "note": "Matches 'shows little tendency […]'.",
+   "rests_on": [
+    "wp:lead/p6/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia, applies to this gull.",
+   "key_sha256": "c9d33be8ab57fbddf2c8d4823712efbd4544d8b859619cc024fa85c3ac7d921a",
+   "note": "'one of the […]'. The line spells out the name in plainer words.",
+   "rests_on": [
+    "wp:lead/p7/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Now and then, patrolling close to a beach, it lets its legs hang down to add drag.",
+   "key_sha256": "9fcaa8deb22163b6d68535ef789ecc7d80230f1053c6a54c5103892da883552c",
+   "note": "'slowly patrols close […]'. 'Now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is named after Jean Victoire Audouin, a French naturalist: both its English name and the second word of its scientific name honour him.",
+   "key_sha256": "ad8828e87469a89d8f366bcc1d9eb074151680b3e4155b7f0eed7907593b5169",
+   "note": "'the specific audouinii […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The first word, its genus name, joins two Ancient Greek words: one for fish, one for eagle.",
+   "key_sha256": "a7e9e734cd11ee9c8d68a6bc7d4ee4b90c1a1710447313f99bf39290412c18a5",
+   "note": "'The genus name […]\"'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "By tradition it was put in the genus Larus, as many gulls were.",
+   "key_sha256": "ff4f5ccde9860ac30951deb0f29baa70348d5c0d6db71f97e1a90b6bc47bebce",
+   "note": "'As is the […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1837 book also prints the name La Mouette d’Audouin over its account.",
+   "key_sha256": "23e443f1bc9fd2aa8733f472931a6243e713098b3e6cf64eec4b549b87310770",
+   "note": "The heading of Gould's 1837 account prints 'La Mouette d'Audouin'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Audouin's gull”, the revision of 19 June 2026: no sentence gives one. Wikidata, item Q519583 (revision 2569068337): its wingspan names as its only source a handbook that this site links and never copies, so it is not shown. Gould, 1837, the four passages in hand: no measure.",
+   "key_sha256": "3bba7a72f5b86a461b9f0305d8ed96bdd483cee790c3754e1bb5f9714469be2a",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata's P2050 cites only the Handbook of the Birds of the World, and the Gould passages hold no measure."
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “those of the Mediterranean”, and the map does not draw it: the coasts of a sea, not a land; no area of the map’s set has that name.",
+   "key_sha256": "98d90e65506346c42ab33946e693bb3b2c78308583110cd2325599a1efacc394",
+   "note": "'those of the Mediterranean' means the coasts of a sea, which is no ground for a fill. No ruling (T1–T13) asks that it be drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the whole of the coasts of Northern and Western Africa”, and the map does not draw it: the book only supposes it, as probable; a guess is not drawn.",
+   "key_sha256": "7986afd3e3c4dc376753219e25c130452e7adb81bb9e39ec2c72ac2e675bbf0c",
+   "note": "Gould writes \"It is probable that … the whole of the coasts of Northern and Western Africa constitutes its native habitat\", so this is a hedged supposition. Hedged words are not drawn, and T7 leaves a far land named only by an old book unfilled.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map fills the main parts of Spain and Portugal for the Iberian Peninsula, which a sentence of Wikipedia’s names. The Mediterranean and Saharan Africa’s coast, named in the first line below, are no lands the map can fill, and the 1837 book’s guess about Africa’s coasts is not drawn. England, the Netherlands and Trinidad stay plain: only stray birds were recorded there.",
+   "key_sha256": "4032dfbebf9de5a6971d9982d6129bf0fa41403d5c3a19bf474faed3b8f59f4b",
+   "note": "The sentence names \"the Iberian Peninsula\", which is drawn as the main parts of Spain and Portugal (T6, T12, T13), and the Mediterranean and \"western coast of […]\" are a sea and a coast, not areas of the set. \"Single records in […]\" and the one bird in Trinidad are strays, so leaving those lands plain is right.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:lead/p6/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Spain (main part)” and “Portugal (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Iberian Peninsula”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "efcf0ac8598ff2ef44f363819e0dc22c0f5b2f8ed3e3170da0f14813bc6787db",
+   "note": "\"restricted to … the Iberian Peninsula\" names the peninsula, without a hedge, as where the bird lives. The peninsula is the mainland part of Spain and Portugal, so filling their main parts under Lives fits T5 and T6.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A rare gull",
+   "key_sha256": "b881670a5573ec726fd9619a6270ff2fb98ec19aea5d8388f94b43554c23a52f",
+   "note": "The grounds say \"one of the […] and that it \"remains rare\", so the title carries nothing more than they say.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "local1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1412f9cf4b3a62a10aa18992d6e67d0441c13428ccaca7dd5e27c6717a0ea3a4",
+   "note": "The section holds the size (\"large gull\", \"resembles a small […] AnAge weight of 535 g) and the plumage, bill and leg descriptions, so the title fits what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p5/s1",
+    "wp:lead/p5/s1",
+    "look1",
+    "look1",
+    "wp:lead/p5/s2",
+    "wp:lead/p5/s3",
+    "ds:anage:15:00462:Adult weight (g)"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "It introduces what the card prints, \"nest: ground\", and claims nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "pairs-later",
+   "kind": "fig",
+   "round": "902",
+   "verdict": "true",
+   "line": "Still rare: about 10,000 pairs",
+   "key_sha256": "f3b54ea6fb905ca4ec106266af97e3c27ed1dbdbc61b08fb7e647b17a8a700d9",
+   "note": "The source says it \"remains rare with […]\". The line keeps the \"about\", the number and the unit, and \"Still rare\" matches \"remains rare\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "The 1837 book gives the map no land to fill: it speaks of the Mediterranean’s coasts, and of the coasts of Northern and Western Africa only as a probable guess. The main part of Spain and the main part of Portugal are filled right across, without their islands, though the gull is strictly a bird of the coast.",
+   "key_sha256": "356dff1850923fed152cee13004cc53c9537218e836a2fff0635da163fc97fd1",
+   "note": "The book's words, \"probable\", \"those of the Mediterranean\" and \"the whole of the coasts of Northern and Western Africa\", name only coasts, as a hedged guess, so the book gives no land to fill. The map fills Spain (main part) and Portugal (main part) whole, leaves the Balearic Islands, Canary Islands, Azores and Madeira unfilled (T12, T13), and the article says the bird is \"strictly coastal\".",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "An 1837 book thought it probable that, besides the Mediterranean’s coasts, the whole of the coasts of Northern and Western Africa was its native home.",
+   "key_sha256": "11b8cf2ab1b45f3b0790da1e46dc6e381949e7de8c48a62c8227625c0deaa494",
+   "note": "This matches \"It is probable that independently of those of the Mediterranean the whole of the coasts of Northern and Western Africa constitutes its native habitat\", and the source is the 1837 book by Gould. \"Those of the Mediterranean\" refers to coasts, so \"the Mediterranean's coasts\" is right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map fills the main parts of Spain and Portugal for the Iberian Peninsula, which a sentence of Wikipedia’s names. The Mediterranean and Saharan Africa’s coast, named in the first line below, are no lands the map can fill, and the 1837 book’s guess about Africa’s coasts is not drawn. England, the Netherlands and Trinidad stay plain: only stray birds were recorded there.",
+   "key_sha256": "b022a1eed51246f6aa33f733c09fec6e83d300f64b7d0cdb098ce00023dff463",
+   "note": "Spain and Portugal (main parts) are filled for \"the Iberian Peninsula\", the Mediterranean and Saharan Africa's coast are not lands of the map's set, and the book's guess is listed as not drawn (T7). The source gives only \"single records in […]\" and one bird in Trinidad, so those places are stragglers and left unfilled as T2 says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:lead/p6/s1"
+   ]
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "903",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Audouin's gull”, the revision of 19 June 2026: no sentence gives one. Wikidata: the wingspan it holds for this bird names as its only source a handbook that this site links and never copies, so it is not shown. Gould, 1837, the four passages in hand: no measure.",
+   "key_sha256": "fc653f55091ef0580ccb4143aefaadb5209021509bbae470929aa1dd2887faa3",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. Wikidata's P2050 value of 131.5 is 'stated in: Handbook of the Birds of the World', and none of Gould's passages gives a measure ('nearly of the natural size' is not one). The line calls these 'the four passages in hand', but the file lists five (s, habits1, local1, look1, plate1), and the site's never-copied policy on the handbook cannot be checked from the grounds."
+  },
+  {
+   "bird": "Ichthyaetus audouinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "904",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Audouin's gull”, the revision of 19 June 2026: no sentence gives one. Wikidata: the one wingspan it holds for this bird has a handbook as its only source, and this page does not show it. Gould, 1837, the heading and the four passages in hand: no measure.",
+   "key_sha256": "7729efe18064f3321b776401498c6da640a9de24586bcd5cb7c2f938560a446f",
+   "note": "No sentence, box row, caption or list item of the 19 June 2026 article gives a wingspan. Wikidata holds one wingspan (P2050, 131.5 Q174728), stated in the Handbook of the Birds of the World only. Gould 1837 has the heading [s] and four passages (habits1, local1, look1, plate1) with no measure; 'nearly of the natural size' is not one."
+  }
+ ]
+}

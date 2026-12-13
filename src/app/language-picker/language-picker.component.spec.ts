@@ -444,7 +444,6 @@ describe('LanguagePickerComponent', () => {
     // The foot's own button: the one before it, to the language's spreadsheet, is inside its own element.
     const about = el.querySelector<HTMLButtonElement>('.about > button')
     expect(about.querySelector('span').textContent).toBe('More about language support')
-    expect(about.getAttribute('appAnalyticsEvent')).toBe('Show language support')
     about.click()
     expect(opened).toHaveBeenCalledWith(LanguageDialogComponent, jasmine.objectContaining({ closeOnNavigation: true }))
     expect(isOpen()).toBeFalse()

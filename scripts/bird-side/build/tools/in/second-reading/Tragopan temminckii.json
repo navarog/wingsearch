@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: 'CERIORNIS TEMMINCKII.' in capitals and 'Temminck’s Horned Pheasant.' in capitals and small letters with a curly apostrophe, as in the words.",
+   "words": "CERIORNIS TEMMINCKII. Temminck’s Horned Pheasant."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "First word set as 'FOR' in a capital and small capitals (type style); 'Ceriornis' and 'Phasianus Reevesii' in italics.",
+   "words": "For our first knowledge of the existence of this Chinese species of Ceriornis we are indebted, as in the case of the Phasianus Reevesii, to the gentleman after whom that bird was named."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A small speck stands over the n of the first 'many' (second line of the cut-out); it is a spot, not an accent.",
+   "words": "It is true that it formed one among the many grotesque objects represented in the rice-paper drawings which had for many years been sent to Europe, but which was supposed to be entirely imaginary, until living examples in the celebrated menagerie of the late Mr. Beale, at Macao, attracted the notice of Mr. Reeves, who did not rest until he had sent specimens to the national collection, and made us acquainted with a bird of which we had previously only seen faulty representations."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'(1868)' in brackets; colon after 'do' and semicolon after 'case', as in the words.",
+   "words": "Now (1868) living examples not only grace our menageries, but are breeding as freely as any species of a form differing essentially from every other comprising the avifauna of Europe can be expected to do: it is fortunate that such is the case; for ornithologists have thereby been enabled to study their varied actions and manners during the exciting period of spring, and to ascertain that they are both curious and interesting."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'C. melanocephalus' in italics.",
+   "words": "Of the true habitat of this bird, which is probably the most eastern species of the genus, as the C. melanocephalus is the most western, our knowledge is extremely scanty; for all we know is that it is a native of China, probably the hills in continuation of the great Himalayas."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'10,000' with a comma; 'Nepaul, Bootan, and Sikhim'; 'C. Caboti' with a capital C in the species name, as in the words.",
+   "words": "On the southern slopes of these lofty ranges, but at a considerable elevation, all the four known species most likely dwell; two of them certainly reside there, namely the C. melanocephalus in the north-western provinces of Kumaon, at an elevation of 10,000 feet, and the C. satyra at a similar altitude in Nepaul, Bootan, and Sikhim; but, as before mentioned, the habitat of the present species is unknown; and we are equally unacquainted with that of C. Caboti."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Long description read through line by line: all words, hyphens ('ear-coverts', 'chestnut-red' twice, 'V-shaped', 'tail-coverts' twice, 'horn-colour'), commas and semicolons as in the words; 'undersides' is one word in the print.",
+   "words": "The male has the lores, forehead, a few of the foremost feathers of the crest, a broad stripe over each eye, the ear-coverts, the sides of the head, occiput, and nape deep black; remainder of the crest, neck, and breast rich deep chestnut-red; all the upper surface is also chestnut-red in general appearance, but on examination each feather is found to be mottled with black and white, the latter assuming a V-shaped form with the base towards the extremity; at the centre of the tip is a nearly round spot of white encircled by a narrow ring of black, on each side of which the tip is rich deep chestnut; primaries blackish brown, conspicuously mottled on the outer and minutely on the inner web with tawny or deep buff; feathers of the under surface of the body and the under tail-coverts grey, broadly margined with reddish chestnut, which, on the thighs, gradually becomes light red without any grey in the centre; lower part of the tail-coverts deep grey, gradually mingling with the dark dull red of their margins; tail mottled black, brown, and buff; wattles rich blue, with, in the centre of each side, a series of short bands of scarlet; the undersides of the wattles are moreover sparsely clothed with black feathers, which, projecting beyond the edge, give them a fringed appearance; bill and feet horn-colour."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "'excite-ment' and 'dila-tation' divided at line ends. The print sets a space inside each of the four double quotation marks (“ like a flash of lightning ” ... “ like brilliant fireworks ”); the words keep that space at two of the four places only ('“like', 'fireworks”'). Width of spaces only, not counted; the marks themselves are the curly double marks in both.",
+   "words": "The displays of this appendage made by the bird at that time are most astonishing, and must be seen to be appreciated: so extraordinary are they, that the keepers in the Zoological Society’s Gardens could not help expressing to me their surprise and wonder at its instant prolongation and contraction; “like a flash of lightning ” was the simile of one, “ like brilliant fireworks” that of another. These manifestations of excitement I have also witnessed myself; and the sudden descent of the immense wattle of blue and red, the dilatation of the cylindrical pendent horns of verditer green and blue, and the depression of the feathers of the crown, and their lateral expansion over the eyes, afforded me much pleasure and delight."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The cut-out begins with the end of the sentence before, which is not compared.",
+   "words": "The living specimens seen by Mr. Bennett were procured from the province of Yunnan, bordering on Thibet."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "'back-feathers' with a hyphen, as in the words.",
+   "words": "The female is mottled all over with brown, black, and buff, with a few white markings on the centres of the back-feathers, and of grey on those of the breast."
+  }
+ }
+}

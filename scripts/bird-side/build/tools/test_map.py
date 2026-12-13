@@ -281,17 +281,27 @@ class TheRule(unittest.TestCase):
 
     def test_an_area_filled_alone_gets_the_frame_cut_for_it(self):
         fr, a = map_rule.frames(), map_rule.areas()
-        n = 0
+        n, with_their_land = 0, []
         for aid in sorted(a):
             if aid not in fr:                  # no frame is cut for it (the scattered islands of the "seven seas")
                 continue
             f = map_rule.pick_frame([aid])
+            if f.get('for_a_part_alone'):      # a small part of a country that stands apart, or an area inside one: drawn with its country
+                with_their_land.append(aid)
+                part = f['for_a_part_alone']
+                self.assertEqual(f['of'][1], part)
+                self.assertEqual(a[f['of'][0]]['level'], 'country')
+                self.assertIn(f['of'][0], a[part]['parents'])
+                self.assertTrue(aid == part or part in a[aid]['parents'] or a[aid]['parents'] == [f['of'][0]], '%s is no area of %s' % (aid, part))
+                self.assertTrue(map_rule._holds(f['box'], a[aid]['extent']) and map_rule._holds(f['box'], a[f['of'][0]]['extent']), aid)
+                self.assertLessEqual(a[part]['km2'], 0.05 * a[f['of'][0]]['km2'])
+                continue
             self.assertEqual(f['box'], fr[aid]['box'], '%s (%s) is shown in the frame of %s' % (aid, a[aid]['name'], f['name']))
             if f['id'] != aid:                 # the same box under another id: two areas of one and the same extent
                 self.assertEqual(f['cut_for'], [round(v, 1) for v in a[aid]['extent']], '%s got the frame %s' % (aid, f['id']))
                 self.assertIsInstance(f['of'], str, '%s got a frame of two neighbours' % aid)
             n += 1
-        self.assertGreater(n, 740)
+        self.assertGreater(n + len(with_their_land), 740)     # which areas are drawn with their country: tools/test_fourth.py holds the list
 
     def test_of_frames_of_one_size_the_nearest_is_taken(self):
         fr = map_rule.frames()
@@ -338,7 +348,11 @@ class TheRule(unittest.TestCase):
         self.assertTrue(w(['NZ-region-north-island', 'NZ-region-south-island', 'NZ-CAN', 'NZ-BOP']).startswith('New Zealand ('))
         self.assertTrue(w(['US-TX', 'US-NM', 'US-AZ', 'MEX', 'US-CA', 'US-OR', 'MX-BCN']).startswith('Mexico and United States (main part) ('))
         self.assertTrue(w(['world']).startswith('The world ('))
-        self.assertTrue(w(['ESP', 'MAR']).startswith('Northern Africa and Southern Europe ('))
+        self.assertTrue(w(['su-ESX', 'MAR']).startswith('Northern Africa and Southern Europe ('))
+        f = map_rule.pick_frame(['ESP', 'MAR'])                 # Spain whole holds the Canary Islands, which “Southern Europe” does not:
+        self.assertEqual(f['name'], 'Northern Africa and Southern Europe')        # the frame is the same, and its name is not printed
+        self.assertFalse(map_rule.frame_is_true_to_its_name(['ESP', 'MAR'], f))
+        self.assertRegex(w(['ESP', 'MAR']), r'^\d+° [EW] to \d+° [EW], \d+° [NS] to \d+° [NS]$')
         f = map_rule.pick_frame(['GBR', 'USA'])                 # the frame cut for the Americas holds them; the United Kingdom is not in the Americas
         self.assertFalse(map_rule.frame_is_true_to_its_name(['GBR', 'USA'], f))
         self.assertNotIn(f['name'], w(['GBR', 'USA']))

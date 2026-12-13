@@ -8,8 +8,8 @@ import { BirdCard } from '../store/app.interfaces'
 export interface CardPageData {
   card: BirdCard
   /**
-   * How the page is left when the visitor asks to, by the cross of its bar or by a click beside the
-   * sheet, for a page that is not open by the address of its card: the daily puzzle's, which is
+   * How the page is left when the visitor asks to, by "Back" in its bar or by a click beside the
+   * page, for a page that is not open by the address of its card: the daily puzzle's, which is
    * open by a mark on the history entry. It is handed the press. Without it the page is a card of
    * the list's, and is left as `WayBackService` leaves one. Either way the page does not close
    * itself: leaving is a step back in the history, and the entry that step ends at closes it.
@@ -18,11 +18,12 @@ export interface CardPageData {
 }
 
 /**
- * How a card's page is opened: the dialog, the size of the window, with the site's background behind
+ * How a card's page is opened: the dialog, the size of the window, with the page's ground behind
  * it. The size is the overlay's own (`100%`), not the window's (`100vw`). In one place, so that the
- * list and the daily puzzle open the same page.
+ * list and the daily puzzle open the same page. `title` is the id of the heading the dialog is
+ * named by: a bird's and a hummingbird's page have one, a bonus card's another.
  */
-export const cardPageDialog = (id: string, data: CardPageData): MatDialogConfig<CardPageData> => ({
+export const cardPageDialog = <Data>(id: string, data: Data, title = 'bird-dialog-title'): MatDialogConfig<Data> => ({
   data,
   panelClass: ['card-detail-panel', 'card-page-panel'],
   backdropClass: 'card-page-backdrop',
@@ -32,7 +33,7 @@ export const cardPageDialog = (id: string, data: CardPageData): MatDialogConfig<
   maxWidth: '100%',
   id,
   autoFocus: 'dialog',
-  ariaLabelledBy: 'bird-dialog-title',
+  ariaLabelledBy: title,
 })
 
 /**
@@ -66,4 +67,48 @@ export function holdWidthBehind(document: Document) {
 export function releaseWidthBehind(document: Document) {
   document.documentElement.getBoundingClientRect()
   document.body.style.removeProperty('width')
+}
+
+/**
+ * Watches the heading of a card's page and tells whether it is out of view, which is when the bar
+ * names the card. Out of view means under the bar as well, which lies over the top of the page.
+ * Nothing where a browser has no such observer.
+ */
+export function headingWatcher(page: HTMLElement, heading: Element, tell: (out: boolean) => void): IntersectionObserver | null {
+  if (typeof IntersectionObserver === 'undefined')
+    return null
+  const bar = page.querySelector<HTMLElement>('.page-bar')?.offsetHeight ?? 0
+  const watcher = new IntersectionObserver(entries => {
+    const entry = entries.filter(e => e.target === heading).pop()
+    if (entry)
+      tell(!entry.isIntersecting)
+  }, { root: page, rootMargin: `-${bar}px 0px 0px 0px` })
+  watcher.observe(heading)
+  return watcher
+}
+
+/** The keys that scroll a page, and how far each goes: a share of the window's height, or to an end. */
+const SCROLL_KEYS: Record<string, number> = {
+  ArrowDown: 0.1, ArrowUp: -0.1, PageDown: 0.9, PageUp: -0.9, ' ': 0.9, End: Infinity, Home: -Infinity,
+}
+
+/**
+ * Hands the keys that scroll on from the dialog to the page inside it. A page opens with the focus
+ * on the dialog itself, so that a screen reader says the card's name. The dialog does not scroll,
+ * the page inside it does, and a browser sends the keys that scroll to what has the focus: without
+ * this, Space, Page Down and the arrows did nothing until the focus was moved into the page. The
+ * answer is what was listened with, for whoever has to stop listening.
+ */
+export function scrollKeysTo(page: () => HTMLElement, from: HTMLElement): { from: HTMLElement, listener: (event: KeyboardEvent) => void } {
+  const listener = (event: KeyboardEvent) => {
+    const share = SCROLL_KEYS[event.key]
+    if (event.target !== from || share === undefined || event.ctrlKey || event.altKey || event.metaKey)
+      return
+    const scrolls = page()
+    const by = share * (event.key === ' ' && event.shiftKey ? -1 : 1)
+    event.preventDefault()
+    scrolls.scrollTo({ top: Number.isFinite(by) ? scrolls.scrollTop + by * scrolls.clientHeight : by > 0 ? scrolls.scrollHeight : 0 })
+  }
+  from.addEventListener('keydown', listener)
+  return { from, listener }
 }

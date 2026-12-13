@@ -1584,7 +1584,6 @@
 {"kind":"ui","en":"About this map","t":"O ovoj mapi","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"O ovom tekstu","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"O ovom prevodu","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Prihvati","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Prilagođeno (isečeno na kartu) prema skenu autora {author} pod licencom {licence}.","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Dodatne azijske ptice","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Dodatna srodna zvanična pojašnjenja","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
@@ -1642,7 +1641,6 @@
 {"kind":"ui","en":"Conservation","t":"Očuvanje","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Oznaka kontinenta","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Doprinesi svom jeziku","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Podešavanja kolačića","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopirano. Nalepi gde god želiš.","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nije moguće kopirati. Označi tekst ispod i kopiraj ga.","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Broj među svim pticama","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
@@ -1650,7 +1648,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Broj među svim kolibrijima","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Napravio {name} uz 🖤","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritično ugrožena: naziv Crvene liste za vrstu sa izuzetno visokim rizikom od izumiranja u prirodi.","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Odbij","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Nacrtao Robbie, uz pomoć: {name}","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Svaki stubić je dužina iz knjige, postavljena na jedan lenjir.","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Svaki pokušaj dobija sedam polja koja ga upoređuju sa današnjom pticom: stanište, hrana, gnezdo, raspon krila, poeni, jaja i boja moći.","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
@@ -1713,8 +1710,6 @@
 {"kind":"ui","en":"How the map is made","t":"Kako je napravljena mapa","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Kako se igra","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Kako se igra {name}","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Ako prihvatiš, Google Analytics broji posete i koje funkcije se koriste. Tvoja podešavanja jezika i proširenja se u svakom slučaju čuvaju u kolačićima na ovom uređaju.","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Ako si prihvatio kolačiće, Google Analytics beleži da si otvorio dnevnu zagonetku, broj svakog pokušaja, i da li si je rešio, odustao od nje ili je podelio. Analytics nikad ne dobija ime ptice ni bilo šta što si ukucao.","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Običnim rečima, na engleskom. Imenuj kartu ako se pitanje odnosi na nju.","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Rečima knjige","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"U igri","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
@@ -1748,7 +1743,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Traženo, ali nije pronađeno:","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Najmanja cena u hrani","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Unapred veliko hvala!","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"May we count your visit?","t":"Možemo li da zabeležimo tvoju posetu?","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Više o podršci jeziku","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Najviše jaja","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Najviše poena","from":"machine","by":"haiku","run":"2026-12-05-sr-01","glossary":1,"mcheck":"ok"}
@@ -1968,7 +1962,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Tvoje pitanje pominje kartu {card}. Njena stranica ima jedno zvanično pojašnjenje:","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Tvoje pitanje pominje kartu {card}. Njena stranica ima {count} zvaničnih pojašnjenja:","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your results","t":"Tvoji rezultati","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Tvoji rezultati i niz čuvaju se u ovom pregledaču, bez obzira na to šta si odgovorio o kolačićima.","from":"machine","by":"haiku","run":"2026-12-05-sr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"dnevna Wingspan zagonetka","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"žirevi","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"prilagođeno da stane na kartu","from":"machine","by":"haiku","run":"2026-12-09-sr-01","glossary":3,"mcheck":"ok"}

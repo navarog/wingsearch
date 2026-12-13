@@ -1,5 +1,8 @@
 import { Locator, Page } from '@playwright/test'
-import { test, expect, expectPath, searchBox, openFilters, tiles, languageButton } from './fixtures'
+import {
+  test, expect, expectPath, searchBox, openFilters, showList, filtersButton, filtersFrame, filtersOpen, tiles, languageButton,
+} from './fixtures'
+import { group, rangeField, tile } from './filter-controls'
 
 // A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
 // open it, the dialog has to take the focus and be named after the card, and closing it has to
@@ -13,14 +16,28 @@ const BONUS = { id: 1000, name: 'Anatomist' }
 const dialog = (page: Page) => page.getByRole('dialog')
 const isFocused = (tile: Locator) => tile.evaluate(el => el === document.activeElement)
 
-/** Types the card's name into the search box, then presses Tab until its tile has the focus. */
+/**
+ * Types the card's name into the search box, then presses Tab until its tile has the focus. In a
+ * window from 1080px wide the filters are shown beside the list when the page opens, and every
+ * control of theirs is a stop between the search row and the list. Their button is the stop before
+ * them: Enter on it hides them, as a player does who is on the way to the cards, and the next stops
+ * are Reset and the list.
+ */
 async function tabToTile(page: Page, name: string) {
   await searchBox(page).focus()
   await page.keyboard.type(name)
   const tile = tiles(page).filter({ has: page.locator('.title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
     .locator('mat-card')
   await expect(tile).toBeVisible()
-  for (let i = 0; i < 40 && !await isFocused(tile); i++) await page.keyboard.press('Tab')
+  for (let i = 0; i < 40 && !await isFocused(tile); i++) {
+    await page.keyboard.press('Tab')
+    if (await isFocused(filtersButton(page)) && await filtersOpen(page)) {
+      await page.keyboard.press('Enter')
+      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
+      await expect(filtersFrame(page)).toBeHidden()
+      await expect(filtersButton(page)).toBeFocused()
+    }
+  }
   await expect(tile).toBeFocused()
   return tile
 }
@@ -31,7 +48,7 @@ async function expectDialog(page: Page, card: { id: number, name: string }) {
   await expect(dialog(page)).toHaveCount(1)
   await expect(dialog(page)).toHaveAccessibleName(card.name)
   await expect.poll(() => dialog(page).evaluate(el => el.contains(document.activeElement))).toBe(true)
-  await expect(dialog(page).getByRole('button', { name: 'Close', exact: true })).toBeAttached()
+  await expect(dialog(page).getByRole('button', { name: 'Back', exact: true })).toBeAttached()
 }
 
 async function closeWithEscape(page: Page, tile: Locator) {
@@ -82,16 +99,16 @@ test('the focused tile shows a focus ring, and a clicked one does not', async ({
 })
 
 // Soft assertions, so a run on a build without the names reports each missing one, not the first.
-test('the filter panel names its icons, the bonus card field and the sliders', async ({ page }) => {
+test('the filters name their pictures, the bonus card field, the steps and the fields of the typed ranges', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
-  const panel = page.locator('mat-expansion-panel')
+  const panel = filtersFrame(page)
 
-  // Every picture in the panel says what it is, or is marked as decoration.
+  // Every picture among the filters says what it is, or is marked as decoration.
   const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
   expect.soft(unnamed).toEqual([])
 
-  // The search field, in the panel's header, is named by its label. (Every test finds the field by
+  // The search field, in the search row, is named by its label. (Every test finds the field by
   // its place, so that a test in another language finds it too: this is where its name is held.)
   await expect.soft(searchBox(page)).toHaveCount(1)
   await expect.soft(searchBox(page)).toHaveAccessibleName('Search birds and bonus cards')
@@ -101,17 +118,26 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
   const language = languageButton(page)
   await expect.soft(language).toHaveAccessibleName('Language: English')
   await expect.soft(language.locator('img')).toHaveAttribute('alt', '')
-  const expansions = page.getByRole('combobox', { name: 'Expansions' })
-  for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion'])
-    await expect.soft(expansions.getByRole('img', { name, exact: true })).toBeVisible()
+  // The expansions are tiles: each a button named by its set, which says that it is on. Its picture
+  // stands beside its word, so the picture is decoration.
+  for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion']) {
+    await expect.soft(tile(page, name)).toHaveAccessibleName(`${name}, on`)
+    await expect.soft(tile(page, name).locator('img')).toHaveAttribute('alt', '')
+  }
 
   await expect.soft(page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })).toBeVisible()
 
-  const sliders = await panel.getByRole('slider').evaluateAll(els => els.map(el => el.getAttribute('aria-label')))
-  expect.soft(sliders).toEqual([
-    'Fewest eggs', 'Most eggs', 'Fewest points', 'Most points',
-    'Smallest wingspan', 'Largest wingspan', 'Lowest food cost', 'Highest food cost',
-  ])
+  // A step of the eggs and of the food cost is a button named by its number and what it counts.
+  const steps = (of: 'eggs' | 'cost') => group(page, of).getByRole('button').evaluateAll(els => els.map(el => el.getAttribute('aria-label')))
+  expect.soft(await steps('eggs')).toEqual(['0 eggs', '1 egg', '2 eggs', '3 eggs', '4 eggs', '5 eggs', '6 eggs'])
+  expect.soft(await steps('cost')).toEqual(['food cost 0', 'food cost 1', 'food cost 2', 'food cost 3'])
+  // The two fields of a typed range are named by their labels, inside a group named by its heading.
+  for (const [of, heading] of [['points', 'Points'], ['wingspan', 'Wingspan']] as const) {
+    await expect.soft(group(page, of)).toHaveAccessibleName(heading)
+    await expect.soft(rangeField(page, of, 'from')).toHaveAccessibleName('From')
+    await expect.soft(rangeField(page, of, 'to')).toHaveAccessibleName('To')
+  }
+  expect.soft(await panel.getByRole('slider').count(), 'sliders among the filters').toBe(0)
 
   // The open picker: a dialog with a name, the keyboard in its named search field, and each
   // language a button named by its own name and its English one. Each flag is beside its
@@ -167,6 +193,9 @@ test('ruling panels in the list name their source links', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
   await page.locator('.rulings-toggle').click()
+  await expect(page.locator('.rulings-toggle')).toHaveAttribute('aria-checked', 'true')
+  // Where the filters stand in the list's place, the list is drawn again once they are hidden.
+  await showList(page)
   const sources = page.locator('app-ruling-card .ruling-header > a')
   await expect.soft(sources.first()).toBeVisible()
   const names = await sources.evaluateAll(links => links.map(a => a.getAttribute('aria-label')))

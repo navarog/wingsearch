@@ -3,7 +3,6 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ChangeDetectorRef, Component, NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
-import { AnalyticsService } from '../analytics.service'
 import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
 import { GAP } from '../note-box'
 import { RulingsFile } from '../ruling-texts.service'
@@ -16,13 +15,12 @@ import { NOTE_WORDS } from './ruling-note-words'
 // A place that shows a ruling: the note beside it, and a line of the place's own as the note's content.
 @Component({
   standalone: false,
-  template: `<div class="around"><app-ruling-note [ruling]="ruling" [counted]="counted">@if (more) {
+  template: `<div class="around"><app-ruling-note [ruling]="ruling">@if (more) {
     <span class="line more">{{ more }}</span>
   }</app-ruling-note><button class="elsewhere">elsewhere</button></div>`,
 })
 class PlaceComponent {
   ruling: Ruling
-  counted = false
   more = ''
 }
 
@@ -33,15 +31,13 @@ const FROM_A_BOOK: Ruling = { id: '20201009', text: 'A text.', source: 'Oceania 
 
 describe('RulingNoteComponent', () => {
   let fixture: ComponentFixture<PlaceComponent>
-  let sent: jasmine.Spy
   let el: HTMLElement
 
   let tabs: jasmine.Spy
 
   // `rulings`: the rulings file of a language of the specs' own, `zz`, whose language file says
   // that it has one. Without it the site is as it is today: no language has a translated ruling.
-  const show = (ruling: Ruling, counted = false, more = '', translated: { [key: string]: string } = {}, rulings?: RulingsFile) => {
-    sent = jasmine.createSpy('sendEvent')
+  const show = (ruling: Ruling, more = '', translated: { [key: string]: string } = {}, rulings?: RulingsFile) => {
     tabs = jasmine.createSpy('new tab')
     TestBed.configureTestingModule({
       declarations: [PlaceComponent, RulingNoteComponent, CorrectionComponent, ...WORDS],
@@ -53,14 +49,13 @@ describe('RulingNoteComponent', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         TranslatePipe,
-        { provide: AnalyticsService, useValue: { sendEvent: sent } },
         { provide: NEW_TAB, useValue: tabs },
       ],
       // mat-icon is left unrendered: the font's own test holds the icon's name to the font.
       schemas: [NO_ERRORS_SCHEMA],
     })
     fixture = TestBed.createComponent(PlaceComponent)
-    Object.assign(fixture.componentInstance, { ruling, counted, more })
+    Object.assign(fixture.componentInstance, { ruling, more })
     fixture.detectChanges()
     if (rulings) {
       // The note asks whether its ruling is translated, which is what asks for the file.
@@ -134,14 +129,14 @@ describe('RulingNoteComponent', () => {
     })
 
     it('has room for a sentence of the place it stands in, after its own', () => {
-      show(DRAFTED, false, 'A line of the place.')
+      show(DRAFTED, 'A line of the place.')
 
       expect(text('.says'))
         .toBe('This text is the site\'s summary of the ruling. It was drafted with a language model. A line of the place.')
     })
 
     it('reads every word through the translation', () => {
-      show(DRAFTED, false, '', {
+      show(DRAFTED, '', {
         [NOTE_WORDS.name]: 'Zu diesem Text',
         [NOTE_WORDS.title]: 'Zusammenfassung',
         [NOTE_WORDS.summary]: 'Zusammengefasst.',
@@ -156,13 +151,13 @@ describe('RulingNoteComponent', () => {
     })
 
     it('reads the sentence about an edit through the translation too', () => {
-      show(EDITED, false, '', { [NOTE_WORDS.edited]: 'Mit einem Sprachmodell bearbeitet.' })
+      show(EDITED, '', { [NOTE_WORDS.edited]: 'Mit einem Sprachmodell bearbeitet.' })
 
       expect(text('.says')).toBe('This text is the site\'s summary of the ruling. Mit einem Sprachmodell bearbeitet.')
     })
 
     it('reads the word before a document\'s name through the translation too', () => {
-      show(FROM_A_BOOK, false, '', { [NOTE_WORDS.source]: 'Quelle' })
+      show(FROM_A_BOOK, '', { [NOTE_WORDS.source]: 'Quelle' })
 
       expect(text('.origin')).toBe('Quelle: Oceania Expansion rulebook')
     })
@@ -185,13 +180,13 @@ describe('RulingNoteComponent', () => {
       fixture.destroy()
       el.remove()
       TestBed.resetTestingModule()
-      show(LINKED, false, '', {}, { rulings: { 'Another text.': { t: 'Zzz', m: true } }, headings: {} })
+      show(LINKED, '', {}, { rulings: { 'Another text.': { t: 'Zzz', m: true } }, headings: {} })
       expect(box().querySelector('.translation')).toBeNull()
       expect(box().querySelector('app-correction')).toBeNull()
     })
 
     it('says that a machine translated it, after what the text is and who drafted it', () => {
-      show(DRAFTED, false, '', {}, file({ m: true }))
+      show(DRAFTED, '', {}, file({ m: true }))
       expect(text('.says')).toBe('This text is the site\'s summary of the ruling. It was drafted with a language model. '
         + 'It is shown here in a machine translation, which may be wrong.')
       // English inside another language says so.
@@ -199,24 +194,24 @@ describe('RulingNoteComponent', () => {
     })
 
     it('names the players who translated it, as text', () => {
-      show(LINKED, false, '', {}, file({ c: 'Vogelfreunde <b>Köln</b>' }))
+      show(LINKED, '', {}, file({ c: 'Vogelfreunde <b>Köln</b>' }))
       expect(text('.translation')).toBe('It is shown here in a translation by players (Vogelfreunde <b>Köln</b>).')
       expect(box().querySelector('.translation b')).toBeNull()
     })
 
     it('says only that it is a translation where the file names nobody for it', () => {
-      show(LINKED, false, '', {}, file({}))
+      show(LINKED, '', {}, file({}))
       expect(text('.translation')).toBe('It is shown here in translation.')
     })
 
     it('says the sentence in the visitor\'s language where the language has it', () => {
-      show(LINKED, false, '', { 'It is shown here in a machine translation, which may be wrong.': 'Zzz maschinell.' }, file({ m: true }))
+      show(LINKED, '', { 'It is shown here in a machine translation, which may be wrong.': 'Zzz maschinell.' }, file({ m: true }))
       expect(text('.translation')).toBe('Zzz maschinell.')
       expect(box().querySelector('.translation').getAttribute('lang')).toBeNull()
     })
 
     it('has the button to the form, filled with the ruling, the first words of its English text and the translation as it is read', () => {
-      show(MARKED, false, '', {}, file({ m: true }))
+      show(MARKED, '', {}, file({ m: true }))
       const button = box().querySelector<HTMLButtonElement>('app-correction button')
       expect(button.textContent.trim()).toBe('Suggest a better translation')
       // It is about the text the note's sentences are about.
@@ -233,7 +228,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('is still described by its sentences, the translation\'s among them', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       const says = document.getElementById(mark().getAttribute('aria-describedby'))
       expect(says.textContent).toContain('It is shown here in a machine translation, which may be wrong.')
     })
@@ -280,7 +275,7 @@ describe('RulingNoteComponent', () => {
     }
 
     it('stands under the ruling, and so under its "English original", where the mark is at the end of the ruling\'s text', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       const at = places(held(10, 60, 0, 20))
       // Under the "English original", over what the place lists after the ruling.
@@ -290,7 +285,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands over what is above the ruling where the mark is in the ruling\'s first line', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       const at = places(held(tall() - 130, 0, 0, 100))
       expect(at.box.bottom).toBeLessThanOrEqual(at.ruling.top)
@@ -299,7 +294,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands on the other side of the ruling where the window has no room on the side of its mark', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       // The mark in the first line of a ruling at the top of the window: nothing is above it.
       const at = places(held(10, 0, 0, 60))
@@ -308,7 +303,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands over the mark, clear of the "English original", where a ruling with its mark at its end is as tall as the window', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       const at = places(held(10, tall() - 100, 0, 60))
       expect(at.box.top).toBeGreaterThan(at.ruling.top)
@@ -317,7 +312,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands over the ruling\'s text, clear of the "English original", where a ruling with its mark in its first line is as tall', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       const at = places(held(10, 0, tall() - 150, 100))
       expect(at.box.top).toBeGreaterThan(at.ruling.top)
@@ -326,7 +321,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands under the button "English original", over the open English text, where the window has no room clear of that text', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       // The ruling begins at the window's top, and its open English text goes on past the window's foot.
       const at = places(held(10, 30, 0, tall(), 30))
@@ -338,7 +333,7 @@ describe('RulingNoteComponent', () => {
     })
 
     it('stands at its mark where the window has no room under that button either', () => {
-      show(LINKED, false, '', {}, file({ m: true }))
+      show(LINKED, '', {}, file({ m: true }))
       roomy()
       // A button as tall as the window, which no page has: nothing but the mark is left to go by.
       const at = places(held(10, 30, 0, tall(), tall() - 60))
@@ -393,7 +388,7 @@ describe('RulingNoteComponent', () => {
       afterEach(() => page?.remove())
 
       it('stands under the bar where the only room clear of the ruling would be over the bar', () => {
-        show(LINKED, false, '', {}, file({ m: true }))
+        show(LINKED, '', {}, file({ m: true }))
         inPage()
         // Over the ruling the window has the box's room, and the bar is in it; under the ruling it has none.
         const at = places(held(height() + GAP + 10, 0, 0, tall()))
@@ -404,7 +399,7 @@ describe('RulingNoteComponent', () => {
       })
 
       it('stands under the ruling where the room over the ruling is the bar\'s', () => {
-        show(LINKED, false, '', {}, file({ m: true }))
+        show(LINKED, '', {}, file({ m: true }))
         inPage()
         // A wider box is a lower one: the specs' low window then has the box's room on both sides of a ruling.
         box().style.minWidth = `${Math.min(520, document.documentElement.clientWidth - 16)}px`
@@ -420,7 +415,7 @@ describe('RulingNoteComponent', () => {
       })
 
       it('stands under the button "English original" where the only room clear of the open English text would be over the bar', () => {
-        show(LINKED, false, '', {}, file({ m: true }))
+        show(LINKED, '', {}, file({ m: true }))
         inPage()
         // A wider box is a lower one, for the specs' low window.
         box().style.minWidth = `${Math.min(520, document.documentElement.clientWidth - 16)}px`
@@ -442,7 +437,7 @@ describe('RulingNoteComponent', () => {
       })
 
       it('still stands over what is above the ruling where that is under the bar', () => {
-        show(LINKED, false, '', {}, file({ m: true }))
+        show(LINKED, '', {}, file({ m: true }))
         inPage()
         const at = places(held(BAR + GAP + height() + GAP + 2, 0, 0, tall()))
         expect(at.box.bottom).toBeLessThanOrEqual(at.ruling.top)
@@ -450,7 +445,7 @@ describe('RulingNoteComponent', () => {
       })
 
       it('follows its mark while the page is scrolled, and closes when the mark goes under the bar', async () => {
-        show(LINKED, false, '', {}, file({ m: true }))
+        show(LINKED, '', {}, file({ m: true }))
         inPage()
         flowing(60)
         mark().click()
@@ -871,44 +866,6 @@ describe('RulingNoteComponent', () => {
       mark().click()
 
       expect(open()).toBe(true)
-    })
-  })
-
-  describe('what Analytics hears', () => {
-    // The link is not followed: the test browser would leave the page.
-    const follow = () => {
-      const link = box().querySelector<HTMLAnchorElement>('a.original')
-      link.addEventListener('click', event => event.preventDefault())
-      link.click()
-    }
-
-    it('nothing when the note is opened and closed', fakeAsync(() => {
-      show(DRAFTED, true)
-      pointer('pointerenter', 'mouse')
-      pointer('pointerleave', 'mouse')
-      tick(LEAVE_DELAY)
-      mark().click()
-      mark().click()
-      mark().focus()
-      key('Escape', mark())
-
-      expect(sent).not.toHaveBeenCalled()
-    }))
-
-    it('the source that was followed, where the source\'s own link beside the note is counted', () => {
-      show(LINKED, true)
-      mark().click()
-      follow()
-
-      expect(sent.calls.allArgs()).toEqual([['Ruling source', { event_category: 'engagement', event_label: '20210105' }]])
-    })
-
-    it('nothing of a source that was followed where the link beside the note is not counted', () => {
-      show(LINKED)
-      mark().click()
-      follow()
-
-      expect(sent).not.toHaveBeenCalled()
     })
   })
 })

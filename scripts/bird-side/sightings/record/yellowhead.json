@@ -1,0 +1,269 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Yellowhead",
+ "box": [
+  1524.2,
+  423.9,
+  140.0,
+  83.8
+ ],
+ "by_step": [
+  5,
+  10,
+  5,
+  1,
+  0
+ ],
+ "card": 547,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   326,
+   50,
+   11
+  ],
+  [
+   327,
+   51,
+   42
+  ],
+  [
+   319,
+   53,
+   1
+  ],
+  [
+   321,
+   53,
+   148
+  ],
+  [
+   323,
+   53,
+   14
+  ],
+  [
+   316,
+   54,
+   6
+  ],
+  [
+   318,
+   54,
+   21
+  ],
+  [
+   313,
+   55,
+   25
+  ],
+  [
+   315,
+   55,
+   704
+  ],
+  [
+   317,
+   55,
+   312
+  ],
+  [
+   312,
+   56,
+   20
+  ],
+  [
+   314,
+   56,
+   59
+  ],
+  [
+   316,
+   56,
+   3
+  ],
+  [
+   311,
+   57,
+   304
+  ],
+  [
+   313,
+   57,
+   36
+  ],
+  [
+   315,
+   57,
+   1
+  ],
+  [
+   317,
+   57,
+   34
+  ],
+  [
+   312,
+   58,
+   47
+  ],
+  [
+   314,
+   58,
+   2295
+  ],
+  [
+   316,
+   58,
+   159
+  ],
+  [
+   318,
+   58,
+   9
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-NZS",
+ "hexagon_width": 10,
+ "hexagons": 21,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 11,
+ "keys": [
+  "73N3B"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Mohoua ochrocephala"
+ ],
+ "records": 4251,
+ "records_beyond": 0,
+ "records_left_out": 14,
+ "scientific": "Mohoua ochrocephala",
+ "slug": "yellowhead",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    1583
+   ]
+  ],
+  "records": 4251,
+  "sea": 2668,
+  "states": [
+   [
+    "Otago",
+    1205
+   ],
+   [
+    "West Coast",
+    182
+   ],
+   [
+    "Southland",
+    134
+   ],
+   [
+    "Marlborough District",
+    40
+   ],
+   [
+    "Canterbury",
+    20
+   ],
+   [
+    "Wellington",
+    2
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 21 hexagons hold 4,251 records. Most records lie in New Zealand (37%). In New Zealand most lie in Otago, the West Coast and Southland. 63% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 14 records in 11 hexagons. The picture shows: 163° E to 177° E, 40° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 14 records in 11 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 81 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 14 records in 11 hexagons. A hexagon is about 81 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (37%). In New Zealand most lie in Otago, the West Coast and Southland. 63% lie at sea or on small islands the map does not name."
+ }
+}

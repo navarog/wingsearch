@@ -1,0 +1,1002 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown scarlet ibis is scarlet almost all over. In shape it is like most other ibises, but its brilliant colour means nobody can mistake it.",
+   "key_sha256": "e4b2ad8502ec05687c564ad6d2f7d36d7ee3bee79d348b5b1b4e3f72f38c7de6",
+   "note": "\"Adult plumage is […]\" carries \"almost all over\". \"Resembles most of […]... species of ibis\" and \"makes it unmistakable\" carry the rest.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only its wingtips differ: a rich inky black, now and then dark blue, on the longest wing feathers alone.",
+   "key_sha256": "d2daab0a9ea29f62f774fb79a3f461eb2cd7d48950ed50a39dbe066c7aa68334",
+   "note": "\"Only the tips […]\" carries the first part. The wingtips are \"a […]\", which carries \"now and then dark blue\" and \"longest wing feathers alone\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s, which names the bird Ibis rubra, calls the plumage “bright scarlet, excepting the quills, which are white, and the terminal portion of the outer four primaries, which are bluish-black”.",
+   "key_sha256": "25294694dc38823a5c167215c1b5cdb15799018354869dd656fb1c200a2945ac",
+   "note": "Audubon's Birds of America, vol. 6, 1840–44, heads the entry \"IBIS RUBRA\". The quoted words match p. 54 exactly, and \"a book of the 1840s\" fits the dates given.",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is a blend of brown, grey and white. Eating a great many red crustaceans turns it scarlet as it grows.",
+   "key_sha256": "1ec55f187b4c45ee4fea9ac0aaee8feab350461c0d99c6071a28df14d923c525",
+   "note": "\"A juvenile scarlet […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The change starts at the young bird’s second moult, about when it begins to fly. Its back turns first; the colour spreads bit by bit over the body and grows stronger for about two years.",
+   "key_sha256": "4e172f241b147264b174ddace1b2c4944d984ce88430865789e99b94c9149246",
+   "note": "\"Begins with the […]\". It \"starts on the […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red comes from its food: so many shrimps and other red shellfish give it more than enough astaxanthin, the key ingredient of its red colouring.",
+   "key_sha256": "e495ab10406aa5029895c5df641e3505f3941ea2ad50929bee2d8d7e5782168f",
+   "note": "\"The large quantity […].\" Leaving out the word \"carotenoid\" is no fault.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 55–63 cm",
+   "key_sha256": "f7618a1beecb67f8e2c5108958bed168e7cef7ce6dd82a307a5a40821d9cbee2",
+   "note": "\"Adults are 55 […]... long\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, typically: about 1.4 kg",
+   "key_sha256": "e9ed74ee91bc57eaa5d388533e68798e3d419497db06b07a696573204dc84a12",
+   "note": "\"The males... typically weigh about […]\": the figure is said of males, with \"typically\" and \"about\" kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are a little larger than females. Their bills are longer too: by around 22% on average.",
+   "key_sha256": "a93646fe39969c8fda6205f1dda8da537de5f1fc3e6f5f4299016be66198bd5c",
+   "note": "\"Males, slightly larger […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "life",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives about sixteen years when wild, and twenty when kept in captivity.",
+   "key_sha256": "4382d55be974748b363211951c778f88f33536cf8c20e5a1e4b9abff146d5794",
+   "note": "\"Approximately sixteen years […]\": the line's \"about\" keeps the hedge for both figures.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "bill",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long, narrow and curved downward. Bill and feet are red; at times, though, the bill is blackish, above all toward its end.",
+   "key_sha256": "ac0fdf9db926ba912a026600613736f49f08433b8e1e383651db41e65aaca48c",
+   "note": "Matches \"a long, narrow […]\" and \"red bills and […]\"; \"at times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "young-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book describes a young bird in its first plumage: bill and feet “brownish-grey”, the head, neck and upper parts brownish-grey as well, the lower parts white.",
+   "key_sha256": "e43fc5059dce0d3198f07f855dc7c0b5ac6b559a7155882528e9e44dd5fc6566",
+   "note": "Audubon's Birds of America, vol. 6, dated 1840–44, so \"1840s book\" is right. Its \"bill and feet brownish-grey… head, neck, and upper parts, brownish-grey, of lower, white\" is given faithfully; the line leaves out the flesh-coloured bare parts, which is allowed.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers in flocks in wetlands and in other marshy places, mud flats, shores and rainforest among them.",
+   "key_sha256": "a4a541bfd167aacc8d8fad8ab74f7dcfdf2585955bdf918b45257af727148cd4",
+   "note": "Follows \"Flocks gather in […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes wet, muddy ground such as swamps. To roost it goes up among the leaves of trees, and mostly prefers young mangroves by the water for their handy shelter.",
+   "key_sha256": "72710f54a9b901ff3dd0c65b189345c1a29d895ac4f0e0105a52cde5dabe2d7c",
+   "note": "\"like wet, muddy […]\" and \"roost in leaf […]\"; \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Llanos are remote, fertile plains of tropical grassland, a safe haven from what people do. Scarlet ibises have formed dense populations there.",
+   "key_sha256": "f6c94000235a1176eb5172ec645be0a0a8c0e021225737a5cebdcbddbc6734d2",
+   "note": "\"fertile and remote […]\" and \"allowed for dense […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People tend to imagine that it eats shrimp and nothing else. Yet a study in the Llanos found insects to be much of its diet, most of them scarabs and ground beetles.",
+   "key_sha256": "440a0df471329dc6b5f37dd90053ea86077b601f9e04c519c80db102cdc11a9d",
+   "note": "\"Popularly imagined to […]\"; dropping \"recent\" is an allowed omission.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does eat a lot of shrimp all the same, and other fare of that kind: crayfish and other crustaceans, small crabs, molluscs and ragworms.",
+   "key_sha256": "6d01b865a8b291c64ff9330a4015e7d8bd4ea578497c91cd0e95acec2aaab120",
+   "note": "\"eat much shrimp […], mollusks, small crabs and other crustaceans […]\"; the same items are listed.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it also takes seeds and fruits, small fish, small snakes and frogs.",
+   "key_sha256": "9e4475213d9aefa5c84543fabab9845e0d28ae0e900e275688119bff063fdd04",
+   "note": "\"Frogs, small snakes […]\"; \"Now and then\" keeps \"occasional\".",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It pushes its long, thin bill under plants or into soft mud to probe for food.",
+   "key_sha256": "0e4f68c3988f673c4cc84aee196052cafa8a9219759f777a3f81775c56b67b2d",
+   "note": "\"long, thin bills […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been watched following white-faced whistling ducks and farm livestock, to catch the insects they stir up.",
+   "key_sha256": "94323e9dabd6d44121c4ffcb46bbcd63e04bfe5d5274990007c032f4f09f1757",
+   "note": "\"observed trailing white […]\"; \"farm livestock\" and \"stir up\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "9c354a28fdf53e3f1a897e803c31c1279eb9f3e926143ce337cd5177577b4615",
+   "note": "\"lays a clutch […]\" matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: usually 19–23 days",
+   "key_sha256": "5082afbaf1e3ad62f12323a55313980a5538990a841791f64797d5da8fdecc96",
+   "note": "\"which typically incubate […]\": the span matches, and \"usually\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair builds a simple nest, typically a loose platform made of sticks.",
+   "key_sha256": "fdc68ba222ecd46fb941c228fcd069806f1b8c6bec3cae854ef954a34f6f688c",
+   "note": "\"build nests in […]'\": the hedge is kept, and leaving out \"artless\" is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For safety they build up in trees, high over the water. Where they can, the birds nest on an island, where predators are less of a danger to chicks and eggs.",
+   "key_sha256": "0b1da7848514cb4cd1147590b8060d2b3abc5e4977688575da14d0789511b629",
+   "note": "\"for safety they […]\" and \"If they can […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To attract a female, a male performs a variety of rituals: high flights, head rubbing, bill popping, shaking and preening.",
+   "key_sha256": "ef94031619e6912c37dac76c167d194535cc1204288043f214037507e3b28e8d",
+   "note": "The line names the same five rituals as \"preening, shaking […]\", only in another order.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her eggs are smooth and matte: three to five in a clutch.",
+   "key_sha256": "2ea4849d1a777128825d07bac8f5cc4470f437a4a36d6e6c402a0cafbd9ef61c",
+   "note": "\"the female lays […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird: thirty or more live together as a flock. A pair nests near other pairs, in one and the same tree.",
+   "key_sha256": "7a48841b04487b0e6dfd2819c53f664f1b14bf012f743573f04ea830bf0fc8b0",
+   "note": "\"sociable and gregarious bird\", \"They live in […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Social_behavior/p1/s1",
+    "wp:Social_behavior/p1/s2",
+    "wp:Social_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks often crowd together for protection, in large colonies several thousand birds strong.",
+   "key_sha256": "3e6721e034e9917de9b21bd4322cf672e932eb681099b340c85834f18c13e652",
+   "note": "\"For protection, flocks […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Social_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the time it walks or wades. Yet as a flyer it is very strong: highly migratory, and long flights come easily to it. Flocks on the move fly in a classic V.",
+   "key_sha256": "4144fc3066d9cd99ab811d7341ea14b162922b46fad23048832f7b2f6cac22e5",
+   "note": "\"spends most of […]\", \"very strong flyer\", \"highly migratory and […]\" and \"classic V formation\" carry the line.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seven species of ibis live on the wetland plains of the Llanos. There scarlet ibises are the most aggressive: they set upon other species and rob them of food.",
+   "key_sha256": "311619321b9296f3e0dc54bbc53c8ee1b31ea52261e165e6b3d5bc29ff61d7e3",
+   "note": "\"these wetland plains […]\" and \"Here, scarlet ibis […]\" carry the line.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1840s book had heard that its habits are very like the White Ibis’s. Having had no chance to watch them himself, he judged it better to say nothing.",
+   "key_sha256": "32e7290902c4c8e831f087180db010f705ade362faf2bb4ab8513d2ae9a71129",
+   "note": "Matches \"It is said that the habits of this bird are very similar to those of the White Ibis… as I have not had opportunities of observing them, I judge it better to abstain\". The 1840s date fits vol. 6, 1840–44.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Trinidad is filled whole, though its sentence names one swamp there. Louisiana and the United States, which the 1840s book names, are not drawn: it calls the bird “Accidental”, and its writer met no more than three.",
+   "key_sha256": "016e7d4169a6562158951fca2285c65957c9ca718d9055c7529717df725a10f6",
+   "note": "The map fills \"Trinidad (main part)\", so \"filled whole\" may overstate it. It is also unclear which sentence the legend's \"Trinidad\" rests on: the Caroni Swamp sentence or the native-flocks sentence. Louisiana and the United States are indeed \"Named in the book, not drawn\", and \"Accidental\" and \"not met with more than three individuals\" are the book's words.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in tropical South America and on part of the Caribbean. Native flocks are found in Venezuela, Colombia, Guyana, Suriname, French Guiana and Brazil; in Trinidad and Tobago; and on islands in the Netherlands Antilles.",
+   "key_sha256": "fb85150bcde60c076f87b311b3a204ea240cff2d1e350f8bf593f5258d00a064",
+   "note": "Matches \"inhabits tropical South […]\" and \"Native flocks exist […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest populations live in the Llanos, a region in the west of Venezuela and the east of Colombia.",
+   "key_sha256": "cc8b3af2f554b090cae58722863aa9d1398bc1d592f5f4dec66d66635f75168d",
+   "note": "Matches \"The largest populations […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s, The Birds of America, calls it “Accidental”. Its writer had not met with more than three at liberty in the whole of the United States: “Three specimens seen by me in Louisiana.”",
+   "key_sha256": "2b6abfccf8938562f4dd1536105581eba3076ff06856d3244a35e760934e8a33",
+   "note": "Matches \"Accidental. Three specimens seen by me in Louisiana\" and \"not met with more than three individuals in a state of liberty, in the whole range of the United States\". The book is The Birds of America, 1840–44.",
+   "rests_on": [
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may well have reached the Gulf Coast as a natural stray, in the 1800s or earlier.",
+   "key_sha256": "05cccfdc51b26ab8dfeff4e3d940843e6e9e2f1ef6b5b6d865cdfcc0eab86e59",
+   "note": "Keeps the hedge of \"may well have […]\"; \"1800s\" is the same span as the 19th century.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil, for its part, has the bird on the country’s own list of endangered species.",
+   "key_sha256": "9483f0f75503042ff4ca791aec9995ab6a529f63e549107ca5143fe582794f39",
+   "note": "Matches \"in Brazil the […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All around the world it is a protected species.",
+   "key_sha256": "1b915c11e2615822896146e41af46be940232da2c06197ae9310bc51694daa1a",
+   "note": "Matches \"it has protected […]\" and \"protected status throughout […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several local populations seem to be shrinking. Yet the world totals remain fairly large, and the present rate of loss is not seen as a threat to the survival of the species.",
+   "key_sha256": "cc734392cbf50c8c32fbc54b40a1ee2540784f4903e6f78e927ce312dd741543",
+   "note": "Keeps the hedges of \"several local populations […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In French Guiana, though, established populations have lately lost birds, and that has become a worry for conservationists.",
+   "key_sha256": "2f6d891700fdcd0499edb9b53320ae6737e8041f86d31613af2510dc6b7ed378",
+   "note": "Matches \"recent losses by […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Trinidad, the Caroni Swamp is an important home for it: a wetland reserve of 199 hectares, first set aside in 1953 just to give the scarlet ibis a habitat.",
+   "key_sha256": "410f231b4319db53d5a06d5ea9b97675d4d02be0cfc56205dc14a3586570f550",
+   "note": "The ground says \"an important local habitat\", \"199 hectares (490 […]\". The line keeps every part of this.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Zoos often add beetroot and carrot to its food, so that its feathers keep their bright colour.",
+   "key_sha256": "25d47f20cb0a78287b38e289863442dc8a603c0664fd242d45f22ab569e50a38",
+   "note": "The ground says \"When kept in […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1962, eggs of the scarlet ibis were put into white ibis nests in a park in Florida. The birds that resulted crossbred easily, and “pink ibises” are still seen now and then.",
+   "key_sha256": "612dec855acdf30e6fa34f6329845e70642a498ef200262d9fc391b75a56d030",
+   "note": "The ground says \"from 1962\", \"placed in white […]\", \"hybridised easily\" and \"still occasionally seen\". Calling Greynolds Park \"a park in Florida\" and \"occasionally\" \"now and then\" only uses plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American white ibis has exactly the same bones, beaks and claws as the scarlet ibis, and its feathers are arranged the same way. Colour is their one marked difference.",
+   "key_sha256": "99c7d7e7aece77c0c246749e694122146c75d13b670f3bf7d88b706b06322778",
+   "note": "The ground says \"exactly the same […]\". The line says this and nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By tradition they count as two species; some scientists class them as one.",
+   "key_sha256": "51acdbbadaf5b0c70442987fc2b4053279d235a0486de0af7f0895f4b8b2851b",
+   "note": "The grounds say \"Traditional taxonomy has […]\" and \"Others simply define […]\". Saying \"some scientists\" keeps the hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus classified the species first, in 1758, as Scolopax rubra. Later it was named Guara rubra, and in the end Eudocimus ruber. The Latin word ruber means “red”.",
+   "key_sha256": "45f37417751041b620cf33c8be7d33273c8b184632039a8ee2b7b17490f1578f",
+   "note": "The grounds say \"first classified by […]\", \"Scolopax rubra\", \"later designated Guara […]\" and \"ruber, \\\"red\\\"\". The line matches all of these.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes called the red ibis. Guará, its name in Tupi–Guarani, is part of what several municipalities along Brazil’s coast are named.",
+   "key_sha256": "1be611849a9ea2cf19131f5e4112ec760e1d63def31a21d83611ca76658ef0d6",
+   "note": "The grounds say \"sometimes called red ibis\" and \"its Tupi […]\". The line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trinidad and Tobago has two national birds, and this is one: the scarlet ibis stands for Trinidad, the cocrico for Tobago. The country’s coat of arms shows both.",
+   "key_sha256": "2ed545aca733d95c2c04759ff11ff3f02e77ad3c8ba70296da76285d8cbf5dee",
+   "note": "The grounds say \"one of the […]\" and \"Both birds are […]\". The word \"respectively\" carries the pairing of the ibis with Trinidad and the cocrico with Tobago.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Tobago, no record of a scarlet ibis has been documented in the past fifteen years.",
+   "key_sha256": "28118a22d0c9cf03000629dec319c80ee43eedb944eb13642523504525fdbb8e",
+   "note": "The ground says \"there are not […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one figure for it, and that figure is shorter than the bird’s own length. Read for it: Wikipedia, “Scarlet ibis”, the revision of 7 December 2026: one sentence of its section Description puts the wingspan at around 54 cm, which is less than the 55 to 63 cm that the same section gives for the bird’s length; so this page does not show it. Audubon, 1840–44, vol. 6, pp. 53–54: none. Wikidata, item Q467996, as it stood on 23 November 2026: none.",
+   "key_sha256": "e109a66dd3beb9544fcb6d60ee35cf32fbaacec9f963f4a9b4b879e2214a8c22",
+   "note": "Description/p3/s4 says \"a wingspan of […]\", the only wingspan figure in the article, and Description/p3/s1 says \"55–63 centimetres ... long\", so the figure is shorter than the length. The Audubon passages give no wingspan, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "3f84a265b114cb2365718d4093bb1e3e5fd2375c94f30a4e53e12987e2b40021",
+   "note": "The grounds say the insects in its diet were mostly \"scarabs and ground beetles\". The picture under \"insects\" was read as a scarab beetle, so a beetle fairly stands for them.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Three specimens seen by me in Louisiana”, and the map does not draw it: the book’s word for the bird, in the same line, is “Accidental”: three stray birds, and the map’s rule fills no place of a straggler.",
+   "key_sha256": "255d534dcf6471092b4c33e754c765c2c49de75dd8d441bab09304173064cc31",
+   "note": "The book's line reads \"Accidental. Three specimens seen by me in Louisiana.\" Calling these three stray birds matches \"Accidental\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the whole range of the United States”, and the map does not draw it: the book’s writer says he met with no more than three birds at liberty in all that land; by the map’s rule a place of so few stray birds is not filled.",
+   "key_sha256": "12900a2f30743727e0cca18a9b9a3babeeeafcf127b48c6323c2ba95eb850d37",
+   "note": "The book says \"I have not met with more than three individuals in a state of liberty, in the whole range of the United States\". The line restates this faithfully.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s: the six lands that one sentence lists, and Trinidad. Not filled: the Caribbean and South America as wholes (the first line below gives the bird a part of the one and the tropical part of the other); the islands in the Netherlands Antilles, since the map has no area of that name; Tobago, where a line under Its names tells of no documented record in the past fifteen years; and the United States, Louisiana, Florida and the Gulf Coast, which this page names for three birds that an 1840s book calls “Accidental”, for a possible stray of long ago, and for eggs that people put into nests there.",
+   "key_sha256": "76251876cb9541d09cbddec46a79935e326a0d62fa733e2a03b6b684d091e937",
+   "note": "The fills match \"Native flocks exist […]; ... Venezuela\" and \"Caroni Swamp of Trinidad\", and each reason for leaving a land unfilled matches its ground. But nothing in the grounds shows that the Tobago line stands under \"Its names\", so that placement cannot be confirmed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range4",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Relationship_with_humans/p1/s4",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Venezuela”, “Colombia”, “Guyana”, “Suriname”, “French Guiana” and “Brazil” are filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "51858e7e096cd9166866c530eec025ef9cc2d937e2e42f7f8f86addb14526040",
+   "note": "\"Native flocks exist […]\" names all six lands as places of the bird, without hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8095b2100897ca72eb02ac8196963266e8635e9b91d3599fae6742aa542da69d",
+   "note": "\"An important local […]\" names a part of Trinidad as a place where the bird lives.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "35ddc06de4a1303e59d682959bebaae3de95ac6d21f08d3c25e9c43b1f38d1e6",
+   "note": "\"Its IUCN status […]\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d474b7edc42d7207ecbb13963a1a8c0f2ab6e5293423e0f85a6d3d061ee7b5b2",
+   "note": "The sentence states \"Least Concern on […]\" with no year. \"Protected status throughout […]\" is not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scarlet, almost all over",
+   "key_sha256": "bd73f4a2c0a71b78be5d01fd5d6ea02ac83ddf4e425460e51374ed6a05a12d08",
+   "note": "\"Adult plumage is […]\" carries \"Scarlet, almost all over\" as the title of what the bird is known for.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "H:s",
+    "size1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size, look and age",
+   "key_sha256": "b4ee8b215d49fb1485d2eee357e20c26f391c8a29fe1ad8b163bae7ad2c4f6c8",
+   "note": "Under the title stand length and weight (\"55–63 centimetres\", \"about 1.4 kilograms\"), the bill and feet, life span (\"sixteen years in […] the young bird's plumage. These cover size, look and age.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label 'On the game card, the nest is:' stands over 'ground', and the game card prints 'nest: ground'; the label claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map fills the main part of Trinidad, though a sentence of the article names only one swamp there, the Caroni Swamp. Louisiana and the United States, which the 1840s book names, are not drawn: it calls the bird “Accidental”, and its writer met no more than three.",
+   "key_sha256": "782312d1ea9a5e53c55efba51ae1bbf4689c35b040cff6a9678c556c5e79a71a",
+   "note": "The Caroni sentence names Trinidad and only the Caroni Swamp in it, and the legend fills \"Trinidad (main part)\" from that word. The book says \"Accidental. Three specimens seen by me in Louisiana\" and \"not met with more than three individuals in a state of liberty\"; dropping \"in a state of liberty\" is only a plainer wording.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: the six lands that one sentence lists, and Trinidad. Not filled: the Caribbean and South America as wholes (the first line below gives the bird a part of the one and the tropical part of the other); the islands in the Netherlands Antilles, since the map has no area of that name; Tobago, where a line of this page tells of no documented record in the past fifteen years; and the United States, Louisiana, Florida and the Gulf Coast, which this page names for three birds that an 1840s book calls “Accidental”, for a possible stray of long ago, and for eggs that people put into nests there.",
+   "key_sha256": "6f4e31ffb0fb1b1204a791ce6cca0548d111c2498cb88b81f2406f14f02ac3bc",
+   "note": "The legend fills the six lands of the \"Native flocks\" sentence and Trinidad. The lands left unfilled are given with the grounds' reasons: \"tropical South America […]\", the Netherlands Antilles, \"not documented records ... on Tobago for […]\", Audubon's \"Accidental\" three in Louisiana, a \"may well have been\" vagrant to the […], and the 1962 eggs in Florida.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range4",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Relationship_with_humans/p1/s4",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "len",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "Its length: 55–63 cm",
+   "key_sha256": "55d499a1393b23930f15dcbd3932aa5af581a3adbcb3ee30d15f447888e8b682",
+   "note": "The source says \"Adults are 55 […]\". The number, the unit and the span match, and the line names it as length.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Once a courtship has succeeded, the pair stays faithful and lives together, and both share the care of the young.",
+   "key_sha256": "a7511858a3554ae642ec9499ca851e38222516904f8193c0c241403dca84a709",
+   "note": "This plainly restates \"After a successful […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map fills the main part of Trinidad, though a sentence of the article names only one swamp there, the Caroni Swamp. Louisiana and the United States, which the 1840s book names, are not drawn: it calls the bird “Accidental”, and its writer met no more than three.",
+   "key_sha256": "6c8cbcf8b3d7f8efea06595169d2939044334904d2ae1524efec6e42b08ac064",
+   "note": "The legend shows the Trinidad fill rests on Wikipedia's word \"Trinidad\", so \"though a sentence names only one swamp there\" can be read to say the fill has less behind it than it has. The Caroni sentence itself names \"Caroni Swamp of Trinidad\", and the line also drops Audubon's \"in a state of liberty\". The rest holds: \"Accidental\", Louisiana, the United States, 1840–44, and the map spanning only 15° N to 36° S.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: the six lands that one sentence lists, and Trinidad. Not filled: the Caribbean and South America as wholes (the first line below gives the bird a part of the one and the tropical part of the other); the islands in the Netherlands Antilles, since the map has no area of that name; Tobago, where a line of this page tells of no documented record in the past fifteen years; and the United States, Louisiana, Florida and the Gulf Coast, which this page names for three birds that an 1840s book calls “Accidental”, for a possible stray of long ago, and for eggs that people put into nests there.",
+   "key_sha256": "6438cae57eda17b90964ce4d8e3f5c596058c9286f8550279185816a80bcdedf",
+   "note": "Each part matches its ground: the six lands plus Trinidad in the legend; \"tropical South America […]\"; \"not documented records ... on Tobago for […]\"; \"Accidental. Three specimens seen by me in Louisiana\"; \"may well have […]\"; and the 1962 eggs placed in Florida nests. The grounds do not list the map's set of names, but the map's areas include no Netherlands Antilles.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range4",
+    "range2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Relationship_with_humans/p1/s4",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The map fills the main part of Trinidad for the word “Trinidad”; a sentence of the article names the Caroni Swamp of Trinidad as an important habitat of the bird. Louisiana and the United States, which the 1840s book names, are not drawn: the book calls the bird “Accidental”, and its writer had not met with more than three birds at liberty in the whole of the United States.",
+   "key_sha256": "c3bee3576bec903a02b681fa914784e0e67b273e5c91f4fc51edde9a27495f2c",
+   "note": "Most of the line is carried. The legend fills 'Trinidad (main part)' for the word 'Trinidad'; the map's frame (84° W to 30° W, 15° N to 36° S) leaves out Louisiana and the United States; and Audubon's 1840–44 book says 'Accidental' and 'I have not met with more than three individuals in a state of liberty, in the whole range of the United States'. But the article calls Caroni Swamp 'an important local habitat', and the line's 'an important habitat of the bird' drops 'local', so it can be read as important for the species as a whole.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The map fills the main part of Trinidad for the word “Trinidad”; a sentence of the article names the Caroni Swamp of Trinidad as a local habitat of the scarlet ibis, and an important one. Louisiana and the United States, which the 1840s book names, are not drawn: the book calls the bird “Accidental”, and its writer had not met with more than three birds at liberty in the whole of the United States.",
+   "key_sha256": "ff45e4df7a5a7f09f28a9dfc1541b03e227daf8f35020b74405f6777a7df4c0d",
+   "note": "The legend fills \"Trinidad (main part)\" for the word \"Trinidad\", and the sentence calls Caroni Swamp of Trinidad \"an important local […]\". Audubon's 1840–44 book says \"Accidental\" and \"I have not met with more than three individuals in a state of liberty, in the whole range of the United States\", and the map's Lives list holds no US area.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "2eaa47586e36f474ae948fa0ee4b3367ed0e9f6eb59f73d77a696603838fd831",
+   "note": "The picture under “insects” was read as “a scarab beetle”, and the article says the insects eaten were mostly “scarabs and ground beetles”. The line claims only that a beetle stands for insects, which holds.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eudocimus ruber",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "142a6fea88a600590e79e4fb69f2f291143e84ccfb9b2f8a1b593893dc6e86b5",
+   "note": "The note only says the beetle picture stands for \"insects\", which is what the picture does (a scarab beetle, held as a stand-in). The grounds say the insects eaten were mostly \"scarabs and ground beetles\", so a beetle fits them.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  }
+ ]
+}

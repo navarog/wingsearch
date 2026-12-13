@@ -1,0 +1,612 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Sparkling Violetear",
+ "box": [
+  -945.5,
+  -153.5,
+  532.7,
+  532.7
+ ],
+ "by_step": [
+  25,
+  16,
+  25,
+  19,
+  4
+ ],
+ "card": 2031,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -85,
+   -7,
+   5110
+  ],
+  [
+   -81,
+   -7,
+   6
+  ],
+  [
+   -86,
+   -6,
+   29
+  ],
+  [
+   -84,
+   -6,
+   1068
+  ],
+  [
+   -82,
+   -6,
+   9
+  ],
+  [
+   -80,
+   -6,
+   100
+  ],
+  [
+   -78,
+   -6,
+   2444
+  ],
+  [
+   -76,
+   -6,
+   2
+  ],
+  [
+   -85,
+   -5,
+   10
+  ],
+  [
+   -83,
+   -5,
+   890
+  ],
+  [
+   -81,
+   -5,
+   486
+  ],
+  [
+   -88,
+   -4,
+   649
+  ],
+  [
+   -86,
+   -4,
+   3852
+  ],
+  [
+   -84,
+   -4,
+   1207
+  ],
+  [
+   -82,
+   -4,
+   2
+  ],
+  [
+   -74,
+   -4,
+   1
+  ],
+  [
+   -72,
+   -4,
+   4
+  ],
+  [
+   -87,
+   -3,
+   24431
+  ],
+  [
+   -85,
+   -3,
+   57962
+  ],
+  [
+   -83,
+   -3,
+   539
+  ],
+  [
+   -81,
+   -3,
+   4
+  ],
+  [
+   -77,
+   -3,
+   1
+  ],
+  [
+   -75,
+   -3,
+   2
+  ],
+  [
+   -73,
+   -3,
+   16
+  ],
+  [
+   -71,
+   -3,
+   54
+  ],
+  [
+   -88,
+   -2,
+   1820
+  ],
+  [
+   -86,
+   -2,
+   1436
+  ],
+  [
+   -84,
+   -2,
+   15
+  ],
+  [
+   -91,
+   -1,
+   1
+  ],
+  [
+   -89,
+   -1,
+   2007
+  ],
+  [
+   -87,
+   -1,
+   2671
+  ],
+  [
+   -90,
+   0,
+   38864
+  ],
+  [
+   -88,
+   0,
+   2100
+  ],
+  [
+   -86,
+   0,
+   2
+  ],
+  [
+   -91,
+   1,
+   51
+  ],
+  [
+   -89,
+   1,
+   8970
+  ],
+  [
+   -87,
+   1,
+   9
+  ],
+  [
+   -92,
+   2,
+   2
+  ],
+  [
+   -90,
+   2,
+   4235
+  ],
+  [
+   -91,
+   3,
+   622
+  ],
+  [
+   -89,
+   3,
+   1991
+  ],
+  [
+   -90,
+   4,
+   1704
+  ],
+  [
+   -88,
+   4,
+   2232
+  ],
+  [
+   -91,
+   5,
+   1
+  ],
+  [
+   -89,
+   5,
+   516
+  ],
+  [
+   -87,
+   5,
+   56
+  ],
+  [
+   -85,
+   5,
+   1
+  ],
+  [
+   -88,
+   6,
+   647
+  ],
+  [
+   -86,
+   6,
+   1039
+  ],
+  [
+   -89,
+   7,
+   3
+  ],
+  [
+   -87,
+   7,
+   1746
+  ],
+  [
+   -85,
+   7,
+   238
+  ],
+  [
+   -83,
+   7,
+   752
+  ],
+  [
+   -81,
+   7,
+   11
+  ],
+  [
+   -88,
+   8,
+   3
+  ],
+  [
+   -86,
+   8,
+   151
+  ],
+  [
+   -84,
+   8,
+   7278
+  ],
+  [
+   -82,
+   8,
+   10605
+  ],
+  [
+   -80,
+   8,
+   87
+  ],
+  [
+   -85,
+   9,
+   43
+  ],
+  [
+   -83,
+   9,
+   408
+  ],
+  [
+   -81,
+   9,
+   176
+  ],
+  [
+   -79,
+   9,
+   590
+  ],
+  [
+   -77,
+   9,
+   10
+  ],
+  [
+   -84,
+   10,
+   1
+  ],
+  [
+   -82,
+   10,
+   349
+  ],
+  [
+   -80,
+   10,
+   1521
+  ],
+  [
+   -78,
+   10,
+   760
+  ],
+  [
+   -76,
+   10,
+   253
+  ],
+  [
+   -74,
+   10,
+   5
+  ],
+  [
+   -72,
+   10,
+   1
+  ],
+  [
+   -81,
+   11,
+   466
+  ],
+  [
+   -77,
+   11,
+   111
+  ],
+  [
+   -75,
+   11,
+   238
+  ],
+  [
+   -80,
+   12,
+   4
+  ],
+  [
+   -76,
+   12,
+   10
+  ],
+  [
+   -74,
+   12,
+   1
+  ],
+  [
+   -79,
+   13,
+   9
+  ],
+  [
+   -77,
+   13,
+   116
+  ],
+  [
+   -75,
+   13,
+   38
+  ],
+  [
+   -78,
+   14,
+   4
+  ],
+  [
+   -76,
+   14,
+   399
+  ],
+  [
+   -74,
+   14,
+   6
+  ],
+  [
+   -77,
+   15,
+   298
+  ],
+  [
+   -78,
+   16,
+   19
+  ],
+  [
+   -76,
+   16,
+   106
+  ],
+  [
+   -79,
+   17,
+   24
+  ],
+  [
+   -77,
+   17,
+   20
+  ],
+  [
+   -80,
+   20,
+   183
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-BRA-COL",
+ "hexagon_width": 20,
+ "hexagons": 89,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "X2H5"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Colibri coruscans"
+ ],
+ "records": 196913,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Colibri coruscans",
+ "slug": "sparkling-violetear",
+ "where": {
+  "countries": [
+   [
+    "Colombia",
+    96268
+   ],
+   [
+    "Ecuador (main part)",
+    54964
+   ],
+   [
+    "Peru",
+    30476
+   ],
+   [
+    "Venezuela",
+    4424
+   ],
+   [
+    "Bolivia",
+    3425
+   ],
+   [
+    "Argentina",
+    1199
+   ],
+   [
+    "Chile (main part)",
+    486
+   ],
+   [
+    "Guyana",
+    54
+   ]
+  ],
+  "records": 196913,
+  "sea": 5617,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 89 hexagons hold 196,913 records. Most records lie in Colombia (49%), Ecuador (main part) (28%) and Peru (15%). 3% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 84° W to 30° W, 15° N to 36° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 220 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 220 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Colombia (49%), Ecuador (main part) (28%) and Peru (15%). 3% lie at sea or on small islands the map does not name."
+ }
+}

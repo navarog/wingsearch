@@ -8,11 +8,11 @@ A bird's map of sightings is on the site as two files, written by sightings_take
     scripts/bird-side/sightings/record/<bird>.json     the bird's record, as sightings.py wrote it: the numbers of
                                                        its map, its drawn hexagons with their records, its words,
                                                        and what the map rests on (the file of counts by its
-                                                       SHA-256, the download by its DOI, its date, its licence and
-                                                       its key; the bird by the keys the file gave for its lines
-                                                       and the names they came under; and, where the lines came
-                                                       from several files read as one, every further file with
-                                                       its download, and which of them gave the bird's lines)
+                                                       SHA-256, the download by its DOI, its date and its licence;
+                                                       the bird by the keys the file gave for its lines and the
+                                                       names they came under; and, where the lines came from
+                                                       several files read as one, every further file with its
+                                                       download, and which of them gave the bird's lines)
     src/assets/data/bird-sightings/<bird>.json         what the site serves: the piece of a page (`piece`), and
                                                        the fixed words in it (`labels`), which go through the
                                                        site's translation
@@ -26,6 +26,9 @@ problems_of() is the rule both the way in and the check go by. A bird's files pa
                                          the licence, and the licence is one sightings_download.py knows; so it
                                          does of every further file (`also`), and it says which files gave the
                                          bird's lines (`lines_from`)
+    the record says nothing else         it has the fields sightings.py writes and no other: a download is named
+                                         by its DOI and a file of counts by its SHA-256, never by the download's
+                                         key at GBIF or by a file's name, which stay with whoever made the download
     the bird's lines are named           by the keys the file gave for them, as text (a key of a download is a
                                          code), and by the names they came under; a name that the table of names
                                          joins for a region alone is said with its region (`filed_under`), and
@@ -79,11 +82,18 @@ PARTS = 'src/assets/data/bird-side'
 FOLDERS = (RECORDS, SERVED)
 # The texts of one map's own, by the name each stands under in a piece and in a record.
 NAMED_TEXTS = ('left-out', 'beyond', 'hexagon', 'credit')
-# What all the birds' records have to agree on: one download.
-ONE_DOWNLOAD = ('file_sha256', 'doi', 'date', 'licence', 'licence_address', 'download_key')
-# A record of lines from several files read as one names the further files here, each by these six; all the
+# What all the birds' records have to agree on: one download. A download is named by its DOI and a file of counts
+# by its SHA-256: the download's key at GBIF and the file's name are in no record.
+ONE_DOWNLOAD = ('file_sha256', 'doi', 'date', 'licence', 'licence_address')
+# A record of lines from several files read as one names the further files here, each by these five; all the
 # birds' records agree on them too.
 ALSO = 'also'
+# Every field of a record, as sightings.py writes it, and the three that only some records have. A record says
+# nothing else.
+FIELDS = ('bird', 'box', 'by_step', 'card', 'drawn', 'frame', 'hexagon_width', 'hexagons', 'hexagons_beyond',
+          'hexagons_left_out', 'keys', 'made_up', 'names', 'records', 'records_beyond', 'records_left_out', 'scientific',
+          'slug', 'where', 'words') + ONE_DOWNLOAD
+ONLY_SOME = (ALSO, 'lines_from', 'filed_under')
 
 ABOUT_INDEX = ('The birds whose page has a map of recorded sightings, by scientific name, and the name of each one’s file '
                'in this folder. Written by scripts/bird-side/sightings/sightings_take_in.py.')
@@ -243,7 +253,7 @@ def download_of(record):
 
 
 def _download_problems(d, whose):
-    """What is wrong with the six fields that name a file of counts and its download, each in one sentence."""
+    """What is wrong with the five fields that name a file of counts and its download, each in one sentence."""
     bad = []
     if not isinstance(d.get('file_sha256'), str) or not _SHA.match(d['file_sha256']):
         bad.append('%s does not name the file of counts by its SHA-256 (`file_sha256`)' % whose)
@@ -270,6 +280,12 @@ def problems_of(record, piece, site):
     def no(sentence):
         bad.append('%s: %s' % (who, sentence))
 
+    # ---- the record says what a record keeps, and nothing else
+    more = sorted(k for k in record if k not in FIELDS + ONLY_SOME)
+    if more:
+        no('the record has %s, which a record does not keep: it names a download by its DOI and a file of counts by its SHA-256, '
+           'never by a key of the download or by a file\'s name' % ', '.join('`%s`' % k for k in more))
+
     # ---- the record is of a download
     if record.get('made_up') is not False:
         no('the record says its counts are made up (`made_up`): made-up counts never come onto the site')
@@ -288,6 +304,10 @@ def problems_of(record, piece, site):
         for i, further in enumerate(also):
             for sentence in _download_problems(further, 'the record\'s further file %d (`also`)' % (i + 1)):
                 no(sentence)
+            more = sorted(k for k in further if k not in ONE_DOWNLOAD)
+            if more:
+                no('the record\'s further file %d (`also`) has %s, which a record does not keep: it names a download by its DOI and a '
+                   'file of counts by its SHA-256, never by a key of the download or by a file\'s name' % (i + 1, ', '.join('`%s`' % k for k in more)))
         downloads += also
         shas = [d.get('file_sha256') for d in downloads]
         if len(set(shas)) != len(shas):
@@ -410,7 +430,7 @@ def problems_of(record, piece, site):
 
 
 def listed_download(records):
-    """What the list of the taken-in files says of the download the records rest on: the six fields of the first
+    """What the list of the taken-in files says of the download the records rest on: the five fields of the first
     record, and its further files where the lines came from several files read as one. None without a record."""
     first = records[0] if records else None
     if first is None:

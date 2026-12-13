@@ -1,0 +1,749 @@
+{
+ "bird": "Zonotrichia leucophrys",
+ "slug": "white-crowned-sparrow",
+ "name": "White-Crowned Sparrow",
+ "sources": {
+  "wikipedia": "White-crowned_sparrow",
+  "wikidata": "Q686673"
+ },
+ "why": [
+  "The lead is the sleep: the article says in so many words that this bird is known for a sleep that leaves it half awake, and gives a figure for how long it can last on migration, so the figure stands beside the first line. The striped crown that the bird is named for stands under Size and look, and a book of 1840–44’s count of its stripes among the fun facts.",
+  "The article is short (29 sentences) and gives its measures only in a list, so the rulers are a book of 1840–44’s (a male’s length and spread wings) and Wikidata’s (a male’s and a female’s weight). That book’s account, written of birds met in Labrador and on passage, carries what the article lacks: the song, the flight and the journey make the Behaviour part, and its nests, food and dates stand as smaller lines beside the article’s. The page has no picture, because the packet names no figure of the book. The map has one place from the book and three from sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Sleeping half awake",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This sparrow is known for a kind of sleep that lets it stay half awake. On migration it can go on like that for as long as two weeks.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The long name for it is unihemispheric slow-wave sleep.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Half awake, on migration",
+       "stat": {
+        "id": "awake-on-migration",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "up to two weeks",
+        "on": [
+         "wp:Behaviour/p3/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People have looked into this as a possible help for humans who must stay alert, on shift work or when driving a truck.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len-m",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "ext-m",
+         "number": "number2"
+        }
+       }
+      ],
+      "note": "Both are measures from a book of 1840–44."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "How heavy, a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both are Wikidata’s weights of a grown bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s head is striped black and white, and its face is grey.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Above it is brown with streaks, and underneath it is grey. Its brown wings have bars, its tail is long, and its bill is either pink or yellow.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird’s head has stripes too: auburn-brown, tan or rusty-brown ones, taking turns with greyish or buff ones.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The white-throated sparrow looks much the same, but the white-crowned has neither that bird’s white throat marks nor its yellow lores.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open or bushy country, such as tundra, high mountain meadows and the edges of forests.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On migration and through the winter, backyards, roadsides, farmland, weedy fields and thickets are important to it.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and feeding",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and insects are its main food, along with other parts of plants.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In Labrador, says a book of 1840–44, it eats small beetles, grass seeds, many kinds of berries and some tiny shellfish, which it often seeks at the edges of ponds or on the seashore.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds on the ground or among low plants. Sometimes it makes a short flight to catch an insect in the air.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In winter it often feeds in a flock.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p2/s1",
+        "from": "three to five"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest sits low in a bush, or on the ground with a shrub over it.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1c",
+      "say": "A book of 1840–44 found many nests, each on the ground or among the moss. The one it describes was dry green moss outside and very fine dry grass inside, lined with delicate yellow roots.",
+      "on": [
+       "nest7",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: grey or greenish-blue, with brown marks.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-incubation",
+      "ds": "incubation"
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The book of 1840–44 has the eggs laid from the beginning to the end of June; early in August its writer saw many young that could fly.",
+      "on": [
+       "nest8",
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1840–44 counts six or seven notes in its song: the first loud, clear and musical, though sad in tone; the next broader and less firm; the rest fading to the last.",
+      "on": [
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The book says it repeats them at short intervals all day, even in the thick fogs of the country where it breeds.",
+      "on": [
+       "voice5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its flight, the book of 1840–44 says, is usually low and swift, and lasts a long time.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It migrates mostly by day, the book says: a great arm of the sea, like the Gulf of St. Lawrence, perhaps cannot always be crossed in one day.",
+      "on": [
+       "migrate1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In early spring and autumn the book’s writer met it in almost every part of the United States, always alone or in very small groups, and perfectly silent.",
+      "on": [
+       "voice6",
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "The birds reach Newfoundland and the coast of Labrador about the first of June, the book says, and by 12 August they had already begun to move south.",
+      "on": [
+       "range5",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CA-NL",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range9",
+       "from": "Breeds from Newfoundland and Labrador northward",
+       "to": "Breeds from Newfoundland and Labrador northward"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice6",
+       "from": "almost every portion of the United States",
+       "to": "almost every portion of the United States"
+      },
+      "why": "the book met the bird there in early spring and autumn, and the main part of the United States is already filled, under “Breeds”, for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range10",
+       "from": "beyond the Texas",
+       "to": "beyond the Texas"
+      },
+      "why": "a limit that the birds pass in autumn, not a land the book gives the bird"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "the Magdeleine Islands",
+       "to": "the Magdeleine Islands"
+      },
+      "why": "islands; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book of 1840–44 has the bird breed “from Newfoundland and Labrador northward”: the area of that name is filled whole, and the direction is not drawn. The book’s words on the United States, where it met the bird in early spring and autumn, and on Texas, which the birds pass beyond in autumn, fill nothing; the United States is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range9",
+     "voice6",
+     "range10"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-region-northern-canada",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "northern Canada"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "rule": "part",
+     "ruled": "Western U. S.",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "the western United States"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Subspecies/p1/s2",
+      "from": "California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Newfoundland and Labrador is filled from a book of 1840–44; the other places are marked for sentences of Wikipedia’s. The map has no area for the west of the United States alone, so the country’s main part is filled whole as “Breeds”, east and west alike. Mexico is not filled: the sentences name its north only as where northern birds go, and central Mexico only as the southern end of the winter range. The south of the United States is not marked apart, and the Rocky Mountains and the Pacific coast of the first line are not drawn by themselves.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "North America is its home. It nests in the continent’s far north, in the taiga and on the tundra; the Pacific coast and the Rocky Mountains have nesting birds too.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds of the north migrate: in winter or on passage they can be met over most of the continent, as far south as central Mexico. Southern birds of the Rocky Mountains and the coast largely stay where they are.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The south of the United States and the north of Mexico are where northern birds go.",
+      "on": [
+       "wp:Subspecies/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Five subspecies are recognised today. Birds of one, nuttalli, stay in California all year; birds of another may migrate all the way to the Arctic Circle for the breeding season in summer.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2008 one was seen in Norfolk, England, at a place called Cley next the Sea. To mark the visit, the bird was pictured in a window of St Margaret’s Church.",
+      "on": [
+       "wp:Distribution/p2/s3",
+       "wp:Distribution/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In western Europe it is a very rare stray visitor. People have sighted it in Norway, Ireland, Scotland and England.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Recent studies have shown that what people do, and the noise they make, affects the songs of these sparrows.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff4",
+      "say": "The writer of a book of 1840–44 thought it the handsomest bird of its kind: none that the writer knew in the United States was more beautiful.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff4b",
+      "say": "The book counts the stripes on its head: three of white and four of deep black.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name comes from Ancient Greek.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to the family of the New World sparrows.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1840–44 calls it the White-crowned Finch and gives it the scientific name Fringilla leucophrys.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "Wikidata names the source of this statement only by an item number; and it sits oddly beside the lead, which is about being half awake"
+  },
+  {
+   "say": "Elizabeth Derryberry is one of the ornithologists whose studies showed what noise does to the song.",
+   "on": [
+    "wp:Behaviour/p4/s1"
+   ],
+   "why": "a name without more; the fun fact keeps to what the studies found"
+  },
+  {
+   "say": "The five subspecies are leucophrys, oriantha, nuttalli, gambelii and pugetensis; they differ in where they breed and by which way they migrate.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a list of names; Range tells what the birds of two of them do"
+  },
+  {
+   "say": "On passage through the United States, the book of 1840–44 says, the birds usually kept to low bushes and grape-vines, whose fruit they eagerly ate, and never went into the woods.",
+   "on": [
+    "food4"
+   ],
+   "why": "a habit of birds passing through; the page keeps to 60 statements, and the line on their passage stands under Behaviour"
+  },
+  {
+   "say": "The book of 1840–44 says that in the country where it breeds, this bird is the most abundant of all.",
+   "on": [
+    "voice5"
+   ],
+   "why": "how common it was when the book was written, without saying of all which; the page keeps to 60 statements"
+  },
+  {
+   "say": "The book of 1840–44 measures a grown female at 7¼ inches, a quarter of an inch less than the male.",
+   "on": [
+    "number3",
+    "number1"
+   ],
+   "why": "a small difference; the ruler keeps to the male, whose spread wings the book measures too"
+  },
+  {
+   "say": "The nest the book of 1840–44 describes held five eggs: broad for their size, light sea-green, mottled toward the larger end with brownish spots and blotches.",
+   "on": [
+    "size3"
+   ],
+   "why": "the five lie inside the article’s three to five, which stands as the figure, and the colours are near the article’s; Nesting has its four tiles"
+  },
+  {
+   "say": "That nest was 5 inches across on the outside and 2 inches deep.",
+   "on": [
+    "nestsize1"
+   ],
+   "why": "the measures of one nest; Nesting has its four tiles and each line its smaller line"
+  },
+  {
+   "say": "The book of 1840–44: bill reddish-orange with a brown tip, iris reddish-brown, feet pale brown.",
+   "on": [
+    "look1"
+   ],
+   "why": "Size and look has its four tiles and both lines their smaller line; the article’s bill colour stands there, and the difference is told in the doubts"
+  },
+  {
+   "say": "In winter, the book of 1840–44 says, the white lines of the head are less pure and the dark ones reddish-brown, in the female and the male alike.",
+   "on": [
+    "female1"
+   ],
+   "why": "needs the summer dress told first; Size and look is full"
+  },
+  {
+   "say": "As autumn comes near it chases insects on the wing for a short way, says the book of 1840–44.",
+   "on": [
+    "food3"
+   ],
+   "why": "the article says the same of its short flights, and that line stands"
+  },
+  {
+   "say": "The book of 1840–44’s writer first heard its song on the coast of Labrador.",
+   "on": [
+    "voice2"
+   ],
+   "why": "about the writer more than the bird"
+  },
+  {
+   "say": "The book of 1840–44 has it breed from Newfoundland and Labrador northward and pass south in autumn beyond Texas.",
+   "on": [
+    "range9",
+    "range10"
+   ],
+   "why": "the first is drawn on the map and stands in its legend; the second stands in the line under the map"
+  },
+  {
+   "say": "The card prints a wingspan of 25 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest from the card; the book of 1840–44’s spread of a male’s wings is shown"
+  },
+  {
+   "say": "Zonotrichia is built from the Greek words for “band” and “hair”; leucophrys, the species name, joins the words for “white” and “eyebrow”.",
+   "on": [
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3"
+   ],
+   "why": "the checker does not find these two sentences in the pinned bytes as plain words (the Greek words stand in them with their letters and their meaning between), so no line may rest on them; the builder took the two lines out after the first proof run"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "Wikipedia’s own figure for the weight. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The weights on the page are Wikidata’s (item Q686673, as it stood on 3 November 2026): one for a male and one for a female. Audubon, 1840–44, vol. 3, pp. 157–160: no weight.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "Wikipedia’s own figure for the wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so that figure is not shown. The spread of the wings on the page is the “extent of wings” of a grown male in Audubon, 1840–44, vol. 3, p. 160. Wikidata, item Q686673, as it stood on 3 November 2026: no wingspan.",
+   "stands": true
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “White-crowned sparrow”, the revision of 11 November 2026: no sentence speaks of either; one says that people’s activity and noise affect its songs, and names no harm to the bird. Wikidata, item Q686673, as it stood on 3 November 2026: the status and two weights, nothing on either. Audubon, 1840–44, vol. 3, pp. 157–160: how abundant it was where it breeds, nothing on a threat or a change in numbers."
+  }
+ ],
+ "doubts": [
+  "The measures: the article gives a length, a weight and a wingspan only in a list under “Measurements” (15–16 cm, 25–28 g, 21–24 cm), which a page cannot cite. The page shows the book of 1840–44’s length of a grown male (7½ inches, 19.1 cm) and the spread of his wings (10½ inches, 26.7 cm), and Wikidata’s weights (30.7 g for a male, 27.1 g for a female). They do not agree throughout: the book’s length and spread lie above the list’s, and Wikidata’s male lies above the list’s span of weights. Two notes in the sources say that the list’s weight and wingspan are not shown; no kind of note exists for a length, so that one is said here alone. The card prints a wingspan of 25 cm. The proved data label the book’s two measures as those of the adult male; the passages as they are cut do not say so, a second reader doubted the word, and the ruler now names no sex.",
+  "The clutch: the article writes it in words, with the egg’s colours between the number and the word for eggs, so it cannot stand as a figure with its unit; it stands in Wikipedia’s own three words under “Eggs in a clutch”. The book of 1840–44 counts five eggs in the nest it describes; that lies inside the article’s span and is kept among the candidates.",
+  "The nest: the card prints “ground”; the article has the nest on the ground or low in a bush; the book of 1840–44 found every nest on the ground or among the moss. All three are on the page, each named.",
+  "The bill: the article has it pink or yellow, the book of 1840–44 reddish-orange with a brown tip. The page shows the article’s; the book’s colours are among the candidates, because Size and look has its four tiles and both its lines their smaller line.",
+  "Flocks: the article says that in winter the birds often feed in flocks; the book of 1840–44 met birds on passage only alone or in very small groups. Both are on the page, each with its season.",
+  "The song: the book of 1840–44 tells the song in plain words (how many notes, how each sounds) and writes none of it out in letters; the page tells it in words of its own. “Plaintive” is told as sad in tone, “greatly protracted” of the flight as lasting a long time, and “coleopterous insects” as beetles.",
+  "How abundant: the book of 1840–44’s words are that the species is “of all the most abundant” in the country where it breeds, without saying of all which; the fact is kept among the candidates.",
+  "AnAge (Build 15, entry 01197): the page asks for the longest life (Conservation) and for the incubation and maturity (Nesting). It does not ask for the adult weight of 25.82 g, because Wikidata’s two weights stand in Size and look, nor for the clutch of 4, because the article’s clutch stands as the figure. The row’s clutches a year (1.5) make no line. The figure of the lead (how long the bird can stay half awake) was given an id that names it, awake-on-migration, in place of awake: with the old id the generator could not tell it from an incubation and refused AnAge’s line; its words did not change.",
+  "The subspecies: the article spells one of them gambelii in one sentence and gambelli in the next. The page does not name it.",
+  "“Lores” and “unihemispheric slow-wave sleep” are kept as the article’s terms; no source in hand explains either, so the page does not.",
+  "The lead: the sleep is taken as what the bird is known for, because the article says so outright; the crown it is named for stands under Size and look and under Its names.",
+  "The map, the book of 1840–44: its one fill is the area Newfoundland and Labrador as “Breeds”, for “Breeds from Newfoundland and Labrador northward”; the direction is not drawn, and the line that says which places are filled says so. The book names the United States only for birds on passage in early spring and autumn, and Texas only as a limit the autumn passage goes beyond: neither is filled from the book, and both stand among the places not drawn, with the Magdeleine Islands, a name no area of the set has. When the book was written “the coast of Labrador” may have reached further along the Gulf of St. Lawrence than today’s area of that name does; no source in hand says, and today’s area is filled. A first form gave as the reason for the United States that a land named only for birds passing through is not filled; a second reader read that false, because a visitor of a season has its land filled, with the legend’s word left open for a passage. The reason now says what the map does: the main part is filled for the article’s words on the west, under “Breeds”, and the book’s words add no fill. For whoever rules on maps: whether the book’s land of passage should be drawn as “Lives” in place of the article’s breeding fill. The reader of the next form doubted the word “only”: the book says when it met the bird there, not that it met it at no other time; the word went.",
+  "The map, the United States: the article names it only by parts: its west as breeding land, its south as where northern birds go, California for the birds of one subspecies that stay all year. For the words on the west the main part of the United States is filled whole as “Breeds”, as the list of ruled words has those words drawn (the set has no area for the west alone); so the east is drawn as breeding land though no source in hand says the bird breeds there, and the line under the map says so. California is marked “All year” on top of that fill (clause “named”). The south is not marked as winter land: the words on it have no entry in the list, the rule of names would fill the same main part for them, and one area carries one kind. For a decision: whether the main part should rather be “Winters” or “Lives”, or stay plain but for California.",
+  "The map, Mexico: not filled, and the line under the map says why. Two forms were tried and taken out. First “Winters” for the sentence of the opening that names central Mexico as the southern end of where wintering or passing birds are found (clause “end”; it joined the fill of the United States): a second reader read it false, because the words name the land only as a limit. Then “Lives” for the sentence that sends northern birds to the north of Mexico (clause “part”): a second reader doubted it, because where a migration goes may be the limit of a journey and not a land the source gives the bird. For whoever rules on maps: whether either sentence fills Mexico.",
+  "The map, Northern Canada: kept as “Breeds” for the article’s sentence on the breeding habitat, which names northern Canada (clause “named”); the map’s set has a region of that name, which holds the Yukon, the Northwest Territories and Nunavut, and the smallest area that holds the name is taken, not Canada whole. Not filled: the continent whole for the opening’s words on North America (the set’s continent runs to Panama and holds the Caribbean and Greenland, and the article ends the range at central Mexico); Norway, Ireland, Scotland and England (a vagrant there).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box names one, and a box is not cited.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The window: the article’s sentence names St Margaret’s Church without saying where it stands; a caption puts it at Cley, and a caption is not cited, so the page does not say where the church is.",
+  "The book’s name for the bird: the account of 1840–44 is headed The White-crowned Finch, Fringilla leucophrys; its text also writes White-crowned Sparrow once. The page tells the heading’s names as the book’s.",
+  "The book’s year: the citation dates the volume 1840–44, and every line that names the book by a year says so: a book of 1840–44. A single year is one the citation does not fix. The candidates and these notes say the same wherever they name the book by a year.",
+  "Length: 59 statements and about 1,150 words on the face, above the guide’s aim. The Behaviour part is new, and the map with its legend, its box and its two lines takes a good part of the words. Three statements of a first form went to the candidates to keep the page to 60: the birds’ haunts on passage, how abundant the book found the bird, and a place of the map’s list that the fill’s own words now hold.",
+  "Its names: of the article’s three sentences on the scientific name, only the first carries a line; it gives the language the name is taken from. The two sentences that give the Greek words and their meanings are not found by the checker in the pinned bytes as plain words. So the page does not say what the name means; the line on its family stands as the part’s second line, and the book of 1840–44’s older name as its third."
+ ],
+ "status_read": []
+}

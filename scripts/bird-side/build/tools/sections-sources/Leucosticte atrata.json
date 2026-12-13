@@ -1,0 +1,26 @@
+{
+ "bird": "Leucosticte atrata",
+ "files": {
+  "sections/wikipedia/Black_rosy_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_rosy_finch",
+   "fetched": "2026-12-06T17:02:10Z",
+   "bytes": 162166,
+   "sha256": "6eea4151042fde7d7b9b37f08b9a8458771f729f15cf08b01a79c6a8142a33af",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1305251.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1305251.json",
+   "fetched": "2026-12-05T05:42:09Z",
+   "bytes": 117880,
+   "sha256": "c0529bd86a259aa87d2d99f3b57b3910a3ffc2f4f81360f3978c80ac7ff4eb41",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1305251.html": {
+   "url": "https://www.wikidata.org/wiki/Q1305251",
+   "fetched": "2026-12-06T17:02:26Z",
+   "bytes": 429587,
+   "sha256": "df4c69fc8967e8cb9d0108e4617014467ba058a0cde0a79f538ad3e14c826818",
+   "licence": "CC0 1.0"
+  }
+ }
+}

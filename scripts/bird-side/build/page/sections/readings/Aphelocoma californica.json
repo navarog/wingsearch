@@ -1,0 +1,897 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "store1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It hides food in stores scattered over its territory. Later it finds them again from memory, often after a long time.",
+   "key_sha256": "7794fb708b32e8ced00972a646ba7b13205f199edce2b47d6f794b209299565f",
+   "note": "The line follows 'storing food in […]' and 'rely on highly […]'. It keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Food_storing/p1/s1",
+    "wp:Food_storing/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "store2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It has been shown to remember the places of more than 200 food stores, what food lies in each, and how fast that food goes bad.",
+   "key_sha256": "a16bb63c09dad83944576f3be01a27db694fc9dbcb7764532ed81b7fae7cfb9d",
+   "note": "The line matches 'studies have shown […]'. 'More than 200' is the source's 'over 200'.",
+   "rests_on": [
+    "wp:Intelligence/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "store3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It plans ahead too: when it gathers and hides food, it picks hiding places that will give enough food, of enough kinds, for later.",
+   "key_sha256": "b44a8f14f40b4279b98c9e5f743fdb8b2590fff1dc7ad16ff8281b04d77fa027",
+   "note": "The line matches 'shown an ability […]'. 'Enough food, of enough kinds' is a plain rendering of 'adequate food volume […]'.",
+   "rests_on": [
+    "wp:Food_storing/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "store4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Some scrub jays steal acorns from other jays’ hiding places. When these same birds hide acorns of their own, they first make sure that no other jay is looking.",
+   "key_sha256": "699cc04e385b4de73359478f7d8db1cbe911341070ea3a009aa578692b5a2102",
+   "note": "The line matches 'Some scrub jays […]' and 'they check first […]'. The hedge 'Some' is kept.",
+   "rests_on": [
+    "wp:Food_storing/p2/s4",
+    "wp:Food_storing/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "store4b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Other ways to guard a store: moving it when a watcher is near, hiding small stones as decoys in place of food, and hiding it once a scavenging bird has stopped looking.",
+   "key_sha256": "5ce750e7f0d932f24e22ee5cdc8b7770c1689ea14702e9851a67c3b7fb646051",
+   "note": "The three methods follow the source: 'moving the cache […]'. Leaving out the clause about why the behaviours vary is not a fault.",
+   "rests_on": [
+    "wp:Food_storing/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How long, tail included: about 27–31 cm",
+   "key_sha256": "38202af303053fae390d6ae2fc549d2333683f75098496206d1b9e4e7b09a0c0",
+   "note": "The source gives 'approximately 27–31 […])'. The line has the same span, unit and hedge, and is named as length with the tail.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "How heavy: about 80 g",
+   "key_sha256": "2b9782b5677d00f81ad5028b82c2f35b5ef7407892e7e5fcba324023bfc0f946",
+   "note": "The source gives 'about 80 g […]', and the line matches the figure and the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its wingspan: 39 cm",
+   "key_sha256": "a6a490a849280c47bc26b724dbe8fc48ab8d811cc1a6b4ec1e937e27f7600f47",
+   "note": "The source gives 'with a 39 […]' with no hedge, and the line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "As a rule the head, wings and tail are blue; the back is grey-brown, the underparts greyish, the eyebrows white.",
+   "key_sha256": "08bee000a5e416e067e185b9d68287fcc5610764b5a549e5588d654a6d2a3eb8",
+   "note": "The source's 'In general' becomes 'As a rule', and the colours match 'blue head, wings […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its whitish throat has a blue necklace.",
+   "key_sha256": "8eee18f32969a6afe2d484d768b0bea598289685ffdadbb591a9d79eceb70383",
+   "note": "The line matches 'The throat is […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "As its name says, it lives where low scrub grows. Best of all it likes oak woods, forests of pinyon and juniper, and the edges of mixed evergreen forest.",
+   "key_sha256": "14cf19a682c2c3f54ce06b5aac3e819ed7f2e933d8a8d26d4f79b07e5ff6279e",
+   "note": "'inhabits areas of […]' is carried. 'Best of all it likes' renders 'preferring'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It lives in suburban gardens too, and in towns, where it can grow tame and visit bird feeders.",
+   "key_sha256": "4df3dea53a95e6f4f1db1ca7b01455ab1cd5ee8559b2c7d101d64beebb986eaa",
+   "note": "'also inhabits suburban gardens' and 'can be […]' carry the line, and the hedge 'can' is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Towns and cities suit it: the scrub jay is one of the birds able to live in built-up land and make use of it.",
+   "key_sha256": "423a0409702475cd11aac55e43f258a91352b6037372c5075f987e15a4e07c90",
+   "note": "'among the bird […]' is carried. 'Towns and cities suit it' is a plain gloss of that.",
+   "rests_on": [
+    "wp:Urbanization_effects/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Counts in the coastal sage scrub of San Diego County found more jays close to the town’s edge than deep inside large blocks of wild land.",
+   "key_sha256": "4431648dfe13aa261dd89894e8accadddb7dd706542243886e19dd8a714ac5a4",
+   "note": "'more abundant near […]' in surveys of San Diego County coastal sage scrub is carried. 'the town's edge' is a plain rendering of 'urban edge'.",
+   "rests_on": [
+    "wp:Urbanization_effects/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its prey is small animals, lizards and frogs for example. It eats insects too, and takes the eggs and the young of other birds.",
+   "key_sha256": "8b1161cc020b69e08e68428deba81060b70b5928d2e212dce1808a46f4f42042",
+   "note": "'small animals, such […]' is carried. The line leaves out the grains, nuts and berries, which is allowed.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Berries, nuts and grains are eaten above all in winter.",
+   "key_sha256": "c72f0d2067f21cc5f82c072a713940d8e76775ff585e2d4a6a1588ebee749a41",
+   "note": "'(particularly in winter […]' is carried, and 'above all' renders 'particularly'.",
+   "rests_on": [
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In backyards it also eats the fruit and vegetables that grow there.",
+   "key_sha256": "031f816002217d8fd9741c86a900d89e65a13360eb835f1b0beb16a98137d9b7",
+   "note": "'They will also […]' is carried.",
+   "rests_on": [
+    "wp:Foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Town parks and gardens give the jays more to eat; bird feeders that people put up are part of it.",
+   "key_sha256": "e858e60e73760b5396d48c493dce392394f6949071dd5ab4632a5ba530c9ba39",
+   "note": "'Urban parks and […]' and 'These include bird […]' are carried.",
+   "rests_on": [
+    "wp:Urbanization_effects/p3/s1",
+    "wp:Urbanization_effects/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "abd203901af58a972d553540eae375ba842a8fe701b36240afd27466cbc7fd51",
+   "note": "'Four to six […]' matches 4–6. The words 'with some regional variations' read as applying to the laying season, March through July.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nest-height",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Height of the nest: 1–10 m",
+   "key_sha256": "8ad07b76cb66d7640a99a938fe8a5f5a5a3511acc9005b58e312fc016a258824",
+   "note": "'1–10 m […]' matches the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Female on the eggs: about 16 days",
+   "key_sha256": "97c3771569bb586b9ca12939218f9038abc9bed2e5839a4b6fc9990558614308",
+   "note": "The grounds say \"The female incubates […]\". The figure, its unit, the hedge \"about\" and the female all match.",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Young in the nest: about […]",
+   "key_sha256": "0bd1e39094fefcc50221f6e9b83c998161d38af9e32f811fd9b431705b47d853",
+   "note": "The grounds say \"The young leave […]\", which carries \"Young in the nest: about […]\" with its hedge.",
+   "rests_on": [
+    "wp:Nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The eggs are laid between March and July, a little differently from region to region. Two shell colours are common: pale green with uneven olive spots or marks, and pale grey-white to green with red-brown spots.",
+   "key_sha256": "3fbdbff229b1b374debff5c1c3f74e6b09b61082cf506a54594ed67a4850f841",
+   "note": "\"from March through […]\" and the two \"common shell […]\" are rendered faithfully. Leaving out the clutch size is allowed.",
+   "rests_on": [
+    "wp:Nesting/p1/s3",
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mostly the female builds the nest, low in a tree or a bush, with the male standing guard. It is sturdy and rests on twigs laid as a platform; moss and dried grass go into it, and the lining is of hair and fine roots. Its outside is 33 to 58 centimetres across.",
+   "key_sha256": "b30ebed4d45c706d59e0e249bd4348042dc08a004f92a4b6df857edaa5572be5",
+   "note": "\"primarily by the […]\", \"sturdy\", the \"platform of twigs […]\" and \"outside diameter of […]\" all match.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Outside the breeding season it usually looks for food in pairs, in family groups, or in small groups of birds that are not kin.",
+   "key_sha256": "379489c470694e94948106a0f1fdb73b29c1a49208ad4c7d9ee41ccb3c0dc923",
+   "note": "The line keeps the hedge \"usually\" and the three groupings \"pairs, family groups […]\".",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "People describe its call as rough, as if the bird were cross.",
+   "key_sha256": "9d2f106e8b5e9dab482bdfd42a16d8ea436930676c539eeaa9ea4c2720b9b0ba",
+   "note": "\"described as 'harsh […]'\" is put in plainer words as \"rough, as if the bird were cross\", and \"People describe\" keeps the attribution.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "One report tells of a California Scrub-Jay raised by hand that shared an aviary with scrub jays of Florida. Two of its kinds of call closely matched the Florida birds’, not any known from its own species. The authors saw in this a sign that calls are learned.",
+   "key_sha256": "3857b4ae7c96fd8c8156464ae6fc79bb7899575da132cdcb1541c874b206ee69",
+   "note": "The grounds give \"one reported case […] bird housed with Florida scrub jays, \"two call types […]\" theirs \"rather than any […]\", and \"evidence of vocal learning\". The line matches all of it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Recent research suggests that western scrub jays (this jay and Woodhouse’s Scrub-Jay, once counted as one) rank with the cleverest of all animals, and so do several other birds of the crow family.",
+   "key_sha256": "e4923ee21d5545f7c40ca003a4e8a9640acbdfdc268b4baf5fb10345cb13d465",
+   "note": "\"Recent research has […]\". The parenthetical rests on \"once lumped with […]\".",
+   "rests_on": [
+    "wp:Intelligence/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "To keep their stores from thieving jays, they pick spots their rivals cannot see, or hide the food anew once they are alone. This hints that they can reckon with how things look to others.",
+   "key_sha256": "ab1a0daa03e6fc11138e43093d1c5d78aebb310c5a45239cbbcac3692e31e046",
+   "note": "\"pilfering conspecifics\", \"locations out of […]\" and \"suggesting that they […]\" are kept, with the hedge \"hints\" standing for \"suggesting\".",
+   "rests_on": [
+    "wp:Intelligence/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Seven captive jays were tested with a mirror. They hid more food while another jay looked on than beside the mirror, and the test gave no clear proof that a jay knows itself in the glass.",
+   "key_sha256": "4c15b663cab370fe88968a7fc61871d01681d7daad17f542f35396bccf139b5f",
+   "note": "\"a study of […]\" found the birds \"cached […]\". The line says nothing beyond these words.",
+   "rests_on": [
+    "wp:Intelligence/p4/s2",
+    "wp:Intelligence/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "California is filled because the article has the jay all through it. Washington is filled whole, though for 2020 its sentence names only the Puget Sound. British Columbia is filled whole as the northern end of the range, though the article’s opening speaks only of its south.",
+   "key_sha256": "76a5d1bf8faf43968c066850ae7b5c756c60cdec72f9247d72ce2a8585e94c96",
+   "note": "The line matches the map and its grounds. California rests on \"throughout California\"; the 2020 words name only \"the Puget Sound\" in Washington; the opening names \"southern British Columbia\". It says the parts are filled whole, as T11 allows, and it says which (T5, T11).",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It is native to the west of North America. Its range runs from the south of British Columbia all through California, and reaches western Nevada near Reno.",
+   "key_sha256": "3efe4df7c61028c6fe6417521a1e58811dfbd32fc6736b03ec8019c0c7f699df",
+   "note": "\"native to western […]\" and \"ranges from southern […]\". Leaving out \"to west of […]\" is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its range has been growing northward. At the start of the 1970s, counts of breeding birds in Washington state found none at all. By 2020 it was common around the Puget Sound, and it had got as far north as British Columbia.",
+   "key_sha256": "ddf7700b3e802726113bd8c6696bdba920c2bb9b99294d0863a2130ea5d38527",
+   "note": "\"range has been […]\" and \"by 2020 … commonly found in […]\" carry the line.",
+   "rests_on": [
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It stays where it lives all year: this jay does not migrate.",
+   "key_sha256": "03e4c4c6a2ed459dbfb292944f2ed63c4a9c0b88f11d2591603f984b5613462f",
+   "note": "\"The California scrub […]\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "West Nile virus is harming its numbers, most of all in the Central Valley of California.",
+   "key_sha256": "1a51ea7742a1ac9eb68943772c4f598fea6829a663e3000d3d417d7ff5c04e8f",
+   "note": "\"Populations are being […].\"",
+   "rests_on": [
+    "wp:Diseases/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Growing towns can take away wild land and bring more dangers, such as traffic, pets and disturbance by people.",
+   "key_sha256": "5e12db9a24b4b0ef2f21866f598f0ff078da06719a973453aa230799a63d38f7",
+   "note": "\"urbanization can reduce […]\". The hedge \"can\" is kept.",
+   "rests_on": [
+    "wp:Urbanization_effects/p1/s2",
+    "wp:Urbanization_effects/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Life in the wild: about 9 years",
+   "key_sha256": "e4b71a4ab55ab475cf0d88d493c3d7deeae32b872039a5e7ed2551e3054d99d2",
+   "note": "\"life span of […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Life_span/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "oldest",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The oldest western scrub jay on record reached the age of 19 years and another 8 months. People raised it in captivity after it turned up at Castaic, California, in 1991.",
+   "key_sha256": "1bc365fd9cdd77143c47bb5fab8750cf2cc065947b1b99c1c2c50dfc21bca332",
+   "note": "\"oldest known western […]\" and \"lived to be […]\".",
+   "rests_on": [
+    "wp:Life_span/p1/s2",
+    "wp:Life_span/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "California Scrub-Jays call others together to screech over a dead jay’s body. Research at the Davis campus of the University of California reported it.",
+   "key_sha256": "02e76b5eb31f0cf58b3594ff5b277c1b26444c511a563893072ae5b15b40e57e",
+   "note": "\"summon others to […]\".",
+   "rests_on": [
+    "wp:Intelligence/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Such a noisy gathering can go on for as long as half an hour.",
+   "key_sha256": "a13992e0c4c6520c53210dd3e6e48e51918fc75b5f1d9eb41908b439d856b32b",
+   "note": "\"cacophonous 'funerals' can […]\". The hedges \"can\" and \"up to\" are kept.",
+   "rests_on": [
+    "wp:Intelligence/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Set against the weight of its body, a grown scrub jay’s brain is a match for a chimpanzee’s, or for that of whales and dolphins. Only the human brain dwarfs it.",
+   "key_sha256": "7f6acc96b97a1d9b6fd01f42e3fddae2bbdda2dd3758a34cbdc51bc266542205",
+   "note": "The grounds say the brain-to […]\". The line's \"a match for\" and \"Only the human brain dwarfs it\" carry this fairly.",
+   "rests_on": [
+    "wp:Intelligence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Scrub jays are said to be drawn to brightly coloured things and to steal them. Recent research casts doubt on that story.",
+   "key_sha256": "5fd5118df2b8f5ac9f0cec70647696b35e76f17ba5ffaec4e4d2f99eab13af21",
+   "note": "\"Anecdotally ... known for an […]\" supports \"said to be drawn\". \"debunks, or at […]\" supports \"casts doubt\".",
+   "rests_on": [
+    "wp:Food_storing/p2/s1",
+    "wp:Food_storing/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its genus name, Aphelocoma, is put together from Greek and Latin words for simple and hair. It points to feathers without stripes or bands, which other jays have.",
+   "key_sha256": "b05abbd63bcf267c8fc9f882e3864ecb2010668b6b24febbd7aaa5ce1bf27e0f",
+   "note": "The grounds give Latinized Ancient Greek apheles \"simple\" and Latin coma \"hair\", \"in reference […]\". The line matches this.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The second word, californica, is Latin and tells that the bird is from California.",
+   "key_sha256": "e5b54e45e915cd343f87e09ae86bc61c0e3b35f35865117590a609fd03657b6e",
+   "note": "\"californica, is Latin […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The Blue Jay is another species altogether, though many people call scrub jays by that name.",
+   "key_sha256": "1f9db6032efa309170b3fbe9ebdd721afee3c603582a7fc866381ed28be8c560",
+   "note": "\"While many refer […].\"",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Woodhouse’s Scrub-Jay was once counted as one species with this bird; the pair was known as the Western Scrub-Jay.",
+   "key_sha256": "d2184bfc44f537340fcf7a3cec75c040a182a873220e2ac6cb307c6327e20902",
+   "note": "\"once lumped with […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The IUCN still counts the two as one.",
+   "key_sha256": "bcff6b95480866f1aacff9dd97e8cf4859c5fc343e10f1eaf7b0078222d949cc",
+   "note": "\"IUCN and the […]\" carries \"still counts the two as one\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "81fb557d1635dd73978ccf93cbbd9cb5b2b9edab7f8a29956fa73d6ee51f9790",
+   "note": "The picture under \"insects\" is described as \"a scarab beetle ... wings spread\" and judged a stand-in, so a beetle stands for insects.",
+   "rests_on": [
+    "wp:Food_storing/p2/s5",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on, and stays plain too. The article’s opening says western North America; the map fills only the parts that are named one by one.",
+   "key_sha256": "5a9948d9db8cb0ae1f3d921fb00c7970392f7c5bbd124895574cd4fe86f20c5b",
+   "note": "The map fills California, Washington and British Columbia. Nevada is named only as \"western Nevada near Reno\", and leaving that small part unfilled with a line saying so follows T12. Oregon is in neither sentence. The line truly says the map does not fill \"western North America\": T2 (not the owner's ruling, judged by all the same) says how such words are drawn, but by T1 and T9 a map may show less than the page when the line says so.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “Lives”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2ba6c5ffc1ab3fcd6f039eea676106e56bd5ddbf051d127d1094c3c871b13215",
+   "note": "\"ranges from southern […]\" names the whole of California as a place of the bird, without a hedge. Filling it whole under Lives follows T5 and T6.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Washington” is filled and listed under “Lives”, for these words of Wikipedia’s: “Washington state”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3cc2973afdb378ae3e2063104205ce56e2c1152dec5207025a17b2ed7c47408a",
+   "note": "The sentence says scrub jays are by 2020 \"commonly found in […]\", a part of Washington, and T10 lets a writer fill the land whole for a named part. Only the 1970s survey names \"Washington state\" itself, but the Puget Sound words carry the Lives fill.",
+   "rests_on": [
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "701",
+   "verdict": "false",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "265265f4afe771fd5d08312b3aeab8121e3c2f0d9c42120c67525efd0be2eeda",
+   "note": "\"even as far […]\" gives the land only as a limit of the range, and such words are not drawn whatever a ruling says. The sentence does not say the bird lives there.",
+   "rests_on": [
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a2e77f3e9f29ae1e7090433114cbe0fd98f37947b0c304894fae112e5397180d",
+   "note": "\"IUCN and the […]\" speaks of taxonomy only. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "The hidden stores",
+   "key_sha256": "66301c8c6f01e09e806e1de611dfd79d5a1078dd9a5eef7689fc8fa6dc8b9907",
+   "note": "Everything under the title is about storing food in caches, recovering them and guarding them, so \"The hidden stores\" claims nothing more.",
+   "rests_on": [
+    "wp:Food_storing/p1/s1",
+    "wp:Food_storing/p1/s2",
+    "wp:Intelligence/p1/s6",
+    "wp:Food_storing/p1/s3",
+    "wp:Food_storing/p2/s4",
+    "wp:Food_storing/p2/s5",
+    "wp:Food_storing/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a00c82ae832229da9fa2e3f0a5247384bc1a56bd08803e166356924eb0f19838",
+   "note": "\"approximately 27–31 cm ... in length (including […])\" is a length, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a497ae66c8c28480d27f05686d6d50dcdc11a0e7695f66b8b5210a5fc39e526d",
+   "note": "Under the title stand length, wingspan, weight and plumage colours, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which the words before it introduce rightly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "California is filled because the article has the jay all through it. Washington is filled whole, though for 2020 its sentence names only the Puget Sound.",
+   "key_sha256": "b8b9b4e8f752c8bd2e2c09d4662d126d6cfe33acd997937e6ddf54d307a6a7e8",
+   "note": "California is carried by \"throughout California\". For 2020 the sentence names only the Puget Sound, a part of Washington, and T11 lets a writer fill the land whole for a named part if the line under the map says so, which this line does.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "702",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. British Columbia stays plain: the article names it only as the northern end of the range. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on, and stays plain too. The article’s opening says western North America; the map fills only the parts that are named one by one.",
+   "key_sha256": "8ec075884219db34fc7c2b6887e70a0b46d3f947665e42e90b45eb12a9f7eb39",
+   "note": "Most of the line holds. British Columbia is named only as a limit (\"from southern British Columbia\", \"as far as […]\"), only western Nevada near Reno is named (left plain under T11), and Oregon is in neither sentence. But T12, which I judged by although it is not the owner's ruling, draws \"western North America\" (given as the bird's native place) as Canada and the United States, whereas the line says the map fills only the parts named one by one. The owner's T8 keeps such a map with its line, so the rulings leave this open.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "703",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. Its opening places the jay in western North America, and the very next sentence names the parts; so the United States is not filled whole: only California and Washington are. British Columbia stays plain, and with it all of Canada: the article names it only as the northern end of the range. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on, and stays plain too.",
+   "key_sha256": "16524bfa94763f562eb2c3022200ab29d2a2fb21fb8317da7fd821275b1d274b",
+   "note": "Several parts hold: the map fills only California and Washington, Oregon is named in neither sentence, Nevada is named only for its west 'near Reno' (T12 allows a small part to stay unfilled), and British Columbia appears only as a limit ('from southern British Columbia', 'as far as […]'). But the T2 entry, which is not the owner's ruling though I judged by it all the same, draws 'western North America' as Canada and the United States (main part) whole, while T6 speaks of parts named within one sentence, so the line's reason that the next sentence's parts keep the United States and Canada unfilled is not plainly carried; the grounds also do not show that the range sentence is 'the very next' one.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "704",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s article alone, and it shows less than the article says. The opening has the jay in western North America; the map fills only California and Washington, the two lands a sentence names as places of the bird, and leaves Canada and the rest of the United States plain. British Columbia stays plain: the article names it only as the northern end of the range. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on.",
+   "key_sha256": "8f2dcabba9a7057c75c0521b95d611c3261cc5397622aa10ce3a4e3cd72ecbdf",
+   "note": "What the line says of the map is accurate. It fills only California and Washington. British Columbia is named only as an end ('from southern British Columbia', 'as far as […]'), and Nevada's 'western Nevada near Reno' is a small part left plain under T11/T12. However, the opening 'native to western […]' gives a place of the bird, and entry T2 draws 'Western N. Am.' as Canada and the United States, filled; I judged by that entry although it is not the owner's ruling. The line leaves both plain without naming the entry, and Washington is named only for the 1970s survey that found no birds, the birds being 'commonly found in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "705",
+   "verdict": "true",
+   "line": "Its range runs from the south of British Columbia all through California, and reaches western Nevada near Reno.",
+   "key_sha256": "66590987919a8130efa4cde118dffaa7a79875d3fc0fa35531f8be7eec06ff21",
+   "note": "The grounds say \"ranges from southern […]\". The line keeps this and drops only \"to west of […]\", which is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "705",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s article alone. California is filled: the article has the jay all through it. Washington is filled for a sentence that has no jays counted there at the start of the 1970s and has them common in the Puget Sound by 2020. No other part of the United States is filled, and no part of Canada. British Columbia stays plain: the article names it only as the northern end of the range. Nevada stays plain, because the article names only its west near Reno. Oregon is named in neither of the sentences the map rests on.",
+   "key_sha256": "c32df0044d7ddf617a71f1a3e996d3af3de1b9ee1f864fa38c62440fb8f024a5",
+   "note": "The map lists \"Lives: California, Washington\", matching \"throughout California\" and the sentence that has no jays in \"breeding bird surveys […]\" and jays \"commonly found in […]\" by 2020. British Columbia is named only as a limit (\"from southern British Columbia\", \"as far as […]\"), Nevada only as its west near Reno (a part left plain and named, as T11 allows), and Oregon is in neither sentence.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Range_expansion/p1/s1",
+    "wp:Range_expansion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aphelocoma californica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "721",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "30427905bc11199a0d29bc71b9e5a28acd05264f194f182027cd95d3d7044a89",
+   "note": "The grounds mark the picture under “insects” as a stand-in and describe it as a scarab beetle, and the article lists “insects” among the foods. So the line that a beetle stands for insects says nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Food_storing/p2/s5",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s2"
+   ]
+  }
+ ]
+}

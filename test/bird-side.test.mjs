@@ -91,6 +91,17 @@ test('every planted fault is named by the check', needsPython, () => {
     'a book': /a book: exact words changed on the page and in the record alike/,
     'Wikidata, the status': /Wikidata, the status: changed on the page and in the record alike/,
     'the card': /the card: the nest changed/,
+    'the card that prints no nest type, on a card that prints one': /the card: the build’s words for a card that prints no nest type, on the page of a card that prints one/,
+    'the card that prints no nest type, in other words': /the card: other words in their place on the page of a card that prints no nest type/,
+    'a name in the row for a part that is not written': /a name in the row of names for a part that is not written and shows the fixed line/,
+    'a part that stands without its name in the row': /a name of a part that stands taken out of the row, on a page that shows the fixed line in another part/,
+    'a part that stands, marked as not written': /a part that stands, with its statements, marked as not written and taken out of the row of names/,
+    'a page without a map, with a list for the map beside it': /a page without a map: a list for the map lies beside it/,
+    'a page without a map that does not say so': /a page without a map: its Range does not say that a land for the map was looked for and not found/,
+    'a page with its map that says no land was found for one': /a page with its map: its Range says as well that no land was found for one/,
+    'a map that no book fills, speaking of a book beside its list of what the book names and the map does not draw':
+      /the map: a map that no book fills, whose box lists what the bird’s book names and the map does not draw, speaks of a book in another place of the box/,
+    'such a map’s box without that list': /the map: the same box without its list, which the list for the map still names/,
     'the map’s mark': /the map: the mark “Wikipedia” taken off/,
     'a stroke on the map': /the map: a stroke in the bird’s own rules/,
     'a border in the base': /the map: a stroke on the lands in the base the site serves/,
@@ -98,6 +109,25 @@ test('every planted fault is named by the check', needsPython, () => {
     'a handler': /markup: a handler on a button \(onclick\)/,
     'a link that runs a script': /markup: a link that runs a script \(javascript:\)/,
     'a map’s style that restyles the page around the part': /markup: a rule for the page’s own bar in a map’s style/,
+  }
+  // A line that rests on a row of an open data set is held by the build's own module of it (build/dataset), which
+  // comes in with the pages' build. With the module the faults of such a line are planted, one for each thing the
+  // check holds of it; without it the script says that it planted none of them.
+  if (fs.existsSync(new URL(`../${HERE}/build/dataset/anage_record.py`, import.meta.url))) {
+    Object.assign(kinds, {
+      'the data set: the sum in brackets': /the data set: in brackets after a figure, another number than the fixed sum of its cell/,
+      'the data set: brackets without a sum': /the data set: a second unit in brackets where no sum gives one/,
+      'the data set: the part, in the record': /the data set: the record has the fact in another part than the part of its kind/,
+      'the data set: the part, on the page': /the data set: the statement stands in another part of the page than the part of its fact/,
+      'the data set: a person': /the data set: the record writes out a “Source” that names a person/,
+      'the data set: a pattern that was not read': /the data set: the record says that the line’s pattern was not read/,
+      'the data set: a reading of other words': /the data set: the pattern’s reading is of other words than the pattern has today/,
+      'the data set: a word of the box': /the data set: a fixed word of the line’s box that neither of the build’s lists approves/,
+      'the data set: a line behind a line of another kind': /the data set: a line of the data set behind a line of another kind, for one statement/,
+    })
+    assert.doesNotMatch(done.stdout, /NOT planted/)
+  } else {
+    assert.match(done.stdout, /^test_check: the build of this repository has no module of an open data set \(build\/dataset\): the \d+ faults of a line that rests on one are NOT planted/m)
   }
   for (const [kind, line] of Object.entries(kinds))
     assert.ok(found.some(f => line.test(f)), `no planted fault was found for: ${kind}`)
@@ -120,7 +150,9 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
   const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
   for (const kind of [/as the repository gives it out: nothing to change/, /a word of a statement changed on a page and in the record/,
-    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a new kind of file in a folder of its own/,
+    /a page changed in its markup alone/, /a bird less/, /a page whose Range shows a note in the map’s place, without a list for the map: taken/,
+    /such a page with a list for the map beside it: refused/, /a page that draws a map, without its list for the map: refused/,
+    /a file that is on neither list/, /a new kind of file in a folder of its own/,
     /a book’s text layer/, /a scan’s record, a picture of a book’s page, a file in a folder of sources and a layer of the map’s source/,
     /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
@@ -179,12 +211,12 @@ test('one generator and one record', () => {
       assert.ok(file in manifest.files, `${file} was written by take-in.py`)
 })
 
-// A bird's page that has the part goes on under its plate below 1200px, so the page holds the
-// room of the plate's credit there as it does where the plate has a column of its own: the room of
-// the narrowest column (from 1200 to 1423px). The number is written twice in the page's stylesheet,
-// once for that column and once for the pages that go on. A plate import that raises the column's
-// number and not the other leaves the part to move again by the difference, for the longest
-// credits only, which no page of today may show: so the two are held together here.
+// A bird's page that has the part goes on under its plate below 860px, so the page holds the
+// room of the plate's credit there as it does where the plate has a column of its own, from 860px.
+// The number is written twice in the page's stylesheet, once for that column and once for the pages
+// that go on. A plate import that raises the column's number and not the other leaves the part to
+// move again by the difference, for the longest credits only, which no page of today may show: so
+// the two are held together here.
 // It is one rule, with a bird's room. No hummingbird has the part; one that had would get the
 // same rule, so the room has to be enough for a hummingbird's credit too, which is the shorter one.
 // e2e/bird-side.spec.ts measures the page itself.
@@ -195,13 +227,13 @@ test('under a plate the bird side has the room of the plate’s narrowest column
     assert.ok(block, `the page's stylesheet has no rules for ${media}`)
     return [...block.matchAll(/^\s*([^{}@]+?)\s*\{\s*--caption-room:\s*([\d.]+)px;\s*\}/gm)].map(([, selector, room]) => [selector, Number(room)])
   }
-  const column = Object.fromEntries(rooms('(min-width: 1200px) and (max-width: 1423px)'))
-  const under = Object.fromEntries(rooms('(max-width: 1199px)'))
+  const column = Object.fromEntries(rooms('(min-width: 860px)'))
+  const under = Object.fromEntries(rooms('(max-width: 859px)'))
   assert.deepEqual(under, {
-    '.with-plate .sheet:has(> .bird-side) > .hero': column['.with-plate .sheet > .hero'],
-  }, 'below 1200px a page that goes on with the bird side holds the room the plate’s column has from 1200 to 1423px')
-  assert.ok(under['.with-plate .sheet:has(> .bird-side) > .hero'] > 100)
-  assert.ok(column['.with-plate .sheet > .hero'] >= column['.with-plate .sheet.hummingbird > .hero'],
+    '.with-plate .bird-box:has(> .bird-side) > .hero': column['.with-plate .bird-box > .hero'],
+  }, 'below 860px a page that goes on with the bird side holds the room the plate’s column has from 860px')
+  assert.ok(under['.with-plate .bird-box:has(> .bird-side) > .hero'] > 100)
+  assert.ok(column['.with-plate .bird-box > .hero'] >= column['.with-plate .hummingbird .bird-box > .hero'],
     'the room of a bird’s credit is enough for a hummingbird’s, so one rule holds it for either page')
 })
 
@@ -252,29 +284,35 @@ test('the app lets in the markup the check lets in: the two lists are one', () =
 })
 
 // The part's style sheet is the build's, with its rules for a width of the window moved to where the
-// part is as wide on the site: the site's sheet takes more of the window than the page it was made
-// on. The number is the difference of the two sheets' margins and paddings, read here from both.
+// part is as wide on the site: the site's page takes more of the window than the page it was made
+// on. The number is the difference of what stands beside the part on either: on the site the ground
+// beside the page, the edge of the page's container and the room inside it (the three measures of
+// the page's frame), on the build's page its sheet's padding. Read here from both.
 test('the part’s break points are moved by what the site’s sheet takes more than the build’s page', () => {
   const pieces = read(`${HERE}/pieces.py`)
   const more = Number(pieces.match(/^SHEET_TAKES_MORE = (\d+)$/m)[1])
   const phone = Number(pieces.match(/^PHONE_EM = ([\d.]+)$/m)[1])
-  const site = read('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
+  const site = read('src/app/bird-card/card-page-frame.scss')
   const built = read(`${HERE}/build/page/page.css`)
   const sides = rule => {
     const [, margin] = rule.match(/margin:\s*\d+px (\d+|auto)(?:px)?/)
     const [, padding] = rule.match(/padding:\s*\d+px (\d+)px/)
     return [margin, Number(padding)]
   }
-  // Between a phone and a wide screen the site's sheet has margins; the build's page has none there.
-  const between = site.split('@media (min-width: 761px) and (max-width: 1199px)')[1].match(/\.sheet \{([^}]+)\}/)[1]
-  const [marginSite, paddingSite] = sides(between)
+  // The three measures of the site's frame, up to a phone's width and from a pixel more.
+  const measures = rule => Object.fromEntries([...rule.matchAll(/--(page-side|box-edge|box-side): (\d+)px;/g)].map(([, name, px]) => [name, Number(px)]))
+  const narrow = measures(site.match(/^\.card-page\.detail-container \{([^}]+)\}/m)[1])
+  const wider = { ...narrow, ...measures(site.match(/@media \(min-width: 761px\) \{\s*\.card-page\.detail-container \{([^}]+)\}/)[1]) }
+  assert.deepEqual(Object.keys(narrow), ['page-side', 'box-edge', 'box-side'], 'the frame names its three measures')
+  const beside = ({ 'page-side': ground, 'box-edge': edge, 'box-side': room }) => ground + edge + room
+  assert.ok(wider['page-side'] > narrow['page-side'] && wider['box-side'] > narrow['box-side'], 'from 761px the frame has its wider measures')
   const wide = built.match(/^\.sheet \{([^}]+)/m)[1]
   const [marginBuilt, paddingBuilt] = sides(wide)
   assert.equal(marginBuilt, 'auto')
-  assert.equal(2 * (Number(marginSite) + paddingSite) - 2 * paddingBuilt, more)
-  // On a phone the two sheets are the same, and both turn into one at the same width.
-  assert.match(site, /@media \(max-width: 760px\) \{\s*\.sheet,\s*\.with-plate \.sheet \{[^}]*margin: 0;\s*padding: 14px 16px 28px;/)
-  assert.match(built, /@media \(max-width: 47\.5em\) \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\.sheet \{ margin: 0; padding: 14px 16px 28px;/)
+  assert.equal(2 * beside(wider) - 2 * paddingBuilt, more)
+  // On a phone the part is as far from the window's edge on both, and both change at the same width.
+  const [, phoneBuilt] = built.match(/@media \(max-width: 47\.5em\) \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\.sheet \{ margin: 0; padding: 14px (\d+)px 28px;/)
+  assert.equal(beside(narrow), Number(phoneBuilt))
   assert.equal(phone * 16, 760)
   // On a wide screen the build's sheet is 1152px at the most and the part 1064px; the site's sheet is
   // wider where a plate has a column of its own, so the part is held to that width by the frame.
@@ -327,6 +365,12 @@ test('the signs’ fonts the site serves are the build’s, byte for byte, with 
 test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', t => {
   const approved = read(`${HERE}/build/page/sections/labels-approved.txt`).split('\n').filter(line => line)
   assert.ok(approved.length > 70)
+  // A line that rests on a row of an open data set brings fixed words of its own, which the build approves in
+  // the list of the data set's module: its lines are rows as well, but for those with a place in them, which are
+  // patterns that the build fills and that stand on no page (scripts/bird-side/pieces.py, approved_words).
+  const ofTheDataSet = `${HERE}/build/dataset/anage-words-approved.txt`
+  if (fs.existsSync(new URL('../' + ofTheDataSet, import.meta.url)))
+    approved.push(...read(ofTheDataSet).split('\n').filter(line => line && !/\{[a-z0-9_]+\}/.test(line) && !approved.includes(line)))
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
   assert.ok(languages.length >= 11)
   for (const language of languages) {

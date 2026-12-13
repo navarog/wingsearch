@@ -1,7 +1,6 @@
-import { TestBed, fakeAsync, tick } from '@angular/core/testing'
+import { TestBed } from '@angular/core/testing'
 import { DefaultUrlSerializer, NavigationEnd, NavigationSkipped, NavigationStart, Router } from '@angular/router'
 import { Subject } from 'rxjs'
-import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { tryFanArtFilter } from './store/fan-art-filter'
 import { LANGUAGES, Language } from './store/languages'
@@ -18,7 +17,6 @@ describe('ViewAddressService', () => {
   let bar: FakeAddressBar
   let cookieJar: { [name: string]: string }
   let routerEvents: Subject<unknown>
-  let analytics: jasmine.SpyObj<AnalyticsService>
   /** The languages the visitor's browser asks for, and the site's languages, where a spec sets them. */
   let browser: string[] | undefined
   let languages: Language[] | undefined
@@ -31,13 +29,10 @@ describe('ViewAddressService', () => {
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: CookiesService, useValue: {
           getCookie: (name: string) => cookieJar[name] || '',
-          hasConsent: () => !!cookieJar.consent,
-          // As the site's own: nothing is kept before the question has an answer.
-          setCookie: (name: string, value: string) => { if (cookieJar.consent) cookieJar[name] = value },
+          setCookie: (name: string, value: string) => { cookieJar[name] = value },
         } },
         ...(browser ? [{ provide: BROWSER_LANGUAGES, useValue: browser }] : []),
         ...(languages ? [{ provide: SITE_LANGUAGES, useValue: languages }] : []),
-        { provide: AnalyticsService, useValue: analytics },
         { provide: Router, useValue: { events: routerEvents } },
       ],
     })
@@ -69,8 +64,6 @@ describe('ViewAddressService', () => {
     browser = undefined
     languages = undefined
     routerEvents = new Subject()
-    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
-    analytics.cameFromView.and.returnValue(false)
   })
 
   afterEach(() => tryFanArtFilter())
@@ -96,10 +89,10 @@ describe('ViewAddressService', () => {
       expect(bar.writes).toEqual([])
     })
 
-    it('does not take a language cookie that was stored without an answer to the banner', () => {
+    it('takes a language cookie with nothing else stored: no answer to a question is waited for', () => {
       cookieJar = { language: 'de' }
 
-      expect(open().current.language).toBe('en')
+      expect(open().current.language).toBe('de')
     })
 
     // Danish was `dk` and Japanese `jp` until the site took the languages' own codes, and a cookie
@@ -173,14 +166,40 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=heron'])
     })
 
-    it('is one entry for consecutive moves of one slider, and a new one for the next slider', () => {
+    // A typed range reports every letter, as a slider reported every move.
+    it('is one entry for consecutive letters of one typed range, and a new one for the next range', () => {
       const address = open()
-      address.show(changed(address, view => view.query.eggs = { min: 1, max: 6 }))
-      address.show(changed(address, view => view.query.eggs = { min: 2, max: 6 }))
-      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 4, max: 500 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 41, max: 500 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 41, max: 50 }))
       address.show(changed(address, view => view.query.points = { min: 0, max: 5 }))
 
-      expect(bar.entries).toEqual(['', '?eggs=2-4', '?eggs=2-4&points=0-5'])
+      expect(bar.entries).toEqual(['', '?wingspan=41-50', '?points=0-5&wingspan=41-50'])
+    })
+
+    // A pill under the fields and the button for the flightless birds set the same range by a press:
+    // the form ends the run before and after one, so that each is a step back of its own.
+    it('is a new entry for a change of a typed range after the run was ended, and for the next letter after that', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.points = { min: 3, max: 9 }))
+      address.endRun()
+      address.show(changed(address, view => view.query.points = { min: 5, max: 6 }))
+      address.endRun()
+      address.show(changed(address, view => view.query.points = { min: 5, max: 7 }))
+      address.show(changed(address, view => view.query.points = { min: 5, max: 8 }))
+
+      expect(bar.entries).toEqual(['', '?points=3-9', '?points=5-6', '?points=5-8'])
+    })
+
+    // A step is a button: each press is a choice of its own, as a press on a tile is.
+    it('is a new entry for every press on a step', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 2 }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4, only: [2, 4] }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4 }))
+      address.show(changed(address, view => view.query.foodCost = { min: 1, max: 1 }))
+
+      expect(bar.entries).toEqual(['', '?eggs=2', '?eggs=2,4', '?eggs=2-4', '?eggs=2-4&cost=1'])
     })
 
     it('starts a new entry for a search after a filter, and for a search continued after one', () => {
@@ -275,15 +294,6 @@ describe('ViewAddressService', () => {
       // Not ['', '?find=her&fanart=on']: the entry before the run is still there to go back to.
       expect(bar.entries).toEqual(['', '?fanart=on', '?find=her&fanart=on'])
     })
-
-    it('tells Analytics the address before it is written', () => {
-      const address = open()
-      analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))
-      address.show(changed(address, view => view.query.fanArt = true))
-
-      expect(analytics.pageAddress).toHaveBeenCalledOnceWith('?fanart=on')
-      expect(bar.search()).toBe('?fanart=on')
-    })
   })
 
   describe('the visitor\'s own sets and language', () => {
@@ -331,8 +341,8 @@ describe('ViewAddressService', () => {
   })
 
   // What is remembered of a language, and where. A choice is a pick: in the picker, "English", or
-  // "Keep <language>". It is kept in the cookie once the cookie question has an answer. Until then
-  // nothing is kept and nothing kept is read, and the address is what holds a pick.
+  // "Keep <language>". It is kept in the cookie from the moment it is made, and nothing is asked
+  // first. A language that an address only names is shown and not kept.
   describe('the language a visitor picks', () => {
     /** What SearchComponent does with a pick. */
     const pick = (address: ViewAddressService, language: string) => {
@@ -345,115 +355,77 @@ describe('ViewAddressService', () => {
       browser = ['de-DE', 'en']
     }
 
-    it('before the answer: English is written into the address, and nothing is kept', () => {
+    it('English is kept at once, as `en`, on a first visit too, and the address stays plain', () => {
       germanShips()
       const address = open()
       expect(address.current.language).toBe('de')
 
       pick(address, 'en')
 
-      expect(bar.search()).toBe('?lang=en')
-      expect(bar.entries.length).toBe(1)
-      expect(cookieJar).toEqual({})
-      // A reload: the address carries it.
-      expect(reopen('?lang=en').current.language).toBe('en')
-    })
-
-    it('then the answer, in the same page view: the pick is kept and the address goes plain', () => {
-      germanShips()
-      const address = open()
-      pick(address, 'en')
-      cookieJar.consent = 'denied'
-
-      address.answered()
-
-      expect(cookieJar.language).toBe('en')
-      expect(bar.search()).toBe('')
-      expect(bar.entries.length).toBe(1)
+      expect(cookieJar).toEqual({ language: 'en' })
+      expect(bar.writes).toEqual([])
       // A reload: from the cookie.
       expect(reopen().current.language).toBe('en')
     })
 
-    it('after the answer: English is kept at once, as `en`, and the address stays plain', () => {
-      germanShips()
-      cookieJar = { consent: 'granted' }
-      const address = open()
-      expect(address.current.language).toBe('de')
-
-      pick(address, 'en')
-
-      expect(cookieJar.language).toBe('en')
-      expect(bar.writes).toEqual([])
-      expect(reopen().current.language).toBe('en')
-    })
-
-    it('never answered, back by the plain address: the browser\'s language again', () => {
+    it('picked, and back by the plain address: the picked language, and the visitor has said what they want', () => {
       germanShips()
       pick(open(), 'en')
 
       const later = reopen()
 
+      expect(later.current.language).toBe('en')
+      expect(later.saidLanguage()).toBe(true)
+    })
+
+    it('"Keep German" is kept like any pick, though German is what the plain address shows, and the address stays plain', () => {
+      germanShips()
+      const address = open()
+
+      pick(address, 'de')
+
+      expect(bar.writes).toEqual([])
+      expect(cookieJar).toEqual({ language: 'de' })
+
+      // A reload: German, from the cookie, and the address still says nothing.
+      const again = reopen()
+      navigationEnds()
+      expect(again.current.language).toBe('de')
+      expect(again.saidLanguage()).toBe(true)
+      expect(bar.search()).toBe('')
+    })
+
+    it('a language the address only names is shown and not kept: it was no pick', () => {
+      germanShips()
+      const address = open('?lang=en')
+      navigationEnds()
+
+      expect(address.current.language).toBe('en')
+      expect(cookieJar).toEqual({})
+      // English is not what the plain address shows this visitor, so the address still says it.
+      expect(bar.search()).toBe('?lang=en')
+      // Back by the plain address: the browser's language again.
+      const later = reopen()
       expect(later.current.language).toBe('de')
       expect(later.saidLanguage()).toBe(false)
     })
 
-    it('before the answer: "Keep German" is written into the address too, though German is what the plain address shows', () => {
+    it('a page view without a pick keeps nothing', () => {
       germanShips()
       const address = open()
-
-      pick(address, 'de')
-
-      expect(bar.search()).toBe('?lang=de')
-      expect(cookieJar).toEqual({})
-
-      // A reload: German, the address says it, and it goes on saying it.
-      const again = reopen('?lang=de')
       navigationEnds()
-      expect(again.current.language).toBe('de')
-      expect(again.saidLanguage()).toBe(true)
-      expect(bar.search()).toBe('?lang=de')
-    })
-
-    it('a language the address only named is not kept by the answer: it was no pick of this page view', () => {
-      germanShips()
-      const address = open('?lang=en')
-      navigationEnds()
-      expect(bar.search()).toBe('?lang=en')
-      cookieJar.consent = 'granted'
-
-      address.answered()
-
-      expect(cookieJar.language).toBeUndefined()
-      // English is not what the plain address shows this visitor, so the address still says it.
-      expect(bar.search()).toBe('?lang=en')
-    })
-
-    it('an answer without a pick keeps nothing', () => {
-      const address = open()
-      cookieJar.consent = 'granted'
-
-      address.answered()
-
-      expect(cookieJar.language).toBeUndefined()
-      expect(bar.writes).toEqual([])
-    })
-
-    it('nothing is kept by an answer that never came', () => {
-      const address = open()
-      pick(address, 'de')
-
-      address.answered()
+      address.show(changed(address, view => view.query.fanArt = true))
 
       expect(cookieJar).toEqual({})
-      expect(bar.search()).toBe('?lang=de')
     })
 
-    it('a pick beside filters is written after them, and the sets with it', () => {
+    it('a pick beside filters is kept, and the address goes on saying the filters alone', () => {
       const address = open()
       address.show(changed(address, view => view.query.fanArt = true))
       pick(address, 'fr')
 
-      expect(bar.search()).toBe('?fanart=on&lang=fr')
+      expect(cookieJar).toEqual({ language: 'fr' })
+      expect(bar.search()).toBe('?fanart=on')
     })
 
     it('says whether the visitor has said what they want: by a cookie, by the address, by a pick', () => {
@@ -481,16 +453,6 @@ describe('ViewAddressService', () => {
       germanShips()
 
       expect(open('?find=heron').current.language).toBe('en')
-    })
-
-    it('the daily puzzle\'s address does not carry a pick', () => {
-      const address = open()
-      pick(address, 'de')
-      expect(bar.search()).toBe('?lang=de')
-
-      routerEvents.next(new NavigationEnd(2, '/birdle', '/birdle'))
-
-      expect(bar.search()).toBe('')
     })
   })
 
@@ -746,12 +708,12 @@ describe('ViewAddressService', () => {
 
           expect(moved).withContext(`${where}, then the list`).toEqual([])
           // Every page but the puzzle goes on in the language the address named, and the address goes
-          // on saying it, because nothing can be kept before the question has an answer. The puzzle's
-          // address carries nothing of the list, a language included, so the list after it is in the
-          // visitor's own language, which the address then says where it is the one it had named.
+          // on saying it where it is not the visitor's own. The puzzle's address carries nothing of
+          // the list, a language included, so the list after it is in the visitor's own language.
           const afterPuzzle = path === '/birdle'
           expect(address.current.language).withContext(`${where}, then the list`).toBe(afterPuzzle ? 'de' : named)
-          expect(bar.search()).withContext(`${where}, then the list`).toBe(afterPuzzle && named !== 'de' ? '' : `?lang=${named}`)
+          expect(bar.search()).withContext(`${where}, then the list`).toBe(afterPuzzle || named === 'de' ? '' : `?lang=${named}`)
+          expect(cookieJar).withContext(`${where}: a language that is only named is not kept`).toEqual({})
           TestBed.resetTestingModule()
         }
       }
@@ -761,6 +723,7 @@ describe('ViewAddressService', () => {
       // The list drawn at a card's address that names no card has the picker in reach.
       for (const picked of ['en', 'de', 'fr']) {
         moved = []
+        cookieJar = {}
         const { address } = opened('/card/99999')
 
         address.choose(picked)
@@ -770,18 +733,16 @@ describe('ViewAddressService', () => {
         expect(address.current.language).withContext(picked).toBe(picked)
         expect(address.home.language).withContext(picked).toBe(picked)
         expect(moved).withContext(picked).toEqual([])
-        expect(bar.search()).withContext(`${picked}: nothing can be kept, so the address carries the pick`).toBe(`?lang=${picked}`)
+        expect(cookieJar).withContext(`${picked}: the pick is kept`).toEqual({ language: picked })
+        expect(bar.search()).withContext(`${picked}: the pick is kept, so the address is plain`).toBe('')
         TestBed.resetTestingModule()
       }
     })
 
-    it('keeps nothing when the cookie question is answered while the language is held back', () => {
+    it('keeps nothing while the language is held back, and nothing when the list is seen', () => {
       const { address } = opened('/birdle')
-      cookieJar.consent = 'granted'
 
-      address.answered()
-
-      expect(cookieJar).toEqual({ consent: 'granted' })
+      expect(cookieJar).toEqual({})
       expect(address.current.language).toBe('en')
       expect(bar.search()).toBe('')
 
@@ -789,7 +750,7 @@ describe('ViewAddressService', () => {
       formDrawn(address)
 
       expect(moved.map(view => view.language)).toEqual(['de'])
-      expect(cookieJar).withContext('seeing the list is no choice').toEqual({ consent: 'granted' })
+      expect(cookieJar).withContext('seeing the list is no choice').toEqual({})
       expect(bar.search()).toBe('')
     })
 
@@ -968,17 +929,8 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=osp'])
     })
 
-    it('has Analytics told the page address after every navigation', () => {
-      open()
-      navigationEnds()
-
-      expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
-    })
   })
 
-  // The visitor went to another site and came Back, and the browser had kept the page (its
-  // back/forward cache). Scripts on the page are told, and a tag may report a page view of the
-  // address bar as it is at that moment, whatever page address it was given.
   // The daily puzzle's address is the one people share, and the puzzle is no view of the list.
   describe('the daily puzzle', () => {
     it('has nothing of the list\'s view in its address, and Back finds the list as it was left', () => {
@@ -1012,86 +964,32 @@ describe('ViewAddressService', () => {
     })
   })
 
+  // The visitor went to another site and came Back, and the browser had kept the page (its
+  // back/forward cache): what they type from here on is a new step, as on a page loaded again.
   describe('a page the browser shows again as it was left', () => {
-    it('has no view in its address while other scripts hear of it, and has it back right after', fakeAsync(() => {
-      const address = open('?utm_source=newsletter')
-      address.show(changed(address, view => view.query.main = 'heron'))
-      address.show(changed(address, view => view.query.fanArt = true))
-      const entries = bar.entries.length
-
-      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
-      tick()
-
-      expect(bar.search()).toBe('?utm_source=newsletter&find=heron&fanart=on')
-      expect(address.current.query.main).toBe('heron')
-      expect(bar.entries.length).withContext('no step is added for it').toBe(entries)
-      expect(bar.writes.slice(-2)).toEqual([
-        ['replace', '?utm_source=newsletter'], ['replace', '?utm_source=newsletter&find=heron&fanart=on'],
-      ])
-    }))
-
-    it('is left as it is when its address holds no view', fakeAsync(() => {
-      open('?utm_source=newsletter')
-
-      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
-      tick()
-
-      expect(bar.writes).toEqual([])
-    }))
-
-    it('is kept from the other scripts when the browser refuses to change the address', fakeAsync(() => {
-      const address = open()
-      address.show(changed(address, view => view.query.fanArt = true))
-      spyOn(bar, 'write').and.throwError('The operation is insecure.')
-
-      expect(bar.shownAgain()).toBeNull()
-      tick()
-
-      expect(bar.search()).toBe('?fanart=on')
-    }))
-
-    it('is kept from them when the browser drops the change without a word', fakeAsync(() => {
-      const address = open()
-      address.show(changed(address, view => view.query.fanArt = true))
-      spyOn(bar, 'write')
-
-      expect(bar.shownAgain()).toBeNull()
-      tick()
-
-      expect(bar.search()).toBe('?fanart=on')
-    }))
-
-    // A tag names the page the visitor first came from with such a page view, and reads it from
-    // the browser: a card opened in a new tab from a filtered list came from that list.
-    it('is kept from them when the page the visitor first came from is a view of this site', fakeAsync(() => {
-      const address = open()
-      analytics.cameFromView.and.returnValue(true)
-
-      expect(bar.shownAgain()).withContext('at the plain address').toBeNull()
-
-      address.show(changed(address, view => view.query.fanArt = true))
-      expect(bar.shownAgain()).withContext('at a view').toBeNull()
-      tick()
-
-      expect(bar.writes).withContext('the address is not touched for it').toEqual([['push', '?fanart=on']])
-    }))
-
-    it('ends a run of typing: the next letter is a new entry', fakeAsync(() => {
+    it('ends a run of typing: the next letter is a new entry', () => {
       const address = open()
       address.show(changed(address, view => view.query.main = 'he'))
       address.show(changed(address, view => view.query.main = 'her'))
       bar.shownAgain()
-      tick()
       address.show(changed(address, view => view.query.main = 'hero'))
 
       expect(bar.entries).toEqual(['', '?find=her', '?find=hero'])
-    }))
+    })
+
+    it('leaves the address as it is, the view in it', () => {
+      const address = open('?utm_source=newsletter')
+      address.show(changed(address, view => view.query.main = 'heron'))
+      const writes = bar.writes.length
+
+      bar.shownAgain()
+
+      expect(bar.search()).toBe('?utm_source=newsletter&find=heron')
+      expect(bar.writes.length).toBe(writes)
+    })
   })
 
   describe('with the Fan Art Pack filter hidden', () => {
-    /** Everything the service has told Analytics the address is. */
-    const told = () => analytics.pageAddress.calls.allArgs().map(([search]) => search).filter(search => search !== undefined)
-
     beforeEach(() => tryFanArtFilter(false))
 
     it('opens an address that asks for the filter as the same view without it', () => {
@@ -1119,7 +1017,6 @@ describe('ViewAddressService', () => {
 
       expect(bar.writes).toEqual([['replace', '?utm_source=x&find=heron&nest=bowl&lang=de']])
       expect(bar.entries).toEqual(['?utm_source=x&find=heron&nest=bowl&lang=de'])
-      expect(told()).toEqual(['?utm_source=x&find=heron&nest=bowl&lang=de'])
     })
 
     it('opens the filter alone as the plain address', () => {
@@ -1138,7 +1035,6 @@ describe('ViewAddressService', () => {
       navigationEnds()
 
       expect(bar.entries).toEqual(['', '?nest=cavity,ground,platform,wild,none'])
-      expect(told().join(' ')).not.toContain('fanart')
     })
 
     // The tab's earlier entries were made while the site had the filter, and the page was loaded
@@ -1198,7 +1094,6 @@ describe('ViewAddressService', () => {
         expect(bar.index).toBe(2)
         expect(moved.map(view => [view.query.main, view.query.fanArt]))
           .toEqual([['owl', false], ['', false], ['owl', false], ['heron', false]])
-        expect(told().join(' ')).not.toContain('fanart')
       })
 
       it('say nothing when the entry differs from the one before only in the filter', () => {
@@ -1211,28 +1106,14 @@ describe('ViewAddressService', () => {
         expect(bar.entries).toEqual(['?find=heron', '?find=heron'])
       })
     })
-
-    it('has no view in the address while a page that is shown again is announced, the filter\'s parameter neither', fakeAsync(() => {
-      open('?find=heron')
-      navigationEnds()
-      // The page was left with an address from before; the browser shows it again as it was left.
-      bar.entries = ['?utm_source=x&find=heron&fanart=on']
-
-      expect(bar.shownAgain()).toBe('?utm_source=x')
-      tick()
-
-      expect(bar.search()).toBe('?utm_source=x&find=heron')
-    }))
   })
 })
 
 // The question of the rules question page (`/rulings?ask=…`) is a visitor's own words in the address,
-// as the search text is. It is written here and nowhere else, so that what keeps the view from a
-// script that follows the address keeps the question from it too.
+// as the search text is. It is written here and nowhere else, the way the view is.
 describe('ViewAddressService, for the rules question', () => {
   let bar: FakeAddressBar
   let routerEvents: Subject<unknown>
-  let analytics: jasmine.SpyObj<AnalyticsService>
   let navigations: number
 
   const PINK = '?ask=pink%20power'
@@ -1247,13 +1128,10 @@ describe('ViewAddressService, for the rules question', () => {
     bar = new FakeAddressBar(search)
     routerEvents = new Subject()
     navigations = 0
-    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
-    analytics.cameFromView.and.returnValue(false)
     TestBed.configureTestingModule({
       providers: [
         { provide: ADDRESS_BAR, useValue: bar },
-        { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false } },
-        { provide: AnalyticsService, useValue: analytics },
+        { provide: CookiesService, useValue: { getCookie: () => '' } },
         { provide: Router, useValue: { events: routerEvents } },
       ],
     })
@@ -1339,17 +1217,6 @@ describe('ViewAddressService, for the rules question', () => {
     expect(bar.entries).toEqual([''])
   })
 
-  it('has Analytics told the address before it is written', () => {
-    const address = open()
-    arrive('/rulings')
-    analytics.pageAddress.calls.reset()
-    analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))
-    address.ask('pink power')
-
-    expect(analytics.pageAddress).toHaveBeenCalledOnceWith(PINK)
-    expect(bar.search()).toBe(PINK)
-  })
-
   it('is written after the parameters of others and before the view, and a change of view keeps it', () => {
     const address = open('?utm_source=x&find=Osprey')
     arrive('/')
@@ -1429,14 +1296,6 @@ describe('ViewAddressService, for the rules question', () => {
       expect(address.question).toBe('')
     })
 
-    it('tell Analytics the address of the entry at once, as for a view', () => {
-      go('/card/182')
-      analytics.pageAddress.calls.reset()
-      bar.back()
-
-      expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
-    })
-
     // Two entries of the page that differ only in the question. The page never leaves two behind (a
     // question is written in place of its entry); should the history hold them all the same, the
     // router has nothing to do, so nothing but this says that the question is another.
@@ -1463,31 +1322,6 @@ describe('ViewAddressService, for the rules question', () => {
 
       expect(moved).toEqual([])
     })
-  })
-
-  // What a tag would report as a page view of the address bar, were it left as it is.
-  describe('a page the browser shows again as it was left', () => {
-    it('has no question in its address while other scripts hear of it, and has it back right after', fakeAsync(() => {
-      const address = open('?utm_source=newsletter&ask=pink%20power')
-      arrive('/rulings')
-
-      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
-      tick()
-
-      expect(bar.search()).toBe('?utm_source=newsletter&ask=pink%20power')
-      expect(address.question).toBe('pink power')
-      expect(bar.entries.length).toBe(1)
-    }))
-
-    it('is kept from the other scripts when the browser refuses to change the address', fakeAsync(() => {
-      open(PINK)
-      arrive('/rulings')
-      spyOn(bar, 'write').and.throwError('refused')
-
-      expect(bar.shownAgain()).toBeNull()
-      tick()
-      expect(bar.search()).toBe(PINK)
-    }))
   })
 })
 

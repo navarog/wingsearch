@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pithecophaga jefferyi",
+ "common": "Philippine Eagle",
+ "card": {
+  "id": 413,
+  "common": "Philippine Eagle",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 193,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Once the “monkey-eating” eagle, this endangered raptor is more likely to eat flying lemurs and civets.",
+  "power": "Roll all 5 [die]. You may reroll any number of [die], up to 2 times. If at least 3 [rodent] are showing when you stop, draw 2 bonus cards and keep 1. Reset the birdfeeder.",
+  "color": "teal",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Pithecophaga jefferyi.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 5,
+  "lines_to_read": 6,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading is this bird’s: “185. Pithecophaga jefferyi Grant. Monkey-eating Eagle.” in McGregor’s Manual of Philippine Birds (1909), leaves 248 and 249, printed pages 226 and 227. What stands under it is a catalogue’s entry: where the name was printed before, the islands the bird was taken on, the plumage and the measures in the words of Grant, who named the bird, the colours of the eye, bill and feet in Whitehead’s words, a remark of McGregor’s on two specimens, and Grant’s words on the bill and the feet. It tells nothing of how the bird lives, feeds or nests, and most of it is quoted from other writers. It is not cited. The other headings the look names are other birds’ (the Philippine Hawk Eagle, leaf 246; the Philippine Serpent Eagle, leaf 250; a sunbird named for the same collector, leaf 675) and the heading of the genus (leaf 248). So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

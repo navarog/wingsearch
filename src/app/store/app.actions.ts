@@ -11,7 +11,9 @@ export const bonusCardSearch = createAction('[App] Bonus Card Search',
     }>()
 )
 
-export const scroll = createAction('[App] Scroll')
+// The list takes its next cards. `across`: how many cards stand in a row of the list, so that the
+// cards it takes end a whole row. `rowOnly`: no page of cards, only what the last row lacks.
+export const scroll = createAction('[App] Scroll', (list: { across?: number, rowOnly?: boolean } = {}) => list)
 
 export const setLanguage = createAction('[App] Set language',
     props<{

@@ -1,20 +1,17 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { events, leave, visitor } from './analytics-stand-in'
-import { test, expect, tiles, searchBox, expectPath, pressesMissed } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, tiles, firstPage, searchBox, expectPath, pressesMissed } from './fixtures'
 
 // The rules question page (/rulings: a question in plain words, and the closest rulings the site
 // holds) is behind one flag, src/app/store/rules-page.ts. These tests read that flag and hold the
 // build to the state it says:
 //
-// - without the page, the list has no link to it and keeps no room for one: the link to the daily
-//   puzzle has the row between the search panel and the cards alone. Nothing on any page of the
+// - without the page, the list has no door to it and keeps no gap for one: the band at the page's
+//   head has the door "Cards" and the door to the daily puzzle alone. Nothing on any page of the
 //   site leads to the rules question page. Its address, with a question or without, shows the list
 //   at the list's own address: no dialog, no question left in the address, no console error (the
 //   guard of fixtures.ts), and Back leads to where the visitor came from and not round again.
-//   Analytics, for a visitor who accepted it, is told nothing of the question such a link holds.
-// - with the page, the link is back before the puzzle's and the address shows the page;
+// - with the page, its door is back before the puzzle's and the address shows the page;
 //   rules-question.spec.ts has the page's own tests, which run only then.
 //
 // Only the tests of the state the flag says run; the others are skipped until the flag is changed.
@@ -23,6 +20,8 @@ const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 // The puzzle's link as a screen reader names it: its name, what it is and what it does.
 const PUZZLE = 'Birdle Guess today\'s bird Play'
 const OSPREY = 182
+/** How tall the row of the band's doors is: a door's 44px, the 2px the row keeps around the doors and its edge of 2px. */
+const ROW_OF_DOORS = 52
 const ASKED = 'Can the Bronzed Cowbird hold any eggs?'
 
 /** The address without the site's own start: `?find=heron`, `card/182`, or nothing for the list. */
@@ -30,9 +29,10 @@ const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 /** The entries of this tab's history. */
 const entries = (page: Page) => page.evaluate(() => history.length)
 const puzzleLink = (page: Page) => page.getByRole('link', { name: PUZZLE, exact: true })
-const cookieQuestion = (page: Page) => page.getByRole('region', { name: QUESTION })
-/** What stands in the row between the search panel and the cards, by its element. */
-const row = (page: Page) => page.locator('.list-links > *').evaluateAll(parts => parts.map(part => part.tagName.toLowerCase()))
+/** What stands in the row of the band's doors, by its element: the band's own door "Cards" is the link itself. */
+const row = (page: Page) => page.locator('app-site-band nav.doors > *').evaluateAll(parts => parts.map(part => part.tagName.toLowerCase()))
+/** The door "Cards", which is the band's own. */
+const cardsDoor = (page: Page) => page.locator('app-site-band nav.doors > a.door')
 
 /**
  * Everything in the page as it stands that leads to the rules question page or speaks of it: a link
@@ -58,39 +58,46 @@ const leads = (page: Page) => page.evaluate(() => {
 test.describe('without the rules question page', () => {
   test.skip(RULES_PAGE, 'the site has the page: its own tests run instead (rules-question.spec.ts)')
 
-  // The cookie question is answered, so that it is not what a test reads. The tests of a first
-  // visit take the answer away again.
+  // A browser that still holds an answer to the cookie question the site once asked. The tests of
+  // a first visit take it away again.
   test.beforeEach(async ({ context, baseURL }) => {
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   })
 
-  test('the list has no link to it and no room for one: the puzzle\'s link has the row alone, as it was', async ({ page, isMobile }) => {
+  test('the list has no door to it and no gap for one: the band has "Cards" and the puzzle\'s door alone', async ({ page, isMobile }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => document.fonts.ready)
 
-    expect(await row(page)).toEqual(['app-daily-link'])
+    expect(await row(page)).toEqual(['a', 'app-daily-link'])
     await expect(page.getByRole('link', { name: /Rules question/ })).toHaveCount(0)
     expect(await leads(page)).toEqual([])
 
-    // The puzzle's link: its words, its symbol, its size and where it leads.
+    // The puzzle's door: its words, its size and where it leads.
     const link = puzzleLink(page)
     await expect(link).toBeVisible()
     await expect(link).toBeInViewport({ ratio: 1 })
     await expect(link).toHaveAttribute('href', '/wingsearch/birdle')
-    const symbol = await link.locator('img').evaluate((img: HTMLImageElement) =>
-      ({ file: img.getAttribute('src'), drawn: img.complete && img.naturalWidth > 0, wide: img.width, high: img.height }))
-    expect(symbol).toEqual({ file: 'assets/icons/png/die.webp', drawn: true, wide: 20, high: 20 })
+    await expect(link.locator('.name')).toHaveText('Birdle')
+    // What the puzzle is stands beside its name where the window has the room, which a phone has not.
+    if (isMobile) await expect(link.getByText('Guess today\'s bird')).not.toBeInViewport()
+    else await expect(link.getByText('Guess today\'s bird')).toBeInViewport({ ratio: 1 })
     const box = await link.boundingBox()
-    // As tall as it was beside the other link, and as wide as its own words make it.
-    expect(box.height).toBe(36)
-    expect(Math.abs(box.width - 253.8), `the link is ${box.width}px wide`).toBeLessThan(3)
-    // In the middle of the page, one line of it, and the row is no taller than that line needs.
-    const view = page.viewportSize()
-    expect(Math.abs(box.x + box.width / 2 - view.width / 2), 'how far the link\'s middle is from the page\'s').toBeLessThan(1)
-    const rowBox = await page.locator('.list-links').boundingBox()
-    expect(rowBox.height, 'the row\'s height').toBe(isMobile ? 48 : 52)
+    const cards = await cardsDoor(page).boundingBox()
+    const doors = await page.locator('app-site-band nav.doors').evaluate(nav => {
+      const [box, style] = [nav.getBoundingClientRect(), getComputedStyle(nav)]
+      const edge = (side: string) => parseFloat(style.getPropertyValue(`border-${side}-width`)) + parseFloat(style.getPropertyValue(`padding-${side}`))
+      return { left: box.left + edge('left'), right: box.right - edge('right'), height: box.height }
+    })
+    // A finger's height, and the two doors share the row between them: no door's width is left empty.
+    expect(box.height).toBeGreaterThanOrEqual(44)
+    expect(Math.abs(box.width - cards.width), `the doors are ${cards.width} and ${box.width}px wide`).toBeLessThan(1)
+    expect(Math.abs(cards.x - doors.left), 'the first door begins where the row does').toBeLessThan(1)
+    expect(Math.abs(box.x - (cards.x + cards.width)), 'the puzzle\'s door follows "Cards" directly').toBeLessThan(1)
+    expect(Math.abs(box.x + box.width - doors.right), 'the puzzle\'s door ends where the row does').toBeLessThan(1)
+    expect(doors.height, 'the row\'s height').toBe(ROW_OF_DOORS)
     // The cards start under it, on the first screen.
+    const view = page.viewportSize()
     const card = await tiles(page).first().boundingBox()
     expect(card.y).toBeGreaterThanOrEqual(box.y + box.height)
     expect(card.y).toBeLessThan(view.height)
@@ -108,7 +115,7 @@ test.describe('without the rules question page', () => {
     }
 
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await look('the list')
     // The footer is the last thing of the list's page (a card has a `.footer` of its own, which is not it).
     await page.locator('app-root > footer').scrollIntoViewIfNeeded()
@@ -162,7 +169,7 @@ test.describe('without the rules question page', () => {
       await expect(tiles(page).first()).toBeVisible()
       await expect.poll(() => address(page)).toBe(list)
       await expect(searchBox(page)).toHaveValue(search)
-      if (!search) await expect(tiles(page)).toHaveCount(18)
+      if (!search) await expect(tiles(page)).toHaveCount(firstPage(page))
       // No dialog, the page's or any other, and the list's title in the tab.
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await expect(page).toHaveTitle(HOME_TITLE)
@@ -191,7 +198,7 @@ test.describe('without the rules question page', () => {
   // site wrote it while it had the page.)
   test('Back onto an entry of the open page that holds its address shows the list too, and goes round nothing', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => history.pushState(history.state, '', 'rulings?ask=pink%20power'))
     await tiles(page).first().click()
     await expect(page.getByRole('dialog')).toBeVisible()
@@ -202,7 +209,7 @@ test.describe('without the rules question page', () => {
     await page.goBack()
     await expect(page.getByRole('dialog')).toHaveCount(0)
     await expect.poll(() => address(page)).toBe('')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.waitForTimeout(600)
     expect(address(page)).toBe('')
     await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -216,76 +223,45 @@ test.describe('without the rules question page', () => {
     await expect.poll(() => address(page)).toBe('')
     await page.goBack()
     await expect.poll(() => address(page)).toBe('')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.getByRole('dialog')).toHaveCount(0)
     expect(await entries(page)).toBe(length)
   })
 
-  // The question in an old link is a visitor's words, as it was while the site had the page, and the
-  // tag reads the address of the page it is started on. So for a visitor who accepted Analytics the
-  // tag is answered by a stand-in here (analytics-stand-in.ts), and nothing it is told or asked may
-  // hold a word of the question.
-  test('an old link with a question tells Analytics nothing of the question', async ({ browser, baseURL }) => {
-    const WORD = 'zzyzxq'
-    const told = await visitor(browser, baseURL, 'granted')
-    const { page } = told
-    await page.goto(`./rulings?ask=${WORD}%20pile%20${WORD}&find=heron`)
-    await expect(tiles(page).first()).toBeVisible()
-    await expect.poll(() => address(page)).toBe('?find=heron')
-    await expect(page.getByRole('dialog')).toHaveCount(0)
-    await expect.poll(() => events(told)).toContain('page_view')
-    // An event of the list's own, sent from the address the list now has.
-    await tiles(page).first().click()
-    await expect(page.getByRole('dialog')).toBeVisible()
-    await expect.poll(() => events(told)).toContain('Bird detail')
-
-    expect(told.attempts.length, 'requests to an analytics host').toBeGreaterThan(1)
-    for (const url of told.attempts) expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(/zzyzxq|pile|ask=/)
-    for (const referrer of told.referrers) expect(referrer, 'the Referer header of a request to an analytics host').not.toContain('?')
-    for (const hit of told.hits)
-      for (const [key, value] of hit) expect(value, `${hit.get('en')}: ${key}`).not.toMatch(/zzyzxq|pile|ask=/)
-    await leave(told)
-  })
-
-  // A first visit: the cookie question is in the room under the search panel from 850px, and above
-  // the row on a phone. The puzzle's link, now alone in its row, and the question's two buttons each
-  // take their own presses, at the middle and just inside either end; the link is under the question
-  // and the cards under the link, on the first screen.
+  // A first visit: the two doors, the puzzle's and "Cards", each take their own presses, at the
+  // middle and just inside either end, and the cards are under the doors, on the first screen.
+  // Nothing is asked.
   const FIRST_VISIT: [number, number, boolean][] = [[1280, 800, false], [900, 800, false], [390, 844, true]]
   for (const [width, height, phone] of FIRST_VISIT)
-    test(`on a first visit at ${width}x${height} the puzzle's link, alone in its row, is clear of the cookie question and takes its own presses`, async (
+    test(`on a first visit at ${width}x${height} the puzzle's door, alone beside "Cards", takes its own presses, and nothing is asked`, async (
       { page, context, isMobile },
     ) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await context.clearCookies()
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await expect(cookieQuestion(page)).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
+      await expect(page.locator('app-consent')).toHaveCount(0)
       await page.evaluate(() => document.fonts.ready)
 
-      expect(await row(page)).toEqual(['app-daily-link'])
+      expect(await row(page)).toEqual(['a', 'app-daily-link'])
       expect(await leads(page)).toEqual([])
-      await expect(cookieQuestion(page)).toBeInViewport({ ratio: 1 })
       await expect(puzzleLink(page)).toBeInViewport({ ratio: 1 })
-      const asked = await cookieQuestion(page).boundingBox()
       const link = await puzzleLink(page).boundingBox()
       const card = await tiles(page).first().boundingBox()
-      expect(link.y, 'the link starts below the question').toBeGreaterThanOrEqual(asked.y + asked.height)
-      expect(card.y, 'the first card starts below the link').toBeGreaterThanOrEqual(link.y + link.height)
+      expect(card.y, 'the first card starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
       expect(card.y, 'the first card starts on the first screen').toBeLessThan(height)
-      expect(link.height).toBe(36)
-      expect(Math.abs(link.x + link.width / 2 - width / 2), 'how far the link\'s middle is from the page\'s').toBeLessThan(1)
+      expect(link.height).toBeGreaterThanOrEqual(44)
 
-      // Three presses each: the link and the question's two buttons.
-      expect(await pressesMissed(page, '.list-links a, app-consent button.choice')).toEqual({ tried: 9, missed: [] })
+      // Three presses each: the two doors.
+      expect(await pressesMissed(page, 'app-site-band nav.doors a')).toEqual({ tried: 6, missed: [] })
       expect(await context.cookies()).toEqual([])
 
-      // The link leads to the puzzle, where the question is still to be answered.
+      // The link leads to the puzzle, where nothing is asked either.
       await puzzleLink(page).click()
       await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
       await expectPath(page, 'birdle')
-      await expect(cookieQuestion(page)).toHaveCount(1)
+      await expect(page.locator('app-consent')).toHaveCount(0)
     })
 })
 
@@ -296,10 +272,10 @@ test.describe('with the rules question page', () => {
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   })
 
-  test('the list links to it, before the puzzle\'s link, and its address shows the page with the question', async ({ page }) => {
+  test('the band has a door to it, before the puzzle\'s, and its address shows the page with the question', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
-    expect(await row(page)).toEqual(['app-ruling-finder-link', 'app-daily-link'])
+    await expect(tiles(page)).toHaveCount(firstPage(page))
+    expect(await row(page)).toEqual(['a', 'app-ruling-finder-link', 'app-daily-link'])
     await expect(page.getByRole('link', { name: /Rules question\?/ })).toBeVisible()
     await expect(puzzleLink(page)).toBeVisible()
 

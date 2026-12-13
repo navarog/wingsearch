@@ -12,8 +12,8 @@ import { BonusCard } from '../../store/app.interfaces'
 
 const bonuses = initialState.bonusCards as BonusCard[]
 
-// The rulings in a bonus card's dialog. The card, the carousel and the Material parts are left
-// unrendered; the pipes are real, because the texts are built out of them.
+// The rulings on a bonus card's page, and where the page's parts stand. The card, the bar, the head
+// and the Material parts are left unrendered; the pipes are real, because the texts are built out of them.
 describe('BonusCardDetailComponent', () => {
   let fixture: ComponentFixture<BonusCardDetailComponent>
   const data: { card: BonusCard } = { card: null }
@@ -41,7 +41,9 @@ describe('BonusCardDetailComponent', () => {
     const el = open(anatomist)
     const drawn = Array.from(el.querySelectorAll<HTMLElement>('.rulings .ruling'))
 
-    expect(el.querySelector('.rulings h2').textContent).toBe('Official rulings')
+    expect(el.querySelector('.rulings h3').textContent).toBe('Official rulings')
+    // The heading follows the heading of the container the rulings stand in.
+    expect(el.querySelector('.rulings').closest('section').querySelector('h2').id).toBe('page-card-title')
     expect(drawn.length).toBe(anatomist.rulings.length)
     expect(drawn.length).toBeGreaterThan(1)
     drawn.forEach((ruling, index) => {
@@ -75,7 +77,7 @@ describe('BonusCardDetailComponent', () => {
   })
 
   // The note on a card's texts that are not a printed edition's (translation-note.component.spec.ts
-  // has what it says). Here: which cards have it, where it stands in the dialog, and what "Show the
+  // has what it says). Here: which cards have it, where it stands on the page, and what "Show the
   // English text" does. The card is the site's own with a made-up German laid over it.
   describe('the note on texts that are not a printed edition\'s', () => {
     const note = (el: HTMLElement) =>
@@ -85,8 +87,13 @@ describe('BonusCardDetailComponent', () => {
       ...anatomist, 'Bonus card': 'Anatom', Condition: 'Vögel mit Körperteilen im Namen', Note: 'Ein Eintrag des Anhangs.',
       translated: ['Bonus card', 'Condition', 'Note'], m: ['Condition', 'Note'],
     }
-    const order = (el: HTMLElement) => Array.from(el.querySelector('.card-wrapper').children)
-      .map(part => part.tagName === 'DIV' ? part.className.split(' ')[0] : part.tagName.toLowerCase())
+    // What the container "Card" holds beside the bar and the head, in the order of the page: the
+    // card in its column, and beside it the appendix entry, the note and the rulings.
+    const order = (el: HTMLElement) =>
+      Array.from(el.querySelectorAll('.card-box :is(.card-content, .note, app-translation-note, .rulings)'))
+        .map(part => part.tagName === 'DIV' ? part.className.split(' ')[0] : part.tagName.toLowerCase())
+    const columns = (el: HTMLElement) => Array.from(el.querySelector('.card-box > .cols').children)
+      .map(column => [column.className, Array.from(column.children).map(part => part.className.split(' ')[0])])
 
     it('is on no bonus card that is printed throughout, in English or in another language', () => {
       for (const card of bonuses) {
@@ -95,25 +102,33 @@ describe('BonusCardDetailComponent', () => {
       }
       const el = open({ ...mixed, m: undefined })
       expect(note(el)).toBeNull()
-      expect(el.querySelector('.card-wrapper').hasAttribute('data-names')).toBeFalse()
+      expect(el.querySelector('.sheet').hasAttribute('data-names')).toBeFalse()
+      expect(el.querySelector('[data-names]')).toBeNull()
     })
 
     it('stands under the card\'s texts and before its rulings, and nothing is added to the card', () => {
       const el = open(mixed)
       expect(order(el)).toEqual(['card-content', 'note', 'app-translation-note', 'rulings'])
+      // The card has its column to itself, and what it says in words stands in the column beside it.
+      expect(columns(el)).toEqual([['rail', ['card-wrapper']], ['rest', ['how', 'rulings']]])
+      expect(Array.from(el.querySelector('.how').children).map(part => part.localName)).toEqual(['div', 'app-translation-note'])
       expect(note(el).card).toBe(mixed)
       expect(note(el).english).toBeFalse()
       expect(el.querySelector('.card-content').children.length).toBe(1)
+      expect(el.querySelector('.card-wrapper').children.length).toBe(1)
     })
 
     it('stands right under a card that has no appendix entry, and the rulings follow it where they stand', () => {
       const el = open({ ...mixed, Note: null, translated: ['Bonus card', 'Condition'], m: ['Condition'] })
       expect(order(el)).toEqual(['card-content', 'app-translation-note', 'rulings'])
-      expect(note(el).classList).toContain('alone')
-      // Without the note the rulings are drawn up to the card; with it they follow the note.
-      expect(el.querySelector('.rulings').classList).not.toContain('negative-margin')
+      // The note has the part of the card's texts to itself, with no heading over it.
+      expect(Array.from(el.querySelector('.how').children)).toEqual([note(el)])
+      expect(columns(el)).toEqual([['rail', ['card-wrapper']], ['rest', ['how', 'rulings']]])
+      // Without the note and without an entry no such part is drawn, and the rulings begin the column beside the card.
       fixture.destroy()
-      expect(open({ ...anatomist, Note: null }).querySelector('.rulings').classList).toContain('negative-margin')
+      const plain = open({ ...anatomist, Note: null })
+      expect(plain.querySelector('.how')).toBeNull()
+      expect(columns(plain)).toEqual([['rail', ['card-wrapper']], ['rest', ['rulings']]])
     })
 
     it('shows the named texts in English in place when asked, says that they are English, and leaves the printed ones', () => {

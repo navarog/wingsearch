@@ -585,8 +585,8 @@ test('the service worker fetches the fonts of the first screen with every versio
   const files_ = group.resources.files;
   assert.deepEqual(files_.filter(f => !declared.has(f)), [], 'not a font file that an @font-face of the site names');
   assert.equal(new Set(files_).size, files_.length);
-  // One upright Latin file of each text family, and the icons: without these the first screen
-  // falls back to system fonts and spells out its icons.
+  // One upright Latin file of each text family, and the icons: without these the first screen and
+  // the first card fall back to system fonts, and the first screen spells out its icons.
   for (const needed of ['jost-latin-wght-normal.woff2', 'open-sans-latin-wdth75-400-normal.woff2', 'pangolin-latin-400-normal.woff2', 'material-icons.woff2']) {
     assert.ok(files_.includes(`/media/${needed}`), `${needed} is not in the first-screen-fonts group`);
   }
@@ -1026,9 +1026,6 @@ const NO_GENERIC_LEFT = [
   ['src/app/bird-card/bird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
   ['src/app/hummingbird-card/hummingbird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
   ['src/app/daily/daily-reveal.component.scss', 'Yellowtail, Arial, Helvetica'],
-  // The chip of a chosen bonus card. Its label is set by Material's own list, which names the
-  // property (src/styles.scss): e2e/script-fonts.spec.ts reads a Japanese name on such a chip.
-  ['src/app/search/search.component.scss', 'Pangolin'],
 ];
 function noGenericLists(text, file) {
   const found = [];

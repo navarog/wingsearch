@@ -170,7 +170,8 @@ test('the link is in the shell\'s template only where the flag says so, and in n
   assert.doesNotMatch(rest, /<app-ruling-finder/, 'the link or the page itself is drawn outside the flag\'s `@if`')
   assert.doesNotMatch(rest, /(routerLink|href|applink)\]?="[^"]*\brulings\b/,
     'the shell writes a link to the page\'s address outside the flag\'s `@if`')
-  assert.match(rest, /<div class="list-links">\s*<app-daily-link><\/app-daily-link>\s*<\/div>/, 'the puzzle\'s link has the row with it')
+  assert.match(rest, /<app-site-band>\s*<app-daily-link><\/app-daily-link>\s*<\/app-site-band>/,
+    'the puzzle\'s link is the one door the shell hands the band without the flag')
 
   // No other template draws the link or writes a link to the page's address.
   const templates = filesUnder('src/app').filter(file => file.endsWith('.html') && file !== SHELL)
@@ -204,7 +205,7 @@ test('what the flag hides is kept for the day it is set', () => {
   const link = read(LINK)
   const sentence = (link.match(/appSentence="([^"]*)"/) || [])[1]
   assert.ok(sentence, 'the link\'s template no longer says its words with `appSentence`')
-  assert.match(link, /appAnalyticsEvent="[^"]+"/, 'the link\'s analytics event')
+  assert.match(link, /appCount="rules-link"/, 'the link\'s name for the count')
   const languages = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(file => file.endsWith('.json'))
   assert.ok(languages.length > 0, 'no language file was found')
   for (const language of languages) {

@@ -1,0 +1,96 @@
+{
+ "bird": "Lophophanes cristatus",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "all-year",
+   "words": "a resident species in the old forests of Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "it breeds sparingly in several districts of Holland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "the pine-forests of Scandinavia",
+   "fact": "map7"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "the pine-forests of Scandinavia",
+   "fact": "map7"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "It inhabits the pine-forests of Scandinavia and Russia",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "In Germany and in the higher districts of France",
+   "fact": "map4"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "In Germany and in the higher districts of France",
+   "fact": "map4"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "in Spain",
+   "fact": "map5"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "lives",
+   "words": "it is also frequent in Portugal",
+   "fact": "map6"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "should occasionally visit England",
+   "why": "the book has the bird there only as an occasional visitor, a straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "it is resident in Normandy",
+   "why": "no area of the map’s set has that name; France, of which it is a part, is filled for other words of the book",
+   "fact": "nd2"
+  },
+  {
+   "words": "up to about 64° N. lat.; and eastward it can be traced as far as the valleys of the Don and the Volga",
+   "why": "limits of the range in the north and the east: a line of latitude and the valleys of two rivers; the map draws whole areas and no such line",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the Jura, Alps, Carpathians, and other ranges down to the Balkans",
+   "why": "ranges of mountains, and a limit (“down to”); no area of the map’s set has one of these names",
+   "fact": "nd4"
+  },
+  {
+   "words": "it does not go far into Italy",
+   "why": "a limit: the book says only that the range ends not far inside this land",
+   "fact": "nd5"
+  },
+  {
+   "words": "In some parts of the Lower Pyrenees",
+   "why": "a range of mountains; no area of the map’s set has that name",
+   "fact": "nd6"
+  },
+  {
+   "words": "in the vicinity of Gibraltar",
+   "why": "the neighbourhood of one place, and no area of the map’s set has that name; Spain, the country the book speaks of there, is filled",
+   "fact": "nd7"
+  }
+ ]
+}

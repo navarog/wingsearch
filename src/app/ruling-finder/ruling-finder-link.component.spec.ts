@@ -6,7 +6,6 @@ import { Store } from '@ngrx/store'
 import { BehaviorSubject, Subject, of } from 'rxjs'
 import { RulingFinderLinkComponent } from './ruling-finder-link.component'
 import { RulingFinderComponent, RulingFinderPlace } from './ruling-finder.component'
-import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
 import { HOME_TITLE } from '../display/display.component'
 import { selectUrl } from '../store/router'
@@ -66,14 +65,12 @@ describe('RulingFinderLinkComponent', () => {
     navigations = 0
     opened = []
     navigate = jasmine.createSpy('navigate')
-    const analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
     TestBed.configureTestingModule({
       providers: [
         { provide: Store, useValue: { select: (s: unknown) => s === selectUrl ? url$ : of(undefined) } },
         { provide: Router, useValue: { navigate, events: routerEvents } },
         { provide: ADDRESS_BAR, useValue: bar },
-        { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false } },
-        { provide: AnalyticsService, useValue: analytics },
+        { provide: CookiesService, useValue: { getCookie: () => '' } },
         { provide: Dialog, useValue: {
           get afterAllClosed() { return allClosed$ || of(undefined) },
           open: (component: unknown, config: any) => {
@@ -115,6 +112,29 @@ describe('RulingFinderLinkComponent', () => {
     go('/card/182')
 
     expect(opened.length).toBe(0)
+  })
+
+  // The link is a door of the band at the page's head, and its template says of it what the band
+  // says of its own door: that it is the door of the page a visitor is on.
+  it('says that it leads to the page a visitor is on exactly while the address is the rules question page', () => {
+    const link = start()
+    expect(link.onPage()).toBe(false)
+
+    go('/rulings')
+    expect(link.onPage()).toBe(true)
+
+    go('/card/182')
+    expect(link.onPage()).toBe(false)
+
+    back()
+    expect(link.onPage()).toBe(true)
+
+    go('/')
+    expect(link.onPage()).toBe(false)
+  })
+
+  it('says so from the start on a page that is opened at the rules question page\'s address', () => {
+    expect(start('/rulings', PINK).onPage()).toBe(true)
   })
 
   it('opens the dialog when the address becomes the rules question page, with the cursor in the box', () => {

@@ -2,7 +2,7 @@
 // Makes every picture of the site's logo from the logo's drawing: the icons of the installed app
 // and the tab's icon. The drawing is scripts/images/logo.svg, a square ground and a few flat shapes
 // on it: a round bird sitting on a search field. It was drawn as code by an AI model for this site
-// in December 2026 (README.md, "Special thanks", has the whole sentence).
+// in December 2026 (README.md, "Pictures made by an AI model", has the whole sentence).
 //
 //   node scripts/images/pwa-icons.mjs           writes the files into src/assets/icons/pwa/ and src/favicon.ico
 //   node scripts/images/pwa-icons.mjs --check   writes nothing; fails on a file that is not what this makes

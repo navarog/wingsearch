@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chaetura vauxi",
+ "common": "Vaux's Swift",
+ "card": {
+  "id": 238,
+  "common": "Vaux's Swift",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 31,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "William Sansom Vaux was a wealthy mineralogist and naturalist.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Chaetura vauxi.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 9,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading is this bird’s: “C. vaux’i. … Vaux’s Swift.” in Coues’s Key to North American Birds (1903), vol. 2, leaf 40, lines 26 to 31. What stands under it is the entry of a key, six lines: whom the bird is named for, how it differs from the Chimney Swift (paler, the rump and upper tail-coverts lighter, the throat whitish, smaller), three measures, one sentence of where it is found, and two sentences that say its nest and eggs are as the common species’ and that it still uses hollow trees and begins to use chimneys. It is the short entry of a book that gives other birds an account, and no account. The other lines are no account either: “Swifts.” on leaf 35 of the same volume opens the family’s text; the lines in Godman’s Biologia Centrali-Americana (leaves 384 and 385) are a catalogue’s entry (older names, a Latin diagnosis, measures, where it is found and a few lines against its nearest kin); the line in Sclater and Salvin’s Exotic Ornithology (leaf 219) is one line of a list of the genus; “Swift.” in Cassin (leaf 477) is the second line of the Chimney Bird’s heading on a leaf of his synopsis; “Swift),” in the British Museum’s Catalogue, vol. 21 (leaf 407), is a collector’s name in a list of skins. The bird is written without a book, and the entry is not cited."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

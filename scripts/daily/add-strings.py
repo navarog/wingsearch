@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds the daily puzzle's interface strings to the translation workbooks.
+"""Adds the daily puzzle's interface strings to the translation workbooks, and takes out the retired ones.
 
 The workbooks are binary and several branches edit them, so this change is made by a script that
 can be run again rather than by hand: on a newer master, discard this branch's copies of
@@ -9,18 +9,24 @@ i18n/*.xlsx and src/assets/data/i18n/*.json, take master's, and run this once mo
     scripts/daily/add-strings.py --check    # report what is missing, write nothing
 
 The strings are the ones the code shows: scripts/daily/list-strings.mjs reads them from
-src/app/daily/daily-words.ts and daily-route.ts (it needs Node 22). The script does three things,
+src/app/daily/daily-words.ts and daily-route.ts (it needs Node 22). The script does four things,
 each a no-op when already done:
 
+  0. takes the rows of the sentences that retired.json lists out of the Other sheet of the template
+     and of every language workbook, with whatever a translator wrote in them (the step is
+     scripts/plates/add-strings.py's own function);
   1. appends the strings that i18n/template.xlsx lacks to its Other sheet (the English text is the
      key; the Translated cell is left empty);
   2. runs scripts/transform/sync-i18n-sheets.py, which copies the template's new Other rows into
      every language workbook;
   3. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
 
-It only ever adds, and it writes no translation: a string nobody has translated is shown in
+It writes no translation: a string nobody has translated is shown in
 English, so the page works in every language at once. A sentence with a place in it, such as
 `Guess {n} of {limit}`, keeps the place as it is in a translation.
+A sentence that is reworded gets a new key, never a new meaning under the old one: the code shows
+the new key, which step 1 adds, and the old key is listed in retired.json with why and leaves by
+step 0, because its translations would say what the page no longer says.
 Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
 the two tools of scripts/i18n, which read the workbooks into the translation memory and build
 the language files from it.
@@ -47,6 +53,19 @@ def load_sync():
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def load_plates():
+    """scripts/plates/add-strings.py as a module: it knows how to take a row out of a workbook."""
+    spec = importlib.util.spec_from_file_location('plates_add_strings', os.path.join(os.path.dirname(HERE), 'plates', 'add-strings.py'))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def retired_strings():
+    with open(os.path.join(HERE, 'retired.json'), encoding='utf-8') as f:
+        return list(json.load(f)['strings'])
 
 
 def daily_strings():
@@ -98,7 +117,17 @@ def main():
     args = parser.parse_args()
 
     sync = load_sync()
-    drift = add_to_template(sync, daily_strings(), args.check)
+    strings, retired = daily_strings(), retired_strings()
+    both = [string for string in retired if string in strings]
+    if both:
+        raise SystemExit(f'retired.json lists as retired what the puzzle still shows: {both}')
+    drift = False
+    if retired:
+        plates = load_plates()
+        workbooks = sorted(os.path.join(sync.I18N, name) for name in os.listdir(sync.I18N) if name.endswith('.xlsx'))
+        for path in workbooks:
+            drift = plates.retire(sync, path, retired, args.check) or drift
+    drift = add_to_template(sync, strings, args.check) or drift
 
     sync_script = [sys.executable, os.path.join(TRANSFORM, 'sync-i18n-sheets.py')]
     if args.check:

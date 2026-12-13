@@ -297,7 +297,7 @@ CASES = (
     ('a card whose name of three words is asked by two', 399, 'Phasianus versicolor', (((70, 276, 11, 4), (71, 276, 5, 2)),)),
     ('the species that card is not asked by: another card\'s own name', 503, 'Phasianus colchicus', (((104, 2, 14, 5), (104, 3, 6, 2)),)),
     ('a name in double quotes', 91, '"Corvus corax"', (((120, 30, 16, 6), (121, 30, 3, 1)),)),
-    ('a name that waits for a person\'s yes', 22, 'Tyto furcata', (((60, -200, 9, 3), (61, -200, 4, 2)),)),
+    ('a name that waits for a person\'s yes', 657, 'Oressochen jubatus', (((60, -200, 9, 3), (61, -200, 4, 2)),)),
     ('a name joined for a region alone: squares inside the region, on its edge and outside it', 272, 'Taeniopygia guttata',
      (REGION_INSIDE + REGION_EDGE_IN + REGION_EDGE_OUT + REGION_OUT,)),
     ('a card whose other name lies in a second file: its own name', 201, 'Picoides borealis',
@@ -413,7 +413,7 @@ NAMES_LIST = (
     ('Picoides inventa', 'Picidae'),
     ('Astur cooperii', 'Accipitridae'),                      # card 95, which `codes` has no line for, under the name that
                                                              # a request that follows the full one asks
-    ('Tyto furcata', 'Tytonidae'),                           # card 22, whose only lines in `codes` wait for a person's yes
+    ('Oressochen jubatus', 'Anatidae'),                      # card 657, whose only lines in `codes` wait for a person's yes
     ('Melanerpes formicivorus', 'Picidae'),                  # a card that `codes` has lines for
     ('Melanerpes fictus', 'Picidae'),
     ('Avis ignota', 'Fictidae'),                             # a name of no card, in no card's genus

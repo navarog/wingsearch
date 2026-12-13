@@ -27,6 +27,37 @@ test('every sentence of the daily puzzle is a row of every language file', () =>
   }
 })
 
+// A sentence that is reworded gets a new key, and its old key leaves the sheets:
+// scripts/daily/retired.json lists it with why, and add-strings.py takes its row out of every
+// workbook. Two went that way when Google Analytics and the cookie question left the site (asked on
+// 12 Dec 2026): where the results are kept, which also spoke of an answer about cookies, and what
+// Google Analytics was told of a game. Nothing but the count without cookies hears of a game, and
+// the two sheets say where the results are kept and what that count is told, and nothing else of counting.
+test('a sentence the puzzle shows no more is in no language file, in no translation memory and nowhere in the puzzle; its two sheets name no Google Analytics and no answer about cookies', () => {
+  const retired = JSON.parse(read('scripts/daily/retired.json')).strings
+  const gone = Object.keys(retired)
+  assert.equal(gone.length, 2)
+  const files = readdirSync(join(root, 'src/app/daily')).filter(name => /\.(ts|html)$/.test(name)).map(name => `src/app/daily/${name}`)
+  for (const text of gone) {
+    assert.ok(retired[text], `no reason for retiring: ${text}`)
+    assert.ok(!strings.includes(text), `the puzzle still shows: ${text}`)
+    for (const language of languages)
+      assert.ok(!(text in JSON.parse(read(`src/assets/data/i18n/${language}`)).other), `${language} still has the row "${text}"; run scripts/daily/add-strings.py`)
+    for (const memory of readdirSync(join(root, 'i18n/tm')).filter(name => name.endsWith('.jsonl')))
+      assert.ok(!read(`i18n/tm/${memory}`).includes(JSON.stringify(text)), `i18n/tm/${memory} still has a line for "${text}"; run scripts/daily/add-strings.py`)
+    const escaped = text.replaceAll('\'', '\\\'')
+    assert.deepEqual(files.filter(file => read(file).includes(text) || read(file).includes(escaped)), [], `still written: ${text}`)
+  }
+  // The new key of the first, and the sentence about the count without cookies, word for word.
+  assert.ok(strings.includes('Your results and streak are kept in this browser.'))
+  assert.ok(strings.includes('Counted without cookies: a guess\'s number and result, how a game ended. No bird, nothing typed.'))
+  // No sentence of the puzzle names Google or Analytics, or speaks of an answer or of accepting.
+  assert.deepEqual(strings.filter(text => /google|analytics|accept|whatever you answered|cookies you/i.test(text)), [])
+  // And the puzzle's code keeps no mark of what was sent: the field `e` of a day's record is neither written nor read.
+  const progress = read('src/app/daily/daily-progress.ts').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  assert.doesNotMatch(progress, /\bSENT\b|\.e\b|\be\??:\s*number/, 'daily-progress.ts names the field of the events, or its bits')
+})
+
 // A sentence with a place in it is filled in after it is translated. A translation that lost the
 // place, or spelt it another way, would print the braces.
 test('a translation keeps the places of its sentence', () => {

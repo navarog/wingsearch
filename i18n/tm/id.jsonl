@@ -1961,7 +1961,6 @@
 {"kind":"ui","en":"About this map","t":"Tentang peta ini","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Tentang teks ini","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Tentang terjemahan ini","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Terima","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Diadaptasi (dipotong sesuai kartu) dari pindaian oleh {author} di bawah {licence}.","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Additional Asian Avians","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"changed"}
 {"kind":"ui","en":"Additional related rulings","t":"Ketetapan aturan terkait tambahan","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
@@ -2019,7 +2018,6 @@
 {"kind":"ui","en":"Conservation","t":"Konservasi","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Penanda benua","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Berkontribusi untuk bahasamu","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Pengaturan cookie","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Disalin. Tempel di mana saja sesukamu.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Tidak dapat menyalin. Pilih teks di bawah dan salin.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Jumlah di semua burung","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
@@ -2027,7 +2025,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Jumlah di semua kolibri","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Dibuat dengan 🖤 oleh {name}","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritis: nama Daftar Merah untuk spesies dengan risiko yang sangat tinggi untuk punah di alam liar.","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Tolak","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Digambar oleh Robbie dengan bantuan {name}","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Setiap batang adalah panjang dari sebuah buku, diletakkan pada satu penggaris.","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Setiap tebakan mendapat tujuh kotak yang membandingkannya dengan burung hari ini: habitat, makanan, sarang, rentang sayap, poin, telur, dan warna kekuatan.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
@@ -2090,8 +2087,6 @@
 {"kind":"ui","en":"How the map is made","t":"Bagaimana peta dibuat","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Cara bermain","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Cara bermain {name}","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Jika kamu menerima, Google Analytics menghitung kunjungan dan fitur mana yang digunakan. Pengaturan bahasa dan ekspansimu tetap disimpan dalam cookie di perangkat ini, apa pun pilihanmu.","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Jika kamu menerima cookie, Google Analytics mencatat bahwa kamu membuka teka-teki hari ini, nomor setiap tebakan, dan apakah kamu berhasil memecahkannya, menyerah, atau membagikannya. Nama burung atau apa pun yang kamu ketik tidak pernah dikirim.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Dengan kata-kata sederhana, dalam bahasa Inggris. Sebutkan nama kartu jika tentang satu kartu.","from":"machine","by":"haiku","run":"2026-12-05-id-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Dalam kata-kata buku","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Dalam permainan","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
@@ -2125,7 +2120,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Dicari, dan tidak ditemukan:","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Biaya makanan terendah","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Terima kasih banyak sebelumnya!","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Boleh kami menghitung kunjunganmu?","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Selengkapnya tentang dukungan bahasa","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Telur terbanyak","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Poin terbanyak","from":"machine","by":"haiku","run":"pilot-id","glossary":2,"mcheck":"ok"}
@@ -2345,7 +2339,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Pertanyaanmu menyebut {card}. Halaman kartunya memiliki satu ketetapan aturan:","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Pertanyaanmu menyebut {card}. Halaman kartunya memiliki {count} ketetapan aturan:","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Hasilmu","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Hasil dan rentetanmu disimpan di peramban ini, apa pun jawabanmu tentang cookie.","from":"machine","by":"haiku","run":"2026-12-05-id-07","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"teka-teki Wingspan harian","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"biji ek","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"disesuaikan agar pas dengan kartu","from":"machine","by":"haiku","run":"2026-12-08-id-01","glossary":5,"mcheck":"ok"}

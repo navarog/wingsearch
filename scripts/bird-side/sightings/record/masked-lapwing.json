@@ -1,0 +1,512 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Masked Lapwing",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  2466.6
+ ],
+ "by_step": [
+  19,
+  8,
+  7,
+  9,
+  17
+ ],
+ "card": 313,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -1,
+   -9,
+   2
+  ],
+  [
+   -4,
+   -8,
+   1
+  ],
+  [
+   -2,
+   -8,
+   193
+  ],
+  [
+   0,
+   -8,
+   1
+  ],
+  [
+   1,
+   -7,
+   3
+  ],
+  [
+   34,
+   -6,
+   1
+  ],
+  [
+   35,
+   -5,
+   8
+  ],
+  [
+   36,
+   -4,
+   1
+  ],
+  [
+   24,
+   0,
+   1510
+  ],
+  [
+   30,
+   0,
+   1
+  ],
+  [
+   27,
+   1,
+   5
+  ],
+  [
+   29,
+   1,
+   20
+  ],
+  [
+   31,
+   1,
+   12
+  ],
+  [
+   33,
+   1,
+   2360
+  ],
+  [
+   35,
+   1,
+   739
+  ],
+  [
+   24,
+   2,
+   1
+  ],
+  [
+   28,
+   2,
+   9221
+  ],
+  [
+   30,
+   2,
+   41745
+  ],
+  [
+   32,
+   2,
+   3290
+  ],
+  [
+   34,
+   2,
+   65357
+  ],
+  [
+   36,
+   2,
+   2
+  ],
+  [
+   42,
+   2,
+   1
+  ],
+  [
+   44,
+   2,
+   4
+  ],
+  [
+   -45,
+   3,
+   1
+  ],
+  [
+   -43,
+   3,
+   1
+  ],
+  [
+   25,
+   3,
+   205
+  ],
+  [
+   27,
+   3,
+   971
+  ],
+  [
+   29,
+   3,
+   849
+  ],
+  [
+   31,
+   3,
+   6305
+  ],
+  [
+   33,
+   3,
+   35959
+  ],
+  [
+   35,
+   3,
+   17572
+  ],
+  [
+   39,
+   3,
+   164
+  ],
+  [
+   41,
+   3,
+   53
+  ],
+  [
+   43,
+   3,
+   4
+  ],
+  [
+   26,
+   4,
+   13
+  ],
+  [
+   30,
+   4,
+   76
+  ],
+  [
+   32,
+   4,
+   1841
+  ],
+  [
+   34,
+   4,
+   12487
+  ],
+  [
+   36,
+   4,
+   237202
+  ],
+  [
+   40,
+   4,
+   29
+  ],
+  [
+   42,
+   4,
+   4
+  ],
+  [
+   27,
+   5,
+   1009
+  ],
+  [
+   29,
+   5,
+   16
+  ],
+  [
+   31,
+   5,
+   31610
+  ],
+  [
+   33,
+   5,
+   46728
+  ],
+  [
+   35,
+   5,
+   297402
+  ],
+  [
+   37,
+   5,
+   1207
+  ],
+  [
+   41,
+   5,
+   38017
+  ],
+  [
+   32,
+   6,
+   29568
+  ],
+  [
+   34,
+   6,
+   296711
+  ],
+  [
+   40,
+   6,
+   20753
+  ],
+  [
+   42,
+   6,
+   38873
+  ],
+  [
+   33,
+   7,
+   578
+  ],
+  [
+   35,
+   7,
+   15950
+  ],
+  [
+   39,
+   7,
+   25485
+  ],
+  [
+   41,
+   7,
+   26849
+  ],
+  [
+   43,
+   7,
+   1493
+  ],
+  [
+   38,
+   8,
+   20
+  ],
+  [
+   40,
+   8,
+   4
+  ],
+  [
+   37,
+   9,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-antarctica",
+ "hexagon_width": 80,
+ "hexagons": 60,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 7,
+ "keys": [
+  "7FFJC"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Vanellus miles"
+ ],
+ "records": 1310488,
+ "records_beyond": 0,
+ "records_left_out": 12,
+ "scientific": "Vanellus miles",
+ "slug": "masked-lapwing",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    883362
+   ],
+   [
+    "New Zealand",
+    105382
+   ],
+   [
+    "Papua New Guinea (main part)",
+    1021
+   ],
+   [
+    "Belgium",
+    91
+   ],
+   [
+    "Germany",
+    82
+   ],
+   [
+    "Indonesia",
+    69
+   ],
+   [
+    "New Caledonia",
+    41
+   ],
+   [
+    "Netherlands (main part)",
+    22
+   ],
+   [
+    "East Timor (main part)",
+    13
+   ],
+   [
+    "Italy (main part)",
+    3
+   ],
+   [
+    "France (main part)",
+    1
+   ]
+  ],
+  "records": 1310488,
+  "sea": 320401,
+  "states": [
+   [
+    "New South Wales",
+    263437
+   ],
+   [
+    "Victoria",
+    232063
+   ],
+   [
+    "Queensland",
+    219303
+   ],
+   [
+    "Tasmania",
+    54902
+   ],
+   [
+    "South Australia",
+    40845
+   ],
+   [
+    "Australian Capital Territory",
+    35897
+   ],
+   [
+    "Northern Territory",
+    22616
+   ],
+   [
+    "Western Australia",
+    14299
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 60 hexagons hold 1,310,488 records. Most records lie in Australia (67%) and New Zealand (8%). In Australia most lie in New South Wales, Victoria and Queensland. 24% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 12 records in 7 hexagons. The picture shows: The world with Antarctica (all the way round, 84° N to 90° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 12 records in 7 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 890 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 12 records in 7 hexagons. A hexagon is about 890 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (67%) and New Zealand (8%). In Australia most lie in New South Wales, Victoria and Queensland. 24% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: 'UROCYNCHRAMUS PYLZOWI, Prjev.' with the name in capitals and 'Prjev.' in italics; 'Pylzoff’s Rose Bunting.' with a curly apostrophe, as in the words.",
+   "words": "UROCYNCHRAMUS PYLZOWI, Prjev. Pylzoff’s Rose Bunting."
+  },
+  "kin1-1": {
+   "same": true,
+   "note": "'(Urocynchramus)' and '(Uragus sibiricus)' in italics inside brackets; 'Bunting-like' with a hyphen. The cut-out begins with the end of the sentence before and goes on with 'Colonel Prjevalsky writes :—', neither compared.",
+   "words": "It will be noticed that he has bestowed upon the bird a new generic title (Urocynchramus) on account of the peculiar shape of the bill, which is like that of a Bunting, while in the tail the species resembles the Siberian Grosbeak (Uragus sibiricus). From an examination of the specimen I consider that the proper place for the bird in the natural system will be in close proximity to the latter bird, notwithstanding its Bunting-like bill."
+  },
+  "plate1-1": {
+   "same": true,
+   "note": "'Plate' with a capital, as in the words; the first word 'The' stands at the end of the line above.",
+   "words": "The figures in the Plate represent two males, in different positions, and a female, of the natural size, the drawing of the latter having been made from description."
+  }
+ }
+}

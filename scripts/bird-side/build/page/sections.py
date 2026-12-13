@@ -16,12 +16,13 @@ alone), its pinned files (tools/sections-sources/), its links out (sections/link
 (sections/readings/, sections/icon-readings/). Without a book the map is filled only for sentences of the
 article that name a land of the map's set; where none does, the Range has lines and no map, and a note says so.
 
-A page in sections rests on four kinds of source, and every line or tile names its own:
+A page in sections rests on five kinds of source, and every line or tile names its own:
 
     a book          an entry of the proved data, as on the first pages (say, quote, word, number)
     Wikipedia       a sentence of the pinned revision of the bird's article:  "on": ["wp:<section>/p<n>/s<n>"]
     Wikidata        a statement of the pinned copy of the bird's item:        "on": ["wd:P141"]
     the game card   a value of the card, from the site's own data:            "on": ["card:nest"]
+    a data set      a cell of the pinned release of AnAge:                    {"ds": "weight"}
 
 Statements a page in sections has besides make.py's five:
 
@@ -30,6 +31,8 @@ Statements a page in sections has besides make.py's five:
     wpw     a word or a few of a Wikipedia sentence, exactly (under a food sign):           {"wpw": "wp:…", "from": "…", "to": "…"}
     wpq     words of a Wikipedia sentence, exactly, shown as Wikipedia's: a block under CC BY-SA 4.0
     card    what the game card prints:                                                      {"card": "nest"}
+    ds      a line that a fixed pattern makes of the bird's row of the data set (dataset/): {"id": "anage-weight", "ds": "weight"}
+            the spec gives no words; the archive lies in no folder of the build, and ANAGE_ARCHIVE names its place
 
 The parts of a page stand in one order on every page (ORDER); a page leaves out a part it has nothing sourced
 for, may give a part its own title, and opens with one part of its own choice, the lead. The map is the one
@@ -69,12 +72,51 @@ sys.path.insert(0, HERE)
 import make  # noqa: E402
 sys.path.insert(0, TOOLS)
 import overlap  # noqa: E402
+import map_ruled  # noqa: E402
 import ties  # noqa: E402
 import wikidata_entity  # noqa: E402
 import wikipedia_read  # noqa: E402
 
 E = html.escape
 map_rule = make.map_rule
+
+# A row of an open data set (AnAge): the folder dataset/ beside page/ and tools/. It stands by itself and is loaded
+# only when a spec asks for a line of the kind `ds`, so that a page without one needs neither the folder nor the
+# archive. The archive lies in no folder of the build: ANAGE_ARCHIVE names its place.
+DATASET = os.path.join(WS, 'dataset')
+_dataset = {}
+
+
+def dataset():
+    """What this file uses of dataset/: the reader of the archive ('anage'), the rule, the record and the reading of a
+    page's record ('rule', 'record', 'stands'), the pin, the table of the pinned archive and the patterns' readings."""
+    if not _dataset:
+        if not os.path.isfile(os.path.join(DATASET, 'anage_rule.py')):
+            raise SystemExit('a spec asks for a line of a data set ("ds"), and the build has no folder dataset/')
+        place = os.environ.get('ANAGE_ARCHIVE')
+        if not place or not os.path.isfile(place):
+            raise SystemExit('a spec asks for a line of a data set ("ds"), and %s. The archive lies in no folder of the build: set ANAGE_ARCHIVE to its place '
+                             '(dataset/README.md)' % ('ANAGE_ARCHIVE names no file (%s)' % place if place else 'ANAGE_ARCHIVE is not set'))
+        sys.path.insert(0, DATASET)
+        import anage, anage_record, anage_rule, anage_stands  # noqa: E401,E402
+        pin = anage.read_pin()
+        try:
+            table = anage.load(place, pin, anage_rule.COLUMNS + anage_rule.QUALIFYING)
+        except anage.Refused as e:
+            raise SystemExit('the archive that ANAGE_ARCHIVE names is not the pinned one: %s' % e)
+        _dataset.update(anage=anage, record=anage_record, rule=anage_rule, stands=anage_stands, pin=pin, table=table, read=anage_record.readings())
+    return _dataset
+
+
+def dataset_labels():
+    """The fixed words that a line of the data set brings onto a page under the mark of a label: the small title of its
+    box, the line on the references, and the words of its links. They are approved in the module's own list
+    (dataset/anage-words-approved.txt, which its test holds to the rule) and not a second time among the build's
+    labels. Empty in a run where no page shows such a line."""
+    if not _dataset:
+        return set()
+    rule = _dataset['rule']
+    return {rule.BOX_TITLE, rule.BOX_REFERENCES, rule.BOX_LINK, rule.SOURCES_LINK, rule.LICENCE_LINK}
 
 
 def per_bird(folder):
@@ -258,10 +300,62 @@ MAP_BOOK_RULE = ('The page’s rule for a book: a place is filled when the book 
                  'shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, '
                  'a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.')
 MAP_BOOK_RULING = 'This place is filled by a ruling and not by a name: %s Judge by the ruling.'
-_ruled = os.path.join(map_rule.map_dir(), 'ruled-words.json')
-MAP_RULED = make.read_json(_ruled)['words'] if os.path.exists(_ruled) else {}
+# The list of ruled words (map/ruled-words.json; tools/map_ruled.py reads and holds it). One entry of it fills a place for its
+# words alone, as the second build had it, and every page made since rests on that (MAP_RULED). Every other entry holds only
+# where the spec of a place names it ("ruled": "<the entry's words>"): the place is then held against the entry, or refused,
+# and its second reader is given the entry with whose word it stands on: the owner's ruling, or a reading that he has not ruled.
+MAP_RULED_LIST = map_ruled.doc(map_rule.map_dir())
+MAP_RULED = map_ruled.for_their_words_alone(MAP_RULED_LIST)
+_faults = map_ruled.faults(MAP_RULED_LIST, map_rule.areas())
+if _faults:
+    raise SystemExit('The list of ruled words (map/%s) is not whole: %s.' % (map_ruled.FILE, '; '.join(_faults)))
+MAP_RULED_PLACE = 'This place rests on an entry of the map’s list of ruled words, “%s”, and not on the rule of names. %s The entry’s standing: %s. Judge the place by the entry.'
+MAP_RULED_FEWER = ' Of the entry’s areas the page leaves out %s, and names this ruling for it: “%s” (%s).'
+MAP_RULED_LESS = (' Of the entry’s areas the page leaves out %s. The entry is drawn less the lands that the sentence itself excepts, and the sentence names each of '
+                  'these: judge whether it excepts them.')
+MAP_GROUND_WORD = ' The legend’s word rests on: %s.'
+MAP_GROUND_FEWER = ' The page’s ground for filling fewer areas than the entry’s: %s.'
+# A quotation in a ground of the page's own words ("why": {"say": …, "on": […]}): what stands between “ and ” there is a run of
+# words of one of the passages the ground names, or a word of the legend. A page says among its sources that words in
+# quotation marks are a source's own; a ground once quoted another page's words (found by a second reading, 7 Dec 2026).
+QUOTED = re.compile(r'“([^“”]*)”')
+QUOTE_GAP = re.compile(r'\s*(?:\[…\]|…)\s*')
+
+
+def run_stands(pieces, text):
+    """Do the pieces of a quotation stand in a text, each as a run of whole words, one after the other?"""
+    at = 0
+    for piece in pieces:
+        while True:
+            i = text.find(piece, at)
+            if i < 0:
+                return False
+            j = i + len(piece)
+            if not (piece[0].isalnum() and i > 0 and text[i - 1].isalnum()) and not (piece[-1].isalnum() and j < len(text) and text[j].isalnum()):
+                break
+            at = i + 1
+        at = j
+    return True
 MAP_NOT_HERE = 'Not here'
 MAP_WIKIPEDIAS = 'Wikipedia'
+MAP_LEGEND_WORDS = frozenset(list(map_rule.KIND_WORD.values()) + [MAP_NOT_HERE, MAP_WIKIPEDIAS])     # what a ground may quote beside its passages' words
+
+
+def ruled_names():
+    """The names under which a ground may quote a row of the list of ruled words: the entry's words and its other spellings,
+    whole; and, for words with “…” in them, the words before it with the mark (“Throughout Europe …”). A page made before the
+    list was in the build names a ruling so in its ground, and those words are a book's own: each row is one."""
+    names = set()
+    for key, entry in MAP_RULED_LIST['words'].items():
+        for form in map_ruled.forms(key, entry):
+            form = ' '.join(form.split())
+            names.add(form)
+            if '…' in form:
+                names.add(form.split('…')[0].strip() + ' …')
+    return frozenset(names)
+
+
+MAP_RULED_NAMES = ruled_names()
 MAP_WIKIPEDIA_NOTE = ('A place marked “Wikipedia” in the list beside the map is filled, or left unfilled, for a sentence of Wikipedia’s that names it; '
                       'every other place is filled for an old book’s words. Not here: the sentence says the bird is missing from that land, and the map leaves it plain.')
 # B1 (ruled 6 Dec 2026): a bird without a book, or whose book names no land the map has: its map is filled only for sentences of
@@ -309,8 +403,29 @@ TIE_MADE = 'ties: the bird’s row of the list of ties and the names of the pinn
 # what a second reader is asked of a sentence that speaks of a status, on a page that shows none
 STATUS_NONE_SHOWN = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
                      'ground speaks of a status or a listing; the page does not state one from it.')
-# B1: a page with fewer statements than the thinnest of the twenty keeps without its book is no page: the bird is set aside and listed.
-FEWEST_STATEMENTS = 26
+# The least a page must have (9 Dec 2026; before it a page had 26 statements or more and a thinner one was not shown):
+# the lead, and one more part that holds a statement resting on a pinned source of its own: a sentence of the pinned
+# article, a statement of the pinned item (a status read from Wikidata counts) or a passage of a book. What the game
+# card prints does not count, and neither does a note of what was looked for and not found, nor a line made of a row
+# of a data set (written by nobody: a page is not made of such lines alone). Below that the generator
+# refuses in the words of LEAST, and the bird is set aside and listed (tools/batch_aside.py looks for these words).
+LEAST = ('SET ASIDE: the page has less than the least a page must have: the lead, and one more part, each holding a statement that rests on a pinned source '
+         '(a sentence of the pinned article, a statement of the pinned item, a passage of a book; what the game card prints, a note of what was not found '
+         'and a line made of a row of a data set do not count). %s. The bird is set aside and listed')
+# The Range and the Conservation part stand on every page, because each has words of its own where its source has
+# nothing: a note in the map's place, and the line that Wikidata gives no status with a reference.
+ALWAYS = ('range', 'conservation')
+# A part of ORDER that a page does not have shows one fixed line in the part's place, under the part's heading
+# (RULES-SECTIONS.md, section 6). The words are this one constant and one line of sections/labels-approved.txt; they
+# say nothing of the bird, carry no “i”, are no statement of the record and are not counted as one. The section carries
+# the mark data-unwritten="<part>", so that a script tells a part that stands (data-top) from one that shows the line.
+UNWRITTEN = 'Not written yet: no free source was found for this part.'
+# The link that follows the line, to the form on which anyone can propose the part, is not written here: the page
+# asks for nothing, and the site's frame adds the link by its own function. The form's file name is the page's mark
+# (data-propose), so that the frame can hold it against the form it links; the address is written into no page. This
+# is the one place of the build that names the form and its address.
+PROPOSE = {'address': 'https://github.com/navarog/wingsearch/issues/new', 'form': 'bird-page-correction.yml'}
+SHEET_UNWRITTEN = 'sections-unwritten.css'        # the look of the line: carried only by a page that shows it
 # S3 (ruled 5 Dec 2026): Wikidata's status with its year, always; when a sentence of the pinned article states another status or a
 # newer year, both are shown, each with its source. The words a sentence that speaks of a status is known by (the writer of a page
 # must show such a sentence beside Wikidata's status, or say in the spec why not: "status_read").
@@ -458,9 +573,17 @@ def numbers_in(text):
     return out
 
 
-def figures_of(fig):
-    """The figure, or the two ends, of a figure as a page shows it: “184”, “34–58”, “1,500–2,000”."""
-    return [float(x.replace(',', '')) for x in fig.split('–')]
+NO_FIGURE = ('%sthe figure “%s” is not a number in digits, nor two joined by a dash (“34–58”): nothing can be drawn or counted from it. Write it in digits '
+             '(“50,000,000” for “50 million”), or say it in a line of the page’s own words')
+
+
+def figures_of(fig, who=''):
+    """The figure, or the two ends, of a figure as a page shows it: “184”, “34–58”, “1,500–2,000”. A figure that is none is
+    refused in a sentence (`who`: the bird and the statement, for that sentence)."""
+    try:
+        return [float(x.replace(',', '')) for x in fig.split('–')]
+    except (ValueError, AttributeError):
+        raise SystemExit(NO_FIGURE % (who, fig))
 
 
 def few(words, most=4):
@@ -478,9 +601,77 @@ def label_measure(text, sentences):
     return m
 
 
-def slug_of(common):
-    """The name of a page's file, made of the bird's name on its card: “Lewin's Honeyeater” -> “lewins-honeyeater”."""
-    return re.sub(r'[^a-z0-9]+', '-', re.sub(r'[’\']', '', common.lower())).strip('-')
+# A sentence from whose middle the reader of articles took something out (a pronunciation, a sound to listen to, a raised
+# figure) does not stand in the pinned bytes as the words that reader gives; the checker refuses a line that rests on it,
+# and so the generator refuses it first, and the packet does not offer it.
+WP_NOT_PLAIN = ('%s: the sentence %s of “%s” cannot be cited: the reader of the article took something out of its middle (a pronunciation, a sound, a raised '
+                'figure), so its words do not stand in the pinned bytes as plain words. Rest the line on another sentence of the article, or on the book')
+
+# A long word in a title. The title is set in capitals, 2.75rem on a phone. On the narrowest screens (320 px: 288 px
+# inside the sheet) a word of 13 letters fits and one of 14 does not (“Laughingthrush”: its line stands beyond the
+# sheet's inner box, as the measure of the widths found). A page whose title has a word of more than TITLE_WORD_FITS
+# letters carries one rule more, and no other page carries it: on a screen up to 360 px wide its title is set smaller,
+# by as much as the word is longer (to a sixteenth of a rem, rounded down). A hyphen and a space are places to break.
+TITLE_WORD_FITS = 13
+TITLE_SIZE_ON_A_PHONE = 2.75          # rem: page/page.css, “.head h1” under “a phone”
+TITLE_RULE = '@media (max-width:22.5em){.head h1{font-size:%srem}}'
+
+
+# A card of another kind than a bird card (the site's data names the kind: a hummingbird card) prints no nest type at all.
+# “On the game card, the nest is: none” would read as a word about the bird, beside the nest its sources describe; such a
+# page says in fixed words what the card does. A bird card whose nest is “none” keeps the card's word: there it is one
+# (a cuckoo's card).
+CARD_PRINTS_NO_NEST = 'The game card prints no nest type.'
+
+
+def card_shown(card, key):
+    """What a page shows for a value of the card: the card's own word, or the fixed words for a nest that the card's kind does not print."""
+    if key == 'nest' and card.get('card_type') and str(card[key]) == 'none':
+        return CARD_PRINTS_NO_NEST
+    return str(card[key])
+
+
+def title_rule(common):
+    """The rule a page carries for a long word in its title, or '' for a page that needs none."""
+    longest = max([len(w) for w in re.split(r'[\s\-–]+', common)] or [0])
+    if longest <= TITLE_WORD_FITS:
+        return ''
+    return TITLE_RULE % ('%g' % (int(TITLE_SIZE_ON_A_PHONE * 16 * TITLE_WORD_FITS / longest) / 16))
+
+
+slug_of = make.slug_of        # the name of a page's file, made of the bird's name on its card (“Tūī”: tui): one way, in page/make.py
+name_of_page = make.name_of_page        # … but for a page that has landed under the name the old way gave it: that name stays
+
+
+def unwritten_places(keys, wide, unwritten):
+    """Where the parts that show the line stand at a desk's width, among parts whose own places do not change by it:
+    {part: (does it take the row, does the part after it take the row)}.
+
+    The parts that stand keep the places they have without the lines: a wide one takes a row, the others stand two in
+    a row. A line between two such rows takes a row of its own, and two lines stand side by side. A line between the
+    two parts of one row stands beside the first of them; the second then follows alone, and takes the row (the mark
+    sx-row-after on the line before it: the sheet of the line gives that part the width a wide part has), unless a
+    second line stands beside it."""
+    seq = [k for k in ORDER[1:] if k in keys or k in unwritten]
+    out, i, second_follows = {}, 0, False
+    while i < len(seq):
+        if seq[i] in keys:
+            if not wide[seq[i]]:
+                second_follows = not second_follows     # the first of two in a row; then the second
+            i += 1
+            continue
+        j = i
+        while j < len(seq) and seq[j] not in keys:
+            j += 1
+        run = seq[i:j]
+        if second_follows:                        # between the two parts of a row: the first line beside the part before it
+            out.update({k: (False, False) for k in run})
+            if len(run) % 2:                      # … and the part after the last line would stand alone in its row
+                out[run[-1]] = (False, True)
+        else:                                     # between two rows: side by side, and the odd one takes a row
+            out.update({k: (n == 0 and len(run) % 2 == 1, False) for n, k in enumerate(run)})
+        i = j
+    return out
 
 
 def has_map(p):
@@ -524,6 +715,7 @@ class SBird(make.Bird):
         src = self.spec['sources']
         self.wp_file = 'sections/wikipedia/%s.html' % src['wikipedia']
         self.wp = wikipedia_read.read(os.path.join(SOURCES_DIR, self.wp_file))
+        self.wp_plain = None         # the plain words of the pinned article's bytes, read when a line first rests on a sentence
         self.wp_sentences = {k: v['text'] for k, v in self.wp['sentences'].items()}
         self.wd_files = ['sections/wikidata/%s.json' % src['wikidata'], 'sections/wikidata/%s.html' % src['wikidata']]
         self.wdr = wikidata_entity.read(*[os.path.join(SOURCES_DIR, f) for f in self.wd_files])
@@ -695,14 +887,17 @@ class SBird(make.Bird):
         return {'works': [], 'cite_every_page': True}
 
     def held_to_its_card(self):
-        """A bird after the twenty: the names its spec gives are the card's, and its slug is made of the card's name."""
+        """A bird after the twenty: the names its spec gives are the card's, and its slug is made of the card's name (the one
+        way; the name it landed under, where the old way gave it another)."""
         sp, d = self.spec, self.data
         if sp.get('bird') != self.name or d.get('scientific') != self.name:
             raise SystemExit('%s: the spec names the bird “%s”, the data “%s”' % (self.name, sp.get('bird'), d.get('scientific')))
         if (sp.get('name') or '').lower() != d['common'].lower():      # the card's name, a capital after a hyphen aside (“Red-winged”, “Red-Winged”)
             raise SystemExit('%s: the spec calls the bird “%s”, its card “%s”' % (self.name, sp.get('name'), d.get('common')))
-        if sp.get('slug') != slug_of(d['common']):
-            raise SystemExit('%s: the slug is “%s”; made of the card’s name it is “%s”' % (self.name, sp.get('slug'), slug_of(d['common'])))
+        want = name_of_page(d['common'])
+        if sp.get('slug') != want:
+            raise SystemExit('%s: the slug is “%s”; made of the card’s name it is “%s”%s' % (self.name, sp.get('slug'), want, '' if want == slug_of(d['common']) else
+                             ' (the page has landed under that name, and a page that has landed keeps its name; a new page would be “%s”)' % slug_of(d['common'])))
         if 'works' in sp or 'cite_every_page' in sp:
             raise SystemExit('%s: the spec names no books (works, cite_every_page): the books of a page are those its statements rest on' % self.name)
 
@@ -758,6 +953,11 @@ class SBird(make.Bird):
             s = self.wp['sentences'].get(ref[3:])
             if s is None:
                 raise SystemExit('%s: the pinned revision of “%s” has no sentence %s' % (self.name, self.wp['title'], ref[3:]))
+            if self.wp_plain is None:
+                with open(os.path.join(SOURCES_DIR, self.wp_file), encoding='utf-8') as f:
+                    self.wp_plain = overlap.plain(f.read())
+            if not overlap.stands_plain(s['text'], self.wp_plain):
+                raise SystemExit(WP_NOT_PLAIN % (self.name, ref[3:], self.wp['title']))
             return dict(s, ref=ref, kind='wikipedia')
         if ref.startswith('wd:'):
             return {'ref': ref, 'kind': 'wikidata', 'st': self.wd_statement(ref[3:])}
@@ -765,6 +965,8 @@ class SBird(make.Bird):
             if ref[5:] not in self.data['card']:
                 raise SystemExit('%s: the card data has no “%s”' % (self.name, ref[5:]))
             return {'ref': ref, 'kind': 'card', 'key': ref[5:], 'value': self.data['card'][ref[5:]]}
+        if ref.startswith('ds:'):
+            return self.ds_entry(ref)
         try:
             return super().entry(ref)
         except KeyError:
@@ -782,6 +984,8 @@ class SBird(make.Bird):
             return self.wd_line(e['st']) + ' ' + self.wd_ref_line(e['st'])
         if e['kind'] == 'card':
             return 'The game card: %s: %s.' % (e['key'], e['value'])
+        if e['kind'] == 'dataset':
+            return self.ds_cells(e, [(e['column'], e['row'][e['column']])])
         return '%s [%s%s]' % (make.words(e), make.cite_long(e['volume'], e.get('page')), ('; ' + e['of']) if e.get('of') else '')
 
     def wd_value(self, st):
@@ -832,10 +1036,134 @@ class SBird(make.Bird):
                             self.T('data-passage', ref, 'The card prints: %s: %s.' % (e['key'], e['value']), 'data: the card, as the data holds it', 'p', 'looked'),
                             '<p class="src">%s</p>' % self.T('data-source', 'card', 'From %s.' % self.data['card']['from'],
                                                              'data: where the card’s values were read', more=' data-of="%s"' % E(ref))])
+        if e['kind'] == 'dataset':
+            return self.ds_box(e)
         return super().passage_html(ref)
+
+    # ---- a line of the data set (dataset/) ----
+    def ds_row(self):
+        """(the bird's row of the pinned table, or None; why): the row of the card's scientific name, letter for letter."""
+        if not hasattr(self, '_ds_row'):
+            d = dataset()
+            self._ds_row = d['anage'].row_for(d['table'], self.data['scientific'])
+        return self._ds_row
+
+    def ds_statement(self, s, plain):
+        """A statement of the kind `ds`: {"id": "anage-<fact>", "ds": "<fact>"}. Nobody writes such a line: the rule makes
+        it of the bird's row by a fixed pattern (dataset/anage_rule.py), or makes none and says why. It stands as a line
+        of its own, in the part the rule names for its fact; whether it may stand beside what the page has is held when
+        the page is whole (dataset_gate)."""
+        d = dataset()
+        rule, fid = d['rule'], s['id']
+        more = sorted(k for k in s if k not in ('id', 'ds'))
+        if more:
+            raise SystemExit('%s: %s is a line of the data set and carries %s: nobody writes, grounds or hedges such a line. The statement is '
+                             '{"id": "anage-<fact>", "ds": "<fact>"} and nothing more' % (self.name, fid, ', '.join('“%s”' % k for k in more)))
+        if s['ds'] not in rule.FACT_IDS:
+            raise SystemExit('%s: %s asks the data set for “%s”; it has: %s' % (self.name, fid, s['ds'], ', '.join(rule.FACT_IDS)))
+        if fid != 'anage-%s' % s['ds']:
+            raise SystemExit('%s: the line of the data set for “%s” has the id anage-%s; the spec names it %s' % (self.name, s['ds'], s['ds'], fid))
+        if fid in self.ids:
+            raise SystemExit('%s: the id %s is used twice' % (self.name, fid))
+        if not plain:
+            raise SystemExit('%s: %s: a line of the data set stands as a line of its own ({"line": {"id": "%s", "ds": "%s"}}, or as the smaller line under one): '
+                             'no figure, bar, ruler or block is made of it' % (self.name, fid, fid, s['ds']))
+        if self.part != rule.fact(s['ds'])[1]:
+            raise SystemExit('%s: %s stands in the part “%s”; the rule sets this fact in the part “%s” (%s)'
+                             % (self.name, fid, self.part, rule.fact(s['ds'])[1], rule.fact(s['ds'])[2]))
+        row, why = self.ds_row()
+        if row is None:
+            raise SystemExit('%s: %s asks for a line of AnAge, and the pinned build has no row for the name “%s” (%s): nothing is guessed for a bird '
+                             'without a row. Take the statement out' % (self.name, fid, self.data['scientific'], why))
+        made = rule.write(s['ds'], row)
+        if made['line'] is None:
+            raise SystemExit('%s: %s: the rule makes no line of this fact for the bird’s row: %s. Take the statement out' % (self.name, fid, made['says']))
+        self.ids.add(fid)
+        place = (d['record'].DATASET, d['pin']['release']['build'], row[d['pin']['table']['key']])
+        fact = {'id': fid, 'section': self.section, 'note': '', 'kind': 'ds', 'ds': s['ds'], 'shown': made['line'], 'part': self.part,
+                'refs': [d['record'].ENTRY % (place + (column,)) for column, _ in made['cells']]}
+        self.facts.append(fact)
+        return '<span class="st" data-fact="%s">%s</span>%s' % (fid, E(made['line']), self.info(fact))
+
+    def ds_entry(self, ref):
+        """What a reference of the form ds:anage:<build>:<the row's key>:<column> stands for: the bird's row, the column,
+        and the line the rule makes of the fact that column belongs to."""
+        d = dataset()
+        place = d['record'].place_of(ref)
+        if place is None or place[0] != d['record'].DATASET:
+            raise SystemExit('%s: “%s” is no place of the data set: ds:%s:<build>:<the row’s key>:<column>' % (self.name, ref, d['record'].DATASET))
+        if place[1] != d['pin']['release']['build']:
+            raise SystemExit('%s: “%s” names build %s of AnAge, the pin build %s: a new build shuffles the keys, and no line is carried over'
+                             % (self.name, ref, place[1], d['pin']['release']['build']))
+        row, why = self.ds_row()
+        if row is None or row[d['pin']['table']['key']] != place[2]:
+            raise SystemExit('%s: “%s” names the row %s, which is not the row of this bird (%s)' % (self.name, ref, place[2], why))
+        fid = next((f[0] for f in d['rule'].FACTS if place[3] in f[3]), None)
+        made = d['rule'].write(fid, row) if fid else None
+        if made is None or made['line'] is None or place[3] not in dict(made['cells']):
+            raise SystemExit('%s: “%s”: the rule makes no line of the column “%s” for this bird’s row' % (self.name, ref, place[3]))
+        return {'ref': ref, 'kind': 'dataset', 'row': row, 'column': place[3], 'made': made}
+
+    def ds_cells(self, e, cells):
+        """The rule's sentence that names the entry and some of its cells: those given, then those that shaped the line or
+        let it stand."""
+        d = dataset()
+        rule, pin, own = d['rule'], d['pin'], dict(e['made']['cells'])
+        return rule.BOX_CELLS.format(build=pin['release']['build'], key=e['row'][pin['table']['key']], name=d['anage'].name_of(e['row']),
+                                     cells=rule.cells_words(list(cells) + [(c, v) for c, v in rule.shown_cells(e['made']) if c not in own]))
+
+    def ds_box(self, e):
+        """The box behind the “i” of a line of the data set, in the rule's own words and order (anage_rule.box): the small
+        title, the cells the line is made of, that the row's references were not read, the release and its licence, and
+        the two links. A line made of two cells (a maturity of both sexes) has the one box, at its first cell."""
+        d = dataset()
+        if e['column'] != e['made']['cells'][0][0]:
+            return ''
+        out, links, source = [], [], ''
+        for what, text, address in d['rule'].box(e['made'], e['row'], d['pin']):
+            if what == 'title':
+                out.append(self.L(text, 'p', 'kicker'))
+            elif what == 'cells':
+                out.append(self.T('data-passage', e['ref'], text, 'dataset: the cells of the bird’s row in the pinned archive, read by dataset/anage.py', 'p', 'looked'))
+            elif what == 'references':
+                out.append(self.L(text, 'p', 'conv'))
+            elif what == 'source':
+                source = self.T('data-source', 'anage', text, 'dataset: the release and the licence the pin names (dataset/anage.pin.json)', more=' data-of="%s"' % E(e['ref']))
+            else:
+                links.append('<a href="%s" data-label>%s</a>' % (E(address), E(self._label(text))))
+        return ''.join(out) + '<p class="src">%s %s</p>' % (source, ' '.join(links))
+
+    def dataset_gate(self):
+        """The lines of the data set, held when the page is whole. Such a line stands only where the page has no figure of
+        its kind and no sentence that may state the thing (dataset/anage_stands.py reads the page's own record for that: the
+        figures by their unit, their part and the words of their statement's id, the sentences with nets of words). A
+        net is no proof: the writer who asks for the line reads the part it stands in. Beside such a line the page keeps
+        no note that a figure of the kind was looked for and not found. (That the lines of the data set do not count
+        for the least a page must have is held where the least is held: least_gate.)"""
+        asked = [f for f in self.facts if f['kind'] == 'ds']
+        if not asked:
+            return
+        stands = dataset()['stands']
+        for f in asked:
+            named = stands.NOT_FOUND.get(f['ds'])
+            note = next((n for n in self.facts if n['kind'] == 'none' and (n.get('what') == f['ds'] or (named and named.search(n['id'].lower())))), None)
+            if note:
+                raise SystemExit('%s: %s shows AnAge’s figure, and the note %s says that a %s was looked for (“%s”): the page now shows one. Take the note out '
+                                 'of not_found, or take the statement %s out' % (self.name, f['id'], note['id'], f['ds'], few(note['shown']), f['id']))
+        has = stands.page_has(facts_rows(self))
+        for f in asked:
+            decision, found = stands.decide(f['ds'], has.get(f['ds'], []))
+            if decision != stands.STANDS:
+                what = '; '.join('%s, “%s”' % (x['fact'], few(x['shown'])) for x in found[:3])
+                raise SystemExit('%s: %s: AnAge’s line may not stand, for %s: %s. A page shows such a line only where it has no figure of the kind and no '
+                                 'sentence that may state the thing. Take the statement %s out' % (
+                                     self.name, f['id'], 'the page has a figure of this kind' if decision == stands.HAS else
+                                     'it cannot be told whether the page states the thing already', what, f['id']))
 
     # ---- statements ----
     def S(self, s, marks=True, info=True, cls='st', big_number=False):
+        if 'ds' in s:                              # a line of the data set: made by the rule, and shown as a plain line and no other way
+            return self.ds_statement(s, plain=marks and info and cls == 'st' and not big_number and not self.in_legend)
         fid = s['id']
         new = next((k for k in ('fig', 'wd', 'wpw', 'wpq', 'card') if k in s), None)
         if new is None:
@@ -843,7 +1171,7 @@ class SBird(make.Bird):
             fact = self.facts[-1]
             if fact['kind'] == 'number':
                 e = self.entry(s['number'])
-                self.figs[fid] = (make.figures_of(e['conversion']['value']) if e.get('conversion') else figures_of(e['value']),
+                self.figs[fid] = (make.figures_of(e['conversion']['value'] if e.get('conversion') else e['value']),
                                   e['conversion']['unit'] if e.get('conversion') else e['unit'])
         else:
             if fid in self.ids:
@@ -854,6 +1182,7 @@ class SBird(make.Bird):
             if new == 'fig':
                 q = (s['q'] + ' ') if s.get('q') else ''
                 gap = '' if s['unit'] in ('°', '%') else ' '
+                figures_of(s['fig'], '%s: %s: ' % (self.name, fid))       # a figure that is none is refused here, in a sentence
                 fact.update(shown=q + s['fig'] + gap + s['unit'], refs=list(s['on']), fig=s['fig'], unit=s['unit'], q=s.get('q', ''), stands=s['as'])
                 self.figure_stands(fact)
                 self.figs[fid] = (figures_of(s['fig']), s['unit'])
@@ -900,8 +1229,8 @@ class SBird(make.Bird):
                     before, after = '“', '”'
             elif new == 'card':
                 e = self.entry('card:' + s['card'])
-                fact.update(shown=str(e['value']), refs=['card:' + s['card']])
-                inner = E(str(e['value']))
+                fact.update(shown=card_shown(self.data['card'], e['key']), refs=['card:' + s['card']])
+                inner = E(fact['shown'])
             self.facts.append(fact)
             out = '%s<span class="%s" data-fact="%s">%s</span>%s' % (before, cls, fid, inner, after)
         fact['part'] = self.part
@@ -1022,6 +1351,9 @@ class SBird(make.Bird):
         return r
 
     def tile(self, t):
+        if 'line' not in t and any(isinstance(v, dict) and 'ds' in v for v in t.values()):
+            raise SystemExit('%s: a line of the data set stands as a line of its own ({"line": {"id": "anage-…", "ds": "…"}}); the spec sets one in a tile of '
+                             'another kind (%s)' % (self.name, ', '.join(sorted(t))))
         if 'line' in t:
             out = '<p class="sx-line%s">%s</p>' % (' big' if t.get('big') else '', self.S(t['line']))
             if t.get('more'):
@@ -1094,6 +1426,8 @@ class SBird(make.Bird):
         if 'no_status' in t:
             return self.no_status(t)
         if 'card' in t:
+            if t['card'].get('card') == 'nest' and card_shown(self.data['card'], 'nest') == CARD_PRINTS_NO_NEST:      # the fixed words are the whole line: no label before them
+                return '<p class="sx-card">%s</p>' % self.S(t['card'], cls='')
             out = '<p class="sx-card">%s <b>%s</b></p>' % (self.L(t['label']), self.S(t['card'], cls=''))
             self.says('the words before what the game card prints', t['label'], [t['card']['id']])
             return out
@@ -1133,6 +1467,9 @@ class SBird(make.Bird):
             self.two_ends.add(self.part)           # how two ends are drawn: said once in a part, under the first ruler that draws them
             out += self.L(RULER_TWO_ENDS, 'p', 'note')
         if r.get('note'):
+            if not isinstance(r['note'], str):
+                raise SystemExit('%s: the note under a ruler is one line of words, written as a string ("note": "…"); the spec gives %s there'
+                                 % (self.name, 'an object' if isinstance(r['note'], dict) else 'a list' if isinstance(r['note'], list) else 'a value that is no words'))
             out += self.L(r['note'], 'p', 'note')
             self.notes.append({'part': self.part, 'text': r['note'], 'of': [fid for fid, _ in cells]})
             self.not_close('a line under a ruler', r['note'])
@@ -1265,7 +1602,8 @@ class SBird(make.Bird):
         title = p.get('title') or PARTS[key][0]
         self.section, self.part = title, key
         cls = 'part sx-part sx-%s%s%s' % (key, ' first' if first else '', ' sx-wide' if wide else '')
-        out = ['<section class="%s" id="%s" data-top="%s">' % (cls, key, key)]
+        # a part that stands as one with another names it in a mark: neither a part of its own nor a line (stands_with)
+        out = ['<section class="%s" id="%s" data-top="%s"%s>' % (cls, key, key, ' data-with="%s"' % ' '.join(p['with']) if p.get('with') else '')]
         before = len(self.facts)
         if key == 'lead':
             body = [self.L(p.get('kicker', 'What it is known for'), 'p', 'kicker'), self.L(title, 'h2')] + [self.tile(t) for t in p['tiles']]
@@ -1341,6 +1679,13 @@ class SBird(make.Bird):
         areas = map_rule.areas()
         book_fills = [f for f in sp['fills'] if 'wpw' not in f['word']]
         books = {leaf: kind for leaf, (kind, lv, own) in map_rule.paint_plan(list(bm['fills'])).items()}     # what the book's fills paint, path by path
+        named = {}                                   # a place whose spec names the ruled word it rests on: what its reader is told of the entry
+        for f in book_fills:
+            self.quotations_stand(f.get('why'), f['word']['id'])
+            named[f['word']['id']] = self.ruled_place(f, self.stretch(f['word']['word'], f['word'].get('from'), f['word'].get('to'))[0],
+                                                      f['area'] if isinstance(f['area'], list) else [f['area']])
+        for n in sp.get('not_drawn', []):            # words that a ruling leaves not drawn: the spec may name the entry, and is held to it
+            self.ruled_place(n, self.stretch(n['word']['word'], n['word'].get('from'), n['word'].get('to'))[0], [], not_drawn=True)
         if not self.first:
             # A bird after the twenty: no reader of a first layout was given the places its book fills. Each is an item of this
             # page's readings, as the first layout's readers were given theirs: the book's words, the area and what it holds, the
@@ -1353,13 +1698,14 @@ class SBird(make.Bird):
                     held = ('; it holds: ' + ', '.join(areas[m]['name'] for m in a['members'])) if a.get('members') else ''
                     words = self.stretch(f['word']['word'], f['word'].get('from'), f['word'].get('to'))[0]
                     y = f.get('why')
-                    why = '' if not y else (' The legend’s word rests on: %s.' % (y['say'] if 'say' in y else '“%s”' % self.stretch(y['quote'], y.get('from'), y.get('to'))[0]))
+                    why = '' if not y else ((MAP_GROUND_FEWER if f.get('narrower') else MAP_GROUND_WORD)
+                                            % (y['say'] if 'say' in y else '“%s”' % self.stretch(y['quote'], y.get('from'), y.get('to'))[0]))
                     ruled = MAP_RULED.get(words)
-                    self.map_reads.append({'fact': f['word']['id'], 'area': area, 'on': f['word']['word'],
+                    self.map_reads.append({'fact': f['word']['id'], 'area': area, 'on': f['word']['word'], 'place_words': words, 'place_areas': [area],
                                            'more': [self.ground(y['quote'])] if y and 'quote' in y and y['quote'] != f['word']['word'] else [],
                                            'text': 'On the map the area “%s” (a %s of the map’s set%s) is filled whole and listed under “%s”, for these words of the book: “%s”.%s %s'
                                                    % (a['name'], a['level'], held, map_rule.KIND_WORD[f['kind']], words, why,
-                                                      (MAP_BOOK_RULING % ruled['says']) if ruled and area in ruled['fills'] else MAP_BOOK_RULE)})
+                                                      named[f['word']['id']] or ((MAP_BOOK_RULING % ruled['says']) if ruled and area in ruled['fills'] else MAP_BOOK_RULE))})
         for w in self.map_wiki:
             words = self.wp_words(w['word'])
             lands = w['area'] if isinstance(w['area'], list) else [w['area']]
@@ -1373,7 +1719,10 @@ class SBird(make.Bird):
                 if w['kind'] == MAP_KIND_NOT_HERE:
                     bm.setdefault('not_here', []).append({'area': area, 'words': words, 'fact': w['word']['id'], 'source': 'wikipedia'})
                 elif w['kind'] in map_rule.KINDS:
-                    bm['fills'].append({'area': area, 'kind': w['kind'], 'words': words, 'fact': w['word']['id'], 'source': 'wikipedia'})
+                    fill = {'area': area, 'kind': w['kind'], 'words': words, 'fact': w['word']['id'], 'source': 'wikipedia'}
+                    if w.get('why'):                 # the ground of a place that rests on a ruled word: a statement of its own, as a book's fill has it
+                        fill.update(why=w['why']['say'], why_fact=w['why']['id'])
+                    bm['fills'].append(fill)
                 else:
                     raise SystemExit('%s: a place of the map that rests on Wikipedia is one of %s or “%s”, not “%s”' % (self.name, ', '.join(map_rule.KINDS), MAP_KIND_NOT_HERE, w['kind']))
             # A sentence adds a fill where the book's map has none, or a finer one of another kind inside a book's fill, or takes a land out.
@@ -1393,13 +1742,80 @@ class SBird(make.Bird):
                 raise SystemExit('%s: %s is “not here” for a sentence of Wikipedia’s, but the book’s map does not fill it: there is nothing to take away (map_wikipedia)'
                                  % (self.name, ', '.join(areas[a]['name'] for a in lands)))
             names = ['“%s”' % areas[a]['name'] for a in lands]
-            self.map_reads.append({'fact': w['word']['id'], 'on': w['word']['wpw'],       # one item for a second reader: the lands, what the map does with them, the words
+            # A place that rests on a ruled word (“the Guianas”, three lands under one name): held against its entry as a book's is, and
+            # its reader is told the entry. Its ground, where it has one, is a line of the page's own with the passages it rests on.
+            self.quotations_stand(w.get('why'), w['word']['id'])
+            told = self.ruled_place(w, words, lands, sentence=self.entry(w['word']['wpw'])['text'])
+            self.map_reads.append({'fact': w['word']['id'], 'on': w['word']['wpw'], 'place_words': words, 'place_areas': lands,     # one item for a second reader: the lands, what the map does with them, the words
                                    'text': 'On the map the %s %s %s, for these words of Wikipedia’s: “%s”.' % (
                                        'area' if len(lands) == 1 else 'areas', names[0] if len(lands) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1],
                                        ('is' if len(lands) == 1 else 'are') + (' left unfilled and listed under “Not here” (the bird is missing there)' if w['kind'] == MAP_KIND_NOT_HERE
                                                                                else ' filled and listed under “%s”' % map_rule.KIND_WORD[w['kind']]), words)
-                                           + ((' The page fills it by this clause of its rule: %s.' % MAP_RULES[w['rule']]) if w.get('rule') and not self.first else '')})
+                                           + ((' The page fills it by this clause of its rule: %s.' % MAP_RULES[w['rule']]) if w.get('rule') and not self.first else '')
+                                           + (((MAP_GROUND_FEWER if w.get('narrower') else MAP_GROUND_WORD) % w['why']['say']) if w.get('why') else '')
+                                           + ((' ' + told) if told else '')})
         return bm
+
+    def ruled_place(self, f, words, lands, not_drawn=False, sentence=None):
+        """A place whose spec names the ruled word it rests on ("ruled": the words of an entry of map/ruled-words.json). It is
+        held against the entry by tools/map_ruled.py: the word stands in the place's own words; the areas are the entry's, fewer
+        only where the entry says so or with a ground and the ruling that narrows the row ("narrower"); a word that is ruled not
+        drawn fills nothing. Else the page is refused. What the place's second reader is told of the entry; None for a place
+        that names no ruled word."""
+        fid, key = f['word']['id'], f.get('ruled')
+        if key is None:
+            if f.get('narrower') is not None:
+                raise SystemExit('%s: %s: "narrower" names the ruling by which a place fills fewer areas than its ruled word’s, and the place names no ruled word ("ruled")'
+                                 % (self.name, fid))
+            return None
+        if self.first and 'wpw' not in f['word']:
+            raise SystemExit('%s: %s: what the book fills on the map of one of the twenty is the first layout’s and was read there; a ruled word is named ("ruled") '
+                             'on a place of a later bird, or on a place that rests on a sentence of the article' % (self.name, fid))
+        areas = map_rule.areas()
+        for a in lands:
+            if a not in areas:
+                raise SystemExit('%s: the map has no area %s' % (self.name, a))
+        no = map_ruled.place(MAP_RULED_LIST, areas, key, words, lands, ground=None if not_drawn else f.get('why'), narrower=f.get('narrower'),
+                             sentence=sentence, not_drawn=not_drawn)
+        if no:
+            raise SystemExit('%s: %s: %s (map/%s).' % (self.name, fid, no, map_ruled.FILE))
+        entry = MAP_RULED_LIST['words'][key]
+        told = MAP_RULED_PLACE % (key, entry['says'], entry['ruled'].rstrip('.'))
+        left = [areas[a]['name'] for a in entry['fills'] if a not in lands]
+        if f.get('narrower') is not None:
+            r = MAP_RULED_LIST['rulings'][f['narrower']]
+            told += MAP_RULED_FEWER % (', '.join(left), r['words'], r['ruled'])
+        elif left and not not_drawn:
+            told += MAP_RULED_LESS % ', '.join(left)
+        return told
+
+    def quotations_stand(self, y, fid):
+        """A ground in the page's own words: whatever it puts between “ and ” is a run of words of one of the passages it names
+        ("on"), or a word of the legend, or the name of a row of the list of ruled words; a quotation with “…” in it stands
+        piece by piece, in order, in one passage. The first letter of a quotation may be a capital where the passage has the
+        small letter (a quotation that begins a sentence); no other letter may differ. Else the page is refused: words in
+        quotation marks are a source's own, and a reader of the page takes them for that."""
+        if not (isinstance(y, dict) and 'say' in y):
+            return
+        texts = [' '.join(self.ref_words(r).split()) for r in y.get('on', [])]
+        for q in QUOTED.findall(y['say']):
+            if ' '.join(q.split()) in MAP_LEGEND_WORDS:
+                continue
+            if ' '.join(q.split()) in MAP_RULED_NAMES:
+                continue
+            pieces = [' '.join(x.split()) for x in QUOTE_GAP.split(q) if x.strip()]
+            ways = [pieces] + ([[pieces[0][0].lower() + pieces[0][1:]] + pieces[1:]] if pieces and pieces[0][0].isupper() else [])
+            if not pieces or not any(run_stands(way, t) for t in texts for way in ways):
+                raise SystemExit('%s: %s: the ground %s quotes “%s”, and %s. What a ground puts between quotation marks is a run of words of a passage it '
+                                 'names, word for word but for a capital at its head, or a word of the legend (%s), or the name of a row of the list of '
+                                 'ruled words: quote the passage’s own words, or say it without the marks'
+                                 % (self.name, fid, y.get('id', ''), q, 'these words stand in none of the passages it names (%s)' % ', '.join(y.get('on', [])) if pieces
+                                    else 'that is no word', ', '.join(sorted(MAP_LEGEND_WORDS))))
+
+    def ref_words(self, ref):
+        """The words of a passage of the book, or of a sentence of the article, as the source has them."""
+        e = self.entry(ref)
+        return make.words(e) if 'parts' in e else self.ground(ref)
 
     def legend_in_words(self):
         """The legend as the page shows it, in words: each place with the words it is filled for, whose words they are, and
@@ -1423,6 +1839,13 @@ class SBird(make.Bird):
                 raise SystemExit('%s: a place of the map that rests on Wikipedia names the sentence and the land’s name in it (word: id, wpw, from)' % self.name)
             if w.get('rule') is not None and (w['rule'] not in MAP_RULES or w['kind'] == MAP_KIND_NOT_HERE):
                 raise SystemExit('%s: %s: "rule" is one of %s, on a place that is filled' % (self.name, w['word']['id'], ', '.join(sorted(MAP_RULES))))
+            if w['kind'] == MAP_KIND_NOT_HERE and (w.get('ruled') is not None or w.get('narrower') is not None or w.get('why') is not None):
+                raise SystemExit('%s: %s: a land that is “not here” rests on the sentence’s saying that the bird is missing there; a ruled word ("ruled"), a narrower '
+                                 'ruling and a ground ("why") stand on a place that is filled' % (self.name, w['word']['id']))
+            y = w.get('why')
+            if y is not None and not (isinstance(y, dict) and set(y) == {'id', 'say', 'on'} and y['on'] and isinstance(y['on'], list) and w.get('ruled') is not None):
+                raise SystemExit('%s: %s: a place that rests on a sentence carries a ground only where it rests on a ruled word ("ruled"), and the ground is a line '
+                                 'in the page’s own words with the passages it rests on ("why": {"id": …, "say": …, "on": […]})' % (self.name, w['word']['id']))
             if w['kind'] != MAP_KIND_NOT_HERE and not w.get('rule'):
                 tells, window = map_rule_words(self.entry(w['word']['wpw'])['text'], w['word']['from'])
                 if tells:
@@ -1457,10 +1880,11 @@ class SBird(make.Bird):
         self.in_legend = True
         block = self.part_lives()
         self.in_legend = False
+        of_sentences = {w['why']['id'] for w in self.map_wiki if w.get('why')}     # the ground of a place that rests on a sentence: read here, as the place is
         for f in self.facts[before:]:                # the map's own statements are the first layout's, word for word, and were read there
             if (which_anew or new) and f['id'] == p['which']['id']:
                 f['of_the_map'] = True               # worded anew: read here, and its reader is given the map in words beside the book's passage
-            elif f['kind'] != 'wpw' and not new:     # (a place that rests on Wikipedia is read here, by a second reader of its own)
+            elif f['kind'] != 'wpw' and not new and f['id'] not in of_sentences:     # (a place that rests on Wikipedia is read here, by a second reader of its own)
                 f['first_layout'] = True
         if new:                                      # a bird after the twenty: no line of its map was read in a first layout. Its lines are read here like
             for n in pm.get('not_drawn', []):        # any line (read_as), and so is each reason why a place the book names is not drawn
@@ -1468,7 +1892,7 @@ class SBird(make.Bird):
                 self.measured.append(dict(m, part=self.part, what='why a place the book names is not drawn', text=n['why']))
                 if m['close'] and not os.environ.get('SECTIONS_LET_CLOSE'):
                     raise SystemExit('%s: why “%s” is not drawn is close to Wikipedia’s words (a shared run of %d words). Write it again.' % (self.name, few(n['why']), m['run']))
-                self.notes.append({'part': self.part, 'of': [n['word']['id']],
+                self.notes.append({'part': self.part, 'of': [n['word']['id']], 'of_the_map': True,
                                    'text': 'The book names “%s”, and the map does not draw it: %s.' % (self.fact(n['word']['id'])['shown'], n['why'])})
         if not had:
             self.labels.discard('Where it lives')
@@ -1489,7 +1913,8 @@ class SBird(make.Bird):
         note = p.get('map_note')
         if not note or not note.get('text') or not note.get('of'):
             raise SystemExit('%s: the range has no line under its map that says what the map is filled from and where it differs from the lines under it (map_note: text, of)' % self.name)
-        self.notes.append({'part': self.part, 'text': note['text'], 'of': note['of'], 'icons': ['The map, in the words its rule makes of it: ' + map_rule.text_alternative(self.bm)]})
+        self.notes.append({'part': self.part, 'text': note['text'], 'of': note['of'], 'of_the_map': True,
+                           'icons': ['The map, in the words its rule makes of it: ' + map_rule.text_alternative(self.bm)]})
         self.not_close('the line under the map', note['text'])
         inner = block[a:b]
         if self.map_wiki:
@@ -1514,7 +1939,7 @@ class SBird(make.Bird):
 
     def pages_of(self, work):
         all_facts = self.facts
-        self.facts = [dict(f, refs=[r for r in f['refs'] if r[:3] not in ('wp:', 'wd:') and not r.startswith('card:')]) for f in all_facts]
+        self.facts = [dict(f, refs=[r for r in f['refs'] if r[:3] not in ('wp:', 'wd:', 'ds:') and not r.startswith('card:')]) for f in all_facts]
         try:
             return super().pages_of(work)
         finally:
@@ -1592,10 +2017,14 @@ class SBird(make.Bird):
             line = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s (revision %s). Data under CC0.' % (r['item'], self.wd_day(r), r['revision']),
                           'wikidata: the item, the day and the number of the pinned revision (tools/wikidata_entity.py)')
             out.append('<li>%s <a href="%s" data-label>%s</a></li>' % (line, E(r['permalink']), E(self._label('The item'))))
+        if used('ds:'):                  # the data set: one line for all the statements that rest on it, in the rule's fixed words, with its two links
+            text, links = dataset()['rule'].sources_line(dataset()['pin'])
+            line = self.T('data-source', 'anage', text, 'dataset: the release, who keeps it and its licence, as the pin names them (dataset/anage.pin.json)')
+            out.append('<li>%s %s</li>' % (line, ' '.join('<a href="%s" data-label>%s</a>' % (E(a), E(self._label(w))) for w, a in links)))
         works, volume_of = [], {}
         for f in self.facts:
             for ref in f['refs']:
-                if ref[:3] in ('wp:', 'wd:') or ref.startswith('card:'):
+                if ref[:3] in ('wp:', 'wd:', 'ds:') or ref.startswith('card:'):
                     continue
                 v = self.entry(ref)['volume']
                 volume_of.setdefault(make.work_of(v), v)
@@ -1661,6 +2090,52 @@ class SBird(make.Bird):
             E(self._label('Learn more about this bird')), self.L('Learn more about this bird', 'span', 'title'),
             ' '.join('<a href="%s" target="_blank" rel="noopener noreferrer" data-label>%s</a>' % (E(h), E(self._label(t))) for t, h in links))
 
+    # ---- a part that is not written ----
+    def stands_with(self, parts):
+        """A part may say that it stands as one with another part of the one order, which the page then does not have
+        by itself: "with": ["habitat"] on the Range that is titled “Where it lives”. Such a part shows no line (the
+        line's words would not be true of it: what there is of it stands under the title of the two), and the part that
+        carries it bears the mark data-with. The title of the two is the page's own, read against the statements under
+        it like every title. Gives {the part named: the part it stands with}."""
+        keys, out = [p['part'] for p in parts], {}
+        for p in parts:
+            named = p.get('with', [])
+            if not named:
+                continue
+            if not isinstance(named, list) or any(k not in ORDER[1:] or k in ALWAYS for k in named):
+                raise SystemExit('%s: the part “%s” says it stands as one with %s; “with” is a list of parts of the one order that a page may be without (%s)'
+                                 % (self.name, p['part'], named, ', '.join(k for k in ORDER[1:] if k not in ALWAYS)))
+            if not p.get('title') or p['title'] == PARTS[p['part']][0]:
+                raise SystemExit('%s: the part “%s” stands as one with %s, and has no title of its own that says so (“Where it lives”, “Habitat and food”)'
+                                 % (self.name, p['part'], ' and '.join(named)))
+            for k in named:
+                if k in keys or k in out:
+                    raise SystemExit('%s: the part “%s” says it stands as one with “%s”, which %s' % (
+                        self.name, p['part'], k, 'the page has as a part of its own' if k in keys else 'the part “%s” says too' % out[k]))
+                out[k] = p['part']
+        return out
+
+    def unwritten_html(self, key, takes_the_row, then_the_row):
+        """A part that is not written: its heading and the one fixed line, and nothing else. No statement, no “i”, no
+        link: the section's marks tell the site's frame where its link to the form goes (PROPOSE)."""
+        self.section, self.part = PARTS[key][0], key
+        cls = 'part sx-part sx-%s sx-unwritten%s%s' % (key, ' sx-wide' if takes_the_row else '', ' sx-row-after' if then_the_row else '')
+        return '<section class="%s" id="%s" data-unwritten="%s" data-propose="%s">%s<p class="sx-unwritten-line">%s</p></section>' % (
+            cls, key, key, E(PROPOSE['form']), self.L(PARTS[key][0], 'h2'), self.L(UNWRITTEN))
+
+    def least_gate(self, keys):
+        """The least a page must have (LEAST), held when the parts are made; and the two parts that stand on every page."""
+        # a line made of a row of a data set (kind ds) is written by nobody and does not count: a page is not made of such lines alone
+        pinned = [k for k in keys if any(f.get('part') == k and f['kind'] not in ('none', 'ds') and any(not r.startswith('card:') for r in f['refs']) for f in self.facts)]
+        if 'lead' not in pinned or len(pinned) < 2:
+            has = ('The lead holds none' if 'lead' not in pinned else 'No part but the lead holds one') if keys != ['lead'] else 'The page has the lead alone'
+            raise SystemExit('%s: %s' % (self.name, LEAST % has))
+        for k in ALWAYS:
+            if k not in keys:
+                raise SystemExit('%s: the page has no part “%s”. It stands on every page: %s' % (self.name, PARTS[k][0], {
+                    'range': 'where no sentence names a land the map has, the Range is one note in the map’s place (not_found: "what": "%s")' % NOT_FOUND_MAP,
+                    'conservation': 'where Wikidata gives no status with a reference, its one tile says so ("no_status")'}[k]))
+
     # ---- the page ----
     def html(self):
         d = self.data
@@ -1668,10 +2143,15 @@ class SBird(make.Bird):
         keys = [p['part'] for p in parts]
         if keys[0] != 'lead' or keys != [k for k in ORDER if k in keys] or len(set(keys)) != len(keys):
             raise SystemExit('%s: the parts must begin with the lead and keep the order %s; they are %s' % (self.name, ', '.join(ORDER), ', '.join(keys)))
-        for p in parts:                            # short parts: two to four tiles (the map is one, or the note that stands in its place; the card's line stands beside them), two or three fun facts
+        for p in parts:                            # short parts: one to four tiles (the map is one, or the note that stands in its place; the card's line stands beside them), one to three fun facts
             n = len(p['facts']) if p['part'] == 'fun' else len([t for t in p.get('tiles', []) if 'card' not in t]) + (1 if p['part'] == 'range' else 0)
-            if not (2 <= n <= (3 if p['part'] == 'fun' else 4)):
-                raise SystemExit('%s: the part “%s” has %d tiles; a part has two to four (fun facts: two or three)' % (self.name, p['part'], n))
+            if n == 0:                             # a part that holds nothing but what the card prints is no part: it is left out, and the page says in its place that it is not written
+                raise SystemExit('%s: the part “%s” has no tile but the card’s line: a part stands on one statement with a source or more; leave the part out, '
+                                 'and the page says in its place that it is not written' % (self.name, p['part']))
+            if not (1 <= n <= (3 if p['part'] == 'fun' else 4)):
+                raise SystemExit('%s: the part “%s” has %d tiles; a part has one to four (fun facts: one to three)' % (self.name, p['part'], n))
+        stands_with = self.stands_with(parts)        # a part that stands as one with another, under that part's own title: it shows no line
+        unwritten = [k for k in ORDER if k not in keys and k not in stands_with and k not in ALWAYS]
         # at a desk's width the parts stand two in a row, in their order; a part of WIDE takes a row, and so does
         # one that would stand alone in its row (the next is wide, or it is the last)
         wide, left = {}, True
@@ -1683,18 +2163,24 @@ class SBird(make.Bird):
             else:
                 wide[key], left = False, not left
         self.wide = wide
-        body = []
-        for k, p in enumerate(parts):
-            body.append(self.part_html(p, k == 0, wide[p['part']]))
+        places = unwritten_places(keys, wide, unwritten)
+        body, of = [], {p['part']: p for p in parts}
+        for key in ORDER:
+            if key in of:
+                body.append(self.part_html(of[key], key == keys[0], wide[key]))
+            elif key in places:
+                body.append(self.unwritten_html(key, *places[key]))
+        self.unwritten = unwritten
+        self.least_gate(keys)
         self.status_gate()
         self.count_gate()
         sources = self.part_sources()
         self.tie_gate()
-        if len(self.facts) < FEWEST_STATEMENTS:    # B1: not shown thin. The bird is set aside and listed (tools/batch_aside.py)
-            raise SystemExit('%s: SET ASIDE: the page has %d statements; a page has %d or more (the thinnest of the twenty keeps that many without its book). '
-                             'The bird is set aside and listed, not shown thin' % (self.name, len(self.facts), FEWEST_STATEMENTS))
+        self.dataset_gate()
         self.section, self.part = 'The bird', 'top'
         srcs = ['Wikipedia', 'Wikidata'] + ['%s, %s' % (make.WORKS[w]['cite'], make.WORKS[w]['year']) for w in self.spec['works']]
+        if any(f['kind'] == 'ds' for f in self.facts):
+            srcs.append(dataset()['rule'].SOURCES_LINK)
         top = [self.L('The bird', 'p', 'kicker'),
                '<p class="from">%s %s</p>' % (self.L('Facts from:'), ' · '.join(
                    self.T('data-source', 'from', x, 'list: the sources this page rests on (the spec, tools/works.json)') for x in srcs))]
@@ -1710,6 +2196,10 @@ class SBird(make.Bird):
                 css += fh.read()
         with open(os.path.join(HERE, 'sections.css'), encoding='utf-8') as fh:
             css += fh.read()
+        if unwritten:                                # only a page that shows the line carries its look
+            with open(os.path.join(HERE, SHEET_UNWRITTEN), encoding='utf-8') as fh:
+                css += fh.read()
+        css += title_rule(d['common'])               # only a page whose title has a long word carries it
         standin = '<p class="standin">%s %s</p>' % (
             self.L('In the game', 'b'),
             self.L('The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.'))
@@ -1775,6 +2265,23 @@ def grounds_of(bird, fact):
         out.append(bird.legend_in_words())
         out.append('The map, in the words its rule makes of it: ' + map_rule.text_alternative(bird.bm))
     return out
+
+
+def told_of(bird, item, line, grounds):
+    """What the second reader of a place of the map, or of a line that speaks of the map, is told beside the line and its
+    grounds (tools/map_ruled.py: told): the entries of the list of ruled words whose words stand there, the rows of the
+    ruling that have no fixed words (a land the book calls rare; a visitor of a season), every ruling on the map that is
+    given to such a reader, word for word, for a line what each filled area holds, and of a filled area that is one part of
+    a land (a main part) which other parts the land has. item: a place (of bird.map_reads), a statement or a note. [] for an item that is neither. It is no part of what a reading is held to (reading_key):
+    the line and its grounds are, and a ruling that comes later unreads no line."""
+    if item.get('place_words') is not None:
+        return map_ruled.told(MAP_RULED_LIST, map_rule.areas(), 'place', [item['place_words']], item.get('place_areas', []))
+    texts = [line] + list(grounds)
+    if item.get('kind') == 'none' and item.get('what') == NOT_FOUND_MAP:     # “no land that the map can fill”: the words of every source of the bird
+        texts += [bird.whole_article()[1]] + [make.words(e) for e in list(bird.data['headings']) + list(bird.data['items'])]
+    elif not item.get('of_the_map'):
+        return []
+    return map_ruled.told(MAP_RULED_LIST, map_rule.areas(), 'line', texts, [f['area'] for f in bird.bm['fills']] if bird.bm else [])
 
 
 def key_sha256(line, grounds):
@@ -1853,6 +2360,12 @@ def facts_rows(bird):
             elif e['kind'] == 'card':
                 row.update(passage='The card prints: %s: %s.' % (e['key'], e['value']), book='The game card, from ' + bird.data['card']['from'],
                            source_kind='card', note='what the card prints, named as the card’s')
+            elif e['kind'] == 'dataset':
+                # the line of the record that dataset/anage_record.py makes for this cell of the fact: its source columns, as its own check holds them
+                d = dataset()
+                kept = next(x for x in d['record'].rows_of(e['made'], e['row'], d['pin'], base['page'], d['read']) if x['entry'] == ref)
+                row.update({c: kept[c] for c in ('passage', 'book', 'text_layer_file', 'text_layer_sha256', 'scan', 'proved', 'note', 'source_kind', 'source_revision',
+                                                 'licence', 'second_reader')})
             else:
                 vol = make.BOOKS[e['volume']]
                 pics = sorted({vol['scans'][str(p['leaf'])] for p in e['parts'] if str(p['leaf']) in vol.get('scans', {})})
@@ -1922,7 +2435,8 @@ def measures_of(bird, page):
         kinds[f['kind']] = kinds.get(f['kind'], 0) + 1
     by_source = {}
     for f in bird.facts:
-        for src in sorted({'wikipedia' if r.startswith('wp:') else 'wikidata' if r.startswith('wd:') else 'card' if r.startswith('card:') else 'book' for r in f['refs']} or {'none'}):
+        for src in sorted({'wikipedia' if r.startswith('wp:') else 'wikidata' if r.startswith('wd:') else 'card' if r.startswith('card:') else 'dataset' if r.startswith('ds:')
+                           else 'book' for r in f['refs']} or {'none'}):
             by_source[src] = by_source.get(src, 0) + 1
     return {'page': 'sections/%s.html' % bird.slug, 'bytes': len(page.encode('utf-8')), 'statements': len(bird.facts), 'by_kind': kinds,
             'statements_by_source': by_source, 'boxes': boxes, 'cc_by_sa_blocks': bird.cc_blocks, 'wikipedias_words': wikipedias_words(bird),
@@ -1957,6 +2471,7 @@ def main_only(names):
     os.makedirs(os.path.join(out, 'sections'), exist_ok=True)
     approved = set(open(os.path.join(HERE, 'sections', 'labels-approved.txt'), encoding='utf-8').read().split('\n'))
     for b, page in build(names):
+        approved |= dataset_labels()
         with open(os.path.join(out, 'sections', b.slug + '.html'), 'w', encoding='utf-8') as f:
             f.write(page)
         write_tsv(os.path.join(out, 'FACTS-%s.tsv' % b.slug), COLUMNS, facts_rows(b))
@@ -2005,7 +2520,9 @@ def main():
     with open(os.path.join(out, 'sections', 'measures.json'), 'w', encoding='utf-8') as f:
         json.dump(measures, f, indent=1, ensure_ascii=False)
         f.write('\n')
-    with open(os.path.join(HERE, 'sections', 'labels-seen.txt'), 'w', encoding='utf-8') as f:
+    # the labels this run saw: a working list beside the specs, written again by every run. A run that may write nothing
+    # into the build (tools/check_page.py: a writer's check of one page) names another place for it in SECTIONS_LABELS_SEEN
+    with open(os.environ.get('SECTIONS_LABELS_SEEN') or os.path.join(HERE, 'sections', 'labels-seen.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(sorted(labels)) + '\n')
     print('FACTS.tsv: %d rows; PAGE-TEXTS.tsv: %d rows; labels: %d' % (len(rows), len(texts), len(labels)))
 

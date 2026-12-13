@@ -151,6 +151,8 @@ def _holds(box, ext, tol=0.6):
 
 def pick_frame(area_ids):
     """The frame of the fixed list for the union of the extents of the filled areas:
+    0. where all that is filled lies in one small part of a country that stands apart from it alone in the sea (a
+       group of islands): the frame cut for that part with its country;
     1. the frame that was cut for exactly that extent, if the list has one (an area filled alone gets the
        frame made for it);
     2. else the smallest frame that holds the extent and whose own extent (what it was cut for) holds the
@@ -163,6 +165,15 @@ def pick_frame(area_ids):
     ext = extent(list(area_ids))
     if ext is None:
         return dict(fr['world'], id='world')
+    # 0. everything that is filled lies in one small part of a country that stands apart from it, a group of islands
+    #    (the Chatham Islands, the Galapagos): the frame cut for that part together with its country, so that a reader
+    #    can place the islands. Such a frame is given to no other list.
+    a = areas()
+    for fid in sorted(fr):
+        part = fr[fid].get('for_a_part_alone')
+        if part and all(a[part]['extent'][k] - 0.6 <= ext[k] for k in (0, 1)) and all(ext[k] <= a[part]['extent'][k] + 0.6 for k in (2, 3)):
+            return dict(fr[fid], id=fid)
+    fr = {fid: f for fid, f in fr.items() if not f.get('for_a_part_alone')}
     exact = sorted((isinstance(f['of'], list), fid) for fid, f in fr.items()
                    if f.get('cut_for') and all(abs(a - b) <= 0.06 for a, b in zip(f['cut_for'], ext)))
     if exact:                                     # of several cut for this very extent: an area's before two neighbours', then the lesser id

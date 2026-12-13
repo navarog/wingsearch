@@ -1,0 +1,404 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rainbow Lorikeet",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  19,
+  5,
+  1,
+  5,
+  10
+ ],
+ "card": 328,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   1
+  ],
+  [
+   -2,
+   -8,
+   31
+  ],
+  [
+   -1,
+   -7,
+   2
+  ],
+  [
+   -4,
+   -6,
+   1
+  ],
+  [
+   -2,
+   -6,
+   2
+  ],
+  [
+   28,
+   -4,
+   4
+  ],
+  [
+   25,
+   -3,
+   2
+  ],
+  [
+   27,
+   -3,
+   2
+  ],
+  [
+   24,
+   0,
+   4
+  ],
+  [
+   25,
+   1,
+   1
+  ],
+  [
+   33,
+   1,
+   2351
+  ],
+  [
+   28,
+   2,
+   17
+  ],
+  [
+   30,
+   2,
+   1949
+  ],
+  [
+   32,
+   2,
+   3889
+  ],
+  [
+   34,
+   2,
+   84000
+  ],
+  [
+   29,
+   3,
+   4
+  ],
+  [
+   31,
+   3,
+   109
+  ],
+  [
+   33,
+   3,
+   36343
+  ],
+  [
+   35,
+   3,
+   22743
+  ],
+  [
+   26,
+   4,
+   2
+  ],
+  [
+   30,
+   4,
+   5
+  ],
+  [
+   32,
+   4,
+   3
+  ],
+  [
+   34,
+   4,
+   7483
+  ],
+  [
+   36,
+   4,
+   356424
+  ],
+  [
+   25,
+   5,
+   2
+  ],
+  [
+   27,
+   5,
+   69104
+  ],
+  [
+   31,
+   5,
+   59146
+  ],
+  [
+   33,
+   5,
+   28075
+  ],
+  [
+   35,
+   5,
+   517138
+  ],
+  [
+   37,
+   5,
+   1
+  ],
+  [
+   41,
+   5,
+   47
+  ],
+  [
+   32,
+   6,
+   11495
+  ],
+  [
+   34,
+   6,
+   385851
+  ],
+  [
+   40,
+   6,
+   11
+  ],
+  [
+   42,
+   6,
+   27
+  ],
+  [
+   33,
+   7,
+   2
+  ],
+  [
+   35,
+   7,
+   1724
+  ],
+  [
+   39,
+   7,
+   2
+  ],
+  [
+   41,
+   7,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 40,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 14,
+ "keys": [
+  "58CK8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Trichoglossus moluccanus"
+ ],
+ "records": 1588002,
+ "records_beyond": 0,
+ "records_left_out": 17,
+ "scientific": "Trichoglossus moluccanus",
+ "slug": "rainbow-lorikeet",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1334985
+   ],
+   [
+    "New Zealand",
+    43
+   ],
+   [
+    "Belgium",
+    18
+   ],
+   [
+    "Papua New Guinea (main part)",
+    17
+   ],
+   [
+    "Netherlands (main part)",
+    11
+   ],
+   [
+    "Taiwan",
+    5
+   ],
+   [
+    "France (main part)",
+    2
+   ],
+   [
+    "Italy (main part)",
+    2
+   ],
+   [
+    "Indonesia",
+    1
+   ]
+  ],
+  "records": 1588002,
+  "sea": 252918,
+  "states": [
+   [
+    "New South Wales",
+    455682
+   ],
+   [
+    "Victoria",
+    387476
+   ],
+   [
+    "Queensland",
+    325964
+   ],
+   [
+    "Western Australia",
+    69116
+   ],
+   [
+    "South Australia",
+    56296
+   ],
+   [
+    "Australian Capital Territory",
+    33290
+   ],
+   [
+    "Tasmania",
+    5306
+   ],
+   [
+    "Northern Territory",
+    1855
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 40 hexagons hold 1,588,002 records. Most records lie in Australia (84%). In Australia most lie in New South Wales, Victoria and Queensland. 16% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 17 records in 14 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 17 records in 14 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 17 records in 14 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (84%). In Australia most lie in New South Wales, Victoria and Queensland. 16% lie at sea or on small islands the map does not name."
+ }
+}

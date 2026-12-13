@@ -1,0 +1,305 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Weka",
+ "box": [
+  979.4,
+  -7.2,
+  791.8,
+  620.9
+ ],
+ "by_step": [
+  6,
+  2,
+  6,
+  7,
+  0
+ ],
+ "card": 545,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   163,
+   21,
+   466
+  ],
+  [
+   162,
+   22,
+   2
+  ],
+  [
+   164,
+   22,
+   723
+  ],
+  [
+   165,
+   23,
+   153
+  ],
+  [
+   167,
+   23,
+   757
+  ],
+  [
+   166,
+   24,
+   2
+  ],
+  [
+   161,
+   25,
+   7025
+  ],
+  [
+   163,
+   25,
+   9707
+  ],
+  [
+   165,
+   25,
+   3
+  ],
+  [
+   160,
+   26,
+   6407
+  ],
+  [
+   162,
+   26,
+   1201
+  ],
+  [
+   157,
+   27,
+   6
+  ],
+  [
+   159,
+   27,
+   182
+  ],
+  [
+   161,
+   27,
+   10
+  ],
+  [
+   173,
+   27,
+   2405
+  ],
+  [
+   156,
+   28,
+   2492
+  ],
+  [
+   158,
+   28,
+   586
+  ],
+  [
+   160,
+   28,
+   5
+  ],
+  [
+   155,
+   29,
+   28
+  ],
+  [
+   157,
+   29,
+   2367
+  ],
+  [
+   159,
+   29,
+   4
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-australia-and-new-zealand-sub-melanesia",
+ "hexagon_width": 20,
+ "hexagons": 21,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "3F6WY"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Gallirallus australis"
+ ],
+ "records": 34531,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Gallirallus australis",
+ "slug": "weka",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    19388
+   ]
+  ],
+  "records": 34531,
+  "sea": 15143,
+  "states": [
+   [
+    "Tasman District",
+    6515
+   ],
+   [
+    "West Coast",
+    4303
+   ],
+   [
+    "Marlborough District",
+    3978
+   ],
+   [
+    "Southland",
+    2376
+   ],
+   [
+    "Chatham Islands Territory",
+    831
+   ],
+   [
+    "Otago",
+    566
+   ],
+   [
+    "Bay of Plenty",
+    298
+   ],
+   [
+    "Auckland",
+    269
+   ],
+   [
+    "Gisborne District",
+    129
+   ],
+   [
+    "Canterbury",
+    44
+   ],
+   [
+    "Wellington",
+    34
+   ],
+   [
+    "Northland",
+    23
+   ],
+   [
+    "Waikato",
+    17
+   ],
+   [
+    "Manawatu-Wanganui",
+    3
+   ],
+   [
+    "Hawke's Bay",
+    2
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 21 hexagons hold 34,531 records. Most records lie in New Zealand (56%). In New Zealand most lie in Tasman District, the West Coast and Marlborough District. 44% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 109° E to 172° W, 1° N to 55° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 200 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 200 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (56%). In New Zealand most lie in Tasman District, the West Coast and Marlborough District. 44% lie at sea or on small islands the map does not name."
+ }
+}

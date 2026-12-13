@@ -1,14 +1,11 @@
 import { Page } from '@playwright/test'
 import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
-import { test, expect, tiles, openFilters } from './fixtures'
-import { COUNTER_ORIGINS, QUESTION, loads, uses } from './count-lines'
+import { test, expect, tiles, openFilters, showList, searchBox, firstPage } from './fixtures'
+import { COUNTER_ORIGINS, loads, uses } from './count-lines'
 import { cardOf } from './count-names'
 
 // The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
-// used to come from Google's font host, so every visit told Google the visitor's address before
-// the cookie banner had been answered, and whatever the answer. The banner asks only whether
-// Google Analytics may count the visit; the note at the top of index.html goes further and says
-// that until the visitor accepts, nothing is requested from Google. With the fonts it was.
+// used to come from Google's font host, so every visit told Google the visitor's address.
 //
 // The guard in fixtures.ts refuses and reports a request to another host in every test. These
 // tests look at the first visit itself and at the fonts: that the text really is drawn in each
@@ -22,8 +19,6 @@ import { cardOf } from './count-names'
 // address also sends the view of each page, and one with no visits address sends nothing at all.
 
 const FAMILIES = ['Jost', 'Open Sans', 'Pangolin', 'Material Icons']
-
-const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
 async function settled(page: Page) {
@@ -93,7 +88,7 @@ async function drawnFonts(page: Page): Promise<Record<string, { web: number, sys
   return drawn
 }
 
-test('a first visit asks no other host for anything while the cookie banner waits, but the counter for what the build counts of the visit', async ({ browser, baseURL }) => {
+test('a first visit asks no other host for anything, but the counter for what the build counts of the visit', async ({ browser, baseURL, isMobile }) => {
   const told = await counted(browser, baseURL, { asBuilt: true })
   const { page } = told
   const requests: string[] = []
@@ -101,18 +96,22 @@ test('a first visit asks no other host for anything while the cookie banner wait
     if (/^(https?|wss?):/.test(request.url())) requests.push(request.url())
   })
   await page.goto('./')
-  await expect(banner(page)).toBeVisible()
-  await expect(tiles(page)).toHaveCount(18)
-  // The filter panel holds the icons and most of the labels; the footer is set in Jost.
+  await expect(tiles(page)).toHaveCount(firstPage(page))
+  // The filters hold the icons and most of the labels; the footer is set in Jost.
   await openFilters(page)
   await page.locator('footer').scrollIntoViewIfNeeded()
   await settled(page)
+  // On a phone a press opened the filters, and its name is the fifth thing this page tells the
+  // counter: no more than four requests leave in a second, so it waits for its turn, and a name
+  // that still waits when its page is left is lost. Opening the filters asks the site for nothing
+  // (their words are set in the faces the list has loaded), so the page is at rest before that
+  // turn: it is left once the counter has been told all of it.
+  await expect.poll(() => told.counts.length, { timeout: 10_000 })
+    .toBe([...loads('list'), ...(isMobile ? uses('filters-opened') : [])].length)
 
-  // A card's own page, still without an answer. The open dialog hides the rest of the page from
-  // assistive technology, the banner with it, so the banner is found by its element here.
+  // A card's own page.
   await page.goto('card/182')
   await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
-  await expect(page.locator('app-consent')).toBeVisible()
   await settled(page)
 
   const hosts = [...new Set(requests.map(url => new URL(url).origin))]
@@ -120,16 +119,16 @@ test('a first visit asks no other host for anything while the cookie banner wait
   // It did ask for things: the page, its scripts and styles, the card data and art, the fonts.
   expect(requests.length).toBeGreaterThan(40)
   expect(requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
-  expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, ...COUNTER_ORIGINS].sort())
+  expect(hosts.sort(), 'every host a first visit asked').toEqual([LIVE_ORIGIN, ...COUNTER_ORIGINS].sort())
   // Of the counter, what this build counts of each of the two pages that were loaded (the visit,
-  // the language, the screen, and for the card's page the card) and of the filter panel that was
-  // opened on the first, and nothing else. Of Google, nothing.
-  const counts = [...loads('list'), ...uses('filters-opened'), ...loads('card', cardOf(182))].sort()
+  // the language, the screen, and for the card's page the card) and of the filters that a press
+  // opened on the first, which is on a phone (beside the list they are open with the page, which
+  // is counted as nothing), and nothing else.
+  const counts = [...loads('list'), ...(isMobile ? uses('filters-opened') : []), ...loads('card', cardOf(182))].sort()
   // No more than four requests leave in a second, so the last of the card's page follows a second later.
   await expect.poll(() => told.counts.length, { timeout: 10_000 }).toBe(counts.length)
   expect(requests.filter(url => !url.startsWith(LIVE)).sort(), 'every request that left the site').toEqual(counts)
   expect(told.counts.map(({ method, url }) => `${method} ${url}`).sort()).toEqual(counts.map(url => `POST ${url}`))
-  expect(told.google).toEqual([])
   await leave(told)
 })
 
@@ -138,8 +137,7 @@ test('a first visit asks no other host for anything while the cookie banner wait
 test('on a build that is not the published site a first visit asks no other host for anything', async ({ page, guard, baseURL }) => {
   const site = new URL(baseURL).origin
   await page.goto('./')
-  await expect(banner(page)).toBeVisible()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await page.locator('footer').scrollIntoViewIfNeeded()
   await settled(page)
@@ -149,8 +147,7 @@ test('on a build that is not the published site a first visit asks no other host
 
   const hosts = [...new Set(guard.requests.map(url => new URL(url).origin))]
   expect(guard.requests.length).toBeGreaterThan(40)
-  expect(hosts, 'every host asked before the banner was answered').toEqual([site])
-  expect(guard.blockedAnalytics).toEqual([])
+  expect(hosts, 'every host a first visit asked').toEqual([site])
 })
 
 test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site serves', async ({ page, guard, baseURL }) => {
@@ -158,7 +155,7 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
   page.on('response', response => answered.set(response.url(), response.status()))
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await settled(page)
 
@@ -166,7 +163,28 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
   expect(unreadable, 'style sheets from another host').toEqual([])
   expect(faces.filter(face => !face.url.startsWith(baseURL)), '@font-face files that are not the site\'s own').toEqual([])
 
-  const drawn = await drawnFonts(page)
+  // What the page draws with the filters open and, where they stand in the list's place and hide
+  // the cards, what it draws once they are closed again: the cards are what is set in Open Sans.
+  const icons = () => page.locator('mat-icon.material-icons').evaluateAll(els => els.filter(el => el.getClientRects().length).length)
+  const looks = [{ fonts: await drawnFonts(page), icons: await icons() }]
+  if (!(await tiles(page).first().isVisible())) {
+    await showList(page)
+    await expect(tiles(page).first()).toBeVisible()
+    await settled(page)
+    looks.push({ fonts: await drawnFonts(page), icons: await icons() })
+  }
+  // Pangolin is the face of a bonus card's name, and the list's first cards are birds: a bonus card
+  // is found by its name, and what the page draws then is one look more.
+  await searchBox(page).fill('Anatomist')
+  await expect(tiles(page)).toHaveCount(1)
+  await expect(tiles(page).locator('app-bonus-card')).toBeVisible()
+  await settled(page)
+  looks.push({ fonts: await drawnFonts(page), icons: await icons() })
+  const drawn: Record<string, { web: number, system: number }> = {}
+  for (const { fonts } of looks) {
+    for (const [family, { web, system }] of Object.entries(fonts))
+      drawn[family] = { web: (drawn[family]?.web ?? 0) + web, system: (drawn[family]?.system ?? 0) + system }
+  }
   for (const family of FAMILIES) {
     const files = faces.filter(face => face.family === family).map(face => face.url)
     expect(files.length, `@font-face rules for ${family}`).toBeGreaterThan(0)
@@ -180,17 +198,16 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
   expect(drawn['Open Sans'].system, 'Open Sans text drawn in a system font').toBe(0)
   expect(drawn['Pangolin'].system, 'Pangolin text drawn in a system font').toBe(0)
   // An icon is one glyph. In a system font it would be its name, spelt out.
-  const icons = await page.locator('mat-icon.material-icons').evaluateAll(els => els.filter(el => el.getClientRects().length).length)
-  expect(icons).toBeGreaterThan(0)
-  expect(drawn['Material Icons']).toEqual({ web: icons, system: 0 })
+  const drawnIcons = looks.reduce((sum, look) => sum + look.icons, 0)
+  expect(drawnIcons).toBeGreaterThan(0)
+  expect(drawn['Material Icons']).toEqual({ web: drawnIcons, system: 0 })
 })
 
 // A language whose letters are in another subset file than English: the file comes from the site
 // too, and the text does not fall back to a system font. Jost is not held to that here: the
 // footer is set in it and has a heart in it, which no text font has. Its text outside the footer
 // is held to it in ukrainian-letters.spec.ts.
-// The site reads the language cookie only once the banner has been answered, so this visitor has
-// declined: nothing may leave the site for them at all.
+// Nothing may leave the site for this visitor at all.
 for (const { language, name, subset } of [
   { language: 'pl', name: 'Polish', subset: 'latin-ext' },
   { language: 'uk', name: 'Ukrainian', subset: 'cyrillic' },
@@ -204,7 +221,7 @@ for (const { language, name, subset } of [
     await translation
     // The card in the dialog, not the other bonus cards in the carousel under it.
     await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await settled(page)
 
     const fontFiles = guard.requests.filter(url => /\.(woff2|otf)$/.test(url))

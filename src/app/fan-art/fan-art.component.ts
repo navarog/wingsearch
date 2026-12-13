@@ -1,4 +1,5 @@
 import { Component, ElementRef, Input, OnChanges, afterEveryRender, inject, signal } from '@angular/core'
+import { CountService } from '../count.service'
 import { BirdCard } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
@@ -48,6 +49,7 @@ import {
 export class FanArtComponent implements OnChanges {
   private translate = inject(TranslatePipe)
   private communityArt = inject(CommunityArtService)
+  private count = inject(CountService)
 
   @Input()
   card: BirdCard
@@ -63,7 +65,13 @@ export class FanArtComponent implements OnChanges {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
 
   constructor() {
-    afterEveryRender(() => this.markAsWritten())
+    afterEveryRender(() => {
+      this.markAsWritten()
+      // The count without cookies is told that this card's page has a picture of fan art to show,
+      // once the part is drawn with one: by one fixed name, and nothing of the picture.
+      if (this.card && this.pictures.length)
+        this.count.holds(this.card.id, 'view-fan-art')
+    })
   }
 
   /**
