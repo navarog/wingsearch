@@ -327,6 +327,25 @@ html:has(.card-page-panel) {
     }
 }
 
+// The place that says what a hand-made picture of a bird is asked to be
+// (src/app/art-wanted/draw-ask.component), a panel over a card's page. The pane and the surface
+// are the overlay's and Material's, so they are dressed here, by the tokens Material's own
+// declarations read: the page's surface and the look's corner and shadow. Behind it the card's page
+// is dimmed by the look's scrim.
+.draw-ask-panel {
+    --mat-dialog-container-color: var(--ws-surface);
+    --mat-dialog-container-shape: var(--ws-r-panel);
+    --mat-dialog-container-elevation-shadow: var(--ws-shadow-drop);
+    // As wide as its 560px where the window has them, whatever Material's own least and most are.
+    --mat-dialog-container-min-width: 0;
+    --mat-dialog-container-max-width: none;
+    --mat-dialog-container-small-max-width: none;
+}
+
+.draw-ask-backdrop {
+    background-color: var(--ws-scrim);
+}
+
 .mat-mdc-dialog-content.detail-container {
     height: 100vh;
     max-height: unset;

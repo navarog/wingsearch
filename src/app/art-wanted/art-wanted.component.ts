@@ -1,35 +1,32 @@
 import { Component, Input, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
-import { englishName, submitArtUrl } from '../fan-art/fan-art'
-import { AppState, BirdCard, isHummingbirdCard } from '../store/app.interfaces'
+import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
-import { SIGN_WORDS, showsArtSign } from './art-wanted'
+import { showsArtSign } from './art-wanted'
+import { PLACE_FRAGMENT, SIGN_WORDS } from './draw-ask-words'
 
 /**
- * The sign on the silhouette of a bird for which no free painted plate was found: a few words that
- * ask for a hand-made picture of the bird, as a link to the form a picture is sent with, with this
- * bird filled in (`submitArtUrl`, the address the "Fan art" part of a bird's page leads to).
+ * The sign under the card of a bird for which no free painted plate was found: a few words that ask
+ * for a hand-made picture of the bird. It is on a card's page and nowhere else: a card of the list
+ * is the silhouette alone, like every other card.
  *
- * It is a link of its own and never a part of the card. In the list a card is one control that
- * opens the bird's page, so the sign stands beside that control in the card's tile and lies over
- * the silhouette: a press on it opens the form, a press anywhere else on the card opens the page.
- * It lies above the card's middle, so that a press at the middle of the card is the card's, as it
- * is on every other card. On a bird's page it lies over the page's card in the same place.
+ * It is a link of its own and never a part of the card: a line under the card, above the links to
+ * the species, where it lies on nothing of the card. It stays on the site. A press opens the place
+ * that says what a picture is asked to be (`DrawAskComponent`), which is the card's own address with
+ * `PLACE_FRAGMENT` after it; the one link to the form is there.
  *
- * Which cards carry it, and with which display, is `showsArtSign()` in art-wanted.ts. Whoever
- * draws the sign gives it a box that is the card's: the sign takes its place and its size from
- * that box (art-wanted.component.scss).
+ * Which cards carry it, and with which display, is `showsArtSign()` in art-wanted.ts.
  *
- * It sends nothing: no event of any kind. The form's address holds the card's English name and
- * its id, and nothing of the visitor.
+ * A press on it is counted by its name, `art-wanted-sign`, as a press on any control of the site
+ * is: once for a page load, with nothing of the visitor and nothing of the card.
  */
 @Component({
   standalone: false,
   selector: 'app-art-wanted',
   templateUrl: './art-wanted.component.html',
   styleUrls: ['./art-wanted.component.scss'],
-  // A hummingbird card's name box reaches further down than a bird card's: the sign begins lower on it.
-  host: { '[class.hummingbird]': 'hummingbird' }
+  // The line is there, with its room, only while the sign is shown.
+  host: { '[class.shown]': 'shown' },
 })
 export class ArtWantedComponent {
   private translate = inject(TranslatePipe)
@@ -39,25 +36,22 @@ export class ArtWantedComponent {
   card: BirdCard
 
   /**
-   * On a bird's page: whether the page knows of a picture that a player sent of this bird. The
-   * page then shows that picture in its "Fan art" part, and the card asks for none. The list
-   * knows of no such picture and asks for no file to learn of one.
+   * Whether the page knows of a picture that a player sent of this bird. The page then shows that
+   * picture in its "Fan art" part, and the card asks for none.
    */
   @Input()
   sent = false
 
   readonly signWords = SIGN_WORDS
-
-  get hummingbird(): boolean {
-    return isHummingbirdCard(this.card)
-  }
+  /** What follows the card's address in the address of the place the sign opens. */
+  readonly place = PLACE_FRAGMENT
 
   get shown(): boolean {
     return !this.sent && showsArtSign(this.assetPack(), this.card.id)
   }
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and the sign is on
-  // the list's first screen, which is drawn before a language file has arrived.
+  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and a card's page can
+  // be drawn before a language file has arrived.
   words(text: string): string {
     return this.translate.transform(text)
   }
@@ -69,17 +63,9 @@ export class ArtWantedComponent {
 
   /**
    * The link's name for a screen reader: the words on the sign, as they are shown, then the bird's
-   * name, then that the link opens GitHub in a new tab.
+   * name. It says nothing of another site: the link stays on this one.
    */
   get label(): string {
-    return `${this.words(SIGN_WORDS)} ${this.card['Common name']} (${this.words('opens GitHub in a new tab')})`
-  }
-
-  /**
-   * Where a picture is sent: the form, with this card's English name and id filled in. The name is
-   * the English one in every language, so the address holds nothing of the visitor.
-   */
-  get formUrl(): string {
-    return submitArtUrl(englishName(this.card.id) ?? this.card['Common name'], this.card.id)
+    return `${this.words(SIGN_WORDS)} ${this.card['Common name']}`
   }
 }

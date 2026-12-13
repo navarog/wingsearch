@@ -1,0 +1,44 @@
+<!-- The place the sign under a card opens, over the card's page: what is asked, in a few lines, and
+     then the one link that leaves the site. One heading, the bird in it. Each text says on its own
+     element when it is English inside another language; the bird's name is the visitor's cards'.
+     Nothing here is written about a picture that the form a picture is sent with does not say. -->
+<section class="ask">
+  <h2 [id]="titleId">
+    <span class="kicker" [appWords]="sign"></span>
+    <span class="bird" [appEnglish]="nameInEnglish">{{card['Common name']}}</span>
+  </h2>
+
+  <!-- What a picture is for. That the site has no painted picture of the bird is said only where it is so. -->
+  @if (noPicture) {
+    <p class="none" [appWords]="noPictureWords"></p>
+  }
+  <p class="what-for" [appWords]="whatFor"></p>
+
+  <!-- What the picture has to be, and its file. -->
+  <ul class="picture">
+    @for (line of picture; track line) {
+      <li [appWords]="line"></li>
+    }
+  </ul>
+
+  <!-- What its maker keeps and gives. -->
+  <p class="yours" [appWords]="staysYours"></p>
+  <ul class="licences">
+    @for (licence of licences; track licence) {
+      <li [appWords]="licence"></li>
+    }
+  </ul>
+  <p class="statements" [appWords]="statements"></p>
+
+  <!-- What happens next. -->
+  <p class="next" [appWords]="next"></p>
+
+  <!-- The one link that leaves the site: the form, with this bird filled in. It opens in a tab of its
+       own and is told nothing of the page it came from. Beside it, the way back to the card. -->
+  <p class="go">
+    <a class="continue" [href]="formUrl" target="_blank" rel="noopener noreferrer" appCount="art-wanted-form" [attr.aria-label]="formLabel"
+      ><span [appWords]="goOn"></span><mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+    <button type="button" class="close" appWords="Close" (click)="leave($event)" (keydown)="closeKey($event)"></button>
+  </p>
+  <p class="account" [appWords]="account"></p>
+</section>
