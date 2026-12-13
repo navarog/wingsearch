@@ -1219,6 +1219,10 @@ with a rulings file for exactly those languages;
 that a language with a machine's texts says how many of its card texts are shown in English exactly where they are more than 2 in 100,
 with the numbers of its built file,
 and the count tried on made-up cards;
+that a language whose every card text is a machine's is not shown by itself,
+and says that it waits for a reader where the list has an edition for it,
+and that a language that is only listed although its count would make it shipped says why,
+both tried on changed copies of the record and on a made-up language;
 that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
 so that it is said in English in every language;
 and that every language has its flag,
@@ -6432,6 +6436,20 @@ and a card text that is new in English has no line of a run until it is translat
 so a language whose texts a run brought can come to stand past that line.
 Its line then says how many of how many card texts are shown in English, and which they are (`englishTexts`), and the language is only listed, with what stands behind it in the list kept.
 Where its cards hold it back as well, its line keeps its `heldBack`.
+**A language whose every card text is a machine's is not shown by itself** (answered on 13 December 2026).
+Where the list has an edition for such a language, its count alone would show it by itself on the day a translation run has brought every card text.
+So its line says that it stays only listed until a person has read its texts (`untilRead`), and that holds whatever its count is.
+When a person has read them, the list names the reader (`read`), `untilRead` goes, and the language's state follows its count.
+`test/languages.test.mjs` holds the line to the built file:
+it fails on a language whose every card text is a machine's and that is shown by itself,
+on such a language with an edition in the list whose line does not say `untilRead`,
+and on an `untilRead` of a language whose built file has a card text that is not a machine's.
+**A language that is only listed although its count would make it shipped says why**, and the same test fails on one that does not.
+The reason is the cards that hold it back (`heldBack`),
+that it waits for a reader (`untilRead`),
+or that the list has nothing behind it:
+neither an edition nor a reader nor a sentence that offers it,
+so that it cannot be offered.
 `test/languages.test.mjs` holds the two numbers to the built file:
 when the texts have a translation again and at most 2 in 100 are left,
 it fails and says that `englishTexts` can go,
@@ -6548,6 +6566,8 @@ The other languages, in the order of the list:
   its files hold a machine's texts beside the printed ones,
   and it has a rulings file.
   More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  Every one of its card texts is a machine's: its workbook has birds' names of the printed edition and no card text.
+  So it stays only listed until a person has read its texts (`untilRead`), also once its count is within 2 in 100 again.
 - Ukrainian (`uk`):
   only listed,
   with the publisher of its printed edition recorded,

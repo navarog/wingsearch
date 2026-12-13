@@ -73,7 +73,7 @@ test('today each language is what test/languages-today.json says: shown by itsel
   for (const [code, language] of Object.entries(today.languages)) {
     assert.ok(['shown', 'offered', 'english'].includes(language.firstVisit), `${code}: firstVisit is ${language.firstVisit}`)
     assert.equal(typeof language.machineTexts, 'boolean', `${code}: machineTexts says whether the language has a machine's texts`)
-    assert.deepEqual(Object.keys(language).filter(key => !['firstVisit', 'machineTexts', 'noGlyph', 'heldBack', 'englishTexts'].includes(key)), [], `${code} says something no test reads`)
+    assert.deepEqual(Object.keys(language).filter(key => !['firstVisit', 'machineTexts', 'noGlyph', 'heldBack', 'englishTexts', 'untilRead'].includes(key)), [], `${code} says something no test reads`)
     // A language that is held back is only listed, though its texts are there, and says which cards hold it back.
     if (language.heldBack !== undefined) {
       assert.match(String(language.heldBack), /\(card \d+\)/, `${code}: heldBack names the cards that hold the language back`)
@@ -85,6 +85,12 @@ test('today each language is what test/languages-today.json says: shown by itsel
       assert.match(String(language.englishTexts), /^\d+ of \d+ card texts /, `${code}: englishTexts begins with how many of how many card texts are shown in English`)
       assert.equal(language.firstVisit, 'english', `${code} shows too many of its card texts in English, so it is only listed`)
       assert.ok(language.machineTexts, `${code}: englishTexts is said of a language that a translation run brought texts for`)
+    }
+    // A language that waits for a reader is only listed, whatever its count is, and says in words what it waits for.
+    if (language.untilRead !== undefined) {
+      assert.match(String(language.untilRead), /until a person has read its texts/, `${code}: untilRead says what the language waits for`)
+      assert.equal(language.firstVisit, 'english', `${code} waits for a reader, so it is only listed`)
+      assert.ok(language.machineTexts, `${code}: untilRead is said of a language whose card texts a translation run brought`)
     }
   }
   // A sentence that offers a language is drawn for a language that is offered and for no other, and
@@ -132,6 +138,11 @@ const shownInEnglish = (file, cards) => {
   return [english, all]
 }
 
+/** What becomes of a language whose count has come back within the line, in the words of a failure. */
+const follows = language => language.untilRead === undefined
+  ? 'the language\'s state follows its count, in its line of the list, its line of that file and its row of the guide'
+  : 'the language stays only listed, as its line of that file says (untilRead): every card text of it is a machine\'s, and no person has read them'
+
 test('a language of a translation run says how many of its card texts are shown in English exactly where they are more than 2 in 100, with the numbers of its built file', () => {
   // The count itself, on made-up cards: a name, a text without a word and a card's empty field are no card texts.
   const made = {
@@ -161,10 +172,150 @@ test('a language of a translation run says how many of its card texts are shown 
     assert.deepEqual([said, of], [english, all],
       `${code}: test/languages-today.json says that ${said} of ${of} card texts are shown in English, and its built file has no text for ${english} of ${all}. `
       + (within
-        ? 'That is at most 2 in 100: englishTexts can go, and the language\'s state follows its count, in its line of the list, its line of that file and its row of the guide'
+        ? `That is at most 2 in 100: englishTexts can go, and ${follows(language)}`
         : 'Put the two numbers right'))
-    assert.ok(!within, `${code}: ${english} of ${all} card texts in English is at most 2 in 100: englishTexts can go, and the language's state follows its count`)
+    assert.ok(!within, `${code}: ${english} of ${all} card texts in English is at most 2 in 100: englishTexts can go, and ${follows(language)}`)
   }
+})
+
+// A language whose every card text is a machine's is not shown by itself (answered on 13 December
+// 2026). The list shows a language by itself where it has shipped with an edition or a reader behind
+// it, and a language ships by its count. So a language with an edition recorded whose printed edition
+// gave no card text (Turkish: its workbook has birds' names) would be shown by itself on the day a
+// translation run has brought every card text, with not one of them read by a person. Its line of
+// today's record says that it stays only listed until a person has read its texts (untilRead), and
+// that line holds whatever its count is.
+// And a language that is only listed although its count would make it shipped says why, in one of
+// three ways: the cards that hold it back (heldBack), that it waits for a reader (untilRead), or the
+// list has nothing behind it, neither an edition nor a reader nor a sentence that offers it, so that
+// it cannot be offered.
+/** [the card texts of a language file that are marked as a machine's, its other card texts] */
+const machineAndOther = (file, cards) => {
+  let machine = 0
+  let other = 0
+  for (const [part, fields] of Object.entries(CARD_TEXTS)) {
+    for (const card of cards[part]) {
+      for (const field of fields) {
+        if (!hasWord(card[field])) continue
+        const entry = file[part]?.[card.id]
+        const text = entry?.[field]
+        if (typeof text !== 'string' || text.trim() === '') continue
+        if (entry.m?.includes(field)) machine++
+        else other++
+      }
+    }
+  }
+  return [machine, other]
+}
+/** What is wrong with the states of the languages of `record` by those two rules: a sentence for each fault, which names the language. */
+const stateFaults = (list, record, fileOf, cards) => {
+  const faults = []
+  for (const [code, language] of Object.entries(record)) {
+    const listed = list.find(entry => entry.code === code) ?? {}
+    const file = fileOf(code)
+    const [machine, other] = machineAndOther(file, cards)
+    const [english, all] = shownInEnglish(file, cards)
+    const within = english * 100 <= 2 * all
+    const machineOnly = machine > 0 && other === 0
+    if (machineOnly && language.firstVisit === 'shown')
+      faults.push(`${code}: every one of its ${machine} card texts is a machine's, and a first visit is shown the site in it by itself. A language whose every card text is a machine's is not shown by itself`)
+    if (machineOnly && (listed.edition || listed.read) && language.untilRead === undefined)
+      faults.push(`${code}: every one of its ${machine} card texts is a machine's and the list has an edition or a reader for it, so its count alone would show it by itself. `
+        + 'Its line of test/languages-today.json says that it stays only listed until a person has read its texts (untilRead)')
+    if (language.untilRead !== undefined && !machineOnly)
+      faults.push(`${code}: untilRead is said of a language whose every card text is a machine's, and its built file has ${other} card texts that are not: the line can go, and the language's state follows its count`)
+    if (within && language.firstVisit === 'english' && language.heldBack === undefined && language.untilRead === undefined
+      && (listed.edition || listed.read || listed.offer))
+      faults.push(`${code}: ${english} of ${all} card texts are shown in English, which is at most 2 in 100 and would make it shipped, and it is only listed. `
+        + 'Its line of test/languages-today.json says why: the cards that hold it back (heldBack), or that it waits for a reader (untilRead)')
+  }
+  return faults
+}
+
+test('a language whose every card text is a machine\'s is not shown by itself, and a language that is only listed against its count says why', () => {
+  const cards = { birds: [...cardData('master.json'), ...cardData('hummingbirds.json')], bonuses: cardData('bonus.json') }
+  const files = Object.fromEntries(Object.keys(today.languages).map(code =>
+    [code, JSON.parse(readFileSync(join(root, `src/assets/data/i18n/${code}.json`), 'utf8'))]))
+  const fileOf = code => files[code]
+  assert.deepEqual(stateFaults(languages, today.languages, fileOf, cards), [])
+
+  // The rules, tried on changed copies in memory: each fault has to be named, with its language.
+  const named = (faults, code, words) => faults.length === 1 && faults[0].startsWith(`${code}: `) && faults[0].includes(words)
+  const changed = (code, change) => ({ ...today.languages, [code]: change({ ...today.languages[code] }) })
+  const without = (language, field) => { delete language[field]; return language }
+  /** A language file in which every card text has a text: what a translation run leaves, each new text marked as a machine's. */
+  const translatedAgain = code => {
+    const file = structuredClone(files[code])
+    for (const [part, fields] of Object.entries(CARD_TEXTS)) {
+      for (const card of cards[part]) {
+        for (const field of fields) {
+          if (!hasWord(card[field])) continue
+          const entry = file[part][card.id] ??= {}
+          if (typeof entry[field] === 'string' && entry[field].trim() !== '') continue
+          entry[field] = 'x'
+          entry.m = [...entry.m ?? [], field]
+        }
+      }
+    }
+    return file
+  }
+  const withFile = (code, file) => other => other === code ? file : files[other]
+
+  // A language that waits for a reader: one with an edition whose every card text is a machine's.
+  const waiting = Object.keys(today.languages).filter(code => today.languages[code].untilRead !== undefined)
+  assert.ok(waiting.length > 0, 'no language of the record waits for a reader: the rule is tried on one that does')
+  for (const code of waiting) {
+    // Its line taken out, as it stands today.
+    assert.ok(named(stateFaults(languages, changed(code, language => without(language, 'untilRead')), fileOf, cards), code, 'untilRead'),
+      `${code}: its untilRead taken out is not named`)
+    // Its line taken out on the day its count is within the rule again: listed with no reason, and no reader.
+    const again = withFile(code, translatedAgain(code))
+    const lineOut = changed(code, language => without(without(language, 'untilRead'), 'englishTexts'))
+    const faults = stateFaults(languages, lineOut, again, cards)
+    assert.ok(faults.length > 0 && faults.every(fault => fault.startsWith(`${code}: `)) && faults.some(fault => fault.includes('untilRead')),
+      `${code}: its untilRead taken out, with every card text translated again, is not named`)
+    // And its state made to follow that count, in the list and in the record: shown by itself.
+    const shipped = languages.map(entry => entry.code === code ? { ...entry, state: 'shipped' } : entry)
+    const shown = changed(code, language => ({ ...without(without(language, 'untilRead'), 'englishTexts'), firstVisit: 'shown' }))
+    assert.ok(stateFaults(shipped, shown, again, cards).some(fault => fault.startsWith(`${code}: `) && fault.includes('is not shown by itself')),
+      `${code}: shown by itself with every card text a machine's is not named`)
+    // With its line, the day its count is within the rule is no fault: it stays only listed.
+    assert.deepEqual(stateFaults(languages, changed(code, language => without(language, 'englishTexts')), again, cards), [])
+  }
+
+  // A language that its cards hold back: within its count, only listed, with an edition or a sentence in the list.
+  const held = Object.keys(today.languages).filter(code => {
+    const [english, all] = shownInEnglish(files[code], cards)
+    return today.languages[code].heldBack !== undefined && today.languages[code].untilRead === undefined && english * 100 <= 2 * all
+  })
+  for (const code of held) {
+    assert.ok(named(stateFaults(languages, changed(code, language => without(language, 'heldBack')), fileOf, cards), code, 'heldBack'),
+      `${code}: its heldBack taken out is not named`)
+  }
+  // No language is held back within its count today? Then the rule is tried on a made-up one.
+  const made = {
+    birds: [{ id: 1, 'Common name': 'A', 'Power text': 'Draw 1 [card].', 'Flavor text': 'A bird.', Note: null }],
+    bonuses: [{ id: 1000, 'Bonus card': 'C', Condition: 'Birds', 'Explanatory text': null, VP: '2[point] each', Note: null }],
+  }
+  const printed = { birds: { 1: { 'Power text': 'a', 'Flavor text': 'b' } }, bonuses: { 1000: { Condition: 'c', VP: 'd' } } }
+  const machines = { birds: { 1: { 'Power text': 'a', 'Flavor text': 'b', m: ['Power text', 'Flavor text'] } }, bonuses: { 1000: { Condition: 'c', VP: 'd', m: ['Condition', 'VP'] } } }
+  assert.deepEqual(machineAndOther(printed, made), [0, 4])
+  assert.deepEqual(machineAndOther(machines, made), [4, 0])
+  const one = (entry, line, file) => stateFaults([{ code: 'xx', ...entry }], { xx: { machineTexts: true, ...line } }, () => file, made)
+  assert.deepEqual(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english', heldBack: 'the name of A (card 1) leaves its plate' }, printed), [])
+  assert.ok(named(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english' }, printed), 'xx', 'heldBack'))
+  assert.ok(named(one({ state: 'listed', offer: 'A sentence.' }, { firstVisit: 'english' }, printed), 'xx', 'heldBack'))
+  // Nothing behind it in the list: it cannot be offered, and that is its reason.
+  assert.deepEqual(one({ state: 'listed' }, { firstVisit: 'english' }, machines), [])
+  // Every card text a machine's: offered is no fault, shown by itself is, and with an edition the line has to be there.
+  assert.deepEqual(one({ state: 'shipped', offer: 'A sentence.' }, { firstVisit: 'offered' }, machines), [])
+  assert.ok(one({ state: 'shipped', edition: 'A publisher' }, { firstVisit: 'shown' }, machines).some(fault => fault.includes('is not shown by itself')))
+  // (Within its count as well, so both rules name it: no line that it waits, and no reason for being listed.)
+  const unsaid = one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english' }, machines)
+  assert.ok(unsaid.length === 2 && unsaid.every(fault => fault.startsWith('xx: ') && fault.includes('untilRead')))
+  assert.deepEqual(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english', untilRead: 'until a person has read its texts' }, machines), [])
+  // A line that says every card text is a machine's of a file that has a printed one.
+  assert.ok(named(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english', untilRead: 'until a person has read its texts' }, printed), 'xx', 'the line can go'))
 })
 
 test('a language has a machine\'s texts exactly where test/languages-today.json says so, and then it has a rulings file', () => {
