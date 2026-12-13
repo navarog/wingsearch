@@ -393,7 +393,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "Its two common calls are whistles, very high in pitch, and buzzy trills that last about half a second. They are often written “see” or “sree”.",
+      "say": "Its two common calls are whistles, very high in pitch, and buzzy trills that last about half a second.",
       "on": [
        "wp:Vocalizations/p1/s1"
       ]

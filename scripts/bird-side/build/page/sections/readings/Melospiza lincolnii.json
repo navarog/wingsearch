@@ -794,6 +794,37 @@
     "wp:Vocalizations/p1/s7",
     "wp:Vocalizations/p2/s1"
    ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "call",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "It has two calls. One is flat and aggressive; the other is soft, buzzy and high in pitch.",
+   "key_sha256": "0926ff86e052a1f44bce9e324c24ac2d71ea001d1f2067e1fd0f434bee5dc711",
+   "note": "The grounds say \"two calls sounds […].\" The line leaves out the sound names but adds nothing.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Song and calls",
+   "key_sha256": "a0baee7ca79fa5ea71d255625692f1296e74ea3ce9180eb099c8630768173384",
+   "note": "Everything under the title is about the song (sung by males, its form, its repertoire, when it is sung) or the two calls, so \"Song and calls\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s7",
+    "wp:Vocalizations/p2/s1"
+   ]
   }
  ]
 }
