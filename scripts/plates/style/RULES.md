@@ -150,8 +150,10 @@ a bird is drawn swimming (rule 7); whether a scene that an oval keeps could have
 whether a plant behind the bird parts cleanly from it (rule 3); under an oval, a straight end
 that the oval shows at a twentieth of its strength or less, the faint straight step where the
 picture's own box ends the oval's fall (the box is what shows at a fiftieth or more; a patch ends
-so too), a straight side that is tilted and that the oval shows for 80 card px or less (the
-numbers are below), or that is tilted by more than 15 degrees, a mask kept with straight sides
+so too), a straight end that reads no more than 34 card px in one row or column and no more
+than 80 along a line (a tilted side that the oval shows for a short stretch, a level one with
+holes in it: the numbers are below), a side that is tilted by more than 15 degrees, a mask kept
+with straight sides
 inside the oval (at full strength in a scene at part strength it reads as no cut), and lettering
 or the page's paper beyond the scene, where the cut keeps it and the oval reaches it; a part inside a bird through which
 the ground shows while the whole-bird check is green (the least edit). The closer look of `plate_view.py verify` is made for the first

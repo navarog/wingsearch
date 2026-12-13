@@ -413,9 +413,10 @@ torch brings its own dependencies (among them CUDA libraries that are not used h
   eye; so is a straight line that the scene itself draws inside the oval (a horizon, a frame line
   of the print), which is colour and not a cut. Under an oval these are for the eye as well: a
   straight end that the oval shows at a twentieth of its strength or less; the faint straight
-  step where the picture's own box ends the oval's fall; a tilted side that the oval shows for
-  80 card px or less, or one that is tilted by more than 15 degrees; a mask kept with straight
-  sides inside the oval; and lettering or the page's paper
+  step where the picture's own box ends the oval's fall; a straight end that reads no more than
+  34 card px in one row or column and no more than 80 along a line (a tilted side that the oval
+  shows for a short stretch, a level one with holes in it); a side that is tilted by more than
+  15 degrees; a mask kept with straight sides inside the oval; and lettering or the page's paper
   beyond the scene, where the cut keeps it and the oval reaches it.
 - It does not take a swimming bird out of its water: the bird keeps the water it sits on, inside
   an oval (rule 7 of the rules). Until 12 December 2026 such a plate was held.

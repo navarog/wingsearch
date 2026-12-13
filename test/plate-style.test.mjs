@@ -24,7 +24,7 @@
 // picture again and compares the bytes, and plants three faults for it in a copy of the pack.
 //
 // A removed background may keep a scene, or the water a swimming bird sits on, inside an oval. The tool's
-// ground check holds such an oval in five ways, and the last part of this file tries each on a plate it
+// ground check holds such an oval in five ways, and the last part of this file tries each on two plates it
 // draws itself, green and with its fault planted; that part needs the cutter's three packages and no scan.
 //
 // No model runs in any of this. The masks were made once, by scripts/plates/style/make_masks.py with a
@@ -821,9 +821,11 @@ test('the tool finds an edit whose picture is not what it makes, a changed mask,
 // behind the bird: solid in its middle, clear at its rim. The tool's ground check holds it in five ways,
 // and each is tried here on a plate the test draws itself (a dark bird on a post, before a painted block of
 // sky and water, on paper), through the tool's own commands: green as it should be, and red with its fault planted.
+// A second plate has no painted block: a bird on a mound with a twig, on bare paper, as most old plates are.
+// It holds the check to telling what a scene draws from a side that cuts the scene.
 // No scan of the pack is needed, only the cutter's three packages.
 //
-// The plate, its mask, a pack of its own with the cutter's cut of it, and a record with nothing decided.
+// Each plate, its mask, a pack of its own with the cutter's cut of it, and a record with nothing decided.
 const MADE_UP = `
 import json, sys
 sys.dont_write_bytecode = True
