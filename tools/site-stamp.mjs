@@ -9,6 +9,7 @@
 // commit the job has checked out. On a machine without git, or outside a checkout, the stamp is
 // the time alone. Nothing is written anywhere: the stamp is one line on the standard output.
 import { execFileSync } from 'node:child_process'
+import { realpathSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -31,4 +32,17 @@ export function stamp(when = new Date(), id = commit(dirname(fileURLToPath(impor
   return `${time.slice(0, 10)} ${time.slice(11, 16)} UTC${id ? ', ' + id : ''}`
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(stamp())
+/**
+ * Whether this file was started as a command. By the files' real paths: started by a path that has a
+ * link in it, a comparison of the two as they are written says no, and the build would be handed an
+ * empty stamp without a word.
+ */
+function startedAsCommand() {
+  try {
+    return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
+  } catch {
+    return false
+  }
+}
+
+if (process.argv[1] && startedAsCommand()) console.log(stamp())

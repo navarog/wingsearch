@@ -13,4 +13,4 @@ declare const SITE_STAMP: string | undefined
 /** What a build without a stamp says of itself: the development server's, and the one the specs run in. */
 export const NO_STAMP = 'dev'
 
-export const SITE_BUILD: string = typeof SITE_STAMP === 'string' ? SITE_STAMP : NO_STAMP
+export const SITE_BUILD: string = typeof SITE_STAMP === 'string' && SITE_STAMP ? SITE_STAMP : NO_STAMP
