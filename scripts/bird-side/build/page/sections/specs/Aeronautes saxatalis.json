@@ -1,0 +1,904 @@
+{
+ "bird": "Aeronautes saxatalis",
+ "slug": "white-throated-swift",
+ "name": "White-Throated Swift",
+ "sources": {
+  "wikipedia": "White-throated_swift",
+  "wikidata": "Q606956"
+ },
+ "why": [
+  "The lead is the flight: Wikipedia has a rapid flier that rarely lands, and the 1903 book a high-flier of almost incredible velocity. The page has no picture (the book’s leaves hold none of this bird), so it opens with the lead and the height at which the bird flies.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the weight of a chick, of a grown bird and of a young one at fledging on one ruler. The map is filled state by state, since the article names states; the book of 1903 adds Baja California."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A fast flier that seldom lands",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This swift flies fast and rarely comes down, except to roost.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height of its flight",
+        "stat": {
+         "id": "fly",
+         "fig": "10–100",
+         "unit": "m",
+         "as": "usually fly 10–100 meters",
+         "on": [
+          "wp:Behavior/p1/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Height of a colony’s cliff cracks",
+        "other": true,
+        "stat": {
+         "id": "crev",
+         "fig": "6–50",
+         "unit": "m",
+         "as": "generally 6–50 meters",
+         "on": [
+          "wp:Habitat/p1/s2"
+         ],
+         "q": "usually"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it a large and beautiful swift, a high-flier of almost incredible speed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15–18",
+        "unit": "cm",
+        "as": "generally 15–18 centimeters",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "35.5",
+        "unit": "cm",
+        "as": "35.5 cm",
+        "on": [
+         "wp:Description/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "28–36",
+        "unit": "g",
+        "as": "between 28 and 36 grams",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mostly black and white: a white throat, chin, breast and belly, and blackish-brown or black wings and back.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female are the same size, and their feathers do not tell them apart.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It roosts in canyons, bluffs and cliffs, and on things people build, such as bridges, overpasses and quarry walls.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In wild places a colony may hold as many as 400 to 500 birds, in sheltered cracks of a cliff.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "A 1903 book has it nesting in the most inaccessible cliffs, sometimes by thousands.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "It feeds in flight over meadows, farm fields and open ground along the edges of hills and ridges.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_predators/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_predators/p1/s3",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Bees, flies, beetles and true bugs together make up most of its food, as studies of stomach contents found.",
+      "on": [
+       "wp:Diet_and_predators/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It catches insects in the air, often where air rises along the edge of a canyon, of foothills or of mountains.",
+      "on": [
+       "wp:Diet_and_predators/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It gets most of its water from its food, but can also skim a pond to drink.",
+      "on": [
+       "wp:Diet_and_predators/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p1/s4",
+        "from": "An average of 4–5"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs several, in one instance 5",
+         "to": "Eggs several, in one instance 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "24",
+        "unit": "days",
+        "as": "on average 24 days",
+        "on": [
+         "wp:Reproduction/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Feathers and bits of plants, stuck together with saliva, make the nest. It sits on a rocky cliff face or on something people built.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes a saucer-like nest, set far inside holes and cracks of rock, usually at a great height.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and matte, laid over 4 to 6 days. Sitting on them generally begins only when the last one is laid.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A chick at hatching",
+        "stat": {
+         "id": "hatch",
+         "fig": "2",
+         "unit": "g",
+         "as": "approximately 2 grams",
+         "on": [
+          "wp:Reproduction/p1/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "of": "weight",
+        "label": "A grown bird",
+        "other": true
+       },
+       {
+        "label": "By fledging it may weigh",
+        "stat": {
+         "id": "fledge",
+         "fig": "46",
+         "unit": "g",
+         "as": "up to 46 grams",
+         "on": [
+          "wp:Reproduction/p1/s7"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "By the time it fledges, a young swift may weigh more than a grown bird."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually leaves the roost in the morning, then flies and feeds all day, till evening or late afternoon.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a social bird. Often a group is seen roosting together, or hunting flying insects together.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "In the air it makes sounds described as a quick string of short, clipped notes. It may also give a sharp call of one or two notes, or a shrill, long-drawn one.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred2",
+      "say": "When it detects a predator, it is known to drop quickly and to fly on just above the plants.",
+      "on": [
+       "wp:Diet_and_predators/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MX-BCN",
+       "MX-BCS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "occurs in Lower California",
+       "to": "occurs in Lower California"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Western U. S., Rocky Mts. to the Pacific",
+       "to": "Western U. S., Rocky Mts. to the Pacific"
+      },
+      "why": "a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "S. in winter to Guatemala",
+       "to": "S. in winter to Guatemala"
+      },
+      "why": "a limit (“S. … to”): the book says how far south the bird goes in winter; Guatemala is filled for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "N. to Montana and Idaho",
+       "to": "the Black Hills of S. Dakota"
+      },
+      "why": "limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes; of these states Texas is filled for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "resident on and near our southern border",
+       "to": "resident on and near our southern border"
+      },
+      "why": "a border, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "on some of the islands",
+       "to": "on some of the islands"
+      },
+      "why": "the book does not say which islands; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.",
+       "to": "not yet known to occur in Oregon, Washington, or anywhere N. of the U. S."
+      },
+      "why": "the book says the bird was not yet known from there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “Lower California” is drawn as the two states of Baja California, each filled whole. Its “Western U. S.” is not filled as one land; six single states are, for sentences of Wikipedia’s. The book’s limits are not drawn.",
+    "on": [
+     "habitat1",
+     "wp:Distribution/p1/s1",
+     "wp:Distribution/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "US-CA",
+      "US-AZ",
+      "US-NM",
+      "US-TX"
+     ],
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "California",
+      "to": "western Texas"
+     }
+    },
+    {
+     "area": [
+      "US-CO",
+      "US-WY"
+     ],
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Colorado and Wyoming"
+     }
+    },
+    {
+     "area": [
+      "SLV",
+      "GTM",
+      "HND"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "El Salvador",
+      "to": "Honduras"
+     }
+    },
+    {
+     "area": "MX-CHP",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "Chiapas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Baja California and Baja California Sur are filled from a book of 1903, the other lands from sentences of Wikipedia’s. The United States is filled in six states only; Mexico in those two states and in Chiapas only. Central Mexico, where the bird stays all year, is not drawn; nor is British Columbia, an end of the range that would stand apart; nor is North America as a whole.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to the west of North America, and reaches south to western Honduras.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It stays all year in parts of California, Arizona, New Mexico and Texas, and in central Mexico.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Migrating swifts breed northwards from New Mexico and Arizona to the south of British Columbia, and eastwards from central California to Wyoming and eastern Colorado.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in numbers across North America, 1966–1998",
+       "stat": {
+        "id": "decline",
+        "fig": "2.8",
+        "unit": "%",
+        "as": "2.8%",
+        "on": [
+         "wp:Conservation_status/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "That fall is considered significant. It could be linked to roosting and nesting places lost to quarrying, mining and the pulling down of older buildings, and to less food because of pesticides.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Yet most populations appear stable, and in certain areas numbers appear to be rising.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It can bathe without landing: it has sometimes been seen hitting the water with its underside as it flies, then preening in the air.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is known to follow harvesting machines, to catch the insects they stir up.",
+      "on": [
+       "wp:Diet_and_predators/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Before two birds pair up, they may show off with glides and with plunging falls.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book calls it the White-throated Rock Swift.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book writes the species name saxatilis and explains it: Latin for rock-inhabiting, from saxum, a rock.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia writes its scientific name Aeronautes saxatalis. Its genus, Aeronautes, holds just two more species: the white-tipped swift and the Andean swift.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It can be watched riding updrafts and currents of wind to go faster.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps the two heights on its ruler"
+  },
+  {
+   "say": "The white underparts set it apart from two swifts that can look similar, the American black swift and Vaux’s swift.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the look has its line on black and white"
+  },
+  {
+   "say": "The tail has a rather shallow notch, 10 mm deep; the 1903 book calls the tail forked and soft.",
+   "on": [
+    "wp:Description/p2/s1",
+    "size2"
+   ],
+   "why": "a small detail of the look"
+  },
+  {
+   "say": "A young bird is feathered much like a grown one, only duller and paler on the head and neck.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The dark feathers of a freshly moulted adult may shine slightly green, which is seldom seen outdoors.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a detail few will ever see"
+  },
+  {
+   "say": "The mean weight on record is 32.5 g.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the span of the weight is shown, and the mean lies inside it"
+  },
+  {
+   "say": "A 1903 book gives a length of 6.50–7.00 and an extent of about 14.00, the wing about as long as the bird, the tail about 2.66.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; taken as inches the length and the extent agree with the article’s figures, which stand on the face"
+  },
+  {
+   "say": "It is found in open country where a cliff, a rock face or something people built is near, and it roosts there.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the line on the roosts says as much, with more detail"
+  },
+  {
+   "say": "Sometimes it roosts and nests in among a colony of swallows: northern rough-winged, cliff or violet-green swallows.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then they fight one another in the air; a swift may also chase or strike another of its kind, or a violet-green swallow.",
+   "on": [
+    "wp:Behavior/p1/s5"
+   ],
+   "why": "the page ran long; Behaviour keeps the day in the air, the groups, the voice and the escape from a predator"
+  },
+  {
+   "say": "Morning and evening there may be twittering at the roost; the 1903 book, too, gives the bird a loud shrill twitter.",
+   "on": [
+    "wp:Vocalizations/p1/s2",
+    "nest1"
+   ],
+   "why": "the page ran long; the line on the calls in the air stands"
+  },
+  {
+   "say": "Young birds may beg with a higher version of the adults’ shrill call.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Parents carry a packed ball of arthropods in the mouth and feed it to the nestlings; both parents feed them.",
+   "on": [
+    "wp:Diet_and_predators/p1/s4",
+    "wp:Reproduction/p1/s7"
+   ],
+   "why": "the article’s words for it are hard ones for a child of ten, and Nesting is full"
+  },
+  {
+   "say": "In the south of its range the eggs are laid in April; farther north the clutches usually come all through May. The 1903 book has it nesting in May, June and July.",
+   "on": [
+    "wp:Reproduction/p1/s5",
+    "nest1"
+   ],
+   "why": "the page ran long; told in the doubts, since the two sources name different months"
+  },
+  {
+   "say": "A nest is usually 8 to 10 cm across and 2.5 to 2.8 cm deep, and one nest may serve for several years running; the 1903 book gives about 5 × 2 inches.",
+   "on": [
+    "wp:Reproduction/p1/s3",
+    "size3"
+   ],
+   "why": "the two sources disagree and both would have to stand; the page was long, and its share of the article’s own words nearly spent"
+  },
+  {
+   "say": "The 1903 book calls the eggs narrowly subelliptical and white, 0.87 × 0.52.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a hard word and a measure without a unit; the article’s line on the eggs stands"
+  },
+  {
+   "say": "Nobody has recorded a pair trying a second brood after a first nest failed.",
+   "on": [
+    "wp:Reproduction/p1/s8"
+   ],
+   "why": "a thing not seen; Nesting is full"
+  },
+  {
+   "say": "American kestrels, prairie falcons and peregrine falcons are known to prey on it; nothing is known of how often nests are robbed.",
+   "on": [
+    "wp:Diet_and_predators/p2/s1",
+    "wp:Diet_and_predators/p2/s3"
+   ],
+   "why": "the page ran long; what the bird does when a predator comes is the better line"
+  },
+  {
+   "say": "It winters in two main areas: one takes in south-western California, eastern Arizona and the Texas Panhandle; the other is Chiapas in Mexico, Guatemala, Honduras and El Salvador.",
+   "on": [
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "the map’s legend lists the winter lands of the second area, and the states of the first are filled as “All year”; Range was long"
+  },
+  {
+   "say": "In the south of the migrants’ range the birds come in the middle of March and go in the middle of October; in the north they come between the middle of April and early May, and go between late August and the middle of September.",
+   "on": [
+    "wp:Distribution/p1/s3"
+   ],
+   "why": "four dates in one line; Range was long"
+  },
+  {
+   "say": "Along the coast it reaches Northern California; inland, migrants are found all through the Great Basin and the Rocky Mountains.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "regions that the map cannot draw; the line on the migrants names the ends of their range"
+  },
+  {
+   "say": "A 1903 book did not yet know the bird from Oregon, from Washington or from anywhere north of the United States; it calls the bird migratory in most of its range there and resident near the southern border.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "it would put two more lands into the line under the map, which is long already; “About this map” shows the book’s words"
+  },
+  {
+   "say": "There are two subspecies, saxatalis and nigrior; birds of the first tend to be darker above, with a broader white streak on the belly. They winter in different lands.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "needs “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "Which order the bird belongs in is debated, because swifts look so much alike.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a question of classification, not for a child of ten"
+  },
+  {
+   "say": "The bird is spread in patches, which makes the counts hard to read; the apparent overall fall is still a worry, since other birds that catch insects in the air are falling too.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the fall, its possible causes and that most populations appear stable"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives generally 15–18 cm. The 1903 book has “Length 6.50–7.00” and names no unit; as inches that is 16.5 to 17.8 cm, inside the article’s span. The book’s words are among the candidates.",
+  "The wingspan: Wikipedia gives 35.5 cm, Wikidata 0.326 m (its source is a paper on the flight speeds of seven bird species). Both are shown, Wikidata’s under Wikipedia’s. The book’s “extent about 14.00” is 35.6 cm as inches and agrees with the article; the game card prints 38 cm, which is not shown.",
+  "The weight: Wikipedia gives 28 to 36 g for adults. Wikidata’s only mass is 2.1 gram, marked “birth weight”; it agrees with the article’s chick of about 2 g and is not shown.",
+  "The clutch: the article gives 4–5 and calls that an average. “Average” is no hedge that a figure can carry on this page, so the figure stands in the article’s own words, marked as Wikipedia’s. The 1903 book says several, in one case 5; it stands under it.",
+  "The colony: the article has as many as 400 to 500 birds in natural settings, the 1903 book has the bird nesting sometimes by thousands. Each is told as its source’s; neither is corrected.",
+  "The nest’s size: the article has it usually 8 to 10 cm across and 2.5 to 2.8 cm deep, the book about 5 × 2 inches (12.7 by 5.1 cm), which is larger. Neither is on the face; both are among the candidates.",
+  "The nesting months: the article has eggs in April in the south and usually through May farther north; the book names May, June and July. Not on the face; among the candidates.",
+  "The young bird’s weight: up to 46 g by fledging is above the adults’ 28 to 36 g. Both figures are the article’s; the ruler shows them side by side and its note keeps the article’s “may”.",
+  "The name: the card and Wikipedia write saxatalis, the 1903 book saxatilis. Both spellings stand under Its names, each with its source.",
+  "The map, the United States: the book’s “Western U. S.” is a region named as a whole, which the rulings of 7 Dec 2026 draw as the United States. The article names states of that land, and the rule of 6 Dec 2026 fills the parts where a sentence names parts that the set has; the narrower of the two holds. So the land is filled in six states: California, Arizona, New Mexico and Texas as “All year” (the sentence names a part of each: clause “part”), Colorado and Wyoming as “Breeds” (named as the eastern end of the migrants’ range, and they join the other fills: clause “end”). The book’s “Western U. S.” is listed as not drawn.",
+  "The map, the book’s limits: Montana, Idaho, Texas and South Dakota stand in the book after “N. to” and “E. to” and fill nothing by the book; Guatemala stands after “S. in winter to”. Texas and Guatemala are filled for sentences of the article. Oregon and Washington, where the book did not yet know the bird, are not filled; no line of the page names them.",
+  "The map, Mexico: the article’s sentence on the residents names central Mexico, a part that the set does not have, and its sentence on the winter names the state of Chiapas, a part that the set has; the book names Lower California, which is drawn as the two states of Baja California. Where parts that the set has are named, the land is filled in those parts and not whole; so Mexico is filled in three states, and central Mexico is not drawn, which the line under the map says. This lies between the rulings: the ruling on a part that the set does not have would fill Mexico whole for “central Mexico”.",
+  "The map, Baja California: only the book of 1903 names it. It is a neighbour of California and lies inside Mexico, both of which the article names, so it is filled as the guide says (the ruling on a far land that only an old book names does not reach it).",
+  "The map, the winter lands: El Salvador, Guatemala and Honduras are filled as “Winters” for the article’s sentence that names them as the second winter area (clause “named”), and so is Chiapas. They stand apart from the fills in the north; they are named outright and not as an end, so the clause on an end that would stand apart does not reach them. The first winter area lies in three states that are filled as “All year” already.",
+  "The map, British Columbia: named as the northern end of the migrants’ range. No fill would join it (Washington, Idaho and Montana are not filled), so it is an end that would stand apart and is not filled; the line under the map says so.",
+  "The map, North America: the article’s opening places the bird in the west of North America, a region of that continent named as a whole; words of that kind are drawn as Canada and the United States by the rulings of 7 Dec 2026. The narrower rule holds here too: the United States is filled in the six states that sentences name, and of Canada the sentences name one part that the set has, British Columbia, as an end that would stand apart. So Canada is not filled, and the line under the map says that North America as a whole is not; the continent is also named in passing over the figure of the fall in numbers. This lies between the rulings.",
+  "The map, lands the article names that no line of the page names: Oaxaca stands in a sentence on the two subspecies, as the end of one’s winter range, and is not filled; Northern California, the northern end along the coast, lies inside California, which is filled.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has a part headed for the status, but none of its sentences names a Red List category or a year; the generator found no sentence that speaks of a status, and status_read is empty.",
+  "The fall in numbers: the article gives 2.8% for 1966 to 1998 and does not say whether that is for the whole span or for each year. The page shows the figure with the article’s years and adds nothing.",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s).",
+  "The lead: the flight is taken as what the bird is known for; the white throat that names it stands under Size and look.",
+  "Length: the page has a map with a long legend and three rulers; what was cut for length is among the candidates."
+ ]
+}

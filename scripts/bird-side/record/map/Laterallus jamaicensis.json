@@ -1,0 +1,34 @@
+{
+ "bird": "Laterallus jamaicensis",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "lives",
+   "words": "Florida and California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Florida and California",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SC",
+   "kind": "breeds",
+   "words": "South Carolina",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "breeds",
+   "words": "Louisiana",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

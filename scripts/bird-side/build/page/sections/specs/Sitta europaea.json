@@ -1,0 +1,875 @@
+{
+ "bird": "Sitta europaea",
+ "slug": "eurasian-nuthatch",
+ "name": "Eurasian Nuthatch",
+ "sources": {
+  "wikipedia": "Eurasian_nuthatch",
+  "wikidata": "Q156767"
+ },
+ "why": [
+  "Both sources single out one habit: this bird comes down a tree head first. The 1837 book sets it against the woodpecker for that, and the article says it more than once. So the lead is the climb, with the book’s words beside the article’s and the bird measured on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is long (160 sentences), so the page is a choice: figures where it gives them (weight, eggs, territories), the 1837 book wherever it saw the same thing differently (the eggs, the bed of the nest, the voice, the range), and a map whose Europe is the book’s and whose other lands are the article’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Head first down the trunk",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It can hunt for food while coming down a tree head first, not only on the way up.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1837 book calls it remarkable: the Nuthatch can run up a trunk and down again, head downwards, “with equal facility”, which the woodpecker cannot do.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "tail-book",
+      "say": "Its short, very soft tail feathers are no help in climbing, the book adds.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length (adult male, subspecies europaea)",
+        "stat": {
+         "id": "len",
+         "fig": "14",
+         "unit": "cm",
+         "as": "14 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wingspan (adult male, subspecies europaea)",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "22.5–27",
+         "unit": "cm",
+         "as": "22.5–27 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "wt",
+        "fig": "17–28",
+        "unit": "g",
+        "as": "17–28 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Subspecies",
+       "stat": {
+        "id": "subsp",
+        "fig": "20",
+        "unit": "subspecies",
+        "as": "more than 20 subspecies",
+        "on": [
+         "wp:Subspecies/p1/s1"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Blue-grey above, with a black stripe through the eye, a long bill and a short tail, like other nuthatches.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-book",
+      "say": "An 1837 book paints it “a fine blueish grey” above and “rufous brown, becoming of a chestnut on the flanks” below.",
+      "on": [
+       "size21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes old woods with big, aged trees best. In Europe it favours leafy or mixed forest, above all with oak.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-book",
+      "say": "An 1837 book names its favourite haunts: woods and plantations, “especially where aged oak and other forest-trees overshadow the underwood”.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, caterpillars and beetles above all. Autumn and winter add nuts and seeds, beech mast and hazel nuts for choice.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A nut or other big, hard food is wedged into a bark crack and hammered open with the bill.",
+      "on": [
+       "wp:Feeding/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1837 book says the strokes “may be heard for a considerable distance”, and that it works head downwards, apparently to strike harder.",
+      "on": [
+       "food21"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store",
+      "say": "It hoards food all year: seeds are hidden one at a time in bark cracks and usually covered with lichen, moss or bits of bark.",
+      "on": [
+       "wp:lead/p3/s5",
+       "wp:Feeding/p2/s2",
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "6–9",
+        "unit": "eggs",
+        "as": "usually 6–9 red-speckled white eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "usually"
+       },
+       "whose": "Sometimes up to 13."
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "13–18",
+        "unit": "days",
+        "as": "13–18 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a tree hole, most often an old woodpecker hole.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Too wide a doorway is narrowed with mud and clay, sometimes dung; the female does most of the work.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The white eggs, speckled red, lie on a deep bed of pine bark or wood chips.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1837 book has a bed of “a few dried leaves”, and eggs “from five to seven in number”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "pair",
+      "say": "A pair holds a territory all year, breeding and wintering in it.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A territory in Europe",
+        "stat": {
+         "id": "terr-eu",
+         "fig": "2–10",
+         "unit": "ha",
+         "as": "2–10 ha",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "In Siberia’s conifer forests, on average",
+        "other": true,
+        "stat": {
+         "id": "terr-sib",
+         "fig": "30.2",
+         "unit": "ha",
+         "as": "an average of 30.2 ha",
+         "on": [
+          "wp:Breeding/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "It calls often. Its usual call is sharp and loud, and mostly given twice.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice-b",
+      "say": "An 1837 book knew the spring call, “a clear shrill whistle”, and held that at other times the bird is silent.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "spread throughout the greater part of Europe",
+       "to": "spread throughout the greater part of Europe"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "In our own island",
+       "to": "In our own island"
+      },
+      "why": "the book does not name the island"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says “the greater part of Europe”.",
+    "on": [
+     "habitat2",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CHN",
+      "TWN",
+      "PRK",
+      "KOR",
+      "JPN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Status/p1/s2",
+      "from": "China, Taiwan, Korea, Japan"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Status/p2/s2",
+      "from": "Siberia"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s7",
+      "from": "Mongolia"
+     }
+    },
+    {
+     "area": "TUR",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p4/s2",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "MAR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p3/s6",
+      "from": "Moroccan birds"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe is filled whole from an 1837 book, so Ireland and the Mediterranean’s islands stay filled, though by the line below the bird breeds on none of them but Sicily. The other lands are filled for sentences of Wikipedia’s: Siberia as Russia in Asia, Turkey for its mountains. Central Asia and the Middle East are not filled: that sentence gives only their mountains and no land of them. The rest of Asia is not filled: no other land of it is named.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw5",
+     "mapw6",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across the temperate parts of Europe and Asia, from Great Britain to Japan, but not in Ireland, nor on the Mediterranean’s islands other than Sicily.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations stay put all year, and it is loth to cross even a short stretch of open water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3",
+      "say": "An 1837 book says it “does not migrate” and, as far as its writer could recollect, belongs to Europe alone.",
+      "on": [
+       "food3",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe is thought to hold 22.5–57 million of them, which suggests 45.9–228 million worldwide; numbers appear stable.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It needs big trees, so felling or breaking up old woods can bring local declines or losses.",
+      "on": [
+       "wp:Status/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Still, its range is growing: in recent decades it has settled in the Netherlands and Scotland.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Siberian birds sometimes hide enough pine seeds to feed them for a whole year.",
+      "on": [
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When the parents go out, the eggs and small chicks lie buried in deep wood chips, which may help against predators.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1837 book says the female defends her nest with bill and wings, hissing all the while.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758, under the scientific name it still bears. Its second word, europaea, means “European” in Latin.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Nuthatch”, on record since 1350, is “nut” plus, probably, a relative of “hack”: the bird hacks at nuts wedged into cracks.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1837 book heads its account “Common Nuthatch” and, after the scientific name, “La Sitelle torchepot”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s2",
+   "why": "the same status as Wikidata’s, and no year"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "the same status as Wikidata’s, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its tail gives it no support on a tree, where it gets about in short leaps.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the 1837 book’s line on the soft tail says it in the lead; the sentence speaks of nuthatches in general"
+  },
+  {
+   "say": "The subspecies make three main groups: western birds orange-buff below with a white throat, Russia’s whitish below, eastern ones like Europe’s but without the white throat.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "cut for length; the figure for the subspecies stays"
+  },
+  {
+   "say": "The female looks much like the male, a little paler above, with a browner stripe through the eye and duller flanks.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Seen flying: head pointed, wings round, tail short and square.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "cut for length; the sentence speaks of nuthatches in general"
+  },
+  {
+   "say": "Wikidata has an adult’s weight of 23 g, a wingspan of 24 cm and 16 days on the eggs.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2050",
+    "wd:P7770"
+   ],
+   "why": "each lies inside the span the article gives, and the article’s spans stand on the page"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 7.3 and a weight of 2.25 g marked as a birth weight.",
+   "on": [
+    "wd:P7725",
+    "wd:P2067:1"
+   ],
+   "why": "the first is a count with a fraction, by its look a mean, and may not be shown; for the second the article has only the egg’s weight to set beside it"
+  },
+  {
+   "say": "A park or an old orchard may do too, if its suitable trees cover 1 ha at the least.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In winter, the 1837 book says, it often comes to orchards and gardens for food.",
+   "on": [
+    "food3"
+   ],
+   "why": "cut for length; the book’s “does not migrate”, from the same passage, stands in Range"
+  },
+  {
+   "say": "Southern Japan’s birds live mostly in mountains, at 760–2,100 m, and Taiwan’s at 800–3,300 m; Switzerland’s go up to the tree-line, 1,200 m or more.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a ruler of heights was cut for length; the map fills Japan and Taiwan whole"
+  },
+  {
+   "say": "To get at insects it strips bark and rotten wood; sound wood it cannot cut into, unlike a woodpecker.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The 1837 book has it “hammering at some decayed part” to dislodge the insects beneath, and calls it “ever in motion”.",
+   "on": [
+    "food2"
+   ],
+   "why": "cut for length; the book’s line on the hammering at a nut stands in Food"
+  },
+  {
+   "say": "In winter it comes to bird tables and feeders for bread, butter, cheese and fat; offal from a slaughterhouse is on record too.",
+   "on": [
+    "wp:Feeding/p1/s8",
+    "wp:Feeding/p1/s9"
+   ],
+   "why": "a fourth fun fact; cut for length"
+  },
+  {
+   "say": "Hidden food is fetched in cold weather, sometimes as much as three months later.",
+   "on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s7"
+   ],
+   "why": "cut for length; the hoarding has its line in Food and a fun fact"
+  },
+  {
+   "say": "The young get mostly insects and a few seeds; trunks and big branches are where food is mainly found.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The nest usually lies 2–20 m up; building can take the female as long as four weeks, and a nest is often used again in later years.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The female sits; the chicks leave the nest 20–26 days after hatching and are fed by both parents; one brood a year is normal.",
+   "on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "cut for length; Nesting keeps the clutch, the days on the eggs, the nest and the eggs"
+  },
+  {
+   "say": "An egg averages 19.5 mm by 14.4 mm and weighs 2.3 g.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "In nest boxes, bigger boxes mean more eggs and more fledged young; in natural holes no such link shows, and why is unclear.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A study in Germany found that a tenth of the young or more had a father other than the mother’s mate.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "not a fact for a child of ten"
+  },
+  {
+   "say": "Two years is a typical life; the record for a wild one, from the UK, is 12 years and 11 months.",
+   "on": [
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "a record alone is no fun fact; cut for length"
+  },
+  {
+   "say": "In Europe the sparrowhawk is, nearly everywhere, the predator that matters most.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Starlings take over its nest holes; ring-necked parakeets, brought in by people, may compete for holes too.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Predators_and_parasites/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "When the stone-pine cones of Siberia fail, many birds of the eastern form may move west in autumn, to the north of Sweden and to Finland, and some stay to breed.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "cut for length; both lands lie in the filled Europe"
+  },
+  {
+   "say": "Vagrants have reached the Channel Islands, and Lebanon too.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a vagrant’s land is not filled, and the line would add two lands to the line under the map"
+  },
+  {
+   "say": "Five lands of the east, Russia among them, are each given 10,000 to 100,000 pairs.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the map’s legend rests on that sentence; the figure was cut for length"
+  },
+  {
+   "say": "Its song, a slow whistle, has many variants.",
+   "on": [
+    "wp:Voice/p1/s3"
+   ],
+   "why": "cut for length; the call stands"
+  },
+  {
+   "say": "A grown bird moults fully after breeding, over some 80 days.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Linnaeus’s work was the 10th edition of his Systema Naturae; Sitta goes back to what the Ancient Greeks called the bird.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Today it is also called the wood nuthatch, or just the nuthatch.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Over much of its range it is common; conifer forest and the far north hold fewer.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "A pair may join a passing flock of mixed kinds of birds for a while.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Of late it has also spread in Wales, Norway, the north of England and, in North Africa, the High Atlas.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "cut for length; the High Atlas is a range of mountains, which the article places in North Africa"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book (John Gould, The Birds of Europe, vol. 3, 1837) writes of the “Common Nuthatch, Sitta Europea, Linn.”: the card’s bird under an older English name. Its one writer says “we”; the page says “an 1837 book” and “its writer”.",
+  "The map, Europe: the book’s “spread throughout the greater part of Europe” fills the continent whole, by the rule of names (a part fills the whole area) and as the ruling’s row for a book’s “Throughout Europe” draws it. In the map’s set Europe holds Iceland, the Faroe Islands, Ireland and the islands of the Mediterranean; the article leaves the bird only Sicily among the Mediterranean’s islands and names none of the others, so they stay filled and the line under the map says so. The book’s other words on Europe (range1) are hedged by its writer’s recollection and are told in a line of Range.",
+  "The map, Ireland: the article’s sentence takes Ireland out of the breeding range. A place “not here” for it (Ireland and Northern Ireland) was read “doubt” in round 601: the sentence does not say that the bird is missing there altogether. So Ireland stays filled with the book’s Europe, and the line under the map says that the bird does not breed there.",
+  "The map, the lands from sentences: China, Taiwan, Korea (both areas) and Japan for the sentence that gives each of them breeding pairs; Siberia, drawn as Russia in Asia by the ruling’s row; Mongolia, named for a habitat; Turkey, of which the sentence names the mountains; Morocco, named by its adjective (“Moroccan birds”). All are drawn as “Lives”, like the book’s Europe, though several of the sentences speak of breeding: one colour for one resident bird. Kazakhstan, the western end of the stretch a sentence gives the subspecies of northern Asia, was filled by the clause “end” and read “doubt” in round 601 (the sentence is about how groups of subspecies are related); the fill was taken out.",
+  "The map, China: one sentence names “North and East China” for one group of subspecies, and the set has regions of those names. China is filled whole all the same: another group of subspecies is given the north of Asia as far as Korea and Japan, the sentence on the range gives the bird the greater part of China, and two more sentences name China alone. Two regions would say less than any of these.",
+  "The map, not filled: Central Asia and the Middle East (a sentence names only their mountains, and no land of them; the set has an area Central Asia, whose five lands a fill would paint whole for some mountains), Kazakhstan (above), the Channel Islands and Lebanon (vagrants; the Channel Islands lie in the filled Europe), Russia as one land (Europe’s part is the book’s, Asia’s part is filled for Siberia), and the rest of Asia (the article speaks of temperate Eurasia, for which the set has no area). Finland and Sweden, where the eastern form comes in some autumns and breeds now and then, lie in the filled Europe.",
+  "The Siberian form arctica: one part of the article treats it as a subspecies that may be a species of its own, another as a species once counted a subspecies. The page says nothing of it; Siberia is filled for the sentence on the bird’s numbers there.",
+  "The clutch: the article has usually 6–9 eggs, sometimes up to 13; the 1837 book five to seven; Wikidata’s 7.3 is a count with a fraction and is not shown. The article’s figure stands, the book’s words stand under the line on the eggs.",
+  "The bed of the nest: pine bark or wood chips in the article (dry plant matter only rarely), “a few dried leaves” in the book. Both are told, each as its source’s.",
+  "The voice: the article has the bird calling often; the book knew a spring whistle and thought the bird silent at other times. Both are told.",
+  "The range: the book’s writer recollected the species from Europe alone; the article takes it across Asia to Japan. Both are told; outside Europe the map follows the article.",
+  "The colours: the book’s underside is rufous brown with chestnut flanks; the article’s first-named subspecies is whitish below with orange-red flanks, and its western birds are orange-buff below. The book’s bill and legs are black and its eye hazel; the article’s bill is dark grey, its legs pale brown or greyish, its eye dark brown. Only the book’s upper and under side are quoted. In passage size21 the print has a blot between “rufous” and “brown”; the passage as held has no hyphen there, and the page quotes it so.",
+  "Size: length and wingspan are the article’s, for a grown male of the first-named subspecies; the weight’s sentence follows on that one. The card’s wingspan is 25 cm and Wikidata’s 24 cm; Wikidata’s adult weight is 23 g; all lie inside the article’s spans. Days on the eggs: 13–18 in the article, 16 in Wikidata.",
+  "The call: the article writes the usual call out in letters. The page does not: a line of its own tells how the call sounds and how often it is given.",
+  "The article’s breeding area is written as a length (million km, with square miles in brackets): the unit is garbled, and the figure is not used.",
+  "Several sentences of the article’s Description speak of nuthatches in general (“they”); what rests on them is among the candidates only.",
+  "S3: two sentences of the article name the status, the same as Wikidata’s and without a year; both are in status_read.",
+  "Food pictures: all three pairs were read before (a caterpillar for “caterpillars”, a grain for “seeds”; the flying beetle is a stand-in for “beetles” and is named under the pictures). Nuts are said in a line: no picture of the build was read for them.",
+  "Length: 51 statements and about 900 words on the face; the map with its legend and its two lines takes over 200 of them. Thirty-two further facts were weighed and stand under candidates."
+ ]
+}
