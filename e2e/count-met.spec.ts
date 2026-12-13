@@ -136,6 +136,9 @@ const whole = (card: Drawn) => card.plate && card.licensed && card.drawing && ca
 /** The bird with all of that. Which maps its page has is the data's to say. */
 const WHOLE = aBird('with a plate under a licence, Robbie\'s drawing, a ruling with a source, three species links and the part', whole)
 const HUMMINGBIRD = cardsOf('hummingbird')[0]
+/** The cards for which no free painted plate was found, as the repository's list has them: a bird of it without a plate has the sign under its page's card. */
+const ASKED_FOR: number[] = json(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json')).ids
+const asked = (card: Drawn) => ASKED_FOR.includes(card.number) && !card.plate
 
 /**
  * Shows cards that have the part "The bird" as cards without it are shown. Which cards have the part is a list in
@@ -387,6 +390,50 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
       await page.waitForTimeout(1500)
       expect(met(told)).toEqual([])
+      await over(told)
+    })
+
+    test('the sign that asks for hand-made art says its own name, and the link to the form in the place it opens its own, each once; '
+      + 'the place is no screen and no second view of its card, and nothing of the bird or of the form is in any request', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await staysHere(told.context)
+      const bird = aBird('that hand-made art is asked for', asked)
+      const place = page.locator('app-draw-ask')
+      const sign = cardPage(page).locator('app-art-wanted a')
+
+      await page.goto(`./card/${bird.number}`)
+      await expect(cardPage(page).locator('.sheet')).toBeVisible()
+      await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+      // The page is drawn, and nothing was pressed: no name of a control has left.
+      await expect.poll(() => told.cards(), soon).toEqual([member('view-card-bird', bird.number)])
+      expect(pressed(told)).toEqual([])
+
+      await sign.click()
+      await expect(place).toBeVisible()
+      await expect.poll(() => pressed(told), soon).toEqual(['art-wanted-sign'])
+      // The link leaves the site, so the press is kept from opening anything (`staysHere`): it is the press it was for whoever listens.
+      await place.locator('a').click()
+      await expect.poll(() => pressed(told), soon).toEqual(MORE_CONTROLS.drawAsk)
+
+      // Closed, opened and pressed again: each name is sent once for a page load.
+      await place.getByRole('button', { name: 'Close', exact: true }).click()
+      await expect(place).toHaveCount(0)
+      await sign.click()
+      await expect(place).toBeVisible()
+      await place.locator('a').click()
+      await page.keyboard.press('Escape')
+      await expect(place).toHaveCount(0)
+      await page.waitForTimeout(2500)
+      expect(pressed(told)).toEqual(MORE_CONTROLS.drawAsk)
+      // The place is no screen of its own and no second card: the card's page was drawn once, and with a views
+      // address it is one view of a card, however often the place was opened over it.
+      expect(told.cards()).toEqual([member('view-card-bird', bird.number)])
+      expect(told.views().filter(name => name === 'view-card-bird')).toHaveLength(1)
+      expect(told.counts.filter(count => count.fields.p === 'wingsearch-view-card')).toHaveLength(views ? 1 : 0)
+      expect(which(told), 'neither name has a second name after it').toEqual([])
+      // Nothing of the form, of its address, of the place's address or of the bird's name is in anything that was sent.
+      for (const count of told.counts) expect(decodeURIComponent(count.url), count.url).not.toMatch(/github|issues|bird-art|draw-this-bird|template|title=/i)
       await over(told)
     })
 
@@ -748,6 +795,50 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
     await expect.poll(() => sorted(fileNames(told)), soon)
       .toEqual(sorted(['bird-part', 'sightings', 'plates', 'fan-art', 'species'].map(kind => member('error-file', kind))))
     for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1]), count.url).not.toMatch(/assets|json|https?:/)
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  test('the sign that asks for hand-made art and the link to the form say nothing where a card\'s number is not sent: the sign of a guessed bird\'s card '
+    + 'leaves Birdle for the place at the card\'s address, and neither press is told; from the list each says its name', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { views: VIEWS, more: ZONE })
+    const { page } = told
+    await staysHere(told.context)
+    /** A bird that can be guessed and that hand-made art is asked for. */
+    const name = wrongGuessThat(bird => asked(cardOf(bird.id)))
+    const place = page.locator('app-draw-ask')
+    const sign = cardPage(page).locator('app-art-wanted a')
+    const ofTheSign = () => pressed(told).filter(control => control.startsWith('art-wanted-'))
+
+    await openDaily(page)
+    await guess(page, name)
+    await openCard(page, name, 'row')
+    // The sign leads to the card's own address, with the place over the card's page: Birdle is left for it.
+    await sign.click()
+    await expect(place).toBeVisible()
+    await expect(page).toHaveURL(/\/card\/\d+#draw-this-bird$/)
+    await place.locator('a').click()
+    // What was pressed is the card over Birdle and nothing of the sign; the card's page is counted by its kind alone.
+    await expect.poll(() => told.views(), soon).toContain('view-card-bird')
+    await page.waitForTimeout(2500)
+    expect(pressed(told)).toEqual(['birdle-card'])
+    expect(told.cards(), 'no card by its number').toEqual([])
+    expect(which(told)).toEqual([])
+
+    // Back to Birdle, on to the list, and the same bird's page from there: the two presses say their names.
+    await place.getByRole('button', { name: 'Close', exact: true }).click()
+    await expect(place).toHaveCount(0)
+    await closeCard(page)
+    await page.locator('.daily a.back').click()
+    await searchBox(page).fill(name)
+    await expect(tiles(page)).toHaveCount(1)
+    await tiles(page).first().click()
+    await expect(cardPage(page).locator('h1')).toHaveText(name)
+    await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+    await sign.click()
+    await expect(place).toBeVisible()
+    await place.locator('a').click()
+    await expect.poll(ofTheSign, soon).toEqual(MORE_CONTROLS.drawAsk)
     await expectOnlyNames(told)
     await leave(told)
   })
