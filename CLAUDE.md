@@ -13000,7 +13000,8 @@ Until December 2026 nothing in the app listened to it.
 So a refresh after a deploy showed the old page, and a refresh within those five seconds started the wait anew.
 That was measured on 13 Dec 2026,
 with two builds at one address under a name that is not local to the worker:
-a visitor who refreshed every five seconds was shown the new version at the fourth or fifth refresh,
+a visitor who refreshed every five seconds was shown the new version at the fourth refresh in seven runs of nine,
+at the fifth in one and at the seventh in one,
 a visitor who waited ten seconds or more before the next refresh at that refresh,
 and a tab that was left open for ten minutes never.
 [src/app/new-version/](src/app/new-version/) changed that, as asked on 13 December 2026.
