@@ -6,6 +6,7 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
+import { roomForALateCredit } from './credit-room'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
 
@@ -1324,6 +1325,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      // Each page here is shown at its limit, three seconds after it is opened: it waits for the
+      // credit that the test holds back.
+      test.setTimeout(90_000)
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(watchThePage)
@@ -1373,6 +1377,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 // The room held for a credit is the height of the longest one, so no credit may be taller: it
 // would push down what is under the column after all. The longest credits, in every language
 // that has words for them, in the plate's column, at the least window that has it and at a wide one.
+// A page holds that room where it has to be shown before its credit comes, and one that is shown with
+// its credit holds none under a plate that something follows (credits-gap.spec.ts): the room is read
+// as such a page holds it (credit-room.ts).
 //
 // A test a language: none is long, and a red one names its language. A language's first card is
 // loaded from its address. The page then goes on to each next card the way Back and Forward do,
@@ -1408,13 +1415,14 @@ for (const language of WORDED) {
             await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
           }
           const column = COLUMNS[window][2]
-          const room = await credit(dialog).evaluate(caption => ({
-            held: parseFloat(getComputedStyle(caption).minHeight),
+          const lateRoom = await roomForALateCredit(page)
+          const room = await credit(dialog).evaluate((caption, held) => ({
+            held,
             taken: caption.getBoundingClientRect().height,
             lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom))
               - caption.getBoundingClientRect().top,
             column: caption.getBoundingClientRect().width,
-          }))
+          }), lateRoom)
           expect(room.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
           expect(room.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
           if (room.taken > room.held + 0.5 || room.lines > room.held + 0.5)
