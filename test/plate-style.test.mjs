@@ -555,6 +555,54 @@ test('the number of plates the notes say have had their painted scene taken away
     }
 })
 
+// The same two texts go on to the plates from books: "… plates from books had their scene taken away the same way:"
+// in the folder's README, each plate with its card, and "So have … plates from books," in CLAUDE.md, each by its
+// bird. The number is the number of the plates the sentence names, each a leaf of a book whose edit took a background
+// away, and the two texts name the same plates. A plate that is held back later keeps its name there, so the number
+// is the names' and not the pack's. A plate once came into both sentences with its name and without the number, and
+// nothing read either.
+const fromBooksProblems = (guide, notes) => {
+    const ofABook = id => now.records[id] && now.records[id].source.name === 'Internet Archive'
+        && now.records[id].edit && now.records[id].edit.ops.some(op => op.op === 'remove-background')
+    const inGuide = guide.replace(/\s+/g, ' ').match(/([A-Z][a-z-]+|\d+) plates from books had their scene taken away the same way: (.*?); and the rows of two more plates from books/)
+    const inNotes = notes.replace(/\s+/g, ' ').match(/So have ([a-z-]+|\d+) plates from books, (.*?), and a painted landscape and a block of painted water were taken away from two more/)
+    if (!inGuide || !inNotes) return [`${inGuide ? 'CLAUDE.md' : 'scripts/plates/README.md'} does not say how many plates from books have had their scene taken away`]
+    const cards = [...inGuide[2].matchAll(/the ([A-Z][A-Za-zāō' -]+?) \((\d+)\)/g)].map(([, bird, id]) => ({ id, bird }))
+    const birds = inNotes[2].split(/, | and /).map(name => name.replace(/^the /, '').replace(/'s$/, ''))
+    const count = said => [inWords(said), String(said)]
+    return [
+        ...(count(cards.length).includes(inGuide[1].toLowerCase()) ? [] : [`scripts/plates/README.md says "${inGuide[1]}" plates from books and names ${cards.length}`]),
+        ...(count(birds.length).includes(inNotes[1].toLowerCase()) ? [] : [`CLAUDE.md says "${inNotes[1]}" plates from books and names ${birds.length}`]),
+        ...cards.filter(({ id, bird }) => !ofABook(id) || now.records[id].bird !== bird)
+            .map(({ id, bird }) => `scripts/plates/README.md names the ${bird} (${id}), which is no plate from a book of that name whose edit took a background away`),
+        ...birds.filter(bird => !cards.some(card => card.bird === bird)).map(bird => `CLAUDE.md names the ${bird}'s, and the folder's README does not`),
+        ...cards.filter(({ bird }) => !birds.includes(bird)).map(({ bird }) => `the folder's README names the ${bird}, and CLAUDE.md does not`),
+    ]
+}
+test('the plates from books the notes say have had their scene taken away are the plates each sentence names', () => {
+    const [guide, notes] = [read('scripts/plates/README.md'), read('CLAUDE.md')]
+    assert.deepEqual(fromBooksProblems(guide, notes), [])
+    const said = guide.replace(/\s+/g, ' ').match(/([A-Z][a-z-]+|\d+) plates from books had their scene taken away the same way: /)
+    const named = SMALL.indexOf(said[1].toLowerCase())
+    assert.ok(named >= 10, 'the sentence names ten plates or more, by a word')
+    // And the rule can fail: with the number one short, as it once stood, in either text; with a name less in one
+    // text; and with a plate that is no plate from a book.
+    const fewer = SMALL[named - 1]
+    const Fewer = fewer[0].toUpperCase() + fewer.slice(1)
+    const short = text => text.replace(/\s+/g, ' ').replace(`${said[1]} plates from books had their scene`, `${Fewer} plates from books had their scene`)
+        .replace(`So have ${said[1].toLowerCase()} plates from books,`, `So have ${fewer} plates from books,`)
+    assert.notEqual(short(guide), guide.replace(/\s+/g, ' '))
+    assert.notEqual(short(notes), notes.replace(/\s+/g, ' '))
+    assert.deepEqual(fromBooksProblems(short(guide), notes), [`scripts/plates/README.md says "${Fewer}" plates from books and names ${named}`])
+    assert.deepEqual(fromBooksProblems(guide, short(notes)), [`CLAUDE.md says "${fewer}" plates from books and names ${named}`])
+    const flat = notes.replace(/\s+/g, ' ')
+    assert.ok(flat.includes("the Tundra Swan's, "))
+    assert.deepEqual(fromBooksProblems(guide, flat.replace("the Tundra Swan's, ", '')),
+        [`CLAUDE.md says "${said[1].toLowerCase()}" plates from books and names ${named - 1}`, "the folder's README names the Tundra Swan, and CLAUDE.md does not"])
+    assert.match(fromBooksProblems(guide.replace(/\s+/g, ' ').replace('the Tundra Swan (567)', 'the Acorn Woodpecker (2)'), notes).join('\n'),
+        /names the Acorn Woodpecker \(2\), which is no plate from a book of that name whose edit took a background away/)
+})
+
 // The rules' fade is 28 pixels of the card wide. A plate may have a wider one on an edge where 28 does
 // not give what the rules ask for, and its row of the README's table then names the width, so that a
 // reader of the table knows which plates depart from the rule, and by how much.

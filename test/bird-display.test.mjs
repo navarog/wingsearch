@@ -114,8 +114,9 @@ test('the "Bird display" select is drawn whatever the search text is', () => {
 // of a bird's page, of the puzzle's reveal and of a link's preview picture paints its bird at once.
 test('the list has its bird and hummingbird cards wait for their pictures until they are near the screen, and nothing else does', () => {
   const list = withoutComments(read('src/app/display/display.component.html'))
-  assert.match(list, /<app-bird-card \[card\]="card" \[artWhenNear\]="true"><\/app-bird-card>/)
-  assert.match(list, /<app-hummingbird-card \[card\]="card" \[artWhenNear\]="true"><\/app-hummingbird-card>/)
+  // (Beside that wish the list hands each of the two whether a beak filter is on, for the card's beak mark.)
+  assert.match(list, /<app-bird-card \[card\]="card" \[artWhenNear\]="true" \[showBeakDirection\]="beakMarks"><\/app-bird-card>/)
+  assert.match(list, /<app-hummingbird-card \[card\]="card" \[artWhenNear\]="true" \[showBeakDirection\]="beakMarks"><\/app-hummingbird-card>/)
   const templates = fs.readdirSync(path.join(root, 'src/app'), { recursive: true }).filter(file => file.endsWith('.html')).map(file => `src/app/${file}`)
   assert.ok(templates.length > 30, `the templates of the app, found ${templates.length}`)
   assert.deepEqual(templates.filter(file => read(file).includes('artWhenNear')), ['src/app/display/display.component.html'])
