@@ -567,8 +567,8 @@ const CUT_ON_12_DECEMBER_CARDS_403_407_414_427 = ['403', '407', '414', '427']
 // file pages are of 9 and 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_ON_12_DECEMBER_CARDS_285_329_342 = ['285', '329', '342']
 // And the files that came into the pack on 13 Dec 2026, whose pictures were cut on 10 and 12 Dec 2026: they are held with the files found by the
-// bird's name, their file pages are of 9, 11 and 12 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
-const CAME_ON_13_DECEMBER = ['457', '571', '674']
+// bird's name, their file pages are of 9 and 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CAME_ON_13_DECEMBER = ['457', '571']
 // And the files whose pictures were cut by 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_12_DECEMBER_CARDS_39 = ['39']
@@ -6141,11 +6141,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))
     // The files of the plates that came into the pack on 13 Dec 2026 are held here, each row with its day, and are kept out of the
-    // rows above: their file pages are of 9, 11 and 12 Dec 2026, and a rendition is of 4 Dec 2026 or of the day this list gives.
+    // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of 4 Dec 2026.
     const fetchedForThePlatesOf13December = commonsFiles.filter(row => CAME_ON_13_DECEMBER.includes(row.card_id))
     assert.deepEqual(fetchedForThePlatesOf13December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Whooper Swan, page', '2026-12-11: Giant Fish Owl, page',
-            '2026-12-12: Scarlet Ibis, page', '2026-12-12: Scarlet Ibis, rendition'],
+        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Whooper Swan, page', '2026-12-11: Giant Fish Owl, page'],
         'the files of the plates that came into the pack on 13 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are kept out of the
     // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of that day or of the day this list gives.
@@ -6324,7 +6323,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 12 December and (\\w+) renditions? on 12 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
-            + '; (\\w+) file pages? on 9 December, (\\w+) file pages? on 11 December, (\\w+) file pages? on 12 December and (\\w+) renditions? on 12 December, of the (\\w+) plates? that came into the pack on 13 December, whose other (\\w+) files? (?:is|are) of 4 December[^()]*\\),'),
+            + '; (\\w+) file pages? on 9 December and (\\w+) file pages? on 11 December, of the (\\w+) plates? that came into the pack on 13 December, whose other (\\w+) files? (?:is|are) of 4 December[^()]*\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
                 fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length,
                 filesOfEditedOn11And12December.length, EDITED_ON_11_AND_12_DECEMBER.length,
@@ -6354,9 +6353,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
                 fetchedForCards285And329And342.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
                 fetchedForCards285And329And342.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length,
                 fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
-                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
-                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
-                fetchedForThePlatesOf13December.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CAME_ON_13_DECEMBER.length,
+                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length, CAME_ON_13_DECEMBER.length,
                 fetchedForThePlatesOf13December.filter(row => row.log_time_utc.startsWith('2026-12-04T')).length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '

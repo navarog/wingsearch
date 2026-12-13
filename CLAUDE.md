@@ -7101,7 +7101,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (489 of the 622; see "The larger picture" under "The historical plates"):
+    where the plate has one (488 of the 621; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -13132,16 +13132,16 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-622 public-domain plates from old bird books (585 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+621 public-domain plates from old bird books (584 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 16.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 622 of the 747 bird and hummingbird cards (83.3%).
-489 of the 622 plates have a larger picture for a card's page as well,
+a plate for 621 of the 747 bird and hummingbird cards (83.1%).
+488 of the 621 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-36.4 MB,
+36.3 MB,
 which no list names and only that page asks for ("The larger picture" below).
-501 are files of Wikimedia Commons and 121 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-The scans of 41 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+500 are files of Wikimedia Commons and 121 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+The scans of 40 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 15 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
@@ -13206,10 +13206,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (225 kB, 22 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (224 kB, 22 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (46 of the 622 show no work,
+  artist · work · year (45 of the 621 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -13245,7 +13245,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 368 of the 622),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 367 of the 621),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -13564,7 +13564,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   400 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 113 were found later by the bird's name,
+  The other 112 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -14092,7 +14092,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  489 of the 622 plates have a larger picture: 489 from the scan's own pixels and none enlarged by an upscaler.
+  488 of the 621 plates have a larger picture: 488 from the scan's own pixels and none enlarged by an upscaler.
   133 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -14101,7 +14101,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 36.4 MB, 75 kB a plate and 220 kB at the most.
+  Together they are 36.3 MB, 75 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -14134,9 +14134,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    133 of the 250 plates that were edited after the cut have the larger picture of their edit.
+    132 of the 249 plates that were edited after the cut have the larger picture of their edit.
     14 have a scan that gives none worth its file.
-    **Each of the other 236 was looked at before it came in**,
+    **Each of the other 235 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -14247,7 +14247,6 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **Since 9 December 2026 the pack can also take a picture under an older version of the ShareAlike licence,
   a person's own picture of our own time and a licensed picture that is edited after the cut;
   no plate came in with that.**
-  The first picture under a ShareAlike licence came on 13 December 2026, the Scarlet Ibis's (card 674).
   Asked on that day, for every bird's page: free bird art in the plates' painted style, edited to the plates' standard, with the credit line the plates have, and never anything whose licence is unclear.
   Answered the same day: bird art under CC BY-SA, yes.
   Each such plate carries its own credit and "CC BY-SA 4.0" with a link, and this site's cut or edit of it is marked as published under CC BY-SA 4.0 too.
@@ -14356,7 +14355,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `--check` and `test/plates.test.mjs` fail on a list that is not what the records give,
   the build serves it beside the pictures (`tools/card-pages/share-alike.test.mjs`),
   and the front README names it under "License" with the sentence that nothing else changes licence.
-  **It lists two files today**, the picture and the larger picture of the Scarlet Ibis's plate (card 674).
+  **It lists no file today.**
   **The order of choice.**
   Public domain and CC0 first, then CC BY, and a ShareAlike licence only where none of those fits the bird.
   The import sees one record a card and cannot look,
@@ -14392,22 +14391,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  Six of them are edited after the cut,
+  Five of them are edited after the cut,
   the White-Tipped Dove's (card 706),
   the Andean Cock-of-the-Rock's (card 603),
   the Blue-Grey Tanager's (card 612),
-  the Many-Colored Fruit-Dove's (card 312),
-  the Plumbeous Redstart's (card 414) and the Scarlet Ibis's (card 674),
+  the Many-Colored Fruit-Dove's (card 312) and the Plumbeous Redstart's (card 414),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
-  One plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
-  It is the Scarlet Ibis's (card 674),
-  the first picture of the pack under a ShareAlike licence and the first plate that stands on a licence alone:
-  a library's scan of an etching of 1731 to 1743,
-  a file of Wikimedia Commons whose page states CC BY-SA 4.0 and no public domain,
-  so that its record claims no ground;
-  its credit names the library and the licence and says that this adapted picture is offered under CC BY-SA 4.0,
-  and its picture and its larger picture are the two rows of the list beside the pictures.
+  No plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
   The Black Vulture's plate of the first import (card 32) was held back for a page that offers the scan under CC BY-SA 4.0 as the uploader's own work;
   the card's plate is now another print of the same engraving,
   a file that states the public domain and no licence,
@@ -14489,10 +14480,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   two file pages on 9 December and two renditions on 9 December,
   one file page on 11 December and one rendition on 11 December,
   of the three plates whose pictures were cut on 12 December;
-  one file page on 9 December,
-  one file page on 11 December,
-  one file page on 12 December and one rendition on 12 December,
-  of the three plates that came into the pack on 13 December,
+  one file page on 9 December and one file page on 11 December,
+  of the two plates that came into the pack on 13 December,
   whose other two files are of 4 December),
   each once (the pictures of the first 400 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
@@ -14524,7 +14513,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the two files that follow on 12 December,
   and those of the four files that follow on 12 December,
   and those of the three files that follow on 12 December,
-  and those of the three files that came into the pack on 13 December on 10 and 12 December),
+  and those of the two files that came into the pack on 13 December on 10 and 12 December),
   the leaves and records of the books at the Internet Archive from 4 to 12 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   one on the 10th (the record of the book that the Iberian Magpie's plate is from),
@@ -14733,7 +14722,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  142 plates of that kind have had their scene taken away since (the American White Pelican's,
+  141 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -14857,11 +14846,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and one whose picture was cut on 12 December 2026,
   the Red Wattlebird's,
   which had no painted scene either,
-  and two that came into the pack on 13 December 2026,
+  and one that came into the pack on 13 December 2026,
   the Whooper Swan's,
-  which had no painted scene either,
-  and the Scarlet Ibis's,
-  which had a painted scene;
+  which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
   which stood on bare paper,
@@ -14965,12 +14952,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    Six licensed plates of the pack are edited,
+    Five licensed plates of the pack are edited,
     the White-Tipped Dove's (card 706),
     the Andean Cock-of-the-Rock's (card 603),
     the Blue-Grey Tanager's (card 612),
-    the Many-Colored Fruit-Dove's (card 312),
-    the Plumbeous Redstart's (card 414) and the Scarlet Ibis's (card 674).
+    the Many-Colored Fruit-Dove's (card 312) and the Plumbeous Redstart's (card 414).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).

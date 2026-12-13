@@ -12,6 +12,4 @@ Written by scripts/plates/import-plates.py from scripts/plates/records.json; do 
 A line a file, its fields separated by tabs:
 file | card | bird | author | title | source | licence of the source | its text | offered under | its text | changed
 
-2 files of 1 plate:
-674.webp	674	Scarlet Ibis	John Carter Brown Library		https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, background removed, edges softened
-large/674.webp	674	Scarlet Ibis	John Carter Brown Library		https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/	cut to the card, background removed, edges softened
+No picture of this folder is under such a licence today.

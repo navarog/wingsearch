@@ -1264,8 +1264,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 457	page	https://commons.wikimedia.org/wiki/File:BuboBlakistoniKeulemans.jpg	2026-12-11T16:51:50Z	87675	22c04a9c5abc24bbcfd984b8fcf22de50a222897825c558e3d79dc54ae093cea
 457	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/BuboBlakistoniKeulemans.jpg/960px-BuboBlakistoniKeulemans.jpg	2026-12-04T17:05:45Z	212577	14b78b6c46d8bba83e026f4a9c332c6ab924e224ac487955c00fe27ed18e0b45
 -	species	https://species.wikimedia.org/wiki/Ketupa_blakistoni	2026-12-12T01:13:14Z	84674	985d6ab52a0cad3b4938d16cef0bd1e1359bf9f489f4a3aad79c31fb462384fd
-674	page	https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	2026-12-12T02:15:25Z	102608	4c04e64fb5347fa1a9c5838f64d7faaaf8bfe4b3b7682c2b80702ab759a3aa49
-674	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Red_Curlew.jpg/960px-Red_Curlew.jpg	2026-12-12T02:15:30Z	215166	18eeda73cb8fd25fdfe2ca77776fd9134ca4dc6d4c7349a4f0b7c4c018856fcc
 335	rendition	https://ia801803.us.archive.org/BookReader/BookReaderImages.php?id=birdsAustraliav6Goul&itemPath=%2F17%2Fitems%2FbirdsAustraliav6Goul&server=ia801803.us.archive.org&page=n207_w960.jpg	2026-12-12T10:35:16Z	1019937	26ee916f98a5c221db34b52077a4fd61c900941158045965c9590f909764a727
 -	book	https://archive.org/metadata/birdsAustraliav6Goul	2026-12-12T00:14:07Z	59173	e98672e82c9478872b17795f1b4c610a90862cf8c011b4585701f15baf6173b4
 -	book	https://archive.org/metadata/birdlore111909nati	2026-12-12T10:49:19Z	88134	8712c8a497ebc4d4121df59d491fc2bb4dd96fca15c47f53c88b41f1bd0d3f12
