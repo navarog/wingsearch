@@ -33,6 +33,19 @@
 // e2e/marks-over-letters.spec.ts measures where the marks are drawn, and test/fonts.test.mjs
 // holds the two ranges.
 //
+// A third thing is not Google's: the `greek` faces of Jost and of Pangolin. Neither family has a
+// Greek letter, and neither has Cardenio Modern (styles.scss), so a Greek text set in one of them
+// was drawn by whatever font the visitor's device has. Open Sans has every Greek letter the site's
+// texts use, and the site serves its Greek files already. So each of those families has one more
+// face, for the Greek letters alone (Google's `greek` range): Open Sans' Greek file of that style,
+// declared with the family's own weight and style. The descriptors have to be the family's:
+// a browser puts the faces of a family together by them, and a face that says another weight or
+// width is left out when the page asks for the family. No file is added, and a page without a
+// Greek letter asks for none. The letters are Open Sans' regular weight at its narrow width
+// whatever weight the text is set in: Jost's Greek text is not bold where Jost is.
+// test/fonts.test.mjs holds every Greek letter of the site's texts to a glyph in each family, and
+// e2e/greek-letters.spec.ts asks the browser which font drew them.
+//
 // styles.scss loads this module first, so these rules open the built stylesheet. That is where
 // the three text families already were, and the icon rules used to sit inline in index.html
 // before every other rule: `.material-icons` must not move behind a rule of the same weight.
@@ -85,6 +98,16 @@
     unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 
+// greek: Jost has no Greek letter; these are Open Sans' (see the head of this file)
+@font-face {
+    font-family: Jost;
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('assets/fonts/open-sans-greek-wdth75-400-italic.woff2') format('woff2');
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
 // latin-ext
 @font-face {
     font-family: Jost;
@@ -125,6 +148,16 @@
     font-display: swap;
     src: url('assets/fonts/jost-cyrillic-wght-normal.woff2') format('woff2');
     unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+// greek: Jost has no Greek letter; these are Open Sans' (see the head of this file)
+@font-face {
+    font-family: Jost;
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('assets/fonts/open-sans-greek-wdth75-400-normal.woff2') format('woff2');
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 
 // latin-ext
@@ -391,6 +424,16 @@
     font-display: swap;
     src: url('assets/fonts/pangolin-cyrillic-400-normal.woff2') format('woff2');
     unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+// greek: Pangolin has no Greek letter; these are Open Sans' (see the head of this file)
+@font-face {
+    font-family: Pangolin;
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('assets/fonts/open-sans-greek-wdth75-400-normal.woff2') format('woff2');
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 
 // vietnamese

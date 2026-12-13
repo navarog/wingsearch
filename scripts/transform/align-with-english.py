@@ -93,7 +93,9 @@ def read_record(path, english_path):
         if where in seen:
             raise Stop(f'{where} is on the record twice')
         seen.add(where)
-        if not re.fullmatch(r'[a-z]{2}', str(line['language'])):
+        # A language's code as the list of languages writes one: `de`, or `pt-BR` where a language
+        # has a region or a script after it. Nothing else can be part of a workbook's name.
+        if not re.fullmatch(r'[a-z]{2,3}(-[A-Za-z0-9]{2,8})*', str(line['language'])):
             raise Stop(f'{where}: "language" is not the name of a workbook')
         if line['field'] not in FIELDS:
             raise Stop(f'{where}: "field" is not one of {", ".join(FIELDS)}')

@@ -1,9 +1,11 @@
 import type { PageKind } from '../count.service'
 import { allByName, firstVisit, found, hasLine, heldBack, ofBrowser, partly, shownByItself, visitorOf, yours } from './language-choice'
 import { LANGUAGES, Language } from './languages'
+import Today from '../../../test/languages-today.json'
 
-// Which language a visitor is shown, and what the picker lists. The list here is made up: the site's
-// own list has no language that has shipped but English, so none of these rules shows on it.
+// Which language a visitor is shown, and what the picker lists. The list here is made up, so that
+// every rule shows on it whatever state the site's own languages are in; the site's own list is held
+// to its state of today at the end.
 describe('the language a visitor is shown', () => {
     const language = (code: string, name: string, english: string, more: Partial<Language> = {}): Language =>
         ({ code, name, english, dir: 'ltr', state: 'shipped', ...more })
@@ -45,6 +47,32 @@ describe('the language a visitor is shown', () => {
         it('takes Norwegian Bokmal and "no" for one language', () => {
             expect(ofBrowser(['no'], LIST)).toEqual(['nb'])
             expect(ofBrowser(['nb-NO'], LIST)).toEqual(['nb'])
+        })
+
+        // A language the site has under two regions, of which one had the plain code before.
+        const REGIONS: Language[] = [
+            language('en', 'English', 'English'),
+            language('xx-AA', 'Xx (Aa)', 'Xx of Aa', { formerly: ['xx'] }),
+            language('xx-BB', 'Xx (Bb)', 'Xx of Bb'),
+        ]
+
+        it('takes a tag without a region for the language that had the plain code, and so a tag of a region the site does not have', () => {
+            expect(ofBrowser(['xx'], REGIONS)).toEqual(['xx-AA'])
+            expect(ofBrowser(['xx-CC'], REGIONS)).toEqual(['xx-AA'])
+            expect(ofBrowser(['xx-Latn-CC', 'en'], REGIONS)).toEqual(['xx-AA', 'en'])
+        })
+
+        it('takes a tag with a region the site has for that region\'s language, whichever had the plain code', () => {
+            expect(ofBrowser(['xx-BB'], REGIONS)).toEqual(['xx-BB'])
+            expect(ofBrowser(['xx-bb', 'xx-aa'], REGIONS)).toEqual(['xx-BB', 'xx-AA'])
+            expect(ofBrowser(['xx-BB', 'xx'], REGIONS)).toEqual(['xx-BB', 'xx-AA'])
+        })
+
+        it('goes by a former code only where no language of the list has the code', () => {
+            const both = [...REGIONS, language('xx', 'Xx', 'Xx')]
+
+            expect(ofBrowser(['xx', 'xx-CC'], both)).toEqual(['xx'])
+            expect(ofBrowser(['xx-AA'], both)).toEqual(['xx-AA'])
         })
 
         it('is nothing for a browser that says nothing, or names no language of the site', () => {
@@ -214,14 +242,75 @@ describe('the language a visitor is shown', () => {
         })
     })
 
+    // What each language of the site is today is said by name in test/languages-today.json, and a
+    // browser that asks for the language gets exactly that. A language changes its state in the
+    // list and in that file, and no line here.
     describe('the site\'s own list', () => {
-        it('shows no language by itself and offers none: every language but English is only listed', () => {
-            for (const one of LANGUAGES) {
-                const known = visitorOf({ list: LANGUAGES, browser: [one.code], stored: null })
+        const today = Today.languages as { [code: string]: { firstVisit: string } }
+        const of = (code: string) => visitorOf({ list: LANGUAGES, browser: [code], stored: null })
+        const which = (kind: string) => LANGUAGES.filter(one => today[one.code]?.firstVisit === kind)
 
-                expect(known).withContext(one.code).toEqual({ chosen: null, followed: null, offered: null, own: 'en' })
-                expect(partly(one)).withContext(one.code).toBe(one.code !== 'en')
+        it('says of every language but English what a first visit gets', () => {
+            expect(LANGUAGES.map(one => one.code).filter(code => code !== 'en').sort()).toEqual(Object.keys(today).sort())
+            expect(which('shown').length + which('offered').length + which('english').length).toBe(LANGUAGES.length - 1)
+            expect(of('en')).toEqual({ chosen: null, followed: null, offered: null, own: 'en' })
+            expect(partly(LANGUAGES.find(one => one.code === 'en'))).toBe(false)
+        })
+
+        it('shows a language by itself to a browser that asks for it, where it is to be shown', () => {
+            // Held whether or not a language is shown today: only one that has shipped can be.
+            expect(which('shown').filter(one => one.state !== 'shipped').map(one => one.code)).toEqual([])
+            for (const one of which('shown')) {
+                expect(of(one.code)).withContext(one.code).toEqual({ chosen: null, followed: one.code, offered: null, own: one.code })
+                expect(firstVisit({ list: LANGUAGES, visitor: of(one.code), language: one.code, said: false }))
+                    .withContext(one.code).toEqual({ kind: 'shown', language: one })
+                expect(partly(one)).withContext(one.code).toBe(false)
             }
+        })
+
+        it('offers a language on the English page, in the language\'s own sentence, where it is to be offered', () => {
+            expect(which('offered').filter(one => one.state !== 'shipped').map(one => one.code)).toEqual([])
+            for (const one of which('offered')) {
+                expect(of(one.code)).withContext(one.code).toEqual({ chosen: null, followed: null, offered: one, own: 'en' })
+                expect(firstVisit({ list: LANGUAGES, visitor: of(one.code), language: 'en', said: false }))
+                    .withContext(one.code).toEqual({ kind: 'offered', language: one })
+                expect(one.offer?.trim()).withContext(one.code).toBeTruthy()
+                expect(partly(one)).withContext(one.code).toBe(false)
+            }
+        })
+
+        it('neither shows nor offers a language that is only listed', () => {
+            for (const one of which('english')) {
+                expect(of(one.code)).withContext(one.code).toEqual({ chosen: null, followed: null, offered: null, own: 'en' })
+                expect(firstVisit({ list: LANGUAGES, visitor: of(one.code), language: 'en', said: false })).withContext(one.code).toBeNull()
+                expect(partly(one)).withContext(one.code).toBe(true)
+            }
+        })
+
+        // What a browser's tag is read as on the site's own list: a line for each way a browser can
+        // name a language whose code has a region or a script, or that a browser names in several
+        // ways. A language that joins the list with such a code gets its lines here.
+        const TAGS: [tag: string, language: string][] = [
+            ['pt', 'pt-BR'],
+            ['pt-BR', 'pt-BR'],
+            ['pt-PT', 'pt-PT'],
+            ['pt-AO', 'pt-BR'],
+            ['sr-RS', 'sr'],
+            ['sr-Latn-RS', 'sr'],
+            ['nb-NO', 'nb'],
+            ['no', 'nb'],
+        ]
+
+        it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {
+            for (const [tag, code] of TAGS) {
+                expect(LANGUAGES.some(one => one.code === code)).withContext(`${tag}: ${code} is a language of the list`).toBe(true)
+                expect(ofBrowser([tag], LANGUAGES)).withContext(tag).toEqual([code])
+            }
+        })
+
+        it('has such a line for every language whose code has a region or a script', () => {
+            const read = new Set(TAGS.map(([, code]) => code))
+            expect(LANGUAGES.filter(one => one.code.includes('-') && !read.has(one.code)).map(one => one.code)).toEqual([])
         })
     })
 })

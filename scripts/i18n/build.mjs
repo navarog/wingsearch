@@ -19,8 +19,10 @@
 //
 //     "m": ["Flavor text", "Note"]            the entry's fields that a machine translated
 //     "c": {"Common name": "Wikidata"}        the entry's fields by people, each with its credit
-//     "o": ["Power text"]                     with --shared: fields whose printed text was typed in for
-//                                             another card that has the same English
+//     "o": ["Power text"]                     fields whose printed text was typed in for another card
+//                                             that has the same English: with --shared, and without it
+//                                             in a language whose memory a translation run made
+//                                             (sharesPrinted below)
 //     "m": true                               on a row of `other`: a machine translated it
 //
 // A field in none of them is the printed text of that card. A language whose every line is printed
@@ -48,7 +50,8 @@ const MARK = { machine: 'm', community: 'c' }
  * Which line of the memory each text of a file is built from, for whoever asks: `heard` is set
  * before `build` is called and taken away after it (sheets.mjs does, for the workbooks the site
  * serves), and is told the kind, the row's English name, the field and the line of every text that
- * is built. Nothing is built otherwise for it.
+ * is built. Nothing is built otherwise for it. One thing a file holds is built from no line and is
+ * told to nobody: a flag that a bird has from the English card (see the flags in `build`).
  */
 export const lineTaken = { heard: undefined }
 
@@ -69,6 +72,19 @@ export const asTitle = (name, language) => {
 /** The texts a list says stay English: `kind` and English text of each line of <code>.english.jsonl. */
 export const staysEnglish = text => new Set(text.split('\n').filter(row => row.trim()).map(row => JSON.parse(row))
   .map(({ kind, en }) => `${kind}\u0000${en}`))
+
+/**
+ * Whether a language's printed texts are given to every card that prints their English.
+ *
+ * A memory that a translation run made names, in its first line, the English it was made against
+ * (`english`). Such a run writes no line of its own for a text that a workbook has: where a printed
+ * text was typed in for some of the cards that print its English, the other cards have no line at
+ * all and would stay English beside them. So such a language is built with those texts shared. A
+ * memory that is made of its workbook alone has no such first line, and its cards keep the texts
+ * that were typed in for them and no other, as they always did; `shared` (the command's `--shared`)
+ * shares them in every language.
+ */
+export const sharesPrinted = (memory, shared = false) => shared || typeof memory.header.english === 'string'
 
 /**
  * A memory as the language file the site loads.
@@ -112,10 +128,14 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
   const entry = (card, fields, english, flags = []) => {
     const row = { 'English name': card }
     const marks = {}
+    // Whether the workbook says anything of this card: a text it has for the card itself (and not
+    // another card's printed text, "o"), or a flag.
+    let typed = false
     for (const [mine, kind, theirs] of fields) {
       const [line, mark] = pick(kind, said(english[theirs]) ? english[theirs] : '', card)
       row[mine] = line ? line.t : null
       if (!line) continue
+      if (fromWorkbook(line) && mark !== 'o') typed = true
       if (kind === 'name' && line.from === 'community' && !fromWorkbook(line)) row[mine] = asTitle(line.t, language)
       counted[line.from]++
       lineTaken.heard?.(kind, card, mine, line)
@@ -126,11 +146,21 @@ export const build = (site, memory, { order = orderOf(site), stays = new Set(), 
         counted.sharedFields++
       }
     }
-    for (const flag of flags) {
-      const line = memory.get('flag', flag, card)
-      row[flag] = line && !line.orphan ? line.t : null
-      if (row[flag] !== null) lineTaken.heard?.('flag', card, flag, line)
-    }
+    // The four flags say whether a bird counts for a bonus card that goes by the bird's name, and the
+    // site takes them from the language file for every bird the file has an entry for. A flag is a
+    // cell of the workbook: an empty one says that the bird does not count in that edition. A bird
+    // that the workbook says nothing of had no entry before a translation run and counted by its
+    // English name. With a run's texts it has an entry, so its flags are the English card's there,
+    // and it goes on counting as it did. A bird that has no line at all gets no flag here, and so
+    // no entry, as before; a flag of the workbook alone still makes one, as before.
+    const own = flags.map(flag => memory.get('flag', flag, card)).map(line => line && !line.orphan ? line : undefined)
+    const asEnglish = !typed && !own.some(Boolean) && fields.some(([mine]) => row[mine] !== null)
+    // A flag that comes from a line of the memory is a text of the language, and whoever listens is
+    // told its line. A flag that is the English card's has no line and is told to nobody.
+    flags.forEach((flag, at) => {
+      row[flag] = asEnglish ? (said(english[flag]) ? english[flag] : null) : own[at] ? own[at].t : null
+      if (!asEnglish && own[at]) lineTaken.heard?.('flag', card, flag, own[at])
+    })
     return { ...row, ...marks }
   }
 
@@ -200,7 +230,7 @@ export const run = ({ at = places(), codes = [], check = false, shared = false, 
     const memory = Memory.load(beside('jsonl'))
     const stays = fs.existsSync(beside('english.jsonl')) ? staysEnglish(fs.readFileSync(beside('english.jsonl'), 'utf8')) : new Set()
     const order = orderOf(site, workbookOf(at.workbooks, code))
-    const { file, counted } = build(site, memory, { order, stays, shared })
+    const { file, counted } = build(site, memory, { order, stays, shared: sharesPrinted(memory, shared) })
     // A language that has translated rulings says so in its language file, and the site asks for the
     // rulings file of no other language.
     const rulings = fs.existsSync(beside('rulings.jsonl')) ? buildRulings(Memory.load(beside('rulings.jsonl')), stays) : undefined

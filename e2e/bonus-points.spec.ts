@@ -26,9 +26,16 @@ const ASIA_PRINTING = 'The Asia expansion\'s printing of this card gives 6 point
 const dialogCard = (page: Page) => page.locator('.card-detail-panel .card-content > app-bonus-card')
 const note = (page: Page) => page.locator('.card-detail-panel .note')
 
-/** The scoring lines of the dialog's card as a reader sees them, with a drawn symbol written as `[its name]`. */
+/**
+ * The scoring lines of the dialog's card as a reader sees them, with a drawn symbol written as
+ * `[its name]`: the name of its picture's file, which is the symbol's name in the card data. What a
+ * screen reader is told of a symbol is a text of the language: on the English page it is that name,
+ * and a symbol that is told as anything else there is written with what it is told as.
+ */
 const scoringLines = (page: Page) => dialogCard(page).locator('.points .condition').evaluateAll(lines => lines.map(line => {
-  const written = (node: Node): string => node instanceof HTMLImageElement ? `[${node.alt}]`
+  const symbol = (picture: HTMLImageElement) => new URL(picture.src).pathname.split('/').pop().replace(/\.webp$/, '')
+  const told = (picture: HTMLImageElement) => document.documentElement.lang === 'en' && picture.alt !== symbol(picture) ? ` told as ${picture.alt}` : ''
+  const written = (node: Node): string => node instanceof HTMLImageElement ? `[${symbol(node)}${told(node)}]`
     : node.nodeType === Node.TEXT_NODE ? node.textContent : [...node.childNodes].map(written).join('')
   return written(line).replace(/\s+/g, ' ').trim()
 }))

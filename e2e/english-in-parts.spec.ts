@@ -6,6 +6,7 @@ import { COUNTS, FOOTER, SAYS, WHAT } from './count-lines'
 import { test, expect, openFilters, filtersFrame } from './fixtures'
 import { groupSays } from './filter-controls'
 import { fromOwnServer } from './own-server'
+import { workbookOnly } from './workbook-only'
 
 // English inside another language says that it is English, in the parts of the site that say
 // their texts through their component: one view of each, in German. The German file is answered
@@ -20,12 +21,15 @@ import { fromOwnServer } from './own-server'
 
 type Rows = { [text: string]: string | null }
 
-/** The build's German file with `rows` set: a text for a row the language has, `null` for one it lacks. */
+/**
+ * The build's German file as the German workbook has it (workbook-only.ts), with `rows` set: a text
+ * for a row the language has, `null` for one it lacks.
+ */
 const germanWith = (context: BrowserContext, rows: Rows) =>
   context.route('**/assets/data/i18n/de.json', async route => {
     const response = await fromOwnServer(route)
     if (!response) return
-    const file = await response.json()
+    const file = workbookOnly(await response.json())
     for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
     await route.fulfill({ response, json: file })
   })
@@ -196,6 +200,8 @@ test('in German a plate\'s credit marks the lines no language has, under the pla
   const first = (has: (credit: { [key: string]: unknown }) => unknown) => Number(Object.keys(plates).find(id => has(plates[id])))
   const [EDITED, SCENE, LICENSED] = [first(credit => credit.edited), first(credit => credit.scene), first(credit => credit.licence)]
   expect([EDITED, SCENE, LICENSED].every(Number.isFinite), 'a plate of each kind').toBe(true)
+  // German as its workbook has it, which lacks these lines.
+  await germanWith(context, {})
   await german(context, baseURL, 'plates')
   const credit = (dialog: Locator) => dialog.locator('app-page-plate figcaption')
   const shown = async (id: number) => {

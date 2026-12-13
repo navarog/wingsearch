@@ -14,9 +14,23 @@ import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
-import PtJson from '../../assets/data/i18n/pt.json'
+import PtBrJson from '../../assets/data/i18n/pt-BR.json'
 import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
+import FiJson from '../../assets/data/i18n/fi.json'
+import ItJson from '../../assets/data/i18n/it.json'
+import SrJson from '../../assets/data/i18n/sr.json'
+import SvJson from '../../assets/data/i18n/sv.json'
+import EtJson from '../../assets/data/i18n/et.json'
+import IdJson from '../../assets/data/i18n/id.json'
+import LvJson from '../../assets/data/i18n/lv.json'
+import NbJson from '../../assets/data/i18n/nb.json'
+import RoJson from '../../assets/data/i18n/ro.json'
+import CsJson from '../../assets/data/i18n/cs.json'
+import HuJson from '../../assets/data/i18n/hu.json'
+import PtPtJson from '../../assets/data/i18n/pt-PT.json'
+import BgJson from '../../assets/data/i18n/bg.json'
+import ElJson from '../../assets/data/i18n/el.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -510,7 +524,21 @@ describe('the rulings a rules question finds', () => {
         // the Bird Feeder bonus card, which in English is the card only beside the word "bonus".
         const languages: [string, any, number][] = [
             ['de', DeJson, 282], ['da', DaJson, 283], ['es', EsJson, 283], ['fr', FrJson, 283], ['ja', JaJson, 284], ['lt', LtJson, 282],
-            ['nl', NlJson, 283], ['pl', PlJson, 283], ['pt', PtJson, 283], ['tr', TrJson, 284], ['uk', UkJson, 284],
+            ['nl', NlJson, 283], ['pl', PlJson, 283], ['pt-BR', PtBrJson, 283], ['tr', TrJson, 283], ['uk', UkJson, 284],
+            ['fi', FiJson, 284],
+            ['it', ItJson, 284],
+            ['sr', SrJson, 284],
+            ['sv', SvJson, 284],
+            ['et', EtJson, 284],
+            ['id', IdJson, 284],
+            ['lv', LvJson, 284],
+            ['nb', NbJson, 284],
+            ['ro', RoJson, 284],
+            ['cs', CsJson, 284],
+            ['hu', HuJson, 284],
+            ['pt-PT', PtPtJson, 284],
+            ['bg', BgJson, 284],
+            ['el', ElJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
             const site = translate(payload, language)

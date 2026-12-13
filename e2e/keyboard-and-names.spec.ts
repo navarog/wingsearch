@@ -108,6 +108,11 @@ test('the filters name their pictures, the bonus card field, the steps and the f
   const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
   expect.soft(unnamed).toEqual([])
 
+  // The search field, in the search row, is named by its label. (Every test finds the field by
+  // its place, so that a test in another language finds it too: this is where its name is held.)
+  await expect.soft(searchBox(page)).toHaveCount(1)
+  await expect.soft(searchBox(page)).toHaveAccessibleName('Search birds and bonus cards')
+
   // The language picker's button, among the filters: a flag and the language's name to the eye,
   // one sentence to a screen reader. The flag has no name of its own.
   const language = languageButton(page)
