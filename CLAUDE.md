@@ -1952,6 +1952,13 @@ such a page with a list beside it and a page that draws a map without its list a
 and a file on neither list,
 a new kind of file in a folder of its own,
 a pinned source of each kind and a page the record lacks are each refused.
+In a group of its own it gives a page of that hand-over the build's rule for a long word in its title,
+after the page's style sheets:
+the page is taken,
+with the rule kept in its skeleton and no served file changed,
+and is refused with the rule twice,
+in another shape,
+before the style sheets or with its number in another form.
 It runs `scripts/bird-side/test_site_maps.py`,
 which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
 which paths hold a point,
@@ -7567,6 +7574,25 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a page says "The game card prints no nest type.",
   which the check takes from the build's page module (`sections.CARD_PRINTS_NO_NEST`) and never writes itself.
   Pages of hummingbird cards say it, and the check holds every other such fact to the card's own word.
+  The status is Wikidata's: a page has one line of the record for it, read from Wikidata, and says what the status means.
+  Where Wikidata's item gives a bird no status with a reference, the build writes none, and the page says so in the build's fixed words, in the one tile its generator writes for such a page.
+  The check takes a page without a status in that form and in no other.
+  The record has one line that none was found, in the Conservation part, whose note names the item and the day in the build's words.
+  The page has one element of the class of a status's tile, counted in its part and its boxes as a browser's reader finds them: the tile, marked "none", in the Conservation part.
+  The tile is written as the generator's own line writes it and holds nothing else:
+  the build's small title,
+  its two fixed lines,
+  the "i" of the note and the link to that item as it stood,
+  under the generator's words for it.
+  The "i" is named as the generator names one, by the first seven words of its statement, with "…" after them only where the statement has more.
+  A box says what the record says was read.
+  The page nowhere says what a status means, where one was read or of which year it is, and no line of its own states a status.
+  A page that has a status and those words, and a page that has neither, are named as before.
+  `test_check.py` makes such a page in memory,
+  of a page that shows a status,
+  by the generator's own lines,
+  and holds the form,
+  the fixed words and the name of an "i" that the check reads the tile by to those lines.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
@@ -7586,6 +7612,20 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the clutches of a year and the age of maturity in the part about nesting,
   and the longest life on record in the part about conservation.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
+  A page's own style is the build's style sheets,
+  one after the other,
+  and after them the generator gives a page whose title has a word of more than 13 letters one rule,
+  so that the title fits a narrow screen (`TITLE_RULE` and `title_rule` in the build's `page/sections.py`).
+  The way in keeps that rule where it stands,
+  in the page's skeleton (`record/pages/<bird>.html`),
+  and takes nothing else after the style sheets:
+  the line of the repository's copy of the generator,
+  which may set the size of the title in the page's frame under a width of the window and nothing else,
+  with one number written as the generator writes one.
+  A hand-over whose generator has another line for the rule is refused, in the words for a style that is not the build's style sheets, until `pieces.py` takes that line on purpose.
+  The rule is for the handed-over page's own frame, which the site does not draw, so no file the site serves has it and the part's style sheet is made from the build's style sheets alone.
+  The check holds each skeleton to the rule the generator gives the card's name, and to nothing after the style sheets where it gives none.
+  The tests give a page such a title in memory, by a made-up long word before its card's name.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
@@ -7646,6 +7686,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and only then moves the nodes into the page.
   One thing out of the lists and the whole part is refused, with a line in the console that says why: a part with a piece taken out would not be the part that was passed.
   The lists are the check's (`TAGS` and `ATTRIBUTES` in `check.py`), and `test/bird-side.test.mjs` holds the two to each other and the component to using no `innerHTML`.
+  The check also looks for an address that carries its own content (`data:`),
+  where a browser can take the letters for one:
+  in the value of every attribute,
+  in every style and inside whatever is written as a tag.
+  What is written as a tag runs from a "<" to the ">" that closes it, a ">" inside a quoted value closes nothing, and where none closes it, it runs to the end of the markup.
+  In the words between the tags the same letters are a word like any other,
+  as in a book's "the following data: …":
+  the nodes that the app moves into the page hold those words as text,
+  and nothing reads them as markup again.
+  A piece of a map of recorded sightings is held by the same search, because its tools hand it to the same function (`markup_problems`) and the app reads it by the same reader as a part.
   **A map's own `<style>` is read for what it may hold, not for what it may not.**
   A style sheet in a drawing holds for the whole page, so one that neither ran nor fetched anything could still restyle the page around the part.
   Each of its rules has to begin at a map (the map's class, the group of its lands, the id of a bird's own lands) and go down from there,
