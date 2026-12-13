@@ -944,7 +944,7 @@ because a list that shows every card it has does not listen for a scroll.
 Then the whole list is brought back and the same scroll must bring the next cards, so the scroll was heard.
 Three more tests are the walk on which the list stopped taking cards,
 at 1280x800 and 1920x1080 beside the filters and at 390x844 with the filters in the list's place:
-the list takes its second page (at a scroll of 120px beside the filters, at the page's end on the phone),
+the list takes its second page at the page's end,
 a letter typed into the search field leaves the first page of some hundred cards,
 and each of two arrivals at the page's end must bring a page of cards;
 with the field emptied again a press on "brown power" leaves the first page of some hundred cards,
@@ -1628,9 +1628,9 @@ and Back leads to the card the test came from and Forward to the list.
 One puts an entry with the old address into the open page's history, as the site wrote one while it had the page, and goes Back onto it: the list, at the list's address, and no way round.
 Three are a first visit at 1280x800,
 900x800 and 390x844:
-the puzzle's link is under the search panel and above the cards,
-in the middle of the page,
-and takes a press at its middle and just inside each end.
+the band's doors are "Cards" and the puzzle's alone,
+the puzzle's door is whole in the window and the first card starts below it on the first screen,
+and each of the two doors takes a press at its middle and just inside each end.
 With the flag set one test runs in their place: the link before the puzzle's, and the page's address showing the page with its question.
 **While the flag is off these are skipped**,
 each with a message that names the flag:

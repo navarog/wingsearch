@@ -3603,7 +3603,7 @@ every screen by its fixed name,
 opened by a press and by an address,
 with an address that names no card and one the site has no page for;
 the site without the rules question page,
-where the row under the search panel holds the link to Birdle alone and no press says the name of the other link,
+where the band's doors are "Cards" and Birdle's alone and no press says the name of the other door,
 and the page's old address,
 with a question and without,
 is counted as the list and tells the counter no word of the question (these are skipped while the site has the page, as the tests of its link and of its screen are without it);
@@ -4330,7 +4330,11 @@ With the page at its end, or with part of the list in view, nothing differs, and
 The library remembers the height the list had when it last took a page, for as long as its element is in the page, and takes no page at that height again.
 A search or a filter can leave a list as tall as it was then: a first page of cards again, with nothing above the list that is taller for it.
 Such a list took no more cards at any scroll, the page's end included, whatever was filtered after it.
-Beside the filters that was the ordinary walk: a small scroll, at which the first page of cards beside the filters takes its second, a press on a filter, and a scroll on.
+Beside the filters that was the ordinary walk: a scroll, at which the first page of cards beside the filters takes its second, a press on a filter, and a scroll on.
+With four cards in a row beside the filters that scroll is 620px at 1280x800,
+360px at 1080x800 and 100px at 1920x1080 (measured on 13 Dec 2026);
+while six stood in a row there,
+a small scroll took the second page.
 At every width a letter typed into the search field did it, once the list had taken its second page: the field stays at the window's top and nothing above the list changes for a letter.
 On a phone a press on a filter did not: showing the filters brings the page to the row with the count, which is a scroll with the list not drawn, and after it the library remembered another height.
 So the library does not listen at the cards' own element:
@@ -8397,7 +8401,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is what any address does that the site has no page and no route for.
   `e2e/daily.spec.ts` holds that for `/daily` and for an address nobody ever had, and `build-output.test.mjs` that the build has no `daily.html`.
 - **A view of its own, not a dialog over the list.**
-  `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the search panel and the list.
+  `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the band, the search form and the list.
   A page scrolls as a page does, which is what keeps the guess box above a phone's keyboard; and a visitor who opens a shared link does not load and draw the list behind it.
   The link to it is `DailyLinkComponent`, a door of the band at the head of the list's page, which the shell makes and hands to the band (see "The band, the search row and the filters' frame").
   It is the last door: after "Cards", and after the door of the rules question page while the site has that page (see "The rules question page").
@@ -9161,6 +9165,18 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   In a form narrower than the sidebar's, which is a phone under about 340px, a third of the row is narrower than the word "Hummingbirds" under its tile.
   There the three kinds of card share their row in fixed parts, the middle one the widest, so the word is whole; the parts are the same whatever is set, so a press moves no tile.
   Every control is 44px high or more for a finger.
+  **A picture stands inside its tile at every width that was measured.**
+  A food's picture is 32px wide at the most and its tile a third of the row or less.
+  With the filters in the list's place at eighteen widths of window from 320 to 900px,
+  where the form is 272 to 700px wide,
+  and beside the list at 1080,
+  1280 and 1920px,
+  each food's picture has 20px or more of its tile free on either side.
+  A power colour's picture is the widest, 75px beside the list, and stands 7px or more inside its tile at each of those widths (both measured on 13 Dec 2026).
+  **The keyboard's ring is drawn round the whole tile, the picture and the words under it, and lies on neither.**
+  It is 2px off the tile and 3px wide, and the tiles of a row stand 4px apart, so a ring reaches 1px into the next tile.
+  Beside the list at 1280px the ring's place is the form's ground alone on every tile of every group but one, read from the pixels of the page.
+  Beside the tile of the New Zealand pack it meets one pixel at the edge of the first letter of "Birds of U.S.A.", whose word is as wide as its tile while the pack is on.
 - **Every colour, face, type size and corner of a tile, a step, a field, a pill and a chip is a token of the new look** (`src/_tokens.scss`).
   The words of a tile are the look's smallest type and a tile's corners the look's corner of a panel: the look has no smaller of either.
   The rules of the groups are `src/app/search/filter-controls.scss`, which the form lists after `filters-frame.scss`; a tile, a range and the chips have stylesheets of their own.
@@ -10407,10 +10423,10 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `birdle-results-cleared` | "Yes, clear", which clears the results | The results sheet of Birdle | `src/app/daily/daily-stats.component.html` |
 | `birdle-to-list` | The link back to the list | Birdle | `src/app/daily/daily-page.component.html` |
 | `bird-display` | A display picked in the "Bird display" list | The filter panel | `src/app/search/search.component.html` |
-| `language-picked` | A language picked by the visitor: a row of the language picker, or a button of a first visit's line | The language picker, and under the search panel | `src/app/search/search.component.ts` |
+| `language-picked` | A language picked by the visitor: a row of the language picker, or a button of a first visit's line | The language picker, and above the list | `src/app/search/search.component.ts` |
 | `language-searched` | Something typed into the picker's field that finds a language | The language picker | `src/app/language-picker/language-picker.component.ts` |
 | `language-help` | The way to the dialog about helping with a language | The foot of the language picker | `src/app/language-picker/language-picker.component.html` |
-| `first-visit-way` | A button of a first visit's line about its language, which no page of the site as it is draws | Under the search panel | `src/app/first-visit/first-visit.component.html` |
+| `first-visit-way` | A button of a first visit's line about its language, which no page of the site as it is draws | Above the list | `src/app/first-visit/first-visit.component.html` |
 | `rulings-asked` | A question typed into the rules question page's field, once the typing has rested (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.ts` |
 | `rulings-example` | One of the example questions pressed (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The rules question page | `src/app/ruling-finder/ruling-finder.component.html` |
 | `translation-note` | The mark "About this translation": on a card's texts that are not printed, and at the head of a part about the bird that shows a machine's texts, neither of which a language of the site has today | A card's page and a bonus card's dialog | `src/app/bird-side/bird-texts-note.component.html`, `src/app/translation-note/translation-note.component.html` |
@@ -10426,7 +10442,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | Screen | What is drawn | Reached by |
 | --- | --- | --- |
 | `view-list` | The list of cards, with the search form | The site's own address or any address the app has no page for, a card that is left for the list, the way back from the rules question page or from Birdle, and the address the rules question page had while the site has no such page |
-| `view-rulings` | The rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026: its address is then counted as `view-list`) | Its link under the search panel, its address, Back and Forward |
+| `view-rulings` | The rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026: its address is then counted as `view-list`) | Its door in the band, its address, Back and Forward |
 | `view-card-bird` | The page of a bird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-card-hummingbird` | The page of a hummingbird's card | A tile of the list, a link to the card, the card's address, Back and Forward |
 | `view-card-bonus` | The dialog of a bonus card | A tile of the list, a link to the card, the card's address, Back and Forward |
