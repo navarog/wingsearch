@@ -280,11 +280,13 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
-      // The picker: a made-up word typed into its field finds no language and says nothing; letters that find one say so.
+      // The picker: a made-up word in its field finds no language and says nothing; letters that find one say so.
+      // The word is put into the field whole: letter by letter its first letter is a search of its own,
+      // which finds every language of the list that has that letter in a name, and the list is the build's.
       const open = page.getByRole('button', { name: 'Language: English', exact: true })
       await open.click()
       const field = languagePanel(page).getByRole('searchbox', { name: 'Search languages' })
-      await field.pressSequentially(WORD)
+      await field.fill(WORD)
       await expect(languagePanel(page).locator('.none')).toBeVisible()
       await page.waitForTimeout(500)
       expect(pressed(told)).not.toContain('language-searched')

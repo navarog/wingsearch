@@ -20,6 +20,8 @@ import { test, expect, closeFilters, filtersButton, filtersFrame, firstPage, ope
 const row = (page: Page) => page.locator('app-search .fieldrow')
 const field = (page: Page) => page.locator('app-search .perch')
 const clear = (page: Page) => row(page).getByRole('button', { name: 'Clear', exact: true })
+/** The same button by its place, for a page in another language: its name is the language's where the language has one. */
+const clearInPlace = (page: Page) => field(page).locator('button.fieldbtn')
 /** "Filters" in the search row: drawn while the band has scrolled away and the filters are closed. */
 const inRow = (page: Page) => row(page).locator('button.dockbtn')
 const found = (page: Page) => page.locator('app-search .found')
@@ -865,7 +867,7 @@ test.describe('on the list\'s page', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', code)
       // Typed, and not in the address: a link with a search text and no language is read in English.
       await searchBox(page).fill('a')
-      await expect(clear(page)).toBeVisible()
+      await expect(clearInPlace(page)).toBeVisible()
       await expect(tiles(page).first()).toBeAttached()
       await drawn(page)
       await page.evaluate(() => document.fonts.ready)
