@@ -72,8 +72,10 @@ describe('BandComponent', () => {
     return calls
   }
 
+  type Shell = typeof ShellComponent | typeof ShellWithRulesComponent | typeof ShellWithPuzzleComponent
+
   /** The band, drawn by a shell at the router's address `url`. */
-  function draw(url = '/', shell: typeof ShellComponent | typeof ShellWithRulesComponent | typeof ShellWithPuzzleComponent = ShellComponent) {
+  function draw(url = '/', shell: Shell = ShellComponent) {
     used = jasmine.createSpy('used')
     TestBed.configureTestingModule({
       imports: [RouterTestingModule, CountDirective],

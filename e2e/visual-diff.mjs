@@ -71,6 +71,16 @@ const openFilters = async page => {
 const search = text => async page => {
   await page.getByRole('textbox', { name: 'Search birds and bonus cards' }).fill(text)
 }
+// The daily puzzle shows a newcomer how to play, in a sheet over the page. The sheet is closed by
+// its one button, as a visitor closes it, so that the picture is of the puzzle's page: the band,
+// the head, the guess field and what the tiles say. The puzzle is the one of the day the pictures
+// are taken on, the same in both builds, and an empty game names no bird.
+const startGuessing = async page => {
+  const start = page.locator('app-daily-help dialog[open] button.done')
+  await start.waitFor()
+  await start.click()
+  await page.locator('app-daily-help dialog:not([open])').waitFor({ state: 'attached' })
+}
 
 // The fixed list. Each is a path, a device, cookies set before load, and an optional action.
 // Card order is the reducer's own sort, which only the data changes, so the grid is stable.
@@ -87,6 +97,8 @@ const VIEWS = [
   { name: 'bonus-desktop', title: 'Bonus detail (Anatomist), desktop', device: DESKTOP, path: 'card/1000', cookies: CONSENT },
   { name: 'hummingbird-desktop', title: 'Hummingbird detail, desktop', device: DESKTOP, path: 'card/2000', cookies: CONSENT },
   { name: 'german-desktop', title: 'German, desktop', device: DESKTOP, path: './', cookies: { ...CONSENT, language: 'de' } },
+  { name: 'birdle-desktop', title: 'Birdle, an empty game, desktop', device: DESKTOP, path: 'birdle', act: startGuessing },
+  { name: 'birdle-phone', title: 'Birdle, an empty game, phone', device: PHONE, path: 'birdle', act: startGuessing },
 ]
 
 const only = process.env.VISUAL_DIFF_VIEWS?.split(',').map(name => name.trim()).filter(Boolean)
