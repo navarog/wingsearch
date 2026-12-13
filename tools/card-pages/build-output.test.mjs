@@ -114,7 +114,10 @@ test('the daily puzzle has a page of its own, with its own title, address and de
   assert.equal(unescape(first(daily, /<title>([^<]*)<\/title>/)), DAILY_TITLE)
   assert.ok(daily.includes(`<link rel="canonical" href="${DAILY_URL}">`), 'canonical')
   assert.ok(daily.includes(`<meta property="og:url" content="${DAILY_URL}">`), 'og:url')
-  assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  // The page begins with a block in the band's place, which says nothing and is kept from a screen
+  // reader, and then its summary (e2e/look-birdle.spec.ts holds where each stands in a browser).
+  assert.match(daily,
+    /<app-root>\s*<div class="band-room" aria-hidden="true"><\/div>\s*<article class="card-summary daily-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
   assert.equal(unescape(first(daily, /<meta property="og:title" content="([^"]*)">/)), DAILY_TITLE)
   // The address is /birdle. Nothing is kept for /daily, where the puzzle was while it was being
   // built: without a file, Pages answers that address from 404.html, as any address the site
