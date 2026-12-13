@@ -308,7 +308,8 @@ test('a finished game loaded again shows the same reveal, there at once', async 
   await atRest(page)
   await page.evaluate(() => document.fonts.ready)
   const first = await shown()
-  expect(first.text).toContain('Not this time')
+  // The text as it is drawn: the reveal's title is set in capitals.
+  expect(first.text).toMatch(/Not this time/i)
   await page.reload()
   await expect(card(page).locator('app-bird-card .title')).toHaveText(NAME)
   await atRest(page)

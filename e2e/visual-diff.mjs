@@ -71,8 +71,19 @@ const openFilters = async page => {
 const search = text => async page => {
   await page.getByRole('textbox', { name: 'Search birds and bonus cards' }).fill(text)
 }
+// The daily puzzle shows a newcomer how to play, in a sheet over the page. The sheet is closed by
+// its one button, as a visitor closes it, so that the picture is of the puzzle's page: the band,
+// the head, the guess field and what the tiles say. The puzzle is the one of the day the pictures
+// are taken on, the same in both builds, and an empty game names no bird.
+const startGuessing = async page => {
+  const start = page.locator('app-daily-help dialog[open] button.done')
+  await start.waitFor()
+  await start.click()
+  await page.locator('app-daily-help dialog:not([open])').waitFor({ state: 'attached' })
+}
 
-// The fixed list. Each is a path, a device, cookies set before load, and an optional action.
+// The fixed list. Each is a path, a device, cookies set before load, and an optional action;
+// `puzzle` says that the view is the daily puzzle's page and not the list's.
 // Card order is the reducer's own sort, which only the data changes, so the grid is stable.
 const VIEWS = [
   { name: 'home-desktop', title: 'First visit, desktop', device: DESKTOP, path: './' },
@@ -87,6 +98,8 @@ const VIEWS = [
   { name: 'bonus-desktop', title: 'Bonus detail (Anatomist), desktop', device: DESKTOP, path: 'card/1000', cookies: CONSENT },
   { name: 'hummingbird-desktop', title: 'Hummingbird detail, desktop', device: DESKTOP, path: 'card/2000', cookies: CONSENT },
   { name: 'german-desktop', title: 'German, desktop', device: DESKTOP, path: './', cookies: { ...CONSENT, language: 'de' } },
+  { name: 'birdle-desktop', title: 'Birdle, an empty game, desktop', device: DESKTOP, path: 'birdle', puzzle: true, act: startGuessing },
+  { name: 'birdle-phone', title: 'Birdle, an empty game, phone', device: PHONE, path: 'birdle', puzzle: true, act: startGuessing },
 ]
 
 const only = process.env.VISUAL_DIFF_VIEWS?.split(',').map(name => name.trim()).filter(Boolean)
@@ -159,9 +172,14 @@ async function shoot(browser, origin, view, file) {
   try {
     await page.goto(url)
     await page.addStyleTag({ content: FREEZE })
-    await page.locator('app-search').waitFor()
-    if (view.path.startsWith('card/')) await page.getByRole('dialog').waitFor()
-    else await page.locator('.card-grid .card-tile').first().waitFor()
+    // What a view is there with: the puzzle's own page, which draws neither the search form nor
+    // the list, or the search form with a card's dialog or the list's first card.
+    if (view.puzzle) await page.locator('app-daily-page').waitFor()
+    else {
+      await page.locator('app-search').waitFor()
+      if (view.path.startsWith('card/')) await page.getByRole('dialog').waitFor()
+      else await page.locator('.card-grid .card-tile').first().waitFor()
+    }
     if (view.act) await view.act(page)
     await settle(page)
     // FitTextDirective refits from a ResizeObserver, so text can still be moving after the

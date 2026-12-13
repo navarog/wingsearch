@@ -187,29 +187,6 @@ $above-first-row: var(--above-first-row, 20px);
     pointer-events: none;
 }
 
-// The tile of a card that hand-made art is asked for is the box its sign is laid out in
-// (`app-art-wanted`), over the card. Only such a tile is a positioned box: a browser paints what is
-// in a positioned box in a later pass, and every other tile is laid out and painted as it was
-// before there was a sign.
-.card-tile.asks-for-art {
-    position: relative;
-}
-
-// The sign's room is a share of the card (art-wanted.component.scss): it begins 26% of the card's
-// height down and ends 49% of it down. Under 660px the room is measured from the tile's top by the
-// tile's width, which is the card's: a card is 43 tall for every 28 wide. A margin's share is a
-// share of that width, and the room's shape is its own 70% of the width by 23% of the height. (The
-// card's name stood under the card there once, and the tile was taller than the card by it. A tile
-// is as tall as its card now, so this measure and the shares of the tile give the same room.)
-@media not all and (min-width: 660px) {
-    .card-tile.asks-for-art > app-art-wanted {
-        top: 0;
-        bottom: auto;
-        margin-top: calc(26% * 43 / 28);
-        aspect-ratio: 1960 / 989;
-    }
-}
-
 :host {
     display: block;
     padding: 0 5px;

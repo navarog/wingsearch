@@ -6,40 +6,40 @@ dialog {
 }
 
 .inside {
-    padding: 20px;
+    padding: var(--ws-s5);
 }
 
 .figures {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 8px;
-    margin: 0 0 16px;
+    gap: var(--ws-s2);
+    margin: 0 0 var(--ws-s4);
     text-align: center;
 
     dd {
         margin: 0;
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        font-size: 40px;
-        line-height: 40px;
+        font-family: var(--ws-f-head);
+        font-size: var(--ws-t-h2);
+        line-height: 1.15;
     }
 
     dt {
-        font-size: 13px;
+        font-size: var(--ws-t-fine);
         line-height: 16px;
-        color: daily.$quiet;
+        color: var(--ws-ink-3);
     }
 }
 
 h3 {
-    margin: 0 0 6px;
-    font: 500 15px/20px Jost, var(--script-face, sans-serif), sans-serif;
-    letter-spacing: 0;
+    margin: 0 0 var(--ws-s2);
+    font: 700 var(--ws-t-small)/1.35 var(--ws-f-text);
+    letter-spacing: normal;
 }
 
 .spread {
     display: grid;
     gap: 3px;
-    margin: 0 0 16px;
+    margin: 0 0 var(--ws-s4);
     padding: 0;
     list-style: none;
 
@@ -48,7 +48,7 @@ h3 {
         grid-template-columns: 16px minmax(0, 1fr);
         gap: 6px;
         align-items: center;
-        font-size: 14px;
+        font-size: var(--ws-t-small);
         line-height: 20px;
     }
 
@@ -56,18 +56,20 @@ h3 {
         text-align: right;
     }
 
+    // A bar is a tile's band laid on its side: the band of the same for the wins there were, the band of no match for none.
     .bar {
         box-sizing: border-box;
         min-width: 24px;
         padding: 0 6px;
-        border-radius: 3px;
+        border-radius: var(--ws-r-pill);
         background-color: daily.$hit;
-        color: #ffffff;
-        font-weight: 500;
+        color: daily.$on-hit;
+        font-weight: 600;
         text-align: right;
 
         &.none {
             background-color: daily.$miss;
+            color: daily.$on-miss;
         }
     }
 }
@@ -77,13 +79,13 @@ p {
 }
 
 .kept, .counted {
-    font-size: 14px;
-    line-height: 20px;
-    color: daily.$quiet;
+    font-size: var(--ws-t-small);
+    line-height: 1.35;
+    color: var(--ws-ink-3);
 }
 
 .counted {
-    margin-top: 6px;
+    margin-top: var(--ws-s2);
 }
 
 .actions {
@@ -91,13 +93,13 @@ p {
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    margin-top: 16px;
+    gap: var(--ws-s3);
+    margin-top: var(--ws-s4);
 }
 
 .sure {
     flex-basis: 100%;
-    font-weight: 500;
+    font-weight: 600;
 }
 
 .clear, .clear-no, .clear-yes {
@@ -114,8 +116,9 @@ p {
 
 .note {
     min-height: 22px;
-    margin-top: 6px;
-    font-size: 15px;
+    margin-top: var(--ws-s2);
+    font-size: var(--ws-t-small);
     line-height: 22px;
-    color: daily.$link;
+    font-weight: 600;
+    color: var(--ws-accent);
 }

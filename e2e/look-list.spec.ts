@@ -119,14 +119,13 @@ test('the page stands on a plain ground, in the page\'s ink, and on no picture',
   await expect(endLine(page)).toBeVisible()
   expect(contrast(numbers(await styleOf(page, 'app-display .list-end', 'color')), ground), 'the line after the last card, on the ground')
     .toBeGreaterThanOrEqual(4.5)
-  // The site's large name stands on the ground where the window is wide enough for it: large type,
-  // 3 to 1. The list's page has its name in its band; the large one is drawn above the daily puzzle.
-  await expect(page.locator('.wingsearch-title')).toBeHidden()
+  // The site's large name stood on the ground above the daily puzzle, from 850px of window. No page
+  // has it any more: the list's page and the puzzle's have the site's name in their band.
+  await expect(page.locator('.wingsearch-title')).toHaveCount(0)
   await page.goto('./birdle')
   await expect(page.locator('app-daily-page')).toBeVisible()
-  if (await page.locator('.wingsearch-title').isVisible())
-    expect(contrast(numbers(await styleOf(page, '.wingsearch-title', 'color')), ground), 'the site\'s name, on the ground')
-      .toBeGreaterThanOrEqual(3)
+  await expect(page.locator('.wingsearch-title')).toHaveCount(0)
+  await expect(page.locator('app-site-band header.band')).toBeVisible()
 })
 
 /**
@@ -375,12 +374,13 @@ test('an Automa card\'s tile is named in words to a screen reader', async ({ pag
   expect(said.holds, 'what its control holds').toEqual(['card-face'])
 })
 
-// The sign that asks for hand-made art (src/app/art-wanted) lies over the picture of a card that has
-// no painted plate, in a room that is a share of the card: from 26% to 49% of the card's height,
-// above the card's middle, which is the card's to be pressed at. The sign stands in the card's
-// tile, which is as tall as the card at every width: the room is the card's share. No test names a
-// bird for carrying the sign:
-// the cards are those of the sign's list that have no plate, the ones with the longest names.
+// The sign that asks for hand-made art (src/app/art-wanted) is on a bird's page alone: the list has
+// none. It lay over the picture of a card that has no painted plate, in the card's tile, and the
+// tile of such a card was a box of its own for it. And under 660px of window a card's name stood
+// under the card, so that a tile was taller than its card there. A tile is its card and nothing
+// else now, for those cards as for every other, at every width. No test names a bird for being
+// such a card: the cards are those of the sign's list that have no plate, the ones with the longest
+// names, which took the most lines under a card.
 const SIGNED: { name: string, hummingbird: boolean }[] = (() => {
   const listed: { ids: number[], birds: Record<string, string> } =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8'))
@@ -390,24 +390,22 @@ const SIGNED: { name: string, hummingbird: boolean }[] = (() => {
     .sort((one, other) => other.name.length - one.name.length)
   return [carrying.find(card => !card.hummingbird), carrying.find(card => card.hummingbird)].filter(Boolean)
 })()
-/** Where the sign's room and the sign lie on the card of the first tile that carries one, in pixels from the card's top and sides. */
-const signOnCard = (page: Page) => page.evaluate(() => {
-  const tile = document.querySelector('.card-grid .card-tile.asks-for-art')
+/** What the list's one tile holds, how tall it and its card are, and what a press at the card's middle lands on. */
+const tileAlone = (page: Page) => page.evaluate(() => {
+  const tile = document.querySelector('.card-grid .card-tile')
   const card = tile.querySelector('.card-face').getBoundingClientRect()
-  const room = tile.querySelector('app-art-wanted').getBoundingClientRect()
-  const sign = tile.querySelector('app-art-wanted a').getBoundingClientRect()
   const middle = { x: card.left + card.width / 2, y: card.top + card.height / 2 }
   return {
     card: { width: card.width, height: card.height }, tile: tile.getBoundingClientRect().height,
-    room: { top: room.top - card.top, bottom: room.bottom - card.top, left: room.left - card.left, right: card.right - room.right },
-    sign: { top: sign.top - card.top, bottom: sign.bottom - card.top, height: sign.height },
-    atMiddle: document.elementFromPoint(middle.x, middle.y)?.closest('mat-card, app-art-wanted a')?.localName ?? null,
+    parts: Array.from(tile.children).map(part => part.localName), position: getComputedStyle(tile).position,
+    signs: document.querySelectorAll('.card-grid app-art-wanted, .card-grid a').length,
+    atMiddle: document.elementFromPoint(middle.x, middle.y)?.closest('mat-card, a')?.localName ?? null,
   }
 })
 for (const card of SIGNED) {
-  test(`the sign on ${card.hummingbird ? 'a hummingbird' : 'a bird'} without a plate keeps to the card at every width of window`, async ({ page }) => {
+  test(`the tile of ${card.hummingbird ? 'a hummingbird' : 'a bird'} without a plate that hand-made art is asked for is its card and nothing else, at every width of window`, async ({ page }) => {
     await list(page, `./?find=${encodeURIComponent(card.name)}`)
-    await expect(page.locator('.card-grid .card-tile.asks-for-art app-art-wanted a')).toHaveCount(1)
+    await expect(tiles(page)).toHaveCount(1)
     let was = page.viewportSize().width
     for (const width of [320, 330, 390, 494, 495, 659, 660, 1280]) {
       await page.setViewportSize({ width, height: 800 })
@@ -417,19 +415,15 @@ for (const card of SIGNED) {
       await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector('.card-grid')).gridTemplateColumns.split(' ').length),
         `the columns of the list in a window ${width}px wide`).toBe(COLUMNS.find(([at]) => at === width)[1])
       await page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
-      const lies = await signOnCard(page)
-      expect(Math.abs(lies.tile - lies.card.height), `nothing under the card at ${width}px`).toBeLessThan(0.5)
-      // The room: 26% of the card's height down to 49% of it, from 25% of its width to 95% of it.
-      expect(Math.abs(lies.room.top - 0.26 * lies.card.height), `the room's top on the card at ${width}px`).toBeLessThan(1)
-      expect(Math.abs(lies.room.bottom - 0.49 * lies.card.height), `the room's foot on the card at ${width}px`).toBeLessThan(1)
-      expect(Math.abs(lies.room.left - 0.25 * lies.card.width), `the room's left side on the card at ${width}px`).toBeLessThan(1)
-      expect(Math.abs(lies.room.right - 0.05 * lies.card.width), `the room's right side on the card at ${width}px`).toBeLessThan(1)
-      // The sign is inside its room, so above the card's middle, and a press at the middle is the card's.
-      expect(lies.sign.height, `the sign at ${width}px`).toBeGreaterThan(20)
-      expect(lies.sign.top, `the sign's top in its room at ${width}px`).toBeGreaterThan(lies.room.top - 0.5)
-      expect(lies.sign.bottom, `the sign's foot in its room at ${width}px`).toBeLessThan(lies.room.bottom + 0.5)
-      expect(lies.sign.bottom, `the sign's foot above the card's middle at ${width}px`).toBeLessThan(lies.card.height / 2 - 1)
-      expect(lies.atMiddle, `what a press at the card's middle lands on at ${width}px`).toBe('mat-card')
+      const holds = await tileAlone(page)
+      // Nothing stands under the card: no name, at a narrow width either, so the tile is as tall as the card.
+      expect(Math.abs(holds.tile - holds.card.height), `nothing under the card at ${width}px`).toBeLessThan(0.5)
+      // The tile holds the card's control alone: no sign, no link, and no box of its own for something laid over the card.
+      expect(holds.parts, `what the tile holds at ${width}px`).toEqual(['mat-card'])
+      expect(holds.signs, `signs and links in the list at ${width}px`).toBe(0)
+      expect(holds.position, `the tile's position at ${width}px`).toBe('static')
+      // A press at the card's middle is the card's.
+      expect(holds.atMiddle, `what a press at the card's middle lands on at ${width}px`).toBe('mat-card')
     }
   })
 }

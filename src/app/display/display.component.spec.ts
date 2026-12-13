@@ -16,7 +16,6 @@ import { scroll } from '../store/app.actions'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
-import { artWanted } from '../art-wanted/art-wanted'
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
 
 // The list's own element, for a list that is made and not drawn: the list asks its element
@@ -657,10 +656,9 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
         show([card])
         const opens = tile(0).querySelector('mat-card')
         // The element that is pressed is the one that was: it leads to the card, takes the keys,
-        // is named after the card and is counted. It is the tile's one element, but for the sign
-        // that follows it on a card that hand-made art is asked for.
-        expect([...tile(0).children].map(child => child.localName))
-          .toEqual(card.CardType !== 'Bonus' && artWanted(card.id) ? ['mat-card', 'app-art-wanted'] : ['mat-card'])
+        // is named after the card and is counted. It is the tile's one element, on a card that
+        // hand-made art is asked for too: the sign that asks for it is on the card's page alone.
+        expect([...tile(0).children].map(child => child.localName)).toEqual(['mat-card'])
         expect(opens.getAttribute('aria-label')).toBe(name)
         expect(opens.getAttribute('appcount')).toBe(counted)
         expect(opens.hasAttribute('apppresstoopen')).toBe(true)

@@ -14,11 +14,11 @@
         <app-ruling-card [card]="card"></app-ruling-card>
       </div>
     } @else {
-      <!-- A tile holds what a press opens, the mat-card: the card in its place and nothing else, so
-      the tile is as tall as the card. The card's name is that control's own name for a screen
-      reader, and the card prints it. Where hand-made art is asked for the tile also holds the sign,
-      after the control and never inside it. -->
-      <div class="card-tile" [class.asks-for-art]="asksForArt(card)">
+      <!-- A tile holds what a press opens, the mat-card, and nothing else: the card in its place, so
+      the tile is as tall as the card at every width. No sign and no link stand in it, and no name
+      under the card: the card's name is that control's own name for a screen reader, and the card
+      prints it. -->
+      <div class="card-tile">
         @if (isBirdCard(card)) {
           <mat-card appCount="card-opened-bird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
@@ -30,13 +30,6 @@
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
             <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-hummingbird-card></div>
           </mat-card>
-        }
-        <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
-        picture of it. It is a link to the form, so it stands here, beside the card's control and
-        never inside it, and lies over the silhouette. After the card, so that Tab comes to the
-        card first. -->
-        @if (asksForArt(card)) {
-          <app-art-wanted [card]="card"></app-art-wanted>
         }
         @if (isBonusCard(card)) {
           <mat-card appCount="card-opened-bonus"

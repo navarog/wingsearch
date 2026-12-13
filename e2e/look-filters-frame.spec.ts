@@ -201,12 +201,8 @@ test.describe('on the list\'s page', () => {
         lying.push(`card ${at + 1}, ${way}: it begins at ${tile.y.toFixed(1)}, and the row ends at ${(stays.y + stays.height).toFixed(1)}`)
       if (tile.y + tile.height > page.viewportSize().height + 0.5) lying.push(`card ${at + 1}, ${way}: it ends under the window`)
     }
-    // A card that asks for hand-made art has its sign after it, a link of its own that the keyboard
-    // comes to between that card and the next: the walk goes on from it to the card.
-    const step = async (key: 'Tab' | 'Shift+Tab') => {
-      await page.keyboard.press(key)
-      if (await page.evaluate(() => !!document.activeElement?.closest('app-art-wanted'))) await page.keyboard.press(key)
-    }
+    // A card of the list is one stop of the keyboard, and nothing stands between two cards.
+    const step = (key: 'Tab' | 'Shift+Tab') => page.keyboard.press(key)
     for (let at = start.first + 1; at <= start.first + walk; at++) {
       await step('Tab')
       await look(at, 'by Tab')

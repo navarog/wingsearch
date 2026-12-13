@@ -1,4 +1,4 @@
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { provideHttpClientTesting } from '@angular/common/http/testing'
@@ -6,7 +6,7 @@ import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
 import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { Observable, Subject, of } from 'rxjs'
+import { EMPTY, Observable, Subject, of } from 'rxjs'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { CardPageData } from '../bird-card/card-page-dialog'
@@ -18,7 +18,7 @@ import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
 import { DisplayComponent } from '../display/display.component'
 import { fakeCommunityArt } from '../fan-art/community-art.fake'
 import { CommunityArtService } from '../fan-art/community-art.service'
-import { CommunityArt, submitArtUrl } from '../fan-art/fan-art'
+import { CommunityArt } from '../fan-art/fan-art'
 import { HummingbirdCardComponent } from '../hummingbird-card/hummingbird-card.component'
 import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
@@ -30,14 +30,18 @@ import { selectCard } from '../store/router'
 import { TranslatePipe } from '../translate.pipe'
 import { WayBackService } from '../way-back.service'
 import { WORDS } from '../words.directive'
-import { SIGN_WORDS, artWanted, showsArtSign, tryArtWantedList } from './art-wanted'
+import { SIGN_WORDS, artWanted, noPaintedPicture, showsArtSign, tryArtWantedList } from './art-wanted'
 import { ArtWantedComponent } from './art-wanted.component'
 import { birds as NAMES, ids as IDS } from './art-wanted.json'
+import { DrawAskComponent, DrawAskData } from './draw-ask.component'
+import { PLACE_FRAGMENT } from './draw-ask-words'
 
-// The sign that asks for hand-made art, on the silhouette of a bird for which no free painted
-// plate was found. Here: which cards carry it and with which display, what the sign is (a link of
-// its own to the form, with the bird filled in), what it says in which language, where the list
-// and a bird's page draw it, and that a card drawn alone, as the daily puzzle draws one, has none.
+// The sign that asks for hand-made art, under the card on the page of a bird for which no free
+// painted plate was found. Here: which cards carry it and with which display, what the sign is (a
+// link of its own that stays on the site: to the card's own address with the name of the place
+// that says what is asked), what it says in which language, that the list draws none, where a
+// bird's page draws it and when that page opens the place, and that a card drawn alone, as the
+// daily puzzle draws one, has none. The place itself is draw-ask.spec.ts.
 
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
@@ -59,7 +63,11 @@ const state = (more: object = {}) => ({ app: {
   displayedCardsHidden: [], ...more,
 } })
 const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
-const FORM = 'https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml'
+/** Where the sign of a card leads: the card's own address, with the place's name after it. */
+const placeOf = (card: BirdCard) => `/card/${card.id}#${PLACE_FRAGMENT}`
+
+@Component({ standalone: false, template: '' })
+class BlankComponent {}
 
 afterEach(() => tryArtWantedList())
 
@@ -120,30 +128,46 @@ describe('which cards carry the sign', () => {
     expect(carrying()).toEqual(ofTheFile)
   })
 
+  it('the site has no painted picture of a card that hand-made art is asked for, and that is said of no other card', () => {
+    expect(noPaintedPicture(BOOBY.id)).toBe(true)
+    expect(noPaintedPicture(WOODSTAR.id)).toBe(true)
+    // A bird with a plate, a bird without one that is not on the list, a bonus card and no card at all.
+    for (const id of [WOODPECKER.id, PLOVER.id, BONUS.id, 999999])
+      expect(noPaintedPicture(id)).withContext(String(id)).toBe(false)
+    // Whatever the display is: it is a thing of the card, not of what the visitor chose.
+    tryArtWantedList([WOODPECKER.id])
+    expect(noPaintedPicture(WOODPECKER.id)).toBe(false)
+    expect(noPaintedPicture(BOOBY.id)).toBe(false)
+  })
+
   it('every card of the list is a bird\'s or a hummingbird\'s under the name the list gives it', () => {
     for (const id of IDS)
       expect(birds.find(card => card.id === id)?.['Common name']).withContext(String(id)).toBe((NAMES as Record<string, string>)[id])
   })
 })
 
-// The words of a made-up German: the sign's and the words of the link's name, or only the second.
-const GERMAN = {
-  [SIGN_WORDS]: { Translated: 'Zeichnest du diesen Vogel für Wingsearch?' },
-  'opens GitHub in a new tab': { Translated: 'öffnet GitHub in einem neuen Tab' },
-}
-const GERMAN_WITHOUT_THE_SIGN = { 'opens GitHub in a new tab': { Translated: 'öffnet GitHub in einem neuen Tab' } }
+// The words of a made-up German: the sign's.
+const GERMAN = { [SIGN_WORDS]: { Translated: 'Diesen Vogel zeichnen?' } }
 
 describe('ArtWantedComponent', () => {
   let fixture: ComponentFixture<ArtWantedComponent>
   let store: MockStore
+  let used: jasmine.Spy
 
   beforeEach(() => {
     TestBed.configureTestingModule({
+      // The directive that tells the count without cookies of a press is at work, as on the site.
+      imports: [RouterTestingModule, CountDirective],
       declarations: [ArtWantedComponent, TranslatePipe, ...WORDS],
-      providers: [provideMockStore({ initialState: state() }), TranslatePipe],
+      providers: [
+        provideMockStore({ initialState: state() }), TranslatePipe,
+        { provide: CountService, useValue: jasmine.createSpyObj('CountService', ['used']) },
+        { provide: CountSearch, useValue: jasmine.createSpyObj('CountSearch', ['typed']) },
+      ],
       schemas: [NO_ERRORS_SCHEMA],
     })
     store = TestBed.inject(MockStore)
+    used = TestBed.inject(CountService).used as jasmine.Spy
   })
 
   afterEach(() => fixture?.destroy())
@@ -160,53 +184,70 @@ describe('ArtWantedComponent', () => {
     fixture.detectChanges()
   }
 
-  it('is one link to the form a picture is sent with, with the bird\'s name and the card\'s id filled in', () => {
+  it('is one link that stays on the site: to the card\'s own address, with the name of the place that says what is asked', () => {
     const el = show(BOOBY)
     const links = el.querySelectorAll('a')
 
     expect(links.length).toBe(1)
-    expect(text(links[0])).toBe('Draw this bird for Wingsearch?')
-    expect(links[0].getAttribute('href')).toBe(`${FORM}&title=Bird%20art%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263`)
-    expect(links[0].getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
-    const address = new URL(links[0].href)
-    expect(address.searchParams.get('bird')).toBe('Abbott\'s Booby')
-    expect(address.searchParams.get('card')).toBe('263')
-    expect([...address.searchParams.keys()]).toEqual(['template', 'title', 'bird', 'card'])
-    // It leaves the site: a tab of its own, and nothing told to the other site about this page.
-    expect(links[0].getAttribute('target')).toBe('_blank')
-    expect(links[0].getAttribute('rel').split(' ')).toEqual(['noopener', 'noreferrer'])
+    expect(text(links[0])).toBe('Draw this bird?')
+    expect(links[0].getAttribute('href')).toBe('/card/263#draw-this-bird')
+    expect(links[0].getAttribute('href')).toBe(placeOf(BOOBY))
+    // It does not leave the site: no tab of its own, and no address of another site anywhere in it.
+    expect(links[0].hasAttribute('target')).toBe(false)
+    expect(links[0].hasAttribute('rel')).toBe(false)
+    expect(el.innerHTML).not.toContain('github')
+    expect(new URL(links[0].href).origin).toBe(location.origin)
   })
 
-  it('is named, for a screen reader, by its words, the bird and what the link does', () => {
+  it('is named, for a screen reader, by its words and the bird, and says nothing of another site', () => {
     const link = show(BOOBY).querySelector('a')
 
-    expect(link.getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Abbott\'s Booby (opens GitHub in a new tab)')
+    expect(link.getAttribute('aria-label')).toBe('Draw this bird? Abbott\'s Booby')
     // The name begins with the words a sighted visitor reads on the sign.
     expect(link.getAttribute('aria-label').startsWith(text(link))).toBe(true)
+    expect(link.getAttribute('aria-label')).not.toMatch(/GitHub|new tab/)
   })
 
-  it('is words and nothing else: no picture, no control inside it, nothing that is counted', () => {
+  it('is words and nothing else: no picture and no control inside it', () => {
     const el = show(BOOBY)
 
     expect(el.querySelector('img, picture, svg, mat-icon, button, input')).toBeNull()
-    expect(Array.from(el.querySelectorAll('*')).map(part => part.localName)).toEqual(['a', 'span'])
-    expect(el.querySelector('[appCount], [appcount]')).toBeNull()
+    // The link, what is painted of it, and its words.
+    expect(Array.from(el.querySelectorAll('*')).map(part => part.localName)).toEqual(['a', 'span', 'span'])
+    expect(Array.from(el.querySelectorAll('span')).map(part => part.className)).toEqual(['painted', 'words'])
     // On the English site nothing says a language.
     expect(el.querySelector('[lang], [dir]')).toBeNull()
   })
 
-  it('stands on a hummingbird card of the list as on a bird\'s', () => {
-    const link = show(WOODSTAR).querySelector('a')
+  it('tells the count without cookies its own name when it is pressed, once, and nothing of the card', () => {
+    const el = show(BOOBY)
+    // The sign leads to an address of the site: the spec's router is not asked to go there.
+    spyOn(TestBed.inject(Router), 'navigateByUrl').and.resolveTo(true)
 
-    expect(link.getAttribute('href')).toBe(submitArtUrl('Short-Tailed Woodstar', 2005))
-    expect(link.getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Short-Tailed Woodstar (opens GitHub in a new tab)')
+    expect(used).not.toHaveBeenCalled()
+    el.querySelector('a').click()
+
+    expect(used.calls.allArgs()).toEqual([['art-wanted-sign']])
+    expect(el.querySelector('a').getAttribute('appcount')).toBe('art-wanted-sign')
+    expect(el.querySelectorAll('[appcount]').length).toBe(1)
   })
 
-  // A hummingbird card's name box reaches further down than a bird card's, and the stylesheet
-  // begins the sign lower on it: the sign's element says which kind its card is.
-  it('says on its element when its card is a hummingbird\'s, and not when it is a bird\'s', () => {
-    expect(show(WOODSTAR).classList.contains('hummingbird')).toBe(true)
-    expect(show(BOOBY).classList.contains('hummingbird')).toBe(false)
+  it('stands for a hummingbird card of the list as for a bird\'s, and looks the same', () => {
+    const el = show(WOODSTAR)
+    const link = el.querySelector('a')
+
+    expect(link.getAttribute('href')).toBe('/card/2005#draw-this-bird')
+    expect(link.getAttribute('aria-label')).toBe('Draw this bird? Short-Tailed Woodstar')
+    // The sign is under the card, on no card: it has nothing to tell a hummingbird's card from a bird's by.
+    expect(el.className).toBe(show(BOOBY).className)
+  })
+
+  it('says on its element whether the sign is shown: the line and its room are there only then', () => {
+    expect(show(BOOBY).classList.contains('shown')).toBe(true)
+    expect(getComputedStyle(fixture.nativeElement).display).toBe('flex')
+    expect(show(PLOVER).classList.contains('shown')).toBe(false)
+    expect(getComputedStyle(fixture.nativeElement).display).toBe('none')
+    expect(show(BOOBY, true).classList.contains('shown')).toBe(false)
   })
 
   it('draws nothing for a card of the list that has a plate', () => {
@@ -232,7 +273,7 @@ describe('ArtWantedComponent', () => {
     }
 
     display(PLATES)
-    expect(el.querySelector('a').getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
+    expect(el.querySelector('a').getAttribute('href')).toBe(placeOf(BOOBY))
   })
 
   it('draws nothing where the page knows of a picture that a player sent of the bird', () => {
@@ -240,13 +281,12 @@ describe('ArtWantedComponent', () => {
     expect(show(BOOBY, false).querySelector('a')).not.toBeNull()
   })
 
-  it('names the card in the address by its English name and its id, whatever the name is on the visitor\'s cards', () => {
+  it('names the card in the address by its id alone, and in its name as the visitor\'s cards print it', () => {
     const german: BirdCard = { ...BOOBY, 'Common name': 'Graufußtölpel' }
     const link = show(german).querySelector('a')
 
-    expect(link.getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
-    // The link's name has the bird as the visitor's cards print it.
-    expect(link.getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Graufußtölpel (opens GitHub in a new tab)')
+    expect(link.getAttribute('href')).toBe('/card/263#draw-this-bird')
+    expect(link.getAttribute('aria-label')).toBe('Draw this bird? Graufußtölpel')
   })
 
   it('follows the card it is handed', () => {
@@ -255,9 +295,8 @@ describe('ArtWantedComponent', () => {
     fixture.componentRef.setInput('card', GREBE)
     fixture.detectChanges()
 
-    expect(el.querySelector('a').getAttribute('href')).toBe(submitArtUrl('Clark\'s Grebe', 74))
-    expect(el.querySelector('a').getAttribute('aria-label'))
-      .toBe('Draw this bird for Wingsearch? Clark\'s Grebe (opens GitHub in a new tab)')
+    expect(el.querySelector('a').getAttribute('href')).toBe('/card/74#draw-this-bird')
+    expect(el.querySelector('a').getAttribute('aria-label')).toBe('Draw this bird? Clark\'s Grebe')
   })
 
   it('says its words in the visitor\'s language once the language has them, also when the file arrives after the sign was drawn', () => {
@@ -267,9 +306,8 @@ describe('ArtWantedComponent', () => {
     store.setState(state({ translatedContent: GERMAN, language: 'de' }))
     fixture.detectChanges()
 
-    expect(text(el.querySelector('a'))).toBe('Zeichnest du diesen Vogel für Wingsearch?')
-    expect(el.querySelector('a').getAttribute('aria-label'))
-      .toBe('Zeichnest du diesen Vogel für Wingsearch? Abbott\'s Booby (öffnet GitHub in einem neuen Tab)')
+    expect(text(el.querySelector('a'))).toBe('Diesen Vogel zeichnen?')
+    expect(el.querySelector('a').getAttribute('aria-label')).toBe('Diesen Vogel zeichnen? Abbott\'s Booby')
     expect(el.querySelector('[lang], [dir]')).toBeNull()
     // The address is the card's, not the language's.
     expect(el.querySelector('a').getAttribute('href')).toBe(before)
@@ -278,17 +316,16 @@ describe('ArtWantedComponent', () => {
   it('says that its words are English in a language that has no words for it', () => {
     const el = show(BOOBY)
 
-    store.setState(state({ translatedContent: GERMAN_WITHOUT_THE_SIGN, language: 'de' }))
+    store.setState(state({ translatedContent: {}, language: 'de' }))
     fixture.detectChanges()
 
     const words = el.querySelector('.words')
-    expect(text(words)).toBe('Draw this bird for Wingsearch?')
+    expect(text(words)).toBe('Draw this bird?')
     expect(words.getAttribute('lang')).toBe('en')
     expect(words.getAttribute('dir')).toBe('ltr')
-    // The mark is on the words and not on the link: the link's name holds the language's own words too.
+    // The mark is on the words and not on the link: the link's name holds the bird's name too.
     expect(el.querySelector('a').getAttribute('lang')).toBeNull()
-    expect(el.querySelector('a').getAttribute('aria-label'))
-      .toBe('Draw this bird for Wingsearch? Abbott\'s Booby (öffnet GitHub in einem neuen Tab)')
+    expect(el.querySelector('a').getAttribute('aria-label')).toBe('Draw this bird? Abbott\'s Booby')
 
     // Back in English nothing says a language.
     store.setState(state())
@@ -297,16 +334,15 @@ describe('ArtWantedComponent', () => {
   })
 })
 
-// The list's own template, with the sign drawn for real. The cards themselves and the Material
-// parts are left unrendered: a card's control is the `mat-card` of its tile.
+// The list's own template, with the sign's component declared as on the site: the list draws none.
+// The cards themselves and the Material parts are left unrendered: a card's control is the
+// `mat-card` of its tile.
 describe('the list', () => {
   let fixture: ComponentFixture<DisplayComponent>
   let store: MockStore
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      // The directive that tells the count without cookies of a press is at work, as on the site:
-      // a card's control carries it, and the sign beside the control does not.
       imports: [RouterTestingModule, CountDirective],
       declarations: [DisplayComponent, ArtWantedComponent, TranslatePipe, ...WORDS],
       providers: [
@@ -333,58 +369,40 @@ describe('the list', () => {
   }
   const parts = (tile: Element) => Array.from(tile.children).map(part => part.localName)
 
-  it('puts the sign into the tile of a card that carries it, after the card\'s control and not inside it', () => {
-    const [booby, woodpecker, plover, woodstar, bonus] = draw()
-
-    expect(parts(booby)).toEqual(['mat-card', 'app-art-wanted'])
-    expect(parts(woodstar)).toEqual(['mat-card', 'app-art-wanted'])
-    // A bird with a plate, a bird without one that is not on the list, and a bonus card.
-    expect(parts(woodpecker)).toEqual(['mat-card'])
-    expect(parts(plover)).toEqual(['mat-card'])
-    expect(parts(bonus)).toEqual(['mat-card'])
-
-    expect(booby.querySelector('app-art-wanted a').getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
-    expect(woodstar.querySelector('app-art-wanted a').getAttribute('href')).toBe(submitArtUrl('Short-Tailed Woodstar', 2005))
-    // The card is the first thing in its place, which is the first thing in the control.
-    expect(booby.querySelector('mat-card').children[0].className).toBe('card-face')
-    expect(woodstar.querySelector('mat-card').children[0].className).toBe('card-face')
-    expect(booby.querySelector('mat-card .card-face').children[0].localName).toBe('app-bird-card')
-    expect(woodstar.querySelector('mat-card .card-face').children[0].localName).toBe('app-hummingbird-card')
-  })
-
-  it('makes a positioned box of the tile of a card that hand-made art is asked for, and of no other tile', () => {
-    const [booby, woodpecker, plover, woodstar, bonus] = draw()
-    const positions = (tiles: Element[]) => tiles.map(tile => getComputedStyle(tile).position)
-
-    // The sign is laid out in its card's tile, so that tile is a positioned box.
-    expect(positions([booby, woodstar])).toEqual(['relative', 'relative'])
-    // A browser paints a positioned box in a later pass: every other tile is laid out and painted as it was.
-    expect(positions([woodpecker, plover, bonus])).toEqual(['static', 'static', 'static'])
-    expect(getComputedStyle(booby.querySelector('app-art-wanted')).position).toBe('absolute')
-  })
-
-  it('has no link inside a card\'s control', () => {
+  it('draws no sign: the tile of a card that hand-made art is asked for holds the card\'s control and nothing else, '
+    + 'like every tile', () => {
     const tiles = draw()
 
-    expect(fixture.nativeElement.querySelectorAll('a').length).toBe(2)
-    for (const tile of tiles) expect(tile.querySelector('mat-card a, mat-card app-art-wanted')).toBeNull()
+    expect(showsArtSign(PLATES, BOOBY.id) && showsArtSign(PLATES, WOODSTAR.id)).toBe(true)
+    // A bird and a hummingbird that are asked for, a bird with a plate, a bird without one that is not on the list, a bonus card.
+    for (const tile of tiles) expect(parts(tile)).toEqual(['mat-card'])
+    expect(fixture.nativeElement.querySelector('app-art-wanted, a.art-wanted')).toBeNull()
+    expect(text(fixture.nativeElement)).not.toContain('Draw this bird')
+    // The card is the first thing in its place, which is the first thing in the control.
+    expect(tiles[0].querySelector('mat-card').children[0].className).toBe('card-face')
+    expect(tiles[0].querySelector('mat-card .card-face').children[0].localName).toBe('app-bird-card')
+    expect(tiles[3].querySelector('mat-card .card-face').children[0].localName).toBe('app-hummingbird-card')
+  })
+
+  it('makes a positioned box of no tile, and tells no tile apart for a sign', () => {
+    const tiles = draw()
+
+    // A browser paints a positioned box in a later pass: every tile is laid out and painted alike.
+    expect(tiles.map(tile => getComputedStyle(tile).position)).toEqual(['static', 'static', 'static', 'static', 'static'])
+    expect(tiles.map(tile => tile.className)).toEqual(['card-tile', 'card-tile', 'card-tile', 'card-tile', 'card-tile'])
+  })
+
+  it('has no link at all, inside a card\'s control or beside it', () => {
+    const tiles = draw()
+
+    expect(fixture.nativeElement.querySelectorAll('a').length).toBe(0)
     // The control is the card's, as it was: it opens the card's page and is named after the card.
     expect(tiles[0].querySelector('mat-card').getAttribute('aria-label')).toBe('Abbott\'s Booby')
     expect(tiles[0].querySelector('mat-card').hasAttribute('appPressToOpen')).toBe(true)
   })
 
-  it('draws no sign on a card of the list that has a plate', () => {
-    tryArtWantedList([WOODPECKER.id, BOOBY.id])
-    const [booby, woodpecker, , woodstar] = draw()
-
-    expect(woodpecker.querySelector('app-art-wanted, a')).toBeNull()
-    expect(booby.querySelector('app-art-wanted a')).not.toBeNull()
-    // The hummingbird is not on the list this spec tries.
-    expect(woodstar.querySelector('app-art-wanted, a')).toBeNull()
-  })
-
-  for (const [chosen, name] of [[SILHOUETTES, 'the silhouettes'], [ROBBIE, 'Robbie\'s birds']]) {
-    it(`draws no sign with ${name} chosen, and draws it when the plates are chosen again`, () => {
+  for (const [chosen, name] of [[PLATES, 'the plates'], [SILHOUETTES, 'the silhouettes'], [ROBBIE, 'Robbie\'s birds']]) {
+    it(`draws no sign with ${name} as the display, and none when the display changes`, () => {
       const tiles = draw({ assetPack: chosen })
       expect(fixture.nativeElement.querySelector('a')).toBeNull()
       // A tile is named after its card, and says no word of a sign: no word stands in it beside the card.
@@ -392,52 +410,63 @@ describe('the list', () => {
         .toEqual(['Abbott\'s Booby', 'Acorn Woodpecker', 'American Golden-Plover', 'Short-Tailed Woodstar', 'Anatomist'])
       expect(tiles.map(tile => text(tile))).toEqual(['', '', '', '', ''])
 
-      store.setState(state({ displayedCards: CARDS, assetPack: PLATES }))
+      store.setState(state({ displayedCards: CARDS, assetPack: chosen === PLATES ? SILHOUETTES : PLATES }))
       fixture.detectChanges()
-      expect(fixture.nativeElement.querySelectorAll('a.art-wanted').length).toBe(2)
+      expect(fixture.nativeElement.querySelector('a, app-art-wanted')).toBeNull()
     })
   }
 
-  it('tells the count without cookies nothing of the sign, beside a card whose own press is counted', () => {
+  it('tells the count without cookies of a press on a card that is asked for what it tells of any card: that a card was opened', () => {
     const [booby] = draw()
     const used = TestBed.inject(CountService).used as jasmine.Spy
     // The card's control leads to the card's address: the spec's router is not asked to go there.
     spyOn(TestBed.inject(Router), 'navigateByUrl').and.resolveTo(true)
-    const link = booby.querySelector<HTMLAnchorElement>('app-art-wanted a')
-    link.addEventListener('click', event => event.preventDefault())
 
-    link.click()
-
-    expect(used).not.toHaveBeenCalled()
-    expect(booby.querySelector('app-art-wanted [appCount], app-art-wanted[appCount]')).toBeNull()
-    // The control beside the sign is heard, so the count is listening in this tile: the sign's
-    // press is not the card's.
     booby.querySelector<HTMLElement>('mat-card').click()
+
     expect(used.calls.allArgs()).toEqual([['card-opened-bird']])
   })
 })
 
-// A bird's page, with the sign drawn for real: it lies over the page's card, after it in the
-// card's place. Everything else of the page is left unrendered.
+// A bird's page, with the sign drawn for real: a line of its own under the card, before the links
+// to the species. The card alone is in the card's place. Everything else of the page is left
+// unrendered, and the place the sign opens is opened through a stand-in for the dialogs.
 describe('a bird\'s page', () => {
   let fixture: ComponentFixture<BirdCardDetailComponent>
-  const data: CardPageData = { card: null }
+  let data: CardPageData
   // The players' file: it has answered and holds no picture, unless a spec says otherwise.
   let players: Observable<CommunityArt | null>
+  let opened: { component: unknown, data: DrawAskData, close: jasmine.Spy, closed: Subject<void> }[]
+  let leaveOver: jasmine.Spy
   const picture = (card: BirdCard) => ({ pictures: { [card.id]: {
     bird: card['Common name'], scientific: card['Scientific name'], name: 'A Player', licence: 'CC-BY-4.0',
     date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64),
   } } })
 
   const configure = (assetPack = PLATES) => {
+    opened = []
+    leaveOver = jasmine.createSpy('leaveOver')
+    // What stands in for the dialogs: it writes down what was opened, and closes it when it is told to.
+    const dialog = { open: (component: unknown, config: { data: DrawAskData }) => {
+      const closed = new Subject<void>()
+      const place = { component, data: config.data, closed, close: jasmine.createSpy('close').and.callFake(() => closed.next()) }
+      opened.push(place)
+      return { close: place.close, afterClosed: () => closed, keydownEvents: () => EMPTY, backdropClick: () => EMPTY }
+    } }
     TestBed.configureTestingModule({
-      declarations: [BirdCardDetailComponent, ArtWantedComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...WORDS],
+      imports: [RouterTestingModule.withRoutes([
+        { path: 'card/:id', component: BlankComponent }, { path: 'birdle', component: BlankComponent },
+      ])],
+      declarations: [
+        BirdCardDetailComponent, ArtWantedComponent, BlankComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...WORDS,
+      ],
       providers: [
         provideMockStore({ initialState: state({ assetPack }) }),
         provideHttpClient(),
         provideHttpClientTesting(),
-        { provide: MAT_DIALOG_DATA, useValue: data },
-        { provide: WayBackService, useValue: { leave: () => undefined } },
+        { provide: MAT_DIALOG_DATA, useFactory: () => data },
+        { provide: MatDialog, useValue: dialog },
+        { provide: WayBackService, useValue: { leave: () => undefined, leaveOver } },
         TranslatePipe,
         { provide: CommunityArtService, useFactory: () => fakeCommunityArt(players) },
         { provide: PART_SHEET_LOADER, useValue: () => of(true) },
@@ -447,53 +476,65 @@ describe('a bird\'s page', () => {
     })
   }
 
-  beforeEach(() => players = of({ pictures: {} }))
+  beforeEach(() => {
+    players = of({ pictures: {} })
+    data = { card: null }
+  })
   afterEach(() => fixture?.destroy())
 
   const open = (card: BirdCard): HTMLElement => {
     data.card = card
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
-    return fixture.nativeElement.querySelector('.card-content')
+    return fixture.nativeElement.querySelector('.card-wrapper')
   }
-  const parts = (place: Element) => Array.from(place.children).map(part => part.localName)
+  const parts = (holder: Element) => Array.from(holder.children).map(part => part.localName)
+  const signOf = (wrapper: Element) => wrapper.querySelector<HTMLAnchorElement>('app-art-wanted a')
+  /** The router goes to `url`, and the page is drawn again. */
+  const go = async (url: string) => {
+    await TestBed.inject(Router).navigateByUrl(url)
+    fixture?.detectChanges()
+  }
 
-  it('has the sign on its card, after the card in the card\'s place', () => {
+  it('has the sign under its card, as a line of its own before the links to the species; the card alone is in the card\'s place', () => {
     configure()
-    const place = open(BOOBY)
+    const wrapper = open(BOOBY)
 
-    // The card is the first thing in its place: the pictures of the link previews are copied from there.
-    expect(parts(place)).toEqual(['app-bird-card', 'app-art-wanted'])
-    const links = place.querySelectorAll('a')
+    expect(parts(wrapper)).toEqual(['div', 'app-art-wanted', 'app-species-links'])
+    // The card is the first and only thing in its place: the pictures of the link previews are copied from there.
+    expect(parts(wrapper.querySelector('.card-content'))).toEqual(['app-bird-card'])
+    const links = wrapper.querySelectorAll('a')
     expect(links.length).toBe(1)
-    expect(links[0].getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
-    expect(links[0].getAttribute('aria-label')).toBe('Draw this bird for Wingsearch? Abbott\'s Booby (opens GitHub in a new tab)')
-    expect(place.querySelector('app-bird-card a')).toBeNull()
+    expect(links[0].getAttribute('href')).toBe('/card/263#draw-this-bird')
+    expect(links[0].getAttribute('aria-label')).toBe('Draw this bird? Abbott\'s Booby')
+    expect(wrapper.querySelector('.card-content a')).toBeNull()
   })
 
-  it('makes a positioned box of the card\'s place on the page of a card that hand-made art is asked for, and on no other page', () => {
+  it('makes a positioned box of no card\'s place, with a sign under it or without', () => {
     configure()
 
-    expect(getComputedStyle(open(BOOBY)).position).toBe('relative')
-    expect(getComputedStyle(open(WOODSTAR)).position).toBe('relative')
     // A positioned box is painted in a later pass than what follows it, so the card's shadow then
-    // lies over the line under the card: the page of every other card is painted as it was.
-    expect(getComputedStyle(open(WOODPECKER)).position).toBe('static')
-    expect(getComputedStyle(open(PLOVER)).position).toBe('static')
+    // lay over the line under the card: every card's place is painted as it was before there was a sign.
+    for (const card of [BOOBY, WOODSTAR, WOODPECKER, PLOVER]) {
+      const place = open(card).querySelector('.card-content')
+      expect(getComputedStyle(place).position).withContext(card['Common name']).toBe('static')
+      expect(place.className).withContext(card['Common name']).toBe('card-content')
+    }
   })
 
-  it('has it on a hummingbird\'s card of the list too', () => {
+  it('has it under a hummingbird\'s card of the list too', () => {
     configure()
-    const place = open(WOODSTAR)
+    const wrapper = open(WOODSTAR)
 
-    expect(parts(place)).toEqual(['app-hummingbird-card', 'app-art-wanted'])
-    expect(place.querySelector('a').getAttribute('href')).toBe(submitArtUrl('Short-Tailed Woodstar', 2005))
+    expect(parts(wrapper)).toEqual(['div', 'app-art-wanted', 'app-species-links'])
+    expect(parts(wrapper.querySelector('.card-content'))).toEqual(['app-hummingbird-card'])
+    expect(signOf(wrapper).getAttribute('href')).toBe('/card/2005#draw-this-bird')
   })
 
   it('has no sign for a bird with a plate, on the list or not, or for a bird without one that is not on the list', () => {
     configure()
-    expect(parts(open(WOODPECKER))).toEqual(['app-bird-card'])
-    expect(parts(open(PLOVER))).toEqual(['app-bird-card'])
+    expect(parts(open(WOODPECKER))).toEqual(['div', 'app-species-links'])
+    expect(parts(open(PLOVER))).toEqual(['div', 'app-species-links'])
 
     tryArtWantedList([WOODPECKER.id])
     expect(open(WOODPECKER).querySelector('app-art-wanted, a')).toBeNull()
@@ -502,10 +543,10 @@ describe('a bird\'s page', () => {
   for (const [chosen, name] of [[SILHOUETTES, 'the silhouettes'], [ROBBIE, 'Robbie\'s birds']]) {
     it(`has no sign with ${name} chosen`, () => {
       configure(chosen)
-      const place = open(BOOBY)
+      const wrapper = open(BOOBY)
 
-      expect(place.querySelector('a')).toBeNull()
-      expect(text(place)).toBe('')
+      expect(wrapper.querySelector('a')).toBeNull()
+      expect(text(wrapper)).toBe('')
     })
   }
 
@@ -514,20 +555,20 @@ describe('a bird\'s page', () => {
     configure()
 
     expect(open(BOOBY).querySelector('a')).toBeNull()
-    expect(open(GREBE).querySelector('a').getAttribute('href')).toBe(submitArtUrl('Clark\'s Grebe', 74))
+    expect(signOf(open(GREBE)).getAttribute('href')).toBe('/card/74#draw-this-bird')
   })
 
   it('has the sign while the players\' file has not answered, and takes it away when the file comes with a picture of the bird', () => {
     const file = new Subject<CommunityArt | null>()
     players = file
     configure()
-    const place = open(BOOBY)
-    expect(place.querySelector('a')).not.toBeNull()
+    const wrapper = open(BOOBY)
+    expect(wrapper.querySelector('a')).not.toBeNull()
 
     file.next(picture(BOOBY))
     fixture.detectChanges()
 
-    expect(place.querySelector('a')).toBeNull()
+    expect(wrapper.querySelector('a')).toBeNull()
   })
 
   it('has the sign when the players\' file could not be fetched', () => {
@@ -539,15 +580,180 @@ describe('a bird\'s page', () => {
 
   it('follows the page to its next card', () => {
     configure()
-    const place = open(BOOBY)
+    const wrapper = open(BOOBY)
 
     fixture.componentInstance.showCard(GREBE)
     fixture.detectChanges()
-    expect(place.querySelector('a').getAttribute('href')).toBe(submitArtUrl('Clark\'s Grebe', 74))
+    expect(signOf(wrapper).getAttribute('href')).toBe('/card/74#draw-this-bird')
 
     fixture.componentInstance.showCard(WOODPECKER)
     fixture.detectChanges()
-    expect(place.querySelector('app-art-wanted, a')).toBeNull()
+    expect(wrapper.querySelector('app-art-wanted, a')).toBeNull()
+  })
+
+  // ---- the place the sign opens ----
+
+  it('opens the place over itself when the address is the card\'s with the place\'s name after it, '
+    + 'and closes it when it is the card\'s alone', async () => {
+    configure()
+    open(BOOBY)
+    await go('/card/263')
+    expect(opened.length).toBe(0)
+
+    await go('/card/263#draw-this-bird')
+
+    expect(opened.length).toBe(1)
+    expect(opened[0].component).toBe(DrawAskComponent)
+    expect(opened[0].data.card()).toBe(BOOBY)
+    expect(opened[0].data.sent()).toBe(false)
+    expect(opened[0].close).not.toHaveBeenCalled()
+
+    await go('/card/263')
+    expect(opened[0].close).toHaveBeenCalledTimes(1)
+    // And once more for the address once more: one place at a time.
+    await go('/card/263#draw-this-bird')
+    expect(opened.length).toBe(2)
+  })
+
+  it('opens it for a page that is opened at that address, as a copied address does', async () => {
+    configure()
+    await go('/card/263#draw-this-bird')
+
+    open(BOOBY)
+
+    expect(opened.length).toBe(1)
+    expect(opened[0].data.card()).toBe(BOOBY)
+  })
+
+  it('opens it for a bird without a sign too: a bird with a plate, a bird that is not on the list, '
+    + 'a display that is not the plates', async () => {
+    configure(SILHOUETTES)
+    for (const card of [WOODPECKER, PLOVER, BOOBY]) {
+      opened = []
+      await go(`/card/${card.id}#draw-this-bird`)
+      const wrapper = open(card)
+
+      expect(signOf(wrapper)).withContext(card['Common name']).toBeNull()
+      expect(opened.length).withContext(card['Common name']).toBe(1)
+      expect(opened[0].data.card()).toBe(card)
+      fixture.destroy()
+    }
+  })
+
+  it('opens it for no other thing after the address: another name, a place of the part about the bird, nothing', async () => {
+    configure()
+    open(BOOBY)
+
+    for (const url of ['/card/263#range', '/card/263#draw', '/card/263#Draw-This-Bird', '/card/263?draw-this-bird=1', '/card/263'])
+      await go(url)
+
+    expect(opened.length).toBe(0)
+  })
+
+  it('hands the place the page\'s card as the page goes on, and whether a player has sent a picture as the file says it', async () => {
+    const file = new Subject<CommunityArt | null>()
+    players = file
+    configure()
+    open(BOOBY)
+    await go('/card/263#draw-this-bird')
+    expect(opened[0].data.sent()).toBe(false)
+
+    file.next(picture(BOOBY))
+    expect(opened[0].data.sent()).toBe(true)
+
+    fixture.componentInstance.showCard(GREBE)
+    expect(opened[0].data.card()).toBe(GREBE)
+    expect(opened[0].data.sent()).toBe(false)
+    // One place, which went on with the page.
+    expect(opened.length).toBe(1)
+  })
+
+  it('does not close the place itself: what leaves it asks the way back, with the card\'s address and the press', async () => {
+    configure()
+    open(BOOBY)
+    await go('/card/263#draw-this-bird')
+    const press = new MouseEvent('click')
+
+    opened[0].data.leave(press)
+
+    expect(leaveOver).toHaveBeenCalledOnceWith('/card/263', press)
+    expect(opened[0].close).not.toHaveBeenCalled()
+  })
+
+  it('closes the place when the page itself goes', async () => {
+    configure()
+    open(BOOBY)
+    await go('/card/263#draw-this-bird')
+
+    fixture.destroy()
+
+    expect(opened[0].close).toHaveBeenCalledTimes(1)
+  })
+
+  it('gives the keyboard back to the sign when the place has closed', async () => {
+    configure()
+    const wrapper = open(BOOBY)
+    document.body.appendChild(fixture.nativeElement)
+    // The page is shown: what it still holds back cannot take the keyboard.
+    fixture.componentInstance.arriving.set(false)
+    await go('/card/263#draw-this-bird')
+    expect(document.activeElement).not.toBe(signOf(wrapper))
+
+    await go('/card/263')
+    fixture.detectChanges()
+
+    expect(document.activeElement).toBe(signOf(wrapper))
+    fixture.nativeElement.remove()
+  })
+
+  it('gives the keyboard to the page\'s own dialog when the place has closed over a page without a sign, '
+    + 'and leaves it with a control of the page that has it', async () => {
+    configure()
+    // What stands in for the page's dialog: it takes the keyboard as Material's container does.
+    const dialog = document.createElement('mat-dialog-container')
+    dialog.tabIndex = -1
+    document.body.appendChild(dialog)
+    // A copied address of the place for a bird with a plate: the place opens while the page opens.
+    await go(placeOf(WOODPECKER))
+    const wrapper = open(WOODPECKER)
+    dialog.appendChild(fixture.nativeElement)
+    fixture.componentInstance.arriving.set(false)
+    fixture.detectChanges()
+    expect(signOf(wrapper)).toBeNull()
+    expect(opened.length).toBe(1)
+    // Nothing of the page had the keyboard before the place, so the place's dialog hands it to the document.
+    ;(document.activeElement as HTMLElement)?.blur()
+    expect(document.activeElement).toBe(document.body)
+
+    await go(`/card/${WOODPECKER.id}`)
+
+    expect(document.activeElement).toBe(dialog)
+
+    // A control of the page that has the keyboard when the place has closed keeps it.
+    const control = document.createElement('button')
+    fixture.nativeElement.appendChild(control)
+    await go(placeOf(WOODPECKER))
+    control.focus()
+
+    await go(`/card/${WOODPECKER.id}`)
+
+    expect(opened.length).toBe(2)
+    expect(document.activeElement).toBe(control)
+    dialog.remove()
+  })
+
+  it('opens no place over a card of the daily puzzle, whose page is not open by an address: '
+    + 'its sign leads to the card\'s own address', async () => {
+    configure()
+    data = { card: null, leave: () => undefined }
+    await go('/birdle')
+    const wrapper = open(BOOBY)
+
+    expect(signOf(wrapper).getAttribute('href')).toBe('/card/263#draw-this-bird')
+    await go('/birdle#draw-this-bird')
+    await go('/card/263#draw-this-bird')
+
+    expect(opened.length).toBe(0)
   })
 })
 
