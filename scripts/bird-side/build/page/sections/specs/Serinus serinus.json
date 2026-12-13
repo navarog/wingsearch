@@ -1,0 +1,604 @@
+{
+ "bird": "Serinus serinus",
+ "slug": "european-serin",
+ "name": "European Serin",
+ "sources": {
+  "wikipedia": "European_serin",
+  "wikidata": "Q271807"
+ },
+ "why": [
+  "The lead is what the article opens with: no finch is smaller, and the canary is a near relative. The one length the sources give in centimetres stands under Size and look, with one bar.",
+  "The 1899 book on British birds knew the Serin as a rare visitor to Britain, so it is used for the nest, the eggs, the sounds and where the bird was found in its day. The map draws only lands that a source names, and the line under it says what stays plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest finch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the birds in the finch family, this one is the smallest. It is a close relative of the Atlantic canary.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a lively bird, and often easy to see.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–12",
+        "unit": "cm",
+        "as": "11–12 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its tail is short. Above, it is greyish green with dark streaks, and its rump is yellow.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Heavy streaks also mark its yellow breast and its white belly.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male’s face and breast are a brighter yellow. He also has yellow bars on his wings and yellow sides to his tail.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1899 book on British birds: in winter both sexes are duller, and the young of the first autumn show hardly any yellow.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "habl1",
+      "say": "For breeding it prefers open woods and farmed land, often where some conifers grow.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "habl2",
+      "say": "An 1899 book on British birds says that, southward through the greater part of Europe, it is generally found at the foot of mountains that border the plains.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food-a",
+      "say": "Seeds are its main food. In the breeding season it eats insects as well.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food-ab",
+      "say": "An 1899 book on British birds says its food is chiefly seeds of various kinds.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-b",
+      "say": "Buds and seeds together make up most of what it eats.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3–5 eggs",
+        "on": [
+         "wp:Description/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "4–5 eggs",
+         "to": "4–5 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "site1",
+      "say": "The nest sits in a tree or a shrub.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "site1b",
+      "say": "An 1899 book on British birds puts it in the fork of a tree, or about breast-high in a bush.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "made1",
+      "say": "The 1899 book says the nest is built of fine roots, grass stalks, lichens and grey moss, and lined with softer stuff.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs-look",
+      "say": "The eggs are pale greenish-white, with light red-brown spots and a few darker blotches, the 1899 book says.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its song is a buzzing trill. In the countries around the Mediterranean it is a very familiar sound.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Away from the breeding season it gathers in flocks, and now and then other finches are mixed in.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "TUR",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "in Asia Minor it is resident and extremely abundant",
+       "to": "in Asia Minor it is resident and extremely abundant"
+      }
+     },
+     {
+      "area": "su-NLD",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "In Holland",
+       "to": "captured almost every autumn"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "throughout the greater part of Europe",
+       "to": "throughout the greater part of Europe",
+       "also": [
+        "nest1"
+       ]
+      },
+      "why": "the book gives the bird the greater part of the continent, not the whole, and that part is no area the map can draw; the same account sets the northern limit of its breeding at Darmstadt and the upper valleys of the Rhine and the Moselle"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "on both sides of the Mediterranean",
+       "to": "on both sides of the Mediterranean"
+      },
+      "why": "the shores of a sea, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "it has been traced to Sinai and Egypt",
+       "to": "it has been traced to Sinai and Egypt"
+      },
+      "why": "the book says only that the bird has been traced there, which is less than saying it lives there, so these words fill nothing; Sinai is no area of the map’s set, and Egypt is coloured only as a part of Northern Africa, for a sentence of Wikipedia’s"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "introduced in the United States",
+       "to": "introduced in the United States"
+      },
+      "why": "people brought the bird there; it is no land of the bird’s own range"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest1",
+       "from": "it has wandered to Schleswig",
+       "to": "obtained on Heligoland"
+      },
+      "why": "no area of the map’s set has either name; and the book says of Schleswig only that the bird has wandered there"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest1",
+       "from": "its northern breeding-range extends to Darmstadt",
+       "to": "Moselle valleys"
+      },
+      "why": "the northern limit of where it breeds, told by a town and two river valleys; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "habitat1",
+       "from": "it is probably a genuine visitor to our shores",
+       "to": "it is probably a genuine visitor to our shores"
+      },
+      "why": "the shores of Britain, where the book has it only as a probable visitor noticed in spring or in autumn; no land where it lives"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "habitat1",
+       "from": "it breeds no further off than Luxemburg",
+       "to": "it breeds no further off than Luxemburg"
+      },
+      "why": "the nearest point to Britain at which the book has it breed: an end of the breeding range, told as a limit, and a limit is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Turkey is filled whole for the book’s Asia Minor, an older name for the greater part of that land; Holland is drawn as the main part of the Netherlands, under Lives, for birds that the book has caught there almost every autumn. Europe is not filled as a continent for the book: it says the greater part, and in the same account it sets a northern limit to the breeding range. The book’s words on Luxemburg, Sinai, Schleswig, Heligoland and the United States fill nothing; Egypt is coloured only inside North Africa, for Wikipedia’s sentence.",
+    "on": [
+     "habitat2",
+     "nest1",
+     "habitat1",
+     "range1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rngl1",
+      "say": "Its breeding lands are the south and the middle of Europe, and North Africa as well.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rngl1b",
+      "say": "Birds of the south and of the Atlantic coast mostly stay all year. Those that breed in the north spend the winter further south, still within Europe.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngl2",
+      "say": "Further south, an 1899 book on British birds says, it is found through the greater part of Europe and on both sides of the Mediterranean. In Asia Minor, the book says, it stays all year and is extremely common.",
+      "on": [
+       "habitat2"
+      ]
+     },
+     "more": {
+      "id": "rngl2b",
+      "say": "It had also been traced to Sinai and Egypt, the book adds.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngl3",
+      "say": "The book says the Serin then bred no further from Britain than Luxemburg, and was probably a true visitor to British shores.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rngl3b",
+      "say": "In Holland, where it used to be rare, it was by then caught almost every autumn; the book names Blaauw for this. It had wandered to Schleswig.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Turkey (the book’s Asia Minor) and Holland are filled from an 1899 book on British birds. Holland is drawn as the main part of the Netherlands and stands under Lives: the book has the bird caught there almost every autumn, and the legend has no word for such a visit. Southern Europe and North Africa are filled for the sentence of Wikipedia’s that the first line below rests on; the middle of Europe, which it names too, is no area the map can draw and stays plain. The book’s greater part of Europe is not filled as a continent. Luxemburg, named only as the near end of the breeding range, stays plain; so do Britain, where the book counts the bird a probable visitor, Schleswig, to which it has wandered, and the United States, where the book says it was introduced.",
+    "of": [
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rngl1",
+     "rngl2",
+     "rngl3",
+     "rngl3b",
+     "nd1",
+     "nd4",
+     "nd6",
+     "nd8",
+     "nd9"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-southern-europe",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s1",
+      "from": "southern and central Europe"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p2/s1",
+      "from": "North Africa"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book on British birds calls it a very common cage bird in other countries.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "By 1899 the Serin had been introduced in the United States, the same book says.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1766 and gave it the scientific name Fringilla serinus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Serin is what the French call a canary; the Latin name serinus was made from that word.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The French word may itself be a worn-down form of the Latin citrinus, which means the colour of a lemon.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book on British birds calls it the Serin, with the scientific name Serinus hortulanus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book describes the breeding male feather by feather: bright yellow on forehead, throat, breast and rump, olive above with dark brown streaks, a white belly.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a long list that says much the same as the lines of Size and look, which rest on the article"
+  },
+  {
+   "say": "The 1899 book measures an egg in fractions of an inch.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the book’s own inch figures are no number the page can turn into a bar; the eggs’ colours are told instead"
+  },
+  {
+   "say": "A flock settled in a tree makes an odd buzzing, almost hissing sound, the 1899 book says.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the same passage writes the song out in letters, and a line that rests on it would show those letters behind its sign; no sound is written out on this page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “European serin”, the revision of 18 November 2026: no sentence gives a weight. Wikidata, item Q271807 (revision 2569105458): its only mass is 1.21 gram, marked as a birth weight. Saunders, 1899, pp. 177–178: no weight."
+  }
+ ],
+ "doubts": [
+  "The clutch: Wikipedia’s sentence gives 3–5 eggs, the 1899 book 4–5. The page shows the article’s span with the book’s right under it. Wikidata’s litter size of 3.5 is a number with a fraction and is not shown.",
+  "Wikidata’s wingspan is 6 centimetre (its reference is a web page of the British Trust for Ornithology). It is not shown: it would be about half of the body length the article gives, and the game card prints 19 cm. No wingspan stands on the page, and no note says that none was found, since the item has one.",
+  "Wikidata’s only mass is 1.21 gram, marked as a birth weight; it is not shown, and the note says that no weight of a grown bird was found.",
+  "The book’s scientific name is Serinus hortulanus; today’s is Serinus serinus. The page tells the old name as the book’s.",
+  "The song: the 1899 book writes it out in letters. The page writes no sound out; it tells the song from the article only, and keeps the book’s passage out of its lines so that the letters stand nowhere on the page.",
+  "The map, Europe: the book has the bird through the greater part of Europe, and beside that gives narrower words in the same account (it bred no nearer to Britain than Luxemburg; Holland in autumn; a wanderer to Schleswig; a visitor to Britain). The continent is not filled; Luxemburg and Asia Minor are. Not sure: whether the greater part of a continent should fill the continent whole.",
+  "The map, Luxemburg: the book says the bird breeds no further off than Luxemburg. First filled as a breeding land; a second reader took the words for a limit of the range, so the land stays plain and the line under the map says so. Not sure: the words do tell that the bird bred there.",
+  "The map, Asia Minor: drawn as Turkey, all year, for the book’s resident. Only the book names it; it lies next to the lands of southern Europe that the article names, so it is filled.",
+  "The map, Holland: the book has the bird caught there almost every autumn (it names Blaauw for this), where it was rare before. First left plain as a visit of one season on passage; a second reader read that false, since the book does not say the birds pass through. Now filled as Lives, as the main part of the Netherlands, and the line under the map says how. Not sure: whether an autumn visit of this kind is a passage, which would leave the land plain.",
+  "The map, Sinai and Egypt: the book says only that the bird has been traced there; not filled. Egypt lies inside the area Northern Africa, which is filled for the article’s sentence.",
+  "The map, the article’s sentence: it names the south and the middle of Europe and North Africa. Southern Europe and Northern Africa are areas of the map’s set and are filled as Breeds, marked Wikipedia; the middle of Europe is no area of the set and stays plain. Not sure: whether North Africa should be drawn as the set’s Northern Africa, which reaches further south than the Mediterranean shore.",
+  "The map, the United States: the book says the bird was introduced there; not filled, and the line under the map says so."
+ ],
+ "status_read": []
+}

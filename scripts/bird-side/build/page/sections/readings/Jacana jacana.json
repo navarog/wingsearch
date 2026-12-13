@@ -1,0 +1,958 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Jacana jacana",
+   "fact": "l1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Long toes and long claws help this bird walk through plants that grow in water.",
+   "key_sha256": "d73882101ff22a1ba65e8b4ab5e7d1795533954a7e03c73c63873c11ec2477fb",
+   "note": "The source says long toes and claws 'help them walk […]'; 'plants that grow in water' is a plain rewording.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "l2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a wader of the jacana family: easy to see and not to be mistaken for another bird.",
+   "key_sha256": "8652cc85ea3b73ead7c3e56a19fd43ad3c30c52eed0ed0f1bdcbe041e1e350fb",
+   "note": "The source says 'a wader in […]' and 'conspicuous and unmistakable birds'; 'easy to see' renders 'conspicuous'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "l2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "14897a497456b6b05ac435ef2a99e728d57607341eb59c458ff720f86f833f8a",
+   "note": "Wikidata gives 'diel cycle: diurnality', with a source, which means active by day.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "l3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its yellow bill runs up into a red shield on the head, like a coot’s, and it has a reddish wattle.",
+   "key_sha256": "c726a48948486e444f6979943497fab1e0b43f670bb5cfd1c73f194e57a2bea8",
+   "note": "The source says 'yellow bill extends […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "l4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Dull blue-grey is the colour of the legs and the toes.",
+   "key_sha256": "31b8cefcaebf7143ae7d65d55411fedc2e0c184627aae3fe3e93571bea0cdf99",
+   "note": "The source says 'the legs and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "l4b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina gives the feet as olive.",
+   "key_sha256": "6ba58a305b3d82c478dd24a32160e20f6ce35b8798f41bbe7360e02cfbe557a9",
+   "note": "The book is Sclater and Hudson's 'Argentine Ornithology', 1888–89, which is in the 1880s, and it prints 'feet olive'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 17–23 cm",
+   "key_sha256": "7c355ab1fc0854a09844d0fc14d84642a68acea95c19cd39e67c4de3ceed43d4",
+   "note": "The source gives '17–23 cm […]'; number, unit and span match, and the source names no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "sz3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female is the bigger bird, as in most kinds of jacana.",
+   "key_sha256": "844bcdbe0ed7fc0f919679dc1ccd5816f255a51619a52a362758f41c06720ba5",
+   "note": "The source says 'Like the majority […]'; 'most kinds' keeps that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "sz4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A grown bird is mainly black, with a chestnut back and chestnut wing coverts.",
+   "key_sha256": "1a6c184a0315a275329492e9a1369921c2dcc85cf2f15697e72b9c819d503c48",
+   "note": "The source says 'The adults have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "sz4b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A young bird always shows some white; at first its whole underside is white.",
+   "key_sha256": "ffecf4db54e27d412014a1bb91930f7d49fe94b6473143f673361eb049ed752a",
+   "note": "The source says 'initially have entirely […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "hb1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "In the Plata district, an 1880s book on the birds of Argentina found it mostly in the marshes of the shore, though some birds bred inland.",
+   "key_sha256": "2ceea73e0df316b31e04fed412430e8f91024760a8bf9df32d6cc82eefa4aef6",
+   "note": "'for the most part confined to the littoral marshes, though some individuals are found breeding inland' is carried. But the book places this in 'the southern part of the Plata district', where the bird is migratory, and the line widens it to the whole Plata district.",
+   "rests_on": [
+    "nest1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "hb2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It feeds where plants float: its food is picked from them or from the top of the water.",
+   "key_sha256": "9e8a04708778eb35ba2021a011469479793a892d96e8277ca9e24191d486d9ac",
+   "note": "'picked from the […]' carries the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It eats insects and other animals without a backbone, such as ticks and molluscs; also small fish, seeds and roots.",
+   "key_sha256": "b7b4a434513d85a87a882b4a1b20162020f052a7b1b5246e3d39b89e3bdf368c",
+   "note": "'insects…, other invertebrates (e […]' matches the line, which only uses plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4 eggs",
+   "key_sha256": "ed210c8594e7457c997048740b9dcf29040645e12daa12178876f289beeb4cec",
+   "note": "'lays four black […]' gives 4 eggs, with no hedge in the sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-eggs",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The eggs are brown with black marks.",
+   "key_sha256": "b2c5d525ca7f11bc59db1c98e4ef4bc2e90e36ea311d1942fddc63267117b2d3",
+   "note": "'black-marked brown eggs' carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-eggs-b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 1880s book: shaped like a snipe’s eggs, with deep-brown spots on a pale yellowish-brown ground.",
+   "key_sha256": "e9750302c3cfc707408f8690c28346b27a092a3b6dcce63755c174190b964080",
+   "note": "'in shape like Snipe’s eggs, and have deep-brown spots on a pale yellowish-brown ground' matches. The book is dated 1888–89, so '1880s book' holds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-nest",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its nest floats.",
+   "key_sha256": "a2fcff2df9bdc49f6f8a9739c841303e37f2ced485385ee7b3be63114b8fe46e",
+   "note": "'in a floating nest' carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-nest-b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Near Buenos Ayres, the 1880s book found a simple nest of few materials, usually built on floating weeds.",
+   "key_sha256": "0c50ca392a11c773c0278f4cef9cdb65e3ab4d3e1492a22c23cede14c3ec568e",
+   "note": "'build a simple nest with few materials, usually on the floating weeds' is carried, hedge kept. The grounds say the birds arrive 'in Buenos Ayres' and pair shortly after; they do not say 'near Buenos Ayres', which the line adds.",
+   "rests_on": [
+    "nest2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-male",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is the male who sits on the eggs. He holds two of them between each wing and his breast.",
+   "key_sha256": "9cbd2ddfe3bc2a9fce688c70a92a732d87747465568ddad53ae4b9f989d4655b",
+   "note": "'The male … takes responsibility for […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-male-b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the 1880s book the male keeps guard some way from the nest and gives a warning cry when an intruder comes; the female then flies from the nest at once.",
+   "key_sha256": "4cc1c38a158cc9109e56d81bd04b45fc70a404fa53f221700466c218d86adf66",
+   "note": "'the male keeps guard at some distance from the nest, and utters a warning cry at the approach of an intruder; the female instantly flies from the nest' matches. The line only leaves out the rest of the sentence.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A female has several mates at once: as many as 4 or 5 males in her harem.",
+   "key_sha256": "4ea2f5ffb326f6a74ef88f03a34c20f1f603070ec4cfb5faacdf3f3b688cec3d",
+   "note": "\"forms harems of […]\" carries \"several mates at once: as many as 4 or 5 males\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "She helps to guard the nests of as many as four mates.",
+   "key_sha256": "f05f4a77d33cc054255c489e576e67031c5dfdbcd11abd2ff0c94a073801194c",
+   "note": "\"will help to […]\" is kept, with \"up to\" as \"as many as\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina: it flies fast, in a straight line and close to the surface, with quickly fluttering wings and frequent spells of gliding.",
+   "key_sha256": "5cb6f32c9e57e9b617cb6f626ae781ab4338d2068a5d41f6fb9231f8dc7a4b67",
+   "note": "The grounds give the book (Argentine Ornithology, 1888–89) and the words \"flies swiftly, in a straight line and close to the surface … wings flutter rapidly … frequent intervals of gliding\", which the line matches.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When several live together, the 1880s book says, they sometimes all stop feeding at one moment and crowd into a close group with quick, excited notes.",
+   "key_sha256": "1f54bc962844ddf86a03867a82f1522a401dfd91f21291735fde6c808a167dbb",
+   "note": "\"occasionally they all in one moment leave their feeding, and with quick excited notes, and clustering together in a close group\" is kept, with \"occasionally\" as \"sometimes\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Then all hold their wings stretched out: some flutter them fast, others move them slowly, like a butterfly sunning itself.",
+   "key_sha256": "21d7a9b6b41801243040c2a948e40c95a77e290d8d6c5c62d3c50c5b6899dcef",
+   "note": "\"all together holding their wings outstretched and agitated, some with a rapid fluttering, others with a slow-moving leisurely motion like that of a butterfly sunning itself\" carries the line.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "When someone comes near the nest, the 1880s book says, the parents hover about, now and then fluttering as if wounded, with a clamour of hurried, angry notes.",
+   "key_sha256": "59f2a46a03202299fe918d9ab3c026abc08ab9dc4b6a02254158094b96fd8882",
+   "note": "\"When the nest is approached the parent birds hover about, occasionally fluttering as if wounded … a clamour of hurried angry notes\" is kept, with \"occasionally\" as \"now and then\"; the 1888–89 book is rightly called an 1880s book.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "bh4b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its calls are noisy and rattling, and of several kinds.",
+   "key_sha256": "83738edc4c071473416eca9bdc867f91882754081ef2f31603d549705291e013",
+   "note": "\"produces a range […]\" carries \"noisy and rattling, and of several kinds\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book tells the range only by its two ends, and Venezuela is the northern one.",
+   "key_sha256": "90ab058067a11df5d408c0d2a04723ed96526a506197c6c37075523ad9ede06e",
+   "note": "\"South America from Venezuela down to Buenos Ayres\" gives the range by its two ends, with Venezuela the northern one.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book gives the range only by its two ends. Venezuela, the northern end, is filled whole. Buenos Ayres, the southern end, is a part of Argentina that the map cannot draw by itself, so Argentina is left plain; the continent between the two ends is not filled.",
+   "key_sha256": "499744374104d67938fdc4c7199376bc0a4e1e466460e371ab57cc6c0b3bfa0c",
+   "note": "The book's \"from Venezuela down to Buenos Ayres\" gives only the limits of a range, and by the rules such limit words are not drawn, yet the line says Venezuela is filled whole for them; T7 may also touch this, since the grounds do not show whether Venezuela is named outside the old book. Saying \"the continent between the two ends is not filled\" can mislead, because Colombia and Ecuador are filled for Wikipedia's words, and the reason given for leaving Argentina plain (a part the map cannot draw, T10/T11) is not clearly the one the map's list gives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "rg1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "East of the Andes it is found over much of South America; it also lives in the west of Panama and on Trinidad.",
+   "key_sha256": "76a275ed3b6f8cc427e45289da4342038ca990e816a5431e61fa9f0d5e5de2ed",
+   "note": "\"found throughout much […]\" carries the line, hedge \"much of\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "rg1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "No other jacana is spread over so large an area.",
+   "key_sha256": "6fb2af858ba4c972bef1287fb80bb8c4c7f85da71014872c532c5d4939164f5b",
+   "note": "The grounds say it is \"the […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "rg2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina gives its range as South America, from Venezuela down to Buenos Ayres (the book’s spelling).",
+   "key_sha256": "a83dd9acec9c5a1956be49107deda77c2ab86a535efe72d56c495c1dc270a343",
+   "note": "The grounds read \"South America from Venezuela down to Buenos Ayres\", from Sclater and Hudson, Argentine Ornithology, 1888–89. The source is an 1880s book on Argentine birds, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "rg3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the south of the Plata district it is a migrant, the book says: it comes from the north to Buenos Ayres early in October, alone or in small parties.",
+   "key_sha256": "3d71097c0714f5c278c79992859bcd9caf9c2a187f18a989cc7a7fc3940dd3d1",
+   "note": "The grounds say \"In the southern part of the Plata district the Jacana is migratory, arriving from the north in Buenos Ayres early in October, either singly or in small parties\". The line follows this faithfully.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "rg3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the way the birds seem to follow the course of the Plata; soon after arriving they pair and build.",
+   "key_sha256": "8baa7d48d379c1a12bda49da9e2436dc0f401c3dcbc5d8cedc32f28885147920",
+   "note": "The grounds say \"they appear to follow the course of the Plata\" and \"Shortly after arriving they pair, and build a simple nest\". The line keeps the hedge as \"seem\".",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the front edge of its wings it carries yellow spurs of bone. With them it can defend its young, and itself.",
+   "key_sha256": "c561321eff5ad0401333af128d7329e1a09757e092225dcff499d91a5285de79",
+   "note": "The grounds read \"yellow bony spurs […]\". The line matches, including \"can\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina: at rest the lovely pale green of the wings is quite hidden, and it shows suddenly when the bird rises.",
+   "key_sha256": "c83b4ce5f4b9850ae17d1082f9de1eabecc9a38d335d5445ba1e6da86c6039b1",
+   "note": "The grounds say the pale green \"is quite concealed when the bird is at rest\" and speak of its \"sudden display\" \"when rising\". The book is 1888–89.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It cannot fly far without a rest. The 1880s book tells that boys on the pampas sometimes caught one by riding after it on horseback until it dropped, worn out.",
+   "key_sha256": "67eec4d710b5a0c30422e90ca7f40b50e0d22e421c3057953b7c614f5636e341",
+   "note": "The grounds say \"so incapable of sustained flight\" and \"frequently alighting to rest\". Boys \"occasionally take them, pursuing them on horseback till the birds drop down exhausted\". The line's \"sometimes\" keeps the hedge of \"occasionally\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nm1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The name jacana is from the Tupi language: it comes from a word that means a very loud bird.",
+   "key_sha256": "0288a6c98c9fe3e5f225c5858d42cd39f55792dbb17d23277ee2a1a6a28e2dbf",
+   "note": "The grounds say \"comes from the […]'\". The line says the same.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nm2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina calls it the Common Jacana, with the scientific name Parra jacana.",
+   "key_sha256": "fc775046ec5bed3d547abdd0183487e7b23f66192b1d85d6c74e7328b81b4d1e",
+   "note": "The grounds give \"PARRA JACANA (Linn.). (COMMON JACANA.)\" from Argentine Ornithology, 1888–89, which matches the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nm3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Six subspecies are known; J. j. jacana is found most widely.",
+   "key_sha256": "05e7eb7f126f782eb9a3b4a32ede1791cc879932678c74dcf701629a062f901a",
+   "note": "The grounds say \"There are six […]\". \"Found most widely\" is a plain restatement of \"most widespread\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nm3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The birds of northern Colombia and western Panama are black where the others are chestnut.",
+   "key_sha256": "d6c3af8ef3ad4d9d0ac868eed9ce9d8c5b509303de1e6c6b4ad82449af526d8a",
+   "note": "The grounds say that J. j. hypomelaena […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight of the grown bird. Read for it: Wikipedia, “Wattled jacana”, the revision of 23 November 2026: no sentence gives a weight. Wikidata, item Q856201: one mass, 9.7 gram, marked as a birth weight. Sclater and Hudson, 1888–89, vol. 2, pp. 163–165: no weight.",
+   "key_sha256": "7a304388aecb26a49e4536035b02c626507c12a15096b2fb452ec7d1de43ee59",
+   "note": "No sentence, list, table, caption or box entry of the article gives a weight. Wikidata's only mass is 9.7 gram, marked as a birth weight, and the book's description gives length, wing and tail but no weight."
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Wattled jacana”, the revision of 23 November 2026: no sentence speaks of a threat or of the bird’s numbers. Wikidata, item Q856201: the status alone. Sclater and Hudson, 1888–89, vol. 2, pp. 163–165: nothing of the kind.",
+   "key_sha256": "bd1204c47db3cc7f5be3d2254c12b205268a775c41e665e310db78f5a4ff08d7",
+   "note": "No part of the article speaks of a threat or of numbers rising or falling; the box gives only \"Least Concern (IUCN 3.1)\", which is a status. Wikidata has P141 alone, and the book passages say nothing of the kind."
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The two sources do not agree: the old book’s length lies above the article’s span.",
+   "key_sha256": "61cefb027a1980a02d6dfe9946036c95bcff74ec85aea64334d0d1d2a4543f73",
+   "note": "The book's \"length 10·5 inches\" is 26.7 cm, which lies above the article's span \"17–23 cm\", so the two sources do disagree.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The beetle and the cricket pictures are stand-ins for Wikipedia’s words “beetles” and “crickets”.",
+   "key_sha256": "80910cf32d4d38ba1a4fe9295936367854f274aaabd590c3b4515e892eff9f06",
+   "note": "Both the picture under \"beetles\" (flying-beetle) and the picture under \"crickets\" (cricket) are held against the word as \"stand-in\". The seeds picture \"fits\" and is rightly not named.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “South America”, and the map does not draw it: the book gives the continent only as the stretch between two ends; the whole continent would be more than its words carry.",
+   "key_sha256": "912e2c40d1b71d1c40f18262800360a599df9bd10ab63322d20f1251396ed5c4",
+   "note": "\"South America from Venezuela down to Buenos Ayres\" gives the continent only as a stretch between two ends, so filling the whole continent would claim more than the words carry. Leaving it undrawn goes against no ruling (T1, T7).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “down to Buenos Ayres”, and the map does not draw it: the southern end of the range, and a part of Argentina that the map’s set does not have by itself; Argentina is left plain.",
+   "key_sha256": "d24ea889394ebce36c06c50d74c6fd60484d9c22ec56ed8b15e5360c2f85b96b",
+   "note": "\"down to Buenos Ayres\" is a limit of the range, which is not drawn, and Buenos Ayres is a part of Argentina. No article sentence names Argentina (only a list entry and a caption do), and T7 and T10 leave such lands unfilled, so \"Argentina is left plain\" fits what is told; the grounds do not show the map's Argentina directly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the southern part of the Plata district”, and the map does not draw it: a district, not a land; no area of the map’s set has that name.",
+   "key_sha256": "45b16323c7c0688314dc8abb9231d5f7d3d6f31b5a873184d529fc597f435baa",
+   "note": "\"In the southern part of the Plata district the Jacana is migratory\" names a district, not a land. No area of the map's set bears that name, and T10 leaves a part the map can't draw unfilled.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the course of the Plata”, and the map does not draw it: a river, not a land.",
+   "key_sha256": "6d8bb5deaba42d259b8f5289b5e94f6313fe3e60d788d7504d59c03bc8b5782a",
+   "note": "\"they appear to follow the course of the Plata\" names a river, and a river is not a land of the map.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the pampas”, and the map does not draw it: plains, not a land; no area of the map’s set has that name.",
+   "key_sha256": "a9929c05a8cdedc9d2e88600953c6bd2e49c6a26594c2061f6e55a441407cc5e",
+   "note": "\"boys on the pampas occasionally take them\" names plains, and only in passing; no area of the set has that name.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "Venezuela is filled from a book of 1888–89, which tells the range only by its two ends. Panama, Colombia and Ecuador are filled whole for sentences of Wikipedia’s that name only the west or the north of them; Trinidad is filled for the first line below. The rest of the continent east of the Andes, where that line also places the bird, is not drawn: the sources do not name its lands one by one.",
+   "key_sha256": "9cba531cb1b6585e33b5295ac1757fac2750b126344d1526d043039b73755f99",
+   "note": "Each claim matches the grounds and T8/T11. Venezuela is filled from the 1888–89 book, which gives only the two ends of the range. Panama, Colombia and Ecuador are filled whole for 'western Panama', 'northern Colombia' and 'western Ecuador'. Trinidad comes from the first sentence. The rest of 'much of South […]' is not named land by land and is not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Venezuela” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Venezuela down to Buenos Ayres”. The legend’s word rests on: The book tells the range only by its two ends, and Venezuela is the northern one.. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e3fe21277fb1fa514b31a0b025337a13dfaaa7c349b6561fa0eb5a0ef9389bbc",
+   "note": "'from Venezuela down to Buenos Ayres' gives Venezuela only as the northern limit of the range, as the legend's own reason admits ('the book tells the range only by its two ends'). Limits are not filled under the rule, and the other end, Buenos Ayres, is left undrawn for that reason.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "450726e3aff2c17d0185e41970b44dd5394f8b39409e9f6566c77a4b1535c82d",
+   "note": "'found ... as well as […]' names a part of Panama as a place of the bird. T11 lets a writer fill the land whole for a named part.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3c3c9c914a928c319de7757676e8274f88aeb587cbeab4d0e7e88043f46e9cd4",
+   "note": "'as well as […]' names Trinidad as a place of the bird with no hedge. T12 shows only the main part is filled and Tobago is left apart.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e20abdd2c32010f6f2512155341df9a117810bd64a82f562edb9bec9b835e9dc",
+   "note": "'J. j. hypomelaena […]' speaks of plumage. It names Colombia only in passing as the home of a subspecies, so it is unclear whether it carries the fill. T11 would allow a whole fill for a part.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d4b11f4080c275a674eee44e68ec52766fe047a1fe2952da64ce163bc8954580",
+   "note": "'J. j. scapularis […]' names Ecuador only in passing, in a sentence on plumage. Per T13 the filled area also holds the Galapagos Islands, which 'western Ecuador' does not cover.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The long toes",
+   "key_sha256": "0dbc954d16534761730e0ad73a7d88cabc552aed6379bd53d4ef2103ea7207b6",
+   "note": "The sources say 'long toes and […]' and 'very long toes', so the title is carried by what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P9566",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "In an 1880s book",
+   "key_sha256": "c655df762ce28617bb8eb7ab6fac20b7a930cbf52358f30a656e7f29ccd4e738",
+   "note": "The book is of 1888–89, so 'an 1880s book' fits. 'length 10·5 inches' is 26.7 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article",
+   "key_sha256": "20248a5e112b33afadb182cdd999825a0d01d89c701308f3e4aac2dec20abbc5",
+   "note": "Wikipedia's sentence 'They are 17 […]' is the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 1880s book",
+   "key_sha256": "346e4047f16b3e368c65b6e77deac2425c4dd2e8d81d9759da919d7c8961f8b0",
+   "note": "Sclater and Hudson, 1888–89, gives 'length 10·5 inches', which is 26.7 cm, so 'The 1880s book' fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "db221bdb85f44acf5082434784c5cb7258c6802f37b8aa60324b5ea7b09497d9",
+   "note": "The title fits what stands under it: the lengths (17–23 cm; 10·5 inches), 'the females are […]', and the adult and young plumage. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book says:",
+   "key_sha256": "19806de6f779a4753459cc43f7c442c707e958a97ae0b94a426dbbcf774047ae",
+   "note": "The quotation is from Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, which is a book of the 1880s. It does say 'The eggs are four'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "hb1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "In the southern part of the Plata district, where it is a migrant, an 1880s book on the birds of Argentina found it mostly in the marshes of the shore, though some birds bred inland.",
+   "key_sha256": "5d8a5599a18581b37def26ccc833549845ee0ee872af169175c1b7c3caef694f",
+   "note": "The book says that in the southern Plata district the bird is migratory, and that \"though some individuals are found breeding inland, they are for the most part confined to the littoral marshes.\" The line keeps the hedge (\"mostly\", \"some\"), and the 1888–89 book fits \"1880s\".",
+   "rests_on": [
+    "nest1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "ns-nest-b",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Soon after the birds arrive in Buenos Ayres, the 1880s book says, they build a simple nest of few materials, usually on floating weeds.",
+   "key_sha256": "0f695bd224b20f00a99f2502e7d0f34e88a09caaace7ebf510a3bb90cc91d5d1",
+   "note": "The book says \"Shortly after arriving they pair, and build a simple nest with few materials, usually on the floating weeds.\" The arrival it means is the one \"in Buenos Ayres early in October\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "nest2",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "The 1880s book fills nothing on this map. It gives the range only by its two ends, Venezuela and Buenos Ayres, and the ends of a range are not drawn; the district, the river and the pampas that it names are no lands of the map. Panama is filled whole, though Wikipedia’s sentence names only its west.",
+   "key_sha256": "a4de9c53290a68d72cd3166901d0f3770f4992ab9ff2d72e784e02668a1108c0",
+   "note": "The book fills nothing, \"from Venezuela down to Buenos Ayres\" gives the range by its ends, and filling Panama whole for \"western Panama\" is allowed by T11 with the line saying so. But on p. 164 the book also names Buenos Ayres as the place the bird arrives at, pairs and nests, so \"the ends of a range are not drawn\" is not the whole reason it is unfilled.",
+   "rests_on": [
+    "range1",
+    "voice2",
+    "nest1",
+    "habits1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “from Venezuela”, and the map does not draw it: the northern end of the range, named only as a limit; the ends of a range are not drawn.",
+   "key_sha256": "d51ba55dc0a69b55147795a759ee467cb60f6b59ca46a98cf148bd3f6f61d29f",
+   "note": "In \"South America from Venezuela down to Buenos Ayres\", Venezuela is named only as the northern limit of the range. Words given only as a limit are not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s alone: Panama, whole though the sentence names only its west, and the island of Trinidad. The far larger part of the range, on the continent east of the Andes, is not drawn: the sources name no land of it one by one. Venezuela and Buenos Ayres, which a book of 1888–89 names, are named only as the two ends of the range and are not filled.",
+   "key_sha256": "eaf22663082cbdbb05cdd8ddb73daf5e459a94de0b0047f6ef6674286968e458",
+   "note": "The fills match \"western Panama and Trinidad\" (Panama whole, as T11 allows with the line saying which), and the continent is named only as \"much of South […]\". But the same book elsewhere names Buenos Ayres as where the bird arrives and nests, so \"named only as the two ends of the range\" may say too much of it. This item's grounds give only p. 163.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "The 1880s book fills nothing on this map: Venezuela is named only as the northern end of the range, and Buenos Ayres, where the book has the bird arrive and nest, is a part of Argentina that the map cannot draw by itself. The district, the river and the pampas that the book names are no lands of the map. Panama is filled whole, though Wikipedia’s sentence names only its west.",
+   "key_sha256": "a40c79384cac279aaa6eb024102a8fa880e920b267f2b53394d73226d7b14d00",
+   "note": "The map fills only Panama and Trinidad (main part), both from Wikipedia's sentence. The book's 'from Venezuela … down to Buenos Ayres' is a limit of range, and 'arriving … in Buenos Ayres' with 'Shortly after arriving they pair, and build a simple nest' carries the arrive-and-nest claim; leaving that part unfilled, with the words under the map, follows T10/T11. Filling Panama whole for 'western Panama', with the line saying so, is what T11 allows.",
+   "rests_on": [
+    "range1",
+    "voice2",
+    "nest1",
+    "nest2",
+    "habits1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Jacana jacana",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s alone: Panama, whole though the sentence names only its west, and the island of Trinidad. The far larger part of the range, on the continent east of the Andes, is not drawn: the sources name no land of it one by one. A book of 1888–89 names Venezuela only as the northern end of the range, so it is not filled; Buenos Ayres, where that book has the bird arrive and nest, is a part of Argentina that the map cannot draw by itself, and Argentina is left plain.",
+   "key_sha256": "04472de509afcea947cc635f0817bbc41503ce11f269cafffa49e66e9f75c94e",
+   "note": "The legend fills only 'western Panama' (as Panama) and 'Trinidad' (main part, T12) from the one Wikipedia sentence. The note admits that the map shows far less than 'much of South […] T8 keeps. The 1888–89 book's Venezuela is only the start of 'from Venezuela down to Buenos Ayres', and leaving Argentina plain for the Buenos Ayres arrival and nesting follows T7/T10/T11.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s1",
+    "range1",
+    "voice2",
+    "nest1",
+    "nest2"
+   ]
+  }
+ ]
+}

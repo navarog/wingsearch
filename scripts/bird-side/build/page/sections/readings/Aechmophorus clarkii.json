@@ -1,0 +1,960 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the 1980s, people took this bird for a pale form of the western grebe.",
+   "key_sha256": "799bffa294a8ea6d3b01ea2617d8141363f5773b21d59f74ef948a3e7281f663",
+   "note": "'Until the 1980 […]' carries the line; 'people took this bird for' only restates 'it was thought […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two are alike in how big they are, where they live and how they behave.",
+   "key_sha256": "fc42d3ee3fbd2a92962f6e6cad2c64376cde841b1a059c8bc2832e0414858ec7",
+   "note": "'which it resembles […]' is the line in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is paler than a western grebe’s, and the white of its face reaches up above the eyes, not just below them.",
+   "key_sha256": "6d74be5fc1726849a5c9d1dbf464c0c0398a6c0265cc621cb1ccda3a335a092c",
+   "note": "'an overall paler […]' and white 'extends above the […]' match the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead2m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States Clark’s grebe has a bill of bright yellow, and the western grebe a greenish-yellow one.",
+   "key_sha256": "d05bd486d5feaf8d0de2afda6d4b1a4d7d4b7223209e1a7eb27cf81a9d191f76",
+   "note": "'bright yellow in […]' matches the line, and the line keeps the limit to the US.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study of 1979 watched pairs courting and nesting. Pale and dark birds were together much less often than if they had paired by chance.",
+   "key_sha256": "471440ee570333e0b513cd9f30350c4cd54d03d3b6e86f671d4f37053f05b8df",
+   "note": "'A study in […] ... courting or nesting' supports the study's year and what it watched. 'much lower than […]' matches 'much less often than if they had paired by chance'.",
+   "rests_on": [
+    "wp:History/p6/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "lead3m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, the two can breed with each other, and birds that look in between are known.",
+   "key_sha256": "e264e44a84aa2b8d670adb90353facca683ac763231da5a3054fb3bc166066b7",
+   "note": "'The two taxa […]' and 'Intermediates between the […]' carry the line.",
+   "rests_on": [
+    "wp:History/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size: 56–74 cm",
+   "key_sha256": "6f9a774d56efb11574673f2695bf4cc183486785baa7ec4569833ff22ad9100d",
+   "note": "'the species ranges […])' gives the same number, unit and span, and the sentence also calls it size.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "wingspan",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan: 61 cm",
+   "key_sha256": "fc884a4e9a537b7a42e240ff5512d1042a8d80e1d45ffcdabb76fb4607021c66",
+   "note": "'with a wingspan […])' gives the same figure, and it is called a wingspan.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 720–1,260 g",
+   "key_sha256": "35ee7dfc542f12134b63789d5fa874fcad758662e0c355048e3051cbfd337879",
+   "note": "'a weight range […])' gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its neck is long and slender.",
+   "key_sha256": "373574da122858d9ee617fc65939206b3bea02b7edc8252cddc8e3753bed80da",
+   "note": "'The grebe has […]' says what the line says.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "look1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look nearly alike. What tells them apart best is the slight crest of the male’s head.",
+   "key_sha256": "32abd1db6c42b9dd7f29694b9f0f91dbc6517e0599ea81f759b169ea01990ff2",
+   "note": "'There are few […]' and 'the most notable feature ... is the presence […]' carry both sentences.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs water that gives it food and shelter. Usually that is a lake or a suitable wetland.",
+   "key_sha256": "4de33bb11d868a2547343d887a0c299913df59b9986a4cb579091e7e528b0b37",
+   "note": "'require bodies of […]' keeps the hedge 'usually'. Leaving out the tree cover is an omission, not a fault.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where it breeds it tends to choose larger waters, and the birds gather in big flocks.",
+   "key_sha256": "c0c6b29032e626631ccefdf6158839395dd7ead0729568f5d347a69b78d430c7",
+   "note": "In the source 'tend to' governs both 'favour larger bodies […]'. The line keeps 'tends to' only for the choice of water and states the flocking flatly. It also drops 'In the US […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dives for its food, and small fish are what it likes best.",
+   "key_sha256": "9a406e10603c6978924e9b66ea3f9e56fd17223e84afbcf9a55d6b3229791ef4",
+   "note": "'while diving and […]' carries both the diving and the liking for small fish.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats many other things, as long as they fit its bill: insects, salamanders, crustaceans and polychaete worms.",
+   "key_sha256": "56a65d187aeb9475ed8147483c792cb94eb587eda017dff898bd103f1336325d",
+   "note": "'a wide variety […]' carries the line.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 20th century it passed for a fish specialist, because of what its pellets and stomachs held. By 1962 it was shown to be an opportunist that is less picky than people had thought.",
+   "key_sha256": "35f1cfc564e0973cc6544a5a53503fbf3d5171045b5dbd99279ad97f1618d024",
+   "note": "'Thought to be […] ... an opportunist ... less picky ... than previously imagined' matches the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1979 study found that each of the two grebes prefers to nest beside its own kind.",
+   "key_sha256": "afa7cf5494e2ab66c2f8152f1734cc1461c5d7406d2dba33dfdf030ceea16c7a",
+   "note": "'A study in 1979' and 'It also found ... the taxa preferentially […]' carry the line.",
+   "rests_on": [
+    "wp:History/p6/s1",
+    "wp:History/p6/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "nest1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are found in the same colonies, but a colony is mostly of one kind or the other.",
+   "key_sha256": "4116525c2b4c9f74906eb69e356f6aa38c92485f1922b9660c5eb4fee8f8b298",
+   "note": "'occurs in the […]' carry the line. 'Mostly' matches 'in large part'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:History/p6/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the young hatch, a male stays with his mate for a few weeks at least.",
+   "key_sha256": "1f22d5df3a28ca37ee943ac065013a0057c96d6d70bffd96ca8985260d6fc738",
+   "note": "'stay with their […]' matches the line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before the birds choose a partner and mate, they court in two ceremonies. One is called the rushing ceremony, the other the weed ceremony.",
+   "key_sha256": "d819ff9d13aab85665c59b6a59043e6ce812dcaa1391050ca27fdbd843810cb9",
+   "note": "'two courtship ceremonies […]\"' matches the line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first is a string of shows and dances with the partner. In the second, one bird offers the other a bundle of weeds; the dances are different then.",
+   "key_sha256": "f0dc1df331ef24bcbb047e3d20108aecf988d85c1a4509e4d66404df55212080",
+   "note": "The grounds say 'a sequence of […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The courting takes place on the spring migration and soon after the birds reach their breeding grounds.",
+   "key_sha256": "7049e7b760ef6d301b3691228c64781176f50d8e0dac0753fd9f0db0dec762ea",
+   "note": "The grounds say 'during spring migration […]', and the line says that.",
+   "rests_on": [
+    "wp:Reproduction/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court2m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The western grebe’s display is just as elaborate: it is the same one.",
+   "key_sha256": "34d1bb8dcfeb78e489e2d96d465829a3c6fb8d075b61556a1460622f82986585",
+   "note": "The grounds say 'the same elaborate […]'. The line says the western grebe's display is the same elaborate one, which adds nothing.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males without a mate far outnumber the females, so in the end it is the female who decides whether a pair mates.",
+   "key_sha256": "c05b455d5d57078a36d096eea87b22cd53accf50be05b8e38ed84cdfa2e308da",
+   "note": "'Unpaired males far […]' and 'the final decision […]' carry the line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "court3m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird seems to keep to one mate, but perhaps only for one season, as far as is known.",
+   "key_sha256": "6c0ba0e0d7e7f7f10d7f18e77d865ca3f06dda4e64815cb926d9c98e94bb4e9a",
+   "note": "The line keeps the hedges of 'appear to have […]' as 'seems', 'perhaps' and 'as far as is known'. Leaving out 'semi' is covered by the one-season hedge.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Arizona, California and Nevada are each filled whole, though the sentence adds in brackets the valley of the lower Colorado River. Sonora is filled whole, though the sentence follows its coast only as far as the south of the state.",
+   "key_sha256": "155fbf85c1991a5ce3d68c7d2ec8ff022b037c45ca8e20edffa3cecf7e804abc",
+   "note": "The legend fills Arizona, California and Nevada whole under All year, and the sentence does add '(the Lower Colorado […])'. Sonora is filled under Lives, and the sentence does say 'along the coast […] line truly says what the map does, and filling a land whole for a named part is allowed (T4, T5, T11).",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds inland, on big lakes in the west of North America, and spends the winter on the Pacific coast.",
+   "key_sha256": "a67736c6f943bef9709e2cfb33788af8888c663d51a5b2acc3dd090731e235f1",
+   "note": "The grounds say it 'nests on large […]', and the line says that.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local groups stay all year in Arizona, Nevada and California, in the valley of the lower Colorado River, and also in central Mexico.",
+   "key_sha256": "6a9e593006b84b4e63d11d5e4655713069424c97c7c16161243492e09e2e5a8f",
+   "note": "The grounds say 'local populations year […]', and the line says that.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "British Columbia and Saskatchewan are as far north as it goes. It breeds across a large part of the west of Canada and the USA, between British Columbia and Texas.",
+   "key_sha256": "e3ae816efa27a8f30bfb94ffd873574b2d8a2b8af4b0d495da42e7d6c6b7feab",
+   "note": "The grounds give 'reaching as far […]' and 'breeding is done […]'. The line says no more.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range2m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps out of the cold: central USA and Canada have it only in summer, when it breeds.",
+   "key_sha256": "1e9f778c719e49215c3206a6b90bb2a7e909f01f87aa0b41edf4d019fa3f75c5",
+   "note": "The grounds say 'They avoid the […]', and the line says that.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico its range runs south in two strips. One follows the Pacific coast through Baja California, then over the gulf down to southern Sonora. A second strip is inland and higher: it starts at the Big Bend region and runs down central Mexico’s mountains.",
+   "key_sha256": "27b03d1cb119aa45cc2ecd5e12a56f02e736f19643a302f94a0df306a41cb62e",
+   "note": "The grounds give \"two streaks southward\": one \"along the Pacific […]\". The line says only this.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "range3m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The inland strip has the most birds at its southern end, between Jalisco, Puebla and the north of Oaxaca. There the range stops suddenly.",
+   "key_sha256": "25cc86f783f81e1d8fc4cbf6fbf1780be41e851df2955f5a910a18f5b93ae158",
+   "note": "The grounds say \"with the highest […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "fun1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to an order of birds that is related to flamingos.",
+   "key_sha256": "45953d2784fddb1be378ae891c803495c579594f23b8a690a9cecf1e771e30af",
+   "note": "The grounds say \"in the order […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "fun2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A global biodiversity database holds almost 100,000 records for this bird.",
+   "key_sha256": "bc4c4d0db9388eaa8f43c31020eca9bf887e16d77ea0506b0b9758f2285451e5",
+   "note": "The grounds say \"almost 100,000 records […]\". The hedge \"almost\" is kept.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "fun2m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not one of them is from south of northern Oaxaca, in Mexico.",
+   "key_sha256": "595a4dd50492302e6bf97a374e88bcfd71b055343fc272030f6f53e46e16a231",
+   "note": "The grounds say \"there are zero […]\".",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both its English name and the word clarkii in its scientific name honour John Henry Clark.",
+   "key_sha256": "08ee5d999a898c4790d6e650c2a284a90b5344f0a6dff16b5d5a760bc4822af4",
+   "note": "The grounds say \"The 'Clark' of […]\".",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name1m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He was an American surveyor of the 19th century, and a naturalist and collector too.",
+   "key_sha256": "10338e3c651ab201f97059ffd8ab9033f01dfca502f92bce11959ce0ff60f3ba",
+   "note": "The grounds say \"a 19th […]\".",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aechmophorus, the name of its genus, is put together from two words of Ancient Greek. It means bearer of a spear point.",
+   "key_sha256": "60d4ca6045c5ef416640cabe1e7baf00540cacfb7919719fd838888e5e1fc8ad",
+   "note": "The grounds say the name comes from the […]'\".",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name2m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That points to the bird’s long bill, which is like a dagger.",
+   "key_sha256": "e970b8f1fbceba79373bb26b8f1ebb84b41f08051ee5904373f577a583c4a9b9",
+   "note": "The grounds say the name is \"referring to the […]\".",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Mexico know the bird as achichilique pico naranja.",
+   "key_sha256": "1e159cbe110639ecc0b1ddbb918b920b72ac41d8ae79ec1f883c2ae9ca26c555",
+   "note": "The grounds say \"In Mexico, it […]\".",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name3m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its look-alike, the western grebe, goes by achichilique pico amarillo there.",
+   "key_sha256": "eb48999d6ef04fcb555b498578c0e8884002fdf79b8995a9fba4735ed8162770",
+   "note": "The grounds say that in Mexico 'the western grebe […]'. 'There' stands for Mexico.",
+   "rests_on": [
+    "wp:Etymology_and_common_names/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George N. Lawrence was the first to describe it, in 1858, as a species of Mexico and California. He called it Podiceps clarkii.",
+   "key_sha256": "e351ccdb0753bf0ea7d121672eb95bdec1bcb254ec3467f3f1e8ff4fc921b9ef",
+   "note": "The grounds say that in 1858 it 'had first been […]'.",
+   "rests_on": [
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "name4m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dickerman moved it to the name Aechmophorus clarkii in 1963.",
+   "key_sha256": "9bff3d8bf6e54d6748250b0824d805c80d232ae83cafd7cc9ab0b36d81cfec6e",
+   "note": "The grounds say that 'Dickerman in 1963 … moved Lawrence's Podiceps […]'.",
+   "rests_on": [
+    "wp:History/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "noclutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia’s article as it stood on 28 May 2026, with its lists and its box. Wikidata’s item Q432327 has a litter size of 3.5: a count with a fraction, which a page does not show.",
+   "key_sha256": "211be37cc4ac9c8cb70231f6c8ee481b92a77084f88a5881507e7660c278a5aa",
+   "note": "No part of the article gives a number of eggs; the caption names only 'Two chicks' on a parent's back. Wikidata P7725 does give litter size 3.5, as the line says."
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "nothreats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia’s article as it stood on 28 May 2026: no part of it speaks of threats or of protection.",
+   "key_sha256": "7750f6a3246fc41f86d91e2f96a144c46c9d8b55fa8baae2057c870ff3dcf8d8",
+   "note": "No sentence names a threat or a protection, but the box gives 'Conservation status | Least Concern (IUCN 3.1)'. That speaks of the bird's threat level, so 'no part of it speaks of threats' is open to question."
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s alone, and only where a sentence names a land that the map can draw, so it shows less than the lines below say. The breeding range in the west of Canada and the USA is not drawn: British Columbia, Saskatchewan and Texas are named only as its ends and would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "d3320003deb176343bd90a17e8f45a1adc6b999afa627348a8ba2e52ceb0483b",
+   "note": "Saskatchewan is named only as the northern limit of the distribution ('as far north […]'), not as an end of the breeding range ('from British Columbia […]'), so the reason given is loose. The lead's breeding words 'western North America' have a list entry (T2, Western N. Am.; not the owner's ruling, judged by it all the same), so 'only where a sentence names a land' does not fully say why the breeding range is undrawn.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Arizona”, “California” and “Nevada” are filled and listed under “All year”, for these words of Wikipedia’s: “California, Nevada, and […] page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "93e3e1526789e6787952ad22299bdda5fd8e960d0ffc4b8a9a3bab4a60a0370c",
+   "note": "The sentence reads 'maintains local populations […])', which carries 'All year'. Filling the lands whole for a named part agrees with T5 and T12.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Lives”, for these words of Wikipedia’s: “Baja California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8dd7b5d5b707313a6d688789ce93b6930dd925a70d68ce8ae96339efac1b5229",
+   "note": "The words 'along the Pacific […]' put the bird's range in Baja California, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sonora” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sonora”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "19bed28f6a6b8293f359e33249f7641d46f09968959e75aa2046c20ae5b16515",
+   "note": "The words 'across the gulf […]' have the range run along Sonora's coast, not only end at it, so Sonora is a place of the bird and 'Lives' fits.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pale look-alike",
+   "key_sha256": "f8cc1c147f858760abeab1b9d7b38388b1e98936450f6a926578e9d3ae035aeb",
+   "note": "The grounds carry the title: 'thought to be […]' and 'an overall paler […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:History/p6/s1",
+    "wp:History/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size",
+   "key_sha256": "bbc16b7f821589719413edcc0bba07f74b9133ec5485802696953aabb284ec76",
+   "note": "The sentence says the species 'ranges […])', so 'Size' names the figure as its source does.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan",
+   "key_sha256": "b9b804f0393d872e03be028133720fda9ac6dcf177f305eb12d078b471e35293",
+   "note": "The sentence gives 'a wingspan of […])', so 'Wingspan' is the right name for 61 cm.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f20480ac5754c46c0ecdc90e94709836ed3e5fd8413cab2106b029a902405e63",
+   "note": "Everything under the title is size, wingspan, weight, the 'long, slender neck […] sexes' looks ('slight crest on […]'), so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship and calls",
+   "key_sha256": "665692b9a97b98f8c4b5bdba7f7c7b6db0ef4020473a777c254cb8ac3d2f5733",
+   "note": "The lines under the title cover the courtship ceremonies, mating and pairing, and the courtship 'advertising call' ('a single, extended kreeeed'), so 'Courtship and calls' fits what stands under it.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s9",
+    "wp:lead/p3/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s1",
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To breed in the USA and Canada, the grebes tend to pick larger waters and to gather there in big flocks.",
+   "key_sha256": "acf9704ea5d03e9f015b058decc2a8592faa8f8b33e4f89e8cea5a1304496737",
+   "note": "The ground says that in the US […], for breeding, the grebes \"tend […]\". The line keeps the hedge \"tend to\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "nothreats",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia’s article as it stood on 28 May 2026, with its box: the box gives a status, and no sentence names a threat to the bird.",
+   "key_sha256": "cfff569afa96c588764e2a1c97f24113c7ee58f8d2b52c506c31592e76d04ab6",
+   "note": "No sentence, list, caption or box row of the article names a threat to the bird. The box gives only \"Least Concern (IUCN 3.1)\", as the line says."
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. By the list of ruled words, the opening’s words western North America would fill Canada and the main part of the United States whole. They are not drawn so here: other sentences name single provinces and states of the two lands, and a land whose parts are named is filled in those parts only. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "9c96861aa031eba41f4e9935e54caf2eedd8b69bb292436dc25501ba46a98adf",
+   "note": "Most of the line matches the map (\"Lives: Baja California, Sonora. All year: Arizona, California, Nevada\"; no breeding fill) and T2's entry, which says \"Western N. Am.\" fills Canada and the main part of the United States whole; BC, Saskatchewan and Texas also stand only as limits (\"as far north as\", \"spanning from … to\"). But the reason given, \"a land whose parts are named is filled in those parts only\", goes beyond T6, which rules sentence by sentence: \"where a sentence names parts, fill the parts; where it names only the land, fill the whole land\". The sentence \"nests on large […]\" names no parts, so the line may misstate the ruling (T6, T2).",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. By the list of ruled words, the opening’s words western North America would fill Canada and the main part of the United States whole. This page does not draw them so: that would colour the two lands from coast to coast, while the lines below speak of their west and name single provinces and states. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "4e18018fb3066dd2a148f02411a2b626eb37df45a763a849f8d607f13827798b",
+   "note": "The map has no Breeds fill, only Lives: Baja California, Sonora and All year: Arizona, California, Nevada, so 'the breeding range is not drawn' and 'Mexico is filled in two of its states only' hold. T2's 'Western N. Am.' entry does fill Canada and the US main part whole, and I judged by it although it is not the owner's ruling. Leaving those lands unfilled goes against no ruling (T1: no ruling asks that every land be drawn), and the line says the map shows less. BC/Saskatchewan ('as far north as') and Texas ('from British Columbia […]') are rightly called ends of the range. The line does not name central Mexico's year-round birds, but its general 'shows less' covers that.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Arizona, California and Nevada are each filled whole, though the sentence adds in brackets the valley of the lower Colorado River. Sonora is filled whole, though the sentence follows its coast only as far as the south of the state.",
+   "key_sha256": "f4bbc3e0c81d56e338ff5af12a68cacccb0eb3593334623bf38f632605f4a68d",
+   "note": "The sentence does add \"(the Lower Colorado […])\" after \"California, Nevada, and Arizona\", and the Mexico sentence runs \"along the coast […] legend fills all three US states whole under All year and Sonora whole under Lives, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. By the list of ruled words, the opening’s words western North America would fill Canada and the main part of the United States whole. This page does not draw them so: that would colour the two lands from coast to coast, while the lines below speak of their west and name single provinces and states. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "95a92732055533b53f7d5928b24b11efbb8ae85c19b6c573c587b2aa978ee152",
+   "note": "The map holds only Lives (Baja California, Sonora) and All year (Arizona, California, Nevada), so the breeding range \"from British Columbia […]\" is not drawn. Under T12, an unruled reading that the line rightly calls the list of ruled words, \"western North America\" would fill Canada and the US main part, and the line's reasons for not drawing it are statements about the page, which T1 allows. The grounds do not show that the nesting sentence is the opening one, but nothing goes against it.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “All year”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ae60898111be68e763e9ee160414a2851f11ffe51e49ed716d958c49bd6cd1b1",
+   "note": "\"maintains local populations […])\" carries All year, and filling the land whole for a named part is allowed by T4 and T11. If the bracket is read as a part, T11 allows the whole fill; if the land alone is named, T5 asks for it.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “California” is filled and listed under “All year”, for these words of Wikipedia’s: “California”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6dc1030ada92c3f0c98d0be0edc4edb90d02bbb886e94e3caa01dab6cdcd1dae",
+   "note": "\"year-round in California\" carries All year. Whether the bracket \"(the Lower Colorado […])\" qualifies California or only Arizona is unclear. Either way a whole fill is right: by T5 if only the land is named, by T11 if a part is.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Nevada” is filled and listed under “All year”, for these words of Wikipedia’s: “Nevada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "61391629cd90a9498b31c29c96c8d7fe52f1653a8062bf720d0e87d6800bb971",
+   "note": "\"year-round in ... Nevada\" carries All year. As with California, the bracket's reach is unclear, but a whole fill stands under both T5 and T11.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "call1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "To attract a mate, a courting Clark’s grebe gives one long, drawn-out call. The western grebe’s call has two notes.",
+   "key_sha256": "2d7ef4ae8dad7c6d8b00fb7648a683a564f2a1a986b422b1dc969811922597a5",
+   "note": "The grounds say the courtship 'advertising call' to […] is 'a single, extended […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "801",
+   "verdict": "false",
+   "line": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. The opening’s words western North America name a region, and Canada and the United States are not filled whole for them: that would colour the two lands from coast to coast, while the lines below speak of their west and name single provinces and states. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "08bfc9c8e0989ce2c782654c4fad0cf5632b78ed0d18636c8bd9eb62bb4f3be1",
+   "note": "In 'nests on large […]' the words are given as a place where the bird breeds, not as a limit. Entry T2 draws 'Western N. Am.' as Canada and the United States (main part), each whole, and I judged by it although it is not the owner's ruling; the line's reason for leaving the two lands unfilled goes against it. The rest holds: British Columbia, Saskatchewan and Texas are given only as limits ('as far north as', 'spanning from … to'), and the fill of Baja California and Sonora matches the map.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Courtship and calls",
+   "key_sha256": "7556ea6451f9fddc445d21f99cd8dc9f135cf04b1bd8c45709cb6b0d5fb1cb27",
+   "note": "Everything under the title is about the courtship ceremonies, mating and the courtship advertising call ('during courtship the […]'), so 'Courtship and calls' claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s9",
+    "wp:lead/p3/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s7",
+    "wp:Reproduction/p1/s1",
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aechmophorus clarkii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone and shows less than the lines below say. The breeding range is not drawn. The opening’s words western North America name a region. The lines below are narrower: they speak of the west of Canada and the United States and name single provinces and states. So the map fills only states that a sentence names, of the United States Arizona, California and Nevada, and does not colour the two lands from coast to coast. British Columbia and Saskatchewan, the northern ends of the range, and Texas, an end of the breeding range, would stand apart from the other fills. Mexico is filled in two of its states only, Baja California and Sonora; Jalisco, Puebla and Oaxaca would stand apart too.",
+   "key_sha256": "0de66b4524b6979ac4e850a5ada40abed780492a583884e71362c10c49a7dc74",
+   "note": "The map holds only Lives: Baja California, Sonora and All year: Arizona, California, Nevada, so it fills only named states and draws no breeding range, as the line says. 'As far north […]' and 'from British Columbia […]' are range ends, and per T1/T9 leaving lands such as Jalisco–Oaxaca or the T2 entry's Canada/United States unfilled (an entry not ruled by the owner, judged by all the same) is no fault when the line says the map shows less.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  }
+ ]
+}

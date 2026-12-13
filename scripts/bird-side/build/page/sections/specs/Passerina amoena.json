@@ -1,0 +1,548 @@
+{
+ "bird": "Passerina amoena",
+ "slug": "lazuli-bunting",
+ "name": "Lazuli Bunting",
+ "sources": {
+  "wikipedia": "Lazuli_bunting",
+  "wikidata": "Q786964"
+ },
+ "why": [
+  "The article begins with the name: the bird is called after a gemstone, and its next lines give the male’s blue. So the lead is the name and the blue, with the praise of the 1840s book beside them. No figure of the book is set for this bird, so the words carry the look.",
+  "The article is short (15 sentences), and the page is thin with it. Its one measure, the length, stands on a ruler of one row; the book’s account of a single nest fills out Nesting. Habitat is one sentence and stands with Range under “Where it lives”. The map is filled from sentences alone: the book names a stretch between two rivers and a coast, and no land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for a gemstone",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This songbird of North America is named for a gemstone: lapis lazuli.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male is easy to know. His head and back are bright blue, his breast is a light rusty colour and his belly white, and white bars stand out on his wings.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "His blue is lighter than an indigo bunting’s. The two birds are close relatives.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of the 1840s names it the Lazuli Finch and calls it “one of the handsomest of its tribe”.",
+      "on": [
+       "H:s",
+       "say1"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "male1",
+      "from": "The head and neck",
+      "to": "greenish-blue"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–15",
+        "unit": "cm",
+        "as": "13–15 cm",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The female is brown: greyer on top, warmer in colour underneath. Two thin, pale wingbars, and other details of her feathers, tell her from a female indigo bunting.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In a book of the 1840s her wing bar is brownish-white and narrower than the male’s, and her rump is greenish-blue, but only faintly.",
+      "on": [
+       "female1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its colours may remind you of the eastern and the western bluebird. But it is smaller, it has wingbars, and its bill is a bunting’s, short and cone-shaped: these quickly tell it apart.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1840s book has two bands across the wing: one white and easy to see, the other bluish-white and hard to make out.",
+      "on": [
+       "male1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is seeds and insects.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It may feed where it is easy to see, in bushes or down on the ground.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "three or four"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-incubation",
+      "ds": "incubation"
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a loose cup, built in a bush out of grass and small roots.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "One nest in a book of the 1840s was fastened to a large fern, between its stem and two of its branches.",
+      "on": [
+       "nest9",
+       "nest10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The book says that nest was made of lichens, mosses, decayed leaves and grasses, coarse and roughly woven together, with a lining of finer fibres and a few horse-hairs.",
+      "on": [
+       "nest9",
+       "nest10",
+       "habitat3",
+       "lining1"
+      ]
+     },
+     "more": {
+      "id": "nest2q",
+      "quote": "size1",
+      "from": "It is funnel-shaped",
+      "to": "at the mouth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "It sings a warble that is high, fast and strident.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "The song is like an indigo bunting’s, only longer and with less repeating.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male that is singing in the treetops is often very hard to find.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "with": [
+    "habitat"
+   ],
+   "map_wikipedia": [
+    {
+     "area": "US-CA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Arizona"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Mexico"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "California, Arizona, New Mexico and Texas are filled whole, though the sentence names them as the southern ends of the breeding range and means parts of them: southern California, northern Texas, the middle of New Mexico. Mexico, where the birds migrate to, is filled whole too.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. The four states are where the breeding range of the first line below ends in the south. Southern Canada, where it begins, is left plain: it would stand apart from the other fills, because the lines name no land between. North America, named in the page’s first line, is filled only in these parts. Baja California has no fill of its own; it lies inside Mexico. The 1840s book’s words are limits (“From … to …”) and a coast where the bird was never seen: not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "lead1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds mostly west of the hundredth meridian. From southern Canada the breeding range reaches as far as southern California, Arizona, central New Mexico and northern Texas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "On the Pacific coast it breeds south as far as the far north-west of Baja California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates to south-eastern Arizona and to Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A book of the 1840s calls it “Migratory”, has it “From the Arkansas to the Columbia river”, and adds: “Never seen near the Atlantic coast.”",
+      "on": [
+       "common1",
+       "habitat4",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in brushy places and sometimes in weedy pastures, generally where there is plenty of water. Sometimes it lives in towns.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of the 1840s called it “Plentiful”.",
+      "on": [
+       "common1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The author of an 1840s book wrote that the female had never been pictured before. He got a fine pair from a Mr. Townsend, who had shot them on the Columbia river on 3 June 1836, and so could show her as well as the male.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the east and in the south of its range, this bird and the indigo bunting often interbreed: they hybridize.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Wikipedia’s article the bird is Passerina amoena, the lazuli bunting. A book of the 1840s heads its account “Lazuli Finch” and “Spiza Amœna, Say”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The 1840s book says the bird was “added to our Fauna by Thomas Say”, who got it during Long’s expedition.",
+      "on": [
+       "say1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1840s book: across the fore part of the breast a broad band of light brownish-red; the rest of the under side white.",
+   "on": [
+    "breast1"
+   ],
+   "why": "the lead’s line on the male has the rusty breast and the white belly from the article; the book’s blue stands under it"
+  },
+  {
+   "say": "The 1840s book: inside, the mouth of that nest was two inches across, and the nest three inches deep.",
+   "on": [
+    "nest9",
+    "nest10",
+    "size2"
+   ],
+   "why": "one measure of that nest in the book’s inches is enough; the outer one is shown in the book’s own words"
+  },
+  {
+   "say": "The nest that the 1840s book describes was a present to its author from a Mr. Nuttall, who had found it on the Columbia river.",
+   "on": [
+    "nest9",
+    "nest10"
+   ],
+   "why": "about the author more than about the bird; the fern it was fastened to is told"
+  },
+  {
+   "say": "The 1840s book: wings and tail brownish-black, every feather edged with blue.",
+   "on": [
+    "male1"
+   ],
+   "why": "a mark for a birdwatcher’s hand-book; the passage does not say of which sex it speaks"
+  },
+  {
+   "say": "The 1840s book on the female: light greyish-brown above, cheeks and throat pale reddish-grey, white below.",
+   "on": [
+    "female1"
+   ],
+   "why": "the article’s line on the female says as much in plainer words"
+  },
+  {
+   "say": "Many of the fibres of that nest were woven round the fern.",
+   "on": [
+    "nest10"
+   ],
+   "why": "the small line says the nest was fastened to the fern; Nesting is full"
+  },
+  {
+   "say": "Seeds and insects as two food pictures, each with Wikipedia’s word under it.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "the page may show 12 of Wikipedia’s own words; they are spent on the length, the clutch and the names of five lands, and the food is said in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand give none. Wikidata, item Q786964, revision 2576271981: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand give none. Wikidata, item Q786964, revision 2576271981: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Lazuli bunting”, the revision of 17 October 2026: no sentence speaks of either. Wikidata, item Q786964, revision 2576271981: the status alone. Audubon, 1840–44, vol. 3, pp. 100–102: the passages in hand call the bird plentiful, which this page tells, and name no threat."
+  }
+ ],
+ "doubts": [
+  "The book: Audubon’s octavo edition has the bird as the Lazuli Finch, Spiza amœna. The citation gives 1840–44 for the work and no year for volume 3 alone, so the lines say “of the 1840s”.",
+  "The book’s colours: the passage on the blue head and the two wing bands does not say of which sex it speaks (the next passage in hand begins “Adult Female” and compares her with the male). The page shows its words as the book’s and does not call them the male’s.",
+  "The book’s nest: the passages that begin “It is …” follow the sentence on the nest that Mr. Nuttall found; the page reads “It” as that nest and cites the sentence with each of them. Its measures are in the book’s inches, in the book’s own words, and are no figure of the page.",
+  "The length: the article has 13–15 cm twice, in a sentence and in its list of measurements. The sentence is cited. The list’s weight and wingspan are not shown (two notes say so); the game card prints a wingspan of 23 cm, the list 22 cm.",
+  "The clutch stands as Wikipedia’s own words (“three or four”) and not as a figure: written as a figure, the sentence’s stretch from the number to the word “eggs” takes six of the twelve words of Wikipedia’s that this page may show.",
+  "Wikipedia’s words on the page: 12, the most this article allows (5% of 250). Three for the length, three for the clutch, six for the names of five lands on the map. So Food has no pictures, though the build holds read pairs for seeds and for insects, and the map has five places and not seven.",
+  "The map rests on sentences alone. The book names the Arkansas and the Columbia river as the two ends of a stretch, and the Atlantic coast as where the bird was never seen: a limit, rivers and a coast, none of them filled. “The Arkansas” is read as the river, not as the state of that name.",
+  "The map, the four states: the sentence on the breeding range runs from Canada to four states of the south-west, each with a part before its name (northern, central, southern). Each is filled whole as “Breeds” by the clause “end”: they join each other and Mexico. Whether “central” is meant of Arizona as well as of New Mexico the sentence leaves open. A first wording of the range line (“the middle of New Mexico and Arizona”) was doubted in round 601 for taking it of both; the line now names Arizona with no part, which either reading carries.",
+  "The map, Canada (an open case): the same sentence names southern Canada as the northern end. It is not filled. On the map it would stand apart from every other fill, since no sentence names a land between it and the four states; and the part named is small beside the land. Filled whole by the clause “part”, it would paint the Arctic for a bird of the west, and its name would take a thirteenth word of Wikipedia’s.",
+  "The map, Mexico: filled as “Lives”, not “Winters”. The sentence says the birds migrate there and does not name a season. Baja California, where another sentence ends the breeding range on the Pacific coast (in its far north-west), has no fill of its own: the part is small, the state lies inside Mexico, and a fill of both would overlap.",
+  "The map, Arizona: one sentence has the breeding range reach it, another has birds migrate to its south-east. It is filled once, as “Breeds”.",
+  "The map, North America: the opening sentence calls the bird North American. The continent is not filled; other sentences name parts of it that the set has, and those are filled.",
+  "Not used from Wikidata: two statements “endemic to” (Little Rann of Kutch, Thol Lake), each with an eBird hotspot page as its reference. No other source in hand places the bird there, and the article gives it a range across western North America, so it is endemic to neither. The range map image has no source and is a map of someone else’s.",
+  "Conservation is thin: the article has no sentence on a status, a threat or numbers. The part shows Wikidata’s status and the book’s one word, “Plentiful”, as a word of the 1840s.",
+  "“Strident” is kept as the article’s word for the song; no plainer word says the same without adding to it.",
+  "AnAge (Build 15) has a row for this bird with six figures. Two stand on the page as AnAge’s own lines: the longest life on record, in Conservation, and the incubation of 12 days, under the line on the eggs. Its clutch of 4 eggs is not shown: the article’s “three or four” stands as the figure. Its weight of 15.15 g, its one clutch a year and its maturity at one year are not shown either: Its size and Nesting each hold their four tiles, and the one line there without a smaller line under it now carries the incubation. The note that the article gives a weight only in a list stays, since no weight is shown."
+ ],
+ "status_read": []
+}

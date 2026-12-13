@@ -1,0 +1,59 @@
+{
+ "bird": "Anthochaera carunculata",
+ "fills": [
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "equally as abundant in Southern and Western Australia as in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "equally as abundant in Southern and Western Australia as in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "equally as abundant in Southern and Western Australia as in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-ACT",
+   "kind": "lives",
+   "words": "Australian Capital Territory",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the whole of the southern portion of the continent",
+   "why": "a part of the continent told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "it does not inhabit Van Diemen’s Land",
+   "why": "the book says the bird does not live there",
+   "fact": "nd2"
+  },
+  {
+   "words": "all the high gum-trees around Adelaide, in most parts of the interior",
+   "why": "a town, and a stretch of country told by where it lies; no area of the map’s set has either name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Upper Hunter district",
+   "why": "a district; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

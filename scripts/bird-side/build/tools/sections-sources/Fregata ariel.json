@@ -1,0 +1,26 @@
+{
+ "bird": "Fregata ariel",
+ "files": {
+  "sections/wikipedia/Lesser_frigatebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Lesser_frigatebird",
+   "fetched": "2026-12-06T16:54:07Z",
+   "bytes": 222929,
+   "sha256": "2501bd048bc9dd3d36895ba6a533f6799a0b43b16ccbbca2f3190c10983ab3e3",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q870775.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q870775.json",
+   "fetched": "2026-12-05T00:43:08Z",
+   "bytes": 161318,
+   "sha256": "687331d96cf67ecb97b9ca111a267494e5b958394dcf23239406b433a5b11850",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q870775.html": {
+   "url": "https://www.wikidata.org/wiki/Q870775",
+   "fetched": "2026-12-06T16:54:22Z",
+   "bytes": 582229,
+   "sha256": "ba6061d248df4fcd0b8d80fdb4e585310324e2c62ea00850af4047a1c5c0b51b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

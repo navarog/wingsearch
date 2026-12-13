@@ -1,0 +1,57 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: 'THE SERIN.' in capitals; 'SERÍNUS HORTULÁNUS, K. L. Koch.' with the name in a capital and small capitals, stress marks on the Í of Serínus and the Á of hortulánus, both of which the words have.",
+   "words": "THE SERIN. Serínus hortulánus, K. L. Koch."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The cut-out begins with '2nd 1893.', before the first word given. A faint speck stands after 'spring' at the height of the base line; it is lighter than the type and I take it for a spot on the paper, not a full stop or comma (the next word 'or' has a small letter).",
+   "words": "Almost all of these were noticed either in spring or in autumn; and although the Serin is a very common cage-bird abroad and likely to be imported, yet, considering that it breeds no further off than Luxemburg, it is probably a genuine visitor to our shores."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'(Blaauw)' with double a; semicolons after '(Blaauw)', 'Schleswig' and 'Heligoland', as in the words.",
+   "words": "In Holland, where the Serin was formerly rare, it is now captured almost every autumn (Blaauw); it has wandered to Schleswig; at least a dozen examples have been obtained on Heligoland; and its northern breeding-range extends to Darmstadt and the upper portions of the Rhine and Moselle valleys."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Dashes closed up on both sides ('found—generally', 'plains—throughout'), as in the words. The last letters of 'Asia' at the end of the third line are a little marred by specks; read as 'Asia'.",
+   "words": "Southward, it is found—generally at the foot of mountains skirting the plains—throughout the greater part of Europe, and on both sides of the Mediterranean; in Asia Minor it is resident and extremely abundant, and it has been traced to Sinai and Egypt."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Serin has been introduced in the United States."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "No comma after 'lichens' in the print, as in the words.",
+   "words": "The nest, placed in the fork of some tree or about breast-high in a bush, is built of fine roots, bents, lichens and grey moss, with a lining of softer materials."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'4–5' in old-style figures with a short dash; 'measure-ments' divided at the line end; raised points before 61 and 47 ('·61 by ·47 in.'), as in the words.",
+   "words": "The 4–5 eggs are pale greenish-white, with light reddish-brown spots and a few darker blotches: measurements ·61 by ·47 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food chiefly consists of various kinds of seeds."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'zi-zi' in italics with a hyphen.",
+   "words": "The song resembles the word zi-zi often repeated, and a flock of birds settled in a tree produces a peculiar buzzing or almost hissing sound."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "No comma after 'throat' in the print, as in the words; 'dark brown' and 'pale brown' without hyphens, 'horn-brown' with one. The cut-out goes on with 'Length 4·5; wing 2·7 in. Female: much less', after the last word given.",
+   "words": "Adult male in breeding-plumage: forehead, a line over each eye, rump, throat and breast, bright yellow; cheeks and upper parts olive, with dark brown streaks; greater wing-coverts and secondaries edged with dull white; quills and tail brown, margined with pale yellow; belly white; flanks boldly streaked with brown; bill horn-brown; legs pale brown."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In winter both sexes are duller in colour; while the young in their first autumn exhibit hardly any yellow tint."
+  }
+ }
+}

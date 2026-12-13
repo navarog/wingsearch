@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanoloxia brissonii",
+ "common": "Ultramarine Grosbeak",
+ "card": {
+  "id": 697,
+  "common": "Ultramarine Grosbeak",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "Cyanoloxia means “blue crossbill,” but these birds are not closely related to the crossbills.",
+  "power": "Play another bird in this column, leaving no empty spaces to its left. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Cyanoloxia brissonii.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 6,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, the lines the look names. No line of a held book of accounts has the bird’s name; the headings the look names under a genus stand in Gray’s Genera, which the list of held books marks as a catalogue, and are other birds’ (“Fringilla tristis”, “Fringilla magellanica”). Beside the look, the headings of Sclater and Hudson’s Argentine Ornithology (volume 1) were read by eye for the bird under an older name: leaves 81 and 82 have “48. Guiraca cyanea (Linn.). (Indigo Finch.)”, an entry of a catalogue’s kind (older names, the plumage and measures, “Hab. Brazil, Paraguay, and Northern Argentina”, and two sentences on one collector’s finding and on a subspecies); no held file shows that it is this bird, it is no account, and nothing of it is used. The other lines stand in the British Museum’s Catalogue. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -219,7 +219,7 @@ test('what the old way reached with one click is reached by keeping the others',
 
 test('the beaks keep the one that was clicked, and with neither switched on list the birds whose beak points neither way', async ({ page }) => {
   const neither = BIRDS.filter(bird => bird['Beak direction'] === 'N')
-  expect(neither.length).toBe(29)
+  expect(neither.length).toBe(30)
   await openPanel(page)
 
   await button(page, 'beak pointing left').click()

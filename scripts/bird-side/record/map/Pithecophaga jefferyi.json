@@ -1,0 +1,13 @@
+{
+ "bird": "Pithecophaga jefferyi",
+ "fills": [
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

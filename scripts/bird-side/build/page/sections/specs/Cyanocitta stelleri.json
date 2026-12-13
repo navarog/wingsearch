@@ -1,0 +1,856 @@
+{
+ "bird": "Cyanocitta stelleri",
+ "slug": "stellers-jay",
+ "name": "Steller's Jay",
+ "sources": {
+  "wikipedia": "Steller%27s_jay",
+  "wikidata": "Q838749"
+ },
+ "why": [
+  "The lead is the crest and the dark head: the article opens with the bird as the one jay with a crest in the lands west of the Rockies, and with the mix-up of its name with the blue jay’s. A child can tell the two birds apart by exactly that.",
+  "Where the sources give numbers they are drawn: Wikipedia’s weight beside Wikidata’s two on one ruler, and the nest against its eggs on another. The article has no part on conservation, so that part is short. The book of 1840–44 gives the lead the crest’s length, and one line each to the look, the company the bird keeps, its places and its old name; its places are mountains, a river and a coast, so the map still rests on sentences of Wikipedia’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crested jay of the West",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "On the western side of the Rocky Mountains, this is the only jay that has a crest.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "crest1",
+      "say": "A book of 1840–44 says the feathers on the top and back of its head curve back a little and form a crest “an inch and a half in length”, which can be raised.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its head is dark: black, blackish-brown or dark blue, which depends on the subspecies. From the shoulders and the lower breast on, the dark gives way to silvery blue.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A close relative, the blue jay, lives in eastern North America. The two are the only species in their genus, Cyanocitta.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Phylogeny/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In the Pacific Northwest people sometimes call it a “blue jay” in everyday talk, but the blue jay is a different bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30–34",
+        "unit": "cm",
+        "as": "about 30–34 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         },
+         {
+          "id": "len-book2",
+          "number": "number2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "100–140",
+        "unit": "g",
+        "as": "about 100–140 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "A grown bird, on Wikidata",
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "At birth, on Wikidata",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s span. The other two are Wikidata’s “adult weight” and “birth weight”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1b",
+      "say": "Compared with the blue jay, its bill is more slender and its legs are longer. In northern populations its crest stands out much more.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its look varies a great deal from region to region. Birds of the north have blackish-brown heads; farther south the heads become bluer, little by little.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "A book of 1840–44 describes a black bill and black feet, hazel eyes, and blue wings and a blue tail with narrow dark bars. The female, it says, is like the male and almost as finely coloured, but somewhat smaller.",
+      "on": [
+       "look1",
+       "look2",
+       "female1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in forests of conifers. Other kinds of forest can have it too.",
+      "on": [
+       "wp:Habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can be found low down and at moderate heights. On rare occasions it goes up as far as the tree line.",
+      "on": [
+       "wp:Habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Where forests are near, it is common around houses and on farmland.",
+      "on": [
+       "wp:Habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "Acorns"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals. Plants make up about two thirds of its food and animals one third.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats many kinds of nuts and seeds, berries and other fruit. It also takes invertebrates, small rodents and eggs; also nestlings, for example the marbled murrelet’s.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Outside the breeding season, acorns and the seeds of conifers are its staple foods. It often hides them in trees or in the ground, to eat later.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "Between two and six eggs",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "16",
+        "unit": "days",
+        "as": "about 16 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "16",
+        "unit": "days",
+        "as": "nestling period of 16 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Usually the nest sits in a conifer. Sometimes one is built in a hollow of a tree, or under an awning that belongs to a house or to some other structure. The bird builds with natural materials or trash it has scavenged, often mixed with mud to bind them.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest tends to measure",
+        "stat": {
+         "id": "nestsize",
+         "fig": "25–43",
+         "unit": "cm",
+         "as": "25 to 43 cm",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s length",
+        "other": true,
+        "stat": {
+         "id": "egglen",
+         "fig": "2.7–3.5",
+         "unit": "cm",
+         "as": "2.7 to 3.5 cm",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "An egg’s width",
+        "other": true,
+        "stat": {
+         "id": "eggwid",
+         "fig": "2–2.4",
+         "unit": "cm",
+         "as": "2 to 2.4 centimeters",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The sentence on the nest does not say what was measured."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and moderately glossy. Their ground colour tends to be some pale shade of greenish-blue, speckled brown or olive. Usually the female alone sits on the eggs, and the male feeds her during that time.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is known as a loud bird, by day and by night. At nesting time it is quiet, so as not to draw attention.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "greg1",
+      "say": "A book of 1840–44 passes on a report that, like the Blue Jay, it is a sociable bird (the book’s word is “gregarious”).",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Like other jays it has many calls, of varying kinds. The alarm call sounds harsh and nasal.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "One common call sounds like the handle of an old-fashioned pump. Another is a soft, breathy whistle.",
+      "on": [
+       "wp:Vocalizations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice3",
+      "say": "Noted as a mimic, it can copy the voices of many kinds of birds, of other animals, and sounds that come from no animal.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "Rocky Mountains",
+       "to": "North-west coast"
+      },
+      "why": "a range of mountains, a river and a coast told by a direction: none is a land, and no area of the map’s set has one of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada and the main part of the United States are filled whole for a sentence that speaks of the forested west of North America. Alaska, Guatemala and El Salvador are each filled whole, though the sentences speak of a part of each.",
+    "on": [
+     "wp:Habitat/p1/s1",
+     "wp:Habitat/p1/s4",
+     "wp:Habitat/p2/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "ruled": "Western N. Am.",
+     "word": {
+      "id": "mapw0",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "western North America"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "southern Alaska"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat/p1/s4",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "GTM",
+      "SLV"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat/p2/s2",
+      "from": "south-central Guatemala, northern El Salvador"
+     }
+    },
+    {
+     "area": [
+      "HND",
+      "NIC"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat/p2/s2",
+      "from": "Honduras and Nicaragua"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Every fill rests on a sentence of Wikipedia’s. Canada and the main part of the United States are filled whole, which is far more land than the bird has: the first line below keeps it to the forested west and ends it at the foothills on the Rocky Mountains’ eastern side. Alaska, Guatemala and El Salvador are filled whole though a part is meant. The mountains, the river and the coast that the last line below takes from a book of 1840–44 are not drawn: none of them is a land of the map.",
+    "of": [
+     "mapw0",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in most forested parts of the west of North America, from the south of Alaska to the north of Nicaragua, and east as far as the foothills on the Rocky Mountains’ eastern side. There it replaces the blue jay completely.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Mexico it lives through the highlands of the interior in the north-west, south to Jalisco, and in patches over the rest of the country.",
+      "on": [
+       "wp:Habitat/p1/s4",
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1840–44 places it in the Rocky Mountains, on the Columbia river and on the North-west coast. It calls the bird common, and migratory.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "At its range’s northern end it seems to be spreading: from the coast of Southeast Alaska over the Coast Mountains into the south of Yukon Territory.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It often copies the calls of birds of prey, the red-tailed hawk and the osprey among them. Other birds then take cover and flee the places where they feed.",
+      "on": [
+       "wp:Vocalizations/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "British Columbia, a province of Canada, made it its provincial bird on 17 December 1987, when a vote of the people found it the most popular bird.",
+      "on": [
+       "wp:Provincial_bird/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It makes use of food that people provide: it often scavenges at picnics and campsites, where it competes with the Canada jay.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours Georg Wilhelm Steller, a naturalist from Germany. He was the first European who recorded these birds, in 1741.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Johann Friedrich Gmelin, a German naturalist, gave the formal description in 1788. He counted it among the crows and named it Corvus stelleri.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam-book",
+      "say": "In a book of 1840–44 its scientific name is Garrulus Stelleri.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Gmelin worked from the “Stellers crow” that John Latham had described in 1781. The specimen Latham examined was collected at Nootka Sound, on Vancouver Island, during the third Pacific voyage of Captain James Cook.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some calls are made by one sex only: a rattling sound by females, and a call high in pitch by males.",
+   "on": [
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "the page stood over 60 statements; the voice has three lines already"
+  },
+  {
+   "say": "It copies hawks to warn others of danger, or as territorial behaviour.",
+   "on": [
+    "wp:Vocalizations/p2/s2"
+   ],
+   "why": "the page stood over 60 statements; the fun fact keeps to what the bird does and what the other birds do then"
+  },
+  {
+   "say": "It lives as well in Honduras and Nicaragua, in the north of El Salvador and in the south-central part of Guatemala.",
+   "on": [
+    "wp:Habitat/p2/s2"
+   ],
+   "why": "the map’s legend lists the four lands, each with the sentence’s own words"
+  },
+  {
+   "say": "It lives more thinly spread in the middle of the Rocky Mountain region (Idaho, Montana, Wyoming, the east of Utah) and in the desert or scrub of the Great Basin.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "a list of states; Range is full, and the line under the map says that these lands are not drawn"
+  },
+  {
+   "say": "Where the two ranges meet, in the foothills east of the Rockies, it sometimes interbreeds with the blue jay; this has been reported from Colorado above all.",
+   "on": [
+    "wp:Phylogeny/p1/s1",
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "needs hybrids and species explained; not for a child of ten"
+  },
+  {
+   "say": "The article counts thirteen subspecies in one place and 18 in another.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Phylogeny/p1/s2"
+   ],
+   "why": "the two counts disagree; told in the doubts"
+  },
+  {
+   "say": "After seeing a sharp-shinned hawk it stops feeding for as long as after hearing one; with a northern goshawk it takes longer to go back to feeding when the hawk was seen.",
+   "on": [
+    "wp:Vocalizations/p3/s3",
+    "wp:Vocalizations/p3/s4"
+   ],
+   "why": "hard for a child of ten, and Behaviour has four tiles"
+  },
+  {
+   "say": "It will come to feeders, where it prefers sunflower seeds, cracked corn and peanuts, whole raw peanuts above all.",
+   "on": [
+    "wp:Diet/p3/s1"
+   ],
+   "why": "a list of feeder foods; Food has four tiles"
+  },
+  {
+   "say": "It eats suet too, mostly in winter.",
+   "on": [
+    "wp:Diet/p3/s2"
+   ],
+   "why": "Food has four tiles"
+  },
+  {
+   "say": "Some accounts have it eating small reptiles, lizards as well as snakes.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "the page stood over 60 statements; the line on animal food is long already"
+  },
+  {
+   "say": "It collects food from trees as well as from the ground.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the page stood over 60 statements"
+  },
+  {
+   "say": "They breed in pairs, one mate each.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page stood over 60 statements; the line on the eggs says what female and male do"
+  },
+  {
+   "say": "From 29 March to 26 April 1778 Cook was at Nootka Sound.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "dates of a voyage; the line on the specimen names the voyage"
+  },
+  {
+   "say": "Its genus today, Cyanocitta, was set up in 1845 by Hugh Strickland, an English ornithologist.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "the lead names the genus; Its names has four tiles"
+  },
+  {
+   "say": "Birds along the Great Divide, in the east of the range, have white marks on the head, above all over the eyes; on the Pacific Coast, far to the west, such marks are small, very faint or missing.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a detail of the forms; Size and look has four tiles"
+  },
+  {
+   "say": "In build the nest is like the blue jay’s, though it tends to be slightly bigger.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the ruler shows the nest’s size"
+  },
+  {
+   "say": "On its forehead the dark head has lighter streaks.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a detail; the lead’s line on the head is long already"
+  },
+  {
+   "say": "Its family, the Corvidae, also holds the crows, ravens, magpies and nutcrackers.",
+   "on": [
+    "wp:Phylogeny/p2/s1"
+   ],
+   "why": "said of the family, not of this bird alone"
+  },
+  {
+   "say": "Some of the variety within the species comes from crossing with blue jays, in differing degrees.",
+   "on": [
+    "wp:Phylogeny/p1/s3"
+   ],
+   "why": "needs hybrids explained; the sentence itself hedges"
+  },
+  {
+   "say": "Two eggs that a Mr. Nuttall gave the writer of the 1840–44 book measured an inch and an eighth long and seven-eighths of an inch across.",
+   "on": [
+    "size5"
+   ],
+   "why": "the book gives this in words and inches, of two eggs; the ruler shows an egg’s length and width from the article already, and Nesting has its four tiles and both smaller lines"
+  },
+  {
+   "say": "The game card prints a wingspan of 48 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "no source in hand gives a wingspan; a page shows of the card only the nest"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Steller's jay”, the revision of 24 October 2026: no sentence gives one, nor does a table, a caption or the box. Wikidata, item Q838749, as it stood on 27 November 2026: no wingspan. Audubon, The Birds of America, vol. 4, 1840–44, pp. 107–109: the passages in hand give a length to the end of the tail and no wingspan."
+  }
+ ],
+ "doubts": [
+  "The weight: Wikipedia has about 100–140 g. Wikidata’s adult weight is 94 g, from a paper on avian body sizes, and lies under that span. Both stand on one ruler, each named for its source; Wikidata’s 8.1 g, marked “birth weight”, is the third row.",
+  "Days on the eggs: one sentence says about 16 days, another gives 16 days without the hedge. The page shows “about 16”, the more careful of the two.",
+  "The number of subspecies: the article says thirteen under Subspecies (its table lists thirteen) and 18 under Phylogeny, nine of them north of Mexico. The page shows neither count.",
+  "The nest’s 25 to 43 cm: the sentence gives the span in brackets, after comparing the nest with the blue jay’s, and does not say which way it is measured. A first name of the row, “The nest”, was doubted by a second reader: the sentence only says what the nest tends to be. The row is now named “The nest tends to measure”, and the note under the ruler says that the measure is not named.",
+  "The egg’s width: the article’s inch figures for it are odd (the same number twice); the page shows the metric span only.",
+  "The map, Wikipedia: Alaska is filled as an end of the range that joins British Columbia (clause “end”); Mexico as a land named outright (clause “named”), though the sentences speak of highlands in the north-west and of patches elsewhere; Guatemala and El Salvador for their named parts (clause “part”); Honduras and Nicaragua as named. Chihuahua, Sonora and Jalisco are not filled by themselves, since Mexico is filled whole for a sentence that speaks of the remainder of the country too.",
+  "The map, not filled: Montana, Idaho, Wyoming, Utah, Nevada and Arizona, which one sentence names for a lower density; Colorado, named for reported hybrids; Yukon, where the bird only appears to be spreading (a hedge). So the map shows nothing between the Pacific states and the Rocky Mountains, and the line under it says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box alone says Least Concern, with no year.",
+  "The wingspan: the game card prints 48 cm; neither the article nor Wikidata gives one, and the card’s figure is not shown.",
+  "Steller and 1741: the article has him as the first European who recorded the bird, in 1741. The card’s own line about a Russian voyage to Alaska is the game’s and is not shown.",
+  "The lead: the crest and the dark head are taken as what the bird is known for; its mimicry of hawks stands among the fun facts.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Conservation is short: the article names no threat and no count of birds. No “threats” note is written: the article speaks of hawks that the jay reacts to as predators, which a reader could take for a threat.",
+  "Food pictures: “Acorns” under the acorn is a new pair (the list has “acorns” in small letters only); it waits for the reader of pictures.",
+  "The calls are told in plain words of the page’s own (harsh and nasal; like a pump’s handle; a soft, breathy whistle). The article’s spellings of the calls are not shown, in a line or in a candidate.",
+  "Length: 60 statements and about 1,250 words on the face, above the guide’s aim; the map with its legend and its three lines takes a large share of them. No line that was read true was cut for length when the book came in: the book’s three places stand as one entry of what is not drawn, and its words on the female and on the colours as one smaller line.",
+  "The book (11 Dec 2026): the account in Audubon’s volume 4 (1840–44, pp. 107–109) is taken in. The 1903 key’s short entry stays uncited. From the account: the crest’s length in the lead, the two lengths behind the figure of the length, the colours and the female under Size and look, the word on company under Behaviour, the three places and the words “Common” and “Migratory” under the map, the name of the heading under Its names. The measure of two eggs is among the candidates.",
+  "The book’s two lengths: 13 inches and 12 inches, each cut as a length to the end of the tail. The data label one as the adult male’s and the other as the female’s; the passages as cut name no sex, so the page names none. They agree with the article’s span of about 30–34 cm and stand behind that figure.",
+  "The crest: the book’s measure, an inch and a half, is no number of the data; it stands in the book’s own words, inside a line.",
+  "Migratory: the book’s word. The article says nothing of the bird moving with the seasons; the line gives the word as the book’s and adds nothing.",
+  "The book’s places: Rocky Mountains, Columbia river, North-west coast. None is an area of the map’s set (the river is not British Columbia), so the book fills nothing and its words stand as named and not drawn.",
+  "The lines of AnAge: the longest life stands in Conservation. One clutch a year and maturity at a year are asked for in Nesting, each as the smaller line under a line; to make room, the two smaller lines that stood there were joined to the lines above them, word for word. AnAge’s weight, clutch and incubation are not asked for: the page has Wikipedia’s figure of each (and Wikidata’s weight).",
+  "The map: the words “western North America” are drawn as the list of ruled words has them (Canada and the main part of the United States; a reading of the ruling, not the owner’s own), though the sentence keeps the bird to the forested west."
+ ],
+ "status_read": []
+}

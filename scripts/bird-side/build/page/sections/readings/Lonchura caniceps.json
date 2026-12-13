@@ -1,0 +1,150 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The Papuan Peninsula is this finch’s native home.",
+   "key_sha256": "c21412ac032249265d289ed70019bb728e92c226c7f9a26df61055f7fd0e54c6",
+   "note": "The source says \"native to the […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It is one of the estrildid finches.",
+   "key_sha256": "698211bf195f9e54568cc05cb5d00d16e07664e4684c64c7bafa54bd0c218097",
+   "note": "The source says \"is a species […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "nomap",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: a land that the map can fill. Read for it: Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: its sentences name one place of the bird, the Papuan Peninsula, and no country, state, province or island of the map’s set.",
+   "key_sha256": "783b85c2a4ef7b2be3a757bfd168502eb0e446b3b5e487dcbd143ac53aa7264c",
+   "note": "The only place named for the bird in the whole article is \"the Papuan Peninsula\", which is not a name in the map's set; no sentence, box row or list item names Papua New Guinea or any other area of the set. The revision date of 17 October 2026 matches the article text."
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Wetlands, shrubland and moist savanna are the places where it is found.",
+   "key_sha256": "7d28ca1f0c305600f15300ad59a1b6363e88935266b66e7187a37a2cc99267e6",
+   "note": "The source says \"found in moist […]\"; the line gives the same three habitats in another order.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "con1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "The whole area where it occurs has been estimated at 50,000 to 100,000 square kilometres.",
+   "key_sha256": "b87f30957d14d1a8c2350876571a3fe764d415a0f5183ece599fa1389befce40",
+   "note": "The source gives \"50,000 to 100,000 km\" as the unit, while the line says square kilometres. That is likely what is meant, but the grounds do not say it. The hedge \"estimated\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Another name for it is the grey-headed munia.",
+   "key_sha256": "cde7bb98a35419b35fc3cf8c30c09806b77133a495bbf80417d8e46317b24b32",
+   "note": "The source says \"grey-headed mannikin […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence gives one, and neither does its box. Wikidata, item Q1300919, revision 2534030433: its one mass names as its source a work that this site links and never copies, so it is not shown.",
+   "key_sha256": "f1ce83bb1ae2b5d0fa0581da84a6f9c4e02c8cc57cf89b616876d34754be910b",
+   "note": "No sentence or box row of the article gives a weight. Wikidata's one mass (P2067, 11.5 gram) is sourced to the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence gives one, and neither does its box. Wikidata, item Q1300919, revision 2534030433: no wingspan.",
+   "key_sha256": "039177536aa5245957d7f80e644971ba7ade0fc300e9b65b59aa4d087fe2ef6d",
+   "note": "Neither the article nor its box gives a wingspan, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence speaks of eggs or of a nest, and neither does its box. Wikidata, item Q1300919, revision 2534030433: its one count of young names as its source a work that this site links and never copies, so it is not shown.",
+   "key_sha256": "6bf6d52eac69d738805500eb1d97a0ff002681255c2db065fc14516756d9c425",
+   "note": "No part of the article speaks of eggs or a nest. Wikidata's one litter size (P7725, 5) is sourced to the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "501",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7b4db2713312d95fae1460982d771665bbf83aec0fe57576d81ae10fa3cde16e",
+   "note": "The sentence says only \"evaluated as Least Concern\", with no other Red List status and no year. Wikidata's least concern rests on the Red List 2021.3, matching the line's edition of 2021.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "A finch of the Papuan Peninsula",
+   "key_sha256": "d6197022f55e27e1032d7c06170a5dd0069c2539bc276e65a91b732b935ff171",
+   "note": "The grounds say it is 'a species […]', which carries the title in full.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lonchura caniceps",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "725f388bfff61b7ad2fab2ba4126e82efbae7a7dab7411f753bf0ba55c2a2a89",
+   "note": "The title only names the subject of the part. What stands under it is the habitat line ('found in moist […]') and a note on the map, and the title claims nothing beyond these. The article text said to follow the items was not given, so I judged the title only against the grounds shown.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

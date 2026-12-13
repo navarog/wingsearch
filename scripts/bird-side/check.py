@@ -25,8 +25,10 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
                 nothing but the coast and the rings round small areas can get a stroke; a place that rests on
-                Wikipedia is marked so; a page whose Range draws no map has no list beside it, and says once, in
-                the map's place, that a land for the map was looked for and not found;
+                Wikipedia is marked so; the box of a map that no book's words fill speaks of a book only where it
+                lists what the bird's book names and the map does not draw; a page whose Range draws no map has no
+                list beside it, and says once, in the map's place, that a land for the map was looked for and not
+                found;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
                 file of its own, and no element or attribute but those the pages are made of; a map's own style
                 sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
@@ -76,6 +78,10 @@ CUT_OUT = '[…]'
 SECOND_FIGURE = ': the words before a second figure'
 # How the first sentence of the box “About this map” begins, whoever's words fill the map.
 NO_BORDERS = 'This map draws no borders. '
+# The list of the places that the bird's book names and the map does not draw, in the box “About this map”: its heading
+# and its items, as the build writes them (page/make.py) and as the build's own checker reads them (page/test_sections.py,
+# NOT_DRAWN_LIST; test_check.py holds the two patterns to each other).
+NOT_DRAWN_LIST = re.compile(r'<p class="kicker" data-label>Named in the book, not drawn</p><ul>((?:<li>(?:(?!</?ul>).)*?</li>)+)</ul>', re.S)
 READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
 # How a section says that its part is not written: the mark on the section, beside its id (page/sections.py). Such a
 # section holds the part's heading and one fixed line, and the part has no name in the row of names at the page's top.
@@ -757,8 +763,19 @@ class Check:
         for of_a_book, of_a_sentence in sections.MAP_WITHOUT_A_BOOK.items():
             if (html.escape(of_a_sentence) in page) if book_fills else (html.escape(of_a_book) in page):
                 wrong('map', 'the map’s fixed words do not say whose words fill it: “%s …”' % (of_a_sentence if book_fills else of_a_book)[:60])
-        if not book_fills and re.search(r'\bbook', box.replace(html.escape(say(sections.MAP_WIKIPEDIA_NOTE)), '')):
-            wrong('map', 'the box of a map that no book fills speaks of a book')
+        if not book_fills:
+            # … and speaks of a book only where it says that none fills a place (the one sentence on the mark “Wikipedia”)
+            # and, where the bird's book names places and none of them is drawn, in the list of those places: once, with
+            # as many places as the list beside the page names. That is what the build's own checker holds of such a box.
+            rest = box.replace(html.escape(say(sections.MAP_WIKIPEDIA_NOTE)), '')
+            named = bm.get('not_drawn', [])
+            lists = NOT_DRAWN_LIST.findall(rest)
+            if len(lists) != (1 if named else 0):
+                wrong('map', 'the box of a map that no book fills does not list once what the book names and the map does not draw')
+            elif named and lists[0].count('<li>') != len(named):
+                wrong('map', 'the list “Named in the book, not drawn” has other places than the list of the map names')
+            if re.search(r'\bbook', NOT_DRAWN_LIST.sub('', rest)):
+                wrong('map', 'the box of a map that no book fills speaks of a book')
         # the places that rest on a sentence of Wikipedia's
         wiki = [f for f in bm.get('fills', []) + bm.get('not_here', []) if f.get('source') == 'wikipedia']
         ids = {f['fact'] for f in wiki}

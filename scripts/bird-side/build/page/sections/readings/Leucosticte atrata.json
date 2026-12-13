@@ -1,0 +1,599 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "This finch lives high in the mountains in the west of the United States, up where no trees grow.",
+   "key_sha256": "1c038dd499437daa58500db8f835c6faaaff861a3bc3bc7796eb7b1c2fa4e4ee",
+   "note": "'native to alpine […]' carries 'high in the mountains in the west of the United States, up where no trees grow'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Because it breeds among rocks and cliffs high above the trees, few birds of North America have been studied less.",
+   "key_sha256": "4a56a01645af7323050e3095399befbd659bd9f235b4b9d2082b5948452b9bdf",
+   "note": "The grounds give the breeding habitat 'above the tree […]' and say 'Because of this […]'; the line keeps the cause and the 'one of' sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its nests are so hard to get to that by 2002 only three researchers had reached one.",
+   "key_sha256": "a7f2d3e6d87707b52ee36f89c489c65f820570f9adac20893d4148d7268fa1ca",
+   "note": "'Due to their inaccessibility ... reached by only […]' matches the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A grown bird has a black head, back and breast, and pink on its wings, rump and belly.",
+   "key_sha256": "da6ee3f65238146c0b0bc74fadb2afbcd7601bf2681fbeab20558cb6d7588052",
+   "note": "'Adults are black […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The back of its head has a grey patch.",
+   "key_sha256": "5897310962f99cc1031624431a818e81260fe0721dc30b3fc206bcbcab65035d",
+   "note": "'There is a […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its legs are short and black, and its long tail is forked.",
+   "key_sha256": "8aec507ab69a7c17fc638a9fafa469539b70ebdfd2fd635f3f708b4e4413c4ee",
+   "note": "'short black legs […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Grey-crowned rosy finches, its cousins, are brown in the body where this bird is black.",
+   "key_sha256": "f9ff841d53579f2af5ac73504c17578e1f82b8363c4bb58d245412dd8264d1f6",
+   "note": "'has a brown […]' carries the colour, but the grounds compare the birds without calling them its 'cousins'. The sentence is also garbled ('and the brown […]...'), so it is unclear what it says beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It breeds in mountain country higher than the trees go, among rocks and cliffs.",
+   "key_sha256": "49580ae66771a49cd59c6468146e60a937cba69b9fec4a9390530008b9d02bf8",
+   "note": "'mountain areas above […]' matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It also makes use of sheltered spots, such as caves, mine shafts, rafters and gaps in cliffs.",
+   "key_sha256": "2baae67f91bf56f8f009edc19904e0b74a69f9f5d8a403e687f37d5da4d83c0f",
+   "note": "'known to use […]' matches the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s11"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its main foods are insects and the seeds of grasses and weeds.",
+   "key_sha256": "ecde9339eb0e0937d4936dd8f6c09432e86df31fc89838a091eaf0093ebd4a18",
+   "note": "'They mainly eat […]' carries 'main foods'. The 'often' clause about melting snow is left out, which is no fault.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It often feeds where the snow is melting: that lays food bare, and new plants are sprouting there.",
+   "key_sha256": "c3952606a38096dc301c7a65e816aaf0f693cceaca8d09744ff1902d71e0486b",
+   "note": "The grounds say \"often in areas […]\". The line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It usually picks its food from the ground, snowfields included. It may also fly up and catch an insect in the air.",
+   "key_sha256": "5caf16c14e60aba284d3c515f81b839d92177629213d35f3f0939d7b090f72a9",
+   "note": "The grounds say \"usually foraged from […]\" and \"may fly to […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s12",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its nest is a cup, built in a hole in a cliff.",
+   "key_sha256": "e269ed9375a185eef01afd36a703bcfe7ed8a3451bbf406e86cb422849019326",
+   "note": "The grounds say \"a cup nest […]\". \"A hole in a cliff\" is plainer wording for the same thing.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Stems and grass make up the nest. Its lining is of feathers, hair and fine grass.",
+   "key_sha256": "7d194e2e6985e8323894348f246bb989763b978f979ad50deb4743081dd0f886",
+   "note": "The grounds say \"made of grass […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior/p1/s10"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the breeding season a male defends his mate’s territory. It is more than the nest: it is any place she goes to.",
+   "key_sha256": "35f875fffdaf47c2ac393218d4adfab0554b4bab5f7fea88072965acd92bf62d",
+   "note": "The grounds say the male defends \"its female's territory […]\". The line says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Rosy finches commonly behave this way.",
+   "key_sha256": "20ac2de9675af0b8c945cd6f4de8c83f07a20c9199059899dd43011213de442c",
+   "note": "The grounds say \"This behavior is […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Behavior/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Small flocks often feed together, and grey-crowned rosy finches now and then join them.",
+   "key_sha256": "d0e5bcb2f8ce103e7f40b66c5cdb9886080a5716520dd5eb0e46e19f4ab1eee0",
+   "note": "The grounds say \"often feed in […]\". \"Often\" and \"now and then\" keep both hedges.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its call has a buzzing sound.",
+   "key_sha256": "4d4116527dea5e2f942668b30807247198950478354e0fffd08f308d8b80d76c",
+   "note": "The grounds say the call is \"a […]'\". \"A buzzing sound\" leaves out the word but adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p1/s13"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii is filled whole, though the sentence names only its western part.",
+   "key_sha256": "29bebc36c46c616f1aef38625a8c70081f9b304df7b393d18ae22ede7ef76584",
+   "note": "The sentence names \"western United States\" as where the bird is native, which is a place of the bird. Entry T2 (owner's ruling, 7 Dec 2026) draws these words as the United States main part, filled whole, and T13 confirms that part excludes Alaska and Hawaii, so the line says truly what the map does.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its range lies between those of two cousins: grey-crowned rosy finches to the west and north, brown-capped rosy finches to the east and south.",
+   "key_sha256": "a25c5c4a7f03686f4f6d1ae23c7aca763c033d23e8753c6b83bdabcf2a4a68cc",
+   "note": "The grounds put the grey-crowned […]\". The line matches; \"cousins\" is plain wording for related species.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Most birds travel a short way to lower ground and further south. In April they are back in the high mountains.",
+   "key_sha256": "0db97a8c69485bbabc64bedb866e703bce51a5540da4c7ded0e17ee5117fdd00",
+   "note": "The grounds say 'Most birds migrate […].' The line keeps 'most' and the month.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Of all the birds in its genus, this one is the most limited in range.",
+   "key_sha256": "9893bb0a1b0f47932b09957658971576d6fda092b98f178919ba887f2fce29a9",
+   "note": "The grounds say 'the most range […]', which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In Utah, a team of the state’s wildlife division put it among the animals that most need protecting there. The reason given: too little is known for sure about where it breeds.",
+   "key_sha256": "38f900f8e071a58a5c5541e8988b72fd17ce29205e970f6e3145e4dfe6f854df",
+   "note": "The grounds name the 'Wildlife Action […]', the label 'species of greatest […], and the reason, 'paucity of definitive […]'. The line keeps all three in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the breeding season males and females alike grow a pouch in the throat. They carry food to the chicks in it.",
+   "key_sha256": "4c51374f3db480b213719b0c20e60c630723d2ea40316a2703ab6d86f4a04b72",
+   "note": "The grounds say 'When breeding both […].' The line says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Only one other genus of North American birds, Pinicola, shows this.",
+   "key_sha256": "98e806489912f44234e761370a8fefe5b1bb370ba1e86afae6d87cc4d6759777",
+   "note": "The grounds say 'a trait seen […].' The line says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Birdwatchers are fond of photographing it.",
+   "key_sha256": "159e6cb65c1722add5e409aeb67b6f8718c8aedbc6558ac52de9b3ac491576ab",
+   "note": "The grounds call it 'a popular photography […].' The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "DNA shows that the rosy finches are very close relatives, and one kind is easily taken for another.",
+   "key_sha256": "01967b119c3e6e4f4810c8715fc8801b863c9367e817ec97fbf3edc4d2445e49",
+   "note": "The grounds say 'mitochondrial DNA evidence […].' Leaving out 'recent' and 'mitochondrial' is a permitted omission.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The American bird scientist Robert Ridgway was the first to classify it, in 1874.",
+   "key_sha256": "67ece83bc890e1d4588e3720fc39d664732f7220e4ecca747721d469b9f63cca",
+   "note": "The grounds say 'first classified by […].' The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its close relatives, the grey-crowned and brown-capped rosy finches, were classed as one species with the Asian rosy finch from 1983 to 1993.",
+   "key_sha256": "1cb812e89cf2ef1bcb864049689871e18bd62a86b4597ebe7c32b171e5f4cfbd",
+   "note": "The grounds say the grey-crowned and brown-capped rosy finches 'were classified as […].' Calling them close relatives is a plain rendering of 'thought to form […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its genus, Leucosticte, is the genus of the mountain finches: the three rosy finches of North America and four Asian ones.",
+   "key_sha256": "2f5600f26d92813a5f9290dd660a44903381adfed58457ed7d71805c152f4a91",
+   "note": "The grounds say 'Along with four […].' The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "No subspecies of it are recognized.",
+   "key_sha256": "6b7ac8f72f5b45523c76756e7777f20503adf1e1a1be9494919a0e3dcc8b9b92",
+   "note": "The line matches \"There are no […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In French it is called roselin, in German Rußschneegimpel, and in Spanish pinzón montano negro.",
+   "key_sha256": "bd9016704e3bb30fa8f6b445fbba3b9af8ee619401006b69600b5071a1230114",
+   "note": "The three names and languages are as the sentence gives them: roselin (French), Rußschneegimpel (German), pinzón montano negro (Spanish).",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black rosy finch”, the revision of 17 October 2026: it gives no measure of the bird at all. Wikidata, item Q1305251, revision 2533998563: a status and a mass, no wingspan.",
+   "key_sha256": "e4260dd7bb9ce9074cfda51e5c7c7c49cb8b914ee41466a89ff8d4156f4a583a",
+   "note": "No sentence, list, table or box of the article gives a measure; the Description speaks only of \"short black legs […]\". Wikidata has P141 and P2067 (mass 25 g) and no P2050."
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: what threatens this bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black rosy finch”, the revision of 17 October 2026: no sentence names a threat or a count of birds. Wikidata, item Q1305251, revision 2533998563: the status alone.",
+   "key_sha256": "dd14d0d0b90227f1d7b9ca0dd951c4d8c442e890508fdc43f2558e350f20dc54",
+   "note": "It is true that no sentence names a threat or a count. But the article's list under \"Articles\" has Lichtwardt (2000), \"Rare, local, little-known and declining North American breeders… Black Rosy-finch\", and Bull & Wales, \"Effects of disturbance on birds of conservation concern\". The thing then stands in a list, if only as reference titles, so \"not found\" is in doubt."
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "e8e60ba1bb0c37d401f10a7038995acf60ae159ad1aef6cbd2fa96d18aa106fd",
+   "note": "The picture under \"insects\" is described as \"a scarab beetle… wings spread\" and held against the word as a stand-in. A beetle standing for insects is what the line says.",
+   "rests_on": [
+    "wp:Behavior/p1/s12",
+    "wp:Behavior/p1/s12"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names the western United States. The whole land without Alaska and Hawaii is coloured, though the bird lives only on high mountains in the west. Where the birds go after their short journey, told in a line below, is not drawn.",
+   "key_sha256": "90404ed24d9494d3fe3cef8eeca4b4cd5d89e3aa680b7a5cd26fa747a6965c4d",
+   "note": "The map fills \"United States (main part)\" from \"native to alpine […]\", as the Western U. S. entry rules (T2; Alaska and Hawaii unfilled, T13). The short journey \"to lower elevations […]\" names no land, so leaving it undrawn is right.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. This place rests on an entry of the map’s list of ruled words, “Western U. S.”, and not on the rule of names. The source’s words name the western part of the United States, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that these words are drawn as “the United States”: the United States (main part, without Alaska and Hawaii) is filled whole, and no other land. The entry’s standing: the owner of the pages, 7 Dec 2026 (the table of words, row 3). Judge the place by the entry.",
+   "key_sha256": "be9dd3b3a42721613e510e8243546808ae5aa299ba32f5ae3294904a8856aabd",
+   "note": "The sentence gives \"western United States\" as where the bird is native. By the owner's entry \"Western U. S.\" (T2, 7 Dec 2026), that is drawn as the United States main part, filled whole under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Hard to reach",
+   "key_sha256": "8813e2f05b57a2b4980266e59aa115e8b09dbfa9dd647d072a82d3cc00f8275c",
+   "note": "The title is carried by \"Due to their […]\" and by its breeding \"above the tree […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "55d68c4b279ebbfdda4615e5b957cf14f03e16422ac18bcd2fe66d8b0ae9d5d6",
+   "note": "The figure is Wikidata's \"mass: 25 gram\", so \"How heavy\" names it rightly.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "A grown bird",
+   "key_sha256": "668b6357bdf32dc462e959bf766cf797987881238198171bcd8b6d0fad39be75",
+   "note": "The 25 g is marked \"object of statement has role: adult weight\", so \"A grown bird\" fits.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6ebb3b7e2c36b6fb971ef28b598927d1c2c337ad30747e59231dc5b93ccc77f4",
+   "note": "The title 'Size and look' fits what stands under it: an adult weight of 25 g (Wikidata mass, adult weight) and lines on plumage, legs and tail from the article. The title claims nothing beyond these grounds. This judges only the title, not the lines under it.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label only introduces that printed value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Grey-crowned rosy finches are brown in the body where this bird is black.",
+   "key_sha256": "d7f62e8ef9ffd07583a0f9d9fa3b2a1a4aca37d09f195f954c1aeef55a90274a",
+   "note": "The ground says 'The grey-crowned […]', which is what the line says. The garbled rest of the sentence (the brown-capped […], the grey patch) is left out, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c21f3e9c03ec19ec80338b52b0e004b233955c2dfa575ef585a88a2cc508100e",
+   "note": "Under the title stand a weight (Wikidata's 'mass: 25 gram', adult weight) and lines on colour, legs, tail and a look-alike, so 'Size and look' covers them. It claims nothing beyond them.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leucosticte atrata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "704",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6f341dafb479e5759944fd67fde3c1ea0edb1e2f21c28ad6a09db239345296ee",
+   "note": "The sentence gives only a state listing (\"species of greatest […] by the Utah Division […]), which is not a Red List status; it states no other Red List status of the bird and no year for one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  }
+ ]
+}

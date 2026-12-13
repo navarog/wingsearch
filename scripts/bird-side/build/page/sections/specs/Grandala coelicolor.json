@@ -1,0 +1,576 @@
+{
+ "bird": "Grandala coelicolor",
+ "slug": "grandala",
+ "name": "Grandala",
+ "sources": {
+  "wikipedia": "Grandala",
+  "wikidata": "Q2342558"
+ },
+ "why": [
+  "The lead is the colour in the snow: the male’s blue is what the article and the book of 1850–83 both dwell on, and the book wonders that such a bird lives among snow-clad ranges. The page has no picture: the bird’s account in the book holds no figure among its text.",
+  "The article is short, so the page may show 13 of its words: eleven are names of lands in the map’s legend, two stand under food pictures. Length, weight and heights are therefore told in lines, without a ruler; the one large figure of weight is Wikidata’s. The map is filled from sentences alone, since the book names mountains and Simla but no land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Blue feathers, high in the snows",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male grandala is an intense dark blue, with blacker wings and tail. The species lives mostly at great heights in the Himalayas and on the Tibetan Plateau.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1850–83 marvels that so beautiful a bird should live on the lofty, snow-clad ranges of the Himalayas.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The same book says that it never leaves those icy regions, and that the temperate valleys hold no temptation for it.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The book of 1850–83 calls the male’s body feathers a rich, shining blue; his wings, tail, bill and feet it calls black.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The same book notes that now and then brilliantly coloured birds are found living in regions so high that snow covers them almost always.",
+      "on": [
+       "snow1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, for an adult bird."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A grandala’s body is 19 to 23 centimetres long.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "Wikipedia’s article gives its weight as 38 to 52 grams.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The female is greyish brown. Her underparts are finely streaked with white, her rump is greyish blue, and her wing feathers are white at the tip and on the underside.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds are feathered much like females, but their rump has no bluish tint.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A book of 1850–83 describes the female as brown all over, streaked with white on the head, neck, upper back, chin, throat and underside.",
+      "on": [
+       "look2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The same book gives her a broad white band across the primaries and secondaries (wing feathers), near their bases; her bill, legs and eyes are as the male’s.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is partly a migrant, by altitude: for the winter it descends to between 2,000 and 4,300 metres.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In winter, orchards are among the places where one can find it.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1850–83 says that it frequents the most rocky and barren places, as the rock thrushes and the stonechats do.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “berries” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects and also small fruit, for example Vaccinium berries.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In two long words, it is an insectivore (an insect eater) and a frugivore (a fruit eater).",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Grandalas nest in summer at heights of 3,900 to 5,500 metres, among high alpine meadows and scrub.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The two eggs are what Wikidata calls a litter size of 2. The source it names is a work on how the clutch size of birds varies across the world.",
+      "on": [
+       "wd:P7725"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Grandalas are social birds.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The article names two sounds that the birds usually make.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Each land in the list is filled whole, though the sentences place the bird in the Himalayas and mostly at great heights. Of India, only the five parts that one sentence names are filled, and of China, only Tibet.",
+    "on": [
+     "wp:lead/p1/s5",
+     "wp:Distribution/p1/s2",
+     "wp:lead/p1/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IN-JK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Kashmir"
+     }
+    },
+    {
+     "area": "IN-HP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Himachal Pradesh"
+     }
+    },
+    {
+     "area": "IN-UT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Uttarakhand"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "IN-SK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Sikkim"
+     }
+    },
+    {
+     "area": "BTN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Bhutan"
+     }
+    },
+    {
+     "area": "IN-AR",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Arunachal Pradesh"
+     }
+    },
+    {
+     "area": "CN-XZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Tibet"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Myanmar"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone. The book of 1850–83 names the Himalayas, which are mountains, and Simla, which is no area of the map: neither is drawn. India is filled only in the five parts that a sentence names, China only in Tibet; Gansu, named as the northern end of the range, is left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in Nepal, Bhutan, India and Myanmar, in Tibet, and in other parts of China as far north as south-east Gansu.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Within India the bird is found along the Himalayas: from Kashmir, by way of Himachal Pradesh, Uttarakhand and Sikkim, east to Arunachal Pradesh.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1850–83 reports a Mr. Blyth: the bird occurs in Simla, and probably frequents the whole of the high Himalayas, from east to west.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the region it describes, the article calls the grandala a common bird; and yet, it says, no scientific study has been carried out.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1850–83 says it is never seen in the wild except by people who cross the lofty passes or climb into the alpine districts of its mountains.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The writer of the book of 1850–83 would not describe at length how male and female differ in colour: the eye, the book says, will see it at once in the drawing.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The book’s plate shows the two sexes at the size of life.",
+      "on": [
+       "plate1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1850–83 made its figures of this bird from fine specimens, for which its writer thanks two brothers, Robert and Hermann de Schlagintweit, well known for their science among the lofty alpine regions of Europe and Asia.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1850–83 calls the bird the Celestial Grandala, and spells its scientific name Grandala cœlicolor.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The grandala is one of the thrushes: its family is Turdidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "No other species shares its genus, Grandala.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its range runs over the north-west and the north-east of the Indian subcontinent, and north-east into western China.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "wide words that the map cannot draw; the two lines under the map name the lands themselves"
+  },
+  {
+   "say": "A book of 1850–83 gives the male dark or blackish brown eyes.",
+   "on": [
+    "size1"
+   ],
+   "why": "a small detail; the lead already has the book’s colours of the male"
+  },
+  {
+   "say": "A book of 1850–83 says the sexes differ markedly in colour, as they do in rock thrushes and stonechats.",
+   "on": [
+    "look1"
+   ],
+   "why": "the two descriptions of the female under Size and look show the difference; the passage carries a fun fact"
+  },
+  {
+   "say": "A book of 1850–83 calls its habits truly Saxicoline.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a word of old classification that a child of ten would need explained; the rocky places that go with it are shown under Habitat"
+  },
+  {
+   "say": "A bird of the high snows that winter can bring into orchards.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "weighed as a fun fact; it stands under Habitat already, and a fun fact is not said elsewhere on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Grandala”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q2342558, as it stood on 21 August 2026: no wingspan. Gould, 1850–83, vol. 4, the passages of the bird’s account that were kept (an unnumbered page): no measure of the bird."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Grandala”, the revision of 15 November 2026: no sentence speaks of either; one calls the bird common. Wikidata, item Q2342558, as it stood on 21 August 2026: a status, a weight and a litter size, nothing on either. Gould, 1850–83, vol. 4, the passages of the bird’s account that were kept (an unnumbered page): nothing on either."
+  }
+ ],
+ "doubts": [
+  "The book against the article, on the seasons: the book of 1850–83 says the bird never leaves the icy regions; the article has it come down in winter to between 2,000 and 4,300 metres, where orchards are among its places. Both stand on the page, each as its source’s: the book’s in the lead, named as the book’s, the article’s under Habitat.",
+  "The female: the article calls her greyish brown with fine white streaks below and a greyish-blue rump; the book calls her brown all over, streaked with white on head, neck, upper back, chin, throat and underside, with a broad white band on the wing. Both are shown, one under the other.",
+  "The weight: Wikidata’s 46 g (marked as an adult’s weight; its source is the Handbook of the Birds of India and Pakistan) lies inside the article’s 38 to 52 g. Wikidata’s stands as the large figure, the article’s span in a line under the length: a figure of Wikipedia’s shown as a figure costs three of the 13 words the page may show.",
+  "Wikipedia’s own words: the article has 264 words, so 13 may be shown. Eleven are the names of nine lands in the map’s legend, two stand under the food pictures. No figure of the article is shown as a figure and the page has no ruler: the length, the article’s weight and the two spans of height are said in lines.",
+  "The article’s reader gives the first place of Description as one sentence, though two stand there (length and weight; the male’s colours). The lines on the length, the weight and the male all cite that one place.",
+  "Nesting: no sentence of the article and no kept passage of the book describes the nest or the eggs. The part stands on Wikidata’s “litter size” of 2 (its source is a paper on the clutch sizes of birds), on the article’s words for where and when the bird breeds, and on the card’s nest type. The line with the word “nest” says of nesting what its sentence says of breeding.",
+  "The map, the book: the book’s passages name the Himalayas (a range of mountains) and Simla (a town in today’s Himachal Pradesh; no area of the set has that name). Neither is a land of the map’s set, so the map has no fill of the book’s and no list of the book’s words that are not drawn; the line under the map and the book’s line in Range say it.",
+  "The map, India: one sentence names India alone, another names five parts of it that the set has (Kashmir, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh). By the rule of 6 Dec 2026 the parts are filled and India is not filled whole. Kashmir is drawn as the set’s state-level area Jammu and Kashmir (IN-JK, the smaller of two areas of that name), Arunachal Pradesh as the state (IN-AR). Kashmir and Arunachal Pradesh are named as ends (“from”, “east to”) and join the other fills.",
+  "The map, China: the sentence names Tibet and then other, unnamed parts of China, north to the south-east of Gansu. Tibet is the set’s area Xizang and is filled. China is not filled whole (the parts meant are small beside the land), and Gansu is not filled: it is an end of the range, and with Qinghai and Sichuan unfilled it would stand apart from the other fills.",
+  "The map has nine areas: each is a land or a part that a sentence names as a place of the bird, and the rule of names leaves none of them plain. Myanmar is filled whole though the bird can only be in its mountains; the sentence names the land alone.",
+  "The book’s year: the citation the readers see gives 1850–83 (the build names the volume 1883), so every line says “a book of 1850–83”.",
+  "Mr. Blyth: the book’s sentence can be read so that “probably frequents the whole of the high Himalayas” is Blyth’s guess or the book’s own. The line keeps the sentence’s shape and its “probably”.",
+  "The book’s “hot terri” (the low country below the hills, it seems) is left out of the line on the icy regions: the page cannot explain the word from its sources.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Conservation, the common bird: the article says the bird is common in “that region” and names the region only in the sentence before (the Himalayas of India, Kashmir to Arunachal Pradesh). A first wording named that stretch; a second reader doubted that the sentence carries it, so the line now says “in the region it describes” and rests on the one sentence.",
+  "Not shown from the card: its wingspan of 36 cm, its habitat and its food. A page shows only the card’s nest type.",
+  "The voice: the article writes two sounds out in letters as the ones the birds usually make, and says nothing more of them (not whether they are high or low, long or short). The page does not show the letters; its line says only that the article names two such sounds."
+ ],
+ "status_read": []
+}

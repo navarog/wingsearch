@@ -1,0 +1,418 @@
+{
+ "bird": "Coloeus dauuricus",
+ "slug": "daurian-jackdaw",
+ "name": "Daurian Jackdaw",
+ "sources": {
+  "wikipedia": "Daurian_jackdaw",
+  "wikidata": "Q201461"
+ },
+ "why": [
+  "The lead is the cream collar: the article is at its fullest on the plumage, and the pale collar is what sets many of these birds apart from the western jackdaw, which they are otherwise so like.",
+  "The article is short, so the page is thin: one line of habitat, the status alone under Conservation, one fun fact. The two weights are Wikidata’s and stand on a ruler of male and female; no number of eggs could be shown."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cream collar",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Many grown birds look as if they wear a wide collar. Big creamy-white patches on the underside run up and round the neck.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The tail, the wings, the throat and the head are glossy black. The feathers that cover the ears are a grizzled grey.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Young birds and darker grown ones look like western jackdaws. But a Daurian Jackdaw has a black iris in its eye, where the Eurasian jackdaw has a grey-white one.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32",
+        "unit": "cm",
+        "as": "Around 32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male",
+        "stat": {
+         "id": "weight-male",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female",
+        "stat": {
+         "id": "weight-female",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is about as big as the western jackdaw, or slightly smaller, and has the same build.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "Only one other bird of the crow family in the same region is pied, patched dark and pale: the Chinese collared crow. It is much larger, so the two are unlikely to be mixed up.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open woods, in the valleys of rivers, and on open mountains and hills.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats much the same things as the western jackdaw. The grains are ones that people grow; eggs and dead animals are on its list too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It likes best to nest in a hole: a hollow in a tree, a gap in rock or a ruined building.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Where it can find no hole that suits it, it nests in trees.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are like the western jackdaw’s.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It likes company, and is often seen together with rooks.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In its habits it is just like the western jackdaw.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "China is filled in its main part, without the island of Hainan, though the sentence says only that the bird ranges through much of the land. Korea is filled as the two lands of that name.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to eastern Asia. Its range runs from the south of eastern Siberia down to Mongolia, and takes in much of China.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds that live in the north move further south when winter comes.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Korea gets it as a scarce winter visitor, and Japan as a rare one that comes every year. In Taiwan it is a vagrant, as a bird is called that strays outside its usual range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Western Europe has a few records of it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from sentences of Wikipedia’s alone. Russia’s land in Asia is left plain: of Siberia the sentence names only the south of the eastern part, which is small beside that land, and the map could only fill the land whole. Mongolia is left plain as well: the sentence names it only as how far south the range runs from Siberia. Taiwan, where the bird is a vagrant, and Western Europe, with its few records, are left plain too. Eastern Asia is not filled as one region: only the lands that the sentences name one by one are.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-CHI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "China"
+     }
+    },
+    {
+     "area": [
+      "PRK",
+      "KOR"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Korea"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Japan"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Droppings are among the things it eats.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named after Dauria, a region in the east of Russia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to the crow family, called Corvidae by scientists, and the western jackdaw is a close relative.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a mass of 11.4 g and marks it as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the item does not say whether an egg or a hatched chick was weighed; too unsure to show to a child as either"
+  },
+  {
+   "say": "A few have been recorded in Western Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "weighed as a fun fact; it stands as a small line of the Range instead, where the line under the map says that Western Europe is left plain"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Daurian jackdaw”, the revision of 19 May 2026: it says of the eggs only that they are like the western jackdaw’s, and gives no number. Wikidata, item Q201461: its one count of a brood has a fraction and is by its look a mean, which the item does not say; this site shows no such count."
+  }
+ ],
+ "doubts": [
+  "The map, Siberia: the sentence of the range names only the south of the eastern part of Siberia. The map’s set has no area for that part, and Russia in Asia, the area the word Siberia is drawn as, is many times larger. The land is left plain as a small part, and the line under the map says so. Unsure: the other way would be to fill Russia in Asia whole.",
+  "The map, Korea: the sentence names only Korea. It was first drawn as North Korea and the main part of South Korea; a second reader read that false, because the sentence names the land alone and the main part leaves two islands of South Korea plain. It is now North Korea and South Korea whole, one place. Unsure which of the two is wanted for a land outside Europe that is named alone.",
+  "The map, Japan: the set’s area with the name Japan (main part) holds only some twenty small islands; the four big islands are areas of their own. Drawn so, nearly all of Japan stayed plain, and a second reader read the fill false. Japan is now filled as the whole land.",
+  "The map, China: the sentence gives the bird much of China. China is drawn as its main part, which leaves the island of Hainan plain; the line under the legend says so.",
+  "The map, eastern Asia: the opening calls the bird native to eastern Asia, and the set has a region of that name. It is not filled, because the body of the article names the lands one by one, Taiwan among them only for a vagrant.",
+  "The map, Russia: the opening names a region of eastern Russia for the origin of the bird’s name. That is a sentence about the name, not about where the bird lives: no place rests on it.",
+  "The map, Mongolia: the sentence names it after the words south to, as an end of the range, and it lies against China, which is filled. It was first filled as such an end; a second reader doubted that an end so named is a place of the bird, and the fill was taken out. Mongolia is left plain and the line under the map says so. For a decision: whether a land named so is filled.",
+  "Winter visitors: Korea (scarce) and Japan (rare, every year) are filled as Winters; rare is not the same as a stray. Taiwan (a vagrant) and Western Europe (a few records) are left plain.",
+  "The weights are Wikidata’s alone (218 g for a male, 191 g for a female, each marked adult weight); the article gives no weight.",
+  "Wikidata gives a wingspan whose only source is a work that this site links and never copies; it is not shown, and no note says a wingspan was not found. The game card prints 69 cm; of the card only the nest type is shown.",
+  "Wikidata’s litter size has a fraction (by its look a mean) and is not shown; the article gives no number of eggs. Wikidata’s main foods have no source and are not shown; its range map is a file of someone else’s and is not read.",
+  "The article uses two names for the other jackdaw in one sentence (western and Eurasian); the line on the eye keeps each where the sentence has it.",
+  "Pied: the article’s word for the two-coloured plumage; the page keeps the word and adds a few words of its own on what it means."
+ ],
+ "status_read": []
+}

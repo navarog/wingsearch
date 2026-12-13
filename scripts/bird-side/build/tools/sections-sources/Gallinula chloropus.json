@@ -1,0 +1,26 @@
+{
+ "bird": "Gallinula chloropus",
+ "files": {
+  "sections/wikipedia/Common_moorhen.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_moorhen",
+   "fetched": "2026-12-06T15:15:34Z",
+   "bytes": 298213,
+   "sha256": "ea468199bf0fb5a6fa91bfa63ca6f1cdce06b83c8fc69b793d8f06c028da9e1e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18847.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18847.json",
+   "fetched": "2026-12-05T02:51:11Z",
+   "bytes": 218533,
+   "sha256": "8eb39ae08454f9b59488936ad35df0f9f1da34dff23b90063628e50517cda215",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18847.html": {
+   "url": "https://www.wikidata.org/wiki/Q18847",
+   "fetched": "2026-12-06T15:15:45Z",
+   "bytes": 772461,
+   "sha256": "880adcbda22efa7d4e76f8d6642a1b26da95a90fed28d5770a38c22041c62300",
+   "licence": "CC0 1.0"
+  }
+ }
+}

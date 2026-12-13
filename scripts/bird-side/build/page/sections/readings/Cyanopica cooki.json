@@ -1,0 +1,593 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its wings are azure blue, and so are the feathers of its long tail.",
+   "key_sha256": "3fb31552804c90635db0a5b75efef39a3d9b1c69599fe8327677d8d2a5e91f20",
+   "note": "The grounds say 'the wings and […]', which is what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The top of its head is glossy black and its throat is white.",
+   "key_sha256": "47c5971d6113647cd4f712b389cf17445c3fd0018341683319577686c0689e79",
+   "note": "The grounds say 'a glossy black […]', matching the line word for word.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The rest is pale: a light grey-fawn on the back and on the underparts.",
+   "key_sha256": "9daa23499f9ba404e161de2594e7e1530a9abf6f42e370888058aba833787db4",
+   "note": "The grounds say only that 'the underparts and […]'. 'The rest is pale' can be read to cover every other part of the bird, which the grounds do not say.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a member of the crow family.",
+   "key_sha256": "c08f97b2e226fe14ce1e1fe38d8a53d4122e8a963e21b4618fabaf525058e4e1",
+   "note": "The grounds say 'a bird in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 31–35 cm",
+   "key_sha256": "202395a51e3746fb6b48f1f553ab3d3f04d1a8cb8d3c800af954d184d4cafbb8",
+   "note": "The grounds say 'It is 31 […]'. The number, unit, span and name all match, and the grounds carry no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its tail: 16–20 cm",
+   "key_sha256": "45f837591b41ddded828e47d411d42773c9724197f22bfaa8999bc078a933743",
+   "note": "The grounds say 'the long (16 […]', so the figure is the tail's and the span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In shape it is much like the Eurasian magpie, but slimmer, and its legs and bill are smaller for its size.",
+   "key_sha256": "00caeb246fb0b212b05fd54599aaab4d66a85782188034bbc8a953e114aced6e",
+   "note": "The grounds say 'similar in overall […]'. 'Smaller for its size' is a fair plain rendering of 'proportionately smaller'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home is forest of several kinds: broadleaf woods and conifer woods, mainly of pine.",
+   "key_sha256": "db827ea3423dc47af264de0f7e3af3509c4fe9e052ca0d426fcfa3ec25fc5891",
+   "note": "The grounds say 'various types of […]'. The line keeps the hedge 'mainly' of pine.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "For its eastern populations, gardens and parks belong to that home too.",
+   "key_sha256": "0d36ff712a19a19f6889a4b73dee304c2e3c47b6d48cdde8178cdce445990630",
+   "note": "The grounds say 'including parks and […]', and the line limits this to the eastern populations as the grounds do.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Mainly it eats acorns, which are the seeds of oaks, and pine nuts.",
+   "key_sha256": "257135d994416c0b22ddc5136991996731e8cd22fccadd798b6d55b827478953",
+   "note": "The grounds say 'Their diet consists […]'. The line keeps 'mainly' and the gloss of acorns as oak seeds.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "food2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It adds a great deal of other food: berries and soft fruits, invertebrates and the larvae of these.",
+   "key_sha256": "cc69ba0bd0fbfdd6460ff87e6e2e39cd328ce58be1478d95780516cb4fee40ab",
+   "note": "\"Extensively supplemented by […]\" carries \"a great deal of other food\". Leaving out the scraps is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "food3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In parks and towns it also takes scraps that people provide.",
+   "key_sha256": "e6ebaa0f4526f4a79200a6722200c7dcb95f963212e4c1b2dfb00e2250601c0e",
+   "note": "\"Human-provided scraps […]\" says exactly this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 6.2 eggs",
+   "key_sha256": "67b9a39752f0a91a7bcc4dea2f71577653c4a908f360b138da3c59a9a60c081d",
+   "note": "The sentence says \"mean clutch size […]\". The figure's name \"Eggs in a clutch\" drops \"mean\", so it does not name the figure as the sentence does, though the decimal hints at an average.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 6.2 eggs are a mean: the article gives the mean size of a clutch.",
+   "key_sha256": "1450ce5b43ab71dbf1b0e41ffecf648537ac0d2c518ae5c63340671c244bd01d",
+   "note": "\"Mean clutch size […]\" is a mean clutch size, as the line says.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It usually nests in colonies that are loose and open, with one nest to a tree.",
+   "key_sha256": "9b565aca0bb18f23924e388fb047cc80b245bc121a5bb0e856c0a2fde911b4c4",
+   "note": "\"Usually nests in […]\": the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Yet of all the tries at nesting only 32% succeed. On average 5.1 young fledge.",
+   "key_sha256": "767119b63e1b6cb7f3361f036948640e11a1864d7003afd72d9a695de5b6307d",
+   "note": "\"Only 32% of […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Birds in one flock: up to 70 birds",
+   "key_sha256": "394cf1e35d3d58c54778a2b088a0e66f884e8fe38f5c12033780fefc018084ef",
+   "note": "\"Flocks of up […]\": the number, unit and \"up to\" all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Often they look for food together: as one family group, or as a flock made up of several groups.",
+   "key_sha256": "0cf2f0d8a8a4e77c2bca3f9b695f4607a50078a3de2eaad2ac95ef7a1d1707f5",
+   "note": "\"Often ... find food as […]\" is matched, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Groups are at their largest once the breeding season is over, and all through the winter months.",
+   "key_sha256": "8dab8042dd770daa81837830cda862685a8a8f2714211654a6c1c110c5a25fbf",
+   "note": "\"The largest groups […]\" is matched in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Portugal and Spain are each filled whole, as their main parts, though the sentence gives the bird only the southwest and the centre of the peninsula.",
+   "key_sha256": "180670b72e8d874d8d9afcb124694dac7f0605360d13fd220b2e8e1ba2de004a",
+   "note": "The sentence gives \"southwestern and central […]\", and the legend fills Portugal (main part) and Spain (main part). The line states this correctly and accords with T4–T6, T12 and T13.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its home is the Iberian Peninsula: the southwest and the centre of it, in Portugal and Spain.",
+   "key_sha256": "28b71b294c025c2f329b3536de524bdb161b6cf5ce13fd0071bdfc5a56d9f051",
+   "note": "The grounds say \"occurs in southwestern […]\", and the line says only that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Now and then it can be seen in south-western France as well.",
+   "key_sha256": "4e1dcaeb0bcc7bc19d0b4df01c8a722baa2eaec77577642c7fbb4fef832190ac",
+   "note": "\"Now and then it can be seen\" keeps the hedge of \"it can sometimes […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Even north-western Italy has a recent report of it.",
+   "key_sha256": "3157df9fb4fcdceeaeb0a69ccbc4b35a293e7c352ac6fe65d7f38d45bd3ebb2c",
+   "note": "The grounds say \"recently its presence […]\", which carries \"a recent report\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The azure-winged magpie of eastern Asia lives 9,000 km from this bird, and yet the two were once counted as a single species.",
+   "key_sha256": "08fc1e5e202c2145b59dc03775fc33e5e02072ef88b56e27046cdbc0edb88926",
+   "note": "The grounds say \"formerly treated as […]\" and \"5,400 miles (9,000 […]\". The figure and the former single-species view both match.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "A study of their genes has suggested that the two are separate species.",
+   "key_sha256": "d184365f556daaabec0609333a13094d79e6fc0f5489e07b9b9e354442ecea64",
+   "note": "\"Genetic analysis has […]\" carries the line, and \"suggested\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its formal description dates from 1850: Charles Lucien Bonaparte, a French naturalist, wrote it from a specimen that Samuel Edward Cook had collected in Spain.",
+   "key_sha256": "0fa0e5ce9f8dbf5f496ad0a3ae973f81704c969477b93188d7428d1e7070276e",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Bonaparte made up the scientific name Cyanopica cooki. Its second word honours Cook, the collector.",
+   "key_sha256": "7694bf5b2c65fae0524002e95543d7be5feaff7e1be7cf6d6fbc10c3be4eabb7",
+   "note": "The grounds say \"Bonaparte coined the […]\" and \"The specific epithet […]\", who was Cook.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The new name took the place of an older one, Pica cyanea, which was already taken.",
+   "key_sha256": "60b0637dded031c4587ba2f133aafdd1ee9a096b628533a853f6e1f2feadf450",
+   "note": "\"to replace the […]\" carries both the replacement and \"already taken\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "It has three other common names. Each sets one word before azure-winged magpie: Iberian, Cook’s or Spanish.",
+   "key_sha256": "b6fabcf02d183ce8f8b184977e8c6447d66ec79f7ff119c52e0507f24bc716bd",
+   "note": "The source says \"Other common names include\" these three, so there may be more. The line's \"It has three other common names\" makes the list complete, which the grounds do not say.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Science counts it as one kind, with no subspecies.",
+   "key_sha256": "c88157f2514dfb376bc7222eecd8a2663bdd8c97ff7124a90a5fcc36d888179b",
+   "note": "The grounds say \"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Iberian magpie”, the revision of 2 August 2026: nothing in it gives one. Wikidata, item Q12256020, revision 2534007972: no weight.",
+   "key_sha256": "f2dca34f9fc141958bb561989f6a77d4c3b670daea3f107b7fccf6182324d516",
+   "note": "No sentence, caption or row of the box in the article gives a weight. The Wikidata statements read have no P2067 (mass)."
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Iberian magpie”, the revision of 2 August 2026: nothing in it gives one. Wikidata, item Q12256020, revision 2534007972: no wingspan.",
+   "key_sha256": "8742a92bb081e4d9b1cf788b00977c3b1b953883e2df2e2330c078502a4375f9",
+   "note": "The article gives only the length (31–35 cm) and the tail (16–20 cm), not a wingspan. Wikidata has no P2050 (wingspan)."
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Iberian magpie”, the revision of 2 August 2026: no sentence speaks of a threat or of a count of the birds. Wikidata, item Q12256020, revision 2534007972: the status alone.",
+   "key_sha256": "742ac32e396fcbeabde0d6a617a1be5fde30c98c565a68f37c6674bc1e4c2706",
+   "note": "No sentence names a threat or a rise or fall in numbers. 'Flocks of up […]' and '32% of nesting […]' are not a count of the population. Wikidata gives only P141 'least concern', and the box's 'Least Concern (IUCN 3.1)' is a status, as the line allows."
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from a sentence of Wikipedia’s that names Portugal and Spain. Each is filled whole, as its main part, though the sentence gives the bird only the southwest and the centre of the peninsula. France and Italy are left plain: the bird is only sometimes seen in the one and newly reported from the other.",
+   "key_sha256": "5a9876e773925b1f667546cfb6b6a69761026da3959567ac70ad1144f9aaa633",
+   "note": "The sentence 'occurs in southwestern […]' carries both fills as main parts (T6, T11). 'Can sometimes be […]' are a hedge and a report, which are not drawn. The line describes this rightly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ab7eb80eebbf54a7c1a30c0b4d470c8408e44bd8414a889eee3622f9e963c3a9",
+   "note": "'Occurs … in Spain and Portugal' says the bird lives in Portugal. Filling it whole as its main part, with the Azores and Madeira left apart, follows T5, T6 and T11 (T12).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Spain”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c5f03254ff6a1e6f398f56958a22cb6e00f7291a571df8ec54b573846746beb8",
+   "note": "'Occurs … in Spain and Portugal' says the bird lives in Spain. Filling it whole as its main part, with the Balearic and Canary Islands left apart, follows T5, T6 and T11 (T13).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The azure wings",
+   "key_sha256": "70dab76e3ed745fc5084cdf382ea977d2969ef1cc8c11ae2c7a938ccfb455b41",
+   "note": "'With the wings […]' carries 'The azure wings'. The title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e0ef46fac9807e2b4a96495c70146d3d428a9f7b30a68ae2108a8a21d3bc2917",
+   "note": "'It is 31 […]' is the bird's length, as the row's name says.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its tail",
+   "key_sha256": "8a4f8e166671ddbaff6a6b50a7ddad713cfed37f5e213ce3cca9f99003a49a10",
+   "note": "'The long (16 […]' is the tail, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the back and on the underparts the colour is a light grey-fawn.",
+   "key_sha256": "ca57ffbf58ba7e4a6e6c3c5777612468c8543c061d3320d06f36c5267202e805",
+   "note": "The source says 'The underparts and […]', and the line restates this.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Often they look for food together: as one family group, or as several groups in a flock that holds up to 70 birds.",
+   "key_sha256": "ee38623807fa35473c6221d23bfd45d26e1e69b0c1c4ab1175b18001802bf7ac",
+   "note": "The line keeps 'Often', 'a family group […]' and 'flocks of up […]'; 'look for food' is a plainer word for 'find food'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Among its other common names are three that set one word before azure-winged magpie: Iberian, Cook’s or Spanish.",
+   "key_sha256": "bec951d650f8b242daae24535bf6ba02cef206c7ceb8990bbca0f39172ce3597",
+   "note": "The source lists 'Iberian azure-winged […]' as other common names, three names formed as the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "The azure wings",
+   "key_sha256": "747f52619e1d8ee1376b9f594194c8162cebbfea93be52a74f62cc2f6d2e634e",
+   "note": "The title names a feature that the lines under it state: 'the wings ... an azure blue'. It claims nothing beyond the sentences it stands over.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanopica cooki",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "ff86d9d3cf98951c8f2dc6ca9e308b537a449e45b9eba151384626f4df7ac353",
+   "note": "The title stands over 'mean clutch size […]', which is a count of eggs in a clutch. The figure itself keeps 'mean', so the title claims no more than the source.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  }
+ ]
+}

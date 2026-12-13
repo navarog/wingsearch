@@ -1,0 +1,26 @@
+{
+ "bird": "Anthochaera carunculata",
+ "files": {
+  "sections/wikipedia/Red_wattlebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Red_wattlebird",
+   "fetched": "2026-12-07T15:09:45Z",
+   "bytes": 364861,
+   "sha256": "0fd8340afe822889ce531e587aa83a32fff0b24d989a568b368a6553699da573",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q607540.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q607540.json",
+   "fetched": "2026-12-05T03:05:17Z",
+   "bytes": 123720,
+   "sha256": "6a4307c291ea43f708659bd0107260fafc2996880e71808c373d885d9d73062b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q607540.html": {
+   "url": "https://www.wikidata.org/wiki/Q607540",
+   "fetched": "2026-12-07T15:09:56Z",
+   "bytes": 453831,
+   "sha256": "179d5984ed69f720878c720e32fba9da44eb089a10c3b9b39d68302f5c5d59c9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Aphelocoma californica",
+ "files": {
+  "sections/wikipedia/California_scrub_jay.html": {
+   "url": "https://en.wikipedia.org/wiki/California_scrub_jay",
+   "fetched": "2026-12-07T14:21:32Z",
+   "bytes": 292406,
+   "sha256": "9d7b007c9ea05ce9d15a8637676e51d607c37f3021fb2a3918f0e2ea78eaf260",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q848772.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q848772.json",
+   "fetched": "2026-12-05T05:43:21Z",
+   "bytes": 126994,
+   "sha256": "f49e1f77e0dfac28da57cea1b16bc82b71f7db19b7fccae51ca568e38a64828a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q848772.html": {
+   "url": "https://www.wikidata.org/wiki/Q848772",
+   "fetched": "2026-12-07T14:21:38Z",
+   "bytes": 462541,
+   "sha256": "31f9c63deaa61ef4b58bd643facb830bbc8e19024449194c1d11113e9bc279ea",
+   "licence": "CC0 1.0"
+  }
+ }
+}
