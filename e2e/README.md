@@ -6030,6 +6030,7 @@ On the push that merged it, which still ran the shards, the slowest shard's job 
 The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
 The list of 12 Dec 2026, with 630 birds, is about a twentieth longer again, by the tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The list of 13 Dec 2026, with 655 birds, is about a fiftieth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 665 birds, on the same day, it is less than a hundredth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

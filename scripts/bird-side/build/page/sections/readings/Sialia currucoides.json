@@ -1,0 +1,921 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sialia currucoides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, a grown male is a bright turquoise-blue. Underneath he is blue too, somewhat lighter, and white on the lower belly.",
+   "key_sha256": "305e7d3bcf901ba35c1782f1e6e15b85c2dd0ce3fd2bd8e96809e50981f45eb2",
+   "note": "The line matches \"bright turquoise-blue […]\" for an adult male.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it a beautiful species, and its upper parts light azure blue.",
+   "key_sha256": "3de1f9a622fac4edde69e1cad7bf8d5543af81c85083113f8395cded836fcd09",
+   "note": "Audubon, 1840–44, says \"This beautiful species\" and \"The general colour of the upper parts is light azure blue\". The line drops \"approaching to smalt blue\", and leaving that out is no fault.",
+   "rests_on": [
+    "voice1",
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is grey on the breast, crown, throat and back. Her wings and tail are blue, but duller.",
+   "key_sha256": "6d9a31c082fde44590174b8d6b4068e53c8a91d1a6e1ae483eb4084503bd4431",
+   "note": "The line matches \"duller blue wings […]\" for an adult female.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book of 1840–44 says the female differs greatly; her rump, wings and tail keep the same colour.",
+   "key_sha256": "6edf71511244690e420088a92c96db9fde49ba555d1785f31360380fde802c3d",
+   "note": "The book says the rump, wings and tail retain the same colour, \"of which, however, the blue edgings are less pure and of less extent\". The line loses that qualification, so it can be read to claim a fuller sameness than the book gives.",
+   "rests_on": [
+    "looks3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15.5–18 cm",
+   "key_sha256": "90b513e69f08d951b1d94ca3ac754c5eee97d44d4d9a901231b987d1e1b80857",
+   "note": "The figure matches \"15.5–18 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 28–36 cm",
+   "key_sha256": "c6ff1acd8602094ea5499171def537d1b81add601f96ca3477bb83bb2be2148d",
+   "note": "The figure matches \"has a wingspan […])\", and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 24–37 g",
+   "key_sha256": "056fee2ea2457c1d1318b220b14550a1de6f7ccb77cb063278c496e9307ceab8",
+   "note": "The figure matches \"weighs 24–37 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sexes wear different colours but are similar in size.",
+   "key_sha256": "d4ad216efd9e167e888957622f7d2ab7aec83edecdbc2f33f014386fc4b82aed",
+   "note": "The line matches \"sexually dimorphic in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Depending on the season, it may be everywhere in mountain country such as grassland or sagebrush, with trees and bushes standing fairly far apart.",
+   "key_sha256": "f1a4ea5b340d2b0840d512f0d17eda74bc00d9433d9d025d1b2ab1dde25406b9",
+   "note": "The line matches \"Depending on the […]\", and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on open land, and gained when logging and grazing spread west in the late 1800s and early 1900s and forest was cleared.",
+   "key_sha256": "421aa76e679d72480eaa37ab14eaebc8e828ba26cc4888731d2c02e41b2edc81",
+   "note": "The line matches \"benefited from the […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer its food is mainly arthropods: grasshoppers, beetles, spiders, cicadas, insect larvae and the like.",
+   "key_sha256": "4ebcb3e63fdd97b48ee1f9dd1cc2d4ee7908e2d8aeee8afd345c199476dbdd33",
+   "note": "'predominately consists of […]' supports 'mainly arthropods ... and the like'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the winter months it eats mostly berries, such as juniper berries and elderberry. The article names fruit seeds too, and elsewhere says it eats no seeds.",
+   "key_sha256": "d966d776463a6711c77a51caa26acad0ee2f44c72042e72cecf90fc57d49f7ea",
+   "note": "'in the winter […] ... elderberry' and 'and fruit seeds' support the first part. 'Mountain Bluebirds do […]' supports the note that the article says elsewhere it eats no seeds.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch insects it hovers above the ground and flies down at them, or flies out from a perch.",
+   "key_sha256": "8a821993ad37cdb4dde048224531bcb6dc2ad4ce0eba93783ed649dabf4ef6c3",
+   "note": "'hover over the […]' matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "6ad5be322b7dde468570c738146ba114abf123dcb6725120a546938236b03052",
+   "note": "'The clutch size […]' matches 4–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "She sits on them for: about 2 weeks",
+   "key_sha256": "875299261d0b85f498f95bf90d34401b9054df6bc0f0192f1a46ce510e6a18aa",
+   "note": "'she will incubate […]' matches, and the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young usually leave after: about 21 days",
+   "key_sha256": "3468476e0efa18fa9bd07db61470a71945b0ad944432cdd8a9d21ad0618188df",
+   "note": "'The young will […]' matches, and both 'usually' and 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hole that is already there, or in a nest box.",
+   "key_sha256": "79fd8073a032cef87e6bdb5ac539d4d84e9e694091316b84a859716b844ab6d0",
+   "note": "'nest in pre […]' is rendered plainly as a hole already there or a nest box.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pair picks the place together. The female then typically builds alone, with thin, dry stuff from round about, while the male stands guard.",
+   "key_sha256": "c4e7cc34ddaf17735da6c5d9574ee53d9db7c32c497527ea0169032e9ca8500b",
+   "note": "'the couple decides together', 'the female will […]' match, and 'typically' is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue with no marks, sometimes white. She lays one each day when the nest is finished.",
+   "key_sha256": "460524622cbab5407c7e3c3a332e66743f9639161b9f7387322f591226a4bf8e",
+   "note": "'Eggs are pale […]' and 'Once the nest […]' match.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch naked and helpless; some down may be on them. Raising them until they can fend for themselves can last as long as two months.",
+   "key_sha256": "44ed6b8dc985b635acef8cb50b29475f7d26f285ff5a39b74b3e5c7031444c21",
+   "note": "'naked and helpless […]' match, and both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Look for a singing male on a bare branch. His song comes at dawn, right as the sun rises.",
+   "key_sha256": "85c588b240eec5decfb11e02ee3cdd2961c7074e49ecae42896d18e0549eabc0",
+   "note": "The grounds say 'The male can […]' and that the singing is 'right at dawn […]'. The line restates both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call sounds like a thin “few”. The song is a high warble: “chur chur”.",
+   "key_sha256": "e48506bd0ac46a3f493acd331c827857644a06ef94a0e0077ff9eea51912b37f",
+   "note": "The grounds read 'Their call is […]''. The line gives the same.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mountain Bluebirds are monogamous: a male and a female keep to each other. Both guard the nest fiercely.",
+   "key_sha256": "cdcb992832506d2e47d4dfafb45001c3164ad0e3600f195196b20f151666e3a5",
+   "note": "The grounds say 'Mountain bluebirds are monogamous' and 'both males and […]'. The gloss of monogamous adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States, Alaska and Mexico are filled whole, though the article places the bird in the west of North America. Of Canada only the area “Western Canada” is filled.",
+   "key_sha256": "fdbc658783cad734fef00588e9abe886b3084c14a2dbaef75ad8dea008902d24",
+   "note": "The map grounds fill United States (main part), Western Canada, Alaska and Mexico, and of Canada only Western Canada. The article says 'found in mountainous […]', so the line describes the map and the article correctly.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open country across the west of North America, mountain country too, north as far as Alaska.",
+   "key_sha256": "6a95a6c11767553c79b13e35a84dae7f1cf36edde42fcb7bd7672fd8017e61d8",
+   "note": "The grounds read 'Their breeding habitat […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally they migrate: for the winter south, to Mexico; for the summer north, into the west of Canada and even to Alaska. In some states they can be found all year.",
+   "key_sha256": "40b25db1de6722affeb1fc631a494be1e6c5eae8ac2b496d0d5375fc6047567b",
+   "note": "The line keeps the hedges 'generally migrate' and 'can be found […]'. It names Mexico in winter and western Canada and […] summer, as the grounds do.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it merely a summer visitor to what it names the Fur Countries.",
+   "key_sha256": "be87ed00067aa344ab81603372e412d9669db8596eebfbbc34cfdd88e1abad4c",
+   "note": "The ground is Audubon's The Birds of America, vol. 2, 1840–44, a book. It says the bird 'is merely a summer visitor to the Fur Countries'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "sh-us",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "U.S., some of the year (estimate): 80%",
+   "key_sha256": "00df871ef20e03fc691f58414cd8a8bf29aa9e7fe62f726e43a91c42be241b93",
+   "note": "The grounds say 'Partners in Flight estimates ... 80% spending some […].'. The figure, the name and the estimate hedge match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "sh-can",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding in Canada (estimate): 20%",
+   "key_sha256": "12ce7223fd1793beb76262cfea2041b6aa04f6882f312a7a97fb693c74c4ff7a",
+   "note": "The grounds give '20% breeding in Canada' within the Partners in Flight estimate. The figure and its name match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "sh-mex",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wintering in Mexico (estimate): 31%",
+   "key_sha256": "568dbd5614276eff3591f211e1c42aaee17aace74351682494e431415c5201fd",
+   "note": "The grounds give '31% wintering in Mexico' within the Partners in Flight estimate. The figure and its name match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in numbers, 1966 to 2014: about 26%",
+   "key_sha256": "ee663d634584526ee8daa6140d1390d2be14f476f72d6d138a4cd3a24aeae2fc",
+   "note": "The ground says \"declined by about […]\". The line keeps the span, the figure and the hedge \"about\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild bird can live: 6–10 years",
+   "key_sha256": "b320a6bc7c0a6140decdff9cf6e3556fcfea79c3888169101fe4af6b44393706",
+   "note": "The ground says \"it can live […]\", which matches the span and the name the line gives it.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is fairly common. Partners in Flight estimates that 4.6 million breed, the world over.",
+   "key_sha256": "1ab6f9649bdc0a441b913f3e7024a756f1722a4f081b9917d2e89a6fe64fb425",
+   "note": "The grounds give \"fairly common\" and \"Partners in Flight […]\". The line keeps \"estimates\", and \"the world over\" renders \"global\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When logging and grazing waned and wildfires were put out on purpose, open land in the West dwindled, and so did the birds. More recently their numbers have steadied.",
+   "key_sha256": "c51e2fbba62e555861dc3278af4087a51ab7d8d94c427d80b51720209d6eebf2",
+   "note": "The grounds give \"waning of these […]\" and \"as land-use […]\". The line says no more than these.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6",
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest boxes built where the land suits the bird have also lifted its numbers. It has rivals for a place to nest: other bluebirds where their ranges overlap, and House Wrens, House Sparrows and European Starlings.",
+   "key_sha256": "c7ccb52f166c4b5dd338b9c5bfe30621a8eebe407d435d25dd0f3cc42aae8a40",
+   "note": "The grounds give \"Construction of nest […]\". They also say Western and Eastern bluebirds compete \"where their ranges overlap\", and that House Sparrows, European […] compete for nest cavities.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s8",
+    "wp:Conservation_status/p1/s11",
+    "wp:Conservation_status/p1/s12"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The noise of natural gas wells can harm breeding birds: one study found fewer nest boxes in use at noisy sites.",
+   "key_sha256": "6dad326cf18f9983fca4dcc1390cf94b7a2eb457a88044bbb031097a8d29a90e",
+   "note": "The grounds say noise from gas wells \"can […]\". They also say a study found \"a lower occupancy […]\". The line keeps \"can\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Mountain Bluebird was the model for the bird in Twitter’s logo.",
+   "key_sha256": "6555f36e72350803676f96dad0362583ecf23d7becb1699e0155c1e59801690e",
+   "note": "The ground says \"The Twitter bird […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two states, Idaho and Nevada, have made it their state bird.",
+   "key_sha256": "e65163e2788156b250a3c2a01240d81c29daddc4c1302a34834d695adcfaa51f",
+   "note": "The ground says \"the state bird […]\".",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not give up its nest when people are busy at the nest or close to it. So it can easily be banded while still in the nest.",
+   "key_sha256": "99340fa2d3096118f92c0f566da177fa55eca9ea291727a4752db9a0086aa4e9",
+   "note": "The grounds say the birds \"will not […]\" and that \"they can be […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it the Arctic Blue-bird, Sialia arctica.",
+   "key_sha256": "4075cd7eda8af76a9abdab03d9331643e65e0068c1d308c59e3d472fae66b93c",
+   "note": "The ground is Audubon's The Birds of America, vol. 2, 1840–44, which has \"ARCTIC BLUE-BIRD. Sialia arctica\". The book and its years match the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer showed male and female in his plate, and believed that nobody had pictured the female before.",
+   "key_sha256": "f29ed07a14f9265451d7cfa1dd68b4b6189e040fbdb775101a2c59b5282da94f",
+   "note": "The book says \"Both the male and the female are represented in my plate. The latter I believe has not hitherto been figured.\" The line keeps the hedge \"believed\".",
+   "rests_on": [
+    "plate1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its formal description dates from 1798. A German wrote it, the ornithologist Johann Matthäus Bechstein.",
+   "key_sha256": "f587705d1ab5da9eb55a766841fd50a9ae01a4d8fcb633f1df4befa6ea6cbe30",
+   "note": "The grounds say \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1840–44 has a Dr. Richardson first make it known to ornithologists, from a single specimen got in July 1825.",
+   "key_sha256": "e295b76ef21bc456530cac6c506116fba53a7bb84dba9efe1367bdd7058c5a2e",
+   "note": "The book says \"first introduced to the notice of ornithologists by Dr. Richardson, who procured a single specimen at Fort Franklin, in July 1825\". The year 1840–44 matches the citation.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Eastern Bluebird and the Western are its relatives. All three are placed in the genus Sialia.",
+   "key_sha256": "b07daea8bbc25c4bab7e9b21bf7644f9198d5bb56ad5151e2e1b3ce6da4b912c",
+   "note": "The grounds say \"a relative of […]\" and \"placed with the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s10",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from sentences of Wikipedia’s alone; the Fur Countries of the 1840–44 book are not drawn. Of Canada only the west is filled, though a row below names Canada. Only Alaska is marked “Breeds”, yet the first line has the bird breed across the west of North America.",
+   "key_sha256": "4c3199053f72b74237c7f92417e2df0b433e01d45e5f5d7d547ae6c0cae5defb",
+   "note": "The map lists Lives: United States, Western Canada; Breeds: Alaska; Winters: Mexico. The Fur Countries are not drawn, a row names \"breeding in Canada\", and the first line says the bird breeds \"across western North America\". The note's account matches all of this.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of the world’s breeding population, as Partners in Flight estimates them.",
+   "key_sha256": "a6b710335454d142e29326e021ce87f2129a1d9350288713575c8ed094bdd13d",
+   "note": "The grounds say \"Partners in Flight […] ... 80% ... 20% ... 31%\", and the rows are marked as estimates.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “the U.S.”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c7b27922348de69d52b4f67e4e95cab1ab8d76d82304621039f6507abe317108",
+   "note": "The sentence says \"80% spending some […].\", which names the U.S. as a place where the bird is found.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Canada (Canada)” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26d5631c7c003295dad737d22e7357ddd6832f6df365a118b8e7622649359398",
+   "note": "The sentence says the birds migrate \"north into western […]\", which names western Canada as a place the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1cb5dc99dd698392e25843ce55d9d0005bb71154fadcc7f40857c2e1ca7f1935",
+   "note": "The sentence says \"Their breeding habitat […]\", which names Alaska as the northern end of the breeding range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d784108a17b0da428607375a343d74bf8c81cc5f4c42e4eaf65489c253ae5e0",
+   "note": "The sentence says \"31% wintering in Mexico\", which carries Winters.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "24113c8edee3bb6dbace3dfc27816addc6ebeda0d703fdc3873fc854e6e59e39",
+   "note": "The sentence gives only 'an 8 out […]'. That is not a Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9ec676d0aa7c45dc4cd19ceadb4ca162deb7403de6eb3f003e3b59d0e90922eb",
+   "note": "'U.S.-Canada […]' are listings on another list, not the IUCN Red List. No other Red List status or newer year is stated.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s blue",
+   "key_sha256": "0c2bee61b829b99c3f2556cef2da3e2033076c9d07192599954bc09d589ea6f1",
+   "note": "Under the title, 'An adult male […]' and Audubon's 'light azure blue' upper parts describe the blue plumage. The female lines stand beside it but the title claims nothing about them. The Audubon colour passage does not itself name the sex.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "voice1",
+    "looks1",
+    "wp:Description/p1/s4",
+    "looks3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says:",
+   "key_sha256": "f02002ccd3887f0df39f333b4adfd76ca070cea765855b1a9d26d371328e0455",
+   "note": "The quotation 'Length to end of tail 7¼ inches' is from Audubon's The Birds of America, vol. 2, 1840–44. 'A book of 1840–44' names the right kind of source and span of years.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1582dd69af82a3feaf145fe5e346cda88940e619b34a44bf9f2870a512a1a2df",
+   "note": "'is 15.5–18 […]' carries the row name 'Its length'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "40e266093778bbb253f3a136f687d45482abf6620afcb7fa8faa0709b92a76a3",
+   "note": "'has a wingspan […])'. A wingspan is the spread wings, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "b56b32d51f41f4783436ed4edc01e5f56f21c9369bfd5907869f4bba4d337539",
+   "note": "'weighs 24–37 […])' carries the row name 'Its weight'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "6ebec286b80e98a1b76a8ca632f9cdb349c0f9e906e249ae13fa8bbb41f1a840",
+   "note": "Wikidata gives 'mass: 3.2 gram' with the role 'birth weight', so 'At birth, by Wikidata' is exact.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9f70e0c73ff17e362d96fa285725f32667ad190e19840ecf741a16287e939a9a",
+   "note": "The part covers singing from bare branches at dawn, the call 'few' and the song 'chur chur', and that the birds are monogamous and both sexes 'fiercely protect the nest'. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "a7e438f97f26cf8024ecd5a2ceb35094be55dba40fbaf52ba36fab583db25818",
+   "note": "The part holds the Red List status ('least concern'), population size, decline and threats, which are conservation, and 'can live 6 […]', which is life span. The title claims no more than these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:lead/p1/s8",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6",
+    "wp:Conservation_status/p1/s7",
+    "wp:Conservation_status/p1/s8",
+    "wp:Conservation_status/p1/s11",
+    "wp:Conservation_status/p1/s12",
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book of 1840–44 says the female differs greatly; her rump, wings and tail keep the same colour, but with blue edgings less pure and less wide.",
+   "key_sha256": "7d6c05041915792b1dd92f65dcde91028dd0bc55681464350dd6b86c409636d4",
+   "note": "The book says \"The female differs greatly. The parts which retain the same colour are the rump, wings, and tail, of which, however, the blue edgings are less pure and of less extent.\" \"Less wide\" is a fair plain rendering of \"of less extent\", and leaving out the white margins is only an omission.",
+   "rests_on": [
+    "looks3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The male’s blue",
+   "key_sha256": "0a83caa497ddbf7420edbc32c740feab41128f3604880516b2fe91c7d1e2caeb",
+   "note": "The male's colour is supported: \"bright turquoise-blue […]\", and the book's \"light azure blue\". But no ground says the bird is known for the male's blue, and half the lines under the title describe the female's grey and duller blue, so the title is narrower than what it stands over.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "voice1",
+    "looks1",
+    "wp:Description/p1/s4",
+    "looks3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A blue male, a female in grey and blue",
+   "key_sha256": "b9b7a67a78151901cb2f4377dee8e8a9de03d34d8ac520936eb7a67573a10555",
+   "note": "The grounds say the adult male is […]', and the adult female has a 'grey breast, grey […]' with 'duller blue wings […]'. The title only simplifies these and adds nothing the grounds do not say.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "voice1",
+    "looks1",
+    "wp:Description/p1/s4",
+    "looks3"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "It sings in a high warble, and its call is a thin sound.",
+   "key_sha256": "d2f5cd62da07947cbfc7ff8f4c84df870e8455ebca66efa6d7ed528eaca1fa04",
+   "note": "The grounds say 'their song is […]' and 'their call is […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sialia currucoides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fd0634fe2782dca6b43fefc48258032820f13a54e5c806c2ade246e6899901a7",
+   "note": "The title 'Behaviour and voice' fits what stands under it: singing from bare branches at dawn, the song and call, monogamy and both sexes guarding the nest. It claims nothing more than these grounds say.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s5"
+   ]
+  }
+ ]
+}
