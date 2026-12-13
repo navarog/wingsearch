@@ -3360,6 +3360,19 @@ with the first card at one place for both,
 a tap on each chip,
 a finger that drags the rail sideways and the page up,
 and no chip drawn while the filters stand in the list's place.
+`e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
+the head of "Food cost" with no picture,
+its name once,
+in words that begin at the head's left edge as those of a head that never had a picture do,
+as tall as such a head,
+and its group named by it;
+every group's heading by its words,
+with the game's symbol before "Eggs",
+"Points" and "Wingspan",
+drawn,
+before the word on the word's line and kept from a screen reader,
+and no picture in any other head;
+and each group a section named by its heading.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways;
@@ -9289,6 +9302,20 @@ the bonus cards a bird fits,
 the language,
 the expansions and the promo packs.
 Each group is a `section` that its heading names (`aria-labelledby`), and at the heading's end one line says in words what the group has set, or "any" (`span.now`).
+**A heading is the group's name in words,
+and three have a symbol of the game before the word**:
+an egg before "Eggs",
+a feather before "Points" and a pair of wings before "Wingspan",
+each a picture without a letter in it that a screen reader is not told of.
+**A picture that only letters its heading has no place in a head.**
+The head of "Food cost" had one until 13 December 2026,
+the words FOOD COST as a card letters them (`assets/icons/svg/food-cost.svg`),
+before the same words:
+it says its name once now,
+where the heads without a picture have their words,
+and is as tall as they are,
+2.4px lower than it was.
+The file is still the picture of the food cost's chip (`GROUP_PICTURES` in `filter-tiles.ts`).
 After the groups stand the three controls that are no group, each the kind of control it was: the rulings switch, the Fan Art Pack's switch while the site has that filter, and the "Bird display" list.
 Until December 2026 the form was rows of picture buttons, four sliders, a list of expansions and six counts of the list at its head.
 The filters are the ones they were, and the store's rules for them are the ones they were: the same choices give the same list, and an address the site wrote before opens to the list it opened to.

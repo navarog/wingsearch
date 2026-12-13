@@ -3966,6 +3966,30 @@ with the open filters in the list's place no chip is drawn;
 and a finger that goes sideways over the chips moves the rail and one that goes up moves the page (touches sent through the browser's debugging interface).
 The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
 
+[filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
+A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
+The head of "Food cost" had a picture of its own words before those words,
+and has none now:
+one test holds it to no picture,
+to its words once,
+to words that begin at the head's left edge,
+as the words of "Nest" do and as those of "Wingspan" after its symbol do not,
+to a heading as tall as that of "Nest",
+to no picture of those words anywhere in a head,
+and to being the name of its group,
+whose steps are in it.
+A second test reads every head of the open filters:
+the groups in their order,
+each heading's words and the pictures in it,
+which are the three symbols and nothing else,
+each drawn,
+before its word on the word's line,
+with an empty `alt`;
+each group a `section` named by its heading;
+and the headings without a picture all as tall,
+with their words at the head's left edge.
+The file is red on a build whose head of "Food cost" has its picture.
+
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
 so these tests bring a list of their own as well:
