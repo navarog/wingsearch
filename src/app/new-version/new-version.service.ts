@@ -205,8 +205,20 @@ export class NewVersion {
     return this.keep({ taken, kind, at: this.browser.now(), place: this.place(), field })
   }
 
+  /**
+   * Loads the page anew. The browser is told not to put the page back where it stood: it does so
+   * only as far as the page is long when it loads, and the list takes cards for that scroll of the
+   * browser's beside the ones that are asked for here, so that it ended a page of cards longer than
+   * it was. The place is put back by this part alone (`bringBack`), which gives the browser its
+   * say again.
+   */
   private leave(): void {
     this.leaving = true
+    try {
+      (this.document.defaultView as Window).history.scrollRestoration = 'manual'
+    } catch {
+      // A browser that does not know it puts the page back as it always did.
+    }
     this.browser.reload()
   }
 
@@ -274,7 +286,7 @@ export class NewVersion {
     this.leaving = true
     if (off)
       await this.takeWorkerOff()
-    this.browser.reload()
+    this.leave()
   }
 
   /** Takes the site's worker off: its registration for the site's folder, and the stores it keeps under that folder's name. */
@@ -317,6 +329,12 @@ export class NewVersion {
     this.keep({ taken: kept.taken, kind: kept.kind, at: kept.at })
     const doc = this.document
     const win = doc.defaultView as Window
+    try {
+      // The browser's say for the loads that follow; the list sets its own once the router has arrived.
+      win.history.scrollRestoration = 'auto'
+    } catch {
+      // As in `leave`.
+    }
     const place = kept.place
     if (!place || place.at !== win.location.pathname + win.location.search || this.browser.now() - kept.at > PLACE_HOLDS)
       return

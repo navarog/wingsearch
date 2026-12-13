@@ -120,6 +120,7 @@ describe('NewVersion', () => {
     TestBed.resetTestingModule()
     planted.forEach(element => element.remove())
     sessionStorage.removeItem(KEPT_KEY)
+    history.scrollRestoration = 'auto'
   })
 
   describe('where the worker is not', () => {
@@ -237,6 +238,15 @@ describe('NewVersion', () => {
       expect(mark.at).toBe(now)
       expect(mark.place).toEqual({ at: here(), y: Math.round(window.scrollY), cards: 18, page: 0 })
       expect(mark.field).toBe(false)
+    })
+
+    it('tells the browser not to put the page back itself over that load: the place is put back by the part alone', () => {
+      page()
+      let said = ''
+      reload.and.callFake(() => { said = history.scrollRestoration })
+      ready(B)
+
+      expect(said).toBe('manual')
     })
 
     it('whether the page was only just opened or has been open for an hour', () => {
@@ -555,6 +565,14 @@ describe('NewVersion', () => {
       page()
 
       expect(kept()).toEqual({ taken: [B], kind: 'new-version', at: now - 2_000 })
+    })
+
+    it('gives the browser its say again about where a page is put back', () => {
+      history.scrollRestoration = 'manual'
+      sessionStorage.setItem(KEPT_KEY, JSON.stringify(mark()))
+      page()
+
+      expect(history.scrollRestoration).toBe('auto')
     })
 
     it('asks the list for as many cards as it had drawn, a page of the list at a time', () => {
