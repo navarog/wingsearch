@@ -71,9 +71,9 @@ async function start(page: Page, address = './') {
 }
 
 /**
- * The chips of what is set stand under the row with the count, at the head of the list's column,
- * and are not drawn while the open filters stand in the list's place: there the list is shown
- * first, as a visitor shows it to see what was found.
+ * The chips of what is set stand in the row with the count, after Reset, and are not drawn while
+ * the open filters stand in the list's place: there the list is shown first, as a visitor shows it
+ * to see what was found.
  */
 async function chips(page: Page) {
   await showList(page)
@@ -548,7 +548,7 @@ test.describe('Reset', () => {
 })
 
 test.describe('what is set', () => {
-  test('is a chip for each set filter under the row with the count, and their number is on the button that shows the filters, state after state', async ({ page }) => {
+  test('is a chip for each set filter in the row with the count, and their number is on the button that shows the filters, state after state', async ({ page }) => {
     await start(page)
     const states: [string, () => Promise<unknown>, string[]][] = [
       ['nothing', async () => {}, []],
@@ -632,9 +632,10 @@ test.describe('what is set', () => {
     await expect(groupSays(page, 'power')).toHaveText('any')
   })
 
-  // A filter that is set moves nothing that a visitor is pressing. The chips stand in the list's
-  // column and not in the row with the count, the number stands on the corner of its button and
-  // takes no room of that row, and a group's head is one line whatever the group has set.
+  // A filter that is set moves nothing that a visitor is pressing. The chips stand in the row with
+  // the count, in one line after Reset that moves sideways where they are wider than it
+  // (filters-row.spec.ts), the number stands on the corner of its button and takes no room of that
+  // row, and a group's head is one line whatever the group has set.
   /** Where every tile, step and pill of the form stands, and how tall the row with the count is, with nothing scrolled. */
   const stands = (page: Page) => page.evaluate(() => {
     const filters = document.querySelector('app-search aside.filters')
@@ -649,11 +650,12 @@ test.describe('what is set', () => {
     }
   })
 
-  test('moves no control of the filters beside the list: with seven chips in the list\'s column every tile, step and pill stands where it stood, and the row with the count is as tall', async ({ page, isMobile }) => {
+  test('moves no control of the filters beside the list: with seven chips in the row every tile, step and pill stands where it stood, the row with the count is as tall, and the first card begins where it began', async ({ page, isMobile }) => {
     test.skip(isMobile, 'the filters stand beside the list in a wide window')
     await start(page)
     const before = await stands(page)
     expect(before.controls.length).toBeGreaterThan(50)
+    const card = (await tiles(page).first().boundingBox()).y
     // A promo pack switched off is a chip for each of the five that are on, and two nests are two more.
     for (const [name, chips] of [['Birds of U.S.A. promo pack', 5], ['bowl nest', 6], ['platform nest', 7]] as const) {
       await tile(page, name).click()
@@ -661,11 +663,10 @@ test.describe('what is set', () => {
       await expect(setChips(page)).toHaveCount(chips)
       expect(await stands(page), `after ${name}, with ${chips} set`).toEqual(before)
     }
-    // The chips took more than one line of the list's column, and the list begins under them.
-    const [first, last] = [await setChips(page).first().boundingBox(), await setChips(page).last().boundingBox()]
-    expect(last.y, 'the last chip stands on a later line than the first').toBeGreaterThan(first.y + first.height - 1)
-    const card = await tiles(page).first().boundingBox()
-    expect(card.y, 'the first card begins under the chips').toBeGreaterThanOrEqual(last.y + last.height)
+    // The seven chips stand in one line of the row, and the list begins where it began with none.
+    const tops = await setChips(page).evaluateAll(chips => chips.map(chip => Math.round(chip.getBoundingClientRect().top)))
+    expect(new Set(tops).size, 'the lines the seven chips stand in').toBe(1)
+    expect((await tiles(page).first().boundingBox()).y, 'the first card, where it began with nothing set').toBe(card)
   })
 
   test('moves no control of the filters on a phone 320px wide: the first filter set leaves the row with the count as tall, with the number on the button\'s corner inside the window', async ({ page, isMobile }) => {
@@ -878,18 +879,18 @@ test.describe('the texts, the edges and the ring of the filters\' controls', () 
       expect(contrast(ring.edge, ring.ground), `${selector}: its ring (${ring.edge}) on its ground (${ring.ground})`).toBeGreaterThanOrEqual(3)
     }
 
-    // The chips of what is set, above the list: their words, their edge and their ring.
+    // The chips of what is set, in the row with the count: their words, their edge and their ring.
     await showList(page)
     await expect(setChips(page).first()).toBeVisible()
-    const inRow = await paintedTexts(page, { root: 'app-search section.results app-filter-chips' })
+    const inRow = await paintedTexts(page, { root: 'app-search .found app-filter-chips' })
     expect(inRow.filter(text => text.where.includes('tag')).length, 'texts of the chips').toBeGreaterThan(8)
     expect(faint(inRow)).toEqual([])
-    for (const { control, edge, ground } of await edges(page, 'app-search section.results app-filter-chips button.tag'))
+    for (const { control, edge, ground } of await edges(page, 'app-search .found app-filter-chips button.tag'))
       expect(contrast(edge, ground), `${control}: its edge (${edge}) on its ground (${ground})`).toBeGreaterThanOrEqual(3)
     await setChips(page).first().focus()
     await page.keyboard.press('Tab')
     await page.keyboard.press('Shift+Tab')
-    const [ring] = await edges(page, 'app-search section.results app-filter-chips button.tag:focus-visible', true)
+    const [ring] = await edges(page, 'app-search .found app-filter-chips button.tag:focus-visible', true)
     expect([ring.drawn, ring.wide, ring.away], 'the ring of a chip').toEqual(['solid', 3, 2])
     expect(contrast(ring.edge, ring.ground), `a chip's ring (${ring.edge}) on its ground (${ring.ground})`).toBeGreaterThanOrEqual(3)
   })
@@ -916,11 +917,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       expect(inForm.tried).toBeGreaterThan(3 * 60)
       expect(inForm.missed).toEqual([])
 
-      // The row with the count and the chips under it: the button with the number, Reset and the
+      // The row with the count and the chips in it: the button with the number, Reset and the
       // three chips, which are drawn once the list is.
       await showList(page)
       await expect(setChips(page)).toHaveCount(3)
-      const inRow = await pressesMissed(page, 'app-search .found button, app-search section.results app-filter-chips button.tag')
+      const inRow = await pressesMissed(page, 'app-search .found > button, app-search .found app-filter-chips button.tag')
       expect(inRow.tried).toBe(3 * 5)
       expect(inRow.missed).toEqual([])
       // A chip is a finger's height.

@@ -3226,11 +3226,9 @@ no card of the list another size than without,
 no mark cut off and the page no wider than its window.
 `e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
 the page on a plain ground in the page's ink and on no picture;
-a card's name and the line after the last card standing on the ground itself,
-read from the pixels a browser paints behind them,
-where the bird's picture behind the page's head reached down behind the list until the page had its band (under the first rows at 640x900 and 560x900,
-and in a list of one card at 600x960,
-560x900 and 1024x1366);
+the line after the last card standing on the ground itself,
+read from the pixels a browser paints behind it,
+where the bird's picture behind the page's head reached down behind the list until the page had its band (in a list of one card at 600x960, 560x900 and 1024x1366);
 a card with its edge on that ground and a tile with no fill and no shadow of its own;
 a tile's name,
 its ring for the keyboard,
@@ -3238,17 +3236,17 @@ and Enter and Space opening its card;
 the cards in a row at sixteen widths of window,
 with the gaps of a narrow and of a wide list,
 and at five widths with the class that says the filters stand beside the list;
-the name under a bird's,
-a hummingbird's and a bonus card's tile on a narrow screen and none on a wide one,
+a bird's,
+a hummingbird's and a bonus card's tile named by the name its card prints,
 in English,
 German and Japanese,
-as the name the tile says,
-hidden from a screen reader and part of what a press opens;
+said once to a screen reader,
+with the card's place as the one thing its control holds and nothing under its card;
 an Automa card's name in words;
 the tile of a card that hand-made art is asked for holding its card and nothing else,
 no sign,
 no link and no box of its own,
-with the card's name under the card and without,
+with nothing under the card,
 at eight widths;
 the line over the window's foot that says how many of the cards are shown,
 which takes no press,
@@ -3269,6 +3267,18 @@ the line over the window's foot apart from every control above the list and from
 a press at that line finding the list's own,
 each card of the first row taking a press wherever the window shows it,
 and nothing stored.
+`e2e/tile-is-the-card.spec.ts` holds a tile of the list to being its card (the same section):
+at 390x844,
+520x900 and 1280x800,
+for the birds,
+the hummingbirds and the bonus cards,
+what a press opens being a button named after the card that holds the card's place and nothing else,
+the tile and the control ending where the card ends,
+no element of the tile ending under the card's foot,
+each name once among what a screen reader is told,
+and two rows standing 16px apart under 660px,
+which is wider than the 10px between two cards of a row,
+and 18px beside the filters.
 `e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
 on cards it finds by the list and by the files of the build:
 a bird and a hummingbird of the list that have no plate having no sign in the list,
@@ -3518,6 +3528,27 @@ where the bar's edge is two pixels heavier by an outline that no other mode has;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
+`e2e/search-field-outline.spec.ts` holds the search field to one outline,
+its pill's (the same section):
+with the caret in the field,
+by the keyboard and by a pointer's press,
+no outline and no shadow on the field itself,
+the pill's edge in the ring's colour with 2px more of it inside the edge,
+and by the pixels of a picture with the caret in the field and one without,
+those 2px two deep on every side of the pill and enough to go round it,
+no pixel that differs by 3 to 1 anywhere else,
+none that differs at all deeper inside the pill,
+where a second line round the field would be,
+and none outside the pill,
+where a glow or a shadow would spread;
+every box of the page's head and the first card where it stood;
+the same with something typed,
+beside the button that clears the field,
+and down the list,
+beside the pill's button to the filters;
+and each of those two buttons with the look's ring of its own,
+and the pill at its plain edge,
+while the keyboard is on the button.
 `e2e/look-filters-frame.spec.ts` holds the search row,
 the row under it and the filters' frame on the build (the same section):
 the field with its name,
@@ -3602,6 +3633,68 @@ and on a first visit at three sizes every control taking its own press;
 a step,
 a pill,
 a field and a chip.
+`e2e/filters-row.spec.ts` holds the chips of what is set to their one line in the row with the count,
+and the list's first row to the line the filters begin on (see "The filters: tiles, steps, typed ranges and what is set"):
+at 1080,
+1280,
+1440 and 1920px of window the row as tall and the first card at one place with no filter,
+with one,
+with eight and with twelve,
+the filters shown and hidden,
+and the first row of cards on the line the filters' box begins on;
+the chips in one line after Reset,
+with Reset whole in the window,
+under nothing and taking a press;
+no tile,
+step,
+pill or field of the filters at another place with twelve chips than with none;
+Tab to each chip,
+which is then whole in view,
+and Enter and Space on a chip handing the keyboard on;
+a chip that the keyboard comes to from down the list lying clear of the search row;
+the wheel moving the rail while more chips stand that way,
+and the page once the rail is at its end;
+an end of the rail fading exactly while more chips stand beyond it,
+by the rail's classes,
+by its mask and by the pixels a browser paints,
+two pixels from either end as well,
+chip by chip;
+no scroll bar;
+in every language of the site,
+with the bonus card of the longest name among the chips,
+one line,
+Reset pressed and the widest chip whole in view under the keyboard;
+at 900px the chips in the row,
+with the first card where it is with none;
+and on phones 390,
+360 and 320px wide no room taken with nothing set,
+one line right under the row with one chip and with eight,
+with the first card at one place for both,
+a tap on each chip,
+a finger that drags the rail sideways and the page up,
+and no chip drawn while the filters stand in the list's place;
+and on paper,
+at the widths of three sheets,
+every chip whole under the row's three things,
+in as many lines as they take,
+with none cut off or faded,
+after a rail that was moved to its end,
+no room taken with nothing set,
+and on a sheet 483px wide and on one 420px wide the longest chip there is with its words whole inside it,
+in English and in Ukrainian.
+`e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
+the head of "Food cost" with no picture,
+its name once,
+in words that begin at the head's left edge as those of a head that never had a picture do,
+as tall as such a head,
+and its group named by it;
+every group's heading by its words,
+with the game's symbol before "Eggs",
+"Points" and "Wingspan",
+drawn,
+before the word on the word's line and kept from a screen reader,
+and no picture in any other head;
+and each group a section named by its heading.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways;
@@ -3616,6 +3709,7 @@ for a language that is only listed,
 and on the build as it is;
 every part beside the line taking its own presses on a first visit at three sizes;
 and the list going up by the line and no further when the line goes,
+which from 1080px of window is the line and the 20px the list keeps under it,
 in a window from 850px wide.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
 `e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
@@ -5067,6 +5161,9 @@ A click from the keyboard or a screen reader has no press before it and gets the
 The chips stand above the list and across its column, under the row with the count of cards (see "The band, the search row and the filters' frame").
 The form draws them in the box that holds everything above the list (`.below-panel`, the first thing of the form's `section.results`), and the list follows that box in the flow.
 So the first row of cards starts lower by what the chips take, however many lines that is, and goes up again when the sentence is deleted.
+From 1080px of window it starts lower by 20px more:
+the list keeps no room above its first row there while nothing stands above it,
+and its 20px under the chips (see "The band, the search row and the filters' frame").
 Until December 2026 the chips stood in the room that the filter panel kept free under itself,
 with the row of links to Birdle and to the rules question page in that room's foot,
 so that the cards did not move when chips appeared.
@@ -5102,7 +5199,8 @@ it also holds the row beside the open filters in a window from 1080px and out of
 the first door of the band after "Cards" to its own presses with sixteen chips too,
 and,
 when the first chip appears,
-the doors where they were and the first card lower by the row of chips and no further.
+the doors where they were and the first card lower by the row of chips and no further,
+which from 1080px is the row and the 20px the list keeps under it.
 `e2e/sentence-search.spec.ts` holds the row and the list one under the other, with the filters closed and open, at the two usual sizes and at 900px wide.
 `e2e/filters-in-one-step.spec.ts` hides and shows the filters on a first visit,
 at the three wide sizes and on the German site at 1000×800,
@@ -6535,7 +6633,7 @@ the browser's languages and the choice;
   a choice they keep,
   a pick in this page view,
   or an address that named the language when the page opened.
-  The line is in the flow at every width: the list moves up by it when it goes.
+  The line is in the flow at every width: the list moves up by it when it goes, and from 1080px of window by the 20px it kept under the line.
 - **A page view that opens off the list is English until the list is seen.**
   The line and the picker stand in the list's form: the line above the list, and the picker among the filters, which a visitor in a narrow window opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
@@ -9495,6 +9593,25 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
   (`aria-describedby`).
   While it holds text the pill has a button that clears it, named "Clear", after which the keyboard is in the field.
+  **The field has one outline, its pill's.**
+  The pill has an edge of 3px in the band's edge colour.
+  With the caret in the field the field draws no line of its own:
+  the pill's edge is drawn in the ring's colour,
+  and 2px more of that colour stand inside the edge,
+  as an outline that is drawn inside the pill (`.perch:has(.main-field:focus-visible)` in `filters-frame.scss`).
+  So the edge is 5px where it was 3px,
+  and darker:
+  6.09 to 1 on the band where it was 4.25 to 1,
+  and the 2px it gains are 11.9 to 1 against the pill's fill,
+  which they were (each by the tokens' two colours).
+  It is no glow and no shadow, and no box of the row is another size or stands elsewhere for it.
+  A text field shows the keyboard however the caret came to it, so a pointer's press draws the heavier edge as a key does.
+  Until 13 December 2026 the field drew the look's ring inside its own box, 3px of it, 2px inside, which stood inside the pill's edge as a second line round the words alone.
+  The button that clears the field and the row's button "Filters" keep the look's ring, 3px of it and 2px off.
+  **The two rules stand under `@supports selector(:has(*))`.**
+  A browser without `:has()` (Firefox before 121) cannot be told that the pill holds the caret,
+  so there the field keeps the ring inside its own box and the pill its plain edge,
+  as before (not tried in such a browser).
   **Enter in the field does nothing on a desktop, because the list already follows the typing.**
   Where the main pointer is a finger (`(pointer: coarse)`) the field gives up the focus, which puts an on-screen keyboard away so that the list shows.
   Only the plain Enter does this:
@@ -9527,15 +9644,16 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   by 818px for the field and by 409px for the button,
   from 900px down the list at 1280x800.
   The controls of the filters keep 72px free under themselves in the same way, for the filters' own foot, which stays (below), in the list's place and in the sidebar alike.
-- **The row under the search row** (`.found`) holds three things.
+- **The row under the search row** (`.found`) holds three things, and after them the chips of what is set.
   The button that shows and hides the filters says "Filters" or "Hide filters", with `aria-expanded` and `aria-controls`.
   **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).
   The count is the list's birds, hummingbirds and bonus cards; a ruling among them is no card.
   "Reset" is the form's Reset, with the icon font's `filter_alt` after the word, and does and counts what the Reset inside the filters does.
-  What is set stands under the row,
-  at the head of the list's column,
-  and the number of it on the corner of the button that shows the filters (see "The filters: tiles, steps, typed ranges and what is set").
-  The row is as tall and its things as wide with a filter set as without.
+  The number of what is set stands on the corner of the button that shows the filters (see "The filters: tiles, steps, typed ranges and what is set").
+  **The chips of what is set stand in the row, after Reset, in one line whatever their number**: a rail that moves sideways (the same section tells of it).
+  From 700px of window the rail is in the row itself and takes the room that the row's three things leave.
+  In a narrower window no whole chip is sure of room beside the three, so there the rail is one line of its own right under them, as wide as the row, and takes no room while nothing is set.
+  The row's three things are as wide with a filter set as without, Reset never leaves the row, and from 700px the row is as tall.
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
@@ -9630,6 +9748,18 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   A press on "Filters" is not needed to see either of them, and in a narrow window they are out of sight only while the filters stand in the list's place.
   **What is added above the list goes into `.below-panel`**, where the form lays one thing under the other, and gets a test of that kind on a first visit.
   The list follows that box as an item of the same column (`.results`), so the margin that the list's grid keeps above its first row lies inside the list's own box (see "The list on the page's ground").
+  **From 1080px of window the list keeps no room above its first row, so the first row of cards begins on the line the filters' box begins on.**
+  It is so with the filters shown and with them hidden, so that hiding or showing them moves no card up or down.
+  The form says it to the list through a custom property,
+  `--above-first-row`,
+  which the list's stylesheet reads for its grid's margin and for where its fill begins,
+  and which is 20px where nothing sets it.
+  **While something stands above the list,
+  the list keeps its 20px under it at every width**:
+  the form's rule is on a `.below-panel` that holds neither the chips of a search read as a sentence nor a first visit's line (`:has()`),
+  because cards that begin right under such a line read as one block with it.
+  The rule begins at the form (`::ng-deep`), because those two are drawn by parts of their own.
+  A browser without `:has()` drops the rule and keeps the 20px at every width (not tried in such a browser).
 - **The order of Tab is the order of the screen**:
   the band's link,
   the doors,
@@ -9766,6 +9896,20 @@ the bonus cards a bird fits,
 the language,
 the expansions and the promo packs.
 Each group is a `section` that its heading names (`aria-labelledby`), and at the heading's end one line says in words what the group has set, or "any" (`span.now`).
+**A heading is the group's name in words,
+and three have a symbol of the game before the word**:
+an egg before "Eggs",
+a feather before "Points" and a pair of wings before "Wingspan",
+each a picture without a letter in it that a screen reader is not told of.
+**A picture that only letters its heading has no place in a head.**
+The head of "Food cost" had one until 13 December 2026,
+the words FOOD COST as a card letters them (`assets/icons/svg/food-cost.svg`),
+before the same words:
+it says its name once now,
+where the heads without a picture have their words,
+and is as tall as they are,
+2.4px lower than it was.
+The file is still the picture of the food cost's chip (`GROUP_PICTURES` in `filter-tiles.ts`).
 After the groups stand the three controls that are no group, each the kind of control it was: the rulings switch, the Fan Art Pack's switch while the site has that filter, and the "Bird display" list.
 Until December 2026 the form was rows of picture buttons, four sliders, a list of expansions and six counts of the list at its head.
 The filters are the ones they were, and the store's rules for them are the ones they were: the same choices give the same list, and an address the site wrote before opens to the list it opened to.
@@ -9848,12 +9992,37 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   A range whose first number is the higher fits no bird, a flightless one neither.
   The letters of one range are one step back in the history, as the letters of a search are; a press on a pill, on the star or on the cross that empties the fields is a step of its own.
 - **What is set is one list** ([src/app/search/what-is-set.ts](src/app/search/what-is-set.ts), `whatIsSet`), made from the form's query, and three things are drawn from it.
-  **A chip for each set filter stands under the row with the count of cards**,
-  at the head of the list's column (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
-  above the list and beside the filters in a wide window,
-  and not drawn,
-  with the list,
-  while the filters stand in the list's place.
+  **A chip for each set filter stands in the row with the count of cards,
+  after Reset** (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
+  with the filters shown and with them hidden,
+  and not drawn while the filters stand in the list's place,
+  where the head of each group says what is set.
+  **The chips are one line, a rail that moves sideways, and never a second line.**
+  The rail is the chips' own element while it holds a chip (the class `rail`); with nothing set that element draws no box.
+  From 700px of window it stands in the row, right of Reset, and in a narrower window in a line of its own right under the row (see "The band, the search row and the filters' frame").
+  Where the chips are wider than the rail, the rail scrolls sideways and draws no scroll bar.
+  A finger drags it.
+  The wheel over it moves it while more chips stand that way, and is the page's once the rail is at that end: the component cancels the wheel's event only when the rail moved (`onWheel()`).
+  A chip that takes the keyboard is brought whole into view, clear of an end that fades (`reveal()`).
+  **An end of the rail fades to nothing, over 24px, exactly while more chips stand beyond it.**
+  The component says which end (the classes `more-before` and `more-after`, from where the rail stands), and the stylesheet lays a mask over that end.
+  A chip is no wider than the rail shows whole between two faded ends: longer words end in an ellipsis, and the chip's name for a screen reader has them whole.
+  A box that scrolls cuts off what is drawn outside it.
+  So the rail is larger than its chips by their ring,
+  6px on every side,
+  and takes that much less room (a margin of -6px):
+  a chip's ring is whole,
+  and a chip stands where it would stand without the rail.
+  Nothing counts the chips that are out of view and nothing folds them away: the row has no "+N" and no button for more.
+  **On paper the chips are no rail** (`@media print` in the chips' stylesheet).
+  The row's rule that puts the rail into the row is for a screen alone (`@media screen` in `filters-frame.scss`): a rule for paper there took that stylesheet past the size at which the build warns.
+  A sheet cannot be moved sideways, and a rail that is printed shows the chips that fit one line and cuts the rest.
+  So on paper the chips stand under the row's three things, as wide as the row, in as many lines as they take: each chip whole, with its words whole, and no end faded.
+  A chip is no wider than the row there, and words that are longer than the row wrap inside their chip, as they did before there was a rail: none ends in an ellipsis.
+  That was tried at widths of sheet from 420 to 1123px.
+  **The rules for paper stand last in the chips' stylesheet**: each weighs what the screen's rule for the same thing weighs, and of two such rules the later one holds.
+  Written before the screen's rule, the paper's rule for a chip's width never took effect, and on a sheet narrower than A5 the longest chips ended in an ellipsis.
+  The first row of cards begins under the last line of them.
   A press on a chip takes its filter off, and the keyboard goes to the chip that then stands in its place, to the last one, or with none left to the button that shows the filters.
   A range is one chip, the flightless birds alone are one, a set of steps is one, the way the beak points is one, and each chosen bonus card is one.
   The beak's chip stands exactly while the beak's group is not "both", and its press does what a press on the tile that is on does.
@@ -9873,14 +10042,26 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   It is one line whatever is set, and ends in an ellipsis where the head has no room for all of it.
   **The number on the two buttons that show the filters** is the number of chips, said to a screen reader as "3 set"; it is not drawn while nothing is set.
   It stands on the button's corner and takes no room of the row.
-  **A filter that is set moves nothing that a visitor is pressing.**
-  The chips stand in the list's column, so however many lines they take, the list starts lower and the filters beside it stand where they stood.
+  **A filter that is set moves nothing that a visitor is pressing, and from 700px of window it moves nothing at all.**
+  The chips are one line of the row.
+  So with one filter set and with twelve the row is as tall, the filters beside the list stand where they stood, and the first row of cards begins where it began.
+  In a narrower window the first filter that is set brings the rail's line under the row,
+  52px,
+  and the next ones bring nothing;
+  a tile is pressed there while the filters stand in the list's place,
+  where the chips are not drawn,
+  so that line moves no tile.
   The row with the count is as it is without a number, and a group's head is as tall with five values named as with none.
-  While the chips stood in the row,
-  the sixth chip took the row to a second line at 1280px and every tile stood 50px lower under the pointer;
-  while the number stood in the button's own line,
-  the first filter did the same on a phone 320px wide;
-  and a head that named three power colours was a line taller than one that named two.
+  The chips stood in the row once before, in as many lines as they took: the sixth chip took the row to a second line at 1280px and every tile stood 50px lower under the pointer.
+  They then stood under the row,
+  at the head of the list's column,
+  until 13 December 2026,
+  in as many lines as they took there:
+  with eight chips the first row of cards began 106px lower than with none at 1280px,
+  under two lines of them,
+  and 306px lower on a phone 390px wide,
+  under six.
+  While the number stood in the button's own line, the first filter did the same on a phone 320px wide; and a head that named three power colours was a line taller than one that named two.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
   A whole run of steps is written as the range it always was (`eggs=2-4`), and any other set as its numbers (`eggs=0,2,5`).
@@ -10013,9 +10194,8 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   the cross in the bonus cards field,
   inside the cross's circle,
   the cross of a chosen bonus card and the chip of such a card.
-  The search field,
-  the button that clears it and the buttons of the row under the search row are the frame's and show the same ring,
-  the field's inside its pill (see "The band, the search row and the filters' frame").
+  The button that clears the search field and the buttons of the row under the search row are the frame's and show the same ring.
+  The search field shows the keyboard on its pill, whose edge is heavier and darker while the caret is in the field, and draws no ring of its own (see "The band, the search row and the filters' frame").
   A field of a typed range shows the ring on its box.
   **The two fields of Material's,
   the bonus cards field and the "Bird display" list,
@@ -11584,7 +11764,7 @@ Material derived the height from the un-guttered column width and then subtracte
 so a 218.33px-wide tile came out 342.44px instead of 335.29px.
 Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 185px at 5 columns to 152px at 6.
 That quirk is preserved, not fixed.
-The gaps, what a tile is and what stands under a card on a narrow screen are in "The list on the page's ground".
+The gaps and what a tile is are in "The list on the page's ground".
 
 One caveat on comparisons:
 the old measured heights were integer `offsetHeight`,
@@ -13159,7 +13339,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   its name for a screen reader and `appCount` (see "Routing and card detail").
   The tile holds that control and nothing else, on every card: the sign that asks for hand-made art is on a bird's page alone (see "The sign that asks for hand-made art").
   The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
-  It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
+  It holds the card's place, `.card-face`, and nothing else, so a tile is exactly as tall as its card.
   **The card's place gives the card what the `mat-card` gave it**:
   the card's paper (`--ws-print-paper`),
   the card's corners (`--ws-r-card`),
@@ -13181,9 +13361,10 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   Until the list's page had its band it drew a bird's picture behind its head,
   as large as the window let it (`.flycatcher` in `src/styles.scss`, which is not the list's),
   and that picture reached down behind the list.
-  A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
+  A tile has no fill, so without one the line after the last card stood on the picture, and could not be read where it is dark.
+  So did the name that stood under each card of a narrow list then.
   In a window 495 to 659px wide,
-  where three cards stand in a row with their names,
+  where three cards stood in a row with their names under them,
   the first row's names lay on the bird's tail:
   8 to 15% of what was painted behind such a name was under 4.5 to 1,
   and the darkest of it 1 to 1.
@@ -13194,13 +13375,18 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   the band took the place of the page's head on the list's page and then on Birdle's,
   and no stylesheet draws the bird's picture (see "The band, the search row and the filters' frame").
   The fill stays, for whatever is painted behind the list again.
-  The fill begins 20px under the top of the list's box:
+  The fill begins where the first row begins,
+  20px under the top of the list's box,
+  or at the box's top where the list keeps no room there:
   the list is an item of a column,
   the search form's `.results`,
   as it was an item of the shell's,
   so the grid's margin above the first row lies inside its box.
   It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
-  The box begins directly under what stands above the list: `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards, and the first row to those 20px under it.
+  The box begins directly under what stands above the list:
+  `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards,
+  and the first row to those 20px under it,
+  or from 1080px of window to the box's own top (see "The band, the search row and the filters' frame").
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
@@ -13218,24 +13404,42 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   four from 660px,
   five from 825px and six from 990px,
   in a list 1400px wide at the most.
-  Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
+  Between two rows are 16px at every width, and between two cards of a row 10px in a window under 660px and 14px from 660px.
   The narrowest card is 151.66px wide, at 990px.
   When the list came onto the ground the first card started where it had started, 616px down the page at 1280×800 and 152px at 390×844.
-  Under the band and its two rows it starts 268.8px down the page at 1280×800 and 248.9px at 390×844.
+  Under the band and its two rows it started 268.8px down the page at 1280×800 and starts 248.9px down it at 390×844.
+  At 1280×800 it starts 248.8px down the page since the first row begins on the line the filters' box begins on.
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
   The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").
-- **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
-  There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
-  It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
-  A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
-  A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
-  The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
-  From 660px the name is not drawn (`display: none`).
-  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
+- **Nothing stands under a card: the card prints its name, and the tile's control says it.**
+  A tile's control is named after its card for a screen reader (`name()` in the component, its `aria-label`), once.
+  Until 13 December 2026 a line under the card said the name a second time in a window narrower than 660px, in the page's text face at 15px, because a card's own print is small there.
+  Measured on that day,
+  by the type the browser sets and by a canvas of the browser,
+  which gives a letter's height in whole pixels:
+  the name printed on a bird's or a hummingbird's card is set at 11.9px on a card 185px wide,
+  on a phone 390px wide,
+  with capitals 10px tall and its small letters,
+  which that face draws as small capitals,
+  8px tall,
+  and at 10.5px on a card 163.3px wide,
+  in a window 520px wide,
+  with capitals 9px tall;
+  a bonus card's name is set at 15.9px and at 14.1px there,
+  with capitals 12 and 11px tall.
+  The line made a tile 24px taller than its card, or 42px under a name of two lines, and a row was as tall as its tallest tile.
+  So the foot of a card and the top of the card under it were 36px apart, or 54px, where they are the 16px between two rows now.
+  The room between two rows was 12px under 660px while the name stood in it.
+  It is 16px there so that it is wider than the 10px between two cards of a row, and a row reads as a row.
+  At 390x844 a row of the list takes 300.1px of the page where it took 320.1px.
+  **The tile says nothing of its name's language.**
+  A name the language lacks is the English one, and the card's own print says so (`[appEnglish]` in the card's component).
+  The control's name is an `aria-label` on an element with content of its own, which cannot say it (see "Internationalization").
+  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
   **Nothing is laid over a card of the list.**
-  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where the name stands under the card.
+  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where a name stood under the card.
   That rule is gone with the sign, and no tile is a positioned box.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
