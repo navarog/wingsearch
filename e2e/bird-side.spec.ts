@@ -394,7 +394,7 @@ async function leaves(page: Page, way: WayOut, path: string) {
   await page.keyboard.press('Escape')
   await twoFrames(page)
   if (await openBoxes(page).count()) wrong.push('Escape left the box open')
-  if (await page.locator('.card-page .sheet').count() !== 1 || here() !== path) wrong.push(`Escape, with a box open, left the page: the address is ${here()}`)
+  if (await page.locator('.card-page article.sheet').count() !== 1 || here() !== path) wrong.push(`Escape, with a box open, left the page: the address is ${here()}`)
 
   const bar = page.locator('.card-page app-card-page-bar')
   if (way === 'Escape') await page.keyboard.press('Escape')
@@ -898,7 +898,7 @@ test('on a first visit every control of the part takes its own press', async ({ 
       await press(...(ground ?? [5, 5]) as [number, number])
       await expect(box).toHaveCount(0)
       await twoFrames(page)
-      await expect(page.locator('.card-page .sheet')).toBeVisible()
+      await expect(page.locator('.card-page article.sheet')).toBeVisible()
       await expectPath(page, `card/${id}`)
     }
   }
@@ -1729,7 +1729,7 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
   })
   const plate = page.locator('.card-page .sheet app-page-plate')
   /** Where every part of the sheet begins, from the sheet's own top, and the plate's credit: its room, its lines, its width. */
-  const sheet = () => page.locator('.card-page .sheet').evaluate((paper, partsOfAPage) => {
+    const sheet = () => page.locator('.card-page article.sheet').evaluate((paper, partsOfAPage) => {
     const top = paper.getBoundingClientRect().top
     const tenth = (n: number) => Math.round(n * 10) / 10
     const caption = paper.querySelector('app-page-plate figcaption')

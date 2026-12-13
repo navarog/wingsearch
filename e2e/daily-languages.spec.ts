@@ -7,6 +7,7 @@ import { WORDS } from '../src/app/daily/daily-words'
 import { TODAY, ZONE, answerOf, birdNamed, guessBox, helpSheet, openDaily, reveal, rows, stored, wrongGuesses } from './daily'
 import { test, expect } from './fixtures'
 import { fromOwnServer } from './own-server'
+import { workbookOnly } from './workbook-only'
 
 // Birdle in another language. Its sentences are rows of the translation sheets that no language
 // has yet, so in German they are shown in English, and each says so of itself (`lang="en"
@@ -18,8 +19,10 @@ import { fromOwnServer } from './own-server'
 test.use(ZONE)
 
 type Sheet = { [text: string]: { Translated?: string } }
+// German as its workbook has it: the tests below are about a language that names some birds and
+// not others and has a few of the puzzle's sentences, whatever else the German file holds today.
 const german: { birds: { [id: string]: { [field: string]: string } }, other: Sheet } =
-  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', 'de.json'), 'utf8'))
+  workbookOnly(JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', 'de.json'), 'utf8')))
 const inGerman = (bird: { id: number }, field = 'Common name') => german.birds[bird.id]?.[field]
 
 const ANSWER = answerOf()
@@ -45,9 +48,9 @@ const germanWith = (context: BrowserContext, rows: { [text: string]: string } = 
   context.route('**/assets/data/i18n/de.json', async route => {
     const response = await fromOwnServer(route)
     if (!response) return
-    const file = await response.json()
-    // With them the word of the way out of a card's page, which a guessed bird's card has in its bar.
-    for (const text of [...SENTENCES, 'Back']) file.other[text] = { Translated: null }
+      const file = workbookOnly(await response.json())
+      // With them the word of the way out of a card's page, which a guessed bird's card has in its bar.
+      for (const text of [...SENTENCES, 'Back']) file.other[text] = { Translated: null }
     for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
     await route.fulfill({ response, json: file })
   })

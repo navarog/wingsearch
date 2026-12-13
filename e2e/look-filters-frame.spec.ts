@@ -20,6 +20,8 @@ import { test, expect, closeFilters, filtersButton, filtersFrame, firstPage, ope
 const row = (page: Page) => page.locator('app-search .fieldrow')
 const field = (page: Page) => page.locator('app-search .perch')
 const clear = (page: Page) => row(page).getByRole('button', { name: 'Clear', exact: true })
+/** The same button by its place, for a page in another language: its name is the language's where the language has one. */
+const clearInPlace = (page: Page) => field(page).locator('button.fieldbtn')
 /** "Filters" in the search row: drawn while the band has scrolled away and the filters are closed. */
 const inRow = (page: Page) => row(page).locator('button.dockbtn')
 const found = (page: Page) => page.locator('app-search .found')
@@ -29,6 +31,8 @@ const list = (page: Page) => page.locator('app-display')
 const foot = (page: Page) => filtersFrame(page).locator('.dock')
 const showCards = (page: Page) => foot(page).locator('button.show-cards')
 const footReset = (page: Page) => foot(page).locator('button[aria-label="Reset all filters"]')
+/** The same button by its place, for a page in another language: its name is the language's where the language has one. */
+const footResetInPlace = (page: Page) => foot(page).locator('button.dock-reset')
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 const sideways = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
 
@@ -863,7 +867,7 @@ test.describe('on the list\'s page', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', code)
       // Typed, and not in the address: a link with a search text and no language is read in English.
       await searchBox(page).fill('a')
-      await expect(clear(page)).toBeVisible()
+      await expect(clearInPlace(page)).toBeVisible()
       await expect(tiles(page).first()).toBeAttached()
       await drawn(page)
       await page.evaluate(() => document.fonts.ready)
@@ -880,7 +884,7 @@ test.describe('on the list\'s page', () => {
       }
       // The foot, with the filters open: its buttons side by side, whole, inside the frame.
       const frame = await box(filtersFrame(page))
-      const buttons = width >= FILTERS_BESIDE ? [await box(footReset(page))] : [await box(showCards(page)), await box(footReset(page))]
+      const buttons = width >= FILTERS_BESIDE ? [await box(footResetInPlace(page))] : [await box(showCards(page)), await box(footResetInPlace(page))]
       if (buttons.length > 1) expect(apart(buttons[0], buttons[1]), 'the foot\'s two buttons are clear of each other').toBe(true)
       for (const at of buttons) expect([at.x >= frame.x, at.x + at.width <= frame.x + frame.width + 0.5], 'a button of the foot is inside the frame').toEqual([true, true])
       expect(await foot(page).locator('button').evaluateAll(all => all.filter(button => button.getBoundingClientRect().width > 0 && button.scrollWidth > button.clientWidth + 1).length), 'buttons of the foot whose words are cut').toBe(0)

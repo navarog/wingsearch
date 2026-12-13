@@ -63,6 +63,17 @@ American one.)
     scripts/species/species-links.py --taxonomy ... --fetch-wikidata --user-agent "..."
     scripts/species/species-links.py --taxonomy ... --old-taxonomy eBird_Taxonomy_v2021.csv
 
+A language that joins the site needs its own file and nothing else of this: with
+--from-record the script writes the app's files from what is committed beside it
+(`ebird-match.json`, `wikidata.json`, `allaboutbirds-guide-pages.txt`), reads no
+taxonomy, makes no request and leaves the record as it is. A language whose
+Wikipedia `wikidata.json` has no titles of gets the English article, labelled as
+English, until that file is refreshed with the language's edition in `WIKIS`.
+
+    scripts/species/species-links.py --from-record            # every language's file
+    scripts/species/species-links.py --from-record cs fi      # these two
+    scripts/species/species-links.py --from-record --check    # write nothing; fail where a file differs
+
 Standard library only.
 """
 import argparse
@@ -100,8 +111,34 @@ the script reads it and makes no request.'''
 WIKIS = ['en', 'da', 'de', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 # The site's language codes (i18n/languages.json) -> Wikipedia's. They are the same codes now;
 # until the site took `da` and `ja` it called Danish `dk` and Japanese `jp`.
-APP_LANGUAGES = {'en': 'en', 'de': 'de', 'da': 'da', 'es': 'es', 'fr': 'fr', 'ja': 'ja', 'lt': 'lt',
-                 'nl': 'nl', 'pl': 'pl', 'pt': 'pt', 'tr': 'tr', 'uk': 'uk'}
+APP_LANGUAGES = {
+    'en': 'en',
+    'de': 'de',
+    'da': 'da',
+    'es': 'es',
+    'fr': 'fr',
+    'ja': 'ja',
+    'lt': 'lt',
+    'nl': 'nl',
+    'pl': 'pl',
+    'pt-BR': 'pt',
+    'tr': 'tr',
+    'uk': 'uk',
+    'fi': 'fi',
+    'it': 'it',
+    'sr': 'sr',
+    'sv': 'sv',
+    'et': 'et',
+    'id': 'id',
+    'lv': 'lv',
+    'nb': 'no',
+    'ro': 'ro',
+    'cs': 'cs',
+    'hu': 'hu',
+    'pt-PT': 'pt',
+    'bg': 'bg',
+    'el': 'el',
+}
 
 
 def load_cards():
@@ -285,9 +322,86 @@ def build(matched, wikidata, aab_pages):
     return app, stats
 
 
+def committed():
+    """What the build step reads beside the matches: Wikidata's answer and the guide's pages, as committed."""
+    with open(os.path.join(HERE, 'wikidata.json'), encoding='utf-8') as f:
+        wikidata = json.load(f)
+    with open(os.path.join(HERE, 'allaboutbirds-guide-pages.txt'), encoding='utf-8') as f:
+        pages = [line.strip() for line in f if line.strip() and not line.startswith('#')]
+    return wikidata, {p.casefold() for p in pages}
+
+
+def app_file(lang):
+    return os.path.join(DATA, 'species', f'{lang}.json')
+
+
+def app_files(app, languages=None):
+    """What the app reads, by language: every card's entry, and the file's text.
+
+    A card's Wikipedia article is the one in the language's edition, as `w`; where the
+    committed titles have none in that edition it is the English one, as `en`, which is
+    the app's cue to label the link as English.
+    """
+    files = {}
+    for lang, wiki in APP_LANGUAGES.items():
+        if languages and lang not in languages:
+            continue
+        per_lang = {}
+        for sci, links in sorted(app.items()):
+            entry = {k: links[k] for k in ('e', 'a') if k in links}
+            titles = links.get('w', {})
+            if wiki in titles:
+                entry['w'] = titles[wiki]
+            elif 'en' in titles:
+                entry['en'] = titles['en']
+            if entry:
+                per_lang[sci] = entry
+        files[lang] = (per_lang, json.dumps(per_lang, ensure_ascii=False, separators=(',', ':')) + '\n')
+    return files
+
+
+def from_record(languages, check):
+    """The app's files of `languages`, made from the committed record alone. Returns the exit code.
+
+    The matches are the ones `ebird-match.json` holds, so no taxonomy is read; the titles are
+    those of `wikidata.json`, so no request is made; and the record is not written.
+    """
+    unknown = [lang for lang in languages if lang not in APP_LANGUAGES]
+    if unknown:
+        print(f'not in APP_LANGUAGES: {", ".join(unknown)}', file=sys.stderr)
+        return 2
+    with open(os.path.join(HERE, 'ebird-match.json'), encoding='utf-8') as f:
+        matched = json.load(f)['cards']
+    app, _ = build(matched, *committed())
+    differs = 0
+    for lang, (per_lang, text) in app_files(app, languages).items():
+        path = app_file(lang)
+        before = None
+        if os.path.exists(path):
+            with open(path, encoding='utf-8', newline='') as f:
+                before = f.read()
+        if before == text:
+            print(f'species/{lang}.json: as the record gives it, {len(per_lang)} cards')
+            continue
+        differs += 1
+        if check:
+            print(f'species/{lang}.json: not what the record gives' if before is not None else f'species/{lang}.json: no such file',
+                  file=sys.stderr)
+            continue
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(text)
+        print(f'species/{lang}.json: written, {len(per_lang)} cards, {os.path.getsize(path)} bytes')
+    return 1 if check and differs else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--taxonomy', required=True, help='eBird taxonomy CSV, e.g. eBird_taxonomy_v2025-4.csv')
+    ap.add_argument('--taxonomy', help='eBird taxonomy CSV, e.g. eBird_taxonomy_v2025-4.csv')
+    ap.add_argument('--from-record', nargs='*', metavar='LANGUAGE',
+                    help="write the app's files of these languages (of every language where none is named) from "
+                    'the committed record alone; reads no taxonomy and makes no request')
+    ap.add_argument('--check', action='store_true', help='with --from-record: write nothing, fail where a file differs')
     ap.add_argument('--taxonomy-url', default=TAXONOMY_URL, help='where that file was downloaded from')
     ap.add_argument('--old-taxonomy', help='an older taxonomy CSV; lists cards whose species concept changed')
     ap.add_argument('--fetch-wikidata', action='store_true',
@@ -299,6 +413,14 @@ def main():
     # Before anything else, so that a missing --user-agent can never get as far as a request.
     if args.fetch_wikidata and not (args.user_agent or '').strip():
         sys.exit(NO_USER_AGENT)
+    if args.from_record is not None:
+        if args.taxonomy or args.old_taxonomy or args.fetch_wikidata:
+            sys.exit('--from-record reads no taxonomy and makes no request: leave out --taxonomy, --old-taxonomy and --fetch-wikidata')
+        sys.exit(from_record(args.from_record, args.check))
+    if args.check:
+        sys.exit('--check goes with --from-record')
+    if not args.taxonomy:
+        sys.exit('--taxonomy <eBird taxonomy CSV> is needed, or --from-record for the files of the committed record')
 
     cards = load_cards()
     taxonomy = load_taxonomy(args.taxonomy)
@@ -324,12 +446,7 @@ def main():
 
     if args.fetch_wikidata:
         fetch_wikidata(matched, args.user_agent.strip(), args.raw_cache)
-    with open(os.path.join(HERE, 'wikidata.json'), encoding='utf-8') as f:
-        wikidata = json.load(f)
-
-    with open(os.path.join(HERE, 'allaboutbirds-guide-pages.txt'), encoding='utf-8') as f:
-        pages = [line.strip() for line in f if line.strip() and not line.startswith('#')]
-    aab_pages = {p.casefold() for p in pages}
+    wikidata, aab_pages = committed()
     app, stats = build(matched, wikidata, aab_pages)
     for k in sorted(stats):
         print(f'  {k}: {stats[k]}')
@@ -344,23 +461,11 @@ def main():
     with open(os.path.join(HERE, 'ebird-match.json'), 'w', encoding='utf-8') as f:
         json.dump(record, f, ensure_ascii=False, indent=1)
         f.write('\n')
-    out_dir = os.path.join(DATA, 'species')
-    os.makedirs(out_dir, exist_ok=True)
-    for lang, wiki in APP_LANGUAGES.items():
-        per_lang = {}
-        for sci, links in sorted(app.items()):
-            entry = {k: links[k] for k in ('e', 'a') if k in links}
-            titles = links.get('w', {})
-            if wiki in titles:
-                entry['w'] = titles[wiki]
-            elif 'en' in titles:
-                entry['en'] = titles['en']
-            if entry:
-                per_lang[sci] = entry
-        path = os.path.join(out_dir, f'{lang}.json')
+    for lang, (per_lang, text) in app_files(app).items():
+        path = app_file(lang)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, 'w', encoding='utf-8') as f:
-            json.dump(per_lang, f, ensure_ascii=False, separators=(',', ':'))
-            f.write('\n')
+            f.write(text)
         print(f'species/{lang}.json: {len(per_lang)} cards, {os.path.getsize(path)} bytes')
 
 

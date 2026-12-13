@@ -57,7 +57,7 @@ async function visitor(context: BrowserContext, baseURL: string, more: Record<st
 /** A card's page by its address, shown and standing still. */
 async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
-  await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await expect(page.locator('.card-page article.sheet')).toBeVisible()
   // The sheet is there before it is drawn: the pass that draws the card marks the page as held back.
   await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
@@ -84,7 +84,7 @@ async function openFromList(page: Page, id: number) {
     history.pushState(null, '', path)
     dispatchEvent(new PopStateEvent('popstate', { state: null }))
   }, `card/${id}`)
-  await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await expect(page.locator('.card-page article.sheet')).toBeVisible()
   await drawsCard(page, id)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
@@ -303,7 +303,7 @@ for (const bird of BOTH) {
     await expect(side(page).locator(':popover-open')).toHaveCount(1)
     await page.keyboard.press('Escape')
     await expect(side(page).locator(':popover-open')).toHaveCount(0)
-    await expect(page.locator('.card-page .sheet')).toBeVisible()
+    await expect(page.locator('.card-page article.sheet')).toBeVisible()
 
     await toFrame(page)
     await chip(page, 'Sightings').click()
@@ -363,7 +363,7 @@ for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either
     await toFrame(page)
     const at = async () => ({
       previous: await arrow(page, 'Previous map').boundingBox(), next: await arrow(page, 'Next map').boundingBox(),
-      views: await frame(page).locator('.mf-views').boundingBox(), sheet: await page.locator('.card-page .sheet').boundingBox(),
+      views: await frame(page).locator('.mf-views').boundingBox(), sheet: await page.locator('.card-page article.sheet').boundingBox(),
     })
     const first = await at()
     // Beside the views and not over them, inside the sheet, and as wide as the views are without them.
@@ -393,7 +393,7 @@ for (const bird of WITH_ARROWS) test(`on a wide screen an arrow stands at either
     expect(await state(page), `${width}px`).toEqual(SEEN_ON(bird))
     // A press on an arrow is not a press beside the sheet: the page stays.
     await expectPath(page, `card/${bird.id}`)
-    await expect(page.locator('.card-page .sheet')).toBeVisible()
+    await expect(page.locator('.card-page article.sheet')).toBeVisible()
   }
 })
 

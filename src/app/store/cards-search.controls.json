@@ -96,7 +96,7 @@
             {"kind": "a word of a text", "query": "karmnikiem", "ids": [252, 30, 167, 223, 177, 247, 124, 51, 87, 22, 56, 8, 107, 106, 14]},
             {"kind": "a word with a letter beyond ASCII", "query": "Złotogłowy", "ids": [361]}
         ],
-        "pt": [
+        "pt-BR": [
             {"kind": "a whole name", "query": "Osprey", "ids": [182]},
             {"kind": "the start of a name", "query": "Barn", "ids": [22, 23]},
             {"kind": "letters inside a name", "query": "eave", "ids": [361]},
