@@ -4319,9 +4319,18 @@ which are one line,
 and above the first card;
 and back on the screen they are the one line they were.
 With nothing set the chips draw no box on paper and the row is as tall as on the screen.
+On a sheet narrower than A5,
+483 and 420px wide,
+the chip of the bonus card with the longest name must stand with its words whole,
+in English and in Ukrainian:
+the words wrap inside the chip,
+their box cuts nothing off,
+every line of them lies inside the chip,
+every chip lies inside the sheet and none over another.
 The tests read the page under print media in a window as wide as the sheet; no PDF is made.
 The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
 Its tests of the paper are red on a build whose rail is a rail on paper too.
+Its tests of the narrower sheets are red on a build whose chip keeps its words on one line on paper.
 Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
 
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.

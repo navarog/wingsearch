@@ -566,3 +566,62 @@ for (const [width, height, sheet] of [[559, 794, 'A5 upright'], [794, 1123, 'A4 
     })
   })
 }
+
+// A sheet narrower than A5: 483px is A5 less a printer's usual margins, and 420px a narrower sheet
+// still. The longest chip there is, that of the bonus card with the longest name, is wider than
+// such a sheet's row in some languages. On paper its words wrap inside it, as they did before
+// there was a rail, and none ends in an ellipsis: a sheet has no way to show the rest.
+for (const width of [483, 420]) {
+  test.describe(`on paper narrower than A5 (${width}px wide)`, () => {
+    test.use({ viewport: { width, height: 794 } })
+    test.skip(({ isMobile }) => isMobile, 'a sheet\'s width, in the desktop project')
+
+    for (const code of ['en', 'uk']) {
+      test(`the longest chip there is stands with its words whole, in ${LANGUAGES.find(language => language.code === code).english}`, async ({ page }) => {
+        const bonus = longestBonus(code)
+        await page.goto(`./?bonus=${bonus.id}&promo=asia,ca&lang=${code}`)
+        await expect(page.locator('html')).toHaveAttribute('lang', code)
+        await expect(page.locator('app-search .found h1.count')).toBeVisible()
+        const chip = setChips(page).filter({ hasText: bonus.name })
+        await expect(chip, `the chip of "${bonus.name}"`).toHaveCount(1)
+        await page.evaluate(() => document.fonts.ready)
+
+        await page.emulateMedia({ media: 'print' })
+        const paper = await chipsRail(page).evaluate((rail, name) => {
+          const round = ({ left, right, top, bottom }: DOMRect) => ({ left, right, top, bottom })
+          const tags = Array.from(rail.querySelectorAll('button.tag'))
+          const longest = tags.find(tag => tag.textContent.includes(name))
+          const words = longest.querySelector('.tag-words')
+          const said = document.createRange()
+          said.selectNodeContents(words)
+          return {
+            chips: tags.map(tag => round(tag.getBoundingClientRect())),
+            longest: round(longest.getBoundingClientRect()),
+            // What the words take, against the room their box shows of them: more is cut off.
+            cut: words.scrollWidth - words.clientWidth,
+            ends: getComputedStyle(words).overflowX,
+            // Each line of the words, as the browser set them.
+            lines: Array.from(said.getClientRects(), round),
+            text: words.textContent.trim(),
+          }
+        }, bonus.name)
+        expect(paper.text, 'the chip\'s words, which hold the card\'s name whole').toContain(bonus.name)
+        expect(paper.cut, 'how much of the words their box cuts off, in px').toBeLessThanOrEqual(1)
+        expect(paper.ends, 'what the words\' box does with words that are wider').toBe('visible')
+        for (const line of paper.lines) {
+          expect(line.left, 'a line of the words begins inside the chip').toBeGreaterThanOrEqual(paper.longest.left)
+          expect(line.right, 'a line of the words ends inside the chip').toBeLessThanOrEqual(paper.longest.right)
+          expect(line.top, 'a line of the words begins under the chip\'s top').toBeGreaterThanOrEqual(paper.longest.top)
+          expect(line.bottom, 'a line of the words ends above the chip\'s foot').toBeLessThanOrEqual(paper.longest.bottom)
+        }
+        // Every chip is inside the sheet, and none lies over another.
+        expect(Math.min(...paper.chips.map(box => box.left)), 'the chips begin inside the sheet').toBeGreaterThanOrEqual(0)
+        expect(Math.max(...paper.chips.map(box => box.right)), 'the chips end inside the sheet').toBeLessThanOrEqual(width)
+        const over = paper.chips.flatMap((a, i) => paper.chips.slice(i + 1).filter(b =>
+          a.left < b.right - 0.5 && b.left < a.right - 0.5 && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5))
+        expect(over, 'chips that lie over another chip').toEqual([])
+        expect(await page.evaluate(() => document.documentElement.scrollWidth), 'the sheet is no wider than its window').toBeLessThanOrEqual(width)
+      })
+    }
+  })
+}

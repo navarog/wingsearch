@@ -3679,7 +3679,9 @@ every chip whole under the row's three things,
 in as many lines as they take,
 with none cut off or faded,
 after a rail that was moved to its end,
-and no room taken with nothing set.
+no room taken with nothing set,
+and on a sheet 483px wide and on one 420px wide the longest chip there is with its words whole inside it,
+in English and in Ukrainian.
 `e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
 the head of "Food cost" with no picture,
 its name once,
@@ -10015,7 +10017,11 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   **On paper the chips are no rail** (`@media print` in the chips' stylesheet).
   The row's rule that puts the rail into the row is for a screen alone (`@media screen` in `filters-frame.scss`): a rule for paper there took that stylesheet past the size at which the build warns.
   A sheet cannot be moved sideways, and a rail that is printed shows the chips that fit one line and cuts the rest.
-  So on paper, at every width of sheet, the chips stand under the row's three things, as wide as the row, in as many lines as they take: each chip whole, with its words whole, and no end faded.
+  So on paper the chips stand under the row's three things, as wide as the row, in as many lines as they take: each chip whole, with its words whole, and no end faded.
+  A chip is no wider than the row there, and words that are longer than the row wrap inside their chip, as they did before there was a rail: none ends in an ellipsis.
+  That was tried at widths of sheet from 420 to 1123px.
+  **The rules for paper stand last in the chips' stylesheet**: each weighs what the screen's rule for the same thing weighs, and of two such rules the later one holds.
+  Written before the screen's rule, the paper's rule for a chip's width never took effect, and on a sheet narrower than A5 the longest chips ended in an ellipsis.
   The first row of cards begins under the last line of them.
   A press on a chip takes its filter off, and the keyboard goes to the chip that then stands in its place, to the last one, or with none left to the button that shows the filters.
   A range is one chip, the flightless birds alone are one, a set of steps is one, the way the beak points is one, and each chosen bonus card is one.
