@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { test, expect, tiles, birdTile, languageButton, languageName, openFilters, pickLanguage, pressesMissed } from './fixtures'
 import { LISTED, TODAY } from './languages-today'
 import { manyLanguages, withLanguages } from './made-up-languages'
@@ -377,9 +378,12 @@ for (const [width, height] of SIZES) {
 }
 
 // The line stands in the flow above the list, so the list goes up by the room the line took when
-// the line goes: in one step, and by no more. (From 850px the line used to stand in a room that the
-// filter panel kept free under itself, and the list did not move.)
-test('the list goes up by the line and no further when the line goes', async ({ page, isMobile }) => {
+// the line goes: in one step, and by no more. From the width at which the filters stand beside the
+// list that room is the line and the 20px the list keeps above its first row while something stands
+// above it, and only then (filters-row.spec.ts): without the line the first row begins on the line
+// the filters begin on. (From 850px the line used to stand in a room that the filter panel kept
+// free under itself, and the list did not move.)
+test('the list goes up by the line, and by the room it kept under the line, and no further when the line goes', async ({ page, isMobile }) => {
   test.skip(isMobile, 'a window on a desk: on a phone the line was always in the flow')
   await arrive(page, GERMAN_BROWSER)
   await inGerman(page)
@@ -392,6 +396,8 @@ test('the list goes up by the line and no further when the line goes', async ({ 
   await expect(line(page)).toHaveCount(0)
   await expect.poll(top, 'the list once the line has gone').toBeLessThan(before)
   const up = before - await top()
-  // The line keeps nothing free around itself: the list goes up by the line's own height.
-  expect(up, 'how far up the list went: by the line').toBeCloseTo(took, 1)
+  // The line keeps nothing free around itself: the list goes up by the line's own height, and from
+  // the width at which the filters stand beside the list by the 20px it kept under the line.
+  const kept = page.viewportSize().width >= FILTERS_BESIDE ? 20 : 0
+  expect(up, 'how far up the list went: by the line and the room under it').toBeCloseTo(took + kept, 1)
 })

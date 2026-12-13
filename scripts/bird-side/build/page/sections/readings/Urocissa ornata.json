@@ -1,0 +1,998 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Urocissa ornata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This magpie is brightly coloured, and Sri Lanka is the only place where it is found.",
+   "key_sha256": "8c0e1a5558d4f3ac44d5c2983d0ab5812349aa3a30598eb0c85ed8e105b48a40",
+   "note": "The grounds say \"a brightly coloured […]\", which carries both \"brightly coloured\" and \"the only place\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bright blue is the colour of its plumage; head, neck and wing are chestnut, or reddish-brown.",
+   "key_sha256": "0309c4790731e370fc15ac750142ff422e1d3abc949e8a39d0ec8865aa76b75a",
+   "note": "The grounds say \"Its plumage is […]\"; the line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "old1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Ceylon (today’s Sri Lanka) speaks of the bird’s “beautiful blue plumage”.",
+   "key_sha256": "c107b1fe0441fcc9414d63c1c954f2a504258dabe0914fe0c91f45a97bb42794",
+   "note": "Legge's \"A History of the Birds of Ceylon\" (1880) has \"their beautiful blue plumage\". The gloss of Ceylon as Sri Lanka rests on the article's \"Ceylon magpie ... found exclusively in […]\".",
+   "rests_on": [
+    "food4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "old1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book has the bird under the names of its own day: Cissa ornata, the Ceylonese Jay.",
+   "key_sha256": "82b224db8b9f4d9fab580e9f51856f079e5596dd4fd3c0d3aeb8e7c2fd81d364",
+   "note": "The book's heading is \"CISSA ORNATA. (THE CEYLONESE JAY.)\", which gives both names exactly as the line has them.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "old2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says that the beauty of its plumage got the bird recklessly shot for the sake of its feathers.",
+   "key_sha256": "3403b2415205f20ca46951cf2647ca6343d247bf5346d9751b53b17f052f1d13",
+   "note": "The book says \"The beauty of the Jay's plumage has caused it to be recklessly shot for the sake of its feathers\"; the line follows it closely.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "old2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It blames a taste among women for ornamenting their hats with the feathers of many of the loveliest birds.",
+   "key_sha256": "5a310e53ddb450dcb0a77907591e9860b032977017abbf2bf7387ce41b18c7a0",
+   "note": "The book speaks of \"a culpable taste on the part of the fair sex for the ornamentation of their hats with the feathers of many of the most lovely members of the bird creation\". Calling the taste culpable is to blame it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 42–47 cm",
+   "key_sha256": "b43d46deb28eec61a609dd50983ea7c32e021e9bb270982c7fef90f6a5febf05",
+   "note": "The sentence says \"measures 42–47 […]\"; the number, unit and span match, and \"How long\" names the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill, legs and feet are a vivid red, and so is the bare ring round each eye. The long blue tail ends in a white tip.",
+   "key_sha256": "3f7e3fd08630a4dcf1550f74ecdaee93df1dce96ce8d90b364c658b36a43fbf0",
+   "note": "The grounds say \"bill, legs, feet […] ... all vibrant red\" and \"The blue tail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike. A young bird looks much like a grown one but duller all over: its eye ring is brown, and its blue feathers have a greyish hue, above all underneath.",
+   "key_sha256": "1fce0467cdda94d126629ad5d910dec9f8a5990becd49327ee31beaff4593778",
+   "note": "The grounds say \"Both the male […] ... share this description\" and the juvenile is \"overall duller, with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the 1880 book’s measures, the tail makes up more than half of the bird’s length:",
+   "key_sha256": "0a83b376c46103c47015ef25ed30f3cd5ebb966024093e711a4cf555f35cc2ba",
+   "note": "The book gives \"Length 18·0 to 18·5 inches\" and \"tail 10·25 to 10·7\". Even the shortest tail is more than half the greatest length (9·25), so the claim holds.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of tall forest that has been left undisturbed: in mountains, in foothills and in the lowlands next to them, all within the wet zone.",
+   "key_sha256": "a024b1be9b90a3fd10cfa868231c9717b63cb8e67a28f5d26f9280813059215d",
+   "note": "Matches 'tall, undisturbed forest […]'. Leaving out 'endemic to Sri Lanka' is not a fault.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest places where it is found lie below 150 m, the highest at 2,150 m. In disturbed habitat, a garden or a plantation for example, people do not often see it.",
+   "key_sha256": "0ba7ecf797ff415985bbd3ee4ea3aa6caf34a69c69c708dbd3b7c413d0aae256",
+   "note": "The span 'below 150 to […]' and 'not often seen […]' are carried faithfully.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book says it may always be met with in “patna-jungles”, above all in the stormy weather of the south-west monsoon, which drives it down from the mountains above.",
+   "key_sha256": "0689adf4e6c25145121fcf95d36ca69c9c0d1c8c22442a8b6f5fc25962b12cad",
+   "note": "'always liable to be found, particularly during the boisterous weather of the S.W. monsoon, when it is driven down from the mountains above' is rendered faithfully. Legge 1880 is correctly named as an 1880 book.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly it eats other animals: small lizards, frogs and insects. It has been known to eat fruit too.",
+   "key_sha256": "b16ca19d2d574dde2bd75541cb82bbcfcb3141737f7f3240e24b395fa6305b52",
+   "note": "'mainly carnivorous, featuring […]' keeps the hedge 'mainly', and 'known to consume fruit' is kept too.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some observations hint that it preys on other birds’ young or eggs as well.",
+   "key_sha256": "858d58ece71eca571d53495349c07dbd25e93bc1eb858a0572e09a0bc3d20f3c",
+   "note": "'some observations suggest […]' is kept with its hedge.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book has it searching the branches of tall trees for lizards and large beetles, and eating fruit of many kinds.",
+   "key_sha256": "81ae6613b0e8891f585c6d564208b7fabdcc059473b49764acab024ffd434b34",
+   "note": "Matches 'passes most of its time in the branches of tall trees, searching for lizards and large beetles, and partaking of fruit of many kinds'. The 1880 book is correctly named.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is fond of the green lizard, says the book, whose writer several times found large pieces of one in a bird’s stomach.",
+   "key_sha256": "2833a95c8bb0d4573508bc6e17ef0da576bb0fc5755bf91333f1bb80a5361891",
+   "note": "Matches 'fond of the green lizard (Calotes), which I have on several occasions found in its stomach in large fragments'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It forages with its strong legs and feet. It has been seen to hang upside down and to hold its prey down with ease.",
+   "key_sha256": "700b63170839c2fc6fea2825ce38f814b5f27ce59eb5cd24d0b28bc562a8621a",
+   "note": "Matches 'use their strong […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "bd78378d38eb4e37dcd95a88990517e8f9e3ccf6c8e7d3504b5c89af143bec8e",
+   "note": "'three to five eggs ... are laid in […]' gives 3–5 eggs, and the name fits.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is cup-shaped. It is built at the top of a small, slender tree and has a lining of soft stuff such as lichen. Male and female both build it and both feed the young; only the female incubates.",
+   "key_sha256": "a3eb798541e66db98a89bc769f216995e4a98d52d333e7551269c4ac03411afd",
+   "note": "Matches 'Cup-shaped nests […]' and 'Both sexes build […]'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nestbk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1880 book found a nest in January, in a fork of the top branch of a tall sapling. It was rather bulky and made of small sticks on the outside, and in its centre was:",
+   "key_sha256": "733df63c7f8671393cbbf3b13ccc8d5f46ad47a03d5d5dce331957cbd6821a67",
+   "note": "The book says 'I found its nest … in January; … in a fork of the top branch of a tall sapling … a tolerably bulky structure, externally made of small sticks, in the centre of which was…'. 'Rather bulky' fairly renders 'tolerably bulky'.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, covered with spots of brown. The breeding season starts in January and goes on through March.",
+   "key_sha256": "8f8b02e7141009bc814952e592cc2d7248d4182265d13f25e2a215aebd51cb4e",
+   "note": "The sentence says 'Breeding season is […] the eggs 'are white covered […]'. Leaving out the clutch size is no fault.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest in the 1880 book held one egg, which broke as it was lowered to the ground. The book gives its measures: 0·98 inch across and about 1·3 inches long.",
+   "key_sha256": "766cabf1377db1a6da7c8954639324fc64bcf57aaa737e6e116357b83ba68a4c",
+   "note": "The book says 'there was but one egg in the nest, which unfortunately got broken in being lowered to the ground'. The separate sentence 'It measured 0·98 inch in diameter by about 1·3 in length' does not show what 'It' is, so the grounds do not make plain that these are the broken egg's measures.",
+   "rests_on": [
+    "size8",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen common kinds of call have been told apart, mimicry calls among them.",
+   "key_sha256": "f3b877e88f82ba123eb5bac9f31caae96498dfb5a0e77bfc6a942f76166a3103",
+   "note": "The sentence says 'Thirteen different common […].'",
+   "rests_on": [
+    "wp:Vocal_behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a small flock: up to 7 birds",
+   "key_sha256": "e7f07c03719082363cb132204fb9fe1e45901aa411885c4d6bf71c81f55a3e3b",
+   "note": "The sentence says 'can be seen […]'. The figure, the unit and the 'up to' are all kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter of the dense canopy, and adapted to it: nimble there, and highly active. It is a rather weak flier, though, and seldom flies a great distance.",
+   "key_sha256": "6d3aad3634390dd942fa6341c84c17b8e8a59941af78847fc74bddbe0852fb6d",
+   "note": "The grounds say 'adapted to hunting […]' and its flight 'is […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At early morning, says the 1880 book, they roam the forest along the tops of the trees, following each other with a loud clanking cry.",
+   "key_sha256": "3973f6f74a3a0af3b4aa8a724e489247c1c7f2e3735c61d1728c3843a78e8743",
+   "note": "The book says 'At early morning they roam about the forest, keeping to the tops of the trees, and following each other with a loud clanking cry'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole for the book’s “Ceylon”; that match of an old name with today’s is this site’s own. The book names less than the whole land: mountains, ranges and forests of its provinces. None of these has an area of its own on the map.",
+   "key_sha256": "152d955fd468071be4912b71992dbd0b902e052e6d63c8fe1452a063f96733de",
+   "note": "The legend maps 'Peculiar to Ceylon' to Sri Lanka, and the map lists the provinces, ranges and forests as 'Named in the book, not drawn'. The book names parts of the island: 'mountains of the Central Province', 'peak forests'.",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is the only land where it lives. Within it, the range is the wet zone in the south.",
+   "key_sha256": "ae6797aee70fe65e1a8aad332cba930d4904d51324ff59283d13233992f321c9",
+   "note": "The grounds say 'endemic to Sri Lanka … adjoining lowlands of […]' and 'its range in […]'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book calls the bird peculiar to Ceylon (today’s Sri Lanka). It places it in the mountains of the Central Province, and in the peak forests that go down into the Western Province.",
+   "key_sha256": "55dbe6af9d9ee965af47603ee37098f5098b28b23868f29cdecc55cb25838620",
+   "note": "The book says '(Peculiar to Ceylon.)' and that it 'inhabits the mountains of the Central Province … and all the peak forests which descend into the Western Province'.",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chief home at that time, the book says: the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale and the summits of the Knuckles.",
+   "key_sha256": "89c5fafd4e56d4b0912c101e8fa24833625d2c884690db218bd25339340feb73",
+   "note": "The book's words are 'Its chief home now is in the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale, and the summits of the Knuckles'. 'At that time' fairly renders the book's 'now'.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "pop1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds, estimated from surveys of 2004–2006: 10,181–19,765 birds",
+   "key_sha256": "bc069fe06928a088326fb382119de9a49915a695594ca8f9dcb232c3b863a475",
+   "note": "The sentence says 'Surveys performed in […]'. The span, the years and the hedge 'estimate' all match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "pop2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "That estimate, reduced: 9,500–19,500 birds",
+   "key_sha256": "4cf2639688e8f85e73640bdaf8e95340f1248c5de548022394cb4c06fdb8141f",
+   "note": "The sentence says 'that estimate being […]'. The figure and the name 'reduced' match; the reason (effective population size) is only left out.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main threat is the loss of its habitat: forest is cleared for logging, mines, farmland and human settlement.",
+   "key_sha256": "33f589a3540cdd8b4ba810f961064cb7f2f541e1890adc06b18ab47cfd62f98f",
+   "note": "The sentence says 'The main threat […]'. The line only changes the order of the list.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Logging in the wet zones was put on hold in 1990, and Sri Lanka’s law protects the bird; both may slow its decline. Air pollution that makes forest die back, and biocides used in the hill country, still threaten it.",
+   "key_sha256": "847cefe43730d21357f9893d9bb654520738c8cd1fb58d0f0f5f363502aef301",
+   "note": "The sentence names 'A moratorium on […]' and the bird's 'legal protection'. 'Have the potential […]' is kept as 'may slow', and 'continue to threaten' as 'still threaten'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Already in 1880 a book said the bird had become much scarcer below 4000 feet, since so much jungle of the Central Province had been felled for planting coffee.",
+   "key_sha256": "7ae402c16a9dee1d5e639285ea4c5953f9844af0c41bb7bc3d4fb551d2a26125",
+   "note": "The 1880 book says 'jungle in the Central Province has been felled to such an enormous extent for coffee-planting, the Jay has decreased very much in numbers below 4000 feet'.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer was glad to hear that many gentlemen of the planting districts were trying to preserve the bird, so that it should not disappear from the woods near their estates.",
+   "key_sha256": "63c58804de1f9626c8b86121331531f23c1eb8d8bb3d90485b0be68ee64236c5",
+   "note": "The book says 'I am glad to hear that many gentlemen in the planting districts are endeavouring to preserve this handsome species... woods in the vicinity of their estates'.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before eating a hairy caterpillar, it has been seen rubbing it against a mossy branch. That gets rid of the hairs, which irritate.",
+   "key_sha256": "7ef9fc46cbe69792f3531c41fb6604f972e6eff5c0d5afeb9cde9e90f122bda0",
+   "note": "The sentence says 'have been observed […]'. The line's singular is a plain rewording.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two calls of raptors have been recorded from it quite frequently, and usually it was mobbing a predator at the time. One is the mountain hawk-eagle’s call.",
+   "key_sha256": "a784ecf827015e5e3597c5e949ae53ab22ba8e0e104df05359f68c790e6a5423",
+   "note": "The sentence says 'recorded using two […]' and names 'the mountain hawk-eagle... call'. The hedges 'quite frequently' and 'usually' are kept.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tolerates people and is even drawn to them. Near trails, a group of these magpies was often seen waiting: the birds expected the visitors, who came in groups, to feed them.",
+   "key_sha256": "a1e0fa93dc5ca58820cd5240514d526407ce28785b803857f15023334e50d333",
+   "note": "The grounds say the bird 'tolerates and is […]', and 'A group of […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book called the bird shy and wary, though quite inquisitive.",
+   "key_sha256": "8ac2c919d201a3883c689095540749630897904fad58912bca0c6b7c29610f8f",
+   "note": "Legge 1880, p. 354: \"of a shy disposition\" and \"notwithstanding its wary habits, a considerable amount of inquisitiveness\". \"Quite inquisitive\" is a fair plain rendering of \"a considerable amount\".",
+   "rests_on": [
+    "food1",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second English name for it is the Ceylon magpie. In Sri Lanka its Sinhala name is kehibella.",
+   "key_sha256": "e2a68439b1335a39d65ac03038acfa58a979fbfac4a2040d1761633e6b4e6198",
+   "note": "\"The Sri Lanka […]\" and \"known as කැහිබෙල්ලා (kehibella […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus is Urocissa. Cissa, a second genus of magpies, has a recent ancestor in common with it.",
+   "key_sha256": "276472c0d71563fe1c48baf788b18480738c504bf7cef216c29fda13548fe04e",
+   "note": "\"belongs to Urocissa ... They share a […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book’s own name for the bird begins with that word: Cissa ornata.",
+   "key_sha256": "b284b5625c16307b31cc8e0cb1fcf325017bb9cda9ba387f65b9143ef61c195c",
+   "note": "The 1880 book's heading reads \"CISSA ORNATA. (THE CEYLONESE JAY.)\", so its name begins with Cissa.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is on a Sri Lankan postage stamp of 10c, which was widely used from the 1980s through the 1990s.",
+   "key_sha256": "981971bf384fb8bda611bb28f4a4f2a1857e94e80e125242ff178ab495cdc132",
+   "note": "\"appears on a […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sri Lanka blue magpie”, the revision of 21 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1315428, as it stood on 13 November 2026: it has no statement of a wingspan. Legge, 1880, vol. 1, the unnumbered page of “The Ceylonese Jay” and p. 354: the passages held give the length of one wing (6·5 to 6·7 inches), not the spread of both.",
+   "key_sha256": "ee7ad28bf42d6e0f3ebfd42febb2bb395b1704b2900eed27bf008622b4b4aa82",
+   "note": "No wingspan stands in the article's sentences or box, and Wikidata has no P2050. Legge gives only \"wing 6·5 to 6·7\", the length of one wing."
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Sri Lanka blue magpie”, the revision of 21 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1315428, as it stood on 13 November 2026: it has no statement of a mass. Legge, 1880, vol. 1, the unnumbered page of “The Ceylonese Jay” and p. 354: the passages held give lengths in inches and no weight.",
+   "key_sha256": "f710ec7d77f0a6e4f1d614db034e949db62e46b166d929b6f5e79e303c3a25b4",
+   "note": "No mass stands in the article or its box, and Wikidata has no P2067. Legge's passages give lengths in inches only."
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "0f566111233af67ef64fef194207029c1ebe0240057fd8636f8483c0697d20ea",
+   "note": "The reader saw \"a scarab beetle\" under \"insects\", held as a stand-in. The diet sentence names \"insects\".",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the mountains of the Central Province, including the detached Muneragala range beyond the south-eastern slopes of Madulsima, and all the peak forests which descend into the Western Province and form the northern slopes of Saffragam”, and the map does not draw it: mountains, a range and forests; no area of the map’s set has any of the names in these words.",
+   "key_sha256": "d1ef22eeaf743d92df454eed93bda6fad4bf3b6c512a3a07586ec8d1e7ea5ffd",
+   "note": "The words name \"the Central Province\" and \"the Western Province\", which are named lands, not only mountains, a range and forests. The map's set of names is not given among the grounds, so it cannot be checked that no area of the set has these names.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale, and the summits of the Knuckles”, and the map does not draw it: forests, a plateau, a wilderness, a part of Haputale and summits; no area of the map’s set has any of these names.",
+   "key_sha256": "3dfd631d43ddfc7edd69492b9e3a56830f33d32489aa4208ebe54d939590cd8b",
+   "note": "The words name forests, \"the Nuwara-Elliya plateau\", \"the Peak wilderness\", \"the upper part of Haputale\" and \"the summits of the Knuckles\", which are landforms and parts of places. The map's set is not given among the grounds, so this cannot be fully checked.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and shows Sri Lanka whole. The lines below name less: the wet zone in the south of the land, and the mountains, provinces and forests that the book lists. The map has no area for any of these parts.",
+   "key_sha256": "76b6183145cc8f9c3aab45b6bb3ea499bdf4073151b953c52286f1dae2cc3320",
+   "note": "The map row reads 'Lives: Sri Lanka' and fills it whole. The lines below name only parts: 'the wet zone […]', and the book's 'mountains of the Central Province', 'peak forests which descend into the Western Province' and the listed forests. The map's 'Named in the book, not drawn' confirms that it has no area for these.",
+   "rests_on": [
+    "range3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s1",
+    "range3",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The estimate was reduced on account of the way these birds breed, so that it reflects what the article calls their effective population size.",
+   "key_sha256": "7cff970231365daeedf88307343b23ac1b4c55a3bafd732030a6441581570e56",
+   "note": "The sentence says 'their breeding strategy […].'",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Peculiar to Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2bca98bf379383ff18693dc64186564c6562d66b25f61e6b1f3ad64be42e4611",
+   "note": "'Peculiar to Ceylon' uses the older name of Sri Lanka and says the bird is found there and nowhere else, which carries 'Lives'. The book means the whole land, so no part is missing.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a1b41894907d0ea56877582f2471b15a9f12451efc972c0348e736bb9018ea7f",
+   "note": "The sentence says only 'it is classified […]'. That is the same status, with no year and no other Red List status.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "760df4632fe0e61396f4bfa3645819236e47192e6285c0b846cef93d1d267850",
+   "note": "The sentence says only 'is listed as vulnerable', with no year and no other Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue feathers",
+   "key_sha256": "78dcb912bd022ea86bab06a127826eb08a5a605984c2c833990211c1535187e5",
+   "note": "What stands under the title is about the plumage: 'Its plumage is […]', 'their beautiful blue plumage', and 'recklessly shot for the sake of its feathers'. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "food4",
+    "wp:lead/p1/s1",
+    "H:s",
+    "range2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crow is larger; a mynah is not as big.",
+   "key_sha256": "38b5b3fabe56c31a60315a376682c11a4a23348ce9ade4fead9ffbba14e96371",
+   "note": "The sentence says 'larger than a […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9591e93771199256634c1743231b19ecf57916a35004c4542b13430ba82fb4be",
+   "note": "Under the title stand the length (42–47 cm, and the 1880 measures) and the description of bill, legs, tail, sexes and juvenile, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "e94b8656cdb22fe83e5a9c862286740179cdfc205b4b627ca1d8476d32d37058",
+   "note": "The block repeats the Wikipedia sentence word for word: 'a great variety […]'.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "853acba8b17427ab8864e9cb01efa3dbbc627edfdc2ede349aeb8cd31eaad2ba",
+   "note": "The ground is from W. Vincent Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 354, which is a book of 1880. It gives the words 'parties of about half a dozen' that stand under the label.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c3cb47a082bd21984969ef558a61853683c9359b1568fb44102a7734406f3356",
+   "note": "Everything under the title is behaviour or voice: the calls ('jingle, a chink-chink…', 'Thirteen different common […]'), the flocks ('up to seven birds', 'parties of about half a dozen'), hunting in the canopy, weak flight and the early-morning roaming 'with a loud clanking cry'. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1",
+    "wp:Vocal_behaviour/p2/s1",
+    "wp:Reproduction/p1/s1",
+    "food1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names, and a stamp",
+   "key_sha256": "ad40dfb8a652c4d05cca11fb7e71ac1735b1a5ecaac56f1021af9de7ec33450e",
+   "note": "Under it stand the names ('Ceylon magpie', 'kehibella', the genus Urocissa and Legge's 'CISSA ORNATA') and the '10c Sri […]'. Taking the genus and the old book's name as names, the title claims nothing more than these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:In_culture/p1/s1",
+    "wp:Taxonomy/p2/s1",
+    "H:s",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest in the 1880 book held one egg, which broke as it was lowered to the ground. The book adds: “It measured 0·98 inch in diameter by about 1·3 in length.”",
+   "key_sha256": "dd939b48ba9d8be3c67dd1183a80f87f7c857f1518139aa413ef9005a95492a3",
+   "note": "The book says \"there was but one egg in the nest, which unfortunately got broken in being lowered to the ground\". The quoted measurement \"0·98 inch in diameter by about 1·3 in length\" matches word for word, and the 1880 book is the right source.",
+   "rests_on": [
+    "size8",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “the mountains of the Central Province, including the detached Muneragala range beyond the south-eastern slopes of Madulsima, and all the peak forests which descend into the Western Province and form the northern slopes of Saffragam”, and the map does not draw it: mountains, a range and forests, placed by the names of two provinces and of slopes; no area of the map’s set has any of these names.",
+   "key_sha256": "0137bd231fad8547ebb7695ccd0998d171badf3d91ca8ab76ce3494d6db07e6c",
+   "note": "The quoted words match the book, which does place the range by \"the Central Province\", \"the Western Province\" and slopes. But the grounds do not give the map's set of area names, so the claim that no area of the set bears any of these names (a province could be one) cannot be checked.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “the mountains of the Central Province, including the detached Muneragala range beyond the south-eastern slopes of Madulsima, and all the peak forests which descend into the Western Province and form the northern slopes of Saffragam”, and the map does not draw it: the words tell of mountains, a range and forests, and name two provinces and some slopes only to say where these lie.",
+   "key_sha256": "165a1e87fad8db76fdb3133bdb43f056a4483482d5ec69ad9465e6a64a48fd7e",
+   "note": "The book says the Ceylon Jay \"inhabits the mountains of the Central Province\" and the peak forests \"which descend into the Western Province\". That can be read as placing the bird in those provinces, at least in part of them, not naming them \"only to say where these lie\". The grounds do not show the map's set of areas, so it is unclear whether the note's reason for leaving them unfilled holds.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole for the book’s “Ceylon”; that match of an old name with today’s is this site’s own. The book names less than the whole land: mountains, ranges and forests of its provinces. None of these has an area of its own on the map.",
+   "key_sha256": "dbd9add526d856109fc80ddbd8e17c7aba10a7f69a50009144dc037c0a3cd7ca",
+   "note": "The book says \"Peculiar to Ceylon\" and the map's legend fills Sri Lanka for it. The book's distribution then narrows this to \"the mountains of the Central Province … the Muneragala range … peak forests\", and the map lists these as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3",
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “the detached Muneragala range”, and the map does not draw it: a range of mountains, not a land.",
+   "key_sha256": "95c8aa78683c29273bc119cec0b974d9a4e18b306d4d88cf51d890098a4d31f9",
+   "note": "The book's words are \"including the detached Muneragala range\". The map rule lists it as named but not drawn, and a range of mountains is no ground for a fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 and shows Sri Lanka whole. The lines below name less: the wet zone in the south of the land, and the mountains, provinces and forests that the book lists. The map has no area for any of these parts.",
+   "key_sha256": "8c11695d51b6fd13f09671d8018c6c79798ee3385d779c5ebc3d115741170d63",
+   "note": "The map is filled from Legge's 1880 book (\"Peculiar to Ceylon\"). The lines below narrow this to the \"wet zone […]\" and to the book's Central and Western Province mountains and forests. The map rule shows none of these parts drawn.",
+   "rests_on": [
+    "range3",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p2/s1",
+    "range3",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "4e5c5eba218f4167aef5bf69899382c2c13c8f6efb069e91373deeef3460d5c5",
+   "note": "The picture under “insects” is a scarab beetle, judged a stand-in for the word, and the diet sentence names “insects”. So a beetle standing for insects says nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "calls1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Its calls are of many kinds, and one of them is a jingle.",
+   "key_sha256": "774011af6384015cbc217c30be0ad3f0ddf2b7db38352e2d8b013d8dca9a5940",
+   "note": "The source says 'a great variety […]'. The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Urocissa ornata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a8cd2fcc55bcf31f2a1ad348e4308ee7d3decda9c0aad8357c6024e8f310bc90",
+   "note": "The items under it are calls ('great variety of calls', 'thirteen different common […]'), which are voice, and flocking, hunting in the canopy, flight and morning roaming, which are behaviour. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1",
+    "wp:Vocal_behaviour/p2/s1",
+    "wp:Reproduction/p1/s1",
+    "food1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "food3"
+   ]
+  }
+ ]
+}

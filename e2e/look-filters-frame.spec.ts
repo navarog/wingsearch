@@ -223,9 +223,11 @@ test.describe('on the list\'s page', () => {
   test('the row under the search row holds the button that shows and hides the filters, the count of cards as the page\'s one heading, and Reset', async ({ page }) => {
     await open(page)
     await expect(tiles(page)).toHaveCount(firstPage(page))
-    // Three things and no box between them: what is set stands under the row, above the list.
-    expect(await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
-      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
+    // Three things and no box between them, and after them the chips of what is set, which draw no box while nothing is set.
+    expect(await found(page).evaluate(row => Array.from(row.children, child => child.matches('app-filter-chips') ? 'the chips of what is set'
+      : `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
+      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset', 'the chips of what is set'])
+    expect(await found(page).locator('app-filter-chips').evaluate(chips => chips.getClientRects().length), 'the boxes the chips draw with nothing set').toBe(0)
     await expect(heading(page)).toHaveCount(1)
     const everything = await counts(page)
     expect(everything, 'cards in the whole list').toBeGreaterThan(700)

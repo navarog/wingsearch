@@ -1,0 +1,950 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chauna torquata",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is loud and has two notes, like a trumpet with no tune. It has been described as a short, low, throaty “oh-WOOOW”, almost a bark, which sometimes sounds like “be-SERK”.",
+   "key_sha256": "1193875e2387c1a038dc3fc277b75b4778561c554d8bcae7eecc6f0a23981609",
+   "note": "The grounds read \"loud, unmelodious, double […]\" and \"a low, throaty […]\". The line keeps the hedges \"almost\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the call carries: up to 3 km",
+   "key_sha256": "2d9dab1dc4567503fdd628c820ee2b64e11688259f040167926ca4e9311558d7",
+   "note": "The grounds read \"the call can […]\". The figure, the unit and the \"up to\" match.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book, which calls this bird the Crested Screamer, tells of its song. The male begins and the female takes up her part; then they pour out a torrent of sounds, some deep like a bassoon, some like drum-beats, others long, clear and ringing.",
+   "key_sha256": "5d306ba7ec8b5e4a9b10df9714772f0c96d39a68dd99ff0d3902f0c51b761be5",
+   "note": "Argentine Ornithology (1888–89) heads the entry \"CRESTED SCREAMER\" and says \"The male begins, the female takes up her part ... some bassoon-like ... some like drum-beats, and others long, clear, and ringing\". \"An 1880s book\" fits the given years.",
+   "rests_on": [
+    "H:s",
+    "voice8",
+    "voice11"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "alarm",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the birds are disturbed, or the nest is approached, both give a loud alarm cry at intervals. An 1880s book likens it to the angry cry of a peacock, but twice as loud.",
+   "key_sha256": "1d30b735f453f38d770530c474de48c0849dd97deeef07e65b1a98ee6450c3c7",
+   "note": "The book says \"both birds utter at intervals a loud alarm-cry, resembling in sound the anger-cry of the Peacock, but twice as loud\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 83–90 cm",
+   "key_sha256": "31614f8de8d928423c624fd9808ec20ff5821aa6b2d6a054dce06b75c32ecc93",
+   "note": "The grounds read \"83 to 90 […]\". The span and the unit match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of one female: 4.4 kg",
+   "key_sha256": "907850a5727e82e8760d780fba4447ae2e1e4ea002d98ab644bb832abe8822d7",
+   "note": "The grounds read \"Weight is known […]\". The figure is correctly given as one female's weight.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a stout body and a head that looks too small for it. The bill is greyish brown and has been likened to a chicken’s.",
+   "key_sha256": "f1fcfe2dd2ba0cf684f9acf2905d78ce228f9b3b5e6aea6b0aa14102766efe4c",
+   "note": "The grounds read \"stout bodied with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head and the upper parts are grey, and a velvety black “collar” circles the bottom of the neck. The legs are rosy, and so are the feet. Male and female wear the same plumage.",
+   "key_sha256": "ba8b37b2cc4be238d6807659fd26610552180dc09566d01c83a0c51a691fea1b",
+   "note": "The grounds read \"head and upperparts […]\" and \"The sexes have […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in tropical and subtropical wetlands, among them marshes, lakes, and meadows that are flooded and have scattered trees.",
+   "key_sha256": "0aeac60638cf79fc16d49ac5fbddcc1d70bcebc905e72b7d2793bafaa02d666a",
+   "note": "The grounds read \"inhabits tropical and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets about mainly on foot, yet it can swim. An 1880s book calls it partly a water bird: in what it calls “desert places” it is usually found in marshes, wading in the shallow water and occasionally swimming.",
+   "key_sha256": "782d92fd11e56caf84c4d091d314a1beebaabb4966a0a6ba5f09624e75610655",
+   "note": "The grounds read \"moves primarily on […]\", and the book says \"partially aquatic ... in desert places is usually found in marshes, wading in the shallow water, and occasionally swimming\". The hedges \"usually\" and \"occasionally\" are kept.",
+   "rests_on": [
+    "wp:Locomotion/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats water plants: their seeds, stems and leaves. It also eats some crops.",
+   "key_sha256": "6a0c203c3e07cb2fe25ed982f2e5baa6a0858eb1076f000bf36c6504f20b96fa",
+   "note": "The grounds say it 'feeds on the […]'. The line keeps 'some'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually grazes, as geese do; people have also watched it dig for its food.",
+   "key_sha256": "6b534aa024bcce1810c0bb9ce4abff2ac95fe5c632a2837cd3be14ec2e6b24ba",
+   "note": "The grounds say 'usually graze like […]'. The hedge 'usually' is kept, and 'have been seen' matches 'people have watched'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When cattle had eaten up the old giant grasses of the pampas and sweet grasses from Europe had taken their place, an 1880s book says, the screamers took kindly to the new food, and liked the clovers best.",
+   "key_sha256": "7b3ea04747f0add4796c5cb382d6bb6cbdffec86a9888613cdcb23ec6c9b613a",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, so 'an 1880s book' fits. The line follows 'eaten up by the cattle… sweet grasses of Europe… took kindly to that new food, preferring the clovers'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "d24aff70abd6f5fa09a381d68cc5674a2763f98e377817662511079d9a4d4192",
+   "note": "The grounds say 'The typical clutch […]'. 'Usually' stands for 'typical', and the number and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 43–46 days",
+   "key_sha256": "4ef5aaa96a37236ecc42b8338e9f2015919578a3d7038b19aa091dd2c743fd83",
+   "note": "The grounds say 'The incubation period […]', which is the same figure and span, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is big, built of reeds and sticks close to shallow water. The birds often choose about the same place again, for several years.",
+   "key_sha256": "8837f3b78c4e1264e27c3ff090a4c6da55ea781065048f8fe67a0941582b8e05",
+   "note": "The grounds say 'a large nest […]'. The hedges 'often' and 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book: the nest is a large one, set among low rushes and water-lilies, and is sometimes seen floating on the water, away from its moorings.",
+   "key_sha256": "e47687694dd11684155c0000e1428e83ddd5618c727494cf3a0e4156a7273120",
+   "note": "The 1888–89 book says 'a large fabric placed among the low rushes and water-lilies, and is sometimes seen floating on the water, away from its moorings'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may hold as many as seven eggs. October and November are the months of laying.",
+   "key_sha256": "2ab086d077fb70dd103734e13c1011b175c07f9bc7efa22dd92cf6d00e0f04e8",
+   "note": "The grounds say the clutch 'can be up […]', and the line says no more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book: the eggs are pure white, pointed at one end, and as big as a tame goose’s.",
+   "key_sha256": "127666dcc562b7681d7a2e480b88c0719e7dcb573ae1181b52ef31be68aa63e9",
+   "note": "The 1888–89 book says 'pointed at one end, pure white, and in size like the eggs of the domestic goose'. 'Tame goose' is a plain rendering of 'domestic goose'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs and look after the young. At eight to ten weeks from hatching the young are fledged, ready to fly; after about 12 weeks they are independent.",
+   "key_sha256": "00c257ff02e847c986a7507e05410d3fe87bb71b228dd03e48c383ec1d43d828",
+   "note": "The grounds say 'Both parents incubate […]' and 'fledging occurs eight […]'. 'Ready to fly' only glosses 'fledged', and 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book: the young wear yellow down, like goslings, and follow their parents about from the day they hatch.",
+   "key_sha256": "b3ebd369bf5c05e0c800f072a0bca604fc250da81c2a06fb40c876d068c9c28e",
+   "note": "Matches \"clothed in yellow down like goslings, and follow the parents about from the date of hatching\" in the 1888–89 book.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for a long time, in some cases for life. Male and female court by preening each other and calling in a duet.",
+   "key_sha256": "83c03794033f8386d6f5af17da24c9a4c1ba878ed74340be5c63b4bc579dc2ab",
+   "note": "Matches \"long-term pair […]\" and \"court with mutual […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book says it pairs for life and is yet one of the most social of birds: look closely at a large flock, and the birds are always ranged in pairs.",
+   "key_sha256": "4390c34e7db9dd2ef07dbf63692e5a4877fddfa010cf4eb28fb5aeb9f62d6a01",
+   "note": "Matches \"pairs for life, and yet is one of the most social of birds\" and \"invariably seen methodically ranged in pairs\"; the book is dated 1888–89.",
+   "rests_on": [
+    "voice4",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season they feed in flocks, which can number up to about 100.",
+   "key_sha256": "137000440131f378bb0e336c101ebdae9a7efa1efbcdd4b03236a473f5ce39e7",
+   "note": "Matches \"Flocks of up […]\"; the hedges \"up to about\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book says that a few years earlier it was common, in the dry season, to see thousands gathered together. They feared people so little that its writer often rode through large scattered flocks without making the birds take wing.",
+   "key_sha256": "a99e1c04dcc68e79b9efcc3ef5132323ebcaba5183151b4dcfbfe017856c63b5",
+   "note": "Matches \"a common thing a few years ago in the dry season to see them congregated in thousands\" and \"often ridden through large scattered flocks without making the birds take wing\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The screamers sing all the year round and at all hours, an 1880s book says, on the ground and while soaring. The two birds of a pair always sing together, and a flock sings in concert.",
+   "key_sha256": "70751d5daf4a22999e7d48e7c956f57602a5d7e913a54762b37349b1074d8628",
+   "note": "Matches \"sing all the year round, at all hours, both on the ground and when soaring\", \"invariably sing together\" and \"sing in concert\".",
+   "rests_on": [
+    "voice9"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are often unfriendly towards dogs and cats, an 1880s book says. And it is dangerous for a stranger to go near the nest of breeding birds: they will sometimes attack with the greatest fury.",
+   "key_sha256": "adc31d77abd4e46787169aedac553d5bc471356dc2bf54ee5f39269b80f4f72c",
+   "note": "Matches \"Towards dogs and cats they are often unfriendly\" and \"dangerous for a strange person to approach the nest, as they will sometimes attack him with the greatest fury\"; the hedges are kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Brazil is filled whole, though the book says “Southern Brazil”. Four more places that the book names are not drawn, “La Plata” among them; “About this map” lists them and says why.",
+   "key_sha256": "9f38f407a881ec2f3268efde45b76d036e3c05d919783aac6ec030bfd5715d36",
+   "note": "Brazil is filled from \"Southern Brazil\", and four places are listed as \"Named in the book, not drawn\", La Plata among them. The grounds do not show an \"About this map\" section or any reason it gives, so \"says why\" is not carried.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Bolivia’s eastern half, in Paraguay, in Uruguay and the south-west of Brazil, and in Argentina as far south as Buenos Aires Province.",
+   "key_sha256": "de3207f577d5f7dd6bb685a26ef43254fb12d33944da9250dfbd6319135a392a",
+   "note": "Matches \"from the eastern […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south-eastern Peru it has been recorded as a vagrant, a stray bird.",
+   "key_sha256": "b5d8ac213eeabdd91778adbd0c2caee773eef4b8088efb17cfad603687b910e1",
+   "note": "Matches \"documented as a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is generally thought not to migrate. Yet in Rio Grande do Sul, in Brazil, the numbers on the coast and inland change with the seasons, which suggests local moves between the two.",
+   "key_sha256": "974aae3fb7f9bdbc32df1aab4e7692938c9a09093298753c02bc15bf278d7344",
+   "note": "Matches 'generally considered to […]' and 'seasonal changes in […]'. The hedges 'generally' and 'suggest' are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book found it common throughout what it calls the Plata district, south to the neighbourhood of Bahia Blanca, and most abundant on the pampas south of the city of Buenos Ayres.",
+   "key_sha256": "0918ca124c76b5af399d575c879f4de33e11e0c43b125e37ab6be89a2467ad02",
+   "note": "Matches 'common throughout the Plata district … ranges south to the neighbourhood of Bahia Blanca' and 'most abundant on the pampas south of Buenos Ayres city'. Dated 1888–89, so '1880s book' is right.",
+   "rests_on": [
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. Estimates of its numbers differ widely, from 100,000 to 1.0 million birds, but the population is thought to be stable.",
+   "key_sha256": "ebf610a71ba8030a24c9cce4483fb898654fff9e0b10227bf51c391bb2abd3c9",
+   "note": "Matches 'very large range', 'population estimate is […])' and 'believed to be stable'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threats to it have been found. Two things could become threats: farmers who persecute it, and the draining of wetlands. Yet the bird seems able to make up for them fairly well.",
+   "key_sha256": "84523939283f5865c87d1959802cce00d614bebb8e51683c510054aa8d6d4d2c",
+   "note": "Matches 'No immediate threats […]' and 'potential threats', and keeps the hedge in 'seems able to […]'.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book thought the bird would probably not last long. Like most of the larger birds and mammals in every part of the world that draws settlers from Europe, it wrote, this one was:",
+   "key_sha256": "173ff3fb6df3de99c1e3b6fffa63a4e4f87bffdf9030a777e4db6583b7dece6e",
+   "note": "'Probably not last long' renders 'probably doomed to rapid extermination' with the hedge kept. The comparison follows 'like most of the larger birds and mammals in every part of the globe to which European emigration is attracted'.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People sometimes tame it, and it can make a good guard animal: its loud call carries far.",
+   "key_sha256": "9d364fc71e1009eb5b791fa7ddcf983751ab92ac1db12d5b49cb1b201084e21e",
+   "note": "Matches 'sometimes domesticated and […]'. 'Sometimes' and 'can' are kept.",
+   "rests_on": [
+    "wp:Domestication/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book found them very easily tamed, and so attached to their home that it was quite safe to let them fly about at will.",
+   "key_sha256": "4d33fe7f4a5841c75f94dc54e301d8a2be03bb4b7d4f040cb8a75186f9ef3f1d",
+   "note": "Matches 'very easily tamed … so attached to their home that it is quite safe to allow them to fly about at will' (1888–89).",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each wing is armed with two sharp spurs.",
+   "key_sha256": "4c6fc6d1a9211c6deaf2f786425cde87a6a96726632a95de3f2c6e21561ef63c",
+   "note": "Matches 'the wing has […]' and the book's 'each wing being armed with two large spurs'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all these weapons, an 1880s book calls the birds extremely peaceful in temper.",
+   "key_sha256": "7c3b9991ab502176980164afe2b31497f3e650bffe796e906f1d82454f47f3ec",
+   "note": "Matches 'notwithstanding the formidable weapons they possess … they are extremely pacific in temper' (1888–89).",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very heavy bird and rises from the ground with effort, an 1880s book says. Yet it loves soaring: it climbs in an immense spiral until it is wholly lost to sight.",
+   "key_sha256": "f8ae230640131b9f02263ced28850b508de1a880adaed6fae2eeca08ca3771ee",
+   "note": "Matches 'very heavy bird, and rises from the ground laboriously' and 'loves soaring, and will rise in an immense spiral until it wholly disappears from sight'.",
+   "rests_on": [
+    "voice5",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the local speech it is called Chajá, an 1880s book says.",
+   "key_sha256": "022a7d97560e65422911368b078114ac967a3b0cbe93f3ee41236ec76e5a99cd",
+   "note": "The book (1888–89, so an 1880s book) says \"called Chajá in the vernacular\"; \"local speech\" is a plainer word for vernacular.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern screamer belongs to the same genus as this bird, Chauna. The horned screamer is one more species in their family.",
+   "key_sha256": "965279942cd20307762b5ddaae465584b593e46b658b9a2fffaf712fe6e3120a",
+   "note": "\"shares genus Chauna […]\" and \"One other species […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Southern screamer”, the revision of 26 October 2026: it gives the length of the flat wing, and no wingspan. Wikidata, item Q602961, revision 2569253092: no wingspan. Sclater and Hudson, 1888–89, vol. 2, pp. 119–122: the passages held of the bird’s account give a length, and no wingspan.",
+   "key_sha256": "42d0be1144c2d4cc3f01e73c906baced336e88454edd1c61f7a2cf75a0854ab2",
+   "note": "The article gives \"Their flat wing […]\" and nowhere a wingspan, in its text or its box. Wikidata has no P2050 statement, and the book passages give only \"length 32·0 inches\"."
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s 32 inches make 81.3 cm: a little under the shortest length that Wikipedia’s article gives.",
+   "key_sha256": "c35bd64f593a7f92a43d293b064eba7ce0799f4617a43dea3b00bb787e068414",
+   "note": "32 inches is 81.28 cm, rounded to 81.3 cm. That is a little under the article's lower bound in \"83 to 90 cm ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word under the picture is an 1880s book’s.",
+   "key_sha256": "7743f070946cb1bf38e2dacc9e256fce0e2c05a3b30967ad733c0481561c9f66",
+   "note": "The book says \"to feed on the seeds and succulent leaves of water-loving plants\", so the word \"seeds\" is the book's.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “La Plata”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "14a87a92c894d4aac39c74de4ed0e5ed8860feec4044a00f5b01c2ed149d1f6d",
+   "note": "The book's \"Southern Brazil, Paraguay, and La Plata\" names La Plata. The map's own line lists it as \"Named in the book, not drawn: La Plata\". The map's set is not given here, but its filled areas are country names.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the Plata district”, and the map does not draw it: a district; no area of the map’s set has that name.",
+   "key_sha256": "e3ff25756de0d147ef72f7b5a8efb3cdb5c1bc055e91adb536be22f1fda70e27",
+   "note": "\"common throughout the Plata district\" names a district, not an area of the map. The map lists it as named, not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “south to the neighbourhood of Bahia Blanca”, and the map does not draw it: a limit (“south to”): the book says how far south the bird ranges; and no area of the map’s set has that name.",
+   "key_sha256": "77878188f527027720a775153fb47818e54b2911da8f2942ab4e16300a5e48db",
+   "note": "\"ranges south to the neighbourhood of Bahia Blanca\" is a limit of range, not an area. The map lists it as not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the pampas south of Buenos Ayres city”, and the map does not draw it: plains told by a direction from a city; no area of the map’s set has that name.",
+   "key_sha256": "7246d2333f6f17ba9a4915a632104c92bbf7f71a5d3757f7741cf853880ca918",
+   "note": "\"most abundant on the pampas south of Buenos Ayres city\" places plains by a direction from a city. The map lists it as not drawn.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil and Paraguay are filled from a book of 1888–89; Argentina, Bolivia and Uruguay for sentences of Wikipedia’s. Each is filled whole, though the book says “Southern Brazil” and the first line below names only the south-west of Brazil, Bolivia’s eastern half, and Argentina as far south as Buenos Aires Province. Peru is not filled: the article lists it, but says the bird has been recorded there as a vagrant.",
+   "key_sha256": "fb89a251724485a9030d8a8f859418c68bc68fd51516eca62039c78fe09892a1",
+   "note": "Brazil and Paraguay rest on the book's \"Southern Brazil, Paraguay\". Argentina, Bolivia and Uruguay rest on the article's sentences, whose limits (\"eastern half of Bolivia\", \"as far as […]\", \"southwestern Brazil\") the note states. Peru is named in the lead, and the article says \"documented as a […]\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Southern Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d9247d618149234b15fed307dca618b01de534c6f538639516a9ccd94f8ccc21",
+   "note": "The book lists \"Southern Brazil\" in the bird's range. It names Brazil, but only its southern part; under the rule a part fills the whole area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "610159767ccb11b3398993c6ac95827e61dc72e64b69701f23ff5eacb358e39d",
+   "note": "The book lists \"Paraguay\" by name as a place in the bird's range.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c1a140831150cd62e749ff05a8ce0b372bb8c26b6fbf138447c55f3a97ff39c7",
+   "note": "\"It is found […], …\" names Argentina without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d03c1135d24152c413fe6393a85372a92d3515a0a5b6dc82f84aac5fcb51fb6d",
+   "note": "\"found from the […]\": the sentence names a part of Bolivia, which fills the area under the page's stated rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ac70214f6be7ea1b58d8278c90476e571febc057094a0e3e702b505d45daeab6",
+   "note": "\"It is found in … Paraguay, Peru, and Uruguay\" names Uruguay without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fa0d5e68845b9171b721bcfba9f21cbea6df59cb868c7d3875d1b5cb54590314",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The loud voice",
+   "key_sha256": "2550a7a01431a8a5c966b3941ad33611b2015b366a2aae7dd4b53d00123fd796",
+   "note": "The grounds call the voice \"loud\", say it carries \"up to 3 km\", and the book calls it \"the loudest animal-sound of the pampas\"; the title claims no more than that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "H:s",
+    "voice8",
+    "voice11",
+    "voice11",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only this one bird’s weight is known.",
+   "key_sha256": "02e7ac3de8920b72899fda509686c657692003dc3a8188a590f4b128840e9544",
+   "note": "\"Weight is known […]\" carries \"only this one bird's weight is known\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "94bd454feab4f6f89939b54713596396558f610337abd4780df60c0a2dfd202d",
+   "note": "\"83 to 90 […]\" is a length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1880s book",
+   "key_sha256": "a19b00f41592d39ad5b3cca9f00a099eba9d592e2395b5aeab174b7a86047a79",
+   "note": "The book is dated 1888–89, so \"an 1880s book\" is right, and \"length 32·0 inches\" is 81.3 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "82ece287d46ba87fbbb3233de6034c124c0b599ac85a1ae19b1ed8538690d45a",
+   "note": "The title stands over length, weight and plumage lines (\"83 to 90 cm\", \"about 4.4 kg\", \"head and upperparts […]\"). These are all size and look, so it claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880s book says:",
+   "key_sha256": "161418883ed805615a20f3bd2ea9a42bc7abf4c91539c20ca348fa2847b8babe",
+   "note": "The quotation is from Sclater and Hudson, Argentine Ornithology, vol. 2, 1888–89, so \"An 1880s book\" names the right kind of source and decade. It stands over the clutch quote \"The eggs are five\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and family",
+   "key_sha256": "61878c68aa91d6e8e00346dc98acb5de7651d10e294e3f1a734554e2d456a6d0",
+   "note": "The title stands over the vernacular name \"called Chajá in the vernacular\" and the genus and family lines (\"shares genus Chauna\", \"also in family Anhimidae\"). These are names and family, as the title says.",
+   "rests_on": [
+    "voice1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book says “Southern Brazil”. Four more places that the book names are not drawn, “La Plata” among them.",
+   "key_sha256": "6bee2c6ad686c77890c6830f9cef3f77f99f9da13b8921babb0edf4bab5b5856",
+   "note": "The legend shows “Southern Brazil” (the book’s words) drawn as Brazil, so the whole country is filled. The map’s list of things named in the book but not drawn has exactly four entries: La Plata; throughout the Plata district; south to the neighbourhood of Bahia Blanca; the pampas south of Buenos Ayres city.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "call1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Its call is a strong blast of two notes, like a horn, with no tune to it. It has also been described as deep, husky and short, close to a bark.",
+   "key_sha256": "352c8e3b15ca828743fab6140fd2f8a7629d0ab0f81d51ce333c1cd783403c03",
+   "note": "The line follows \"loud, unmelodious, double […]\" and \"a low, throaty […]\" in plainer words. Nothing is added.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "The loud voice",
+   "key_sha256": "fe780a3a7dfa1919ec646e1853bc0fb0c78a3042084e8319f24f2fc99e27bbf1",
+   "note": "The grounds below the title say the voice is loud: \"loud ... trumpet call\", \"can be […]\", \"the loudest animal-sound of the pampas\" and \"a loud alarm-cry ... twice as loud\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "H:s",
+    "voice8",
+    "voice11",
+    "voice11",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "call1",
+   "kind": "say",
+   "round": "5002",
+   "verdict": "true",
+   "line": "Its cry is a strong blast of two notes, like a horn, with no tune to it. It has also been described as deep, husky and short, close to a bark.",
+   "key_sha256": "11663899b89688564eb371680980e794146994eb3a605ce7b57cd64cda47b539",
+   "note": "The grounds say \"loud, unmelodious, double […]\" and \"a low, throaty […]\" call. The line restates these in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chauna torquata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "5002",
+   "verdict": "true",
+   "line": "The loud voice",
+   "key_sha256": "0d4879aad3d1c807c6c16ab7043d37794d5b02f8807b4a6e68931a092846373a",
+   "note": "The lines under the title support 'loud': a \"loud\" call, heard \"up to 3 km\", \"the loudest animal-sound of the pampas\" and \"a loud alarm-cry\". The page's \"1880s book\" fits Sclater and Hudson, 1888–89.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "H:s",
+    "voice8",
+    "voice11",
+    "voice11",
+    "nest2"
+   ]
+  }
+ ]
+}

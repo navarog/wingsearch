@@ -29,6 +29,13 @@ const note = (page: Page) => page.locator('.suggestion-note')
 const costSteps = (page: Page) => group(page, 'cost').locator('button.step[aria-pressed="true"]')
 /** Whether the filters stand beside the list in this window. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
+/**
+ * The room the list keeps above its first row while a row of chips stands above it and not without
+ * one, in px: 20px from the width at which the filters stand beside the list, where the first row
+ * otherwise begins on the line the filters begin on (filters-row.spec.ts), and none in a narrower
+ * window, where the list keeps its 20px with a row above it and without.
+ */
+const keptUnderTheRow = (page: Page) => beside(page) ? 20 : 0
 
 /** The address without the site's own start: `?find=owl`, `card/182?find=owl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
@@ -132,10 +139,11 @@ test('a row of chips stands above the cards, across the list\'s column, and the 
   const after = (await tiles(page).first().boundingBox()).y
 
   // The row is in the flow of the page at every width: it begins the list's column and is as wide
-  // as it, and the cards start lower by the row's height.
+  // as it, and the cards start lower by the row's height, and beside the filters by the room the
+  // list keeps under a row.
   expect(round(chips.y), 'the row begins where the list\'s column begins').toBe(round(column.y))
   expect([round(chips.x), round(chips.width)], 'the row is as wide as the list\'s column').toEqual([round(column.x), round(column.width)])
-  expect(round(after - before), 'how far the first card went down').toBe(round(chips.height))
+  expect(round(after - before), 'how far the first card went down').toBe(round(chips.height + keptUnderTheRow(page)))
   expect(chips.y + chips.height).toBeLessThanOrEqual(after)
 })
 
@@ -202,7 +210,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
       return boxes
     }
 
-    test('with the filters hidden the list is under the row, and goes down by the row\'s height when chips appear', async ({ page }) => {
+    test('with the filters hidden the list is under the row, and goes down by the row\'s height and the room under it when chips appear', async ({ page }) => {
       await opened(page)
       // Beside the list the filters are shown when the page opens: they are hidden first there.
       await closeFilters(page)
@@ -214,8 +222,9 @@ for (const size of [null, { width: 900, height: 700 }]) {
       await settled(page)
       const { row: chips, card: after } = await expectOneUnderTheOther(page, 2)
 
-      // In the flow: the row took the head of the list's column and pushed the cards down by its own height.
-      expect(round(after.y - before.y), 'how far the first card went down').toBe(round(chips.height))
+      // In the flow: the row took the head of the list's column and pushed the cards down by its own
+      // height, and from the width of the filters beside the list by the room the list keeps under a row.
+      expect(round(after.y - before.y), 'how far the first card went down').toBe(round(chips.height + keptUnderTheRow(page)))
     })
 
     test('with the filters shown the row is above the list beside them, or is drawn with the list once they are hidden', async ({ page }) => {
