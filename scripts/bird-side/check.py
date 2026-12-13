@@ -32,9 +32,10 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 list beside it, and says once, in the map's place, that a land for the map was looked for and not
                 found;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
-                file of its own, and no element or attribute but those the pages are made of; a map's own style
-                sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
-                the map's place;
+                file of its own, and no element or attribute but those the pages are made of; an address that
+                carries its own content is looked for in every tag, attribute and style, and not in the words
+                between the tags, which a visitor is shown as words; a map's own style sheet has no rule that
+                begins anywhere but at a map, and sets nothing but a fill, a stroke and the map's place;
   the order     the parts stand in the one order, and the bird is a card of the site.
 
 Then it runs the build's own tests that need no pinned source: of the map's rule, of the page's maps (on the pages
@@ -120,9 +121,18 @@ MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9
 MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
 MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
 A_RULE = re.compile(r'([^{}]*)\{([^{}]*)\}')
-NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'(?<![A-Za-z])data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
+NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
                    r'textarea|foreignobject|math|template|frame|audio|video|source|animate|set)\b', r'@import', r'expression\s*\(', r'url\s*\(',
                    r'<\?', r'<!\[', r'<!doctype')
+# An address that carries its own content (“data:”). The same letters are a plain word of a sentence (“the following
+# data: …” in a passage of a book), and what stands between the tags a visitor is shown as words: the app reads a part
+# into nodes and puts the nodes into its page, and never hands the markup to anything as HTML again
+# (src/app/bird-side/bird-side-markup.ts). So it is looked for where a browser can take it for an address, and no
+# longer in those words: in the value of every attribute, as a browser's reader gives it; in every style; and, where
+# the reader below found none, wherever it is written inside a tag (after a “<” that no “>” has closed), which is
+# where the markup has it when the reader takes for words something that is written as a tag.
+OWN_CONTENT = re.compile(r'(?<![A-Za-z])data\s*:', re.I)
+OWN_CONTENT_IN_A_TAG = re.compile(r'<[^>]*?' + OWN_CONTENT.pattern, re.I)
 MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
 
 
@@ -155,6 +165,7 @@ class Markup(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.bad, self.ids, self.opens, self.fragments, self.stack, self.styles = [], [], [], [], [], []
+        self.own_content = []                             # where an address that carries its own content can stand, and does
         self.in_style = False
 
     def handle_starttag(self, tag, attrs):
@@ -166,6 +177,9 @@ class Markup(HTMLParser):
                 self.bad.append('a <style> that is not the map’s own')
         for name, value in attrs:
             value = value or ''
+            at = OWN_CONTENT.search(value)
+            if at:
+                self.own_content.append('%s="%s' % (name, value[max(0, at.start() - 20):at.end() + 30]))
             if name.startswith('on'):
                 self.bad.append('a handler: %s="%s"' % (name, value[:40]))
             elif not (name in ATTRIBUTES or re.fullmatch(r'data-[a-z-]+', name)):
@@ -262,6 +276,12 @@ def markup_problems(part, boxes):
     reader = Markup()
     reader.feed(both)
     reader.close()
+    carried = reader.own_content + ['%s” in a style: “%s' % (at.group(0), style[max(0, at.start() - 20):at.end() + 30])
+                                    for style in reader.styles for at in [OWN_CONTENT.search(style)] if at]
+    if not carried:
+        at = OWN_CONTENT_IN_A_TAG.search(both)
+        carried = [both[max(at.start(), at.end() - 30):at.end() + 30].replace('\n', ' ')] if at else []
+    bad += ['the markup holds “%s”' % held for held in carried]
     bad += reader.bad
     twice = sorted({i for i in reader.ids if reader.ids.count(i) > 1})
     if twice:

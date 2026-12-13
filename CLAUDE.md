@@ -7361,6 +7361,14 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and only then moves the nodes into the page.
   One thing out of the lists and the whole part is refused, with a line in the console that says why: a part with a piece taken out would not be the part that was passed.
   The lists are the check's (`TAGS` and `ATTRIBUTES` in `check.py`), and `test/bird-side.test.mjs` holds the two to each other and the component to using no `innerHTML`.
+  The check also looks for an address that carries its own content (`data:`),
+  where a browser can take the letters for one:
+  in the value of every attribute,
+  in every style and inside whatever is written as a tag.
+  In the words between the tags the same letters are a word like any other,
+  as in a book's "the following data: …":
+  the nodes that the app moves into the page hold those words as text,
+  and nothing reads them as markup again.
   **A map's own `<style>` is read for what it may hold, not for what it may not.**
   A style sheet in a drawing holds for the whole page, so one that neither ran nor fetched anything could still restyle the page around the part.
   Each of its rules has to begin at a map (the map's class, the group of its lands, the id of a bird's own lands) and go down from there,

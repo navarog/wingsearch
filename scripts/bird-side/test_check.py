@@ -1674,6 +1674,116 @@ MEASURES += (
 )
 
 
+# ---- an address that carries its own content, and the same letters as a plain word ----
+# “data:” begins an address that carries its own content, and “data” before a colon is also a plain word of a sentence
+# (a book's “the following data: …”). The check looks for it where a browser can take it for an address: in the value
+# of every attribute, in every style, and inside whatever is written as a tag; in the words between the tags, which a
+# visitor is shown as words, it is a word like any other. The faults are planted on the repository's pages, and the
+# measures are tried on words of their own and on a box of a book's words.
+
+OWN_CONTENT = 'data:text/html,planted'
+
+
+def holds(markup, *findings):
+    """Whether the check names each of these findings, to the letter, for a piece of markup."""
+    said = check.markup_problems(markup, '')
+    return all(words in said for words in findings)
+
+
+def a_box_of_a_books_words():
+    """(slug, the file the site is given, the words of a book as they stand in one of its boxes)."""
+    for slug in BIRDS:
+        d = doc(slug)
+        for m in re.finditer(r'<blockquote>(?:… )?<span data-passage="[^"]*">[^<]{40,}</span>', d['boxes']):
+            if d['boxes'].count(m.group(0)) == 1:
+                return slug, d, m.group(0)
+    raise CannotPlant('no box shows the words of a book')
+
+
+def in_a_books_words(more):
+    """The file the site is given, with something more written after the words of a book in a box."""
+    slug, d, words = a_box_of_a_books_words()
+    d['boxes'] = d['boxes'].replace(words, words[:-len('</span>')] + more + '</span>')
+    return slug, {app(slug): as_file(d)}
+
+
+def f_own_content_in_a_link():
+    slug, link, key = a_link()
+    d = doc(slug)
+    d[key] = d[key].replace(link, 'href="%s"' % OWN_CONTENT, 1)
+    return slug, {app(slug): as_file(d)}, 'the markup holds “href="%s”' % OWN_CONTENT
+
+
+def f_own_content_in_the_style_of_an_element():
+    slug = BIRDS[5]
+    d = doc(slug)
+    m = re.search(r'style="(width:[\d.]+%)"', d['part'] + d['boxes'])
+    if not m:
+        raise CannotPlant('no bar on the page')
+    key = 'part' if m.group(0) in d['part'] else 'boxes'
+    d[key] = d[key].replace(m.group(0), 'style="%s;background:url(data:image/png;base64,AAAA)"' % m.group(1), 1)
+    return slug, {app(slug): as_file(d)}, 'background:url(data:image/png;base64,AAAA)”'
+
+
+def f_own_content_in_a_maps_style():
+    slug, _ = a_map()
+    d = doc(slug)
+    m = re.search(r'(#map-%s-b :is\([^)]*\)\{fill:)var\(--map-[a-z]+\)\}' % re.escape(slug), d['part'])
+    if not m:
+        raise CannotPlant('the map has no rule of its own')
+    d['part'] = d['part'].replace(m.group(0), m.group(1) + 'url(data:image/svg+xml,planted)}', 1)
+    return slug, {app(slug): as_file(d)}, 'the markup holds “data:” in a style: “'
+
+
+def f_own_content_in_a_tag_written_into_a_box():
+    """A link with such an address, written into the words of a book in a box as a tag: it is markup, wherever it stands."""
+    slug, changed = in_a_books_words(' <a href="%s">the following</a>' % OWN_CONTENT)
+    return slug, changed, 'the markup holds “href="%s”' % OWN_CONTENT
+
+
+def the_plain_word_in_a_box_is_a_word():
+    """The word before a colon, and a tag with such an address written out as words (its signs escaped), in the words
+    of a book in a box: the page is named for nothing of its markup. (Its record no longer has those words, which is
+    not what is asked here.)"""
+    for more in (' This yields the following data: legs rose-pink.', ' The line was written as &lt;a href="%s"&gt;, sign for sign.' % OWN_CONTENT):
+        slug, changed = in_a_books_words(more)
+        said = check.problems(REPO.with_(changed), only=[slug])
+        if named(said, ('markup',), None) or not named(said, ('text',), None):      # ... and the words were written into the page: its record lacks them
+            return False
+    return True
+
+
+FAULTS += (
+    ('markup: an address that carries its own content, in a link (data:)', ('markup',), f_own_content_in_a_link),
+    ('markup: such an address in the style of an element', ('markup',), f_own_content_in_the_style_of_an_element),
+    ('markup: such an address in a rule of a map’s own style', ('markup',), f_own_content_in_a_maps_style),
+    ('markup: a link with such an address written into the words of a book in a box, as a tag', ('markup',), f_own_content_in_a_tag_written_into_a_box),
+)
+MEASURES += (
+    ('the plain word “data” before a colon, in the words of a box, is no address',
+     not check.markup_problems('', '<div popover id="p-x" class="pop"><p class="looked">The skin yields the following data: Legs rose-pink.</p></div>')),
+    ('nor is it one in the words of a drawing', not check.markup_problems('<svg><title>The data: none.</title></svg>', '')),
+    ('in the value of a link’s address it is one, with spaces around the colon too',
+     holds('<a href="data : text/html,x">x</a>', 'the markup holds “href="data : text/html,x”')),
+    ('and in the address of a picture', holds('<img src=" data :image/png;base64,AAAA" alt="">', 'the markup holds “src=" data :image/png;base64,AAAA”')),
+    ('and in every other attribute, one the pages are made of or not',
+     all(holds('<p %s="data:image/png;base64,AAAA 1x">x</p>' % name, 'the markup holds “%s="data:image/png;base64,AAAA 1x”' % name)
+         for name in ('srcset', 'poster', 'action', 'formaction', 'xlink:href', 'ping', 'cite', 'title', 'aria-label', 'data-figure'))),
+    ('written in entities, it is read as a browser reads it', holds('<a href="dat&#x61;&colon;text/html,x">x</a>', 'the markup holds “href="data:text/html,x”')),
+    ('a “>” in a value before it does not hide it', holds('<a aria-label="a > b" href="data:text/html,x">x</a>', 'the markup holds “href="data:text/html,x”')),
+    ('in the style of an element it is one', holds('<p style="background:url(data:image/png;base64,AAAA)">x</p>', 'the markup holds “style="background:url(data:image/png;base64,AAAA)”')),
+    ('and in a style sheet', holds('<svg><style>.rangemap{background:url(data:image/png;base64,AAAA)}</style></svg>',
+                                   'the markup holds “data:” in a style: “emap{background:url(data:image/png;base64,AAAA)}”')),
+    ('a tag with such an address, written out in the words of a box with its signs escaped, is words',
+     not check.markup_problems('', '<div popover id="p-x" class="pop"><p class="looked">The line was &lt;a href="data:text/html,x"&gt;, sign for sign.</p></div>')),
+    ('the same tag written as a tag is markup', holds('<div popover id="p-x" class="pop"><p class="looked">The line was <a href="data:text/html,x">this</a>.</p></div>',
+                                                      'the markup holds “href="data:text/html,x”')),
+    ('so is one that the reader of the markup takes for words: a tag that is not closed', holds('<p>x</p><a href="data:text/html,x"', 'the markup holds “<a href="data:text/html,x"”')),
+    ('a word that ends in “data” before a colon is no address in the value of an attribute either', not check.markup_problems('<p aria-label="its metadata: none">x</p>', '')),
+    ('on a page: the plain word, and a tag written out as words, in the words of a book in a box are named for nothing of the markup', the_plain_word_in_a_box_is_a_word),
+)
+
+
 def main(argv):
     if '--list' in argv:
         for words, kinds, _ in FAULTS:
