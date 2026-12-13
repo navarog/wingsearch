@@ -6,7 +6,6 @@ import {
 } from '@angular/core'
 import { toSignal } from '@angular/core/rxjs-interop'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
-import { RouterLink } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { take } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
@@ -95,10 +94,10 @@ interface OpenCard {
  */
 @Component({
   selector: 'app-daily-page',
-  imports: [RouterLink, DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
+  imports: [DailyRowComponent, DailyLegendComponent, DailyRevealComponent, DailyHelpComponent,
     DailyStatsComponent, WordsModule, CountDirective],
   templateUrl: './daily-page.component.html',
-  styleUrls: ['./daily-page.component.scss'],
+  styleUrls: ['./daily-page.component.scss', './daily-guess.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class DailyPageComponent {

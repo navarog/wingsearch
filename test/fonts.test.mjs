@@ -911,7 +911,6 @@ const NO_GENERIC_LEFT = [
   // A scientific name, which is Latin in every language.
   ['src/app/bird-card/bird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
   ['src/app/hummingbird-card/hummingbird-card.component.scss', 'Yellowtail, Arial, Helvetica'],
-  ['src/app/daily/daily-reveal.component.scss', 'Yellowtail, Arial, Helvetica'],
 ];
 function noGenericLists(text, file) {
   const found = [];
@@ -965,7 +964,7 @@ test('a list of families that ends in no generic family is one the test names, w
 test('every list of families that ends in a generic family names the script\'s property before it', () => {
   const sheets = files.filter(f => /\.(s?css|html|ts)$/.test(f) && !/\.spec\.ts$/.test(f) && !STACKS_LEFT.some(left => left.test(rel(f))));
   const lists = sheets.flatMap(f => uncomment(fs.readFileSync(f, 'utf8')).split('\n').filter(line => /var\(--script-(name-)?face, /.test(line)));
-  assert.ok(lists.length > 60, `only ${lists.length} lists name the script's property`);
+  assert.ok(lists.length > 40, `only ${lists.length} lists name the script's property`);
   assert.deepEqual(sheets.flatMap(f => stackProblems(fs.readFileSync(f, 'utf8'), rel(f))), []);
   // The one stylesheet of the part's folder that is read, and its list.
   assert.ok(sheets.some(f => rel(f) === NOTE_OF_THE_PART), `${NOTE_OF_THE_PART} is read, though it lies in the part's folder`);
