@@ -3414,7 +3414,7 @@ as other people's or as another card's printed text,
 and without the word that the language has a rulings file.
 For a language that no translation run has gone through that is the file as it is.
 A test that shows what the site does with a text a language lacks,
-or that uses a language for something else than its translation (an address that carries it, a name the cards print),
+or that uses a language for something else than its translation (an address that carries it, a name the cards print, a code that is counted or kept),
 takes the language that way (`workbooksAlone(context, 'de')`, or `workbookOnly()` on a file it answers itself),
 and is then the same test whatever a run has added to the language.
 A test of the build as it is does not, and reads the words it expects from the build's language file.

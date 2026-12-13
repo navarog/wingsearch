@@ -834,9 +834,9 @@ const LONGEST_LABEL = LISTED
 const LEAST_LETTERS = 11
 const SMALLER: { [code: string]: { [width: number]: number } } = {
   // "Wikipedia (englanniksi)"
-  fi: { 320: 10.25, 761: 10.5 },
+  fi: { 320: 10.25 },
   // "Wikipedia (in inglese)"
-  it: { 320: 10.5, 761: 10.75 },
+  it: { 320: 10.5 },
   // "Vikipedija (engleski)"
   sr: { 320: 10.75 },
   // "Wikipedia (engelska)"

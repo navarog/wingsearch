@@ -1267,13 +1267,16 @@ describe('CountService', () => {
           ? BonusCards.map(card => card.id)
           : familyNames(family).map(name => name.slice(family.length + 1))
 
-        // The members as the data has them, by the form's own query where the family is a filter's.
+        // The members as the data has them, by the form's own query where the family is a filter's,
+        // and by the list of languages where it is a language: a code is handed over as the list
+        // writes it, and one with a region in capitals (`xx-YY`) is said in small letters.
         const query = defaultQuery()
         const handed: (string | number)[] = {
           'filter-power': Object.keys(query.colors), 'filter-food': Object.keys(query.food), 'filter-nest': Object.keys(query.nest),
           'filter-beak': [...Object.keys(query.beak), 'neither'], 'filter-expansions': Object.keys(query.expansion),
           'filter-packs': Object.keys(query.promoPack),
           'filter-habitats': Object.keys(query.stats.habitat),
+          'language-picked': [...LANGUAGE_CODES],
         }[family as string] ?? values
         for (const member of handed) {
           count.used(family as ControlName, member as never)
