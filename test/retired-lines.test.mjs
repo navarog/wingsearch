@@ -3,7 +3,8 @@
 //
 // A sentence about the count that the site shows no more is in no translation memory
 // (test/count.test.mjs), and neither is a row that the bird display's script took out of the
-// sheets (test/bird-display.test.mjs). The importer takes the line of a row that left the workbooks out of a
+// sheets (test/bird-display.test.mjs), and neither is a sentence that the daily puzzle shows no
+// more (test/daily-words.test.mjs). The importer takes the line of a row that left the workbooks out of a
 // memory, and only that: a line that was not made from a workbook is not the importer's to change.
 // So a memory that a translation run made elsewhere, against an English that still had the
 // sentence, brings a machine's line of it, and the tool here is what takes it out.
@@ -20,13 +21,13 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Memory, keyOf } from '../scripts/i18n/memory.mjs'
-import { goneFromTheDisplay, retired, retiredOfTheCount, run } from '../scripts/count/retired-lines.mjs'
+import { goneFromTheDisplay, retired, retiredOfTheCount, retiredOfThePuzzle, run } from '../scripts/count/retired-lines.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const tool = 'scripts/count/retired-lines.mjs'
 const SENTENCES = retired()
 
-test('the retired sentences are the ones scripts/count/strings.json lists and the rows the bird display\'s script took out, and there are some of each', () => {
+test('the retired sentences are the ones scripts/count/strings.json lists, the rows the bird display\'s script took out and the ones scripts/daily/retired.json lists, and there are some of each', () => {
   const listed = JSON.parse(readFileSync(join(root, 'scripts/count/strings.json'), 'utf8')).retired.strings
   assert.deepEqual(retiredOfTheCount(), Object.keys(listed))
   assert.ok(retiredOfTheCount().length > 0)
@@ -37,7 +38,29 @@ test('the retired sentences are the ones scripts/count/strings.json lists and th
   assert.ok(gone.length > 0, 'scripts/bird-display/strings.py takes no row out')
   for (const row of gone) assert.ok(script.includes(`GONE = [`) && script.includes(row), `the script does not name ${JSON.stringify(row)}`)
   assert.ok(gone.some(row => /hidden asset pack/.test(row)), 'the title that spoke of a hidden pack is not among them')
-  assert.deepEqual(SENTENCES, [...Object.keys(listed), ...gone])
+  // The puzzle's list names each sentence with why it was retired, and test/daily-words.test.mjs
+  // holds the memories to having no line of one.
+  const ofThePuzzle = JSON.parse(readFileSync(join(root, 'scripts/daily/retired.json'), 'utf8')).strings
+  assert.deepEqual(retiredOfThePuzzle(), Object.keys(ofThePuzzle))
+  assert.ok(retiredOfThePuzzle().length > 0, 'scripts/daily/retired.json lists no sentence')
+  // Each sentence once, in the order of the three lists.
+  assert.deepEqual(SENTENCES, [...new Set([...Object.keys(listed), ...gone, ...Object.keys(ofThePuzzle)])])
+})
+
+test('the sentences the daily puzzle shows no more are read from its list, and a tree without the list has none', () => {
+  const folder = mkdtempSync(join(tmpdir(), 'retired-lines-'))
+  try {
+    const scripts = join(folder, 'scripts/daily')
+    mkdirSync(scripts, { recursive: true })
+    // No list, no sentence: a tree from before the puzzle retired one.
+    assert.deepEqual(retiredOfThePuzzle(folder), [])
+    writeFileSync(join(scripts, 'retired.json'), JSON.stringify({ about: 'made up', strings: { 'One sentence.': 'why', 'Another\'s sentence.': 'why' } }))
+    assert.deepEqual(retiredOfThePuzzle(folder), ['One sentence.', 'Another\'s sentence.'])
+    writeFileSync(join(scripts, 'retired.json'), JSON.stringify({ about: 'made up' }))
+    assert.throws(() => retiredOfThePuzzle(folder), /no `strings`/)
+  } finally {
+    rmSync(folder, { recursive: true, force: true })
+  }
 })
 
 test('the rows the bird display\'s script took out are read as the script writes them', () => {
@@ -91,6 +114,9 @@ test('on a memory that holds such lines the tool names each with `check` and wri
       { kind: 'ui', en: SENTENCES[0], t: 'Zzz zzz zzz', from: 'machine' },
       // Whoever wrote it: a translation of a sentence the site no longer says is in no memory.
       { kind: 'ui', en: SENTENCES[SENTENCES.length - 1], t: 'Zz', from: SENTENCES.length > 1 ? 'community' : 'machine' },
+      // A sentence of each list: the bird display's and the daily puzzle's too.
+      { kind: 'ui', en: goneFromTheDisplay()[0], t: 'Zzzz', from: 'machine' },
+      { kind: 'ui', en: retiredOfThePuzzle()[0], t: 'Zzzzz', from: 'machine' },
     ].filter((line, at, all) => all.findIndex(other => other.en === line.en) === at)
     const file = memoryWith(folder, brought)
     const before = readFileSync(file, 'utf8')
