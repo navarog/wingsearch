@@ -4033,7 +4033,10 @@ and then the page;
 and an end of the rail says that it fades,
 by its class and by its mask,
 exactly while more chips stand beyond it,
-which the test reads from the pixels of that end as well and holds chip by chip as chips are removed.
+which the test reads from the pixels of that end as well,
+holds two pixels from the rail's beginning and two pixels before its end,
+where both ends fade,
+and holds chip by chip as chips are removed.
 A test for each language of `i18n/languages.json` sets the bonus card whose name is the longest in that language,
 by the build's own files,
 among eight chips,
@@ -4069,6 +4072,7 @@ With nothing set the chips draw no box on paper and the row is as tall as on the
 The tests read the page under print media in a window as wide as the sheet; no PDF is made.
 The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
 Its tests of the paper are red on a build whose rail is a rail on paper too.
+Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
 
 [filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
 A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".

@@ -3403,6 +3403,7 @@ and the page once the rail is at its end;
 an end of the rail fading exactly while more chips stand beyond it,
 by the rail's classes,
 by its mask and by the pixels a browser paints,
+two pixels from either end as well,
 chip by chip;
 no scroll bar;
 in every language of the site,

@@ -299,6 +299,14 @@ test.describe('the rail of the chips beside the filters', () => {
     await chipsRail(page).evaluate((rail, by) => { rail.scrollLeft = by }, Math.round(start.most / 2))
     await expect.poll(() => railNow(page), 'in the middle').toMatchObject({ before: true, after: true })
     expect((await railNow(page)).mask).toMatch(/^linear-gradient\(to right, rgba\(0, 0, 0, 0\).*rgba\(0, 0, 0, 0\)\)$/)
+    // "Exactly" is to the pixel: two pixels from either end more chips still stand beyond it, and that end fades.
+    const both = /^linear-gradient\(to right, rgba\(0, 0, 0, 0\).*rgba\(0, 0, 0, 0\)\)$/
+    await chipsRail(page).evaluate(rail => { rail.scrollLeft = 2 })
+    await expect.poll(() => railNow(page), '2px from the rail\'s beginning').toMatchObject({ at: 2, before: true, after: true })
+    expect((await railNow(page)).mask, '2px from the rail\'s beginning both ends fade').toMatch(both)
+    await chipsRail(page).evaluate(rail => { rail.scrollLeft = rail.scrollWidth - rail.clientWidth - 2 })
+    await expect.poll(() => railNow(page), '2px before the rail\'s end').toMatchObject({ at: start.most - 2, before: true, after: true })
+    expect((await railNow(page)).mask, '2px before the rail\'s end both ends fade').toMatch(both)
     await chipsRail(page).evaluate(rail => { rail.scrollLeft = rail.scrollWidth })
     await expect.poll(() => railNow(page), 'at the rail\'s end').toMatchObject({ before: true, after: false })
     const last = await railNow(page)
