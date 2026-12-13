@@ -156,10 +156,10 @@ $measure: 540px;
     min-height: calc(100vh - var(--ws-bar-h) - var(--ws-s6));
 }
 
-// The plate comes after the fan art, and on most pages nothing stands under it there, so its
-// credit needs no room held: the credit arrives after the page is drawn, and only the container
-// grows by it. A page that goes on with the part about the bird holds the room: the last rule of
-// this file.
+// The plate comes after the fan art, and on some pages nothing stands under it there, so its
+// credit needs no room held: where the credit arrives after the page is shown, only the container
+// grows by it. A page that goes on under its plate holds the room where it has to: the last
+// rules of this file.
 .bird-box > .hero {
     display: block;
     width: 100%;
@@ -168,13 +168,13 @@ $measure: 540px;
     --caption-room: 0px;
 }
 
-// From 860px a page with a plate has a column for it beside the fan art, 320px wide. Its credit
-// arrives after the page is drawn (the file of credits is fetched when the first plate is shown),
-// and the column is often the taller of the two, so the credit's room is held from the start, at
-// the height of the longest credit this column has in any language: without that the row grew
-// when the credit came, and the part about the bird under it moved down. A hummingbird card's
-// credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
-// longest credits to these numbers; a credit that outgrows one fails there.
+// From 860px a page with a plate has a column for it beside the fan art, 320px wide. The column
+// is often the taller of the two, and it holds the credit's room, at the height of the longest
+// credit this column has in any language: where the credit comes after the page is shown, the row
+// does not grow by it, and the part about the bird under it does not move down. A hummingbird
+// card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds
+// the longest credits to these numbers; a credit that outgrows one fails there. A page that goes
+// on under its plate and was shown with its credit gives the room up: the last rules of this file.
 //
 // Every part has its row by name. The plate's column reaches over the rows of the first column
 // and one more, which takes what the plate is taller than they are: so the way to propose a page
@@ -226,17 +226,35 @@ $measure: 540px;
 
 // ---- a page that goes on under its plate ----
 
-// Below 860px the plate comes after the fan art, and on most pages nothing stands under it. A page
-// that has the part about the bird goes on there, and that part moved down as far as the credit is
-// tall when the file of credits came. So on such a page the credit's room is held below 860px too.
-// It is the room of the narrowest column a plate has had (270px wide), and that is enough for
-// every credit here: below 860px a plate is nowhere narrower than that (288px on a screen 320px
-// wide), and the same words in a wider box take no more lines. A plate import that makes the
-// longest credit taller raises the number here, and test/bird-side.test.mjs fails until the two
-// numbers of a bird's page are one. e2e/bird-side.spec.ts measures that nothing under the plate
-// moves. Under a shorter credit the rest of the room is empty above the part about the bird.
-// One rule, for a bird's page and a hummingbird's: a hummingbird's page that has the part holds
-// the bird's room too, which is more than a hummingbird's credit needs.
+// Something stands under the plate on a page that has the part about the bird, and on the page of
+// a bird whose map of recorded sightings stands alone (`.bird-side` is either): from 860px under
+// the row of the plate's column, and below 860px, where the plate comes after the fan art, right
+// under the plate. Whatever stands there moved down as far as the credit is tall when the file of
+// credits came after the page was shown. A room held for every credit, as tall as the longest,
+// kept it still, and left the rest of the room empty above it under every shorter credit: 114 to
+// 258px of empty paper on a phone 390px wide (13 Dec 2026).
+//
+// So the page waits for the credit before it shows itself (`holdUntilWhole()` in the component),
+// and a page that is shown with its credit holds no room: what follows the plate begins `--ws-s5`
+// under the credit's last line, or from 860px under the fan art where that ends lower. This rule
+// gives the room up, at every width. It names more classes than any rule that holds the room, so
+// it outweighs them wherever it is written; e2e/credits-gap.spec.ts measures the gap.
+.card-page.with-plate:not(.credit-late) .sheet .bird-box:has(> .bird-side) > .hero {
+    --caption-room: 0px;
+}
+
+// A page that had to be shown before its credit came says so (`credit-late`: the files of the
+// credits had not answered within the page's limit), and holds the room from the frame it is
+// shown in: from 860px the room of the plate's column, above, and below 860px the same room, by
+// the rule that follows. It is the room of the narrowest column a plate has had (270px wide), and
+// that is enough for every credit here: below 860px a plate is nowhere narrower than that (288px
+// on a screen 320px wide), and the same words in a wider box take no more lines. A plate import
+// that makes the longest credit taller raises the number here, and test/bird-side.test.mjs fails
+// until the two numbers of a bird's page are one. e2e/bird-side.spec.ts measures that nothing
+// under the plate moves when the credit comes. Under a shorter credit the rest of the room is
+// empty above what follows the plate, for as long as that page shows that card.
+// One rule, for a bird's page and a hummingbird's: a hummingbird's page that goes on under its
+// plate holds the bird's room too, which is more than a hummingbird's credit needs.
 @media (max-width: 859px) {
     .with-plate .bird-box:has(> .bird-side) > .hero {
         --caption-room: 381px;

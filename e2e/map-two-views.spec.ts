@@ -1002,15 +1002,18 @@ test('the part waits for the map of sightings, so the frame is there when the pa
   await expect(frame(page)).toBeAttached()
   expect(await state(page)).toEqual(SEEN_ON(bird))
   const after = await places(page)
-  // Under 860px a plate stands above the part, and the page holds the room of the plate's credit under it once
-  // the part is there (see `e2e/bird-side.spec.ts`): the plate with its credit may end later, and so may the
-  // page's container "Bird", which the part is the last thing of, and nothing else.
+  // A plate stands above the part. Under 860px a page that had to be shown before its plate's credit came holds
+  // the room of that credit under the plate once the part is there (see `e2e/bird-side.spec.ts`): the plate with
+  // its credit may end later. From 860px the plate's column holds that room while nothing stands under the plate,
+  // and a page that was shown with its credit gives it up once the part does (see `e2e/credits-gap.spec.ts`): the
+  // plate with its credit may end sooner. The page's container "Bird", which the part is the last thing of, may
+  // end later, and nothing else is at another place.
   const narrow = page.viewportSize().width < 860
   const elsewhere = Object.keys(before).filter(name => {
     const [was, is] = [before[name], after[name]]
     if (!is) return true
     if (name === 'page-bird') return was.slice(0, 3).join() !== is.slice(0, 3).join() || is[3] < was[3]
-    if (narrow && name.startsWith('app-page-plate')) return was.slice(0, 3).join() !== is.slice(0, 3).join() || is[3] < was[3]
+    if (name.startsWith('app-page-plate')) return was.slice(0, 3).join() !== is.slice(0, 3).join() || (narrow ? is[3] < was[3] : is[3] > was[3])
     return was.join() !== is.join()
   })
   expect(elsewhere, 'what was drawn and is at another place').toEqual([])
