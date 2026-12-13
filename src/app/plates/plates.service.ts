@@ -51,6 +51,22 @@ export interface PlateLicence {
   offered?: { name: string, version: string, url: string }
 }
 
+/**
+ * A note of a plate's credit, as the import writes it from the plate's record. `another-bird`: the
+ * plate's own page says that it shows another bird than the card's, and `bird` is that bird in
+ * the page's words. `scan-cuts-figure`: the scan ends before the bird does, and `part` is what
+ * lies beyond its edge. `sex-from-plumage`: the plate shows the female alone, which was read from
+ * her plumage because nothing says it. `maker-unsure`: the print's own line names its maker and
+ * was not read for certain, so the credit names whom the page names, and `role` is what the page
+ * says that one is. `year-not-known`: the year's place in the credit says it, and no sentence.
+ */
+export type PlateNote =
+  | { kind: 'another-bird', bird: string }
+  | { kind: 'scan-cuts-figure', part: string }
+  | { kind: 'sex-from-plumage' }
+  | { kind: 'maker-unsure', role: string }
+  | { kind: 'year-not-known' }
+
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
   artist: string
@@ -95,6 +111,12 @@ export interface PlateCredit {
    * letters no word for it: the female alone. The credit says it in a sentence of its own.
    */
   shows?: 'female'
+  /**
+   * What is not known of the plate, or is so of it and has to be said: each note has its kind, and
+   * the one thing of the record that its sentence gives. The credit says each in a sentence of its
+   * own, after everything else. None for most plates.
+   */
+  notes?: PlateNote[]
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -238,6 +260,31 @@ export const PRINTED_NAME = 'The plate names this bird {name}.'
  * the name the plate prints, and the fifth sentence says it.
  */
 export const SHOWS_FEMALE = phrase('The plate shows the female.')
+/**
+ * The sentences of a credit's notes: what is not known of the plate, or is so of it and has to be
+ * said. They stand last, in the order the record has its notes. One sentence a kind; where a
+ * sentence has braces, the note gives what goes there: the other bird in the words of the plate's
+ * page, the part of the bird that lies beyond the scan's edge, what the page says the named
+ * person is. The note that a plate's year is not known has no sentence: the credit says "year not
+ * known" where the year stands.
+ */
+export const NOTE_ANOTHER_BIRD = phrase('The page of this plate says that it shows another bird than this card\'s: {bird}.')
+export const NOTE_SCAN_CUTS_FIGURE = phrase('The scan ends before the bird does, and what is beyond its edge is not shown: {part}.')
+export const NOTE_SEX_FROM_PLUMAGE =
+  phrase('The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.')
+export const NOTE_MAKER_UNSURE =
+  phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.')
+
+/** The sentence of one note and what fills its place, or null for a note that has no sentence. */
+const noteSentence = (note: PlateNote): { text: string, place?: string, fill?: string } | null => {
+  switch (note.kind) {
+    case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
+    case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
+    case 'sex-from-plumage': return { text: NOTE_SEX_FROM_PLUMAGE }
+    case 'maker-unsure': return { text: NOTE_MAKER_UNSURE, place: '{role}', fill: note.role }
+    default: return null
+  }
+}
 
 /**
  * What the credit of a plate says where the larger picture of the plate was enlarged by an
@@ -428,8 +475,9 @@ export const groundInEnglish = (credit: PlateCredit, words: (text: string) => st
  * died in 1927." beside a ground that rests on a year, and what the source's record of the book
  * says about rights where it gives no statement of them: nothing, or a copyright notice of long
  * ago; then that the book's name for the bird was first given to another bird, which name the
- * plate itself prints, and last that the plate shows the female. None for most plates. `words` is the translation; one that has lost the place of a name or of a year is not
- * used, because the sentence would lose it.
+ * plate itself prints, that the plate shows the female, and last the sentences of the credit's
+ * notes, which say what is not known. None for most plates. `words` is the translation; one that
+ * has lost the place of a name or of a year is not used, because the sentence would lose it.
  */
 export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
   const facts: string[] = []
@@ -456,6 +504,18 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
   }
   if (credit.shows === 'female')
     facts.push(words(SHOWS_FEMALE))
+  // What is not known of the plate, last and in the record's order. A translation that has lost
+  // the place of what the note gives is not used: the sentence would lose it.
+  for (const note of credit.notes ?? []) {
+    const sentence = noteSentence(note)
+    if (!sentence)
+      continue
+    const translated = words(sentence.text)
+    if (!sentence.place)
+      facts.push(translated)
+    else
+      facts.push((translated.split(sentence.place).length === 2 ? translated : sentence.text).replace(sentence.place, () => sentence.fill))
+  }
   return facts
 }
 

@@ -216,7 +216,7 @@ $measure: 540px;
     }
 
     .with-plate .bird-box > .hero {
-        --caption-room: 322px;
+        --caption-room: 381px;
     }
 
     .with-plate .hummingbird .bird-box > .hero {
@@ -239,7 +239,7 @@ $measure: 540px;
 // the bird's room too, which is more than a hummingbird's credit needs.
 @media (max-width: 859px) {
     .with-plate .bird-box:has(> .bird-side) > .hero {
-        --caption-room: 322px;
+        --caption-room: 381px;
     }
 }
 

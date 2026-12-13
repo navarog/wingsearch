@@ -1,5 +1,4 @@
-<!-- One subscription for the card: the picture and, on a plate, the printed beak direction
-     both follow the chosen pack. -->
+<!-- One subscription for the card: the picture follows the chosen pack. -->
 @let assetPack = assetPack$ | async;
 <div class="content-wrapper" [style]="getBirdSilhouette(assetPack)">
   <div class="content">
@@ -31,10 +30,10 @@
         </picture>
       </div>
     </div>
-    <!-- A historical plate may face the other way than the printed card, and this card shows no
-         beak icon of its own, so one is added while a plate is the picture. -->
-    @if (plateShown(assetPack)) {
-      <span class="beak printed" [innerHTML]="printedBeakIcons | iconize" [attr.title]="words('Beak direction')"></span>
+    <!-- The beak mark: the printed card's direction, whatever picture the card is painted with. The
+         printed card shows no beak icon of its own, so it stands in the card's bottom margin. -->
+    @if (showBeakDirection) {
+      <span class="beak" [innerHTML]="printedBeakIcons | iconize" [attr.title]="words('Beak direction')"></span>
     }
   </div>
 </div>

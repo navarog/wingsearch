@@ -207,11 +207,12 @@ for (const visitor of VISITORS) {
       await expect(credit(page).getByRole('button')).toHaveText(CREDITS_NAME)
       expect(await drawn(page)).toMatch(new RegExp(`/assets/cards/birds-plates/(large/)?${ROBIN.id}\\.webp$`))
 
-      // The card is the card of this visitor's display, with the printed beak direction where that
-      // is the plate, and the page's plate has a place of its own, in the container "Bird" under what
-      // the card says: from 860px in a column beside the fan art, and on a phone after the fan art.
+      // The card is the card of this visitor's display, with the one beak mark the card of a page
+      // has whatever it is painted with, and the page's plate has a place of its own, in the container
+      // "Bird" under what the card says: from 860px in a column beside the fan art, and on a phone
+      // after the fan art.
       await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/${visitor.art}/${ROBIN.id}\\.webp`))
-      await expect(sheet(page).locator('.card-content .beak.printed')).toHaveCount(plates ? 1 : 0)
+      await expect(sheet(page).locator('.card-content .beak')).toHaveCount(1)
       await expect(sheet(page).locator('.card-content app-page-plate')).toHaveCount(0)
       const [card, plate] = [await sheet(page).locator('.card-content').boundingBox(), await pagePlate(page).boundingBox()]
       expect(plate.y, 'the plate begins under the card').toBeGreaterThan(card.y + card.height)
@@ -275,9 +276,9 @@ for (const visitor of CARDS_OF) {
         await page.goto(`card/${card.id}`)
         await shown(page, card.id, false)
         await expect(sheet(page).locator('h1')).toHaveText(card.name)
-        // Its card keeps the silhouette, whatever the display.
+        // Its card keeps the silhouette, whatever the display, with the one beak mark the card of a page has.
         await expect(cardArt(page)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${card.id}\\.webp`))
-        await expect(sheet(page).locator('.card-content .beak.printed')).toHaveCount(0)
+        await expect(sheet(page).locator('.card-content .beak')).toHaveCount(1)
         await page.locator('.card-page').evaluate(el => el.scrollTo(0, el.scrollHeight))
         await page.waitForLoadState('networkidle')
         await expect(pagePlate(page), card.name).toHaveCount(0)
@@ -540,23 +541,20 @@ for (const [nth, card] of WITH_THE_PART.filter((_, n) => n % 6 === 0).entries())
 
 // ---- the beak icon the credit speaks of ----
 
-// Known, and for the site's owner to rule. The credit of a bird's plate ends with "The plate may
-// face the other way than the printed card. The beak icon shows the printed direction." The
-// sentence is about a card that is painted with the plate: such a card prints the direction under
-// the picture for every bird, both icons struck through for a bird that faces neither way. That is
-// the card of a visitor who has chosen nothing. The card of a visitor who chose the silhouettes or
-// Robbie's birds has the beak icon a card on its page always had, under the eggs, and that one is
-// drawn for a beak that faces left, right or both and not for one that faces neither way. So on
-// the page of such a bird, for such a visitor, the credit speaks of an icon the page does not draw;
-// the direction is among the tiles of "The card in words" there. The sentence is a row of the
-// translators' sheets and stays as it is until the owner has ruled. This holds what the page does
-// meanwhile, on the build's first bird of each kind that has a plate.
+// The credit of a bird's plate ends with "The plate may face the other way than the printed card.
+// The beak icon shows the printed direction." The card of a page draws that icon for every bird
+// and for every visitor, whatever the card is painted with: under the eggs, one icon for a beak
+// that faces one way and both icons under a stroke for a bird that faces neither way. (While the
+// card of a visitor who chose the silhouettes or Robbie's birds drew no icon for a bird that faces
+// neither way, the credit spoke there of an icon the page did not draw.) The direction is also
+// among the tiles of "The card in words". This holds the page on the build's first bird of each
+// kind that has a plate.
 const BEAKS: { id: number, 'Beak direction': string }[] = data('master.json').filter((card: { id: number }) => CREDITS_OF[card.id])
 const FACES_NEITHER_WAY = BEAKS.find(card => card['Beak direction'] === 'N')
 const FACES_ONE_WAY = BEAKS.find(card => ['L', 'R'].includes(card['Beak direction']))
 
-test('a bird that faces neither way has no beak icon on the card of its page for a visitor who chose the silhouettes, '
-  + 'and has both, struck through, for one who chose nothing; its credit speaks of one for both',
+test('a bird that faces neither way has both beak icons, struck through, on the card of its page for a visitor who chose '
+  + 'the silhouettes and for one who chose nothing; its credit speaks of the icon for both',
 async ({ page, context, baseURL }) => {
   const beak = sheet(page).locator('.card-content .beak')
   await returning(context, baseURL, { assetPack: 'silhouette' })
@@ -567,26 +565,26 @@ async ({ page, context, baseURL }) => {
   await expect(beak.locator('img')).toHaveCount(1)
   await expect(beak).not.toHaveClass(/printed/)
 
-  // A bird that faces neither way: the same sentence, and no icon on the card.
+  // A bird that faces neither way: the same sentence, and both icons on the card, under a stroke.
   await page.goto(`card/${FACES_NEITHER_WAY.id}`)
   await shown(page, FACES_NEITHER_WAY.id)
   await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
-  await expect(beak.locator('img')).toHaveCount(0)
-  // The page does say the direction: in the card in words, under the label "Beak direction", as two
-  // faint symbols and in a word for a screen reader.
+  await expect(beak.locator('img')).toHaveCount(2)
+  await expect(beak).toHaveClass(/neither/)
+  // The page says the direction in the card in words as well, under the label "Beak direction", as
+  // two faint symbols and in a word for a screen reader.
   const tile = sheet(page).locator('app-card-tiles .tile', { has: page.locator('dt', { hasText: 'Beak direction' }) })
   await expect(tile.locator('dt')).toHaveText('Beak direction')
   await expect(tile.locator('dd .visually-hidden')).toHaveText('Neither')
   await expect(tile.locator('dd .neither img')).toHaveCount(2)
 
-  // With nothing chosen the card is painted with the plate and prints the direction under its
-  // picture for this bird too: both icons, struck through.
+  // With nothing chosen the card is painted with the plate and has the same mark: both icons, struck through.
   await context.clearCookies()
   await returning(context, baseURL)
   await page.goto(`card/${FACES_NEITHER_WAY.id}`)
   await shown(page, FACES_NEITHER_WAY.id)
   await expect(credit(page).locator('.note')).toHaveText(BEAK_NOTE)
-  await expect(sheet(page).locator('.card-content .beak.printed.neither img')).toHaveCount(2)
+  await expect(sheet(page).locator('.card-content .beak.neither img')).toHaveCount(2)
 })
 
 // ---- a first visit ----
