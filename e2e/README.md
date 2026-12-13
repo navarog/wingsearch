@@ -3225,6 +3225,12 @@ For a bird that has a plate the address must open the place without its first se
 for a visitor who chose the silhouettes,
 whose pages have no sign,
 it must open the place as for any other;
+on either page,
+which has no sign to hand the keyboard to,
+the keyboard must be on the page's own dialog once the place has closed,
+by "Close" and by Escape:
+Page Down must scroll the page and Tab must come to a control of the page's bar,
+and not to the band of the list behind the page;
 for a bonus card it must show the card's page and nothing over it,
 which "Back" leaves for the list;
 and for a number that is no card it must show the list,

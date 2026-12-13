@@ -63,6 +63,29 @@ const close = (page: Page) => ask(page).getByRole('button', { name: 'Close', exa
 const goOn = (page: Page) => ask(page).locator('a')
 /** The address: the path under the site's folder, and what follows a `#`. */
 const address = (page: Page) => page.evaluate(() => `${location.pathname.replace(/^\/wingsearch\//, '')}${location.hash}`)
+/** Where the keyboard is: on the card's page (its dialog, or something in it), in the place, or behind both. */
+const keyboardOn = (page: Page) => page.evaluate(() => {
+  const active = document.activeElement
+  if (active?.closest('.draw-ask-panel'))
+    return 'the place'
+  const inPage = active?.closest('.card-page-panel')
+  return inPage ? (active.localName === 'mat-dialog-container' ? 'the page' : `the page's ${active.localName}`) : `behind the page: ${active?.localName}`
+})
+/**
+ * The keyboard is on the card's page after a place without a sign to go back to: on the page's dialog, where
+ * Page Down scrolls the page and Tab comes to a control of the page's bar, and not to one of the list behind it.
+ */
+async function keyboardOnThePage(page: Page) {
+  await expect.poll(() => keyboardOn(page)).toBe('the page')
+  const scroller = page.locator('.detail-container.card-page')
+  expect(await scroller.evaluate(el => el.scrollTop)).toBe(0)
+  await page.keyboard.press('PageDown')
+  await expect.poll(() => scroller.evaluate(el => el.scrollTop)).toBeGreaterThan(100)
+  await page.keyboard.press('Home')
+  await expect.poll(() => scroller.evaluate(el => el.scrollTop)).toBe(0)
+  await page.keyboard.press('Tab')
+  await expect.poll(() => page.evaluate(() => !!document.activeElement?.closest('.card-page-panel app-card-page-bar'))).toBe(true)
+}
 const entries = (page: Page) => page.evaluate(() => history.length)
 
 test('the cards the tests take are of their kinds', () => {
@@ -268,10 +291,14 @@ test('the address of the place opens it for a bird without a sign, without the s
   expect(await holds(page)).toEqual(holdsOf(WITH_PLATE))
   expect((await holds(page)).above).not.toContain(NO_PICTURE)
   await expect(page.locator('.card-page app-art-wanted a')).toHaveCount(0)
-  // Closed, the keyboard is on the card's page, which has no sign to hand it to.
+  // Closed, the keyboard is on the card's page, which has no sign to hand it to: on the page's own dialog, as
+  // when a page opens, and not on the document behind the page, where the keys that scroll do nothing and Tab
+  // goes on to the band of the list. The place opened while the page was opening, so nothing of the page had
+  // the keyboard before it.
   await close(page).click()
   await placeGone(page)
   expect(await address(page)).toBe(`card/${WITH_PLATE.id}`)
+  await keyboardOnThePage(page)
 
   // A visitor who chose the silhouettes has no sign on any page, and the address opens the place all the same:
   // what it says is about the bird and the site, not about the display.
@@ -281,6 +308,11 @@ test('the address of the place opens it for a bird without a sign, without the s
   await placeOpen(page)
   expect(await holds(page)).toEqual(holdsOf(BIRD))
   await expect(page.locator('.card-page app-art-wanted a')).toHaveCount(0)
+  // Left by Escape there, the keyboard is on the page's dialog as well.
+  await page.keyboard.press('Escape')
+  await placeGone(page)
+  expect(await address(page)).toBe(`card/${BIRD.id}`)
+  await keyboardOnThePage(page)
   await context.clearCookies()
 
   // A bonus card: its page, as its own address shows it, and nothing over it.

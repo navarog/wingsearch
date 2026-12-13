@@ -496,12 +496,25 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     place.afterClosed().subscribe(() => {
       if (this.place === place)
         this.place = null
+      if (this.gone)
+        return
       // The keyboard comes back to the sign. The dialog has handed it back to what had it by now,
       // which is the sign after a press on it; a place that was opened by its address had no sign
       // before it, and the page's own sign is where its way back begins.
-      const sign = this.gone ? null : this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
-      if (sign && document.activeElement !== sign)
-        sign.focus()
+      const sign = this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
+      if (sign) {
+        if (document.activeElement !== sign)
+          sign.focus()
+        return
+      }
+      // A page without a sign (a bird with a plate, a visitor with another display) whose place was
+      // opened by its address: the place opened while the page was opening, so nothing of the page
+      // had the keyboard before it, and the dialog hands it to the document, behind the page, where
+      // the keys that scroll do nothing and Tab goes on to the list's band. The page's own dialog
+      // takes it, as when a page opens. A control of the page that had it keeps it.
+      const dialog = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
+      if (dialog && !dialog.contains(document.activeElement))
+        dialog.focus({ preventScroll: true })
     })
   }
 

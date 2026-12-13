@@ -705,6 +705,42 @@ describe('a bird\'s page', () => {
     fixture.nativeElement.remove()
   })
 
+  it('gives the keyboard to the page\'s own dialog when the place has closed over a page without a sign, '
+    + 'and leaves it with a control of the page that has it', async () => {
+    configure()
+    // What stands in for the page's dialog: it takes the keyboard as Material's container does.
+    const dialog = document.createElement('mat-dialog-container')
+    dialog.tabIndex = -1
+    document.body.appendChild(dialog)
+    // A copied address of the place for a bird with a plate: the place opens while the page opens.
+    await go(placeOf(WOODPECKER))
+    const wrapper = open(WOODPECKER)
+    dialog.appendChild(fixture.nativeElement)
+    fixture.componentInstance.arriving.set(false)
+    fixture.detectChanges()
+    expect(signOf(wrapper)).toBeNull()
+    expect(opened.length).toBe(1)
+    // Nothing of the page had the keyboard before the place, so the place's dialog hands it to the document.
+    ;(document.activeElement as HTMLElement)?.blur()
+    expect(document.activeElement).toBe(document.body)
+
+    await go(`/card/${WOODPECKER.id}`)
+
+    expect(document.activeElement).toBe(dialog)
+
+    // A control of the page that has the keyboard when the place has closed keeps it.
+    const control = document.createElement('button')
+    fixture.nativeElement.appendChild(control)
+    await go(placeOf(WOODPECKER))
+    control.focus()
+
+    await go(`/card/${WOODPECKER.id}`)
+
+    expect(opened.length).toBe(2)
+    expect(document.activeElement).toBe(control)
+    dialog.remove()
+  })
+
   it('opens no place over a card of the daily puzzle, whose page is not open by an address: '
     + 'its sign leads to the card\'s own address', async () => {
     configure()
