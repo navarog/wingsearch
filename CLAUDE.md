@@ -14110,7 +14110,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Black-Crowned Night-Heron's page (card 37) names four people of its book in its Author field,
   two of them again in a field for its illustrators,
   and the plate prints no maker's name:
-  the credit is worded as the hand review words it for the pack's other plates of *Nederlandsche Vogelen*,
+  the credit is worded as the hand review words it for four other plates of *Nederlandsche Vogelen* in the pack,
   with the book's first two names and "and others",
   and so does not say who drew the plate.
   The Moltoni's Warbler's page names C. J. Temminck,
