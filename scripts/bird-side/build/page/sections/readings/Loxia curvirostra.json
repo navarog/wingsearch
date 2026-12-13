@@ -944,6 +944,38 @@
    "rests_on": [
     "eggs"
    ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Birds of all types look essentially the same, but their calls and songs differ slightly. They are typically told apart by a one-note call, which they give often.",
+   "key_sha256": "be1815595fa015b86084c55b279189ccfe4de8c29c99d6626df5397764b77c0a",
+   "note": "The grounds say the types are \"essentially […]\" and are \"typically\" identified by \"single note 'chip […]\". The line keeps the hedge \"typically\" and only leaves out \"which differ considerably […]\", which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "32629f18cfcf3ecd4d25a123f6b94558841992bae110dbd0f8332b4faccef4cc",
+   "note": "The part covers nomadic and irruptive movements, resident populations and mixed flocking, which are behaviour, and also the calls and songs, which are voice. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s1",
+    "wp:Breeding_and_irruption/p2/s4",
+    "wp:Breeding_and_irruption/p2/s5",
+    "flocks",
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
   }
  ]
 }

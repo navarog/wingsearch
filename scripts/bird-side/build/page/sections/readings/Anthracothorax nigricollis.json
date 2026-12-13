@@ -964,6 +964,19 @@
     "wp:Vocalization/p1/s1",
     "wp:Vocalization/p1/s2"
    ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "It has calls too, of more than one kind.",
+   "key_sha256": "d7285e20cba3df5cde1e14f684a9b49b012792a4aea0d24a486cdf911250b514",
+   "note": "The ground names two distinct calls, \"twick or tiuck […]\", which carries \"more than one kind\". \"Too\" only links to what stands beside it and adds no claim about the calls.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
   }
  ]
 }
