@@ -14592,7 +14592,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which had a painted scene,
   and one whose picture was cut on 12 December 2026,
   the Shiny Cowbird's,
-  which had a painted scene,
+  which had no painted scene either,
   and two whose pictures were cut on 12 December 2026,
   the Black-Necked Grebe's and the Squacco Heron's,
   one of which had no painted scene either,
@@ -14662,8 +14662,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the whole bird,
   no frame,
   caption or plate number,
-  no painted scene behind the bird,
+  no block of painted scene behind the bird,
   and a cut edge of ground or perch that fades.
+  A painted scene that has to stay, or the water a swimming bird sits on, stays inside an oval that fades to nothing at its rim (answered on 12 December 2026).
   Which plates are edited is in the records (a record with an `edit`) and in the table of the folder's README; no test types the whole list.
   The first six are:
   the Acorn Woodpecker's (card 2) and the Asian Koel's (359),
@@ -14688,7 +14689,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `recut` (the cutter again, with a box or other numbers),
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
-    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
+    a soft patch of ground may be kept under the feet,
+    or a scene inside an oval) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
     or over a wider way on an edge where 28 does not give what the rules ask for,
     or over fewer where the faded thing is narrower than that and the record says so:
     the plate's row of the table in the folder's README then names the width,
@@ -14743,7 +14745,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     and of the seams between two masks.
     A picture that is sent back is mended once; sent back a second time, the plate is held back.
     A plate that is held back for a painted scene or a pale bird may come in this way.
-    A swimming bird may not: it has no underside, and the owner's word on such cuts is "fully remove sky somehow or avoid" (rule 7 of `RULES.md`).
+    So may a swimming bird, since 12 December 2026: it keeps the water it sits on inside an oval.
+    Until then such a plate was held: it has no underside, and the owner's word on such cuts is "fully remove sky somehow or avoid" (rule 7 of `RULES.md`).
   - **After an edit:**
     the larger picture of the edit (`plate_style.py large`: made, looked at, and pinned or taken out; see "The larger picture" above),
     the import,
