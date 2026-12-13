@@ -217,7 +217,8 @@ export async function openBonusList(page: Page, by: 'press' | 'keys' = 'press') 
 
 const read = (path: string) => JSON.parse(readFileSync(join(__dirname, '..', path), 'utf8'))
 const plain = (name: string) => name.replace(/\[.*?\]/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
-const letters = (text: string) => text.replace(/<[^>]*>/g, '').replace(/\[.*?\]/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
+/** A text by its letters and digits alone: its markup, the marks of its pictures, its spaces and its signs taken out. */
+export const letters = (text: string) => text.replace(/<[^>]*>/g, '').replace(/\[.*?\]/g, '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
 /** A text of the data as a row says it: the marks of its pictures and its markup taken out, spaces made one. */
 export const said = (text: string) => text.replace(/<[^>]*>/g, ' ').replace(/\[[a-z\-_]+\]/g, ' ')
   .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()

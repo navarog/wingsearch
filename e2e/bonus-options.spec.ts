@@ -6,7 +6,7 @@ import { contrast, paintedTexts, rgb } from './contrast'
 import { counted, leave } from './count-stand-in'
 import { member } from './count-names'
 import {
-  BONUS_CARDS, cardOf, cardsIn, FIELD, judgeList, listAtRest, marksOf, noteLines, NOTE_LINES, openBonusList, OpenList, OPTION, PANEL,
+  BONUS_CARDS, cardOf, cardsIn, FIELD, judgeList, letters, listAtRest, marksOf, noteLines, NOTE_LINES, openBonusList, OpenList, OPTION, PANEL,
   readOptions, Row, said, SAYS, STATEMENTS,
 } from './bonus-options'
 
@@ -126,15 +126,24 @@ test.describe('the measure names a planted fault', () => {
   test('each fault by the statement it breaks, in a list that is clean without it', async ({ page }) => {
     const cards = cardsIn('en')
     const [size] = windows()
+    const clean = async (when: string) => {
+      const found = judgeList(await page.evaluate(readOptions), cards)
+      for (const statement of STATEMENTS) expect(found[statement], `${when}: ${SAYS[statement]}`).toEqual([])
+    }
+    let fresh = false
     for (const planted of PLANTED) {
-      const clean = judgeList(await listIn(page, size), cards)
-      for (const statement of STATEMENTS) expect(clean[statement], `before "${planted.fault}": ${SAYS[statement]}`).toEqual([])
-      if (planted.style) await page.addStyleTag({ content: planted.style })
+      // A fault that is a style is taken away again with its style; one that changed the rows needs the page anew.
+      if (!fresh) await listIn(page, size)
+      await clean(`before "${planted.fault}"`)
+      const style = planted.style ? await page.addStyleTag({ content: planted.style }) : null
       if (planted.change) await page.evaluate(planted.change)
       await page.evaluate(listAtRest)
       const found = judgeList(await page.evaluate(readOptions), cards)
       for (const statement of planted.breaks)
         expect(found[statement].length, `"${planted.fault}" is named among the ${SAYS[statement]}`).toBeGreaterThan(0)
+      await style?.evaluate((tag: Element) => tag.remove())
+      await page.evaluate(listAtRest)
+      fresh = !planted.change
     }
   })
 })
@@ -195,13 +204,48 @@ test('the ellipsis of a note stands where the note is cut, and nowhere else', as
   expect(cut.length, 'notes that are whole at this width').toBeLessThan(noted.length)
 })
 
+// The note that a row cuts is whole one press away: on the card's own page, where the card itself
+// draws it, with no rule that cuts it and every line of it inside the card.
+test('a note that a row cuts is whole on its card\'s own page', async ({ page }) => {
+  const list = await listIn(page, windows()[0])
+  const cards = cardsIn('en')
+  const cut = list.rows.filter(row => row.note && noteLines(row.note).whole > NOTE_LINES).map(row => cardOf(row, cards))
+  expect(cut.length, 'notes that the list cuts at this width').toBeGreaterThan(0)
+  for (const card of cut) {
+    await page.goto(`card/${card.id}`)
+    const note = page.locator('.card-detail-panel .card-content app-bonus-card .explanation')
+    await expect(note, card.english).toHaveCount(1)
+    // The card fits its texts once its fonts are there: until every line of the note is inside the card.
+    const drawn = () => note.evaluate(el => {
+      const card = el.closest('.content-wrapper').getBoundingClientRect()
+      const range = document.createRange()
+      range.selectNodeContents(el)
+      const lines = [...range.getClientRects()].filter(line => line.width > 0.01 && line.height > 0.01)
+      const style = getComputedStyle(el)
+      return {
+        text: el.textContent,
+        cut: [style.webkitLineClamp, style.textOverflow, style.overflowY].join(' '),
+        lines: lines.length,
+        outside: lines.filter(line => line.top < card.top - 0.5 || line.bottom > card.bottom + 0.5 || line.left < card.left - 0.5 || line.right > card.right + 0.5).length,
+        holds: el.scrollHeight > el.clientHeight + 1 && style.overflowY !== 'visible',
+      }
+    })
+    await expect.poll(async () => (await drawn()).outside, `${card.english}: lines of the note outside the card, on the card's own page`).toBe(0)
+    const found = await drawn()
+    expect(letters(found.text), `${card.english}: the note on the card's own page`).toBe(letters(card.note))
+    expect(found.lines, `${card.english}: the note is drawn`).toBeGreaterThan(0)
+    expect(found.cut, `${card.english}: no rule cuts the note on the card's own page`).toBe('none clip visible')
+    expect(found.holds, `${card.english}: the note's element shows all it holds`).toBe(false)
+  }
+})
+
 // How the rows are told apart, read from the page's own picture: the ground 8px inside a row's
 // left edge and 12px under its top, where no text stands. On the site before this row the grounds
 // were white at rest, rgb(246, 246, 246) under the pointer, rgb(228, 228, 228) for the active row
 // and rgb(220, 220, 220) for a row while it is pressed, and the active row had the ring, 3px of
 // the look's focus colour inside the row, only while the keyboard worked the field. The floors
 // below are those differences, as contrast ratios: 1.08 between rest and pointer, 1.27 between
-// rest and active, 1.18 between pointer and active, 1.27 between pointer and pressed.
+// rest and active, 1.17 between pointer and active, 1.26 between pointer and pressed.
 test.describe('the states of a row', () => {
   const RING = { style: 'solid', width: '3px', colour: 'rgb(70, 44, 8)', offset: '-3px' }
   const ringOf = (page: Page, index: number) => option(page, index).evaluate(row => {
@@ -299,46 +343,84 @@ test.describe('the states of a row', () => {
 // The keyboard works the list as it did: the arrows move the active row, down to the last and back
 // up to the first, and at every one of them the active row is whole in the list's view; Enter takes
 // it, Escape puts the list away and leaves the keyboard in the field, and the cross clears.
-test('the arrows bring every row whole into the list\'s view, Enter takes the active one, Escape leaves the field, the cross clears', async ({ page }) => {
-  const list = await listIn(page, windows()[0], 'en', 'keys')
-  const names = list.rows.map(row => row.name.text)
-  const tallest = Math.max(...list.rows.map(row => row.h))
-  expect(tallest, 'the tallest row is no taller than the list has room').toBeLessThanOrEqual(list.panel.clientH)
-  const active = () => page.evaluate(() => {
+test.describe('the keyboard in the open list', () => {
+  /**
+   * The active row: which it is, and whether it is in the list's view. Whole: to a tenth of a
+   * pixel, because a row that ends half a pixel under the list's foot has lost that much of its
+   * ring. A row that is taller than the list cannot be whole, and neither can one that the list has
+   * less than a pixel to spare for, since a list scrolls by whole pixels: it is shown from its top,
+   * to a pixel.
+   */
+  const active = (page: Page) => page.evaluate(() => {
     const panel = document.querySelector('.mat-mdc-autocomplete-panel').getBoundingClientRect()
     const rows = [...document.querySelectorAll('mat-option.bonus-card-option')]
     const on = rows.filter(row => row.classList.contains('mat-mdc-option-active'))
     const box = on[0]?.getBoundingClientRect()
-    // Whole: to a tenth of a pixel. A row that ends half a pixel under the list's foot has lost that much of its ring.
-    return { index: on.length === 1 ? rows.indexOf(on[0]) : -on.length, whole: !!box && box.top >= panel.top - 0.1 && box.bottom <= panel.bottom + 0.1 }
+    const taller = !!box && box.height > panel.height - 1
+    return {
+      index: on.length === 1 ? rows.indexOf(on[0]) : -on.length,
+      inView: !!box && (taller ? Math.abs(box.top - panel.top) <= 1 : box.top >= panel.top - 0.1 && box.bottom <= panel.bottom + 0.1),
+    }
   })
-  await expect.poll(active, 'the list opens on its first row').toEqual({ index: 0, whole: true })
-  for (let index = 1; index < names.length; index++) {
+
+  test('the arrows bring every row whole into the list\'s view, Enter takes the active one, Escape leaves the field, the cross clears', async ({ page }) => {
+    const list = await listIn(page, windows()[0], 'en', 'keys')
+    const names = list.rows.map(row => row.name.text)
+    const tallest = Math.max(...list.rows.map(row => row.h))
+    expect(tallest, 'the tallest row is no taller than the list has room').toBeLessThanOrEqual(list.panel.clientH)
+    await expect.poll(() => active(page), 'the list opens on its first row').toEqual({ index: 0, inView: true })
+    for (let index = 1; index < names.length; index++) {
+      await page.keyboard.press('ArrowDown')
+      await expect.poll(() => active(page), `after ${index} arrows down: ${names[index]}`).toEqual({ index, inView: true })
+    }
+    for (let index = names.length - 2; index >= 0; index--) {
+      await page.keyboard.press('ArrowUp')
+      await expect.poll(() => active(page), `back up at ${names[index]}`).toEqual({ index, inView: true })
+    }
+    // Enter takes the active row: its card joins the chips and the field is emptied.
+    await page.keyboard.press('Enter')
+    await expect(chips(page)).toHaveCount(1)
+    await expect(chips(page)).toContainText(names[0])
+    await expect(field(page)).toHaveValue('')
+    await expect(field(page)).toBeFocused()
+    // The card that was taken is no row of the list any more.
     await page.keyboard.press('ArrowDown')
-    await expect.poll(active, `after ${index} arrows down: ${names[index]}`).toEqual({ index, whole: true })
-  }
-  for (let index = names.length - 2; index >= 0; index--) {
-    await page.keyboard.press('ArrowUp')
-    await expect.poll(active, `back up at ${names[index]}`).toEqual({ index, whole: true })
-  }
-  // Enter takes the active row: its card joins the chips and the field is emptied.
-  await page.keyboard.press('Enter')
-  await expect(chips(page)).toHaveCount(1)
-  await expect(chips(page)).toContainText(names[0])
-  await expect(field(page)).toHaveValue('')
-  await expect(field(page)).toBeFocused()
-  // The card that was taken is no row of the list any more.
-  await page.keyboard.press('ArrowDown')
-  await expect(page.locator(OPTION)).toHaveCount(names.length - 1)
-  await expect(page.locator(`${OPTION} .name`).first()).toHaveText(names[1])
-  // Escape puts the list away and leaves the keyboard in the field.
-  await page.keyboard.press('Escape')
-  await expect(field(page)).toHaveAttribute('aria-expanded', 'false')
-  await expect(field(page)).toBeFocused()
-  await expect(page.locator(OPTION)).toHaveCount(0)
-  // The cross clears the field of its card.
-  await page.locator(FIELD).getByRole('button', { name: 'Clear', exact: true }).click()
-  await expect(chips(page)).toHaveCount(0)
+    await expect(page.locator(OPTION)).toHaveCount(names.length - 1)
+    await expect(page.locator(`${OPTION} .name`).first()).toHaveText(names[1])
+    // Escape puts the list away and leaves the keyboard in the field.
+    await page.keyboard.press('Escape')
+    await expect(field(page)).toHaveAttribute('aria-expanded', 'false')
+    await expect(field(page)).toBeFocused()
+    await expect(page.locator(OPTION)).toHaveCount(0)
+    // The cross clears the field of its card.
+    await page.locator(FIELD).getByRole('button', { name: 'Clear', exact: true }).click()
+    await expect(chips(page)).toHaveCount(0)
+  })
+
+  // A row can be taller than the list: in a language with long texts, in a low window. The list is
+  // made low here, so that English rows are: such a row is shown from its top, where its name is,
+  // and a row that fits is whole, as before.
+  test('a row that is taller than the list is shown from its top', async ({ page }) => {
+    await visit(page, windows()[0])
+    await openBonusList(page, 'keys')
+    await page.addStyleTag({ content: `${PANEL} { max-height: 150px !important }` })
+    await page.evaluate(listAtRest)
+    const list = await page.evaluate(readOptions)
+    const height = list.panel.box[3] - list.panel.box[1]
+    const walk = list.rows.slice(0, 16)
+    expect(walk.filter(row => row.h > height - 1).length, 'rows that are taller than the low list').toBeGreaterThan(0)
+    expect(walk.filter(row => row.h <= height - 1).length, 'rows that fit the low list').toBeGreaterThan(0)
+    for (let index = 1; index < walk.length; index++) {
+      await page.keyboard.press('ArrowDown')
+      await expect.poll(() => active(page), `after ${index} arrows down: ${walk[index].name.text}, ${walk[index].h}px in a list of ${height}px`)
+        .toEqual({ index, inView: true })
+    }
+    for (let index = walk.length - 2; index >= 0; index--) {
+      await page.keyboard.press('ArrowUp')
+      await expect.poll(() => active(page), `back up at ${walk[index].name.text}, ${walk[index].h}px in a list of ${height}px`)
+        .toEqual({ index, inView: true })
+    }
+  })
 })
 
 // A press takes a row's card wherever on the row it lands: on the name, on the condition, on a
@@ -429,17 +511,17 @@ test('the name of a row for a screen reader is the card: its name, its condition
   const { nodes } = await client.send('Accessibility.getFullAXTree')
   const names: string[] = nodes.filter(node => node.role?.value === 'option' && !node.ignored).map(node => String(node.name?.value ?? ''))
   expect(names.length, 'options in the accessibility tree').toBe(list.rows.length)
-  const letters = (text: string) => text.replace(/\s+/g, ' ').trim().toLowerCase()
+  const plain = (text: string) => text.replace(/\s+/g, ' ').trim().toLowerCase()
   const wrong = list.rows.flatMap((row, at) => {
     const card = cardOf(row, cards)
     if (!card) return [`${row.name.text}: no such card`]
     // Each text in pieces, between the pictures and the markup it holds: a picture is said by its own name.
-    const pieces = (text: string) => text.split(/\[[a-z\-_]+\]|<[^>]*>/).map(piece => letters(said(piece))).filter(Boolean)
+    const pieces = (text: string) => text.split(/\[[a-z\-_]+\]|<[^>]*>/).map(piece => plain(said(piece))).filter(Boolean)
     // A condition that is a table (two Automa cards) is left out: a browser puts no cell of a table into the
     // name of the option the table stands in, on the site before this row as now.
     const condition = /<table/.test(card.condition) ? [] : pieces(card.condition)
-    const wanted = [letters(row.name.text), ...condition, ...card.steps.flatMap(pieces), ...pieces(card.note)]
-    const name = letters(names[at])
+    const wanted = [plain(row.name.text), ...condition, ...card.steps.flatMap(pieces), ...pieces(card.note)]
+    const name = plain(names[at])
     let from = 0
     for (const piece of wanted) {
       const found = name.indexOf(piece, from)

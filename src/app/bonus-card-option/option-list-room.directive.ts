@@ -25,12 +25,14 @@ export function listRoom(under: number, above: number): number {
  * How far a list that shows what lies between `top` and `bottom` has to be scrolled, in whole px,
  * for a row that lies from `rowTop` to `rowBottom` to be whole in it: up (a negative number) where
  * the row begins above the list, down where it ends under it, and nothing where the row is whole.
- * A row that is taller than the list is brought to the list's top.
+ * A row that is taller than the list is brought to the list's top, and so is one that the list has
+ * less than a pixel to spare for: a list scrolls by whole pixels, and such a row has no place in
+ * which it is whole.
  */
 export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom: number): number {
   // A hundredth of a pixel is no part of a row that anybody is shown.
   const near = 0.01
-  if (rowBottom - rowTop > bottom - top + near) return Math.abs(rowTop - top) > near ? Math.round(rowTop - top) : 0
+  if (rowBottom - rowTop > bottom - top - 1) return Math.abs(rowTop - top) > near ? Math.round(rowTop - top) : 0
   if (rowTop < top - near) return -Math.ceil(top - rowTop - near)
   if (rowBottom > bottom + near) return Math.ceil(rowBottom - bottom - near)
   return 0

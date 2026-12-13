@@ -286,5 +286,11 @@ describe('what a row lacks to be whole in its list', () => {
     expect(rowLacks(100, 400, 28, 400)).toBe(-72)
     expect(rowLacks(100, 400, 130, 502)).toBe(30)
     expect(rowLacks(100, 400, 100, 472)).toBe(0)
+    // And a row that the list has less than a pixel to spare for: a list scrolls by whole pixels.
+    expect(rowLacks(100, 400, 100.6, 400.2)).toBe(1)
+    expect(rowLacks(100, 400, 97.3, 396.9)).toBe(-3)
+    expect(rowLacks(100, 400, 100.3, 399.9)).toBe(0)
+    // With a pixel to spare the row is made whole.
+    expect(rowLacks(100, 400, 102.5, 401.5)).toBe(2)
   })
 })

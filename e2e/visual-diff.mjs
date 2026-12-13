@@ -71,6 +71,13 @@ const openFilters = async page => {
 const search = text => async page => {
   await page.getByRole('textbox', { name: 'Search birds and bonus cards' }).fill(text)
 }
+// The suggestions of the bonus cards field, open: the filters shown, then a press on the field,
+// which brings the field into the window. The list is shot as it opens, its first rows.
+const bonusList = async page => {
+  await openFilters(page)
+  await page.locator('mat-form-field.long-field input').click()
+  await page.locator('mat-option.bonus-card-option').first().waitFor()
+}
 
 // The fixed list. Each is a path, a device, cookies set before load, and an optional action.
 // Card order is the reducer's own sort, which only the data changes, so the grid is stable.
@@ -87,6 +94,8 @@ const VIEWS = [
   { name: 'bonus-desktop', title: 'Bonus detail (Anatomist), desktop', device: DESKTOP, path: 'card/1000', cookies: CONSENT },
   { name: 'hummingbird-desktop', title: 'Hummingbird detail, desktop', device: DESKTOP, path: 'card/2000', cookies: CONSENT },
   { name: 'german-desktop', title: 'German, desktop', device: DESKTOP, path: './', cookies: { ...CONSENT, language: 'de' } },
+  { name: 'bonus-list-desktop', title: 'Bonus cards field, list open, desktop', device: DESKTOP, path: './', cookies: CONSENT, act: bonusList },
+  { name: 'bonus-list-phone', title: 'Bonus cards field, list open, phone', device: PHONE, path: './', cookies: CONSENT, act: bonusList },
 ]
 
 const only = process.env.VISUAL_DIFF_VIEWS?.split(',').map(name => name.trim()).filter(Boolean)
