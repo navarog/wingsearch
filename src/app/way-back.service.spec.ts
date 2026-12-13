@@ -210,6 +210,84 @@ describe('WayBackService', () => {
     })
   })
 
+  // What lies over a card's page at an address of its own under the card's: the place that says
+  // what a hand-made picture is asked to be, at the card's address with a name after it.
+  describe('a place over a card\'s page', () => {
+    const PLACE = '/card/263#draw-this-bird'
+
+    describe('that was opened from the card\'s page', () => {
+      beforeEach(() => arrive(PLACE))
+
+      it('is left by the browser\'s own step back, which ends at the card\'s page as it was', () => {
+        service.leaveOver('/card/263')
+
+        expect(back).toHaveBeenCalledTimes(1)
+        expect(navigateByUrl).not.toHaveBeenCalled()
+      })
+
+      it('goes one step for a wish that is made twice, for the second press of a double press and for a key that is held', () => {
+        service.leaveOver('/card/263')
+        service.leaveOver('/card/263')
+        steppedBack('/card/263')
+        arrive(PLACE)
+        service.leaveOver('/card/263', new MouseEvent('click', { detail: 2 }))
+        service.leaveOver('/card/263', new KeyboardEvent('keydown', { key: 'Escape', repeat: true }))
+
+        expect(back).toHaveBeenCalledTimes(1)
+      })
+
+      it('puts the card\'s address in the place\'s stead when the step back is not heard of in time', () => {
+        service.leaveOver('/card/263')
+        jasmine.clock().tick(NOWHERE_AFTER)
+
+        expect(navigateByUrl).toHaveBeenCalledOnceWith('/card/263', { replaceUrl: true })
+      })
+
+      it('starts no second step once the step back was heard, and leaves the card itself to its own wish', () => {
+        service.leaveOver('/card/263')
+        steppedBack('/card/263')
+        jasmine.clock().tick(NOWHERE_AFTER * 2)
+
+        expect(navigateByUrl).not.toHaveBeenCalled()
+        // The card is then left as a card is.
+        service.leave()
+        expect(back).toHaveBeenCalledTimes(2)
+      })
+    })
+
+    describe('that the visit started on, by a copied address', () => {
+      beforeEach(() => {
+        fromSite.and.returnValue(false)
+        arrive(PLACE)
+      })
+
+      it('is left for the card\'s page, which takes its place in the history: no step back, which would leave the site', () => {
+        service.leaveOver('/card/263')
+
+        expect(navigateByUrl).toHaveBeenCalledOnceWith('/card/263', { replaceUrl: true })
+        expect(back).not.toHaveBeenCalled()
+      })
+
+      it('goes there once for a wish that is made twice', () => {
+        service.leaveOver('/card/263')
+        service.leaveOver('/card/263')
+
+        expect(navigateByUrl).toHaveBeenCalledTimes(1)
+      })
+    })
+
+    for (const address of ['/', '/birdle', '/card/26', '/card/182#draw-this-bird']) {
+      it(`does nothing while the address is not that card's (${address})`, () => {
+        arrive(address)
+        service.leaveOver('/card/263')
+        jasmine.clock().tick(NOWHERE_AFTER * 2)
+
+        expect(back).not.toHaveBeenCalled()
+        expect(navigateByUrl).not.toHaveBeenCalled()
+      })
+    }
+  })
+
   describe('while the address names no card', () => {
     for (const address of ['/', '/rulings', '/birdle']) {
       it(`does nothing at ${address}`, () => {

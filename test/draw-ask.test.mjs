@@ -283,7 +283,9 @@ test('the place is one heading, its texts, one link that leaves the site and one
 
 test('every text of the place is said through the lookup, by its own element', () => {
   // Nothing is written between the tags: each text is handed to `appWords`, which marks English inside another language.
-  const between = place.replace(/\{\{card\['Common name'\]\}\}/, ' ').replace(/<[^>]+>/g, ' ').replace(/@(if|for) \([^)]*\) \{|\}/g, ' ').trim()
+  // But for the bird's name, and the one space that parts it from the words over it for a screen reader.
+  const between = place.replace(/\{\{card\['Common name'\]\}\}/, ' ').replace(/&ngsp;/, ' ').replace(/<[^>]+>/g, ' ')
+    .replace(/@(if|for) \([^)]*\) \{|\}/g, ' ').trim()
   assert.equal(between, '', `the place's template writes a text itself: "${between.slice(0, 60)}"`)
   for (const member of ['sign', 'noPictureWords', 'whatFor', 'line', 'staysYours', 'licence', 'statements', 'next', 'goOn', 'account'])
     assert.match(place, new RegExp(`\\[appWords\\]="${member}"`), `the place says \`${member}\` through the lookup`)

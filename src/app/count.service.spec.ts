@@ -213,7 +213,7 @@ const CONTROLS = [
   'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
   'card-page-jump', 'list-link', 'related-rulings-fold', 'ruling-note',
   'bird-part-jump', 'bird-part-box', 'bird-map-switched',
-  'link-species', 'link-source', 'fan-art-submit',
+  'link-species', 'link-source', 'fan-art-submit', 'art-wanted-sign', 'art-wanted-form',
   'home-link', 'cards-link', 'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
   'birdle-card', 'birdle-results-cleared', 'birdle-to-list',
   'bird-display', 'language-picked', 'language-searched', 'language-help', 'first-visit-way',
@@ -2106,7 +2106,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(63)
+      expect(CONTROL_NAMES.length).toBe(65)
       expect(VIEW_NAMES.length).toBe(7)
       expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))
@@ -2817,8 +2817,14 @@ describe('CountService', () => {
         ['link-source', 'bird-part'], ['link-species', 'ebird'], ['link-species', 'all-about-birds'], ['link-species', 'wikipedia'],
         ['bird-page-form', 'propose'], ['bird-page-form', 'correct'],
       ]
-      /** The controls that only some cards' pages have, written out. */
-      const CONTROLS = ['plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link'] as const
+      /**
+       * The controls that only some cards' pages have, written out: the last two are the sign under a
+       * card that hand-made art is asked for and the link to the form in the place that sign opens.
+       */
+      const CONTROLS = [
+        'plate-credits', 'translation-note', 'translation-english', 'ruling-original', 'correction-link',
+        'art-wanted-sign', 'art-wanted-form',
+      ] as const
       const press = (count: CountService) => {
         const used = count.used.bind(count) as (control: string, member?: string) => void
         for (const [control, member] of MEMBERS)

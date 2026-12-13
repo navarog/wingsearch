@@ -155,6 +155,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   /** The place that says what a hand-made picture is asked to be, while it lies over the page. */
   private place: MatDialogRef<DrawAskComponent> | null = null
   private placeAsked: Subscription | null = null
+  /** Whether the page itself has gone: what closes after it hands the keyboard to nothing of it. */
+  private gone = false
 
   ngOnInit(): void {
     this.phone = this.media.matches
@@ -170,6 +172,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   }
 
   ngOnDestroy(): void {
+    this.gone = true
     this.placeAsked?.unsubscribe()
     this.place?.close()
     this.media.removeEventListener('change', this.onMedia)
@@ -493,11 +496,12 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     place.afterClosed().subscribe(() => {
       if (this.place === place)
         this.place = null
-      // The keyboard comes back to the sign. The dialog hands it back to what had it, which is the
-      // sign after a press on it; a place that was opened by its address had no sign before it.
-      const sign = this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
-      if (sign && this.host.nativeElement.isConnected)
-        afterNextRender(() => sign.isConnected && document.activeElement !== sign && sign.focus(), { injector: this.injector })
+      // The keyboard comes back to the sign. The dialog has handed it back to what had it by now,
+      // which is the sign after a press on it; a place that was opened by its address had no sign
+      // before it, and the page's own sign is where its way back begins.
+      const sign = this.gone ? null : this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
+      if (sign && document.activeElement !== sign)
+        sign.focus()
     })
   }
 
