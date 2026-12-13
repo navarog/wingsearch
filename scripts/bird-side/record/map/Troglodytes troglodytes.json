@@ -1,0 +1,58 @@
+{
+ "bird": "Troglodytes troglodytes",
+ "fills": [
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "visits North Africa",
+   "fact": "map1"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CYP",
+   "kind": "lives",
+   "words": "Cyprus",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-eastern-asia",
+   "kind": "lives",
+   "words": "eastern Asia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "northern Iran",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "inhabits all parts of Europe, but does not visit Iceland",
+   "why": "the book’s Europe leaves out Iceland, and the map’s set has Europe only whole, with Iceland; Europe is filled here for a word of Wikipedia’s",
+   "fact": "nd1"
+  },
+  {
+   "words": "but not India, its place in that part of the world being filled by the T. Nipalensis and T. punctatus of the Himalayas",
+   "why": "the book says its wren is missing from India, and it gives the Himalayas, a range of mountains, to two other wrens",
+   "fact": "nd2"
+  }
+ ]
+}

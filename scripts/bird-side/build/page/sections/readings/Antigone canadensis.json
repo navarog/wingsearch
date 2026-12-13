@@ -1,0 +1,1376 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Antigone canadensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every year up to 450,000 lesser sandhill cranes migrate through one valley: that of the central Platte River, in Nebraska. No stopover area matters more to this kind of sandhill crane.",
+   "key_sha256": "7638de6f15599a6d83cc9d7bf9c4429e40b239e36f0c84a8be784b343688e2f0",
+   "note": "The source says 'most important stopover […] lesser sandhill crane, 'up to 450,000 […]', in the 'central Platte […]'. The line keeps the hedge 'up to' and the superlative.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "platte",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lesser sandhill cranes through that valley, a year: up to 450,000 birds",
+   "key_sha256": "a995a1e88f219e698ea0c24d9db11e1622e53c3da7787d7abd3db97c30004420",
+   "note": "The source says 'up to 450,000 […]'. The number, the hedge and what the figure counts all match.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where they spend the winter they flock together too, more than 10,000 to a flock.",
+   "key_sha256": "4e4df8edc106936592b807716016d30391348c011c0cdb76a1dfd2597360c91c",
+   "note": "The source says 'In their wintering […].' The line keeps the place and the 'over'.",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One such place is the Bosque del Apache refuge in New Mexico. Each November the yearly Sandhill Crane Festival takes place there.",
+   "key_sha256": "6f234f63609deb88f09b35d89f9c51cd2fb656dbe9a77c7b89fa8011fa0f06e8",
+   "note": "The source says 'One place this […] … New Mexico' and 'An annual Sandhill […].' 'Each November' and 'yearly' match 'annual … in November'.",
+   "rests_on": [
+    "wp:Description/p6/s3",
+    "wp:Description/p6/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical height: about 80–136 cm",
+   "key_sha256": "fd7d1ee5338dba1e7528169984a2e8d90c2204ef76baa577168b7a43747bc349",
+   "note": "The source says 'the typical height […]'. Both 'typical' and 'about' are kept.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: usually 1.65–2.30 m",
+   "key_sha256": "d7d68c7e15ddc81e28bcfe2bf41bcacb68ff89bece45db34d55318ee00ee1b3d",
+   "note": "The source says 'wingspans, typically 1.65 […]'. The figure is of the wingspan, and 'usually' keeps 'typically'.",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2.7–6.7 kg",
+   "key_sha256": "5b96f4bd85ea13f2407578e1f94aef6636173a2e3a02ce501164ef2d872f080f",
+   "note": "The source says 'with a range […] … across the subspecies'. The line gives the span unchanged, and leaving out the subspecies phrase is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 4.57 kg",
+   "key_sha256": "7df2e6dbbdc80851bfac4b59a6d9521d5bdcc3947e6ffba0de538bff9987954b",
+   "note": "The source says 'The average weight […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 4.02 kg",
+   "key_sha256": "2c9e10f3d10fd5020a966b023be692ae6af9048dbcbee4eba0a380f1c215f861",
+   "note": "The source says 'the average weight […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike. A grown bird is grey all over, with a red forehead, white cheeks and a long, dark, pointed bill.",
+   "key_sha256": "88b25c6d3cf19b95b6a7e42e58cba5044a8a730f50b4f4a15c29c65b56627b86",
+   "note": "The sources say 'The sexes look alike', 'Adults are gray overall', and 'red foreheads, white […]'. The line leaves out that worn breeding plumage can look nearly ochre, but it adds nothing to the sources.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is reddish brown above and grey below. It has no red forehead, so young and parents can be told apart even when they stand equally tall.",
+   "key_sha256": "0b75a01c1ab90341cab4bad5803985aa741e45f9deb6d62c2dd50f14c2e0dd92",
+   "note": "Matches 'Immature birds have […]' and 'juveniles do not […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The water’s edge is where these cranes are known to come often: the margins of bodies of water.",
+   "key_sha256": "406d13b59b0c919b2b7dbb2a180ebdfe947a7c7bd7474f5e2c0f2a7fb715f545",
+   "note": "Restates 'known to frequent […]'; 'come often' is a fair plain rendering of 'frequent'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Florida peninsula they live in freshwater wetlands, on open prairies and in pastures.",
+   "key_sha256": "8e4fd2a624ee7f9be4576f82b12e2df294b5ea1f78887edfc63be6fa938cbac8",
+   "note": "'occur in pastures […]'. The line leaves out the span 'from the Everglades […]', which is allowed.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p4/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sandhill cranes eat mainly plants, but they take many kinds of food, depending on what is to be had.",
+   "key_sha256": "e58d3eddaaff1b27ad209ddee8cad62e0773da755bcddf3cd09fa8abb8e9fcd4",
+   "note": "'mainly herbivorous, but […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A feeding crane often holds its bill down at the ground and roots about for seeds and other food.",
+   "key_sha256": "cb6928d1a8188052e543ca5162c5b53325ca82b4d0f8967200f4eef25c0eebe0",
+   "note": "'They often feed […]'. The hedge 'often' is kept and the habitats are left out.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They readily eat farm crops as well: sorghum, cottonseed, wheat and corn, for example.",
+   "key_sha256": "eec19a3236caf0fe69830b3782386926646f934703d6107219cac5d7a08c7e48",
+   "note": "'readily eat cultivated […]'. 'For example' keeps the force of 'such as'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern races have the most varied food, breeding birds above all. Berries, insects, snails, small mammals, reptiles and amphibians are all eaten.",
+   "key_sha256": "f26bcc3a8bde3fb7b90374bdd137bb4238d0282e248de4f938249461a2d9574d",
+   "note": "'Among northern races... diet is most […]' and 'variously feed on […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 30 days",
+   "key_sha256": "95489955548627b323481d2391ebd6098c8ee3577b70282221122e401f37b61a",
+   "note": "'incubate the eggs […]'. The hedge 'about', the number and the unit all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of a pair build the nest, out of plant material from round about.",
+   "key_sha256": "3b6ce85d5af344c0c18f791c0ed14a5470130a792929e2449923440816ea0893",
+   "note": "'Both members of […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually lies in a marsh, a bog or a swale; now and then on dry land.",
+   "key_sha256": "36aa43eddab457b57a87d95b2a975c836de14ee19669459d030e707259433a70",
+   "note": "'usually marshes, bogs […]'. 'Usually' is kept, and 'now and then' renders 'occasionally'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and dull brown, with reddish marks. Father and mother both sit on them.",
+   "key_sha256": "758f3dcc7ac463a8c63e2ac7e44bcb9cc48827532041eaecd2f89610d19f2fda",
+   "note": "The grounds say \"oval, dull brown […]\" and \"Both parents incubate […]\". Leaving out the clutch size and the 30 days is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick comes out of the egg downy and with open eyes. Before a day is over it is able to leave its nest.",
+   "key_sha256": "2aa7c6525a22570f26fcd7c14f1f818b6d84df034080551f9ef5a8bbf00cfd3c",
+   "note": "The grounds say \"hatch covered in […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a loud trumpeting, like an “r” rolled in the throat. The cranes call often, and can be heard from far off.",
+   "key_sha256": "0c25d928f86b927c192fe94c66194a8e16b672acad0dc8d0dffb4513c8c1dde9",
+   "note": "The grounds say \"frequently give a […]\". \"Often\" fairly renders \"frequently\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that in a grown bird about 8 inches of windpipe lie coiled away inside the breastbone.",
+   "key_sha256": "5e9bcc496ffe90b0e864640af886c2bcec284de45ef0abef534a33e9920f437a",
+   "note": "Coues, Key to North American Birds, 1903, says \"in the adult, about 8 inches of windpipe is coiled away in the breast-bone\". The kind of source, the year and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "duet1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mated pair calls “in unison”: the two stand close together and call a complicated duet, in time with each other.",
+   "key_sha256": "d51c70cddf978daf3ff6a5a0ec103bcd53dbed0f850aa086d80a17d221dad728",
+   "note": "The grounds say \"Mated pairs of […]'\" and \"stand close together […]\".",
+   "rests_on": [
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "duet1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For each call of the male, the female gives two.",
+   "key_sha256": "357460f9c2513cbdf5cbe519c634af81c01b45c4b5ca27458d39059a5bb49abb",
+   "note": "The grounds say \"The female makes […].\"",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "soar1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their large wings make them very skilled at soaring, in the style of hawks and eagles. On thermals, rising columns of air, they can stay up for many hours with only a flap now and then.",
+   "key_sha256": "e0d9655ec487d0dd80efde07a8924e1009285297c04d724d743ac7a22720fe89",
+   "note": "The grounds say \"large wingspans … make them very […]\" and \"Using thermals … stay aloft for […]\". Thermals are glossed in the grounds as \"rising columns of air\".",
+   "rests_on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "defend1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crane defends itself and its young: it jumps and kicks at an attacker from the air. Towards a dog, a fox or a coyote it moves forward, wings open and bill pointed, often hissing.",
+   "key_sha256": "c224474894b6390e00cd667716388b06bbcabe64f2b1e8a6c161a4ef0c598bb6",
+   "note": "The grounds say \"defend themselves and […]\", which \"an attacker from the air\" renders. For land predators the grounds say \"move forward, often […]\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Predators/p2/s1",
+    "wp:Predators/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Canada and the main part of the United States are each filled whole for “Temperate North America”, which is more land than the book means. Florida and Georgia, which it names too, lie inside that fill. The East, the West, the South and the Atlantic coast are not drawn.",
+   "key_sha256": "cf05482ece045da511cfc755ad4b2e8db425c1d3582dbb801938026e02695be3",
+   "note": "The legend fills Florida and Georgia \"All year\" from Wikipedia's words, not as part of the book's \"Temperate North America\" fill. So \"lie inside that fill\" is true only of the geography and misstates how the map draws them. The rest matches the grounds: Canada and the main United States are filled \"Lives\", and the East, West, South and Atlantic coast are \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is its home, and so is the far north-east of Siberia.",
+   "key_sha256": "92cac141bbf1f395eeab35a2c1ecb05b1f0a8c593a45c39082a14473dde290fc",
+   "note": "The grounds say \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it abundant in the West, and rare or irregular in the East except in Florida and Georgia.",
+   "key_sha256": "ed3f1ce0fac2f73bc274b02d8008aa6c74266102e1a4af072913960dce742e3b",
+   "note": "Coues 1903 (Key to North American Birds, vol. 2): \"rare or irregular in the East except Florida and Georgia, abundant in the West\". The line leaves out \"and some of South\", which is allowed.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three subspecies stay where they are all year: one on the United States’ Gulf Coast, one in Florida and Georgia, and one in Cuba.",
+   "key_sha256": "f2b311ce8426b2c93b1cf5e0d36fc4b04ceb2b8681c6a4a1d1ff8eaf11f33e6d",
+   "note": "\"Three subspecies are […].\"",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter sandhill cranes go south. The northern populations migrate to Mexico and the south-west of the United States.",
+   "key_sha256": "a7cca57f3e55c32ffbc99e12bb6bc4b697758d2a7f3f202a88dc0ae8655de5ae",
+   "note": "\"Sandhill cranes fly […]\" and the northern populations \"migrate to the […].\"",
+   "rests_on": [
+    "wp:Description/p6/s1",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "East of the river Mississippi the 1930s saw sandhill cranes generally wiped out. Their numbers came back: by an estimate, 98,000 lived in that region in 2018.",
+   "key_sha256": "132d454e228be610c9e1155fefd495cb0488f8796449e6cb31647ad55bd38d3d",
+   "note": "\"In the 1930 […]\" and \"an estimated 98,000 […]\". The hedge is kept as \"by an estimate\".",
+   "rests_on": [
+    "wp:Mainland_North_America/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first the greater sandhill crane was hit hardest: probably under 1,000 birds were left by 1940. Since then its numbers have grown greatly, to nearly 100,000.",
+   "key_sha256": "e0833d7308a1676cb17c1a2cd9e57661e9c594278c5c1448e3b48818a06a03ec",
+   "note": "\"initially suffered most […]\", \"increased greatly again\" and \"At nearly 100,000\". In the source, \"they\" stands for the greater sandhill crane, set against the lesser.",
+   "rests_on": [
+    "wp:Mainland_North_America/p1/s5",
+    "wp:Mainland_North_America/p1/s6",
+    "wp:Mainland_North_America/p1/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some migrating populations are under threat from snow geese, which since the 1990s have eaten the waste corn the cranes too rely on before migrating. Hunting is a threat as well.",
+   "key_sha256": "96763bf7a061ab2a0d75fa727fee6b80799a7af02d9538851f7b7caafc5ac496",
+   "note": "\"Some migratory populations ... interspecies competition with […]\" and \"also threatened by hunting\".",
+   "rests_on": [
+    "wp:Mainland_North_America/p2/s1",
+    "wp:Mainland_North_America/p2/s2",
+    "wp:Mainland_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "cuba1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sandhill crane of Cuba, a subspecies, is less rare than people once believed. It is still threatened, but its numbers are going up.",
+   "key_sha256": "02d9db89ad355a654bdac54712047c3cafea8154cfbbc2eab19bec684f01e427",
+   "note": "\"not as rare […].\"",
+   "rests_on": [
+    "wp:Cuba/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "cuba1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later reviews put the Cuban birds at around 700 in 2017.",
+   "key_sha256": "863e40baf293b2add4e271e7ce601f1226581c445ebe37f55b250bd1df990f97",
+   "note": "\"Subsequent reviews have […].\"",
+   "rests_on": [
+    "wp:Cuba/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among birds alive today, the sandhill crane’s fossil history is one of the longest. The oldest fossil that is surely a sandhill crane goes back 2.5 million years.",
+   "key_sha256": "55b855950d63a6d9d9baf3a6d1c479d902b9b1b7dd350f425b4e29eaa8d40986",
+   "note": "\"one of the […]\" and \"The oldest unequivocal […]\".",
+   "rests_on": [
+    "wp:Fossil_record/p1/s1",
+    "wp:Fossil_record/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People think the Mothman legend began with sandhill cranes seen away from their migration. The human-like creature was reportedly sighted in West Virginia in 1966 and 1967.",
+   "key_sha256": "8749ca87ba8d8b165e013bc4f7f173d28c06fb2c7790c625388ebac00f4f4904",
+   "note": "\"a humanoid creature […].\"",
+   "rests_on": [
+    "wp:Vagrancy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have tried sandhill cranes as foster parents, to bring up whooping cranes. It did not work: the fostered birds imprinted on them, and afterwards tried, without success, to find mates among sandhill cranes.",
+   "key_sha256": "5f3a5b6dddb739e6ef91e13b63e3634cda833e73e58a6d02a9c474629a129a85",
+   "note": "Matches 'tried as foster […]'. Leaving out the failure to recognize other whooping cranes is no fault.",
+   "rests_on": [
+    "wp:Mainland_North_America/p7/s1",
+    "wp:Mainland_North_America/p7/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “sandhill” points to the country it lives in. The Platte River, for one, lies at the edge of the Sandhills of Nebraska, on America’s Great Plains.",
+   "key_sha256": "1c79d35cc1ba4c1e416933eada77c8ff1d663d4dee59baf68ab8cded56f580a0",
+   "note": "'refers to its […]'. 'Country' is used plainly for the land it lives in, and 'for one' keeps the 'such as'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "George Edwards, a British naturalist, pictured and described it in 1750. He worked from a preserved bird, which James Isham had brought to London from Canada’s Hudson Bay area.",
+   "key_sha256": "43a51a9eacd91fbc76c8a570d776433dfdc3074498210f317f0fc4c1a549e912",
+   "note": "'In 1750, British […]' and 'a preserved specimen […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word canadensis in its scientific name is modern Latin for “from Canada”.",
+   "key_sha256": "e3e3f019a9e1186227ca92c356ec5c39efe76daaef98ffa05d5641f3ae47153d",
+   "note": "'The specific epithet […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book names it the Southern Brown or Sand-hill Crane, and the Common Brown or Sand-hill Crane.",
+   "key_sha256": "8bc3f8991cb9b0f2168961c02f8f45c780aa4be13d17d55279c16e2b41b24427",
+   "note": "Coues 1903, p. 848, prints 'Southern Brown or Sand-hill Crane. Common Brown or Sand-hill Crane.' The year and kind of source match. The entry is headed G. mexicana, which the line takes as this bird.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "d3f7d6a8deabc31f67d2f0a88630f75ec8bf5e7a482d0b27447dafcd1f889f5f",
+   "note": "The picture under 'insects' is 'a scarab beetle in the Egyptian style', judged a 'stand-in', so it is fair to say a beetle stands for insects.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rare or irregular in the East”, and the map does not draw it: a direction (“the East”), not an area of the map’s set.",
+   "key_sha256": "eaa8b7321054de66fa93991bfa724792ff218d5cef5a988f21db3cd7f45d0ddc",
+   "note": "'rare or irregular in the East' names only a direction, not an area of the map's set, and the map lists it as named in the book but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundant in the West and some of South”, and the map does not draw it: two directions (“the West”, “South”), not areas of the map’s set.",
+   "key_sha256": "0bc28906019c2be671bf7709feb5e78065dcdd394dc645b7520a1c44cf3b5b86",
+   "note": "'abundant in the West and some of South' gives only directions, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “now hardly on the Atlantic coast N. of Florida and […] the map does not draw it: a coast north of two states, not an area of the map’s set; and the book says the bird is hardly there now.",
+   "key_sha256": "f1f78f2934b5e46d9b97abd33c8a5cee43d70c7143c23a9ed588aee54df4e82a",
+   "note": "'now hardly on the Atlantic coast N. of Florida and Georgia' is a coast set by a limit and a direction, and the book says the bird is hardly there now.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903, but for Florida, Georgia and Cuba, marked “All year”, and Mexico: sentences of Wikipedia’s add those. The far north-east of Siberia, named in the first line below, is not drawn.",
+   "key_sha256": "865187c6431d434145e5bea888ba8d58216318cad955411f1fa52a7e359af8b3",
+   "note": "The map is 'Lives: Canada, United States (main part), Mexico. All year: Florida, Georgia, Cuba'. All year comes from 'resident ... of Florida and Georgia ... of Cuba' and Mexico from 'migrate to ... Mexico'; the rest rests on Coues 1903 'Temperate North America'. 'Extreme northeastern Siberia' is not among the filled lands.",
+   "rests_on": [
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a3905d60750a2b7f3619fe07a2a4aadde37d7d1468bf99aca283c8c8d78fc99",
+   "note": "The book's words are \"Temperate North America\", which names a continent, not Canada. They hold no name of the area \"Canada\", so they cannot carry filling the whole of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "adba9b95e76bec5893ce3afa16f2e7ed2a4b842eb5fb63f945e86db882caaa2d",
+   "note": "\"Temperate North America\" names a continent, not the United States. The book's words hold no name of this area, so they do not carry the fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Florida” and “Georgia” are filled and listed under “All year”, for these words of Wikipedia’s: “Florida and Georgia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fb964c4a696999b98075543116cd998e43a69c5dc5a476b3a07939f72fcaa1db",
+   "note": "\"Three subspecies are […]\" supports \"All year\" for the US states. But the line does not say that \"Georgia\" is the US state and not the country of that name, so it is unclear the right area is filled.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “All year”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "83c085ff6c554457139843c59d3f08a68495aa807481bedc7ae35205db7f48b5",
+   "note": "\"Three subspecies are […]\" names Cuba as a place where the bird is resident, which carries \"All year\".",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dd53b44612af5d7475d72a9ea873d3192d47ca046855685af0ca8da21df72f3f",
+   "note": "\"These migrate to […]\" says the bird is present in Mexico, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3c7e832c5b021313a9370908883fb768b1cd2be291ffb0b98237913fa5f49d65",
+   "note": "\"not considered threatened […]\" states no other Red List status and no year. \"the three southernmost […]\" speaks of subspecies only.",
+   "rests_on": [
+    "wp:Mainland_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "defc904dd2b39bf0a5e6f308bc78f0aada3210a5196e1e323745f73d3d9dfda9",
+   "note": "The sentence gives population history (\"extirpated\", \"estimated 98,000 ... in 2018\"). It states no Red List status.",
+   "rests_on": [
+    "wp:Mainland_North_America/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c2879dd51ea7d567abff4558e1b6f0703fec1274fef71e55a7c8a2bf5b0129f7",
+   "note": "\"at risk from predators\" names no Red List status.",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a7f046dc4b9d8342c8f57fe0d40247b48918fe18f3c07dc3c398c79e40e1c89b",
+   "note": "\"a critically endangered species\" is said of whooping cranes, another bird, not of the sandhill crane.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f95597401c85139d0662a234ddab275c5c368d031133345aaa014de2f6b832b7",
+   "note": "\"this subspecies' endangered […]\" concerns a subspecies alone and a recovery plan. It is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Mainland_North_America/p5/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aa172223756ad0cd9548c68b54c6ff72648b05c2e0cfe16f6a20f145efe9468c",
+   "note": "The sentence speaks of the 'Mississippi sandhill crane' on a US Postal Service 'Endangered Species set' stamp. That is a subspecies and a stamp series, not a Red List status of the bird, and it gives no newer Red List year.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5ea425a3f387b8f3fc88afbc40757124a6deca036f5d54e31d82c295e26a482c",
+   "note": "'Listed as EC […]' is a listing under US law for the Florida subspecies, not a Red List status of the species.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-8",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c4ae6fdb4dec9efd7a81b56a1217a9d5f5292ad7912c2c93dfd502ac7747b486",
+   "note": "'The current list […]' names subspecies (nesiotes, rowani, pratensis) on another list. It states no Red List status of the bird.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "status-read-9",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "96aa647d66c848938e88a36c7eb5c794e041d8859c09f25cd314c81660510ef8",
+   "note": "'While it remains threatened' is said of the Cuban subspecies A. c. nesiotes alone, not of the bird, and no Red List year is given.",
+   "rests_on": [
+    "wp:Cuba/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great flocks",
+   "key_sha256": "cf1e9bb8f16ba8678658c13206e16b8fdeb34ba47a45c379fce191d1c370f310",
+   "note": "What stands under the title tells of 'up to 450,000' lesser sandhill cranes migrating through the Platte valley and of wintering 'flocks over 10,000', so 'The great flocks' claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p6/s2",
+    "wp:Description/p6/s3",
+    "wp:Description/p6/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, all subspecies",
+   "key_sha256": "0a179d3e0e373f79de2f2079776cfe4c3a94682009bd973bd38f9660bc13471d",
+   "note": "The ground gives 'a range of […] … across the subspecies', which the row name 'all subspecies' matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7956776ae4ef546272dc4431b4e0a17a30a7588a9aa9c570a513521c70fe5803",
+   "note": "The part gives height, wingspan and weights, then 'The sexes look alike', the plumage and the juveniles' look. 'Size and look' covers just that.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p5/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b9ec9d14cca5c091d250cd2e7ebe5be6556fb8fed8ab9256f3adfef326458d3b",
+   "note": "'Females lay one […]) … eggs' is a clutch figure, as the name says.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "8db9d1d6465bf4999b73fe57937336cae89015c1ecaa62cde5ca5de0e4c456ca",
+   "note": "The ground cites 'Elliott Coues, Key to North American Birds, vol. 2, 1903', so it is a book and its year is 1903, as the label says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d241600d9d75fe5028c07d77cc41a5b807c0638b5e7186afe49b426e93058a59",
+   "note": "The title fits everything under it. The calling, unison duets and windpipe coil are voice; the soaring on thermals and the defence by jumping, kicking and hissing are behaviour. The title claims nothing the grounds do not say.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "size2",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4",
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3",
+    "wp:Predators/p2/s1",
+    "wp:Predators/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book calls the nestlings “quite reddish”.",
+   "key_sha256": "1cb04b0809e5361aeb97575b2361d6d632a1b25a6a333e2e05d7fa10cb562aa2",
+   "note": "Coues 1903, p. 848, says \"Nestlings quite reddish.\" The line quotes it and names the right kind of source and year.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the sentence speaks of fragmented remains of the northern populations there. Canada is filled whole as one end of their range, and Mexico whole as a land they migrate to.",
+   "key_sha256": "8051a99fb4dd1050d989588e0294a5b200c45824f8cdb766dca90c2fef545ecd",
+   "note": "The line rightly tells that the main part of the United States is filled whole although the sentence says \"fragmented remains in […].\". Canada is filled as an end of the range \"from Canada to Beringia\", and Mexico from \"These migrate to […]\".",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book has it in temperate North America: abundant in the West, and rare or irregular in the East except in Florida and Georgia.",
+   "key_sha256": "2263da52cccd3814adc032df5c4cc969017d43d44ddca6e938f7d1fffda6486c",
+   "note": "Coues 1903 says \"Temperate North America, rare or irregular in the East except Florida and Georgia, abundant in the West\". Leaving out \"and some of South\" is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone, and each land is filled whole. The words of a 1903 book, in the small line below, fill nothing. The far north-east of Siberia, named in the first line below, is not drawn.",
+   "key_sha256": "b223ba03f4ca347305406a272a4a605c87e0a5b411df43c7829b6002dd65540a",
+   "note": "Every fill rests on a Wikipedia sentence, and the map's fills (United States main part, Canada, Mexico, Florida, Georgia, Cuba) hold no Siberian area. This agrees with \"extreme northeastern Siberia\" not being drawn, and the 1903 words fill nothing.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:lead/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “contiguous U.S.”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8e82b0d88938c61c89e32e03d34071c5ce2a259dcbaecf95bc023329588537da",
+   "note": "The sentence does place birds in the \"contiguous […].\", but only as \"fragmented remains\". The rule's claim that \"no cut-off population is meant of it\" goes against these words, and filling the whole area overstates them.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "9d44f232e2004e4c1905115f3850dc9e1b299ab50900c48b4041c01a3a2d1f39",
+   "note": "\"a large and […]\" names Canada as an end of the bird's range, which carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “All year”, for these words of Wikipedia’s: “Florida”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "98f4cae63a7925cf9c4e9461a23c07a2ef1ec77d9dfb704b8e1c24c24b5d8862",
+   "note": "\"Three subspecies are […]\" says the bird stays the whole year in Florida, which carries \"All year\".",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” is filled and listed under “All year”, for these words of Wikipedia’s: “Georgia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ab897af3030b2bd59b8c218354d790a7e789101d6d979b2fb106b7bff0f45e83",
+   "note": "\"Three subspecies are […]\" says the bird stays the whole year in Georgia, which carries \"All year\".",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "305522d187043f95fd6345541eb685c7ad7504623ab8ee794c22697330a4e942",
+   "note": "Everything under the title is height, wingspan, weight and plumage. \"Size and look\" claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p5/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States is filled in parts only: the four states that the sentences name. Nebraska is filled whole for one river valley, New York whole for its upstate part. Canada is filled whole as one end of the range of a northern population, and Mexico whole as a land the birds migrate to.",
+   "key_sha256": "e752c1182416becab64281f057d60a55b504d5b7d7cd1af4db042180199245c9",
+   "note": "The map fills four states: New York, Nebraska, Florida and Georgia. The line's grounds back each fill as it describes it: Nebraska for \"The central Platte […]\", New York for \"upstate New York\", Canada for \"a large and […]\", and Mexico for \"These migrate to […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Mainland_North_America/p2/s7",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Of the United States only four states are filled; its Gulf Coast and its south-west, named in the lines below, are not drawn, nor is the far north-east of Siberia. The words of a 1903 book, in the small line below, fill nothing.",
+   "key_sha256": "96d08a9ed066d78035f1ff9abeaa5613d6f78ee6a18aa0bc88f7953abfc8ad78",
+   "note": "The legend fills only from Wikipedia's words, and the only US states it lists are New York, Nebraska, Florida and Georgia. The Gulf Coast, the south-west and \"extreme northeastern Siberia\" are named in the lines but not filled, and the 1903 Coues words fill no area. \"Not drawn\" can only mean \"not filled\" here, since the frame (177° W to 2° W) reaches the easternmost tip of Siberia.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Mainland_North_America/p2/s7",
+    "wp:lead/p1/s4",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Description/p6/s1",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “New York” is filled and listed under “Lives”, for these words of Wikipedia’s: “upstate New York”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f30570cd42fa7643f140a085d96557e160e6a2c0a7f92dfed3009b2bcea9690b",
+   "note": "\"expanded both its […]\" says the bird breeds and winters there, which carries \"Lives\". Upstate is a part of the state, filled whole under the stated clause.",
+   "rests_on": [
+    "wp:Mainland_North_America/p2/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Nebraska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nebraska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ddae44af0538832f3ea68cd9f2c28a0b23db5ec3c7fa3695b451583ae535b353",
+   "note": "The sentence calls Nebraska's Platte River Valley \"the most important […]\", with birds \"migrating through annually\". A migration stopover is not clearly living, breeding or wintering there, so it is unclear that it carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The United States is filled in parts only: the four states that the sentences name. Nebraska is filled whole for the Platte River at the edge of its Sandhills, New York whole for its upstate part. Canada is filled whole as one end of the range of a northern population, and Mexico whole as a land the birds migrate to.",
+   "key_sha256": "9ff02770b35d8d0bf3718ca9d4ce89bef8ce0ff0795e11d7782bbd543a1ef321",
+   "note": "The legend fills four states: Nebraska, New York, Florida and Georgia. Nebraska rests on \"the Platte River […]\" and New York on \"upstate New York\". Canada rests on \"a large and […]\" and Mexico on \"These migrate to […]\". The line describes these fills as the grounds give them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Mainland_North_America/p2/s7",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Of the United States only four states are filled; its Gulf Coast and its south-west, named in the lines below, are not drawn, nor is the far north-east of Siberia. The words of a 1903 book, in the small line below, fill nothing.",
+   "key_sha256": "eb1cf147a0db7b153ae43c5969b067700e6a196e301783dac2590d165f233d75",
+   "note": "The map's rule lists only Wikipedia's words: Lives Canada, New York, Nebraska, Mexico; All year Florida, Georgia, Cuba. No Gulf Coast states other than Florida, no south-western states and no Siberian area are filled, and the 1903 Coues words fill nothing. Florida lies on the Gulf but is filled for pratensis, so \"Gulf Coast not drawn\" holds loosely.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Mainland_North_America/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Description/p6/s1",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Nebraska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nebraska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b1df85c13b8538c717de1be51f70027ee0b0b01827479b56edf736eb644ab47a",
+   "note": "The sentence names the bird's habitat, \"such as […]\". That states the bird lives in a part of Nebraska, which under the rule's clause fills the state whole. The sentence speaks of the common name, but it does say this is the bird's habitat.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "From the early 2000s on it has spread northward, both where it breeds and where it winters; upstate New York is one place it has reached.",
+   "key_sha256": "447aee7c326cbb14f69dd68a1ce7b0cdc7a447d0a4f2c916673612c76d1cbb72",
+   "note": "The grounds say \"Since the early […]\" it has \"expanded both […]\". The line says the same in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Mainland_North_America/p2/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "The great flocks",
+   "key_sha256": "141dfa2b6d295e21f512ea99595f638a8f42a081d19e652ad659d654bd739ad5",
+   "note": "The grounds give \"up to 450,000 […]\" and \"In their wintering […]\". A title of \"The great flocks\" claims no more than these large gatherings and flocks.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. North America, named in the first line below, is filled only in the lands that sentences name: of the United States, four states. Its Gulf Coast and its south-west, named in the lines below, are not drawn, nor is the far north-east of Siberia. The words of a 1903 book, in the small line below, fill nothing.",
+   "key_sha256": "a67e42a0ab98de9ab1c502de1ea69534902ee69a58012ebe9c43fda55fc54af4",
+   "note": "The map's own words list New York, Nebraska, Florida and Georgia as the only U.S. states filled, so 'four states' holds. Neither the Gulf Coast, the Southwestern United States, Siberia nor anything from the 1903 book is among the filled lands. Whether the Nebraska sentence (on the bird's name) carries a fill is a question for the map item, not this note, which says only that the filled lands are ones that sentences name.",
+   "rests_on": [
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Mainland_North_America/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Description/p6/s1",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Mainland_North_America/p2/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part)",
+   "key_sha256": "d4844ca0f399da9a95d74a2e3fea7c016dd22ce89a962a831809270fa57b64c8",
+   "note": "The book's words are \"Temperate North America\". The line states the 7 Dec 2026 ruling that draws this as Canada and the United States (main part), and I judge by that ruling.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Temperate North America” Canada and the United States (its main part) are filled whole, by a ruling of the map’s owner, though the book calls the bird rare or irregular in the East and abundant in the West. Florida and Georgia stand under “All year”, with Cuba, and Mexico is filled as a land the birds migrate to: each for a sentence of Wikipedia’s.",
+   "key_sha256": "2082d17cf2faebc469a74beaa15d59405c489bd5bd07c661e3a9925d59bea500",
+   "note": "The line matches the legend: Canada and the US are filled under the ruling, the book says \"rare or irregular in the East … abundant in the West\", Florida, Georgia and Cuba are \"All year\" for \"Three subspecies are resident\", and Mexico is filled for \"These migrate to … Mexico\". Leaving out \"and some of South\" is only an omission.",
+   "rests_on": [
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “rare or irregular in the East except Florida and Georgia, abundant in the West and some of South”, and the map does not draw it: parts of the continent told by directions; Florida and Georgia, which the book sets apart, are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "723cc327fc8500b70d73706a4d5c26749a14fe6ad1ac6da65533f14e31d19017",
+   "note": "The map lists \"rare or irregular in the East except Florida and Georgia, abundant in the West and some of South\" as named but not drawn; these are directions. The book does set Florida and Georgia apart, and they are filled for the Wikipedia sentence on resident subspecies.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, for its words “Temperate North America” (the small line below). Florida, Georgia, Cuba and Mexico are filled for sentences of Wikipedia’s. The Gulf Coast and the south-west of the United States, named in the lines below, and upstate New York, in the last line, lie inside the filled land and are not marked on their own. The far north-east of Siberia, named in the first line below, is not drawn.",
+   "key_sha256": "2c214039454806d5e86fe387a2f1094cec2cbeee8b0178cf65b5a1cfaa4b8538",
+   "note": "The Gulf Coast (\"A. c. pulla […].\"), the Southwestern United States (\"These migrate to […] upstate New York all lie in the filled United States (main part). The \"extreme northeastern Siberia\" of the first line is not among the filled areas, and the 1903 book is correctly named.",
+   "rests_on": [
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:lead/p1/s1",
+    "range1",
+    "wp:Subspecies_and_evolution/p2/s1",
+    "wp:Description/p6/s1",
+    "wp:Subspecies_and_evolution/p2/s2",
+    "wp:Subspecies_and_evolution/p2/s3",
+    "wp:Mainland_North_America/p2/s7"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate North America”. The legend’s word rests on: the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part). The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5040386fb2ef0e988a8f192c4210d03d7f859831d08d37f98f0a0aacc8db8458",
+   "note": "\"Temperate North America\" does not itself name Canada, but the 7 Dec 2026 ruling draws it as Canada, and the book says the bird is found there (\"Lives\"). The book's \"rare or irregular in the East\" covers only part of the range, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate North America”. The legend’s word rests on: the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part). The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "378bc7934dc5dbc4fd882ad7393e6a4c128997882e1393396d00887b3a80247f",
+   "note": "Under the same ruling \"Temperate North America\" includes the United States (main part), and the book has the bird there. Its \"rare or irregular in the East\" and \"now hardly on the Atlantic coast N. of Florida and Georgia\" qualify only parts of it, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

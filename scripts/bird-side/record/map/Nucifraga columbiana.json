@@ -1,0 +1,84 @@
+{
+ "bird": "Nucifraga columbiana",
+ "fills": [
+  {
+   "area": "US-CO",
+   "kind": "breeds",
+   "words": "nests thus far known have been taken in Colorado and Oregon",
+   "fact": "map1"
+  },
+  {
+   "area": "US-OR",
+   "kind": "breeds",
+   "words": "nests thus far known have been taken in Colorado and Oregon",
+   "fact": "map1"
+  },
+  {
+   "area": "US-SD",
+   "kind": "lives",
+   "words": "the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho",
+   "fact": "map2"
+  },
+  {
+   "area": "US-WY",
+   "kind": "lives",
+   "words": "the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho",
+   "fact": "map2"
+  },
+  {
+   "area": "US-MT",
+   "kind": "lives",
+   "words": "the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho",
+   "fact": "map2"
+  },
+  {
+   "area": "US-ID",
+   "kind": "lives",
+   "words": "the Black Hills of S. Dakota, the National Yellowstone Park in Wyoming, the Bitter Root valley of Montana, and the Salmon River region of Idaho",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "British Columbia and western Alberta in the north to Baja California and central New Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "British Columbia and western Alberta in the north to Baja California and central New Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "British Columbia and western Alberta in the north to Baja California and central New Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Coniferous belt of the West",
+   "why": "a belt of forest in a region told by a direction, not a land; the book names no land here",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to northern Alaska, within the Arctic circle, S. to Mexico and Lower California, W. to the Coast Ranges, E. regularly to the eastern spurs and foot-hills of the Rocky Mts., as the Black Hills of S. Dakota",
+   "why": "limits (“N. to”, “S. to”, “W. to”, “E. … to”): the book says how far the range reaches each way, not that the bird lives all through Alaska, Mexico or Lower California; the Coast Ranges, the Rocky Mountains and the Black Hills are mountains and hills, not lands",
+   "fact": "nd2"
+  },
+  {
+   "words": "casually to Kansas, Nebraska, Missouri, and Arkansas",
+   "why": "the book says it comes there only casually: a straggler, not a bird that lives there",
+   "fact": "nd3"
+  },
+  {
+   "words": "from Arizona",
+   "why": "the start of a stretch (“from … to”). The words leave open whether the writer saw the bird in Arizona itself or names it only as where the stretch begins",
+   "fact": "nd4"
+  }
+ ]
+}

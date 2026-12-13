@@ -1,0 +1,1105 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the birds that can fly, this is one of the heaviest. It is big, holds its body level and stands on long, bare legs.",
+   "key_sha256": "74077e8c2689bd2afbafcfa71751ae6cb8fb996cd095f8fd17c319430aeba1a0",
+   "note": "The line matches \"a large bird […]\"; \"one of the heaviest\" keeps the hedge of \"among\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: about 1 m",
+   "key_sha256": "6d9c9d29cbdb0d064da1f726592129c7279a9dd303dc7067cb88d135c62d07cf",
+   "note": "The ground says \"stands at about […]\": the figure, unit, hedge and name all agree.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the bustards, only the great bustard and the Kori bustard are bigger. Where it is native, no other land bird is as large.",
+   "key_sha256": "0737ca7d82c0e708fc54b2ba5f23484f222e9fbf8ea8f708e7e26314b6464ece",
+   "note": "The line rests on \"smaller only than […]\" and \"the largest land […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book calls it a magnificent bird, one of the largest and finest of its genus.",
+   "key_sha256": "e2fbb5cfda377756677f17c5e498956d95fe5da5c64ec0563eefebec33198ff1",
+   "note": "Gould's book of 1831 says \"This magnificent bird is one of the largest and finest of its genus\", so the source and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You cannot mistake it: a black cap stands out against its pale neck and head. The brownish body carries a black patch with white spots.",
+   "key_sha256": "56ab52a64121c738d235b35dd7aba3f2b690c72dced4fc379b3c62b4b0e76534",
+   "note": "The line matches \"unmistakable with its […]\" and \"brownish with a […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s colour is a deep, sandy buff, and in the breeding season he wears a black band across the breast.",
+   "key_sha256": "50d4e3d95ae1a04b2b033304df6b096f42f6fa39ccd8d5a14fdab3ea72f6c999",
+   "note": "The line matches \"deep sandy buff […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is smaller, by nearly one third, an 1831 book says. The white of her neck and head is not pure, and her breast band is only a trace, is broken, or is missing.",
+   "key_sha256": "66ed15fa3e2a941b0d4fde38a649048520f283c9a6e1b7b953351dc112ec71ee",
+   "note": "The 1831 book says \"nearly one third less\", keeping the hedge \"nearly\". The article says \"not pure white\" and \"rudimentary, broken or absent\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book describes it: top of the head and crest jet black, neck white, rich brown above with small zigzag bars of black, and a large black band across the chest.",
+   "key_sha256": "3121634840c343bdfccd03ff38af68cae3d21b0d90f3d17c6540336c780e6ff2",
+   "note": "The line rests on the 1831 Gould text: \"top of the head and crest are jet black; the neck white; the upper surface ... rich brown ... barred with small zigzag lines of black ... a large black band across the chest\".",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "len1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book gives the body’s length in Latin, from bill tip to tail tip. It comes to four feet:",
+   "key_sha256": "14359d8066268b487f5631f92c22e5be2b92927948047e40b297504e032a40d2",
+   "note": "The book's Latin \"Longitudo corporis ab apice rostri ad apicem caudæ, ped. 4\" means body length from bill tip to tail tip, 4 feet, in the 1831 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in dry and half-dry grassland, in open country with thorny scrub, and in tall grass with fields here and there.",
+   "key_sha256": "e276e72ff41167809a19933d9a731a0f703e7844eb4390d9d4b52f2dade58974",
+   "note": "The line gives plainer words for \"arid, semi-arid […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps away from irrigated land.",
+   "key_sha256": "bced0500c629f25fe8e19825710f8b0ef877192a4a1f85f2f8ebaf1e5be5a907",
+   "note": "\"It avoids irrigated areas\" is carried by \"keeps away from irrigated land\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book has it from an observer’s accounts that the species lives in flocks of many birds, in wide and open country.",
+   "key_sha256": "593719bbbb348c49c5711d2ad1e329bae0eb4218f388da7cf02c54c4402245ee",
+   "note": "The 1831 Gould/Vigors book says that according to the observer's accounts it \"lives in flocks consisting of numerous individuals, inhabiting the wide and open country\". Source kind and year match.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals. Insects are what it likes best, beetles among them.",
+   "key_sha256": "d43bcf3fc839c349c9893e67ec879f33505aad72de2c9a3a4da948158685bf85",
+   "note": "\"omnivorous\" and \"prefers insects ... but also beetles […]\" carry the line. Leaving out that the insects are mainly Orthoptera is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grass seeds, berries, rodents and reptiles are on its menu too. The bustards of Rajasthan also hunt Indian spiny-tailed lizards.",
+   "key_sha256": "ea0279361c99fda8f090a5bd283330bfdbdfacda2a2878df9a2b3463e5972b94",
+   "note": "\"also consumes grass […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On farmland it takes crops such as millets, the pods of legumes and groundnuts that lie uncovered.",
+   "key_sha256": "1436b33ffad33fbc9abb32b436beaf0b23b3ea0861242b5aa12d8a13b69886d5",
+   "note": "\"In cultivated areas […]\" matches, with \"such as\" kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "d55bc40c3b293a76d9010d33ffe52fd440338ee39ebdc146e4dbbd84e5440acd",
+   "note": "\"The female lays […]\" gives 1 egg.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s7"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is only a scrape on the ground, with no lining.",
+   "key_sha256": "1bcaa302f94b0389c2ee8bd62c8de8613c98033730e42d0de96720e0cd1fe96b",
+   "note": "\"an unlined scrape […]\". Here \"only\" means merely a scrape and adds no claim.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s7"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book says it appears to sit on its egg on the naked earth; the egg is oval and olive brown, with dim spots of a darker shade.",
+   "key_sha256": "e8d28ecfaeb69a75c5098debaaaf0b58325fecc6d6f74e500b8edfc98bc487a7",
+   "note": "The 1831 book says \"It appears to incubate on the naked earth, the egg being oval, of an olive brown with obscure spots of darker brown olive\". The hedge \"appears\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female alone sits on the egg and cares for the young.",
+   "key_sha256": "49df5fe902513aaa92f6b921b31a90f05769b393a0f30c9b8e4fec1a50ed1637",
+   "note": "\"Only the females […]\" carries \"the female alone\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s8"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She may fly in zigzags with dangling legs, a show meant to distract.",
+   "key_sha256": "06521dd4788a10633944aca414d2f75b6c9175bfd35c329adce1c2951c67c758",
+   "note": "\"Females may use […]\": the line keeps \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s10"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the months from March to September.",
+   "key_sha256": "09dea502fc109b1121b29b66febda14299ab1f87cfeb4c90eefe1d655b6a1382",
+   "note": "The grounds say \"Breeding occurs between […]\", which the line restates.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court a female, the male blows up a pouch in his throat until a big, wobbly bag seems to hang from his neck.",
+   "key_sha256": "b997c29d8dec5cfd835666a2be8dfefa869d9e85b433e5a5e0133f7a04a9921c",
+   "note": "The grounds say the male \"inflates […]\" during courtship display; \"seems to hang\" keeps \"appears\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book notes that the male has a throat pouch.",
+   "key_sha256": "a4cfee54f1dc91592b30dfd41abab1301307d35b5d761ed427c9837e199ed81c",
+   "note": "The 1831 book by Gould and Vigors says \"The male possesses the gular pouch\"; the source kind and year are right.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "call",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far his booming call may be heard: nearly 500 m",
+   "key_sha256": "1d64691328f794b6d39bae4709a75aa09f8aa12f74dcd16bb7d28ecd6ccc36f1",
+   "note": "The grounds say the call \"may be heard […]\"; the line keeps the number, the unit, \"may\" and \"nearly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s6"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it keeps to itself. In winter it gathers in small flocks.",
+   "key_sha256": "fbb442cfe373886ccbb19c66090111803b8d6f28e153c21381ddf5fe685e78f6",
+   "note": "The grounds say \"During the breeding […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males fighting over territory may strut side by side, leap at one another legs first, and come down to lock the rival’s head under their neck.",
+   "key_sha256": "5891873541a768ecce2303505223cf52601e9c417028b31af2bb072e18cc5667",
+   "note": "The grounds say fights \"may involve strutting […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pakistan is filled whole, though its sentence names only the east. Andhra Pradesh is filled whole for a sentence that speaks of isolated pockets there.",
+   "key_sha256": "7c05843a95d12b82a0b610a7e8152f4673379758740554edacdcb12fd0a92207",
+   "note": "The legend fills all of Pakistan for \"eastern Pakistan\" and all of Andhra Pradesh for the sentence's \"isolated pockets in […]\"; the line describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It used to be found widely across Pakistan and India. Today it is left only in scattered pockets of six Indian states; Rajasthan’s are shared with Pakistan.",
+   "key_sha256": "11383b54c95ed68c08fd180568c493c998ce18d473a6e81221928ae748dd1692",
+   "note": "In \"Rajasthan (shared with Pakistan)\" it is unclear whether the parenthesis belongs to Rajasthan alone or to the whole list. Another ground also says it occurs today in only five states and leaves out Andhra Pradesh, so \"six Indian states\" is not plainly carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "gone",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of its old range it is gone from: 90%",
+   "key_sha256": "129a86382a8f2aeb2bbab9e3ca20fed6dbabcda236f6425f00e4697c67919eb6",
+   "note": "The grounds say \"It has been […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book had its specimen from the high lands of the Himalaya, and says Lieutenant-Colonel Sykes saw the bird in plenty in “the country of the Mahrattas”.",
+   "key_sha256": "ef6673f02a7531ce9439035e4091adb6e0623a214677e09022166c55b9ab9692",
+   "note": "The 1831 book says the specimen \"was brought from the high lands of the Himalaya\" and that \"Lieut. Col. Sykes noticed it abundantly in the country of the Mahrattas\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2011 the Red List has counted it as Critically Endangered.",
+   "key_sha256": "4e8ff2ecbd654cff9bf18dffd98558f1e68bedb08210a3d4926ad7bf4f713cce",
+   "note": "The ground reads \"listed as Critically […]\", and the line says exactly that.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "pop-2011",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated in 2011: 250 birds",
+   "key_sha256": "14f3fedbd82af045f6fba755726a3a21439dbda8c2bc92a2331406b408700931",
+   "note": "The ground reads \"reduced from an […]\". The number, the year and the hedge \"estimated\" all match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "pop-2018",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated in 2018: as few as: 150 birds",
+   "key_sha256": "5bffbcf95a8510a38acc8330735de72e665bb875836145557098142fe074d8db",
+   "note": "The ground reads \"as few as […]\". The line keeps both \"as few as\" and \"estimated\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting and the loss of its habitat are the main threats. In the past people hunted it heavily, for its meat and for sport.",
+   "key_sha256": "3b1b1437f37403f38488f37e321bbd9a1f9d0ec03fc3c75e8b1cb93ce7a45eef",
+   "note": "The ground reads \"The main threats […]\" and \"In the past […]\". The line only leaves out that poaching may continue, which is allowed.",
+   "rests_on": [
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today, roads and power lines in the desert are a threat too: they lead to deaths by collision.",
+   "key_sha256": "f4de5ed6367a88c40760f4ec85dadc3659b283b330e402621ba71f0bc91f340e",
+   "note": "The ground reads \"Current threats ... include ... roads and electric […]\". The line keeps the desert setting and the collision deaths.",
+   "rests_on": [
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Indian law protects it: the Wild Life (Protection) Act of 1972.",
+   "key_sha256": "00db175974555f3d6fd7b7cf731b89db3d26d569021659b671e604ebb265131c",
+   "note": "The ground reads \"protected under the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nine chicks were successfully incubated in 2020, a world record. Two breeding centres saw eight chicks hatch in March and April of 2025.",
+   "key_sha256": "7727659550a4299ce7bcdd3d88724e2627c72436ea32bbdb4bfe3d2e4aa290d1",
+   "note": "The grounds read \"In 2020, nine […]\" and \"In March and […]\". That is two centres, matching the line.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bustard was once a candidate to be India’s national bird, strongly backed by the Indian bird expert Salim Ali.",
+   "key_sha256": "c46740d4ed32d38255e2ad11f63ca2577205ca7d9d2c0e12d8635b3b6d408f30",
+   "note": "The ground reads \"was a proposed […])\". \"Bird expert\" is a plainer word for ornithologist.",
+   "rests_on": [
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lost to the Indian peafowl; at least one reason was the risk of a misspelling.",
+   "key_sha256": "83c7330121cc209e9ddd41c0d3afc296f92248567240d6b35798179bdc5cd3fe",
+   "note": "The ground reads \"dropped in favour […]\". The line keeps the hedge \"at least one reason\".",
+   "rests_on": [
+    "wp:In_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is said that a hen in danger carries her young chicks under a wing.",
+   "key_sha256": "4ca0f451d1156dc68b7ca02a06ac3b1f767f7c516f4823a43170e3d6767d054b",
+   "note": "The ground reads \"When threatened, hens […]\". The line keeps the hedge \"is said\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunters found this wary bird hard to get near: they had to stalk it with care, sometimes with covered bullock carts.",
+   "key_sha256": "488f8f682c99db648c251418038451ef6b3516ffcd6f8989745139da02294bb6",
+   "note": "The source says the bird was 'cryptic and wary', a 'challenge for […]'. The line keeps the 'sometimes'.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then came the Jeep, and chasing the birds down in their open, half-desert home became extremely easy.",
+   "key_sha256": "db4c22245731b9ddc7bc8670e3b93a616e0904909c736a4e2df61810f16dc81c",
+   "note": "The source says 'The invention of […]'. 'Half-desert' is a plain rendering of 'semi-desert'.",
+   "rests_on": [
+    "wp:In_culture/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Maharashtra it is called hoom, a name that comes from its low, booming call.",
+   "key_sha256": "e3c8dc621932fb227f91afbebbcc36d9f4287f985c1ac13431fbe7b99dc1731b",
+   "note": "The source says 'The name hoom […]'. The line matches it.",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some other regions call it Gaganbher or Gurayin, because others of its calls resemble thunder or a tiger’s roar.",
+   "key_sha256": "4df52e900f67d9e937fdedb39da7270bff2cc9945fd70d97ecbe0e6b34059dba",
+   "note": "The source says 'known in some […]'. 'Regions' for 'parts' adds nothing.",
+   "rests_on": [
+    "wp:In_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book heads its account Otis nigriceps; today’s scientific name is Ardeotis nigriceps. The bird is also called the Indian bustard.",
+   "key_sha256": "a5e5c5d15208c4a853c436c79e36f3270fd1c49516c9b530b31ae70281e2e3a5",
+   "note": "Gould's 1831 book is headed 'OTIS NIGRICEPS', and the article gives 'The great Indian […]'. The kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a box of measurements, which this page does not cite. Read for it: Wikipedia, “Great Indian bustard”, the revision of 5 December 2026: a box under the heading “Measurements”, in its section Description, has a row for the weight of the male and of the female; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Gould (the descriptions by N. A. Vigors), 1831, the bird’s account: no weight. Wikidata, item Q864359, revision 2538999165: one mass, 145 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "33bbc9c1c26eaebb599624c2fa276e0b71683f724581042924d77cf4941f44e5",
+   "note": "The article's weight stands only in the 'Measurements' box under Description (Weight ♂ 8–14.5 kg, ♀ 2.5–6.75 kg); no sentence gives a figure ('among the heaviest […]' is none). Wikidata has only a 145 gram birth weight, and Gould gives no weight."
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Great Indian bustard”, the revision of 5 December 2026: no sentence, list, table or caption gives one; its box of measurements has a row “Wing” (614–762 mm for the male), the length of one wing and not the spread of both. Wikidata, item Q864359, revision 2538999165: no wingspan. Gould (the descriptions by N. A. Vigors), 1831, the bird’s account: the length of the body alone, in a line of Latin.",
+   "key_sha256": "47a35e5f260e7d06e23976771174d1e17c8e9ba902fa9a3598309c744f6a6812",
+   "note": "No sentence, list, table or caption gives a wingspan, and the box row 'Wing ♂ 614–762 mm' is the length of one wing. Wikidata lists no P2050 statement, and Gould gives only 'Longitudo corporis … ped. 4'."
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a snake for “reptiles”. The words are Wikipedia’s.",
+   "key_sha256": "90bbfad98f488cc7130a2085fd1e0e5aa42de04671c6c62eba41d9344e0d9459",
+   "note": "The words 'insects' and 'reptiles' are Wikipedia's ('It prefers insects…', '…rodents and reptiles'). Both pictures were judged 'stand-in', so a beetle and a snake standing for them is a fair account.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the high lands of the Himalaya”, and the map does not draw it: a range of mountains, and the book says only that its specimen was brought from there.",
+   "key_sha256": "465df326ada0ec61acaf76dd89eee23f8a0c4a9245aca4ae3acba0a84daa77bf",
+   "note": "A range of mountains gives no ground for a fill, so leaving it off is right. But the book's 'it is by no means confined to that locality' implies the bird is found there too, so 'says only that its specimen was brought from there' may say less than the book does.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the country of the Mahrattas”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "98e03ad1f3672b6817b545f09af19bff62dbbdbb8a2d72c72d79e132650e9dce",
+   "note": "The item's grounds do not give the names of the map's set, so I cannot check 'no area of the map's set has that name'. 'The country of the Mahrattas' may be an older name for an area such as Maharashtra, if the set holds one.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Six states of India are filled whole, though the bird is left only in scattered pockets of them (first line below); India itself is not filled whole. Pakistan is filled whole for its east, named among the chief breeding grounds. The 1831 book’s high lands of the Himalaya and country of the Mahrattas are not drawn.",
+   "key_sha256": "388a998b931d3cca02086bd96ca2e2d5f1afeb059e9ca44c2893f86b79bd398f",
+   "note": "The note matches the grounds. 'restricted to isolated […]' gives the six states and 'The major areas […] … eastern Pakistan' gives Pakistan's east; the map lists the book's two places as not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s3",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Rajasthan”, “Karnataka”, “Maharashtra […]” are filled and listed under “Lives”, for these words of Wikipedia’s: “Rajasthan, Karnataka, Maharashtra […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9d273eebcc7947b0783e0936ac2a2d580e7d373ad1b16109ffc814d321ce14f",
+   "note": "'Today, the great […]' names all five as present places of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andhra Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Andhra Pradesh”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bfdb19485f65bbf18f965f4f3035b40d1642832d05e6d5814942bbee2e435b58",
+   "note": "'Today the bustard […] …' says the bird lives there now, if only in parts of the state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6de5929bd9e75a339e9a5041198c7f02b1159953d5f1b8e4cb3fc846424205d5",
+   "note": "'The major areas […] … eastern Pakistan' says the bird is present, breeding, in a part of Pakistan, which carries 'Lives'. Only the east is named, and the page's rule fills the whole land for a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f4509099292446f3f39710666c66fcb328b92476bd75dfcdac80e8c35001572d",
+   "note": "'It is critically […]' states the same status and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4982c83d6537fa14dd60a2fb31e1a5592d8acf4efb475a2c95e35792bc6632c9",
+   "note": "The sentence speaks of range loss and a 2008 population estimate. It states no Red List status.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f136a7b13b62adc4d1f0934a912770e45f89dccb5790e5e7717e5e4cfbc13e77",
+   "note": "The sentence speaks only of threats to the eggs from ungulates and crows. It states no status.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s9"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3cc672170eed531c2c593433db499255c495aa46c6372c1c754e627b832e4a93",
+   "note": "'critically endangered in Pakistan' describes the bird's state in one country. It is no other Red List status and gives no newer year.",
+   "rests_on": [
+    "wp:Threats/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A heavyweight that flies",
+   "key_sha256": "ffe9d81bd36602fb8420e47074344fec5f6a619705cf315bf9d9375da30e2646",
+   "note": "'among the heaviest […]' carries 'A heavyweight that flies'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "274c2a457d6034af60196fe0dea5edb30c37b7a8bb47db0f327c8a87ad621479",
+   "note": "What stands under the title is size (the female 'nearly one third less', a body length of 'ped. 4') and plumage. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "look1",
+    "look2",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label \"On the game card, the nest is:\" stands over \"ground\", and the card prints \"nest: ground\". It claims nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It used to be found widely across Pakistan and India. Today it is left only in scattered pockets, in Rajasthan, Gujarat, Maharashtra, Madhya Pradesh, Karnataka and Andhra Pradesh.",
+   "key_sha256": "302ae8f057b40f5befece13fa13b8a619fe3bd8124ad9a2beed4a712142e9b7a",
+   "note": "\"formerly widespread in […]\" and \"restricted to isolated […]\" carry the line. Leaving out \"(shared with Pakistan)\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the high lands of the Himalaya”, and the map does not draw it: a range of mountains, not a land; no area of the map’s set has that name.",
+   "key_sha256": "481b823da9750baf22eaf55542385a5e725e3ad776f9cc4c9c9a7ee59b6e5415",
+   "note": "The book says the specimen \"was brought from the high lands of the Himalaya\". That is a mountain region, not a land of the map's set, and the map's rule lists it as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the country of the Mahrattas”, and the map does not draw it: it names the country of a people, not a land of the map’s set; that it is the same land as today’s state of Maharashtra, whose name is like theirs, the book does not say.",
+   "key_sha256": "0509d3ee42c547b8ebdb1c33b45438fba171aa61d3b0330b4c3568dbe19ed3ea",
+   "note": "The book says only that Sykes \"noticed it abundantly in the country of the Mahrattas\". It does not say this is the land of Maharashtra, and the map lists it as not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Six states of India are filled whole, though the bird is left only in scattered pockets of them (first line below); India itself is not filled whole. Pakistan is filled whole for its east, named among the chief breeding grounds. The 1831 book’s high lands of the Himalaya and country of the Mahrattas are not drawn.",
+   "key_sha256": "f4aedac9510c2b5cad6019addd8f55c46f1d8c698024326552da2afbf5038304",
+   "note": "The map's \"Lives\" list holds the six states and Pakistan, not India. Pakistan rests on \"The major areas […] ... eastern Pakistan\", and the six states on \"restricted to isolated pockets\". The two 1831 names are listed as \"not drawn\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s3",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Pakistan is filled whole, though its sentence names only the east. Andhra Pradesh is filled whole for a sentence that speaks of isolated pockets there.",
+   "key_sha256": "d23f2021a99f2f895a4c7e9690c1a95b133635ac866e93f18ecb04001c7a613c",
+   "note": "The legend fills Pakistan for “eastern Pakistan” and fills Andhra Pradesh whole for the “isolated pockets in […]” sentence. The line reports this as it stands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Six states of India are filled whole, though the bird is left only in scattered pockets of them (first line below); India itself is not filled whole. Pakistan is filled whole for its east, named among the chief breeding grounds. The 1831 book’s high lands of the Himalaya and country of the Mahrattas are not drawn.",
+   "key_sha256": "94f2c1cb3fa715f10289219f0fc6bc613c03699088590399de6b5794ea0b4c0c",
+   "note": "The map fills the six states under Lives, and the article says the bird is “restricted to […] them. Pakistan is filled for “eastern Pakistan” from “the major areas […]”, and the map draws neither the 1831 book’s “high lands of the Himalaya” nor “the country of the Mahrattas”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the areas “Gujarat”, “Karnataka”, “Madhya Pradesh”, “Maharashtra” and “Rajasthan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2dd43fdc3d4b1a523aa7fb83dc9cda09b0dac135cdf0c1dc865abb48a29f513",
+   "note": "“Today, the great […]” names each state as a place where the bird is found, with no hedge. That carries the Lives fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book calls it a magnificent bird, one of the largest and finest of its genus.",
+   "key_sha256": "fc3237f6a838dd081792c76a852dd0c040255b1ead3c82120b23e9f47acd93e0",
+   "note": "The book says \"This magnificent bird is one of the largest and finest of its genus\", which the line repeats.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The female is smaller, by nearly one third, an 1831 book says. The white of her neck and head is not pure, and her breast band is only a trace, is broken, or is missing.",
+   "key_sha256": "940751d7e34f1b9c59608c774cec148eb4bfbb57289ce3896252f40b6a9618b5",
+   "note": "The book says \"nearly one third less\", which the line gives with its hedge. Wikipedia says the female's head and neck […] \"rudimentary, broken or absent\"; the line keeps these as Wikipedia's words and not the book's.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "look3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book describes it: top of the head and crest jet black, neck white, rich brown above with small zigzag bars of black, and a large black band across the chest.",
+   "key_sha256": "f61d76cca256a61ef72a5f78d4b04bb9cf45452b7c0ed95d82f225f32049e8fc",
+   "note": "The book has \"top of the head and crest are jet black; the neck white; the upper surface ... rich brown ... barred with small zigzag lines of black\" and \"a large black band across the chest\"; the line keeps all of these.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "len1",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book gives the body’s length in Latin, from bill tip to tail tip. It comes to four feet:",
+   "key_sha256": "1c88997f88df1eefcfca69295f4b44d3c0a7593102a7f00ae6d42128462b3557",
+   "note": "\"Longitudo corporis ab apice rostri ad apicem caudæ, ped. 4\" is a body length from bill tip to tail tip of 4 feet, in Latin.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book has it from an observer’s accounts that the species lives in flocks of many birds, in wide and open country.",
+   "key_sha256": "88802819103cde901b5f6bf71f58f3f58a720372256460f4307302364d3f499f",
+   "note": "The book says, \"According to the accounts furnished by this ... observer\", that it \"lives in flocks consisting of numerous individuals, inhabiting the wide and open country\"; the line matches.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book says it appears to sit on its egg on the naked earth; the egg is oval and olive brown, with dim spots of a darker shade.",
+   "key_sha256": "fc5aaf582b47bfc686bca7d345ceceec028179c504c4a12030cb83f746ee0f34",
+   "note": "The book says \"appears to incubate on the naked earth\", with an egg \"oval, of an olive brown with obscure spots of darker brown olive\"; the line keeps the hedge \"appears\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book notes that the male has a throat pouch.",
+   "key_sha256": "93741ed8a51718c1fc1e8f7943e1b22786d87eb000032f87d934a761f8fb7d58",
+   "note": "The book says \"The male possesses the gular pouch\"; the line leaves out the comparison with Otis tarda, which is no fault.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book had its specimen from the high lands of the Himalaya, and says Lieutenant-Colonel Sykes saw the bird in plenty in “the country of the Mahrattas”.",
+   "key_sha256": "61e9a0c9783c7fc8cf4daa28047d8d939ffd44d8bec32d82b5799336e65ad247",
+   "note": "The book says the specimen \"was brought from the high lands of the Himalaya\" and that Sykes \"noticed it abundantly in the country of the Mahrattas\"; the line says the same.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book heads its account Otis nigriceps; today’s scientific name is Ardeotis nigriceps. The bird is also called the Indian bustard.",
+   "key_sha256": "971472bb34d92a81a0216debb677dbeb40f2c895e0122558fa1fc81893a51065",
+   "note": "The book's heading is \"OTIS NIGRICEPS.\" Wikipedia gives \"great Indian bustard […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Six states of India are filled whole, though the bird is left only in scattered pockets of them (first line below); India itself is not filled whole. Pakistan is filled whole for its east, named among the chief breeding grounds. The 1831 book’s high lands of the Himalaya and country of the Mahrattas are not drawn.",
+   "key_sha256": "2920269ce3bb999c25f100d87e50d6e45d79703f9452a7bce949f8af1fca218e",
+   "note": "The map lists the six states named in \"restricted to isolated […]...\" and does not list India. Pakistan is filled whole for \"eastern Pakistan\" among the \"major areas […]\", which T11 allows when the line says so. The book's Himalaya highlands and \"country of the Mahrattas\" are not drawn, as T7 rules.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "A heavyweight that flies",
+   "key_sha256": "9538717adbc0ae97c03a46dd234ec597d2705734cd192a52d78f6282473152a5",
+   "note": "The title rests on \"among the heaviest […]\". It claims nothing beyond what the part beneath it says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardeotis nigriceps",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "102095cbdb03c03a997a3a46c162d7555706aad518b7da935ab4fb5a8cf3bfcb",
+   "note": "The part beneath gives plumage (black cap, sandy buff, breast band) and size (female \"nearly one third less\", length \"ped. 4\"). The title \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "look1",
+    "look2",
+    "size1",
+    "size1"
+   ]
+  }
+ ]
+}

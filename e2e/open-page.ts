@@ -18,6 +18,10 @@ import { expect } from './fixtures'
 // that name an upscaler, and, with the place of every part of the sheet, before the credit has come
 // and after it, for every bird that has the part about the bird and a plate, in every language at
 // 320px and in English at every width the tests open. No number differed.
+// Since a page waits for its credit (13 Dec 2026) a page that is shown with its credit holds no
+// room where something follows its plate, on either road, and only a page that was shown before its
+// credit came holds one. A test that holds a credit to that room reads it with credit-room.ts,
+// from the stylesheet's rule for such a page, which is the same on either road.
 //
 // For the texts of the part about the bird it was (11 Dec 2026): every marked text of the part, with
 // what its element says of its language, was read for every bird that has the part, in a made-up

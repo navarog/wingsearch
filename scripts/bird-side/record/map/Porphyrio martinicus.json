@@ -1,0 +1,83 @@
+{
+ "bird": "Porphyrio martinicus",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "in the Floridas",
+   "fact": "map1",
+   "why": "“a constant resident in the United States, although peculiar to our southern districts, where I have met with it at all seasons”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-AL",
+   "kind": "lives",
+   "words": "the lower parts of Alabama",
+   "fact": "map2"
+  },
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "in Lower Louisiana",
+   "fact": "map6"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "as far as Texas, where it breeds",
+   "fact": "map3"
+  },
+  {
+   "area": "US-GA",
+   "kind": "lives",
+   "words": "The southern portions of Georgia are also furnished with it",
+   "fact": "map4"
+  },
+  {
+   "area": "US-SC",
+   "kind": "lives",
+   "words": "in South Carolina it is rare",
+   "fact": "map7",
+   "why": "the book calls the bird rare in South Carolina; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+   "why_fact": "map7w"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "all-year",
+   "words": "parts of Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "all-year",
+   "words": "coast of Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "all-year",
+   "words": "Caribbean",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Beyond the Carolinas eastward, it is only met with as an accidental straggler",
+   "why": "beyond that limit the book knows the bird only as a straggler, and “the Carolinas” stand here as the limit",
+   "fact": "nd2"
+  },
+  {
+   "words": "ascends the Mississippi beyond Memphis, where indeed it is but rarely seen; but between Natchez and the mouths of the great river",
+   "why": "a river, with two towns on it as limits; the Mississippi is here the river, not the state of that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "from Texas to South Carolina. Stragglers are seen as far as Massachusetts. Up the Mississippi to Memphis",
+   "why": "the two ends of a stretch (“from … to …”), a state where only stragglers are seen, and a river up to a town",
+   "fact": "nd4"
+  }
+ ]
+}
