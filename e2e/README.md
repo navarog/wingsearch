@@ -6178,22 +6178,23 @@ npm run build-pages
 npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
 ```
 
-[visual-diff.mjs](visual-diff.mjs) shoots the same fourteen views in both builds,
+[visual-diff.mjs](visual-diff.mjs) shoots the same views in both builds (`VIEWS` in the script is the list),
 one after the other in one browser,
 and writes `visual-diff/index.html` (base, head and the changed pixels side by side),
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
 Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
-"0 of 14 views changed" means those fourteen screens are identical, not that nothing changed.
+A summary that says that none of the views changed means that those screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
 A view that still differs is shot again, up to three times, and the closest pair is kept, because the fitted text in a card occasionally settles one size smaller.
-Comparing a build with itself reports 0 of 14 views changed.
+Comparing a build with itself reports that none of the views changed.
 Two of the views are the daily puzzle with an empty game, at both sizes: the puzzle is the one of the day the pictures are taken on, in both builds, and the sheet a newcomer is shown is closed first.
+The last two are the open list of the bonus cards field, at both sizes: the filters are shown and the field is pressed, and the list is shot as it opens, its first rows.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the fourteen views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
+None of the views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

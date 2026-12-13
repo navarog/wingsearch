@@ -4249,7 +4249,7 @@ npm run preview   # then http://localhost:8080/wingsearch/
 
 **Visual comparison.**
 On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
-which screenshots fourteen fixed views in both,
+which screenshots a fixed list of views in both,
 in the same browser,
 and prints the changed-pixel share per view in the job summary,
 with side-by-side images in the `visual-diff` artifact.
