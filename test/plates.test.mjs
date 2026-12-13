@@ -1539,6 +1539,31 @@ test('no plate the review left out is shipped, and every one left out says why',
 /** Whether a plate is held back for the reason the review dropped its bird's first file for: held back, and not to be looked at again. */
 const heldForTheDrop = (id, lines = held) => id in lines && !/^The plate is to be looked at again\./.test(lines[id].why)
 
+// Every file the review dropped was one of Wikimedia Commons, and the record of a bird it dropped is not of that file.
+// It is of a leaf of a book at the Internet Archive, or of another file of Wikimedia Commons than the dropped one.
+// Which file was dropped is known in one of two ways. For a card whose record was the dropped file until another
+// print took its place, the first import's list has the file (LEFT_THE_FIRST_IMPORT), and the card's line under
+// "drop" names it in brackets. For a card whose dropped file was never the card's record, the card's line under
+// "drop" has the file's name under `file`: the review's words name no file, and three of its lines name another
+// file in brackets than the one that was dropped (an untouched scan that exists). Such a card is none of the first
+// import's. The file was dropped for this card: where another bird leads on it, it can be that bird's plate, as
+// the file that was dropped for the New Zealand Scaup (card 533) is the Blue Duck's (card 524).
+const PICTURE_FILE = /\.(?:jpe?g|png|tiff?|gif)$/i
+const anotherScanProblems = (id, bird, plate, dropLine, left = LEFT_THE_FIRST_IMPORT, firstImport = FIRST_IMPORT) => {
+    if (plate.source.name === ARCHIVE) return []
+    const was = left.find(entry => entry.id === id)
+    if (was) {
+        return [
+            ...(plate.scan.file === was.kept.file ? [`${id} ${bird}: the record is of the file that was dropped`] : []),
+            ...(dropLine.why.includes(`(${was.kept.file})`) ? [] : [`${id} ${bird}: the line under "drop" does not name the file that was dropped`]),
+        ]
+    }
+    if (firstImport.includes(id)) return [`${id} ${bird}: not another scan: the card is one of the first import, whose record was the file that was dropped`]
+    const file = dropLine.file
+    if (typeof file !== 'string' || !PICTURE_FILE.test(file)) return [`${id} ${bird}: not another scan: the line under "drop" does not name the file that was dropped, under \`file\``]
+    return plate.scan.file === file ? [`${id} ${bird}: the record is of the file that was dropped`] : []
+}
+
 test('a bird the review dropped has a record only for another scan, and the hand review says why that one is taken', () => {
     assert.ok(Object.keys(again).length > 0)
     for (const [id, entry] of Object.entries(again)) {
@@ -1546,15 +1571,8 @@ test('a bird the review dropped has a record only for another scan, and the hand
         assert.equal(entry.bird, decisions.drop[id].bird, id)
         assert.ok(entry.why?.trim().length > 20, `${id} ${entry.bird}: no reason`)
         assert.ok(everything[id], `${id} ${entry.bird}: under "again" and without a record`)
-        // Every file the review dropped was one of Wikimedia Commons: the record is not of that file. It is of a leaf of
-        // a book at the Internet Archive, or, for a card whose record was the dropped file until another print took
-        // its place, of another file of Wikimedia Commons than the one the first import had for the card.
-        const was = LEFT_THE_FIRST_IMPORT.find(plate => plate.id === id)
-        if (everything[id].source.name !== ARCHIVE) {
-            assert.ok(was, `${id} ${entry.bird}: not another scan`)
-            assert.notEqual(everything[id].scan.file, was.kept.file, `${id} ${entry.bird}: the record is of the file that was dropped`)
-            assert.ok(decisions.drop[id].why.includes(`(${was.kept.file})`), `${id} ${entry.bird}: the line under "drop" does not name the file that was dropped`)
-        }
+        // The record is not of the file that the review dropped (above).
+        assert.deepEqual(anotherScanProblems(id, entry.bird, everything[id], decisions.drop[id]), [])
         // "Held back for that" is said of the plates that are, and of no other.
         assert.equal(/held back for that/.test(entry.why), heldForTheDrop(id), `${id} ${entry.bird}: held back, or not`)
     }
@@ -1567,6 +1585,37 @@ test('a bird the review dropped has a record only for another scan, and the hand
     assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The plate is to be looked at again. Its cut at the wing.', seen: 'Its cut at the wing.' } }), false)
     assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'The cut loses the bird.' } }), true)
     assert.equal(heldForTheDrop(inPack, { ...held, [inPack]: { why: 'It was said once that the plate is to be looked at again.' } }), true)
+    // A file that a line under "drop" names as the dropped one is not the file of that card's record, with a line
+    // under "again" or without one.
+    for (const [id, entry] of Object.entries(decisions.drop)) {
+        if (!('file' in entry)) continue
+        assert.match(entry.file, PICTURE_FILE, `${id} ${entry.bird}: the line under "drop" names no picture file under \`file\``)
+        assert.notEqual(everything[id]?.scan.file, entry.file, `${id} ${entry.bird}: the record is of the file that the review dropped`)
+    }
+    // The rule is tried on a made-up record of a card whose dropped file was never a record of the pack: the
+    // Black-Necked Stilt's (card 39), whose line names the survey's file of the bird.
+    const stilt = decisions.drop['39']
+    assert.match(stilt.file ?? '', PICTURE_FILE, 'the line of card 39 under "drop" names the file that was dropped')
+    assert.ok(!FIRST_IMPORT.includes('39') && !LEFT_THE_FIRST_IMPORT.some(entry => entry.id === '39'), 'card 39 was no card of the first import')
+    const commons = file => ({ source: { name: 'Wikimedia Commons' }, scan: { file } })
+    // another file of Wikimedia Commons than the dropped one passes, and so does a leaf of a book
+    assert.deepEqual(anotherScanProblems('39', stilt.bird, commons('Another print of the bird.tif'), stilt), [])
+    assert.deepEqual(anotherScanProblems('39', stilt.bird, { source: { name: ARCHIVE }, scan: {} }, { why: stilt.why }), [])
+    // a record of the dropped file itself
+    assert.deepEqual(anotherScanProblems('39', stilt.bird, commons(stilt.file), stilt), ['39 Black-Necked Stilt: the record is of the file that was dropped'])
+    // a line under "drop" that names no file, or something that is no picture file
+    assert.deepEqual(anotherScanProblems('39', stilt.bird, commons('Another print of the bird.tif'), { bird: stilt.bird, why: stilt.why }),
+        ['39 Black-Necked Stilt: not another scan: the line under "drop" does not name the file that was dropped, under `file`'])
+    assert.match(anotherScanProblems('39', stilt.bird, commons('Another print of the bird.tif'), { ...stilt, file: 'the plate the stilt shares with an avocet' }).join('\n'),
+        /does not name the file that was dropped, under `file`$/)
+    // a card of the first import cannot come in this way: its record was the dropped file, and the list of the plates that left says so
+    assert.match(anotherScanProblems('39', stilt.bird, commons('Another print of the bird.tif'), stilt, LEFT_THE_FIRST_IMPORT, [...FIRST_IMPORT, '39']).join('\n'),
+        /not another scan: the card is one of the first import/)
+    // and a card that left the first import is held as before: by the file the first import had, named in brackets
+    const vulture = LEFT_THE_FIRST_IMPORT.find(entry => entry.id === '32')
+    assert.deepEqual(anotherScanProblems('32', 'Black Vulture', commons(vulture.kept.file), decisions.drop['32']), ['32 Black Vulture: the record is of the file that was dropped'])
+    assert.deepEqual(anotherScanProblems('32', 'Black Vulture', commons('Another print.tif'), { why: 'Not the card\'s plate.' }),
+        ['32 Black Vulture: the line under "drop" does not name the file that was dropped'])
 })
 
 test('no scan is used for two birds', () => {

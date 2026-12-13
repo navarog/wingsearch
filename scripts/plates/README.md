@@ -3949,10 +3949,16 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   Topaz's, each of which was the card's
   record, held back, until another print took its place ("The plates of 10
   December 2026", above). No plate listed here may
-  be in the pack, and a bird listed here has a record only under `again`.
+  be in the pack, and a bird listed here has a record only under `again`. A line can name the file
+  that was dropped, under `file`, where that file was never the card's record: the review's words
+  stay as they are, and three of them name another file in brackets (an untouched scan that exists).
 - `again`: the birds under `drop` that have a plate after all, from a book at the Internet
-  Archive or, for the Black Vulture and the Crimson Topaz, from another file of Wikimedia Commons than the one the first
-  import had. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
+  Archive or from another file of Wikimedia Commons than the one that was dropped. For the Black
+  Vulture and the Crimson Topaz that is another file than the one the first import had. A bird
+  whose dropped file was never the card's record can have a record of another file of Wikimedia
+  Commons as well (answered on 12 December 2026): its line under `drop` then names the dropped
+  file under `file`, and the test fails on a record of that file, on a line that names no file and
+  on a card of the first import that comes this way. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
   plate, or of another plate. Each entry says why the reason for the drop does not hold for it
   (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
   its own; the leaf is as the library scanned it and no retouched copy; the plate is another one,

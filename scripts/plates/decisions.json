@@ -18,7 +18,7 @@
 
   "drop": {
     "32":  { "bird": "Black Vulture", "why": "Not the card's plate. This file of Wikimedia Commons (François-Nicolas Martinet - Histoire des oiseaux - Vautour du Brésil.jpg) was the card's record, held back, until 10 December 2026. Its page states Creative Commons Attribution-Share Alike 4.0 International in the words \"I, the copyright holder of this work, hereby publish it under the following license\", names that holder nowhere but as the account that put the file there, and says in its source field that the file comes from Gallica Digital Library. The plate itself stands on a ground, so such a file can be credited on that ground with the library, the account and the licence. The bird has another print of the same engraving that stands on a plain ground, and among pictures as good a plain ground comes before a file that carries a licence." },
-    "39":  { "bird": "Black-Necked Stilt", "why": "Another species leads: an avocet shares the plate and is as prominent as the stilt. The plate is also credited on Commons to the book's authors, not to an artist." },
+    "39":  { "bird": "Black-Necked Stilt", "why": "Another species leads: an avocet shares the plate and is as prominent as the stilt. The plate is also credited on Commons to the book's authors, not to an artist.", "file": "The game birds of California (Pl. 11) (6714573923).jpg" },
     "55":  { "bird": "Bullfinch", "why": "Licence ground not shown. The file comes from the 1905 edition of Naumann's Naturgeschichte, whose plates are by later artists; Commons names only the book's author and tags it PD-Japan / PD-1996." },
     "68":  { "bird": "Cerulean Warbler", "why": "The cut-out keeps a patch of paper from the scan at the top right." },
     "82":  { "bird": "Common Goldeneye", "why": "Pale bird lost with the paper: the drake's white flanks and breast are cut away with the background." },
@@ -40,10 +40,10 @@
     "264": { "bird": "Australasian Pipit", "why": "The cut-out keeps a grey patch of paper at the left, and the plate is shared with a fernbird." },
     "281": { "bird": "Count Raggi's Bird-of-Paradise", "why": "Licence ground not shown. The file page names no artist, and it dates the book between 1875 and 1888, so neither an artist's death year nor a publication more than 140 years ago can be read from it." },
     "290": { "bird": "Green Pygmy-Goose", "why": "The Commons file is a digitally enhanced copy from a stock-image site; a plate is shown as it is." },
-    "301": { "bird": "Korimako", "why": "Reads badly at card size: a faded watercolour whose plant leaves pale blotches behind the bird." },
+    "301": { "bird": "Korimako", "why": "Reads badly at card size: a faded watercolour whose plant leaves pale blotches behind the bird.", "file": "Kari Mako (Korimako) Mahurangi N.Z. by Charles Heaphy.jpg" },
     "305": { "bird": "Lewin's Honeyeater", "why": "The cut-out keeps the paper as a grey rectangle with a hard left and top edge." },
     "306": { "bird": "Little Penguin", "why": "Shared plate, and the same file is used for the crested penguin (703), which is the main bird." },
-    "307": { "bird": "Little Pied Cormorant", "why": "Another species leads: the main bird is a larger shag, the card's bird the small one behind it." },
+    "307": { "bird": "Little Pied Cormorant", "why": "Another species leads: the main bird is a larger shag, the card's bird the small one behind it.", "file": "Leucocarbo carunculatus, Microcarbo melanoleucos brevirostris.jpg" },
     "330": { "bird": "Red-Backed Fairywren", "why": "The cut-out keeps a line from the scan's edge at the right." },
     "345": { "bird": "Spotless Crake", "why": "The cut-out keeps a vertical line from the scan's edge, and the plate is shared with another crake." },
     "355": { "bird": "White-Faced Heron", "why": "Another species leads: the dark reef heron is the prominent bird of the two." },
@@ -61,7 +61,7 @@
     "519": { "bird": "Red-Footed Falcon", "why": "The cut-out keeps a pale strip from the scan's edge at the right." },
     "522": { "bird": "Western House Martin", "why": "The cut-out keeps a line from the scan's edge down the left and along the top." },
     "532": { "bird": "New Zealand Rock Wren", "why": "The Commons file is a retouched copy; a plate is shown as it is. The untouched page exists (History of the birds of NZ 1st ed p114-2.jpg)." },
-    "533": { "bird": "New Zealand Scaup", "why": "Shared plate, and the same file is used for the Blue Duck (524), which is the main bird." },
+    "533": { "bird": "New Zealand Scaup", "why": "Shared plate, and the same file is used for the Blue Duck (524), which is the main bird.", "file": "History of the birds of NZ 1st ed p258-2.jpg" },
     "534": { "bird": "North Island Kōkako", "why": "The Commons file is a retouched copy; a plate is shown as it is. The untouched page exists (History of the birds of NZ 1st ed p152-2.jpg)." },
     "537": { "bird": "Rifleman", "why": "Shared plate: three wren species on blotched paper." },
     "543": { "bird": "Tomtit", "why": "Shared plate, and the same file is used for the robin (341), which leads." },
@@ -109,8 +109,10 @@
   "again": {
     "about": [
       "Birds under 'drop' that have a record after all: the plate that was dropped was a file on Wikimedia Commons,",
-      "and the record is of another scan or another plate, from a book at the Internet Archive or, for a card whose record",
-      "was the dropped file until another print took its place, of another file of Wikimedia Commons. Each entry says why",
+      "and the record is of another scan or another plate, from a book at the Internet Archive or of another file of",
+      "Wikimedia Commons than the dropped one: for a card whose record was the dropped file until another print took",
+      "its place, and for a card whose dropped file was never a record of the pack, whose entry under 'drop' then names",
+      "that file under 'file'. Each entry says why",
       "the reason under 'drop' does not hold for it, or that it holds again and the plate is held back for it.",
       "The entry under 'drop' stays: it is the review of the file that was dropped."
     ],

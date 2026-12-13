@@ -13254,6 +13254,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `again` in that file names each with why the reason for the drop does not hold for it,
   or that it does and the plate is held back,
   and the test fails on a dropped bird with a record that is not there.
+  A bird whose dropped file was never the card's record can have a record of another file of Wikimedia Commons as well (answered on 12 December 2026):
+  its line under `drop` then names the dropped file,
+  under `file`,
+  and the test fails on a record of that file,
+  on a line that names no file and on a card of the first import that comes this way.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
