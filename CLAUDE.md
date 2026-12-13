@@ -13537,7 +13537,10 @@ What the visitor had stands after the load, as far as the points below say.
   The page writes down what the load is for, and loads itself anew (`leave()`, the one `location.reload()` of the app).
   The worker tells every page it serves, so every open tab of the site does the same when one of them has asked.
   `activateUpdate()` is never used: a page whose scripts are of one version and whose worker answers with another asks for files that are gone.
-  In the browser tests, on the tests' own host, the new version was on the page 1.7 to 2.7 s after the asking or after a visitor's refresh.
+  In the browser tests,
+  on the tests' own host,
+  the new version was on the page about two seconds after the asking or after a visitor's refresh:
+  1.6 to 2.9 s in sixteen runs of the stories on 13 Dec 2026.
 - **Never in a loop.**
   A page that loads itself anew again and again is the one way this part can hurt a visitor, and three things hold it.
   The mark is written before the load (`mark()`), and where the browser refuses to keep it the page does not load itself anew at all.
