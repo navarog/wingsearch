@@ -3031,11 +3031,9 @@ no card of the list another size than without,
 no mark cut off and the page no wider than its window.
 `e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
 the page on a plain ground in the page's ink and on no picture;
-a card's name and the line after the last card standing on the ground itself,
-read from the pixels a browser paints behind them,
-where the bird's picture behind the page's head reached down behind the list until the page had its band (under the first rows at 640x900 and 560x900,
-and in a list of one card at 600x960,
-560x900 and 1024x1366);
+the line after the last card standing on the ground itself,
+read from the pixels a browser paints behind it,
+where the bird's picture behind the page's head reached down behind the list until the page had its band (in a list of one card at 600x960, 560x900 and 1024x1366);
 a card with its edge on that ground and a tile with no fill and no shadow of its own;
 a tile's name,
 its ring for the keyboard,
@@ -3043,16 +3041,15 @@ and Enter and Space opening its card;
 the cards in a row at sixteen widths of window,
 with the gaps of a narrow and of a wide list,
 and at five widths with the class that says the filters stand beside the list;
-the name under a bird's,
-a hummingbird's and a bonus card's tile on a narrow screen and none on a wide one,
+a bird's,
+a hummingbird's and a bonus card's tile named by the name its card prints,
 in English,
 German and Japanese,
-as the name the tile says,
-hidden from a screen reader and part of what a press opens;
+said once to a screen reader,
+with the card's place as the one thing its control holds and nothing under its card;
 an Automa card's name in words;
 the sign that asks for hand-made art in its room on the card,
 from 26% to 49% of the card's height,
-with the card's name under the card and without,
 at eight widths;
 the line over the window's foot that says how many of the cards are shown,
 which takes no press,
@@ -3073,6 +3070,18 @@ the line over the window's foot apart from every control above the list and from
 a press at that line finding the list's own,
 each card of the first row taking a press wherever the window shows it,
 and nothing stored.
+`e2e/tile-is-the-card.spec.ts` holds a tile of the list to being its card (the same section):
+at 390x844,
+520x900 and 1280x800,
+for the birds,
+the hummingbirds and the bonus cards,
+what a press opens being a button named after the card that holds the card's place and nothing else,
+the tile and the control ending where the card ends,
+no element of the tile ending under the card's foot,
+each name once among what a screen reader is told,
+and two rows standing 16px apart under 660px,
+which is wider than the 10px between two cards of a row,
+and 18px beside the filters.
 `e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
 on cards it finds by the list and by the files of the build:
 a bird and a hummingbird of the list that have no plate carrying the sign in the list,
@@ -12710,7 +12719,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   its name for a screen reader and `appCount` (see "Routing and card detail").
   On a card that hand-made art is asked for the tile holds the sign as well, after the control (see "The sign that asks for hand-made art").
   The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
-  It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
+  It holds the card's place, `.card-face`, and nothing else, so a tile is exactly as tall as its card.
   **The card's place gives the card what the `mat-card` gave it**:
   the card's paper (`--ws-print-paper`),
   the card's corners (`--ws-r-card`),
@@ -12732,9 +12741,10 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   Until the list's page had its band it drew a bird's picture behind its head,
   as large as the window let it (`.flycatcher` in `src/styles.scss`, which is not the list's),
   and that picture reached down behind the list.
-  A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
+  A tile has no fill, so without one the line after the last card stood on the picture, and could not be read where it is dark.
+  So did the name that stood under each card of a narrow list then.
   In a window 495 to 659px wide,
-  where three cards stand in a row with their names,
+  where three cards stood in a row with their names under them,
   the first row's names lay on the bird's tail:
   8 to 15% of what was painted behind such a name was under 4.5 to 1,
   and the darkest of it 1 to 1.
@@ -12774,7 +12784,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   four from 660px,
   five from 825px and six from 990px,
   in a list 1400px wide at the most.
-  Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
+  Between two rows are 16px at every width, and between two cards of a row 10px in a window under 660px and 14px from 660px.
   The narrowest card is 151.66px wide, at 990px.
   When the list came onto the ground the first card started where it had started, 616px down the page at 1280×800 and 152px at 390×844.
   Under the band and its two rows it started 268.8px down the page at 1280×800 and starts 248.9px down it at 390×844.
@@ -12782,22 +12792,36 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
   The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").
-- **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
-  There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
-  It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
-  A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
-  A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
-  The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
-  From 660px the name is not drawn (`display: none`).
-  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
+- **Nothing stands under a card: the card prints its name, and the tile's control says it.**
+  A tile's control is named after its card for a screen reader (`name()` in the component, its `aria-label`), once.
+  Until 13 December 2026 a line under the card said the name a second time in a window narrower than 660px, in the page's text face at 15px, because a card's own print is small there.
+  Measured on that day,
+  by the type the browser sets and by a canvas of the browser,
+  which gives a letter's height in whole pixels:
+  the name printed on a bird's or a hummingbird's card is set at 11.9px on a card 185px wide,
+  on a phone 390px wide,
+  with capitals 10px tall and its small letters,
+  which that face draws as small capitals,
+  8px tall,
+  and at 10.5px on a card 163.3px wide,
+  in a window 520px wide,
+  with capitals 9px tall;
+  a bonus card's name is set at 15.9px and at 14.1px there,
+  with capitals 12 and 11px tall.
+  The line made a tile 24px taller than its card, or 42px under a name of two lines, and a row was as tall as its tallest tile.
+  So the foot of a card and the top of the card under it were 36px apart, or 54px, where they are the 16px between two rows now.
+  The room between two rows was 12px under 660px while the name stood in it.
+  It is 16px there so that it is wider than the 10px between two cards of a row, and a row reads as a row.
+  At 390x844 a row of the list takes 300.1px of the page where it took 320.1px.
+  **The tile says nothing of its name's language.**
+  A name the language lacks is the English one, and the card's own print says so (`[appEnglish]` in the card's component).
+  The control's name is an `aria-label` on an element with content of its own, which cannot say it (see "Internationalization").
+  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
   **A sign on such a card keeps to the card.**
-  The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"),
-  and under 660px the tile is taller than its card by the name.
-  So there the list's stylesheet measures the sign's room from the tile's top by the tile's width, which is the card's: 26% of the card's height down, and 70% of the width by 23% of the height.
-  By the tile's height the room stood 6px lower on the card under a name of one line and 11px under a name of two,
-  and on a phone 330px wide the sign of the hummingbird card that carries one reached 3.6px past the card's middle,
-  where a press is the card's.
+  The sign that asks for hand-made art is drawn in the card's tile and laid out in shares of the tile (see "The sign that asks for hand-made art"), and a tile is as tall as its card.
+  Under 660px the list's stylesheet measures the sign's room from the tile's top by the tile's width, which is the card's: 26% of the card's height down, and 70% of the width by 23% of the height.
+  That rule is from the time of the name under the card, when a tile was taller than its card there: it gives the room that the shares of the tile give now.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
   It is `position: sticky` in the list's own box, so it never lies over what stands above the list or under it.
@@ -12905,10 +12929,10 @@ It is shown to a visitor whose display is the historical plates, in the list and
   the card's tile in the list and the card's place on a bird's page are a positioned box where the card is one that hand-made art is asked for (the class `asks-for-art`),
   and the sign's element is laid out in shares of that box:
   from 25% to 95% of its width and from 26% to 49% of its height.
-  In the list under 660px the tile is taller than its card,
-  by the card's name under it,
-  and the list's stylesheet measures the room by the tile's width,
-  so that it is the same share of the card (see "The list on the page's ground").
+  A tile of the list is as tall as its card, so the shares of the tile are the shares of the card.
+  Under 660px the list's stylesheet measures the room by the tile's width,
+  as it did while a card's name stood under the card there and the tile was taller than its card,
+  which gives the same room (see "The list on the page's ground").
   Measured on every card of the list,
   in the list and on its page,
   in windows from 320 to 1280px wide:

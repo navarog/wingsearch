@@ -10,10 +10,10 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // The list of cards as it looks (src/app/display/): the page's plain ground, which the list has as
 // its own fill, so that its names and its last line stand on it whatever is painted behind the
 // list; a card on that ground with a fine edge and no fill or shadow of a tile's own; how many
-// cards stand in a row at each width of window, and beside the filters; the card's name under the
-// card on a narrow screen; the small line over the window's foot that says how many of the cards
-// found are shown, and the line after the last card; and the list's last row, which is whole while
-// cards are still to come.
+// cards stand in a row at each width of window, and beside the filters; a tile that is named after
+// its card and holds nothing under it; the small line over the window's foot that says how many of
+// the cards found are shown, and the line after the last card; and the list's last row, which is
+// whole while cards are still to come.
 //
 // In a window from 1080px the filters stand open beside the list when a page opens, and the list
 // then has four cards in a row, or five: its first page is 20 cards. What a test says of the list
@@ -30,8 +30,8 @@ const ALL = data('master.json').length + data('hummingbirds.json').length + data
 const PAGE_OF_CARDS = 18
 /** The first card of the English list. */
 const FIRST = data('master.json').find((card: { 'Common name': string }) => card['Common name'] === 'Abbott\'s Booby')
-/** From this width of window a card is wide enough for its own print, and no name stands under it. */
-const NAMES_UNDER = 660
+/** From this width of window the cards of a row stand further apart. */
+const WIDER_APART = 660
 
 /** A colour as a browser writes it: red, green, blue, and how much of it shows. */
 const numbers = (colour: string) => {
@@ -111,15 +111,13 @@ test('the page stands on a plain ground, in the page\'s ink, and on no picture',
   expect(ground[3], 'how much of the ground shows').toBe(1)
   expect(contrast(ink, ground), 'the ink on the ground').toBeGreaterThanOrEqual(4.5)
 
-  // What the list writes on the ground: the name under a card, where a card has one, and the line
-  // after the last card. Each names its colour; a text further down the page than the window is
-  // tall is not read by where `body` is drawn, so each is held to the ground's colour itself.
-  // That the ground is what is painted behind them is read from the pixels, in the tests after this one.
+  // What the list writes on the ground: the line after the last card. It names its colour; a text
+  // further down the page than the window is tall is not read by where `body` is drawn, so it is
+  // held to the ground's colour itself. That the ground is what is painted behind it is read from
+  // the pixels, in the tests after this one.
   await list(page, './?find=Belted%20Kingfisher')
   await expect(endLine(page)).toBeVisible()
   expect(contrast(numbers(await styleOf(page, 'app-display .list-end', 'color')), ground), 'the line after the last card, on the ground')
-    .toBeGreaterThanOrEqual(4.5)
-  expect(contrast(numbers(await styleOf(page, '.card-tile .card-name', 'color')), ground), 'a card\'s name, on the ground')
     .toBeGreaterThanOrEqual(4.5)
   // The site's large name stands on the ground where the window is wide enough for it: large type,
   // 3 to 1. The list's page has its name in its band; the large one is drawn above the daily puzzle.
@@ -178,27 +176,25 @@ async function behind(page: Page, selector: string) {
 }
 
 // Until the list's page had its band it drew a bird's picture behind its head, as large as the
-// window let it, and that picture reached down behind the list: behind the names of the first row
-// in a window 495 to 659px wide, where three cards stand in a row, and behind the end of a short
-// list there and in a tall window. The list has the page's ground as its own fill, so its names and
-// its last line stand on the ground whatever is painted behind the list.
-for (const [width, height, at, texts] of [
-  [640, 900, './', 3],
-  [560, 900, './', 3],
-  [600, 960, './?find=Belted%20Kingfisher', 2],
-  [560, 900, './?find=ospray', 2],
-  [1024, 1366, './?find=ospray', 1],
+// window let it, and that picture reached down behind the list: behind the end of a short list in
+// a window 495 to 659px wide and in a tall window. The list has the page's ground as its own fill,
+// so its last line stands on the ground whatever is painted behind the list. (A card's name stood
+// under its card in a narrow window once, and was read here with the line: nothing stands under a
+// card now.)
+for (const [width, height, at] of [
+  [600, 960, './?find=Belted%20Kingfisher'],
+  [560, 900, './?find=ospray'],
+  [1024, 1366, './?find=ospray'],
 ] as const) {
-  const where = at === './' ? 'under the first rows of the whole list' : `in a list of one card (${at.slice(3)})`
-  const title = `a card's name and the line after the last card stand on the ground itself at ${width}x${height}, ${where}`
+  const title = `the line after the last card stands on the ground itself at ${width}x${height}, in a list of one card (${at.slice(3)})`
   test(title, async ({ page, isMobile }) => {
     test.skip(isMobile !== (width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
     await page.setViewportSize({ width, height })
     await list(page, at)
-    if (at !== './') await expect(endLine(page)).toBeVisible()
+    await expect(endLine(page)).toBeVisible()
 
-    const read = await behind(page, 'app-display .card-name, app-display .list-end')
-    expect(read.length, 'the names and the lines that were looked at').toBeGreaterThanOrEqual(texts)
+    const read = await behind(page, 'app-display .list-end')
+    expect(read.length, 'the lines that were looked at').toBe(1)
     const faint = read.filter(text => text.least < 4.5).map(text => `"${text.text}": `
       + `${(100 * text.under).toFixed(1)}% of what is painted behind it is under 4.5 to 1, the least ${text.least.toFixed(2)} to 1`)
     expect(faint, 'texts of the list that do not stand on the ground').toEqual([])
@@ -277,9 +273,9 @@ test('a tile is a button named after its card, shows where the keyboard is and o
     await expectPath(page, '')
     await expect(page.locator('.card-page')).toHaveCount(0)
   }
-  // On a narrow screen the name under the card is part of what a press opens.
+  // On a narrow screen a press on the card itself opens it: nothing else of a tile is there to press.
   if (isMobile) {
-    await tiles(page).first().locator('.card-name').click()
+    await tiles(page).first().locator('.card-face').click()
     await expectPath(page, `card/${FIRST.id}`)
   }
 })
@@ -298,8 +294,9 @@ test('as many cards stand in a row as the window\'s width says, with the gaps of
     was = width
     await expect.poll(async () => (await rows(page)).across, `cards in a row in a window ${width}px wide`).toBe(across)
     const stands = await rows(page)
-    if (across > 1) expect(stands.columnGap, `between two cards of a row at ${width}px`).toBeCloseTo(width < NAMES_UNDER ? 10 : 14, 1)
-    expect(stands.rowGap, `between two rows at ${width}px`).toBeCloseTo(width < NAMES_UNDER ? 12 : 16, 1)
+    if (across > 1) expect(stands.columnGap, `between two cards of a row at ${width}px`).toBeCloseTo(width < WIDER_APART ? 10 : 14, 1)
+    // Nothing stands under a card, so two rows are as far apart in a narrow list as in a wide one.
+    expect(stands.rowGap, `between two rows at ${width}px`).toBeCloseTo(16, 1)
     expect(stands.sideways, `how far the page scrolls sideways at ${width}px`).toBe(0)
     expect(stands.least, `the narrowest card at ${width}px`).toBeGreaterThan(150)
   }
@@ -322,22 +319,15 @@ test('with the filters beside it the list has four cards in a row, and five in a
   }
 })
 
-/** What each tile of the list says: to a screen reader, under its card, and on the card itself. */
+/** What each tile of the list says to a screen reader and prints on its card, and what its control holds. */
 const names = (page: Page) => page.evaluate(() => [...document.querySelectorAll('.card-grid .card-tile')].map(tile => {
-  const name = tile.querySelector<HTMLElement>('.card-name')
   const opens = tile.querySelector('mat-card')
-  const box = name.getBoundingClientRect()
-  const within = tile.getBoundingClientRect()
+  const card = tile.querySelector('.card-face').getBoundingClientRect()
   return {
     said: opens.getAttribute('aria-label'),
-    under: name.textContent.trim(),
-    shown: getComputedStyle(name).display !== 'none',
-    hidden: name.getAttribute('aria-hidden'),
-    inside: opens.contains(name),
-    belowCard: box.top >= tile.querySelector('.card-face').getBoundingClientRect().bottom - 0.5,
-    fits: box.width === 0 || (box.left >= within.left - 0.5 && box.right <= within.right + 0.5 && name.scrollWidth <= name.clientWidth),
+    holds: [...opens.children].map(child => child.className),
+    under: Math.max(Math.abs(opens.getBoundingClientRect().bottom - card.bottom), Math.abs(tile.getBoundingClientRect().bottom - card.bottom)),
     printed: tile.querySelector('app-bird-card .title, app-hummingbird-card .title')?.textContent.trim() ?? null,
-    lang: name.getAttribute('lang'),
     printedLang: tile.querySelector('app-bird-card .title > span, app-hummingbird-card .title > span, app-bonus-card .title').getAttribute('lang'),
   }
 }))
@@ -351,63 +341,45 @@ for (const [kind, at, first] of [
   ['a bird in Japanese', './?lang=ja&expansion=asia&promo=', null],
   ['a bonus card in German', './?kind=bonus&lang=de', null],
 ] as [string, string, string | null][]) {
-  test(`${kind} has its name under its card on a narrow screen and none on a wide one`, async ({ page, isMobile }) => {
+  test(`${kind} is named by the name its card prints, said once, and nothing stands under its card`, async ({ page }) => {
     const language = /lang=(\w+)/.exec(at)?.[1] ?? 'en'
     await list(page, at)
     await expect(page.locator('html')).toHaveAttribute('lang', language)
     // The cards of another language come with its file: their names are then the tiles' names.
     if (first) await expect(tiles(page).first().locator('mat-card')).toHaveAttribute('aria-label', first)
-    else await expect(tiles(page).first().locator('.card-name')).not.toHaveText('')
-    const narrow = page.viewportSize().width < NAMES_UNDER
-    expect(narrow, 'the phone is a narrow screen and the desk a wide one').toBe(isMobile)
+    else await expect(tiles(page).first().locator('mat-card')).toHaveAttribute('aria-label', /\S/)
 
     const said = await names(page)
     expect(said.length, 'tiles in the list').toBe(firstPage(page))
     for (const tile of said) {
-      expect(tile.under, 'the name under a card is the name its tile says').toBe(tile.said)
       expect(tile.said.length, `a name (${tile.said})`).toBeGreaterThan(1)
-      if (tile.printed !== null) expect(tile.under, 'the name under a card is the name printed on it').toBe(tile.printed)
-      expect(tile.hidden, `${tile.said}: its name under the card is not said a second time`).toBe('true')
-      expect(tile.inside, `${tile.said}: its name is part of what a press opens`).toBe(true)
-      expect(tile.shown, `${tile.said}: its name is drawn`).toBe(narrow)
-      // A name the language lacks is English and says so, under the card as on it.
-      expect(tile.lang, `${tile.said}: the language its name says`).toBe(tile.printedLang)
-      if (language === 'en') expect(tile.lang, `${tile.said}: an English name on the English site says nothing of its language`).toBeNull()
-      if (narrow) {
-        expect(tile.belowCard, `${tile.said}: its name stands under its card`).toBe(true)
-        expect(tile.fits, `${tile.said}: its name is no wider than its card`).toBe(true)
-      }
+      if (tile.printed !== null) expect(tile.printed, 'the name printed on a card is the name its tile says').toBe(tile.said)
+      // The card prints its name, so no line under the card says it a second time: the control
+      // holds the card's place and nothing else, and ends where the card ends.
+      expect(tile.holds, `${tile.said}: what its control holds`).toEqual(['card-face'])
+      expect(tile.under, `${tile.said}: how far its tile and its control end from its card's foot`).toBeLessThan(0.5)
+      if (language === 'en') expect(tile.printedLang, `${tile.said}: an English name on the English site says nothing of its language`).toBeNull()
     }
     // Each name once among what a screen reader is told of the list.
     for (const tile of said.slice(0, 6))
       await expect(page.locator('.card-grid').getByRole('button', { name: tile.said, exact: true })).toHaveCount(1)
     expect((await rows(page)).sideways, 'how far the page scrolls sideways').toBe(0)
-    if (narrow) {
-      const type = await page.evaluate(() => {
-        const style = getComputedStyle(document.querySelector('.card-tile .card-name'))
-        return { weight: style.fontWeight, align: style.textAlign, family: style.fontFamily, size: parseFloat(style.fontSize) }
-      })
-      expect(type.weight).toBe('600')
-      expect(type.align).toBe('center')
-      expect(type.family, 'the name is set in the page\'s text face').toMatch(/^Jost\b/)
-      expect(type.size, 'the name\'s size').toBe(15)
-    }
   })
 }
 
-test('an Automa card\'s tile is named in words, under the card and to a screen reader', async ({ page }) => {
+test('an Automa card\'s tile is named in words to a screen reader', async ({ page }) => {
   await list(page, './?find=Autwitcher')
   await expect(tiles(page)).toHaveCount(1)
   const said = (await names(page))[0]
   expect(said.said).toBe('Automa: Autwitcher')
-  expect(said.under).toBe('Automa: Autwitcher')
+  expect(said.holds, 'what its control holds').toEqual(['card-face'])
 })
 
 // The sign that asks for hand-made art (src/app/art-wanted) lies over the picture of a card that has
 // no painted plate, in a room that is a share of the card: from 26% to 49% of the card's height,
 // above the card's middle, which is the card's to be pressed at. The sign stands in the card's
-// tile, and where the card's name stands under the card the tile is taller than the card: the room
-// stays the card's share whatever the name's lines are. No test names a bird for carrying the sign:
+// tile, which is as tall as the card at every width: the room is the card's share. No test names a
+// bird for carrying the sign:
 // the cards are those of the sign's list that have no plate, the ones with the longest names.
 const SIGNED: { name: string, hummingbird: boolean }[] = (() => {
   const listed: { ids: number[], birds: Record<string, string> } =
@@ -433,10 +405,9 @@ const signOnCard = (page: Page) => page.evaluate(() => {
   }
 })
 for (const card of SIGNED) {
-  test(`the sign on ${card.hummingbird ? 'a hummingbird' : 'a bird'} without a plate keeps to the card, with the card's name under it and without`, async ({ page }) => {
+  test(`the sign on ${card.hummingbird ? 'a hummingbird' : 'a bird'} without a plate keeps to the card at every width of window`, async ({ page }) => {
     await list(page, `./?find=${encodeURIComponent(card.name)}`)
     await expect(page.locator('.card-grid .card-tile.asks-for-art app-art-wanted a')).toHaveCount(1)
-    let lines = 0
     let was = page.viewportSize().width
     for (const width of [320, 330, 390, 494, 495, 659, 660, 1280]) {
       await page.setViewportSize({ width, height: 800 })
@@ -447,10 +418,7 @@ for (const card of SIGNED) {
         `the columns of the list in a window ${width}px wide`).toBe(COLUMNS.find(([at]) => at === width)[1])
       await page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
       const lies = await signOnCard(page)
-      const under = lies.tile - lies.card.height
-      if (width < NAMES_UNDER) expect(under, `the name under the card at ${width}px`).toBeGreaterThan(20)
-      else expect(under, `nothing under the card at ${width}px`).toBeLessThan(0.5)
-      lines = Math.max(lines, Math.round(under / 18))
+      expect(Math.abs(lies.tile - lies.card.height), `nothing under the card at ${width}px`).toBeLessThan(0.5)
       // The room: 26% of the card's height down to 49% of it, from 25% of its width to 95% of it.
       expect(Math.abs(lies.room.top - 0.26 * lies.card.height), `the room's top on the card at ${width}px`).toBeLessThan(1)
       expect(Math.abs(lies.room.bottom - 0.49 * lies.card.height), `the room's foot on the card at ${width}px`).toBeLessThan(1)
@@ -463,8 +431,6 @@ for (const card of SIGNED) {
       expect(lies.sign.bottom, `the sign's foot above the card's middle at ${width}px`).toBeLessThan(lies.card.height / 2 - 1)
       expect(lies.atMiddle, `what a press at the card's middle lands on at ${width}px`).toBe('mat-card')
     }
-    // The test's ground: at some width the name took more than one line, so the tile was well taller than the card.
-    if (!card.hummingbird) expect(lines, 'the most lines the name took under the card').toBeGreaterThan(1)
   })
 }
 

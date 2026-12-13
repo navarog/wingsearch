@@ -988,27 +988,31 @@ The first card and the count are read by their boxes after a wait of the page's 
 [look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
-a card's name and the line after the last card must stand on the ground itself:
+the line after the last card must stand on the ground itself:
 until the list's page had its band it drew a bird's picture behind its head,
 as large as the window let it,
 which reached down behind the list,
 so the test makes the letters clear,
 takes the pixels a browser paints inside the boxes of their lines,
 and fails on a pixel that the text's colour is under 4.5 to 1 on,
-under the first rows at 640x900 and 560x900 and in a list of one card at 600x960,
-560x900 and 1024x1366;
+in a list of one card at 600x960,
+560x900 and 1024x1366 (the names that stood under the cards of the first rows were read in the same way at 640x900 and 560x900, until that line left the list);
 a card must have its edge and its tile no fill and no shadow;
 the cards in a row must be what the window's width says,
 at sixteen widths,
 with the filters hidden where a window opens them beside the list,
 and four or five beside the filters,
 where the list carries the class `beside-filters`;
-under 660px every tile must have its name under its card,
-the name its button says,
-hidden from a screen reader and inside what a press opens,
-and from 660px none;
-the sign that asks for hand-made art must keep to its card where a name stands under the card and where none does:
-at eight widths its room is 26% to 49% of the card's height down and never of the tile's,
+every tile must be named by the name its card prints,
+which a screen reader is told once,
+with the card's place as the one thing its control holds and nothing under its card,
+for a bird,
+a hummingbird and a bonus card,
+in English,
+German and Japanese;
+the sign that asks for hand-made art must keep to its card:
+at eight widths its room is 26% to 49% of the card's height down,
+with nothing under the card,
 the sign ends above the card's middle and a press at the middle is the card's,
 on the bird and on the hummingbird with the longest names of those that carry the sign;
 the line over the window's foot must say how many of the cards are shown,
@@ -1031,6 +1035,24 @@ the line over the window's foot must lie apart from every control above the list
 a press at that line must find the list's own,
 each card of the first row must take a press at its middle and just inside its four corners wherever the window shows them,
 and no cookie may be written.
+
+[tile-is-the-card.spec.ts](tile-is-the-card.spec.ts) holds a tile of the list to being its card (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
+A card prints its name, and until December 2026 a line under the card said the name a second time in a window narrower than 660px.
+At 390x844,
+520x900 and 1280x800,
+a test a size for the birds,
+the hummingbirds and the bonus cards,
+what a press opens must be a button named after the card that holds the card's place and nothing else,
+with no word beside it;
+the tile and the control must end where the card ends,
+to a twentieth of a pixel,
+and no element of the tile may end under the card's foot;
+each name must be one button among what a screen reader is told;
+and each row must begin 16px under the foot of the row before it,
+which is the list's own room between two rows and wider than the 10px between two cards of a row,
+or 18px at the desk,
+where the filters stand beside the list.
+The file is red on a build whose tile has the line under its card: there the control holds two things at every size, and under 660px a tile ends 24px under its card, or 42px under a name of two lines.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
