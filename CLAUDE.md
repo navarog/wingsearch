@@ -1834,8 +1834,10 @@ a page whose Range shows a note in the map's place is taken without a list for t
 such a page with a list beside it and a page that draws a map without its list are refused,
 and a file on neither list,
 a new kind of file in a folder of its own,
-a pinned source of each kind and a page the record lacks are each refused,
-and a page that carries the build's rule for a long word in its title after its style sheets is taken,
+a pinned source of each kind and a page the record lacks are each refused.
+In a group of its own it gives a page of that hand-over the build's rule for a long word in its title,
+after the page's style sheets:
+the page is taken,
 with the rule kept in its skeleton and no served file changed,
 and is refused with the rule twice,
 in another shape,

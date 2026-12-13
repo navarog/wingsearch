@@ -38,8 +38,11 @@ on that folder and on changed copies of it:
                              of its pages: each refused, exit 2, the file named as one the repository keeps;
   more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
                              listed before the new ones, and the list says how many it does not show;
-  a page the record lacks    refused, exit 2;
-  a title with a long word   a page that carries, after its style sheets, the one rule the hand-over's generator
+  a page the record lacks    refused, exit 2.
+
+A group of its own follows them, for a page whose title has a long word:
+
+  the generator's rule       a page that carries, after its style sheets, the one rule the hand-over's generator
                              gives a page whose title has a long word: taken, exit 1; of the files the way in writes
                              only the page's skeleton and the list of what was taken in change, and the page comes
                              back byte for byte from its pieces. The rule twice, a rule of another shape, the rule
