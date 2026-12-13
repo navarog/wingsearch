@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 616 plates: 579 birds and 37 hummingbirds; 498 are files of Wikimedia Commons and 118 are leaves of books at the Internet Archive. The scans of 40 of them are under a licence that asks for credit, 40 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 16 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 8 held to be looked at again. 363 credits name who the scan comes from.
+The pack holds 617 plates: 580 birds and 37 hummingbirds; 499 are files of Wikimedia Commons and 118 are leaves of books at the Internet Archive. The scans of 40 of them are under a licence that asks for credit, 40 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 16 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 8 held to be looked at again. 364 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -314,7 +314,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 486 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 487 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 21 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 40 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 46 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -1095,7 +1095,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 141 plates of that kind have had their scene taken away since (the
+  any plate was edited. 142 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1230,6 +1230,10 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was cut by
   12 December 2026 ("The plate that keeps its scene inside an oval: card 208", below), a row of that table too:
   the Ring-Billed Gull (208);
+  it had a painted scene, and a part of it stays inside an oval that fades to nothing all round;
+  and one more file of Wikimedia Commons, whose picture was cut by
+  12 December 2026 ("The plate that keeps its scene inside an oval: card 210", below), a row of that table too:
+  the Roseate Spoonbill (210);
   it had a painted scene, and a part of it stays inside an oval that fades to nothing all round; six
   of the eighty-two others
   had no painted scene and are counted for their credits'
@@ -1515,6 +1519,7 @@ masks:
 | Red-Wattled Lapwing (420) | the plain cut kept the print's ruled frame, two pasted slips with small birds from other prints and specks of the handwriting, showed the white of the neck's band, the breast, the belly, the wing and the tail's base see-through, and kept the mound as a block that the frame ends in straight lines: the edit lets the bird's own mask stand, which makes the white solid and takes the frame, the slips, the handwriting and the mound's block away, and it keeps a soft oval patch of the mound under the feet, whose rim is soft on every side and which ends faintly at the mound's own outline at its top and upper right; the tail's end, which lies along the frame's inner line in the print, ends straight for about 12 pixels of the card, a sliver of the scan's paper stays between the mandibles at the gape (about 12 pixels of the card long and 1 to 2 across), and a notch of under 3 pixels stands where the upper outline of the white tail base meets the back | background removed, edges softened |
 | Rhinoceros Auklet (421) | the plain cut kept the strip of painted water under the stone, which ended in straight cuts, and a patch of the scan's paper between the two legs, and it took for paper the white of the face round the eye, the white plumes that hang from it and the cream belly: the edit lets the bird's own mask stand over the face and its plumes and, with the mask of the stone it stands on, from the breast down, which brings the white and the cream back solid in the scan's own tone and clears the water and the paper between the legs, and it lets the flat base of the stone run out softly; the white plumes' free end is shown about 2 pixels of the card shorter than the print has it, without its last hair; the faint last dabs of the white tuft under the belly's end (about 3 pixels) are not shown; the bare paper under the belly's end, between the tuft, the stone's corner and the tail's base, ends upright at its left for about 11 pixels of the card, which shows on a dark ground only; and the gap of the slightly open bill is half clear in its inner part (about 11 by 6 pixels of the card), as the cutter's own cut leaves it | background removed, edges softened |
 | Ring-Billed Gull (208) | the plain cut kept the painted scene as a hard square, a grey sky behind the two gulls and a bank with two shells under their feet, and took the adult's pale breast for paper, so that the ground showed through the bird: the sky is taken away round both birds and between them, and the shell at the scene's right edge goes with it, because it reaches to the scene's straight edge; the bank stays under the four feet inside an oval that is solid in its middle and fades to nothing all round, with the shell that lies on it between the birds, and the adult's breast is solid again from the bird's own mask in the scan's own colours; the young bird's right toes stand at the oval's right rim, where the ground has nearly faded, and a faint strip of sky stays inside the oval's upper rim | background removed, edges softened |
+| Roseate Spoonbill (210) | the plain cut kept the whole painted scene as a hard square, sky, far shore, water, grass and bank, and took the white base of the neck for paper, so that the ground showed through the bird: the scene is taken away, the grass behind the bird too, also in the gaps under the neck, under the belly, between the legs and between the right leg and the tail; the bird stays by its own mask, which makes the neck solid in the scan's own colours, and the bank stays under both feet inside an oval that is solid in its middle and fades to nothing all round; of the thin hanging ends of the breast plumes, which the print draws over the grass, the longer ones stay and show pale and soft, while one dim strand and the three shortest ends are not shown; three small ticks of dark grass sit on the outline at the shoulder and the neck, and the right hind toe lies where the ground has nearly faded | background removed, edges softened |
 | Ruddy Duck (213) | the plain cut took the white cheeks of the standing male and of the black-capped swimming bird, the standing male's barred breast and belly and the brown standing bird's chin, breast, belly and flank for paper, so that the ground showed through the birds there: in fifteen small rectangles laid over those parts the birds' own mask stands, so that they are solid again in the scan's own colours, and no pixel outside the rectangles differs from the cutter's cut; nothing of the print's background is taken away, and the two swimming birds stay on their water. The strip of painted water and the two banks stay as the cut left them and end in the cut's own edge, a nearly straight line at the bottom about 285 pixels of the card long and a hard edge at the right; the small initials of the print stay under the water; a strip of paper about 5 by 2 pixels of the card stays at the top of the gap between the standing male's legs, where the mask closes the gap; the standing male's pale rear leg and the fine tips of the brown standing bird's tail are as the cut has them | background removed |
 | Ruddy Ground Dove (668) | the cut kept the scan's bare paper in the gap that the two legs, the belly and the stone close and a fleck of the page at the stone's right tip, and it had taken pale parts of the stone for paper (its upper left, a patch under the left foot's inner toe and a patch under its top line beside a claw of the right foot): the gap and the fleck are cleared inside small boxes, the bird and its stone kept there by their masks, and the stone's own mask stands inside five boxes over those pale parts, which brings them back; everywhere else the cut stands | background removed |
 | Ruddy Turnstone (562) | the cut kept the print's painted scene (water, far hills, the bank and ragged pieces of the sky's wash) as one block with straight ends behind both birds, and the title under it, and it took the cream ground of the white feathers on the flying bird's face and neck and on the standing bird's face for paper, so that the speckles drawn in them stood on see-through patches: the two birds, one flying and one standing, are kept by their own masks with a soft patch of the bank under the standing bird's feet, the rest of the scene and the title are taken away, and in two small regions round those white parts the bird's own mask stands, so that they show solid in the scan's own colours | background removed, edges softened |
@@ -1966,11 +1971,11 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-483 of the 616 plates have a larger picture: 483 from the scan's own pixels and none
+484 of the 617 plates have a larger picture: 484 from the scan's own pixels and none
 enlarged by an upscaler. 133 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 117 that were edited after the cut and have no larger picture of their edit
-(127 of the 244 plates that were edited after the cut have the larger picture of their edit: "An
+(128 of the 245 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
@@ -2019,9 +2024,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 244 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards
+Of the 245 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668 and 706), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 230 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 231 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2062,8 +2067,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and twenty-seven edited plates
-have the larger picture of their edit, and the pack has 483). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and twenty-eight edited plates
+have the larger picture of their edit, and the pack has 484). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2093,7 +2098,7 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and twenty-seven larger
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and twenty-eight larger
 pictures of edited plates, the pack's larger pictures are 36.1 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
@@ -3261,6 +3266,9 @@ and the Southern Cassowary's (card 342).
 One more file of Wikimedia Commons had its picture cut by 12 December 2026, went through an edit
 after the cut and is told below ("The plate that keeps its scene inside an oval: card 208"):
 the Ring-Billed Gull's (card 208).
+One more file of Wikimedia Commons had its picture cut by 12 December 2026, went through an edit
+after the cut and is told below ("The plate that keeps its scene inside an oval: card 210"):
+the Roseate Spoonbill's (card 210).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above).
@@ -4187,6 +4195,22 @@ One more bird that had no plate has one: the Ring-Billed Gull (card 208), from a
 A look by eyes that had not made the plate passed it on 12 December 2026 and let pass what the row above names, and one thing more: the foot of the kept shell fades with the oval's rim.
 
 **The day of the cut is not on record.** Nothing that came with the plate names the day on which the cutter made its picture. That picture is cut from the rendition, which was fetched on 11 December 2026, and it was there before the edit that this look passed on 12 December 2026: it was made by 12 December 2026, and the lists that name the plates by the day of their cut name this one so.
+
+### The plate that keeps its scene inside an oval: card 210
+
+One more bird that had no plate has one: the Roseate Spoonbill (card 210), from a file of Wikimedia Commons that is not of the first import and was found by the bird's name. The cutter's plain cut was looked at on 12 December 2026, and it was answered that day that the background be an ellipse round the bird, and that the green grass behind it be cut away if that is possible. The plate then went through the three steps of "The edit", above, and the picture in the pack is the edited one.
+
+**The file of Wikimedia Commons.** The plate is a print of John James Audubon's *The Birds of America*: one spoonbill on a bank, before grass, water, a far shore and sky. Its file page and its scan, the rendition 960 pixels wide, are in `fetched.tsv` as they were fetched on 11 December 2026, one row each. The record quotes under `read.name` the words of its page that give the card's scientific name, the category the page files the print under; it has a `grade` and none of the survey's readings. What the print itself is lettered with was read on the scan, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter.
+
+| plate | what the page gives and the print is lettered with | what became of the cut |
+|---|---|---|
+| Roseate Spoonbill (210) | The page: Author "John James Audubon (1785–1851)"; Date "between 1827 and 1838"; Source "University of Pittsburgh"; category "Platalea ajaja (illustrations)"; the credit is John James Audubon · The Birds of America · 1827–1838. The print: above the picture "PLATE CCCXXI"; under it the name in English, "Roseate Spoonbill", with a name in Latin and a line on the bird's sex and age that were not read for certain; under the picture's two lower corners one line each in very small type, of who drew the plate and of who engraved, printed and coloured it. | edited after the cut (background removed, edges softened): the table of "The edit", above, has its row |
+
+**The scene stays inside an oval.** The bird stands on the bank. By rule 3 of the style's rules ([style/RULES.md](style/RULES.md)) a scene that must stay stays inside one ellipse. The bank has to show under both feet, and the feet alone reach lower than a quarter of the bird's height, which is the most a patch of ground may be: the bank stays inside a ground of the kind `oval`, the record's one ground, and the tool's `ground` check holds it in the way rule 3 gives for an oval. The scene's edge is an ellipse that is solid in its middle and fades to nothing all round, the bottom too. The plate's row of the table of edited plates says what was done: the plain cut kept the whole painted scene as a hard square, sky, far shore, water, grass and bank, and took the white base of the neck for paper, so that the ground showed through the bird: the scene is taken away, the grass behind the bird too, also in the gaps under the neck, under the belly, between the legs and between the right leg and the tail; the bird stays by its own mask, which makes the neck solid in the scan's own colours, and the bank stays under both feet inside an oval that is solid in its middle and fades to nothing all round; of the thin hanging ends of the breast plumes, which the print draws over the grass, the longer ones stay and show pale and soft, while one dim strand and the three shortest ends are not shown; three small ticks of dark grass sit on the outline at the shoulder and the neck, and the right hind toe lies where the ground has nearly faded.
+
+A first look, by eyes that had not made the plate, sent it back on 12 December 2026 for one thing: the hanging ends of the breast plumes had gone with the grass. The plate got its one mend for that, and a second look passed it on 12 December 2026 and let pass what the row above names.
+
+**The day of the cut is not on record.** Nothing that came with the plate names the day on which the cutter made its picture. That picture is cut from the rendition, which was fetched on 11 December 2026, and it was there before the edit that a first look saw on 12 December 2026: it was made by 12 December 2026, and the lists that name the plates by the day of their cut name this one so.
 
 ## The American Bittern's wider scan
 
