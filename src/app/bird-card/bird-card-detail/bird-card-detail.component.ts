@@ -122,6 +122,19 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   readonly arriving = signal(true)
 
+  /**
+   * Whether the page was shown before the credit of its plate had come. A page waits for the
+   * credit as it waits for its symbols and its fonts (`holdUntilWhole()`), so most pages are shown
+   * with it, and hold no room for it: what follows the plate stands right under the credit's last
+   * line. A page that had to be shown without it holds the room of the longest credit under the
+   * plate from the frame it is shown in (the class `credit-late`, which the stylesheet reads), and
+   * goes on holding it once the credit is there: nothing under the plate moves when the credit comes.
+   */
+  readonly creditLate = signal(false)
+
+  // The plate as the page last had it: with its credit, without it yet, or none.
+  private plate: Plate | null = null
+
   private readonly media = window.matchMedia(PHONE)
   private readonly onMedia = () => {
     this.phone = this.media.matches
@@ -183,7 +196,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private show(again = false) {
     this.cards = [this.data.card]
     this.initBonuses()
-    this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.plate$ = this.plates.plateOf(this.data.card.id).pipe(tap(plate => this.plate = plate))
     const bird = this.data.card['Scientific name']
     const id = this.data.card.id
     this.side$ = forkJoin([this.birdSides.sideOf(bird), this.birdSightings.seenOf(bird)])
@@ -222,6 +235,15 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // brings when it comes. The pictures of that part are not waited for: each has its place, at its
   // own shape, before it arrives.
   //
+  // The credit of the card's plate is waited for as well, where the card has a plate. It is in a
+  // file that is asked for with the first plate of a visit, so on a card's own address it comes
+  // after the page is drawn, and every card after that has it at once. A page that is shown with
+  // its credit holds no room for it. A file that cannot be fetched answers too: the plate's place
+  // is then given up before the page is shown. Files that do not answer are waited for by the
+  // first page that waits, for that page's own limit, and by no page after it (`CREDIT_WITHIN` of
+  // `PagePlates`): such a page is shown with the room of the longest credit held under its plate
+  // (`creditLate`), as every page was before pages waited for the credit.
+  //
   // `again` is the card the page already has, come in the visitor's language. A page that is shown is
   // not taken away for it: its words change where they stand, as they did before pages were held back.
   // A page that is still held goes on waiting, now for the symbols and the faces its new words ask
@@ -239,6 +261,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
       if (!again) {
         this.keepFocus()
         this.arriving.set(true)
+        // Another card: whether its credit is late is known when its page is shown.
+        this.creditLate.set(false)
         clearTimeout(this.givingUp)
         this.givingUp = setTimeout(() => this.showNow(), WHOLE_WITHIN)
       }
@@ -258,7 +282,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
           picture.addEventListener('error', () => done(), { once: true })
         })
         const playersPictures = firstValueFrom(this.communityArt.art())
-        Promise.all([document.fonts?.ready, playersPictures, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+        const credit = firstValueFrom(this.plates.settled(this.data.card.id))
+        Promise.all([document.fonts?.ready, playersPictures, credit, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
       }, { injector: this.injector })
     })
   }
@@ -269,6 +294,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     clearTimeout(this.givingUp)
     this.givingUp = null
     this.arriving.set(false)
+    // A plate whose credit is still to come: the page holds the credit's room from this frame on.
+    this.creditLate.set(!!this.plate && !this.plate.credit)
     const wished = this.wished
     this.wished = null
     const kept = this.focusKept
