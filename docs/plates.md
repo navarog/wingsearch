@@ -12,14 +12,14 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 585 plates are in the public domain; the scans of 38 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page states a licence that its record does not credit yet, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the plate is to be looked at again.
+The 601 plates are in the public domain; the scans of 39 of them are also under a Creative Commons licence (CC BY 2.0), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 14 plates have a record and are held back, because the file was changed after the scan was made, because it carries a copyright notice, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the plate is to be looked at again.
 
 ## Every plate, from a scan to a card
 
 Each was cut to the card from a scan, which is a file of [Wikimedia Commons](https://commons.wikimedia.org/) or a page of a book at the [Internet Archive](https://archive.org/). Some were then edited for the site: a frame or a painted background taken away, a cut edge softened.
 The credit of each such plate says "Edited for Wingsearch" and what was done.
 The bird itself is never repainted, recoloured or mirrored, and no model draws or fills a pixel.
-13 plates stood in a painted scene of sky, water or land, and the scene around the bird was left out as the plate was cut; the credit of such a plate says "Edited for Wingsearch: painted scene removed." Three of the 13 were edited after that cut as well, and their credits say both.
+14 plates stood in a painted scene of sky, water or land, and the scene around the bird was left out as the plate was cut; the credit of such a plate says "Edited for Wingsearch: painted scene removed." Three of the 14 were edited after that cut as well, and their credits say both.
 
 ## The credit and the record of every plate
 
