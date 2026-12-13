@@ -1,0 +1,34 @@
+// The stamp of a build: its day and minute in UTC and, where the build knows it, the short id of
+// the commit it was made from. Every script of package.json that builds the site hands it to the
+// builder as the value of SITE_STAMP (`ng build --define`), and the page's foot shows it as the
+// version a visitor is on (src/app/site-stamp.ts).
+//
+//   node tools/site-stamp.mjs     ->  2026-12-13 17:24 UTC, be40cd5
+//
+// The commit is the one that is checked out where the build runs, which in the workflow is the
+// commit the job has checked out. On a machine without git, or outside a checkout, the stamp is
+// the time alone. Nothing is written anywhere: the stamp is one line on the standard output.
+import { execFileSync } from 'node:child_process'
+import { dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+/** The stamp's form: what a test holds a build's stamp to. */
+export const STAMP = /\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC(?:, [0-9a-f]{7})?/
+
+/** The short id of the commit that is checked out in `folder`, or nothing where git does not say. */
+export function commit(folder) {
+  try {
+    const id = execFileSync('git', ['rev-parse', '--short=7', 'HEAD'], { cwd: folder, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()
+    return /^[0-9a-f]{7}$/.test(id) ? id : ''
+  } catch {
+    return ''
+  }
+}
+
+/** The stamp of a build that is made at `when` from the commit `id`. */
+export function stamp(when = new Date(), id = commit(dirname(fileURLToPath(import.meta.url)))) {
+  const time = when.toISOString()
+  return `${time.slice(0, 10)} ${time.slice(11, 16)} UTC${id ? ', ' + id : ''}`
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(stamp())

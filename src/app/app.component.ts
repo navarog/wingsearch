@@ -13,6 +13,7 @@ import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
+import { SITE_BUILD } from './site-stamp'
 import { rulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
 
@@ -159,4 +160,7 @@ export class AppComponent implements OnInit {
    * after it. Nothing where nothing is counted.
    */
   readonly countWords = COUNT_WORDS
+
+  /** The stamp of the build the page's scripts are of, which the footer's last line shows. */
+  readonly stamp = SITE_BUILD
 }
