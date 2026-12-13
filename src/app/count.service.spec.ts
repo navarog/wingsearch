@@ -12,6 +12,7 @@ import {
 import { birdCards } from './store/card-data'
 import { LANGUAGE_CODES } from './store/languages'
 import { defaultQuery } from './store/view-address'
+import { RANGE_PILLS } from './store/typed-range'
 import { GUESS_LIMIT } from './daily/daily-clues'
 import { DAILY_PATH } from './daily/daily-route'
 import { RULINGS_PATH } from './store/router'
@@ -207,7 +208,7 @@ const CONTROLS = [
   'search-typed', 'search-cleared', 'filters-opened', 'filters-hidden', 'filters-show-cards', 'bonus-filter',
   'filter-power', 'filter-food', 'filter-nest', 'filter-beak',
   'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
-  'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
+  'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-chip', 'filter-reset',
   'language-opened', 'language-spreadsheet',
   'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link',
   'card-page-jump', 'list-link', 'related-rulings-fold', 'ruling-note',
@@ -1221,9 +1222,11 @@ describe('CountService', () => {
       ])
     })
 
-    it('has a family for twenty-four controls, and says the member in small letters, digits and hyphens', () => {
+    it('has a family for twenty-six controls, and says the member in small letters, digits and hyphens', () => {
       expect(CONTROL_FAMILIES).toEqual([
-        'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-expansions', 'filter-packs', 'filter-card-kinds',
+        'filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-points', 'filter-wingspan',
+        'filter-expansions', 'filter-packs',
+        'filter-card-kinds',
         'filter-habitats', 'bonus-filter', 'bird-part-jump', 'bird-part-box', 'bird-map-switched', 'card-page-jump', 'search-typed',
         'bird-display', 'language-picked', 'first-visit-way', 'rulings-asked', 'bird-page-form', 'link-footer', 'link-species',
         'link-source', 'birdle-share', 'birdle-sheet',
@@ -1268,7 +1271,7 @@ describe('CountService', () => {
         const query = defaultQuery()
         const handed: (string | number)[] = {
           'filter-power': Object.keys(query.colors), 'filter-food': Object.keys(query.food), 'filter-nest': Object.keys(query.nest),
-          'filter-beak': Object.keys(query.beak), 'filter-expansions': Object.keys(query.expansion),
+          'filter-beak': [...Object.keys(query.beak), 'neither'], 'filter-expansions': Object.keys(query.expansion),
           'filter-packs': Object.keys(query.promoPack),
           'filter-habitats': Object.keys(query.stats.habitat),
         }[family as string] ?? values
@@ -1334,7 +1337,7 @@ describe('CountService', () => {
       expect(said().slice(11)).toEqual([told('filter-food-fish'), told('filter-nest-platform')])
     })
 
-    it('takes no member for a control that has no family: a slider\'s name is all a slider says', () => {
+    it('takes no member for a control that has no family: the name of a step is all a step says', () => {
       const { count, said, pass } = browse()
       count.visit('list')
 
@@ -1946,10 +1949,15 @@ describe('CountService', () => {
     const FIXED = [...CONTROL_NAMES, ...VIEW_NAMES, ...STATE_NAMES] as string[]
     const MEMBERS = FAMILIES.flatMap(family => familyNames(family))
     const query = defaultQuery()
+    /** The fixed label of a pill under a typed range, or the wingspan's button for the flightless birds. */
+    const PILL = '([0-9]{1,3}-[0-9]{1,3}|up-to-[0-9]{2}|over-[0-9]{3}|flightless)'
     /** How many members each family has, from the data. */
     const COUNTS: Record<Family, number> = {
       'filter-power': Object.keys(query.colors).length, 'filter-food': Object.keys(query.food).length,
-      'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length,
+      // The beak's two switches and the birds whose beak points neither way; the pills under a typed
+      // range, and with the wingspan's the button for the flightless birds.
+      'filter-nest': Object.keys(query.nest).length, 'filter-beak': Object.keys(query.beak).length + 1,
+      'filter-points': RANGE_PILLS.points.length, 'filter-wingspan': RANGE_PILLS.wingspan.length + 1,
       'filter-expansions': Object.keys(query.expansion).length, 'filter-packs': Object.keys(query.promoPack).length,
       'filter-card-kinds': 3, 'filter-habitats': Object.keys(query.stats.habitat).length,
       'bonus-filter': BonusCards.length, 'bird-part-jump': 10, 'bird-part-box': 11, 'bird-map-switched': 2, 'card-page-jump': 2,
@@ -1962,13 +1970,17 @@ describe('CountService', () => {
     }
     /** The families whose members are sent without a fixed name before them: the language, and what a page met. */
     const ALONE: readonly string[] = [SHOWN_IN, ...MET]
-    /** The pattern a member's name has, by its family: a number where the family is of cards, a code where it is of languages. */
+    /**
+     * The pattern a member's name has, by its family: a number where the family is of cards, a code
+     * where it is of languages, and the fixed label of a pill where it is of a typed range.
+     */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
       : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`)
-        : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
+        : family === 'filter-points' || family === 'filter-wingspan' ? new RegExp(`^${family}-${PILL}$`)
+          : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 
-    it('is a fixed name of three lists, or a member\'s name of one of thirty-one families, and each stands once', () => {
+    it('is a fixed name of three lists, or a member\'s name of one of thirty-three families, and each stands once', () => {
       expect(VIEW_NAMES as readonly string[]).toEqual([
         'view-list', 'view-rulings', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus', 'view-bird-part', 'view-no-bird-part',
       ])
@@ -1976,7 +1988,7 @@ describe('CountService', () => {
       expect(MET as readonly string[]).toEqual(['first-visit-line', 'view-bird-maps', 'error-file'])
       for (const name of FIXED)
         expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
-      expect(FAMILIES.length).toBe(31)
+      expect(FAMILIES.length).toBe(33)
       expect(Object.keys(COUNTS)).toEqual(FAMILIES)
       for (const family of FAMILIES) {
         expect(familyNames(family).length).withContext(family).toBe(COUNTS[family])
@@ -1996,11 +2008,21 @@ describe('CountService', () => {
         expect(FAMILIES.filter(family => familyNames(family).includes(name)).length).withContext(name).toBe(FIXED.includes(name) ? 0 : 1)
     })
 
-    it('holds a digit only in a card\'s number, which is a number the card data has', () => {
+    it('holds a digit only in a card\'s number, which is a number the card data has, and in the fixed label of a pill', () => {
       const numbers = new Set([...birdCards, ...HummingbirdCards, ...BonusCards].map(card => String(card.id)))
+      // The pills under the two typed ranges, each by its own fixed label: the numbers are the pill's, never a typed one.
+      const pills = [
+        ...RANGE_PILLS.points.map(pill => `filter-points-${pill.label}`),
+        ...RANGE_PILLS.wingspan.map(pill => `filter-wingspan-${pill.label}`),
+      ]
+      expect(pills).toEqual([
+        'filter-points-0-2', 'filter-points-3-4', 'filter-points-5-6', 'filter-points-7-9',
+        'filter-wingspan-up-to-30', 'filter-wingspan-31-40', 'filter-wingspan-41-50', 'filter-wingspan-51-65', 'filter-wingspan-66-75',
+        'filter-wingspan-76-100', 'filter-wingspan-over-100',
+      ])
       for (const name of [...FIXED, ...MEMBERS]) {
         const digits = name.replace(/\D/g, '')
-        if (!digits)
+        if (!digits || pills.includes(name))
           continue
         expect(name).toMatch(/^(bonus-filter|view-card-(bird|hummingbird|bonus))-[0-9]+$/)
         expect(numbers.has(digits)).withContext(name).toBeTrue()
@@ -2026,7 +2048,7 @@ describe('CountService', () => {
         'author', 'data', 'cardenio-modern', 'jost', 'open-sans', 'pangolin', 'amatic-sc', 'yellowtail', 'what-is-counted',
         'ebird', 'all-about-birds', 'wikipedia', 'ruling', 'scan', 'licence', 'fan-art', 'bird-part', 'sheet', 'copied', 'failed',
         'how-to-play', 'results', 'your-results', 'shown', 'offered', 'both', 'sightings', 'none', 'language', 'species', 'rulings',
-        'birdle',
+        'birdle', 'neither', ...RANGE_PILLS.points.map(pill => pill.label), ...RANGE_PILLS.wingspan.map(pill => pill.label), 'flightless',
         ...(NO_MEMBERS as (string | number)[]),
       ])]
       for (const control of [...CONTROL_NAMES, ...VIEW_NAMES, ...FAMILIES, ...NO_CONTROLS])
@@ -2084,7 +2106,7 @@ describe('CountService', () => {
     })
 
     it('is as many names as the lists and the data give', () => {
-      expect(CONTROL_NAMES.length).toBe(62)
+      expect(CONTROL_NAMES.length).toBe(63)
       expect(VIEW_NAMES.length).toBe(7)
       expect(STATE_NAMES.length).toBe(8)
       expect(MEMBERS.length).toBe(Object.values(COUNTS).reduce((sum, count) => sum + count, 0))

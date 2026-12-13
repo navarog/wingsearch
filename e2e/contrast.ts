@@ -114,7 +114,7 @@ export async function paintedTexts(page: Page, { root = 'body', mark = false } =
     const where = (el: Element) => {
       const parts = [name(el)]
       if (!el.classList.length && el.parentElement) parts.unshift(name(el.parentElement))
-      const component = el.closest('app-search, app-stats, app-display, app-ruling-card, app-bird-card, '
+      const component = el.closest('app-search, app-display, app-ruling-card, app-bird-card, '
         + 'app-hummingbird-card, app-bonus-card, app-bonus-card-option, app-bird-card-detail, app-bonus-card-detail, '
         + 'app-card-page-bar, app-card-tiles, app-bonus-strip, app-species-links, app-page-plate, app-language-dialog, '
         + 'app-asset-pack-dialog, footer, .card-summary, .cdk-overlay-pane')

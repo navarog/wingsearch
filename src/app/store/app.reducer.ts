@@ -14,6 +14,7 @@ import {
     LeftBeakDirections,
     RightBeakDirections,
     SearchQuery,
+    Steps,
     RulingCard,
     Understood
 } from './app.interfaces'
@@ -494,20 +495,28 @@ const narrowResults = (
         )
     )
 
+    // A filter of steps holds a set of numbers: all from its lowest to its highest, or the ones it lists.
+    const among = (steps: Steps, value: number) =>
+        steps.min <= value && steps.max >= value && (!steps.only || steps.only.includes(value))
+
     displayedCards = displayedCards.filter(card =>
-        isBonusCard(card) || (query.eggs.min <= card['Egg limit'] && query.eggs.max >= card['Egg limit'])
+        isBonusCard(card) || among(query.eggs, card['Egg limit'])
     )
 
     displayedCards = displayedCards.filter(card =>
         isBonusCard(card) || (query.points.min <= card['Victory points'] && query.points.max >= card['Victory points'])
     )
 
+    // A flightless bird's wingspan is printed as `*`. Such a bird passes every range, unless the
+    // query says the flightless birds the other way: taken out, or shown alone.
     displayedCards = displayedCards.filter(card =>
-        isBonusCard(card) || card.Wingspan === '*' || (query.wingspan.min <= card.Wingspan && query.wingspan.max >= card.Wingspan)
+        isBonusCard(card) || (card.Wingspan === '*'
+            ? query.wingspan.flightless !== 'out'
+            : query.wingspan.flightless !== 'only' && query.wingspan.min <= card.Wingspan && query.wingspan.max >= card.Wingspan)
     )
 
     displayedCards = displayedCards.filter(card =>
-        isBonusCard(card) || (query.foodCost.min <= card['Total food cost'] && query.foodCost.max >= card['Total food cost'])
+        isBonusCard(card) || among(query.foodCost, card['Total food cost'])
     )
 
     displayedCards = displayedCards.filter(card =>

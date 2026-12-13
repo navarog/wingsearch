@@ -1,0 +1,158 @@
+// A range of two typed numbers, and under the fields the ranges the cards hold, one press each.
+// Every colour, face, type size and corner is a token of the new look (src/_tokens.scss).
+
+:host {
+    display: block;
+}
+
+.rng-fields {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 6px var(--ws-s2);
+
+    label {
+        display: grid;
+        flex: 1 1 74px;
+        gap: 2px;
+        min-width: 0;
+        color: var(--ws-ink-2);
+        font: 400 var(--ws-t-fine)/1.2 var(--ws-f-text);
+    }
+
+    input {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        height: 44px;
+        margin: 0;
+        padding: 0 10px;
+        border: 2px solid var(--ws-edge);
+        border-radius: var(--ws-r-panel);
+        background: var(--ws-ground);
+        color: var(--ws-ink);
+        font: 600 var(--ws-t-body)/1 var(--ws-f-text);
+
+        &::placeholder {
+            color: var(--ws-ink-2);
+            font-weight: 400;
+            opacity: 1;
+        }
+
+        // What is no number: the edge says so beside the line under the fields.
+        &[aria-invalid="true"] {
+            border-style: dashed;
+            border-color: var(--ws-warm-ink);
+        }
+    }
+}
+
+.rng-unit {
+    align-self: center;
+    padding-top: var(--ws-s4);
+    color: var(--ws-ink-2);
+    font: 400 var(--ws-t-small)/1 var(--ws-f-text);
+}
+
+.rng-clear {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: var(--ws-r-pill);
+    background: none;
+    color: var(--ws-ink);
+    cursor: pointer;
+}
+
+.pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: var(--ws-s2);
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    box-sizing: border-box;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 var(--ws-s3);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-ground);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-fine)/1 var(--ws-f-text);
+    letter-spacing: normal;
+    white-space: nowrap;
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+        padding: 0 11px;
+        border-width: 3px;
+        border-color: var(--ws-accent);
+        background: var(--ws-accent-soft);
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+}
+
+// The flightless birds: a dashed edge until the button is on.
+.pill.star {
+    border-style: dashed;
+
+    &[aria-pressed="true"] {
+        border-style: solid;
+    }
+
+    // The star is the character a card prints, in the page's type; it stands high in its line.
+    b {
+        margin-top: .3em;
+        font: 700 var(--ws-t-lead)/1 var(--ws-f-text);
+    }
+}
+
+.fnote {
+    margin: var(--ws-s2) 0 0;
+    color: var(--ws-ink-2);
+    font: 400 var(--ws-t-fine)/1.3 var(--ws-f-text);
+    letter-spacing: normal;
+}
+
+.rng-say {
+    color: var(--ws-ink);
+    font-weight: 600;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.rng-swap {
+    min-height: 44px;
+    margin: 0;
+    padding: 0 6px;
+    border: 0;
+    background: none;
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-fine)/1.1 var(--ws-f-text);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+input:focus-visible,
+.rng-clear:focus-visible,
+.pill:focus-visible,
+.rng-swap:focus-visible {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: 2px;
+}

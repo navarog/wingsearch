@@ -4,6 +4,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { COUNTS, FOOTER, SAYS, WHAT } from './count-lines'
 import { test, expect, openFilters, filtersFrame } from './fixtures'
+import { groupSays } from './filter-controls'
 import { fromOwnServer } from './own-server'
 
 // English inside another language says that it is English, in the parts of the site that say
@@ -14,8 +15,8 @@ import { fromOwnServer } from './own-server'
 // (The daily puzzle's sentences are held by daily-languages.spec.ts, the plates' older lines by
 // plates.spec.ts.) The part about the bird is the other way round: the whole part says that it
 // is English, and a word of the site's in it that the language has says the site's language.
-// The buttons of the filter rows and the line about a plate's upscaled picture say their names
-// and words through a directive and a method, and are held here with the others.
+// The tiles of the filters and the line about a plate's upscaled picture say their words through
+// a directive and a method, and are held here with the others.
 
 type Rows = { [text: string]: string | null }
 
@@ -337,45 +338,61 @@ test('in German the part about the bird says that it is English, and a word of t
   expect(await inGerman.evaluateAll(all => [...new Set(all.map(element => element.textContent.trim()))])).toEqual(['Verbreitung'])
 })
 
-test('in German the buttons of the filter rows say which of their names are English', async ({ page, context, baseURL }) => {
+test('in German the tiles of the filters say which of their words are English', async ({ page, context, baseURL }) => {
   await germanWith(context, {
-    'brown power': 'braune Fähigkeit', 'pink power': null, fish: 'Fisch', seed: null, '{food} excluded': null,
-    'ground nest': null, 'Show all nest types': null, 'beak pointing left': null,
-    '{pack} promo pack': 'Promo-Set {pack}', 'Birds of Canada': null, 'Promo packs': null,
-    'Toggle birds with a specific power color': null,
+    'brown power': 'braune Fähigkeit', brown: 'braun', 'pink power': null, pink: null, fish: 'Fisch', seed: null, '{food} excluded': null,
+    'ground nest': null, ground: null, 'beak pointing left': null, left: null,
+    '{pack} promo pack': 'Promo-Set {pack}', 'Birds of Canada': null, 'Promo packs': null, 'Power colour': 'Farbe der Fähigkeit',
+    on: null, not: 'nicht', any: null,
   })
   await german(context, baseURL)
   await page.goto('./')
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   await openFilters(page)
   const panel = filtersFrame(page)
-  const named = (name: string) => panel.locator(`[aria-label="${name}"]`)
+  const named = (name: string) => panel.locator(`button.tile[aria-label="${name}"]`)
   const one = async (name: string) => {
     await expect(named(name), name).toHaveCount(1)
     return named(name)
   }
+  const word = (tile: Locator) => tile.locator('.tile-name')
 
-  // A name the language has is said in it and carries no mark; one it lacks is English and says so.
-  await own(await one('braune Fähigkeit'), 'a colour the language has')
-  await english(await one('pink power'), 'a colour the language lacks')
-  await own(await one('Fisch'), 'a food the language has')
-  await english(await one('seed'), 'a food the language lacks')
-  await english(await one('ground nest'))
-  await english(await one('beak pointing left'))
-  // A pack's name stands in a sentence the language has: the sentence says nothing, whatever fills it.
-  await own(await one('Promo-Set Birds of Canada'), 'a pack, in a sentence the language has')
-  // A group holds its buttons, so its English name cannot say a language.
-  await own(await one('Toggle birds with a specific power color'), 'a group of buttons')
-  await own(await one('Promo packs'), 'the group of the packs')
+  // A tile is named in the language where the language has the name, and in English where not. Its
+  // name is a label on a button that holds words of its own, so the name can say no language: the
+  // word under the picture does. A word the language has carries no mark; one it lacks is English and says so.
+  await expect(word(await one('braune Fähigkeit'))).toHaveText('braun')
+  await own(word(await one('braune Fähigkeit')), 'a colour the language has')
+  await english(word(await one('pink power')), 'a colour the language lacks')
+  await expect(word(await one('Fisch'))).toHaveText('Fisch')
+  await own(word(await one('Fisch')), 'a food the language has')
+  await english(word(await one('seed')), 'a food the language lacks')
+  await english(word(await one('ground nest')))
+  await english(word(await one('beak pointing left')))
+  // A pack's name stands in a sentence the language has, and the pack's own name under its picture is English.
+  await english(word(await one('Promo-Set Birds of Canada, on')), 'a pack, in a sentence the language has')
+  // A group is named by its heading, which says its language as any text does.
+  await own(page.locator('#fg-power'), 'the heading of a group the language has')
+  await expect(page.locator('#fg-power')).toHaveText('Farbe der Fähigkeit')
+  await english(page.locator('#fg-packs'), 'the heading of the packs, which the language lacks')
+  // What a group has set, at its head: "any" while it has nothing set.
+  await english(groupSays(page, 'nest').locator('.any'), 'the word for a group with nothing set')
 
-  // A food that must not be there: the food is the language's, the sentence round it is English.
+  // A food that is asked for says so in a word on its picture, and one that must not be there in
+  // another: each word says its own language. The food is the language's, the sentence round it is English.
   await (await one('Fisch')).click()
-  await (await one('Fisch')).click()
+  await expect(named('Fisch, on')).toHaveAttribute('aria-pressed', 'true')
+  await english(named('Fisch, on').locator('.tile-badge'), 'the word for a tile that is on')
+  await named('Fisch, on').click()
   await expect(named('Fisch excluded')).toHaveAttribute('aria-pressed', 'true')
-  await english(named('Fisch excluded'), 'the sentence about an excluded food')
-  // The way back of a row that filters is a button with an icon and no word: its name says its language.
+  await expect(named('Fisch excluded').locator('.tile-badge')).toHaveText('nicht')
+  await own(named('Fisch excluded').locator('.tile-badge'), 'the word for a food that must not be there')
+  // The line at the head of the foods says what is set: the language's word for "not", and the food in the language.
+  await expect(groupSays(page, 'food')).toHaveText('nicht Fisch')
+  expect(await groupSays(page, 'food').locator('[lang]').count(), 'marks in a line that is all in the language').toBe(0)
+  // A nest that is picked is named at the head of its group, in English, which says so.
   await (await one('ground nest')).click()
-  await english(await one('Show all nest types'), 'the way back of the nests\' row')
+  await expect(groupSays(page, 'nest')).toHaveText('ground nest')
+  await english(groupSays(page, 'nest').locator('.said span').last(), 'what the nests have set')
 })
 
 test.describe('on a screen with two device pixels to a CSS pixel', () => {

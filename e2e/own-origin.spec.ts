@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
-import { test, expect, tiles, openFilters, showList, firstPage } from './fixtures'
+import { test, expect, tiles, openFilters, showList, searchBox, firstPage } from './fixtures'
 import { COUNTER_ORIGINS, loads, uses } from './count-lines'
 import { cardOf } from './count-names'
 
@@ -101,6 +101,13 @@ test('a first visit asks no other host for anything, but the counter for what th
   await openFilters(page)
   await page.locator('footer').scrollIntoViewIfNeeded()
   await settled(page)
+  // On a phone a press opened the filters, and its name is the fifth thing this page tells the
+  // counter: no more than four requests leave in a second, so it waits for its turn, and a name
+  // that still waits when its page is left is lost. Opening the filters asks the site for nothing
+  // (their words are set in the faces the list has loaded), so the page is at rest before that
+  // turn: it is left once the counter has been told all of it.
+  await expect.poll(() => told.counts.length, { timeout: 10_000 })
+    .toBe([...loads('list'), ...(isMobile ? uses('filters-opened') : [])].length)
 
   // A card's own page.
   await page.goto('card/182')
@@ -166,6 +173,13 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
     await settled(page)
     looks.push({ fonts: await drawnFonts(page), icons: await icons() })
   }
+  // Pangolin is the face of a bonus card's name, and the list's first cards are birds: a bonus card
+  // is found by its name, and what the page draws then is one look more.
+  await searchBox(page).fill('Anatomist')
+  await expect(tiles(page)).toHaveCount(1)
+  await expect(tiles(page).locator('app-bonus-card')).toBeVisible()
+  await settled(page)
+  looks.push({ fonts: await drawnFonts(page), icons: await icons() })
   const drawn: Record<string, { web: number, system: number }> = {}
   for (const { fonts } of looks) {
     for (const [family, { web, system }] of Object.entries(fonts))
