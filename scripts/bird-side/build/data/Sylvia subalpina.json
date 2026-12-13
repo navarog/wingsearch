@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sylvia subalpina",
+ "common": "Moltoni's Warbler",
+ "card": {
+  "id": 168,
+  "common": "Moltoni's Warbler",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 17,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Moltoni was a 20th century Italian ornithologist.",
+  "power": "If you used all 4 types of actions this round, play another bird. Pay its normal food and egg cost.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sylvia subalpina.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 36,
+  "volumes_not_searched": 0,
+  "headings_found": 15,
+  "lines_to_read": 39,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026. Leaves 177 and 178 of Saunders’s Manual of 1899 have an account headed “Subalpine Warbler. Sylvia subalpina, Bonelli.” It is the account of the wider species of that day: the book has it breeding from Spain and the south-east of France through Italy, Corsica, Sardinia and Sicily to Greece, Asia Minor and Palestine, and on the African side from Tangier to Egypt. The pinned article says that this wider Subalpine Warbler was since divided into three species, of which the card’s bird is one, breeding on the Balearic Islands, Corsica, Sardinia and in northern Italy. The account does not tell which of its words are of this bird: it is a wider bird’s account, and nothing of it is used. The same holds for the headings “Sylvia subalpina, Bonelli” in two held items that are no volumes of the build (birdsoftunisiabe01whit, leaves 129 to 131, of Tunisia; ornithologyofstr00irbyrich, leaf 70, of the Straits of Gibraltar). Leaf 309 of volume 2 of Gould’s Birds of Europe names “S. subalpina” only as another name of the bird it calls Sylvia leucopogon. The other lines stand in the British Museum’s Catalogue, which the list of held books marks as a catalogue."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

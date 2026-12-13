@@ -1,0 +1,1104 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pica hudsonia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies once followed the herds of American bison and picked ticks and other insects off them. They followed the Indigenous tribes who hunted the bison too, to scavenge the carcasses.",
+   "key_sha256": "cfc000fdd9dd586e9ae551248d1041f2563d798bc377f4ca4110b5792de226cf",
+   "note": "The line matches 'formerly followed American […].'",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1870s the herds of bison were devastated, and magpies switched to cattle instead. By the 1960s the birds had also gone into the towns and cities then springing up in the West.",
+   "key_sha256": "bd1b745aa88011cfff0dec40874ad15419d1729897a4e6e05720ea0506637d14",
+   "note": "The line matches 'When the bison […].' 'Then springing up' is a plain rendering of 'emerging'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nowadays it lands on cattle, on their backs, and picks ticks and insects off them.",
+   "key_sha256": "391ac2f7c3f828df8be25435c9da6a9a8858e03e947a53082b5bf1f2b25067cc",
+   "note": "The line matches 'it now lands […].'",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often follows wolves and other large predators, then scavenges from their kills or steals from them.",
+   "key_sha256": "366b3f2d0f19577b4a0e4a98f5653c4cf97eecc78aa1199d7298d65b6f02a116",
+   "note": "The line keeps the hedge 'often' and the words 'large predators, such […]'. 'Steals from them' is a close paraphrase of 'steal from their kills'.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 45–60 cm",
+   "key_sha256": "a2936ede792f7f620d3fe87a29a75fb744be25f7b925aee281fcc4d4b4d8349a",
+   "note": "The figure is 'measures 45–60 […]', with the same number, unit and span, and it is a length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 167–216 g",
+   "key_sha256": "1f923be855626375b40fc240273f976ac71466108c4666510bc55c4f9f0b9547",
+   "note": "The figure is 'Males are ... 16–24% heavier […]', a weight given of the males.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 141–179 g",
+   "key_sha256": "24c0c2f1b42cd2d91794468f415994e87fa9d38344d8b40fd86564e11e14969d",
+   "note": "The figure is 'Females weigh between […]', with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black and white bird: largely black, with a white belly and white shoulder feathers. Its wings and tail gleam blue-green.",
+   "key_sha256": "c7a37d92bc4f1d1a208a854dd8a3bb91ac8f9f23b9706c5b964d3de62662ab5f",
+   "note": "The line rests on 'largely black, with […]'. The third ground glosses scapulars as shoulder feathers, and leaving out the primaries is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Roosting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is built of long feathers in layers. Its middle pair reaches out past all the others.",
+   "key_sha256": "cbc447bd2fcf9ab934f936089dab1316d64097dc1858d4250689c59fd35240f2",
+   "note": "The line matches 'made up of […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers country that is mostly open, with clumps of trees. It can commonly be found on farmland and in suburbs too.",
+   "key_sha256": "a5e7e7d7c31808abb59385e99fc967f1c90fae53e9f16a04738fc41a43b41e51",
+   "note": "The line keeps the hedges of 'prefers generally open […].'",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time its favourite places are riversides with thickets.",
+   "key_sha256": "36000cb3d26e71a0c78f4160fa54d73f31857939f43d4d0ae655a97d5b1f07a8",
+   "note": "\"During the breeding […]\" carries \"favourite places are riversides with thickets\" at breeding time.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats whatever is easy to get. Carrion, which is animals found dead, is on its list, with nuts, berries, seeds and insects.",
+   "key_sha256": "887d7f81693d22de75ff983befc34e6c9ace7c159683c7d2ec934a9a6edabc98",
+   "note": "\"opportunistic omnivore, eating […]\". The gloss on carrion adds no claim.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it eats mainly animal food, in winter more plants. Chicks get almost nothing but animal food.",
+   "key_sha256": "10a1bc1319cc0b051c139086722938e259b2b7c427fae7b91e506bb8cde5d124",
+   "note": "\"primarily feed on […]… switch to more vegetation\" and \"fed animal matter […]\". The hedges are kept as \"mainly\" and \"almost nothing but\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds on the ground. There it scratches with feet or bill and turns over the litter.",
+   "key_sha256": "4bab7cd3eeded63bb5db87e115bd69c98ba7e36b3eebde7f10cd812c8573aae2",
+   "note": "\"typically forage on […]\". \"Typically\" is kept as \"usually\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been known to hunt small birds, amphibians, reptiles and rodents, and has been seen eating the eggs of other birds.",
+   "key_sha256": "587d560178b7a7388e448035e8dbc08c15726e6a0f6c36e815f5a2e3ee46bfa2",
+   "note": "\"have been known […]\". All items and both hedges match.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–7 eggs",
+   "key_sha256": "cdccb201d76443122cc453ed5a31050ee27f28aa6eb1871333198e753e803a4b",
+   "note": "\"usually housing six […]\". The number, the span and the hedge \"usually\" match.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–21 days",
+   "key_sha256": "a9858ce5bba2b01dd438198fa091bbd0d26d5b6167a71c8cc8f47e9ac8f4e9a4",
+   "note": "\"Incubation lasts 16 […]\". The figure and the span match, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p5/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a big, loose heap of branches and twigs, with mud, grass, rootlets and fur. Almost every nest has a hood or dome, and usually one way in at the side.",
+   "key_sha256": "1ba7250fe50a413e9de173ab3ac1dd00060a0a4449d845fc77a91e621f7ae1c3",
+   "note": "\"loose but large […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p3/s1",
+    "wp:Breeding_and_nesting/p3/s4",
+    "wp:Breeding_and_nesting/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each pair nests by itself, often near the top of a tree.",
+   "key_sha256": "dd6613d1635618391fce22362559cf3c9c43505c28b86f737d49cf8b06c14abb",
+   "note": "\"nest individually, and […]\". \"Often\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs, greenish grey with brown marks, are 33 mm long; one female may lay as many as thirteen. Only she sits on them, but the male and the female both bring food to the chicks.",
+   "key_sha256": "3d111efaa7997055cf2d92708a97d990b1cf6b5e4d11bafcaf257d8561b326cf",
+   "note": "\"greenish grey, marked […]\", \"fed by both sexes\". All are carried.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p5/s3",
+    "wp:Breeding_and_nesting/p5/s4",
+    "wp:Breeding_and_nesting/p5/s5",
+    "wp:Breeding_and_nesting/p5/s6"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young magpie can fly when it is 3–4 weeks old. For about two months it still feeds with the adults; then it goes off to join other young magpies.",
+   "key_sha256": "5f29b73578304a0d92c25bd4397b57f6f4d62d72aaa906364697452cd3ef2ca0",
+   "note": "Matches \"able to fly […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p5/s7"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its bill it pushes or hammers a small hole into the ground, or into snow. Into the hole goes the food, which it carried in a little pouch below its tongue.",
+   "key_sha256": "5ffb49e4826e59b9fb1cc7f829e4df794940d39452489a2012577dba1aad0784",
+   "note": "Matches \"pushes or hammers […].\"",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Other magpies fairly commonly rob these stores. That is why the bird often digs several false ones first, and only then the real one.",
+   "key_sha256": "b7ebf68fb23645ff0e9ba3e9ca1bf8d108f9063f157a887edf8a6730cf0fd24f",
+   "note": "The ground says only \"Cache robbing is […]\". It does not say the robbers are other magpies, so the line adds who robs. The rest (\"often makes several […]\") is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter magpies tend to roost together. Each evening they fly to a safe roosting place, often in groups.",
+   "key_sha256": "9a0be8b990dee678be7a18970638a739a3bb5edac0aad202679a6d5bf2804f35",
+   "note": "Matches \"tend to roost […]\" and \"Every evening they […]\"; the hedges \"tend\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Level flight looks slow and laboured. In wind tunnels the slowest speed a magpie could keep up was 14.5 km/h, the fastest 50 km/h.",
+   "key_sha256": "69e7bd208fec98245f5c6ab6ec36ced1d85b9fcdbdb08c1799c20bbcd6dcf3e8",
+   "note": "Matches \"Level flight appears […]\" and \"minimum and maximum […]\", measured in wind tunnels.",
+   "rests_on": [
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s words are “Western N. Am.”: western North America. For them Canada and the United States, without Alaska and Hawaii, are filled whole, though the book means only their west, from the Great Plains to the Pacific. Most of California, which the book leaves out, is filled with the rest of the United States.",
+   "key_sha256": "46da7896a551cc62d701f806808f9372a595e12713e7c2ff8a77971b2eae19db",
+   "note": "The line describes the map as its legend gives it (Canada and United States main part filled for \"Western N. Am.\", Alaska from Wikipedia). It states openly that the book means only the west \"from the Great Plains to the Pacific\" and leaves out \"most parts of California\", which the map still fills. The source is an Elliott Coues book of 1903.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is North America’s western half. In the north the range takes in north-western Ontario, Manitoba, Saskatchewan, Alberta, central British Columbia, the south-west of the Yukon and the southern coast of Alaska. Southward it follows the Rocky Mountains into all of their states and some states beside them.",
+   "key_sha256": "55e092894dfa2be57d717f78e9b00edbd599e24ee775c0f95333ccd224615e29",
+   "note": "Matches \"found in the […]\" and the list from \"coastal southern Alaska ... northwestern Ontario in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastward the range can reach northern Minnesota and Iowa. Heat and damp air are thought to keep it from going further east and south.",
+   "key_sha256": "5c0e1a9b3cab44aba4f257da36feff6e97f6cdc5c2e4214cb985cc8b718a5aae",
+   "note": "Matches \"can extend as […]\" and \"is thought to […]\". The line keeps both \"can\" and \"thought\"; leaving out the casual records is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In California it is absent west of two mountain ranges, the Sierra Nevada and the Cascades. The yellow-billed magpie replaces it there.",
+   "key_sha256": "a5fb5b4af5d919e6e74d6b6278ccf5cc7952924b26a1fc1bfdf11f6d42ab2db4",
+   "note": "Matches \"absent in California […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds in the world, estimated in 2025: 6,000,000 birds",
+   "key_sha256": "816255b84f2fe57ebbf55510a3a341529d6b3af08a981529f6422846bae61fe6",
+   "note": "Matches \"estimated to be […]\": the number, the year and the hedge \"estimated\" are kept, and \"grown birds\" renders \"mature individuals\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through the 20th century’s first half, people trapped or shot magpies systematically. The birds were thought to harm game birds and farm animals.",
+   "key_sha256": "8d6e416695126a05cf43f51947cea423e215e3a50773851dca161ed8add0c877",
+   "note": "The grounds say they were 'thought to […] ... and domestic stock' and were 'systematically […]'. The line leaves out the reasons, which is allowed.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many states paid a bounty: one cent for an egg, two cents for a head.",
+   "key_sha256": "530c9d10298a90d5adfc2d76cfd1779e9b2600a32df8e489b8030ef751ed642e",
+   "note": "The grounds say 'Bounties of one […].' 'Paid' for 'offered' is a plain rewording.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Toxic chemicals harm the magpie population, above all pesticides that are put on livestock’s backs. Magpies sometimes pick ticks off cattle just there.",
+   "key_sha256": "5b14302e618c7a82d0db87313758e300b2696cf3f860a46955916c5e2278344b",
+   "note": "The grounds give 'A detriment to […]' and 'sometimes glean ticks […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Conservation_status/p4/s1",
+    "wp:Conservation_status/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a magpie lies dead, others often come together in the trees near its body, excited and calling loudly. This is known as a funeral, and it is poorly understood.",
+   "key_sha256": "6d492de35e58e06b180236e335125eb4db67ca6bf7bd653b4c958804d31ac655",
+   "note": "The grounds say 'often gather excitedly […]'. The line keeps 'often' and 'poorly understood'.",
+   "rests_on": [
+    "wp:Social_interactions/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Biologists climbed to nests to measure the eggs. On later days, they report, the parents knew them personally and mobbed them, and took no notice of other people nearby.",
+   "key_sha256": "7e71b6517c04e991471a6e9036f7d5534c88a3901d32dfedea310819ae575688",
+   "note": "The grounds say biologists 'who have […]'. The line matches, and 'they report' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding_and_nesting/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Dakota, in 1804, Lewis and Clark met these magpies for the first time. The birds were very bold, the two reported: they came into tents and took food from the hand.",
+   "key_sha256": "4c42c55180e79710106dc7e491728fa4fc5afb0abbfaf9d7c712ba64a7100afd",
+   "note": "The grounds say they 'first encountered black […]' and reported them 'very bold, entering […]'. The line matches.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “Mag” in “magpie” is a nickname of the name Margaret. The “pie” was what the Eurasian magpie was called in Middle English.",
+   "key_sha256": "db69873d4c8ac176b2515f82be3e0587fe7ee662021c8ec5b5d5c97b7a26edbb",
+   "note": "The grounds say '\"Mag\", a nickname […]'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Joseph Sabine first described it, in 1823, as the “Hudson’s Bay Magpie”. Its scientific name, hudsonia, is from Hudson Bay too.",
+   "key_sha256": "00b5572435c21daef47fdec97259dc170d1c425f424bf620de59daf005086f5e",
+   "note": "The grounds say it was 'originally described […]' and that 'hudsonia is from […]'. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Formerly it counted as part of the Eurasian magpie’s species, as one subspecies. Genetic studies led to its being split off, in 2000, as a species of its own.",
+   "key_sha256": "62ecb618e9f80af2b4f4db778ea83257d1e49d0d487ed193bfb1793ad5eeedb3",
+   "note": "The grounds say it was 'formerly […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two look very much alike. The Eurasian magpie is slightly bigger in the body, but its tail and wings are shorter.",
+   "key_sha256": "327d6c31fb505fbfeab2e7364d3343ced7384cf76c677e7184ac66a14b7429bf",
+   "note": "The grounds say 'visually very similar' and that Eurasian magpies are […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the American Magpie, finds it extremely like the “notorious” magpie of Europe, and adds:",
+   "key_sha256": "b78809791df38a177463d16449c9d33fa124fceedfac06c418c4631c614a6079",
+   "note": "The grounds say \"American Magpie\" and \"extremely similar to the notorious bird of Europe\", in Coues, Key to North American Birds, 1903. The line keeps the name, the comparison and the year.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a male is 16–24% heavier than a female, but the two sexes can overlap.",
+   "key_sha256": "163452374abb54da5fef9551507c625f526eafddaf3c63daf114e86aca77ef27",
+   "note": "The sentence gives \"on average ... 16–24% heavier […]\". The overlap follows from the weights shown on the page: 167–216 g for males and 141–179 g for females.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "6554ab4768dcc2e891e2ededdb5a0eeb872d5925c22c456bc6dc1092545cb7d5",
+   "note": "\"insects\", \"seeds\" and \"berries\" all stand in Wikipedia's sentence. The reader's check marks the flying-beetle picture as a stand-in for \"insects\", which is what the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Great Plains to the Pacific”, and the map does not draw it: limits (“from … to”): the book says between which plains and which ocean the bird lives, and neither is a land of the map’s set.",
+   "key_sha256": "0da44e029a64f62a3bb021eee9f1d6505bc84977077001e0bde20ffabf0a4cfe",
+   "note": "\"from the Great Plains to the Pacific\" is a span with two limits. A plain and an ocean are not lands of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “except most parts of California”, and the map does not draw it: the book says the bird is missing from most of that state, and such a place fills nothing; the state is not taken out of the filled United States either, since the book keeps the bird in some parts of it.",
+   "key_sha256": "3bb31915f84d4321183a9e43e84da7b2dc520db5329eaebaa604e8508c6c34e6",
+   "note": "\"except most parts of California\" says the bird is missing from most of the state, not all of it. Leaving the state in the filled United States therefore fits the book.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the Yukon valley”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes, and tells it by the valley of a river, not by a land.",
+   "key_sha256": "4fe45afc04ae4d97049db4d953c00083a64401ee144d5b8a915589670b3977e5",
+   "note": "\"N. to the Yukon valley\" is a northern limit, and it is told by a river's valley rather than by a land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the United States, without Hawaii, are filled whole: from a book of 1903 that says only “Western N. Am.”, and Alaska for a sentence of Wikipedia’s that names its southern coast. The bird lives only in their western half, as the first line below says, and is absent from California west of its mountains.",
+   "key_sha256": "9c89e2d076029b18d9ed119e9a42b88cb1de16d5bc4db2572493c766484e4558",
+   "note": "The note truly describes the map's fill and its grounds (\"Western N. Am.\" and \"coastal southern Alaska\"). It also matches Wikipedia's \"western half of […]\" and \"absent in California […]\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "918009b41b84481f5870f8980319e03e505780dbef608ac16871ff5e1729e6a4",
+   "note": "\"Western N. Am.\" names the continent, not Canada, so it is neither Canada's name nor an older or shorter name for it. A continent's direction does not carry the filling of this country.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "39221bca64c7f96e397347e1760ab88a3bb89ab005ee6505a473b72b173ea972",
+   "note": "\"Western N. Am.\" names the continent, not the United States, so the book's words do not name this area. The fill is not carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ae3a59448aa2170b93f21e884246beed4405d0d11d311f71a12f891da8487719",
+   "note": "\"This species ranges […]\" says the bird is found in a part of Alaska. Under the page's rule, a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d8036ab54a58055e654eb2f99f06037bf72c175e94f04690955abcb394922224",
+   "note": "The sentence says only \"considered a species […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6df3d6e5de5b452d3e32f7061119245f64888c6794e0659a9bc519470436970f",
+   "note": "The sentence says only \"rated as a […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Following the herds",
+   "key_sha256": "0956ad195cd7868b9db7bd6bde59713c21bf6f35a620ccfc54a40fa822e22576",
+   "note": "Most of what stands under it is about following herds: \"followed American bison herds\", \"switched to cattle\", \"lands on the […]\". Wolves are not herds, but the title claims nothing against the grounds.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s2",
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "d2146976b15a17c8eacc598995c2c905a45a851ce739984349393df27eb2a6c7",
+   "note": "Coues's \"extent about 2 feet\" is the spread of the wings, and the figure is given as about 61.0 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s measure.",
+   "key_sha256": "7c5d5b9f81ab6021707fdf694587180467deda1b0bdd8b99ea30bf4f77358fe0",
+   "note": "The figure comes from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 493 (\"extent about 2 feet\"), so it is a 1903 book.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "dd331ae719c793ca5ef1914c5133a686499151a3b86a54a5a1666e3fd3df5e13",
+   "note": "Everything under it is about size or look: length (45–60 cm), wingspan, weights, plumage (\"largely black, with […]\") and the tail feathers.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Roosting/p1/s5",
+    "look1",
+    "wp:Description/p1/s4",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "780fd5766c28a22f41ba7a544725ed38aef9c698f559e8179acd76775e26e874",
+   "note": "The quotation \"Eggs 6–9, even 10, usually 7\" is from Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most common call, an alarm chatter, in Wikipedia’s words",
+   "key_sha256": "aeacfefeed81e6fdb8b6193359ada7391c2ac97ab48a2c55010762680c74cf52",
+   "note": "The sentence says \"the most common […]\", and the line quotes it in its own words.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2525a4b36a8447b0d24a9b357bba59976f7c749991f93ea7cccf18d7bb98e61e",
+   "note": "What stands under it is about voice (\"vocalizations\", \"alarm call\") and behaviour (caching, communal roosting, flight).",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4",
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Such stores are fairly commonly robbed. That is why the bird often digs several false ones first, and only then the real one.",
+   "key_sha256": "732e38101e7e0f784fcacab8d0a0e012f5742f473f74539967262df97734e2b7",
+   "note": "The ground says \"Cache robbing is […]\". The line keeps \"fairly\" and \"often\", and \"digs\" is a plain word for making these holes in the ground.",
+   "rests_on": [
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "918009b41b84481f5870f8980319e03e505780dbef608ac16871ff5e1729e6a4",
+   "note": "The book says \"Western N. Am.\", which is North America, a larger land than Canada and not an older or shorter name for it. \"N. to the Yukon valley\" is only a limit, so the book's words do not name Canada.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "39221bca64c7f96e397347e1760ab88a3bb89ab005ee6505a473b72b173ea972",
+   "note": "\"Western N. Am.\" names North America, not the United States. The book's words name no area of the map's set, and they set apart \"most parts of California\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fcbe2eb054059ed047ecf06e8b7bf502e5bd3002154afe960202608e5f5f34af",
+   "note": "The lines beneath are the alarm call \"ka-ka-ka-ka\" (voice) and caching, cache robbing, communal roosting and flight (behaviour). The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4",
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book places the bird in “Western N. Am.”, western North America: a part of a continent, for which no land is filled. The provinces and states on the map are filled for one sentence of Wikipedia’s, each of them whole, though the sentence names only a part of Alaska, of the Yukon, of British Columbia and of Ontario. Canada and the United States are filled in these parts only.",
+   "key_sha256": "671bccd426263c6edcf33d5679881df6e94990c453871ce1763d69de0ecca508",
+   "note": "The book's \"Western N. Am. from the Great Plains to the Pacific\" names no land of the set. The sentence says \"coastal southern Alaska […] … northwestern Ontario\", so the line rightly says only parts of those four are named. The filled areas match the legend.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book calls it the American Magpie and finds it extremely like the “notorious” magpie of Europe. Its verdict on the American bird:",
+   "key_sha256": "df801cbf8c3c6608ba04293bf829f56ac2fdd5e219318cabf743eeb4cf487402",
+   "note": "The book has \"American Magpie\" and \"extremely similar to the notorious bird of Europe\". The lead-in \"Its verdict\" points to the book's own words that \"attempts to establish specific characters have failed\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Western N. Am. from the Great Plains to the Pacific”, and the map does not draw it: a part of a continent, told by a direction and by two limits (“from … to”), which are plains and an ocean; no area of the map’s set has such a name.",
+   "key_sha256": "1edc42a80936a2fb1595063fd732c38b77ee9ef42bef93816c6da851a7ac7869",
+   "note": "\"Western N. Am. from the Great Plains to the Pacific\" is a direction with two limits, the Great Plains and the Pacific Ocean. None of them is an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “except most parts of California”, and the map does not draw it: the book says the bird is missing from most of that state: a place where the bird is missing is not filled.",
+   "key_sha256": "38c2f95cf1d8ff07518ce2c24e20d9450af9195e38182a14d5afeb4e3df5b0a4",
+   "note": "\"except most parts of California\" takes most of that state out of the range, so the bird is missing there. Leaving it unfilled is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which the first line below rests on too; the 1903 book’s words name no land the map can fill. The other states that the range reaches are not named in the sentence and are left plain. So are Minnesota and Iowa, which the second line below says the range can reach.",
+   "key_sha256": "21652a0acf7ab557be82b211cf0faaa20071bcfdd7ad53d88c3d228e007a2ce9",
+   "note": "The book's \"N. to the Yukon valley\" is only a limit, so the book fills no land. The sentence leaves \"some bordering states\" and the other Rocky Mountain states unnamed. The second line says \"the range can reach northern Minnesota and Iowa\", following \"can extend as […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Yukon” and “British Columbia” are filled and listed under “Lives”, for these words of Wikipedia’s: “southwest Yukon Territory, central British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "72cf05f6c456ea35806e61c3a62fc8e30cb85bc6b7f5cc86b5c91039fbf0a98c",
+   "note": "\"ranges from … southwest Yukon Territory […] … in the north\" places the range in parts of both lands. Under the stated clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta”, “Saskatchewan” and “Manitoba” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta, Saskatchewan, Manitoba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5caf9c295b0416b3cd94773194c2d435532de4ea302a8ce4f38817ce57b1436f",
+   "note": "\"ranges from … Alberta, Saskatchewan, Manitoba\" names each land whole as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2cefc3534aa1be87ff1543e2fd1cc9f22d8f3611a6b62f4e7056f8105fe6900e",
+   "note": "\"northwestern Ontario\" is a part of Ontario within the range. Under the stated clause, the part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “New Mexico”, “Colorado […]” and “Idaho” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Mexico, Colorado […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a2f69407d5dbcdc01de50dc4becd9f82930dcb2950f1dc2129930bf57981197b",
+   "note": "\"down south to […]\" names each state as within the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "A 1903 book places the bird in “Western N. Am.”, from the Great Plains to the Pacific and north to the Yukon valley, but not in most of California: a part of a continent with its limits, for which no land is filled. The provinces and states on the map are filled for one sentence of Wikipedia’s, each of them whole, though the sentence names only a part of Alaska, of the Yukon, of British Columbia and of Ontario. Canada and the United States are filled in these parts only.",
+   "key_sha256": "b507d454615fe65403afe90e9bcddccbfdd3e2713e44a29264687a1c4fdb05c9",
+   "note": "The book's words \"Western N. Am. from the Great Plains to the Pacific, except most parts of California, common; N. to the Yukon valley\" give only limits and directions. The map fills the twelve areas of the sentence, which names only \"coastal southern Alaska […] ... northwestern Ontario\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which the first line below rests on too; the 1903 book’s words name no land the map can fill. The other states that the range reaches are not named in the sentence and are left plain. So are Minnesota and Iowa, which the second line below says the range can reach.",
+   "key_sha256": "debe1b4228d8e01cb852ce066de734d3110267b1d88ce7c1fcbb7d91de2e50bc",
+   "note": "The sentence names only five states; it gives the others only as \"all the Rocky […]\" and \"some bordering states\", and the map leaves them plain. The second line rests on \"can extend as […]\", and the map does not fill those two.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “Manitoba”, “Saskatchewan” and “Alberta” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta, Saskatchewan, Manitoba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4acf82eb2f544e4715c8808d9dc4d0438364a6d2119b8ef4cfeb231ce6a8bdfa",
+   "note": "\"This species ranges from ... Alberta, Saskatchewan, Manitoba\" names these provinces whole, without a hedge, as part of the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “Idaho”, “Wyoming”, “Utah”, “Colorado” and “New Mexico” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Mexico, Colorado, Utah, Wyoming, Idaho”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eeb0234030b18a5bf7aa3f469b0311142208b44c32f42643ffa8a06c01b169be",
+   "note": "\"down south to […]\" names each of these states as part of the range, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "call1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its calls have been described in various ways: as squawks, shrills, purrs, coos and tweets. The commonest is an alarm call, known as a chatter.",
+   "key_sha256": "78b35f6ed66e8b3661619b6339ba0a4dd0bd700a0344ff8166c472e4ff0a9faf",
+   "note": "The source says the calls are 'variously described as […]'. The line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pica hudsonia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "846531b32331dcdd346d762c4752d8a3087c275aab1a73c22678a3e577a94afa",
+   "note": "The calls and the chatter carry 'voice'. Caching, false caches, communal winter roosting and flight speeds carry 'behaviour'. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s4",
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s2"
+   ]
+  }
+ ]
+}

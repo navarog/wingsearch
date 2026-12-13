@@ -1,0 +1,26 @@
+{
+ "bird": "Acrocephalus palustris",
+ "files": {
+  "sections/wikipedia/Marsh_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Marsh_warbler",
+   "fetched": "2026-12-06T16:57:04Z",
+   "bytes": 184662,
+   "sha256": "066d069100c96599eb00b0fdff8656a5f610199cb1df657a4786e07836d6cda8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q210422.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q210422.json",
+   "fetched": "2026-12-05T05:48:26Z",
+   "bytes": 171637,
+   "sha256": "e3e4f1e4a039122146cbb47ad54d2e33dbed4cba91df6331e66b9a35b7e2f5e9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q210422.html": {
+   "url": "https://www.wikidata.org/wiki/Q210422",
+   "fetched": "2026-12-06T16:57:19Z",
+   "bytes": 606238,
+   "sha256": "3b1a432b13efe0dd4d493ff5b95792ef3acbef393cc4c786d1a81c5b63fa121b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,746 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every autumn, thousands of these swifts sleep inside one old brick chimney at a school in Portland, Oregon.",
+   "key_sha256": "c83c60f8a0a094c82b38e115fbd58e70a777f3f36c1ae4bf65b7f130c96e2f90",
+   "note": "The grounds say a population roosts 'each Autumn in […]', and that 'thousands of Vaux's swifts' fly in 'to roost for […]'.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No gathering of Vaux’s swifts in North America is larger.",
+   "key_sha256": "240609616a8555d230cbb5fd0e87c45bdc907e9c53d5a4f041ef4170fddc8ffb",
+   "note": "The line restates 'North America's largest […]'.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "roost-count",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swifts estimated, in different years: 1,700–35,000 birds",
+   "key_sha256": "7be13bb3eede98233f66cc7687b323a05cae696b3080b5b4793c8b514266027d",
+   "note": "The grounds give 'Estimates of 1,700 […]'. The line keeps the hedge ('estimated'), the span and 'in different years'.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each evening from the middle of August to the middle of October they gather in the sky above the school. Between sunset and dark the flock whirls like a living tornado and funnels into the chimney.",
+   "key_sha256": "9e6058786fabc4eafbd13a5ee709141e42a5896d14fad31b86b383ff8aa0bc29",
+   "note": "The grounds give 'Every evening from […]' and 'flock in great […]'. 'Whirls' is only a plainer wording of the tornado image.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Going in takes roughly 30 minutes. They roost on the chimney’s inside wall and leave at sunrise.",
+   "key_sha256": "53d9661ff02157d0ff94459b15ed41fb8275fe1f80ddfcd97666dfc50f8f4a6c",
+   "note": "The grounds say 'over a period […]'. The line keeps 'roughly', and 'inside wall' is a plain wording of 'interior surface'.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small swift, small even beside the other species of its genus, Chaetura.",
+   "key_sha256": "05ccc3bbf664e7f4928d1133d131d11ed9b8f9d75b9d2bbf67afa5c8e7f0c84b",
+   "note": "The line restates 'This is a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 10.7–11.2 cm",
+   "key_sha256": "77f77565b6f86e2c923cc22c0fcb867496823f6764af52b57676a71788d55d8e",
+   "note": "The grounds give '10.7 to 11.2 […]'. The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "len-north",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern birds: 11.5 cm",
+   "key_sha256": "fd294f50d40852f3f7b97f1ccca6f6b9fef75b79cf688bcd25276e613c32289e",
+   "note": "The grounds give 'The northern populations […]'. In context this is the length, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 18 g",
+   "key_sha256": "53f8f0509199804c73bea06a643200f96e559b15217cd7951487edb75ce40861",
+   "note": "The grounds give 'weighing 18 g […])', which matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body has the shape of a cigar and its wings the shape of crescents. The short tail ends bluntly, squared off.",
+   "key_sha256": "f772ea1072ff08ed87c6c1a15bece76deb988f32a283fb136d11f8d03bc89ef5",
+   "note": "The line restates 'a cigar-shaped […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dusky black are the wings, the head and the upper side; greyish brown are the underside, the tail coverts and the rump. The throat is a paler grey, whitish in northern birds.",
+   "key_sha256": "c6fa2bbd8a14cfa10326ce8094a1b6aca81bf4f39eab1290041662584683e6e7",
+   "note": "The line matches 'head, upperparts and […]' and 'throat is paler […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the places it prefers are old-growth forests, of coniferous or of deciduous trees.",
+   "key_sha256": "6ecbafcb2c79064e7b91697ad18b7533c46cf983084d1998bd74ac1999a139f2",
+   "note": "'Preferred habitats include […]' carries the line, and 'among the places' keeps 'include'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it needs large hollow trees, and for roosting it prefers hollow trees that still stand.",
+   "key_sha256": "41858a90c0ac9d431be84a6379d4baba0ad30e3c887ad99f7e8abdcae569e136",
+   "note": "'requires large, hollow […]' and 'prefer roosting in […]' carry both halves.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:History/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches its food in the air: flying insects, among them wasps, termites, beetles and flying ants.",
+   "key_sha256": "b6a77ae4f3ef7d956486deeecc4844bba152b18d125f8ba94ce6e64bdd7f0389",
+   "note": "'feeds in flight […]' gives the same food, with 'among them' for 'including'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts above forests and above more open places, towns included.",
+   "key_sha256": "0155fd69d4beeb0383902d57d8f5a10553c6a54157eae5a1e8de151df4cbaac7",
+   "note": "'forages over forests […]' says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3 eggs",
+   "key_sha256": "7a679ed1386c81c999e793d1c0e67d5fdd1d4c9bfc0feda9861224fbd998f0ea",
+   "note": "'It lays three […]' gives 3 eggs with no hedge; the line adds none.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. It lays them some time between March and July.",
+   "key_sha256": "984dd5160a1af336e49d04e6af28898c44fd8756d8eee7dfc7823416d26c0d4e",
+   "note": "'three white eggs […]' carries the colour and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup made of twigs and saliva. It is built on an upright surface inside a dark hollow, such as a hole in a tree, a crevice in a cliff or an attic.",
+   "key_sha256": "fe87566889407cad14a3468037d08c3b6b6acacaab33b9b544b68e9e4b0b0f6a",
+   "note": "'cup nest of […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another sentence of the article has the nests shaped like saucers, of twigs or of needles of spruce and pine, stuck to the inner wall of a chimney or a hollow tree, 20 inches to 6 feet above the bottom of the hollow.",
+   "key_sha256": "ac60f6bbc049f2323113ef0a4bdcfcf4e12d3bb7f03d660ab79783642b0b0d3e",
+   "note": "'saucer-shaped nests […]' matches the line. The grounds show it as a sentence of the article, separate from the cup-nest sentence.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes company: a flock holds 30 birds or more. Often swifts of other kinds fly with it, the white-collared swift for one, above all at weather fronts.",
+   "key_sha256": "69703c89d3a9ca0d12da2c563cd5901bae97962640553f6657b56a41249d71b0",
+   "note": "'gregarious species, with […]' carries the line, and 'often' and 'especially' are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is a mix: stiff beats of the wings, then unsteady glides.",
+   "key_sha256": "c62f28689f6581b164876fce270409e46dfc6a1977a6f4cbf41e6ea7d7a145e3",
+   "note": "Matches \"a mixture of […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are more varied than those of the others in its genus: a mix of chips, squeaks, buzzes and chattering.",
+   "key_sha256": "59afcc89628c84bf1cf9b5cf25cedc3beeffd2a36e44592af273f98d32bee05b",
+   "note": "Matches \"more varied calls […]\"; only the order of the list is changed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oregon is filled whole for one roost in Portland, California whole for its middle, and the three states of the Yucatán Peninsula whole for its north. Central America is drawn as seven countries, from Belize and Guatemala to Panama.",
+   "key_sha256": "2cc0428694eee49779da88c84ba85b51a106f04791dfd6c0b555ab5f607d3130",
+   "note": "The line says what the legend shows: Oregon for \"Portland, Oregon\", California for \"central California\", Yucatán, Campeche and Quintana Roo for \"the northern Yucatán Peninsula\" (T3), and seven lands from Belize to Panama for \"Central America\" (T2). T2 and T3 are not the owner's rulings, but I judged by them as told, and the line claims no ruling.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in highlands, in two stretches. One reaches from the south of Alaska to the middle of California. The other reaches from the south of Mexico and the north of the Yucatán Peninsula to the east of Panama and the north of Venezuela.",
+   "key_sha256": "d0c0d5e14ac782f03fd277131a4affed3108f693d180c995e333137f76df0d06",
+   "note": "Restates \"breeds in highlands […]\"; splitting it into two stretches follows the sentence's two \"from…to\" parts.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another sentence starts the northern stretch in south-eastern Alaska and in Montana, and puts the nesting birds in mountains and foothills, mainly above 700 m.",
+   "key_sha256": "761f2f6f4fe0a9c798e192ae96e168512564322a58dd9d1776afa8405a4ffa2e",
+   "note": "Matches \"breeds in the […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters in the tropics. The birds of the United States are migrants: they winter from central Mexico southwards, across the part of Central America where the species breeds.",
+   "key_sha256": "83802b2e7be5e134efbbd9e7c0626be9fccc92f27bedf5f7ed38ba484a6579f7",
+   "note": "Matches \"spends winters in […]\" and \"The United States […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The school in Portland lies on the migrants’ way to winter sites in the south of Central America and in Venezuela.",
+   "key_sha256": "43ffa32617d515b186aa07eb7fd7a8648a340dd458edaeea6dcabca0f2841ff4",
+   "note": "Matches \"on the birds […].\"",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 1980s the swifts took to the school chimney. The article gives the reason: so much of their roosting habitat in nature was gone, the forest snags and the old-growth Douglas-fir.",
+   "key_sha256": "cec5f201c8ea0936a1adc0ef1d376b356762d8a1d4f690408337db0ba3edeb22",
+   "note": "Matches \"began using the […]\"; \"much of\" is kept as \"so much of\".",
+   "rests_on": [
+    "wp:History/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The school now heats in another way, with a system that does not depend on the chimney. Around 2003 the money for it, $60,000 to $75,000, was given by Portland’s Audubon Society, by school fundraisers and by companies.",
+   "key_sha256": "d2db99725205a3643c366c90a5016351500f06b169c56025a18907b7e42fb1b3",
+   "note": "The ground says only that money was \"donated … for an alternate […]\". It does not say the system was built or that the school \"now heats\" that way; the figures, the donors and \"Around 2003\" match.",
+   "rests_on": [
+    "wp:History/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the chimney is kept up for the birds alone.",
+   "key_sha256": "0293c0f459f3fc7a1d46ea66b0550a55004c07adee50cca6083e47d7b067b36a",
+   "note": "Matches \"The chimney is […].\"",
+   "rests_on": [
+    "wp:History/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the swifts’ sake the school went without its heating in the weeks when they roosted. Pupils and teachers put on sweaters and jackets.",
+   "key_sha256": "ed1085d5ebedfb34869f37d78f003498beb53f33d4026d5853cc90778236f0f4",
+   "note": "Grounds: \"the school stopped […]\" and \"Students and teachers […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:History/p2/s1",
+    "wp:History/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By late September it can be only 10 to 16 °C in a classroom.",
+   "key_sha256": "e834474ea17547a0edcdad11674174df2f6befcd06f49da27e5f936797c63ab5",
+   "note": "Grounds: \"toward the end […])\". The line keeps the hedge \"can\" and the figures.",
+   "rests_on": [
+    "wp:History/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swifts draw predators: Cooper’s hawks, owls and peregrine falcons. They draw people too: hundreds to thousands come to watch.",
+   "key_sha256": "c404f7f8e55c7a55e1f57833a247e2825c500e1188ddf124b8a226671d812962",
+   "note": "Grounds: \"attract predators, such […]\". The line keeps the three predators and the span of spectators.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Vaux in its name was William Sansom Vaux, an American scientist. His name is said “vox”.",
+   "key_sha256": "5c31808d3704de7be7a653717f18735030a7db573bef728f17532e6ccea99246",
+   "note": "Grounds: \"named for the […]\" and \"pronounced \\\"vox\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In early 2021 the International Ornithological Congress recognised seven subspecies.",
+   "key_sha256": "fcc7e9ca62f3e371bff687304d6f5f47dc291118031876e5ea415a229a368362",
+   "note": "Grounds: \"seven subspecies are […]\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A former subspecies from eastern Venezuela now counts as a species of its own, the ashy-tailed swift. The IOC accepted that in January 2021; a classification committee for South America had done so in June 2020.",
+   "key_sha256": "9eb1da542d2601d6d037b8bd3bcea4646e8b610d53310b71b42ccc380797faf7",
+   "note": "Grounds: \"Chaetura vauxi andrei […]\". The names, place and dates match.",
+   "rests_on": [
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes the resident birds of the south are counted as a species of their own, the dusky-backed swift.",
+   "key_sha256": "c7788caf886e6573d8ac2f22ae7698362c2ce7105ff63d908a8cfa85918b154b",
+   "note": "Grounds: \"resident breeding birds […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around Portland the birds of the chimney are known as “Chapman swifts”. They are not Chapman’s swift, which is another species, of South America.",
+   "key_sha256": "ce6d979c456ae8504e951a8cec63c957a0ed482937e7bb478eb74cb49226cf4a",
+   "note": "Grounds: \"locally and regionally […]\\\"\" and \"should not be […]\". \"Around Portland\" is a plain reading of \"locally and regionally\" for the Portland flock.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s2",
+    "wp:Swifts_at_Chapman_Elementary_School/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia’s article as it stood on 19 March 2026 (revision 1344353164) and the Wikidata item Q1262078 (revision 2533958985).",
+   "key_sha256": "09e2d89fe31b16c58d32f6148bebc4cb048087ffa03683ef67178090ab31dc97",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan; it gives only length and weight. The Wikidata item has no P2050 statement."
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of the north are slightly larger.",
+   "key_sha256": "0763e18462a3cb1dc46fa751e0cf4123892e3c5612bdc176d48dd5df363290d5",
+   "note": "Grounds: \"The northern populations […]\", against 10.7 to 11.2 cm for the species as given on the page.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "One flying beetle stands for “beetles”. The ants the article names are “flying ants”.",
+   "key_sha256": "478a065260c98df510addbf7cd981a0e852edb24620169dce7c43c472ef5d04e",
+   "note": "The sentence names \"beetles\" and \"flying ants\". The beetle picture is held as a stand-in, and the line says so by \"stands for\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone. Oregon stands under “Lives” for a roost of the autumn. Alaska and Montana, where the lines below start the northern stretch, are not drawn: as ends of a range they would stand apart from the other fills. Mexico is filled in the Yucatán Peninsula only, and Venezuela is marked for the winter, though the first line below has the bird nest in its north.",
+   "key_sha256": "4b1bfaddeebffd09af3cfc3433d49617f97c21aa59fd8fac5bdf1add49b60857",
+   "note": "The map's own list matches the line: Oregon under Lives for the autumn roost, Mexico filled only in Yucatán, Campeche and Quintana Roo, Venezuela under Winters, and Alaska and Montana not drawn. The line honestly notes that the breeding sentence has the bird nest in northern Venezuela, as T13 allows.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oregon” is filled and listed under “Lives”, for these words of Wikipedia’s: “Portland, Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0fa7466166ef99e22a1f05b05dbaed43d02fe3e3745e3a7f6b9957043687b289",
+   "note": "A migratory population roosts \"each Autumn\" in Portland, Oregon. Per T5, a seasonal visitor's land is filled and a fill under Lives is no fault; per T6 and T13, the named part (Portland) fills Oregon whole.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it. This place rests on an entry of the map’s list of ruled words, “Central America”, and not on the rule of names. The source’s words name a region. The map’s set has an area of that name which holds Mexico too, as its source files it; by the rule of names Mexico would be filled with the region. By a reading of those who wrote the pages, which the owner has not ruled, for these words the seven lands from Belize to Panama are filled, each whole, without Mexico: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "556fd93d8482c1318a48654e3bf83546376790aa9caad9510fe2572d3ad1a9df",
+   "note": "\"Native to North […]\" names the region as a place of the bird. I judged by the T3 entry filling the seven lands Belize to Panama, though it is not the owner's ruling.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “California” is filled and listed under “Breeds”, for these words of Wikipedia’s: “central California”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8ea07eb34c20ee8fe56995502af84c5e228f059f7a028273fc66edd6beb01f87",
+   "note": "\"From southern Alaska […]\" gives central California as the end of the breeding range, the kind of limit that is not drawn. Only by implication does it place breeding in the part of California north of the centre.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Yucatán”, “Campeche” and “Quintana Roo” are filled and listed under “Breeds”, for these words of Wikipedia’s: “the northern Yucatán Peninsula”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. This place rests on an entry of the map’s list of ruled words, “the Yucatán Peninsula”, and not on the rule of names. The source’s words name a peninsula, and the map’s set has a state that shares its name and is one part of it. By the rule of names that state alone would be filled. By a reading of those who wrote the pages, which the owner has not ruled, for these words the three states of Mexico that lie on the peninsula are filled, each whole: Yucatán, Campeche and Quintana Roo. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "e57f678cc76275b36271a10409326fa5a17201444ad1b2170db0872aae944698",
+   "note": "\"From southern Mexico […]\" gives the peninsula's north as a starting end of the range, not plainly as a breeding place. I judged by the T2 entry (not the owner's ruling); filling the three states whole for a northern part is allowed by T13.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Winters”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6c2ecdcddc940b68231c9a48be54b522ce22c2da4758f06227cde29a31452d8c",
+   "note": "\"Their wintering sites […]\" names Venezuela as a place where the birds winter, so the fill under Winters fits these words.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thousands in one chimney",
+   "key_sha256": "f05c1a6e6d7db9624a34123d0c1aebd1d55e7a4f301dc1150bedfcb2cc82745c",
+   "note": "\"Thousands of Vaux's […]\" carries \"Thousands in one chimney\".",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p2/s2",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s3",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s2",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s4"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "961e262f3c82bd84e7616079a4b857eedb604a7a478ca20d8406f98392d4c30d",
+   "note": "The 18.5 g figure under it is Wikidata's statement (Q1262078, mass 18.5 gram, adult weight).",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "534db23a9ed6b0023f0370b0388f05b73c1ff2f5ba727456742eedc51bb3e76b",
+   "note": "The part gives length, weight, shape and colours, all from the grounds, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\" and the page shows \"cavity\" under the label, so \"On the game card, the nest is:\" claims nothing more than the card gives.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Oregon is filled whole for one roost in Portland. Central America is drawn as seven countries, from Belize and Guatemala to Panama.",
+   "key_sha256": "89e84d96afa09c4e40e8120532e6ecc1aac80958806785510f278d5b52b6ff34",
+   "note": "The legend and map put Oregon under \"Lives\" for the Portland chimney roost (\"roost each Autumn … Portland, Oregon\"), and fill the seven lands from Belize to Panama for \"Central America\". This matches T2 (judged by it, though it is not the owner's ruling) and the whole-land filling of T4, T5 and T12.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Around 2003 came the money for another heating system at the school, one that does not depend on the brick chimney: $60,000 to $75,000, given by Portland’s Audubon Society, by school fundraisers and by company sponsors.",
+   "key_sha256": "bc1da563d37fefcb24f30cd0c6b3ce3f199d38b2e9491e4921b3aca354f6afad",
+   "note": "The grounds say \"Around 2003, the […]\". The line keeps the hedge, the span and the givers.",
+   "rests_on": [
+    "wp:History/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chaetura vauxi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from sentences of Wikipedia’s alone, and shows less than the lines below say. Oregon stands under “Lives” for a roost of the autumn. Alaska, Montana, California and Mexico with the Yucatán Peninsula are not drawn: the lines below name them only where a stretch begins or ends. Venezuela is marked for the winter, though the first line below has the bird nest in its north.",
+   "key_sha256": "f67f87a46c239072bc49be8cf009f8de8f3c8aa4f3530ebe2e059f03e156fa81",
+   "note": "The map fills only Oregon, the seven Central American lands and Venezuela (winter), so it shows less than the lines. Alaska, Montana, California, Mexico and the Yucatán are named only as range limits (\"from southern Alaska […]\", \"from central Mexico south\"), so leaving them undrawn goes against no entry (T13, T2). Venezuela is filled from \"wintering sites in … Venezuela\", while the breeding sentence runs \"to … northern Venezuela\", as the note says.",
+   "rests_on": [
+    "wp:Swifts_at_Chapman_Elementary_School/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Swifts_at_Chapman_Elementary_School/p3/s5"
+   ]
+  }
+ ]
+}

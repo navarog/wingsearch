@@ -1,0 +1,606 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This North American bird is very small: it weighs only 5 to 7 g.",
+   "key_sha256": "a4d4b2af77c2807504d27ab8d687b237f2b31cdd89067cf19b2cb8bcd6faf298",
+   "note": "The grounds say 'a very small […]'. The line keeps both, figure and unit unchanged.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It may hover over leaves to snatch its prey, or fly out to catch an insect in the air.",
+   "key_sha256": "404bbd558a76886ef588b5d1fa454c0edfe42d49305d250bb146235be93691e7",
+   "note": "The grounds say 'They may hover […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "From end to end it measures 10 to 13 cm, and its wings span 16 cm.",
+   "key_sha256": "fb765082273c68da4b24f3ae77897a6cdec801e2bc2223e2fb83a8b8f236b501",
+   "note": "The grounds give '10–13 cm ... in length' and '16 cm in wingspan'. The line gives the same figures and names each one rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The grown male is blue-gray above and white below. His bill is thin and dark; his long tail is black with white edges.",
+   "key_sha256": "fa488869ba1c4dd513d9e6c99feb2ae95ac08882a44aa9f3a43d760b9ec76789",
+   "note": "The grounds say 'Adult males are […]'. The line says only this, in plainer words, and of the male only.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Young birds are greenish-gray, and the female has less blue than the male.",
+   "key_sha256": "ce8e0349a642a902b06929f9a0e0ee058a7d86cbb06d3d267892543c1e53e67d",
+   "note": "The grounds say 'Females are less […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "look3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Male and female alike wear a white ring round the eye.",
+   "key_sha256": "ae98120ccc830cc1366c7f672e1d425c66b7d0a78143c8f948dcd119021fee73",
+   "note": "The grounds say 'Both sexes have […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It nests in shrubland and in open woods of deciduous trees.",
+   "key_sha256": "657913b52c9cc37251cfa0d98e7f92c0fc172e0b51828f7c72ddb9a534b07acb",
+   "note": "The grounds say 'breeding habitat includes […]'. The line names these two habitats and does not say they are the only ones; leaving out the places is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It prefers woodland, humid places where the leaves are large, and sandy ground that is more open, with few trees.",
+   "key_sha256": "ef609c8635cddfdb1b624d8e42f7e3a5be155077e1d4ded7f91e212785405e48",
+   "note": "The grounds say they 'prefer humid areas […]'. The line names the same three habitats.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Mainly it eats insects and their eggs, and spiders too.",
+   "key_sha256": "4014f75671855b627a34fffc788c26f05214688f9f4a647fe459909fd2009c9a",
+   "note": "The grounds say 'they mainly eat […]'. The line keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "5fa8ab35bae8cff6cfc3aae8a0e74764ede9be238f7d691b7ce2e0d89bdccdb5",
+   "note": "The grounds say 'the female lays […]'. The figure, span and name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days on the eggs: 10–15 days",
+   "key_sha256": "e3fe2588174de2d70298c616bbb2a8ca26340f7362789c5167ccae092dda4347",
+   "note": "The ground says \"The incubation period […]\", and the figure keeps the same number, span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The nest is shaped like a cone and sits on a level branch of a tree, often a long way out.",
+   "key_sha256": "401ae5435154ee8dcf49a9b03f865279ba587405258997a9fb80c042fc8a5cc9",
+   "note": "The grounds say \"cone-like nest […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Diet_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Both parents build it, and both feed the young.",
+   "key_sha256": "1e888e0fe99c22d3fa77abe76b211e600952e4f0a7246156ecffb26a4a9be36f",
+   "note": "The ground says \"Both parents build […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male often helps to sit on the eggs. In one season the bird can raise as many as two broods.",
+   "key_sha256": "ccc8a1bbd21232f5469b8d9c6f4adfe1664ceb377106a404c092fadff88e1060",
+   "note": "\"The males often […] … help incubate\" carries \"often helps to sit on the eggs\", and \"can raise up […]\" carries \"as many as two broods\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "While it looks for food or guards its territory, its tail often points up.",
+   "key_sha256": "2c6310413b391ab76571f6059da039a49ebcf6a2d04cb9ac8f5c3c8ec762644e",
+   "note": "The ground says \"The tail is […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where it breeds, people often hear it sing and call, usually away from the nest; in the rest of the year it is heard only now and then.",
+   "key_sha256": "8b040875bbe7af594051c3d7986e7d146410acfaef3c00b9a72f9d29c7fd9b70",
+   "note": "The ground says songs and calls […]\". Each hedge is kept, and \"only now and then\" renders \"occasionally\".",
+   "rests_on": [
+    "wp:Sounds/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "539d6999b16d43bc6f0984817e7fb5c8a82a6538dd8c7b50a9c5eccd184f9ebf",
+   "note": "Wikidata gives \"diel cycle: diurnality\" with a stated source, which carries \"active by day\".",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Ontario is filled whole, though the sentence names only its south. The United States is filled whole, without Alaska and Hawaii, though the sentence names only its east and its south-west.",
+   "key_sha256": "279a9b58aaa81021390b76ab2f45e95a7cd0925c568ab39c684765a2016df446",
+   "note": "The line truly says the map fills Ontario whole and the United States as its main part without Alaska and Hawaii (T12), while the sentence names only \"southern Ontario\" and \"the eastern and […]\". Filling a land whole for a named part is allowed by T11, and the line says nothing of the map that is not so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It breeds in the south of Ontario, in the east and the south-west of the United States, and in Mexico.",
+   "key_sha256": "1c6cabe6358740a0482c60ca5e7c1d206eb213e5c53f2376d8c234ed8fa281f9",
+   "note": "The ground says breeding habitat is \"in southern Ontario […]\", and the line adds nothing to it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It migrates to the south of the United States, to Mexico, and to Honduras, Guatemala and Belize in the north of Central America.",
+   "key_sha256": "a18f3c997292a99b84fef795e4b48c723887cf22984b1084d0240f30cf66a0c7",
+   "note": "The ground says \"migrate to the […])\". The line leaves out Cuba and the islands, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It also migrates to islands: Cuba, the Cayman Islands, the Bahamas, and Turks and Caicos.",
+   "key_sha256": "906cac676f1d0722d3f708cc0894e6fb6d8e4087bc5748d9d15f50ac56259919",
+   "note": "The sentence 'They migrate to … Cuba, the Bahamas […]' names all four island lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "No other gnatcatcher nests in the east of North America.",
+   "key_sha256": "faaff89c22c344071779658a512ca54deeaa216b0f23c89c30f5fe1d20c0ff41",
+   "note": "'it is the […]' carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Spider silk and lichen often hold its nest together.",
+   "key_sha256": "b040e539cdeb8e275b41d82ff858f834d2dbda02af499101e770864c5d938fce",
+   "note": "'often built … with spider silks […]' carries the line, and the line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "f9150e83369bb3a7fd959080bd6c43ed3d411da94b48c7d14f8bdb008938438b",
+   "note": "The picture under 'insects' is a scarab beetle, judged a stand-in for the word, and the article names insects as the main food.",
+   "rests_on": [
+    "wp:Diet_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s article. Lands the bird migrates to are drawn as “Lives”: the sentence names no season. The south of the United States and Mexico are drawn as “Breeds” only, though the bird migrates there too. The Bahamas, the Cayman Islands and Turks and Caicos, which the smaller line below names, are not drawn.",
+   "key_sha256": "6c0a70454c9f9441cd0052bd2cf736e70a1fa34436b2f1db48e8f25073306dc1",
+   "note": "The map fills from the breeding sentence and the 'They migrate to …' sentence. Cuba, Belize, Guatemala and Honduras are under Lives; US and Mexico are under Breeds only; Bahamas, Cayman and Turks and Caicos are absent. The migration sentence names no season, and T4 allows a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cea7af327a4ef5537d070591e7ba5924d83ed905062b3a139943381e909c03f2",
+   "note": "'breeding habitat … in southern Ontario' names a part; T6, T5 and T12 allow the land to be filled whole. Only the south is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0a2258ea93f06cd964fb0f835fba8fbc8fdee1813bf13c0dff54aa13ca3c8c73",
+   "note": "'eastern and southwestern […]' names parts of the breeding range; the main part is filled whole under T5, T6 and T12, and Alaska and Hawaii stay unfilled (T13).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "56c61493f6d8ef0d2910bc7f7ea5c1e4744f7f02848728b1c62027dde6afaf3a",
+   "note": "'breeding habitat … and Mexico' names the land without a hedge, so Breeds is right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1cd46c275872e80981cddc12cdb82a866257ac33a97d4f1622d1da02875a4a4a",
+   "note": "'They migrate to … Cuba' makes it a place of the bird. With no season named, a fill under Lives is no fault by T4.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "99281ddf0134bbfb9a1875f294f0458a057f146f70139b913a8320bbe0b9ddc9",
+   "note": "'northern Central America […])' names Belize as a land the bird migrates to. It is filled as a named part (T6), under Lives per T4.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e4ad4562355ff972215f0512280c30563016e73793ba0c4f9d147eb5fe8ed81e",
+   "note": "The sentence lists \"Guatemala\" by name among the lands the bird migrates to, so it is a place where the bird is found, with no hedge. Filling it under \"Lives\" claims no more than the grounds; \"Winters\" would be more precise, but no ruling (T1–T10) is broken.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "06da6bc5b604c02ef920072f21ec9f4ff0ca26b060b72e320f1fbe24601715c6",
+   "note": "The sentence lists \"Honduras\" by name among the lands the bird migrates to, without a hedge. A fill under \"Lives\" claims no more than that, and no ruling (T1–T10) is broken.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "A tiny insect hunter",
+   "key_sha256": "6cf75c57a6d3ea077dc529a704a6a447c7ca197692408ce04baf5c2f79499a9c",
+   "note": "\"very small … weighing only 5 […]\" carries \"tiny\". \"snatching prey … catch insects in flight\" carries \"insect hunter\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Diet_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aeb994b77228802507a734be29eb535fdc263092154d0c7f34487d641011810e",
+   "note": "What stands under the title is the length, the wingspan and the plumage of male, female and young, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "c5f4cdf489a2e9b80500c3811e2b436db94cb5622a98abd05d607be81760ad76",
+   "note": "\"The incubation period […]\" is days spent on the eggs, and the row shows 10–15 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "A clutch is 4 or 5 eggs.",
+   "key_sha256": "a68ac3235844d50c32d64ed13f3643c2aeb6adade43f7c1a097861e1ad0cd028",
+   "note": "The source says \"a clutch of […]\", which the line gives plainly as 4 or 5.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "clutch-wd",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "Wikidata gives the size of a clutch as 3.",
+   "key_sha256": "52bebb30d08dfa53929f6069090e057c241e9ca5a6c94be8eb87c7423e3a2d3a",
+   "note": "Wikidata's \"litter size: 3\" is its clutch-size statement for a bird, and the line names Wikidata as the source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "eggs3",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "The eggs are sat on for 10 to 15 days.",
+   "key_sha256": "be7fea3ac0377bda636cbd0a60634290380715d844552291886440273bc2c6c6",
+   "note": "The source says \"The incubation period […]\", which the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "Ontario is filled whole, though the sentence names only its south. The United States is filled whole, without Alaska and Hawaii, though the sentence names only its east and its south-west.",
+   "key_sha256": "21e131ab967246ebddf002944eb8ee88a7c7b03c2fa14487e10a7fa29cfcc87c",
+   "note": "The sentence names \"southern Ontario\" and \"the eastern and […] the map fills Ontario and the United States (main part) whole. T11 allows a named part to be filled whole if the line says which, and this line does. T12 confirms that Alaska and Hawaii are left out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s article. Lands the bird migrates to are drawn as “Lives”: the sentence names no season. The south of the United States and Mexico are drawn as “Breeds” only, though the bird migrates there too.",
+   "key_sha256": "872c11c9b861989473d7072415999a46bbfb31c6341a7de73a9ddc21b04eb3a6",
+   "note": "The map rests on two sentences, the breeding one and \"They migrate to…\". The migration sentence names no season, and T3 allows a fill under \"Lives\". The southern United States and Mexico appear in both sentences and are shown as \"Breeds\", which the note says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "903",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bahamas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "906131d4996cb7fec184aa0af619325b06fb09e358328704fe7def12d926e1b3",
+   "note": "\"They migrate to … the Bahamas\" names the land as a place the bird goes to, not as a limit or with a hedge. Under T3 a fill under \"Lives\" is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "903",
+   "verdict": "true",
+   "line": "On the map the area “Turks and Caicos Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turks and Caicos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c42e49b71f75c45a1cf6e04b49dc464ff1e03c1ecab71e85db9cd283c90b7e74",
+   "note": "\"They migrate to … the Turks and […]\" names the land as a place of the bird. Under T3 a fill under \"Lives\" is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Polioptila caerulea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "903",
+   "verdict": "true",
+   "line": "On the map the area “Cayman Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cayman Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "62112e743e970560d53354feeaaced6f1c883844591d20830e9e7062f514e4cf",
+   "note": "\"They migrate to … the Cayman Islands\" names the land as a place of the bird. Under T3 a fill under \"Lives\" is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

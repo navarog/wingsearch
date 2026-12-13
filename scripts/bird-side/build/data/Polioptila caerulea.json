@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Polioptila caerulea",
+ "common": "Blue-Gray Gnatcatcher",
+ "card": {
+  "id": 44,
+  "common": "Blue-Gray Gnatcatcher",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 15,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Gnatcatchers' breeding range is steadily shifting north with climate change.",
+  "power": "Gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Polioptila caerulea.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 35,
+  "lines_to_read": 54,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026. Leaf 321 of Coues’s Key of 1903 (volume 1) has the bird under “P. cœrulea … Blue-gray Gnat-catcher”: a short entry of that book’s kind (the plumage and the measures of male and female, one sentence of where it is found, two lines on the nest and the eggs), no account of how the bird lives; a short entry is no account, so the bird is written without a book and the entry is not cited. The other headings the look names carry the species word under another genus and are other birds’ (Audubon’s “Fringilla cœrulea” and “Ardea cœrulea”, a “Guiraca cærulea”). The lines with the bird’s own name stand in held items that the list of held books marks as catalogues (cu31924000110472, leaves 99 to 102; reportsofexplora10unit, leaf 811, “Polioptila caerulea, Gmel.—Blue-gray Gnat-catcher”; the British Museum’s Catalogue): a catalogue’s entry is no account."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

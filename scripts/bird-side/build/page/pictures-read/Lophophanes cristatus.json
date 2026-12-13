@@ -1,0 +1,25 @@
+{
+ "bird": "Lophophanes cristatus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf251",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a thin, twisted twig, seen from the side. A pointed, speckled crest stands up on its head; its throat is dark, and a dark line curves round its pale cheek.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving on cream paper of one small bird gripping a thin, crooked, gnarled twig with both feet, its body seen from the side and slightly from behind, its head in profile. A pointed crest speckled black and white stands up on the head, the throat is a solid black bib, and a dark line curves round the back of the pale cheek, so every statement can be seen. Left out: the bird faces right with its long tail slanting down to the left, a second black line runs down the side of the neck as a collar joining the bib, the underparts are pale, and behind the bird are flat-topped pine trees and a rocky crag in the distance.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf251",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 111, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PARIDAE (with the AE ligature) and the page number 111 in old-style figures, and the figure stands in the upper part of the page, above the heading THE CRESTED TITMOUSE, so page number and place are right. I searched all four quarters and found no name, initials or monogram: the small shapes at the foot of the lower right quarter are distant pine trunks and crowns, and a faint squiggle on the bare paper below them is a blemish, not lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged; the rest holds.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

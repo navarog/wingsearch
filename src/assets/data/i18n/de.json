@@ -7318,6 +7318,327 @@
     },
     "Your results and streak are kept in this browser.": {
       "Translated": null
+    },
+    "Draw this bird for Wingsearch?": {
+      "Translated": null
+    },
+    "Unofficial fan site": {
+      "Translated": null
+    },
+    "Wingsearch, unofficial fan site: all cards": {
+      "Translated": null
+    },
+    "Parts of the site": {
+      "Translated": null
+    },
+    "Cards": {
+      "Translated": null
+    },
+    "Name, scientific name or power text.": {
+      "Translated": null
+    },
+    "Filters": {
+      "Translated": null
+    },
+    "Hide filters": {
+      "Translated": null
+    },
+    "{n} set": {
+      "Translated": null
+    },
+    "1 set": {
+      "Translated": null
+    },
+    "What is set": {
+      "Translated": null
+    },
+    "{n} cards": {
+      "Translated": null
+    },
+    "1 card": {
+      "Translated": null
+    },
+    "Show {n} cards": {
+      "Translated": null
+    },
+    "Show 1 card": {
+      "Translated": null
+    },
+    "{n} of {m} cards": {
+      "Translated": null
+    },
+    "1 of 1 card": {
+      "Translated": null
+    },
+    "All {n} cards are shown.": {
+      "Translated": null
+    },
+    "The one card is shown.": {
+      "Translated": null
+    },
+    "More cards come as you scroll down.": {
+      "Translated": null
+    },
+    "No card fits what is set.": {
+      "Translated": null
+    },
+    "{name}, bird card": {
+      "Translated": null
+    },
+    "{name}, hummingbird card": {
+      "Translated": null
+    },
+    "{name}, bonus card": {
+      "Translated": null
+    },
+    "Automa: {name}": {
+      "Translated": null
+    },
+    "Wingsearch: all cards": {
+      "Translated": null
+    },
+    "Back": {
+      "Translated": null
+    },
+    "Go to a part of this page": {
+      "Translated": null
+    },
+    "Card": {
+      "Translated": null
+    },
+    "Bird": {
+      "Translated": null
+    },
+    "Bird card": {
+      "Translated": null
+    },
+    "Hummingbird card": {
+      "Translated": null
+    },
+    "Bonus card": {
+      "Translated": null
+    },
+    "Egg limit": {
+      "Translated": null
+    },
+    "left": {
+      "Translated": null
+    },
+    "right": {
+      "Translated": null
+    },
+    "left and right": {
+      "Translated": null
+    },
+    "Set": {
+      "Translated": null
+    },
+    "Promo pack": {
+      "Translated": null
+    },
+    "Continents ({n})": {
+      "Translated": null
+    },
+    "On the card's foot": {
+      "Translated": null
+    },
+    "* (flightless: counts as any)": {
+      "Translated": null
+    },
+    "Group": {
+      "Translated": null
+    },
+    "Benefit": {
+      "Translated": null
+    },
+    "Share of the cards": {
+      "Translated": null
+    },
+    "a card of the Automa's own": {
+      "Translated": null
+    },
+    "marked for play with the Automa": {
+      "Translated": null
+    },
+    "a card of the swift-start guide": {
+      "Translated": null
+    },
+    "Credit of the plate": {
+      "Translated": null
+    },
+    "Plate: {credit}.": {
+      "Translated": null
+    },
+    "No plate of this bird yet: the card shows its silhouette.": {
+      "Translated": null
+    },
+    "No plate yet": {
+      "Translated": null
+    },
+    "The site has no old plate of this bird, so its card shows the silhouette.": {
+      "Translated": null
+    },
+    "{name}: the card's silhouette": {
+      "Translated": null
+    },
+    "A bonus card has no bird: this part stays empty for it.": {
+      "Translated": null
+    },
+    "Open": {
+      "Translated": null
+    },
+    "Card kind": {
+      "Translated": null
+    },
+    "Food in the cost": {
+      "Translated": null
+    },
+    "Power colour": {
+      "Translated": null
+    },
+    "Fits a bonus card": {
+      "Translated": null
+    },
+    "fits {name}": {
+      "Translated": null
+    },
+    "Press once for cards with it, twice for cards without it.": {
+      "Translated": null
+    },
+    "on": {
+      "Translated": null
+    },
+    "no side": {
+      "Translated": null
+    },
+    "any": {
+      "Translated": null
+    },
+    "One press takes one step, a second press takes all from the first to it.": {
+      "Translated": null
+    },
+    "{n} eggs": {
+      "Translated": null
+    },
+    "1 egg": {
+      "Translated": null
+    },
+    "{lo} to {hi} eggs": {
+      "Translated": null
+    },
+    "food cost {n}": {
+      "Translated": null
+    },
+    "cost {n}": {
+      "Translated": null
+    },
+    "cost {lo} to {hi}": {
+      "Translated": null
+    },
+    "From": {
+      "Translated": null
+    },
+    "To": {
+      "Translated": null
+    },
+    "Any number can be typed. An empty field leaves that end open.": {
+      "Translated": null
+    },
+    "A flightless bird\u2019s wingspan is printed as *. A typed range keeps those birds in the list; press * to take them out, or press * alone to see only them.": {
+      "Translated": null
+    },
+    "For the birds printed \u201c*\u201d, press \u201c* flightless\u201d under the fields: a field takes a number.": {
+      "Translated": null
+    },
+    "\u201c{text}\u201d is no number: that end is left open.": {
+      "Translated": null
+    },
+    "\u201c{first}\u201d and \u201c{second}\u201d are no numbers: both ends are left open.": {
+      "Translated": null
+    },
+    "From {lo} is above To {hi}: no bird fits.": {
+      "Translated": null
+    },
+    "Swap them": {
+      "Translated": null
+    },
+    "No card holds such a number: the site\u2019s birds have {lo} to {hi} points.": {
+      "Translated": null
+    },
+    "No bird holds such a number: the site\u2019s birds have {lo} to {hi} points. The hummingbird cards hold {n}.": {
+      "Translated": null
+    },
+    "No card holds such a number: the site\u2019s birds have {lo} to {hi} cm, or *.": {
+      "Translated": null
+    },
+    "No bird holds such a number: the site\u2019s birds have {lo} to {hi} cm, or *. The hummingbird cards hold {n}.": {
+      "Translated": null
+    },
+    "Points: ranges the cards hold": {
+      "Translated": null
+    },
+    "Wingspan: ranges the cards hold": {
+      "Translated": null
+    },
+    "Points {lo} to {hi}": {
+      "Translated": null
+    },
+    "Wingspan {lo} to {hi} cm": {
+      "Translated": null
+    },
+    "up to {n}": {
+      "Translated": null
+    },
+    "over {n}": {
+      "Translated": null
+    },
+    "Wingspan printed as a star: flightless birds": {
+      "Translated": null
+    },
+    "{lo} to {hi}": {
+      "Translated": null
+    },
+    "{n} or more": {
+      "Translated": null
+    },
+    "{lo} to {hi} cm": {
+      "Translated": null
+    },
+    "{n} cm or more": {
+      "Translated": null
+    },
+    "up to {n} cm": {
+      "Translated": null
+    },
+    "points {range}": {
+      "Translated": null
+    },
+    "wingspan {range}": {
+      "Translated": null
+    },
+    "{range}, and *": {
+      "Translated": null
+    },
+    "{range}, without *": {
+      "Translated": null
+    },
+    "* only": {
+      "Translated": null
+    },
+    "{range} (no bird: the lower number is the higher)": {
+      "Translated": null
+    },
+    "\u201cReset\u201d keeps the expansions and promo packs chosen here.": {
+      "Translated": null
+    },
+    "No bonus card found.": {
+      "Translated": null
+    },
+    "Change": {
+      "Translated": null
+    },
+    "Languages marked \u201cpartly translated\u201d show English where a text has no translation yet.": {
+      "Translated": null
     }
   },
   "parameters": {

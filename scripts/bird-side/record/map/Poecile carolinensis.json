@@ -1,0 +1,80 @@
+{
+ "bird": "Poecile carolinensis",
+ "fills": [
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "from the lower parts of Louisiana",
+   "fact": "map1"
+  },
+  {
+   "area": "US-FL",
+   "kind": "breeds",
+   "words": "through the Floridas",
+   "fact": "map2",
+   "why": "“written in the Floridas, in the winter of 1831–32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "US-NC",
+   "kind": "lives",
+   "words": "than in the Carolinas",
+   "fact": "map3",
+   "why": "the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-SC",
+   "kind": "lives",
+   "words": "than in the Carolinas",
+   "fact": "map3",
+   "why": "the book says elsewhere that the bird “occurs in Carolina”, that a small number is met with in South Carolina in winter, and that its author traced it as far as the river “which separates North Carolina from Virginia”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "US-NJ",
+   "kind": "breeds",
+   "words": "New Jersey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-PA",
+   "kind": "breeds",
+   "words": "Pennsylvania",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-KS",
+   "kind": "breeds",
+   "words": "Kansas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "Texas",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Southern States",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the borders of the Roanoke river, which separates North Carolina from Virginia",
+   "why": "a river, as far as which the book’s author traced the bird; Virginia is named only to say where the river runs",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far as the State of New Jersey",
+   "why": "an end of the book’s range, not a place of its own; the state is filled for a sentence of Wikipedia’s",
+   "fact": "nd3"
+  }
+ ]
+}

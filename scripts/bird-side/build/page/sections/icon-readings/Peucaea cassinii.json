@@ -1,0 +1,14 @@
+{
+ "bird": "Peucaea cassinii",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a grasshopper-like insect seen from the side, drawn in broken angular strokes: head with an eye at the right, long feelers laid back over the body, folded wings, and long bent jumping legs at the back (could also be: a cricket or locust (grasshopper is likelier); at a small size the broken strokes could read as a tangle of lines)",
+   "verdict": "fits",
+   "note": "The picture reads as a grasshopper seen from the side (long bent jumping legs, folded wings, feelers), the thing the word names, though the broken angular drawing makes it only fairly clear and it could pass for a cricket.",
+   "round": "721"
+  }
+ ]
+}

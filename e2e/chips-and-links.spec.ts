@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, firstPage, openFilters } from './fixtures'
 
 // Under the search panel stand the chips of a search read as a sentence and the row of links: to the daily puzzle, and before it to the rules
 // question page while the site has that page (src/app/store/rules-page.ts). Two links stand side by
@@ -47,7 +47,7 @@ const notes = (page: Page) => page.locator('app-understood .understood-note')
 
 async function open(page: Page) {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
 }
 

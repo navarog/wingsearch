@@ -1,0 +1,27 @@
+{
+ "bird": "Serinus pusillus",
+ "fills": [
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "Turkey",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "breeds",
+   "words": "Iran",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-LA",
+   "kind": "lives",
+   "words": "Ladakh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

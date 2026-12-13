@@ -1,0 +1,1027 @@
+{
+ "bird": "Falco columbarius",
+ "slug": "merlin",
+ "name": "Merlin",
+ "sources": {
+  "wikipedia": "Merlin_(bird)",
+  "wikidata": "Q131918"
+ },
+ "why": [
+  "Both sources know the merlin for the same thing: a small falcon, fast and bold, that hunts small birds. The article opens with it, and the 1895 book puts no falcon before it for courage and speed. So that is the lead. The book’s leaves hold no figure of the bird, and the page opens with a ruler of its length and its wings.",
+  "Where the article has numbers they are drawn: what each sex may weigh, what its usual prey weighs, the days at the nest, how low it flies when hunting. The 1895 book knew the bird as a winter visitor to British India; of the places it names only the Punjab is an area of the map’s set, so the map has eight more places, each for a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Small, swift and unafraid",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The merlin is a small falcon, a swift flier and a skilled hunter. Its speciality is small birds, from sparrow size to dove size.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "24–33",
+         "unit": "cm",
+         "as": "24–33 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "50–73",
+         "unit": "cm",
+         "as": "50–73 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "For centuries it has been well thought of as a bird for falconry. An 1895 book says no falcon ranks before the merlin for courage and speed.",
+      "on": [
+       "wp:lead/p1/s6",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Quite unafraid, it readily goes for any prey that moves about in plain view.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "What a grown male may weigh",
+        "stat": {
+         "id": "w-m",
+         "fig": "125–210",
+         "unit": "g",
+         "as": "125–210 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "What a grown female may weigh",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "190–300",
+         "unit": "g",
+         "as": "190–300 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "A heavy male can outweigh a light female."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "Females are slightly larger than males. That lets the two hunt different prey, and shrinks the territory a pair needs to feed itself.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s back is blue-grey, from silver-grey to nearly black by subspecies. Females and young are brownish-grey to dark brown above, whitish-buff with brown spots below.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Merlins live in fairly open country: scrub of birch or willow, moorland, and grassland such as prairie or steppe, but also taiga forest and parks, anywhere between sea level and the treeline.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "It even lives where people have settled, given low and high plants, enough prey and places to nest.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "hab4b",
+      "say": "In North America some have taken to city life so well that they no longer migrate.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Most prey, above all in the breeding season, are smallish birds that weigh",
+       "stat": {
+        "id": "preyw",
+        "fig": "10–40",
+        "unit": "g",
+        "as": "10–40 g",
+        "on": [
+         "wp:Ecology/p5/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nearly any kind of small bird is taken; in each place it prefers whichever is most plentiful.",
+      "on": [
+       "wp:Ecology/p5/s1",
+       "wp:Ecology/p5/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p6/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p6/s1",
+        "from": "small mammals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a rat for “small mammals”, two of the other kinds of animal it eats."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Bigger birds and other animals round out its diet; outside the breeding season they can be a considerable part of it.",
+      "on": [
+       "wp:Ecology/p6/s1",
+       "wp:Ecology/p6/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It even takes rock doves that weigh as much as it does.",
+      "on": [
+       "wp:Ecology/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "(usually 4 or 5) eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "whose": "The whole span: three to six."
+      },
+      {
+       "kicker": "The female’s share of the sitting",
+       "stat": {
+        "id": "sit",
+        "fig": "90",
+        "unit": "%",
+        "as": "about 90%",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "28–32",
+         "unit": "days",
+         "as": "28 to 32 days",
+         "on": [
+          "wp:Reproduction/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Hatching to fledging, or so",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "30",
+         "unit": "days",
+         "as": "another 30 days or so",
+         "on": [
+          "wp:Reproduction/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "After that the young need their parents for at most 4 weeks more."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Merlins build no real nest of their own. Most use an abandoned nest of a hawk or of the crow family (a crow’s or a magpie’s above all), among conifers or mixed trees.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "On moors the female usually scrapes a hollow in thick heather instead; an 1895 book says simply that it nests on the ground.",
+      "on": [
+       "wp:Reproduction/p1/s5",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are rusty brown, about 40 mm by 31.5 mm on average. An 1895 book calls them brick-red, and counts 4 to 6 to a clutch.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A merlin relies on speed and agility. Often it hunts in fast, low flight, and uses trees and big shrubs to surprise its prey.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It actually catches most of its prey in the air, chasing startled birds from behind.",
+      "on": [
+       "wp:Ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Typical height of that low flight above the ground",
+       "stat": {
+        "id": "low",
+        "fig": "1",
+        "unit": "m",
+        "as": "typically less than 1 m",
+        "on": [
+         "wp:Ecology/p3/s2"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Even in bad conditions it usually catches one target in 20; in good ones, almost half of its attacks succeed.",
+      "on": [
+       "wp:Ecology/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Other meat-eating birds mostly avoid merlins, which are aggressive and agile. A merlin is so keen to drive bigger raptors from its territory that one can know it by that.",
+      "on": [
+       "wp:Ecology/p7/s3",
+       "wp:Ecology/p7/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IN-PB",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the Punjab",
+       "to": "the Punjab"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "but only, so far as is known, in winter",
+       "to": "but only, so far as is known, in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range0",
+       "from": "The Palæarctic region",
+       "to": "The Palæarctic region"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the Western Himalayas",
+       "to": "the Western Himalayas"
+      },
+      "why": "a range of mountains, named with a direction"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "Gilgit",
+       "to": "farther north"
+      },
+      "why": "no area of the map’s set is named Gilgit; “farther north” is a direction, and the book says “probably”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "From the 1895 book the map fills the Punjab alone, as a winter place. Not drawn: Sind, which the book names with it, and the three places that “About this map” lists (the Palæarctic region, the Western Himalayas, Gilgit).",
+    "on": [
+     "range0",
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-ENG",
+      "su-SCT",
+      "su-WLS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology/p2/s3",
+      "from": "Great Britain"
+     }
+    },
+    {
+     "area": "ISL",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Ecology/p2/s3",
+      "from": "western Iceland"
+     }
+    },
+    {
+     "area": "su-RUE",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Status_and_conservation/p1/s3",
+      "from": "European Russia"
+     }
+    },
+    {
+     "area": "BLR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Status_and_conservation/p1/s3",
+      "from": "Belarus"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Ecology/p2/s3",
+      "from": "Central Asia"
+     }
+    },
+    {
+     "area": [
+      "sub-southern-europe",
+      "sub-northern-africa"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Ecology/p2/s2",
+      "from": "southern Europe and North Africa"
+     }
+    },
+    {
+     "area": "US-region-south",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Ecology/p2/s2",
+      "from": "southern United States"
+     }
+    },
+    {
+     "area": "CYM",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Ecology/p5/s4",
+      "from": "Cayman Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Punjab is filled from the book of 1895, every other place for a sentence of Wikipedia’s. Southern Europe, Northern Africa and the South of the United States, under “Lives”, are lands that migrating merlins move to. The rest of Eurasia and North America is left plain, and northern South America is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw8",
+     "mapw7",
+     "mapw5",
+     "mapw6",
+     "mapw9",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a falcon of the Northern Hemisphere, with many subspecies across Eurasia and North America. It breeds in the north; in winter some migrate to subtropical regions and the northern tropics.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations migrate to winter in warmer regions: birds of northern Europe move to North Africa and southern Europe, North American ones to lands from the southern United States down to northern South America.",
+      "on": [
+       "wp:Ecology/p2/s1",
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In mild breeding lands by the sea, such as Great Britain and western Iceland, and in Central Asia too, it only moves down in winter from high ground to coasts and lowlands.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "By far its most serious threat in the long run is the destruction of habitat, above all where it breeds.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Perhaps the commonest fatal accident is a crash into something man-made, especially during an attack; that may explain almost half of all early deaths.",
+      "on": [
+       "wp:Status_and_conservation/p4/s1",
+       "wp:Status_and_conservation/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "During the 1960s and the 1970s pesticides thinned eggshells and broods failed; numbers fell, in Canada above all. Since DDT and chemicals like it were restricted, numbers have bounced back.",
+      "on": [
+       "wp:Status_and_conservation/p4/s3",
+       "wp:Status_and_conservation/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "con4b",
+      "say": "In recent decades North America’s merlins have increased significantly; Europe’s rose until about 2000 and have been steady since.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have even watched merlins try to “catch” trains and cars.",
+      "on": [
+       "wp:Ecology/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A merlin can be seen following a sharp-shinned hawk about, to catch the birds that flee from that hawk’s ambush out into the open.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the Cayman Islands, bananaquits have been noted dying, unharmed, of what looked like a heart attack or a stroke when a merlin came for them and they had no escape.",
+      "on": [
+       "wp:Ecology/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name goes back to esmerillon, an Old French word. It has nothing to do with Merlin, the wizard of the King Arthur legends, though the two are spelt and spoken alike.",
+      "on": [
+       "wp:Nomenclature/p2/s2",
+       "wp:Nomenclature/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Far into the twentieth century North Americans widely knew it as the “pigeon hawk”, for looking like a pigeon in flight. Its scientific name keeps the comparison: columbarius is Latin for “to do with doves”.",
+      "on": [
+       "wp:Nomenclature/p2/s5",
+       "wp:Nomenclature/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1895 book lists the bird as “Æsalon regulus. The Merlin.” Wikipedia’s article calls it Falco columbarius.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The usual weights: about 165 g for a male on average, about 230 g for a typical female.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the ruler of what each sex may weigh shows the same gap"
+  },
+  {
+   "say": "A male’s wings typically span 53–58 cm.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "it lies inside the span that the lead’s ruler shows for the species; told in the doubts"
+  },
+  {
+   "say": "In medieval Europe falconers liked it, and the St. Albans book lists it as a lady’s falcon, noted for chasing skylarks in rising circles.",
+   "on": [
+    "wp:Use_in_falconry/p1/s1",
+    "wp:Use_in_falconry/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps one line on falconry"
+  },
+  {
+   "say": "An 1895 book: once a great favourite of falconers in Europe and in Asia, small as it is.",
+   "on": [
+    "range3"
+   ],
+   "why": "the lead’s line on falconry rests on the same passage and on the article"
+  },
+  {
+   "say": "An 1895 book gives the length of females as about 12 and of a male as 11, in a unit the passage does not name.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure without its unit says little to a child; the article’s length stands on the ruler"
+  },
+  {
+   "say": "A male’s underside is tinted buff to orange and streaked.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the look has one line; the page ran long"
+  },
+  {
+   "say": "The tail usually has three or four broad blackish bands; the tip is black, edged thinly with white.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ],
+   "why": "a detail of plumage; the page ran long"
+  },
+  {
+   "say": "They like low and middling plants and a few trees; dense forest they shun, and dry treeless regions too; while migrating they take almost any habitat.",
+   "on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s4"
+   ],
+   "why": "the page ran long; Habitat keeps two tiles"
+  },
+  {
+   "say": "An 1895 book says it lives chiefly on small birds.",
+   "on": [
+    "nest1"
+   ],
+   "why": "it agrees with the article’s line, which stands"
+  },
+  {
+   "say": "Where they are common it takes larks, pipits, finches, sparrows, thrushes or buntings; birds in their first year are always favoured.",
+   "on": [
+    "wp:Ecology/p5/s2"
+   ],
+   "why": "a list of bird families; Food is full"
+  },
+  {
+   "say": "Reptiles and amphibians are among its lesser prey too.",
+   "on": [
+    "wp:Ecology/p6/s1"
+   ],
+   "why": "two more stand-in pictures would add two statements and say little"
+  },
+  {
+   "say": "Pairs counted: 250–300 in Belarus; perhaps up to 30,000 in European Russia, by a count of 1993.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "counts of two countries say little to a child; the page ran long"
+  },
+  {
+   "say": "A breeding pair frequently hunts as a team, one bird flushing prey towards the other.",
+   "on": [
+    "wp:Ecology/p3/s5"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "Sometimes a merlin stores food and eats it later.",
+   "on": [
+    "wp:Ecology/p4/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In winter Europe’s merlins roost together, often beside hen harriers; in North America that is rare.",
+   "on": [
+    "wp:Ecology/p2/s6",
+    "wp:Ecology/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Birds of the crow family are the main danger to eggs and nestlings; grown merlins may fall prey to larger raptors.",
+   "on": [
+    "wp:Ecology/p7/s1",
+    "wp:Ecology/p7/s2"
+   ],
+   "why": "the page ran long; Behaviour tells how other raptors mostly keep away"
+  },
+  {
+   "say": "A newly hatched chick weighs about 13 g.",
+   "on": [
+    "wp:Reproduction/p2/s5"
+   ],
+   "why": "Nesting has two figures and a ruler already"
+  },
+  {
+   "say": "Sometimes a merlin in its first year, a male especially, helps a grown pair at their nest.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "weighed as a fun fact; the three shown are stronger"
+  },
+  {
+   "say": "Breeding is typically in May and June. A merlin can breed when a year old and usually tries at once.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p2/s10"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "More than half of a clutch hatches, often nearly all of it, and two-thirds or more of the chicks go on to fledge.",
+   "on": [
+    "wp:Reproduction/p2/s8"
+   ],
+   "why": "shares without numbers to draw; the page ran long"
+  },
+  {
+   "say": "By 2009 the oldest wild merlin known was in winter number 13 of its life.",
+   "on": [
+    "wp:Reproduction/p2/s11"
+   ],
+   "why": "a record by itself is no fun fact"
+  },
+  {
+   "say": "The flight north begins late in February, and the last birds reach the breeding lands near the end of May.",
+   "on": [
+    "wp:Ecology/p2/s4"
+   ],
+   "why": "dates of passage; Range is full"
+  },
+  {
+   "say": "It stands on Appendix II of CITES: sending one abroad needs an export permit.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "a rule of trade, hard for a child; it is no Red List status"
+  },
+  {
+   "say": "On moors, pairs that nest on the ground prefer tall heather, and burning great tracts of it harms them.",
+   "on": [
+    "wp:Status_and_conservation/p2/s2"
+   ],
+   "why": "the page ran long; the threat to habitat is told in one line"
+  },
+  {
+   "say": "In Ohio it was an uncommon breeder before 1900 and is now met mostly on passage; a warming climate is named as one possible cause.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Status_and_conservation/p3/s3"
+   ],
+   "why": "the story of one state, hedged all through"
+  },
+  {
+   "say": "A Bible translation of about 1382 spells the word “merlyon”.",
+   "on": [
+    "wp:Nomenclature/p2/s4"
+   ],
+   "why": "an old spelling and a date; Its names has four tiles"
+  },
+  {
+   "say": "The wizard’s name is an English form of Myrddin, a Welsh name.",
+   "on": [
+    "wp:Nomenclature/p3/s2"
+   ],
+   "why": "about the wizard, not about the bird"
+  },
+  {
+   "say": "Whether Eurasian and American merlins are two species is still argued; split off, the Eurasian ones would be Falco aesalon, a name of 1771.",
+   "on": [
+    "wp:Nomenclature/p1/s5",
+    "wp:Nomenclature/p1/s6"
+   ],
+   "why": "needs “species” and “split” explained; the page ran long. Told in the doubts"
+  },
+  {
+   "say": "Linnaeus named it Falco columbarius in 1758, working from Catesby’s account of the “pigeon hawk”.",
+   "on": [
+    "wp:Nomenclature/p1/s2",
+    "wp:Nomenclature/p1/s3"
+   ],
+   "why": "the line on the pigeon hawk tells what the name means; the page ran long"
+  },
+  {
+   "say": "A fossil falcon from Kansas, more than four million years old, was a little smaller than today’s merlin; it may be its ancestor.",
+   "on": [
+    "wp:Systematics/p2/s1",
+    "wp:Systematics/p2/s2",
+    "wp:Systematics/p2/s3"
+   ],
+   "why": "about another, extinct bird, and hedged"
+  },
+  {
+   "say": "Nine subspecies are accepted today.",
+   "on": [
+    "wp:Subspecies/p2/s3"
+   ],
+   "why": "a count without the list says little to a child"
+  },
+  {
+   "say": "It weighs a third to a half more than the American kestrel, most of that muscle, though it is only a little bigger.",
+   "on": [
+    "wp:Use_in_falconry/p1/s3"
+   ],
+   "why": "a comparison with a bird the page does not otherwise name"
+  },
+  {
+   "say": "Audubon painted it for his Birds of America, as Plate 75.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ],
+   "why": "about a picture, not about the bird"
+  },
+  {
+   "say": "An 1895 book knew it in the Punjab, Sind and the Western Himalayas only in winter, so far as was known, and thought it probably bred farther north.",
+   "on": [
+    "range1",
+    "range2"
+   ],
+   "why": "the page ran long; the map’s legend and the line under it tell the book’s winter place, and “About this map” lists the rest"
+  },
+  {
+   "say": "It also takes shorebirds of middling size, and bigger birds such as sandpipers, woodpeckers, grouse and ducks.",
+   "on": [
+    "wp:lead/p1/s4",
+    "wp:Ecology/p6/s1"
+   ],
+   "why": "a list; the page ran long, and the rock doves stand for the bigger prey"
+  },
+  {
+   "say": "It came into English after the Norman Conquest through two Anglo-Norman spellings.",
+   "on": [
+    "wp:Nomenclature/p2/s2"
+   ],
+   "why": "the page ran long; the line keeps the Old French word"
+  },
+  {
+   "say": "The Pacific Northwest is one more mild breeding land where it only leaves the high ground in winter.",
+   "on": [
+    "wp:Ecology/p2/s3"
+   ],
+   "why": "no area of the map’s set; the line names the lands that are filled"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: the article’s description gives 50–73 cm for the bird, and its opening gives 53–58 cm as typical of males, with females slightly larger. The page draws the first; the second is among the candidates. Wikidata’s wingspan of 60 (its source: the Alaska Department of Fish and Game) is not shown: the pinned item page has no words for its unit, and the generator refuses such a value, whatever the packet’s mark says. The card prints 58.",
+  "The weight: the article gives about 165 g for the average male and about 230 g for the typical female, and says that a grown male may be 125–210 g and a grown female 190–300 g. The page draws the second pair. Wikidata’s 162 g for a male and 212 g for a female, from a paper on the body sizes of birds, lie inside those spans and are not shown.",
+  "The length: the 1895 book has about 12 for females and 11 for a male, and the passage names no unit. Not shown; the article’s 24–33 cm stands.",
+  "The clutch: the article has a span of three to six, with 4 or 5 as the usual number; the 1895 book 4 to 6; Wikidata’s “litter size” is 4. The figure is the article’s, the book’s count stands in the line on the eggs as the book’s, and Wikidata’s is not shown.",
+  "The colour of the eggs: rusty brown in the article, brick-red in the 1895 book. Both are told in one line, each as its source’s.",
+  "The nest: by the article most pairs use old nests of crows, magpies or hawks in trees, some scrape a hollow in heather on moorland, and others use cliffs, the ground or buildings; the 1895 book says only that it nests on the ground. Both are told, the book’s as the book’s. The card prints “platform”.",
+  "The name: the 1895 book heads its account Æsalon regulus; the article uses Falco columbarius, and says the Eurasian birds would be Falco aesalon if the species were split. The page names both sources in one line; the split is among the candidates.",
+  "The map, from the book: by the rule of names the Punjab is filled, under “Winters” for the book’s words on winter. The set’s area of that name is a state; the page does not say how far the Punjab of 1895 reached, since the passage does not. Not drawn, and listed with a reason in “About this map”: the Palæarctic region and Gilgit (no area of the set has those names), the Western Himalayas (mountains) and “farther north” (a direction, with a “probably”). Sind is not drawn either: the set has no area named Sind or Sindh. It stood in that list with this reason, which two second readers (rounds 601 and 602) would not pass because they are not given the names of the set; so the line under the legend says that Sind is not drawn, as the guide allows for a land named for one province, and gives no reason. The words on Europe and Asia in the passage on falconers are not listed among the places: the book says there who flew the bird, not where it is found.",
+  "The map, from sentences: eight places. Breeds: Great Britain (the set’s England, Scotland and Wales; named) and Iceland (the sentence says western Iceland; a part). Lives: European Russia (pairs are counted there; the “perhaps” near it belongs to the count), Belarus (the same sentence counts its pairs, as one of the larger countries where the bird lives), Central Asia (the bird stays there and only moves to lower ground in winter), Southern Europe with Northern Africa, and the South of the United States. Winters: the Cayman Islands (the sentence on the bananaquits says in brackets that the bird is found there in winter alone). The sentence that sends northern birds to the South of the United States, to Southern Europe and to Northern Africa does not itself say “winter”, so the kind of these three is “Lives”, and the line under the map says the rest.",
+  "Belarus and the Cayman Islands were added later, when the page was taken up again on a newer build. Each is a land that a sentence names by itself as a place of the bird; they had been left out for the number of places and for the size of the islands on a map of the world, and neither is a clause of the rule of names. The line under the map kept its words but for “named below” after northern South America: a second reader (round 801) did not find in the grounds that a line below names it, and the two words were taken out.",
+  "Canada was tried under “Lives” for the sentence on pesticides, which says numbers fell there above all. The second reader of round 601 read the land as named in passing, for a decline and not as a place of the bird, and the fill was dropped. North America therefore shows only the South of the United States; no other sentence names a land of the set there without a hedge.",
+  "Not filled, though the article names them: North America, Eurasia and Europe as wholes (the smaller lands that other sentences name are filled instead); Canada (see above); the Pacific Northwest (no area of the set); Norway (named for the food of breeding birds, in passing, as Canada is for a decline); the UK (named for a way of nesting on moors; Great Britain is filled already, so only Northern Ireland would be added); Ohio and the northern USA (hedged); southern Russia, Central Europe and the US (birds pass through in spring); Kansas (a fossil of another falcon). Northern South America, named in a line, is no area of the set.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3; the article says least concern too and names no year.",
+  "How the numbers go: the article’s opening has North America’s merlins increasing and Europe’s steady since about 2000; its last part calls the stocks stable over the whole world, and its part on Ohio says the bird may once have been found more widely in North America. The page tells the first under Conservation and not the others.",
+  "Wikidata, not shown: the range map image (no source of its own, and a file); “diel cycle: diurnality”, whose source is given only as an item number; and two statements “endemic to” (Little Rann of Kutch; Namdapha National Park), which go against both the article and the book: a bird of two continents is endemic to no single park. The first of the two has two references, one of them an address of eBird, a Cornell Lab site. No statement of this item has a Cornell Lab address as its only reference.",
+  "Food pictures: the build has no picture that a reader has passed for small birds, the main prey, so they are said in a line. The two pictures are stand-ins already read for these very words (a beetle for insects, a rat for small mammals) and show lesser prey.",
+  "The article gives the aplomado falcon two scientific names in two sentences, and tells twice of a supposed kinship between the merlin and the red-necked falcon; the page uses neither.",
+  "“One target in 20” and “almost half” of the attacks are told in a line and not drawn: the sentence gives no per cent.",
+  "Length: 57 statements and about 1,190 words on the face when the page was first written, above the guide’s 900 to 1000 for a page with a map and rulers; the map with its legend and its two lines takes about 250 of them. What was cut for length is among the candidates. The two lines of AnAge and the two places added later make it a little longer.",
+  "AnAge’s lines: the longest life on record stands in Conservation as a tile of its own, and the clutches of a year under the line on the eggs. Its line on maturity found no place: Nesting has its four tiles, and the one line there without a smaller line now carries the clutches of a year, which no sentence of the article tells. Its weight, its clutch and its incubation are not asked for: the page has figures of those kinds from the article. The article’s oldest wild bird, in winter number 13 of its life by 2009, stays among the candidates and is not shown beside AnAge’s 12.7 years; so does the article’s breeding at a year old.",
+  "The map, for whoever decides on maps (nothing of this was changed): Central Asia is filled as the set’s area of that name; the Punjab rests on the 1895 book alone, and the article names only South Asia’s north, for males in winter; the American winter range is told in its sentence by two ends, of which the South of the United States is filled and northern South America is no area of the set, and the line under the map does not say that the range is told by its ends; that line does not say either that Iceland is filled whole for its west, nor does it name the lands where birds are only on passage (Ohio, southern Russia, Central Europe, the US)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Urocynchramus pylzowi",
+ "common": "Pinktail",
+ "card": {
+  "id": 467,
+  "common": "Pinktail",
+  "set": "promoAsia",
+  "points": 3.0,
+  "wingspan_cm": 19,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Also called Przevalski’s pinktail, this mountain species is the sole member of its family.",
+  "power": "For each bird with a [flocking] power, including this one, tuck 1 [card] from the deck behind this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1883-5",
+   "leaf": 137,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     137,
+     0
+    ],
+    [
+     137,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "unnumbered page",
+     "text_layer": "UROCYNCHRAMUS PYLZOWIL, Pweu. Pylzoff’s Rose Bunting.",
+     "text": "UROCYNCHRAMUS PYLZOWI, Prjev. Pylzoff’s Rose Bunting.",
+     "differences": [
+      {
+       "text_layer": "PYLZOWIL, Pweu.",
+       "scan": "PYLZOWI, Prjev."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Urocynchramus pylzowi, Prjev.”, “Pylzoff’s Rose Bunting”: the card’s bird under the card’s own scientific name",
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "kin1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 137,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     137,
+     15
+    ],
+    [
+     137,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "unnumbered page",
+     "text_layer": "It will be noticed that he has bestowed upon the bird a new generic title (Urocynchramus) on account of the peculiar shape of the bill, which is like that of a Bunting, while in the tail the species resembles the Siberian Grosbeak (Uragus sibiricus). From an examination of the specimen I consider that the proper place for the bird in the natural system will be in close proximity to the latter bird, notwithstanding its Bunting-like bill.",
+     "text": "It will be noticed that he has bestowed upon the bird a new generic title (Urocynchramus) on account of the peculiar shape of the bill, which is like that of a Bunting, while in the tail the species resembles the Siberian Grosbeak (Uragus sibiricus). From an examination of the specimen I consider that the proper place for the bird in the natural system will be in close proximity to the latter bird, notwithstanding its Bunting-like bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plate1",
+   "kind": "quotation",
+   "volume": "gould1883-5",
+   "leaf": 137,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     137,
+     42
+    ],
+    [
+     137,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "unnumbered page",
+     "text_layer": "The figures in the Plate represent two males, in different positions, and a female, of the natural size, the drawing of the latter having been made from description.",
+     "text": "The figures in the Plate represent two males, in different positions, and a female, of the natural size, the drawing of the latter having been made from description.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/BirdsAsiaJohnGoVGoul/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "kin1",
+     "plate1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 137,
+   "parts": [
+    "Misc. ii. p. 309, pl. vii."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 137,
+   "parts": [
+    [
+     "Colonel Prjevalsky has",
+     "present work."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 137,
+   "parts": [
+    [
+     "Colonel Prjevalsky writes:—",
+     "Potentilla tenuifolia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 137,
+   "parts": [
+    [
+     "“Then, again, during",
+     "the Tetung."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 137,
+   "parts": [
+    [
+     "Here, as also",
+     "Potentela tenuifolia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 137,
+   "parts": [
+    [
+     "In Kan-su it",
+     "with orange.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "kin1",
+  "plate1"
+ ]
+}

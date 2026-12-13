@@ -1,0 +1,27 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines: 'AUDOUIN’S GULL.' in capitals, 'Larus Audouinii, Temm.', 'La Mouette d’Audouin.'; both apostrophes are the curly printed form, as in the words.",
+   "words": "AUDOUIN’S GULL. Larus Audouinii, Temm. La Mouette d’Audouin."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "No commas round 'independently of those of the Mediterranean' in the print, as in the words.",
+   "words": "It is probable that independently of those of the Mediterranean the whole of the coasts of Northern and Western Africa constitutes its native habitat."
+  },
+  "local1-1": {
+   "same": true,
+   "words": "From our knowledge of birds, we should say that the present species is extremely local, and we have never observed it in any of the many foreign collections we have had opportunities of examining."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Head, neck, all the under surface and tail pure white; mantle and wings pale silvery grey; primaries black, tipped with white; bill and legs red, the former crossed near the tip with two stripes of black."
+  },
+  "plate1-1": {
+   "same": true,
+   "words": "We have figured a male in the summer plumage nearly of the natural size."
+  }
+ }
+}

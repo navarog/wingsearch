@@ -1,0 +1,870 @@
+{
+ "bird": "Prosthemadera novaeseelandiae",
+ "slug": "tui",
+ "name": "Tūī",
+ "sources": {
+  "wikipedia": "T%C5%AB%C4%AB",
+  "wikidata": "Q125142"
+ },
+ "why": [
+  "The lead is the voice. Wikipedia’s article says outright that the calls are what the bird is known for, and tells of the bird’s gift for copying speech and other sounds; the 1873 book adds a tūī that says whole sentences and barks, and a joke about a cough, a laugh and a sneeze. A child can listen for all of that.",
+  "Where the sources give numbers they are drawn: the length against a male’s spread wings as the 1873 book measured them, the weights of male and female in the two subspecies, and the days on the eggs against the days to fledging. The page has no picture, since the packet names no figure of the book. The book names no land of the map’s set, so the map is filled from two sentences of the article, as for a bird without a book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The tūī is known for its calls: noisy, unusual, sometimes soulful, and each bird has its own. Clicks, cackles and wheezing sounds are mixed in with notes like a bellbird’s and with creaks and groans like timber.",
+      "on": [
+       "wp:Songs_and_calls/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Like parrots, tūī can clearly copy human speech. Māori trained them to repeat complex speech.",
+      "on": [
+       "wp:Songs_and_calls/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1873 book says a tūī will learn to say sentences of several words clearly, and to copy a dog’s bark to perfection.",
+      "on": [
+       "talk"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Tūī re-create other sounds as well, such as car alarms, shattering glass, advertising jingles and classical music.",
+      "on": [
+       "wp:Songs_and_calls/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1873 book tells of their chime of five notes, and of a peculiar outburst that has been jokingly described in these words:",
+      "on": [
+       "voice7"
+      ]
+     },
+     "more": {
+      "id": "lead4q",
+      "quote": "voice7",
+      "from": "a cough, a laugh, and a sneeze",
+      "to": "a cough, a laugh, and a sneeze"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "27–32",
+         "unit": "cm",
+         "as": "27 to 32 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Spread wings in an 1873 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a nominate male",
+        "stat": {
+         "id": "w-m",
+         "fig": "65–150",
+         "unit": "g",
+         "as": "65–150 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a nominate female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "58–105",
+         "unit": "g",
+         "as": "58–105 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a Chatham male",
+        "stat": {
+         "id": "w-cm",
+         "fig": "89–240",
+         "unit": "g",
+         "as": "89–240 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a Chatham female",
+        "other": true,
+        "stat": {
+         "id": "w-cf",
+         "fig": "89–170",
+         "unit": "g",
+         "as": "89–170 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sub1",
+      "say": "Two subspecies are recognised. The article calls one the nominate subspecies; the other, that of the Chatham Islands, is on average larger, and heavier.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Seen quickly, a tūī seems completely black but for two white marks: a small patch on the wing and a little tuft of feathers at the neck.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A closer look shows brown on its back and flanks, and a shine of many colours that changes as the light strikes from another angle. Small feathers with white shafts form a lacy collar on the sides and back of its neck.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Low-lying forest of broadleaf trees is what tūī like best.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height at which it has been recorded",
+       "stat": {
+        "id": "alt",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "up to 1500 metres",
+        "q": "up to",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "They will also put up with regrowth, exotic plantations, suburbs with plenty of plants, and remnant patches, even quite small ones.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dripping-honey",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "honey",
+        "to": "honey"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "word": "food2",
+        "from": "flies",
+        "to": "flies"
+       }
+      }
+     ],
+     "tiles_note": "The three words are an 1873 book’s. By “honey” it means the honey of certain wild flowers."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The tūī’s normal diet is nectar. It frequently eats insects and fruit as well and, less often, seeds and pollen.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1873 book says the tip of its tongue carries a very fine brush for collecting the honey of certain wild flowers, as in all the true honey-eaters.",
+      "on": [
+       "food3",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Some plants have the tūī as their main pollinator, among them kaka beak, kōwhai and flax. The flowers of these three have a shape similar to a tūī’s beak.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "usually 4 eggs",
+        "q": "usually",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "generally from three to four",
+         "to": "generally from three to four"
+        }
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Time until chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "20",
+        "unit": "days",
+        "as": "around 20 days",
+        "q": "about",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "of": "fledge",
+        "label": "Until fledging",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow cup, large and untidy, made of mosses, grasses and twigs. By one sentence of the article females build it alone; by another both sexes build, with most of the work done by the female.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "An 1873 book found the nest usually in the fork of a bushy shrub, only a few feet above the ground, but also high up, hidden in the leafy top of a forest tree.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Eggs are usually white or pale pink in ground colour, with pale red blotches that sit mostly at the bigger end. An average egg is 27.5 mm by 20.3 mm.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "care1",
+      "say": "Only the female sits on the eggs. The young are fed by both sexes, and the parents keep feeding them for a couple of weeks more once they have fledged.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males can be extremely aggressive and can chase every other bird, big or small, out of their territory, flapping loudly and making sounds rather like rude human speech.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A bird will often raise its body feathers to look bigger, in an attempt to scare a rival. Even magpies and harriers are known to get mobbed by tūī.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "A tūī’s flight is quite loud. Its wings are short and wide: that lets it turn very well in the dense forest it prefers, but the wings must flap fast.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "In a mating display a tūī climbs straight up at speed in clear air, stalls, drops into a powered dive, and does it all again. A good deal of this behaviour stands out more in early spring, in September and October, when tūī breed.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NZ-region-north-island",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "North Island"
+     }
+    },
+    {
+     "area": "NZ-region-south-island",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "South Island"
+     }
+    },
+    {
+     "area": "NZ-region-chatham-islands",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Chatham Islands"
+     }
+    },
+    {
+     "area": "NZ-X06",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Auckland Islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The North Island, the Chatham Islands and the Auckland Islands are each filled whole. So is the South Island, though the article names its west and south coasts.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from two sentences of Wikipedia’s: the two main islands, the Chatham Islands and the Auckland Islands, each whole. New Zealand is filled in these parts only. The Kermadec Islands, named in the first line below, are not among the lands filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The tūī is endemic to New Zealand: a bird of that country and no other. Its wide range takes in the main islands and reaches from the Kermadec Islands, in the subtropics, to the Auckland Islands, which are sub-Antarctic.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Tūī are found all over the country. The article names above all the North Island, Stewart Island (Rakiura), the Chatham Islands, and the South Island along its west and south coasts.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Raoul Island of the Kermadecs has tūī too, and so do the Auckland Islands, where the tūī and the New Zealand bellbird are the most southerly of all honeyeaters.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since Europeans settled, tūī numbers have fallen considerably. The main causes: widespread destruction of habitat, and invasive mammals that prey on the birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1873 book on the birds of New Zealand calls it one of “our most common species”.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Even so, people consider the species secure. In some areas it has recovered, particularly where livestock was removed and the plants could grow back.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The Chatham Islands have a subspecies of their own, and it is endangered.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Introduced species that prey on tūī remain a threat. The article names in particular rats, stoats, cats, blackbirds, brushtail possums, which eat chicks and eggs, and the common myna, which sometimes takes eggs and is a rival for food as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "New Zealand flax is particularly popular with tūī. Its nectar sometimes ferments, and then the birds fly in a way that suggests they might be drunk.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A tūī can make two sounds at once, thanks to its double voice box.",
+      "on": [
+       "wp:Songs_and_calls/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Tūī sing by night as well, most of all around full moon.",
+      "on": [
+       "wp:Songs_and_calls/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Tūī is a name from the Māori language. Māori has 14 other names for the bird as well; kōkō is one.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book lists the names Tui and Koko, and Pi-tui or Pikari for the young bird.",
+      "on": [
+       "native"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The parson bird and the mocking-bird are names that early colonists from Europe gave it; nobody uses them now.",
+      "on": [
+       "wp:Taxonomy/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book, which heads its account “Tui or Parson Bird”, explains: the early colonists saw in the white feather tufts at its throat a likeness to the bands of a clergyman.",
+      "on": [
+       "name5",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its genus is called Prosthemadera, from two Ancient Greek words: prosthema, “appendage”, and dera, “neck”. The tūī is the only species in that genus.",
+      "on": [
+       "wp:Taxonomy/p1/s11",
+       "wp:Taxonomy/p1/s10"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Tūī mostly go about singly, two together or as a small family; at a good source of food they will gather in large numbers, often beside kererū, bellbirds or silvereyes.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the chasing, the flight and the display"
+  },
+  {
+   "say": "When the two honeyeaters of New Zealand want the same food, the tūī generally ranks above the bellbird and frequently chases it off, from flax in flower for example.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6"
+   ],
+   "why": "the page ran long; the first line of Behaviour already has males chasing all other birds"
+  },
+  {
+   "say": "In urban Wellington the article counts it among the commonest birds.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "one city; Habitat keeps what the bird prefers and what it will put up with"
+  },
+  {
+   "say": "Europeans first came upon the bird at Queen Charlotte Sound in 1770, on Cook’s first voyage; what he wrote of the second voyage, printed in 1777, calls it “poe-bird” and “poly-bird”, and praises its flesh as food.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "about the voyages more than about the bird; Its names keeps the Māori name, the colonists’ names and the genus"
+  },
+  {
+   "say": "An engraving of 1776 by Peter Brown named it “The New Zeland creeper”; in 1782 John Latham listed it as a bee-eater.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "old book names that no one uses; Its names has the two the colonists used"
+  },
+  {
+   "say": "Its first scientific name was Merops novaeseelandiae, coined by Gmelin in 1788; its genus dates from 1840 and is George Gray’s.",
+   "on": [
+    "wp:Taxonomy/p1/s9",
+    "wp:Taxonomy/p1/s10"
+   ],
+   "why": "names and years of naturalists; the meaning of the genus name is the part a child would keep"
+  },
+  {
+   "say": "New Zealand English now mostly writes the plural like the singular and spells the name with macrons; the list of the International Ornithologists’ Union writes Tui.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "about spelling; the page itself writes the name as the card does"
+  },
+  {
+   "say": "The New Zealand bellbird is its nearest living relative; by a genetic study the two lines parted about 5 million years ago.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "hard for a child of ten, and the page ran long"
+  },
+  {
+   "say": "It is among the largest honeyeaters, and one of only two honeyeater species living in New Zealand today.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the range line already names the bellbird as the other honeyeater of the far south; the size is shown in figures"
+  },
+  {
+   "say": "The article’s opening gives its colours as blue, green and bronze, and has the word poi beside the white tuft at the throat.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the two lines on the look, from the fuller sentences of the Description, say how it seems black from afar and many-coloured close by; the sentence does not say outright what poi names"
+  },
+  {
+   "say": "Songbirds such as the tūī work their voice organ, the syrinx, with nine pairs of muscles, where the article gives two sets as typical of birds.",
+   "on": [
+    "wp:Songs_and_calls/p3/s1",
+    "wp:Songs_and_calls/p3/s2"
+   ],
+   "why": "true of all songbirds, not of this species alone; the fun fact keeps the two sounds at once"
+  },
+  {
+   "say": "The song differs from place to place, with the season, between the sexes and from bird to bird.",
+   "on": [
+    "wp:Songs_and_calls/p3/s4"
+   ],
+   "why": "the lead already says that each bird has calls of its own"
+  },
+  {
+   "say": "In the old days Māori kept tūī in gourds for eating.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "about people’s food, not about the bird; grim beside the lines on the trained birds"
+  },
+  {
+   "say": "A male tends to weigh more than a female.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler of the four weights shows it"
+  },
+  {
+   "say": "An 1873 book calls the flight rapid, graceful and slightly undulating, and says the rustling of the wings can be clearly heard.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the article’s line on the loud flight says why the wings are heard"
+  },
+  {
+   "say": "An 1873 book describes the nest as rather large, chiefly of sprays or dry twigs mixed with coarse green moss, the hollow lined with carefully bent fibrous grasses.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the article’s line names the same stuff; the book’s place for the nest is shown"
+  },
+  {
+   "say": "An 1873 book says its mimicry, and the ease of rearing it, made it a favourite cage-bird of Māori and colonists alike.",
+   "on": [
+    "cage"
+   ],
+   "why": "the lead has the trained birds from the article and the book’s talking tūī; a caged wild bird is no good example for a child"
+  },
+  {
+   "say": "An 1873 book says the eggs vary somewhat in form and colour.",
+   "on": [
+    "eggs"
+   ],
+   "why": "the article’s line gives the colours; the book’s count of the eggs is shown"
+  },
+  {
+   "say": "The young stay in the nest for a time after hatching (the article’s word is nidicolous), and the parents carry their droppings away.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "a hard word, and Nesting is full"
+  },
+  {
+   "say": "Wikidata gives 13 days on the eggs and a litter size of 3.",
+   "on": [
+    "wd:P7770",
+    "wd:P7725"
+   ],
+   "why": "the only source Wikidata names for both is a work this site links and never copies; a page may not show them"
+  },
+  {
+   "say": "Wikidata says the bird is endemic to New Zealand.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "the statement names no source; the article says the same, and the range line rests on the article"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The slug: “tui”, as the packet gives it. The generator makes the slug of the card’s name with the marks over the letters dropped, and refuses any other. An earlier form of this spec carried “t”, which an earlier generator made of the same name.",
+  "The length: Wikipedia has 27 to 32 cm; the 1873 book measured a male at 12·75 inches, which is 32.4 cm and lies just above Wikipedia’s span. Both stand on one ruler, each named for its source.",
+  "The wings: the article gives no wingspan. The 1873 book’s extent of wings (18·5 inches, 47.0 cm) is shown as the book’s. The card prints 42 cm; only the nest is shown from the card.",
+  "Whose measures the book’s are: the data labels both (the length, the extent of wings) as a male’s, and the box behind each “i” says so under “What was measured”. The passages in hand hold the figures without the sex. A first wording named the two rows of the ruler as a male’s; a second reader doubted it on those grounds, so the rows now name the book alone. A request is written.",
+  "The weights: the article gives them for males and females of what it calls the nominate subspecies and of the Chatham subspecies. The page keeps the article’s word “nominate”, which no source in hand explains, and says in a line that there are two subspecies and that this is the article’s name for one of them.",
+  "The clutch: Wikipedia has usually 4 eggs, the 1873 book generally three to four. Both are shown. Wikidata’s litter size of 3 and its 13 days on the eggs rest on a work the site only links; neither is shown. Wikipedia’s 14 days stand alone.",
+  "Who builds the nest: the article disagrees with itself. Under Breeding both sexes build and the female does most; under Behaviour and ecology females build alone. The line on the nest tells both and names them as two sentences of the article.",
+  "The white tuft: the Description puts it at the neck, the article’s opening and the 1873 book at the throat. The line on the look follows the Description; the line on the name “parson bird” follows the book.",
+  "How common it is: the 1873 book counts it among the most common species; the article says numbers have fallen considerably since European settlement and that the species is nonetheless considered secure. All three are shown under Conservation, each as its source’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List status or a year. Two sentences speak of a status in everyday words: that the species is thought secure, and that the subspecies of the Chatham Islands is endangered. Neither states another Red List status of the species, so neither stands beside Wikidata’s as an “also”; both are told as plain lines of Conservation and both are named in status_read. The generator’s own search finds neither.",
+  "The food pictures: the main food is nectar, which the 1873 book calls the honey of certain wild flowers. The picture of honey stands under the book’s word “honey”, and the line under the pictures says what the book means by it; the pair of that picture and that word is new and is read by a reader of pictures after this writing, and until then the checker is red on that one pair. “Berries” and “flies” are the book’s words under pictures already read for those words.",
+  "The map, the book: nothing is filled from the 1873 book. Its passages in hand name no land at all (it speaks of the bird’s own country), so the map has the shape of a map without a book.",
+  "The map, the article: two sentences fill it. From the first: the North Island (clause “named”), the South Island (clause “part”: the sentence names its west and south coasts) and the Chatham Islands (clause “named”: listed among the places where the bird is found above all, though the sentence adds that the islands have a subspecies of their own). From the second: the Auckland Islands (clause “named”: the sentence says outright that tūī live there, and the map’s set has an area of that very name). New Zealand as a country is not filled, since the sentences name its parts and the country’s area in the map’s set also holds far islands where no sentence puts the bird; the line under the map says that the country is filled in these parts only.",
+  "The map, the Auckland Islands: an earlier form of this page left them plain, as an end of the range that would stand apart from the other fills and as a population cut off from the rest. They are filled now: beside the sentence that tells the range by its ends, a second one names them outright, without a hedge, as a place where tūī live, just as the first names the Chatham Islands, which are filled. Whether the tūī of an island group away from the main islands count as cut off from the rest is the open point; a second reader was given the place with its clause.",
+  "The map, what is not filled: the Kermadec Islands, with Raoul Island. The map’s set has no area of either name, so nothing can be filled for them; the line under the map names the Kermadec Islands as not among the lands filled. Stewart Island has no area of its own in the set either; by the extent the set gives for the South Island’s southernmost region, Stewart Island seems to lie inside the area filled for the South Island, and the page says nothing of it.",
+  "The map’s frame: with the Chatham Islands filled, the picture is cut wide (Australia, New Zealand and Melanesia), and New Zealand is small in it. Without them the frame would be closer; the rule of the named lands decides, not the frame.",
+  "The lead: the voice is taken as what the bird is known for, on the article’s own word; the white tuft, which gave it the name parson bird, stands under Size and look and under Its names.",
+  "The word “endemic”: the range line keeps the article’s word and explains it as a bird of that country and no other.",
+  "Not used from Wikidata: “endemic to New Zealand” (no source), the days on the eggs and the litter size (their source is a work the site only links).",
+  "The picture: the packet sets no figure for this bird, so the page has no picture and opens with its lead.",
+  "Length: 60 statements and 1311 words on the face, long in words for that count; the two rulers of Size and look, the map’s legend and the fixed lines of the status take a good part of them. Six facts were moved to the candidates for length."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s1",
+   "why": "it calls the species secure in everyday words; it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s1",
+   "why": "its word “endangered” is said of the subspecies of the Chatham Islands alone; it names no list and no year"
+  }
+ ]
+}

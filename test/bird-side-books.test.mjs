@@ -22,6 +22,13 @@
 // 4. The reading is tried on the README as it is without each of its titles in turn, with a book
 //    more, with the years of two books of one item exchanged, on a made-up item of two books, and
 //    on a line of Sources that it cannot read.
+// 5. The open data set. While a served page has a line of its Sources under the data set's key, every
+//    text that goes through the pages' sources one by one names the data set: the page of credits and
+//    the guide's list of licences in a sentence with its licence, the front README's paragraph on what
+//    of the pages is under another licence in a sentence with its licence, and the front README's
+//    sentence on what the page of credits names. A batch brought the first such lines, and the front
+//    README went on listing the sources it had. The reading is tried on each text without the name,
+//    on a sentence that names the data set without its licence, and on pages without such a line.
 //
 // It reads files of the repository and nothing else: no script is run and no request is made.
 import { test } from 'node:test'
@@ -32,11 +39,18 @@ const PAGES = 'src/assets/data/bird-side'
 // The list stands on the page of credits, which the front README links to.
 const FRONT = 'docs/credits.md'
 const GUIDE = 'scripts/bird-side/README.md'
+const README = 'README.md'
 const WORKS = 'scripts/bird-side/build/tools/works.json'
 const MORE = 'scripts/bird-side/build/tools/in/works'
 
-/** The keys of the lines of a page's Sources that are no book's. */
-const NOT_A_BOOK = ['wikipedia', 'wikidata']
+/** The keys of the lines of a page's Sources that are no book's: Wikipedia's, Wikidata's and the open data set's. */
+const NOT_A_BOOK = ['wikipedia', 'wikidata', 'anage']
+
+/** The open data set a page's line can rest on: the key of its line of Sources, its name and its licence. */
+const DATA_SET = { key: 'anage', name: 'AnAge', licence: 'CC BY 3.0' }
+/** How the front README's paragraph on the pages' licences begins, and its words for what the page of credits names. */
+const LICENCES_LEAD = 'The pages about the birds themselves, in '
+const CREDITS_NAMES = 'names the sources of these pages and maps'
 
 /** A line of Sources with a key, and a book's line: writer, title in italics, town, years. */
 const LINE = /<li><span data-source="([^"]+)">(.*?)<\/span>/gs
@@ -166,6 +180,43 @@ function faults(books, readme) {
   return said
 }
 
+/** The served pages whose Sources have a line under a key. */
+function pagesWith(key) {
+  return readdirSync(PAGES).filter(name => name.endsWith('.json') && name !== 'index.json').filter(name => {
+    const part = JSON.parse(readFileSync(`${PAGES}/${name}`, 'utf8')).part
+    return [...part.slice(part.indexOf('id="sources"')).matchAll(LINE)].some(([, found]) => found === key)
+  })
+}
+
+/** The sentences of a text that hold a word, read without the addresses of its links and with its lines joined. */
+const sentencesWith = (text, word) => text.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ')
+  .split(/(?<=[.:;]) /).filter(sentence => sentence.includes(word))
+
+/**
+ * What the texts that go through the pages' sources lack of the open data set, while `pages` served pages
+ * have a line of it in their Sources: the page of credits, the front README and the guide.
+ */
+function dataSetFaults(pages, { credits, readme, guide }) {
+  if (!pages) return []
+  const { name, licence } = DATA_SET
+  const credited = text => sentencesWith(text, name).some(sentence => sentence.includes(licence))
+  const said = []
+  const which = `${pages} of the pages have a line of ${name} in their Sources`
+  if (!credited(credits)) said.push(`${FRONT} has no sentence that names ${name} with its licence, ${licence} (${which})`)
+  if (!credited(guide)) said.push(`${GUIDE} has no sentence that names ${name} with its licence, ${licence} (${which})`)
+  const licences = readme.split('\n').find(line => line.startsWith(LICENCES_LEAD))
+  if (!licences) said.push(`${README} has no paragraph that begins "${LICENCES_LEAD}", where it says what of the pages is under another licence`)
+  else if (!credited(licences)) {
+    said.push(`${README}, the paragraph that begins "${LICENCES_LEAD}", has no sentence that names ${name} with its licence, ${licence} (${which})`)
+  }
+  const names = sentencesWith(readme, CREDITS_NAMES)
+  if (!names.length) said.push(`${README} has no sentence that says "${CREDITS_NAMES}"`)
+  else if (!names.some(sentence => sentence.includes(name))) {
+    said.push(`${README}, the sentence that says "${CREDITS_NAMES}", does not name ${name} (${which})`)
+  }
+  return said
+}
+
 const { books, unread, pages } = quoted()
 const front = readFileSync(FRONT, 'utf8')
 
@@ -196,6 +247,40 @@ test('every book a page quotes has its record in the build, and the guide names 
     const short = place.replace('scripts/bird-side/', '')
     assert.ok(guide.includes(`\`${short}\``), `${GUIDE} must name \`${short}\` where it says what gives the ground for a book`)
   }
+})
+
+test('while a page has a line of the open data set, the page of credits, the front README and the guide name it, with its licence', () => {
+  const texts = { credits: front, readme: readFileSync(README, 'utf8'), guide: readFileSync(GUIDE, 'utf8') }
+  assert.deepEqual(dataSetFaults(pagesWith(DATA_SET.key).length, texts), [])
+})
+
+test('the reading finds a text that does not name the open data set, or names it without its licence, and asks nothing while no page has such a line', () => {
+  const { name, licence } = DATA_SET
+  const texts = { credits: front, readme: readFileSync(README, 'utf8'), guide: readFileSync(GUIDE, 'utf8') }
+  const without = text => text.replaceAll(name, 'a data set')
+  const which = '3 of the pages have a line of AnAge in their Sources'
+  // Each text without the name, in turn: one fault, which names the text (the front README has two places).
+  assert.deepEqual(dataSetFaults(3, { ...texts, credits: without(texts.credits) }),
+    [`${FRONT} has no sentence that names ${name} with its licence, ${licence} (${which})`])
+  assert.deepEqual(dataSetFaults(3, { ...texts, guide: without(texts.guide) }),
+    [`${GUIDE} has no sentence that names ${name} with its licence, ${licence} (${which})`])
+  assert.deepEqual(dataSetFaults(3, { ...texts, readme: without(texts.readme) }), [
+    `${README}, the paragraph that begins "${LICENCES_LEAD}", has no sentence that names ${name} with its licence, ${licence} (${which})`,
+    `${README}, the sentence that says "${CREDITS_NAMES}", does not name ${name} (${which})`,
+  ])
+  // The name in the brackets of what the page of credits names, and not in the paragraph on the licences.
+  const licences = texts.readme.split('\n').find(line => line.startsWith(LICENCES_LEAD))
+  assert.deepEqual(dataSetFaults(3, { ...texts, readme: texts.readme.replace(licences, without(licences)) }),
+    [`${README}, the paragraph that begins "${LICENCES_LEAD}", has no sentence that names ${name} with its licence, ${licence} (${which})`])
+  // A sentence that names the data set and another sentence that names the licence: the licence is the food icons' there.
+  const apart = `${LICENCES_LEAD}two folders, are not all under it. The food icons are under ${licence}. A few figures are from ${name}, each credited where it stands.`
+  assert.deepEqual(dataSetFaults(3, { ...texts, readme: texts.readme.replace(licences, apart) }),
+    [`${README}, the paragraph that begins "${LICENCES_LEAD}", has no sentence that names ${name} with its licence, ${licence} (${which})`])
+  // A README whose paragraph on the licences begins another way cannot be read, and the test says so.
+  assert.deepEqual(dataSetFaults(3, { ...texts, readme: texts.readme.replace(LICENCES_LEAD, 'Of the pages about the birds, in ') }),
+    [`${README} has no paragraph that begins "${LICENCES_LEAD}", where it says what of the pages is under another licence`])
+  // While no page has such a line, nothing is asked of any text.
+  assert.deepEqual(dataSetFaults(0, { credits: '', readme: '', guide: '' }), [])
 })
 
 test('the reading finds a book that is left out of the list, a book too many, two books of one item with each other’s years, and a line it cannot read', () => {
@@ -274,6 +359,7 @@ test('the reading finds a book that is left out of the list, a book too many, tw
   const page = lines => `<section id="sources"><ul>${lines.map(line => `<li>${line}</li>`).join('')}</ul></section>`
   const read = booksOf(page([
     '<span data-source="wikipedia">Wikipedia, “A bird”, the revision of 1 May 2026.</span>',
+    '<span data-source="anage">AnAge, Build 15 (3 July 2023), a database of the Human Ageing Genomic Resources (HAGR). Data under CC BY 3.0.</span>',
     '<span data-source="nobody1801">Nobody Atall, <i>A Book of No Bird, vol. 2</i>. Nowhere, 1801–03 (the copy scanned is dated 1803). Page 4. Public domain.</span>',
     '<span data-source="a-new-kind">A source of a kind that came later.</span>',
     '<span data-label>Picture:</span> <span data-source="nobody1801">From Atall, 1801.</span>',

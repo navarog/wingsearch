@@ -1,0 +1,530 @@
+{
+ "bird": "Pericrocotus cinnamomeus",
+ "slug": "small-minivet",
+ "name": "Small Minivet",
+ "sources": {
+  "wikipedia": "Small_minivet",
+  "wikidata": "Q244251"
+ },
+ "why": [
+  "The lead is the colour: the article tells this bird from most of the other common minivets by the male’s grey, and both the article and the 1880 book are at their fullest on the plumage.",
+  "The page is short because its sources are: a brief article and one page of an old book on the birds of Ceylon. The book tells mostly of the bird in Sri Lanka, so the habitat, the season of nesting and the map lean on it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Grey on top",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A small perching bird, grey on top. The male is orange underneath, shading to yellow on his belly, with orange on his rump, wing patches and tail edges.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The male’s head and upperparts are grey, not glossy black, and that sets him apart from most of the other common minivets.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The female is grey on top as well. Her underparts and face are yellow, and so are her rump, wing patches and tail edges.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1880 book on the birds of Ceylon describes a bird with a breast of flame-red or scarlet, a dark ashy head and back, and a black face and throat.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16",
+        "unit": "cm",
+        "as": "16 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its wings are long, and its beak is dark and strong.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The bird varies a lot from race to race. In the northwest of the Indian subcontinent the male is pale grey on top and whitish underneath, except for his throat and flanks.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "In peninsular and southern India the male has darker upperparts and more scarlet below. Females are a brighter yellow underneath in the southern race, too.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is scrub and thorn jungle.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book on the birds of Ceylon says it is often found in open places of many kinds, but does not like the inside of heavy forests.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The book says it is found in the grounds around villages, among lone groves, in bushy jungle dotted with large trees, in woods round paddy fields and in forest near the edges of tanks and rivers.",
+      "on": [
+       "habitat5"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "It may often be seen in the cinnamon gardens and in the farmed, though woody, country next to them, the book says.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It takes insects in the trees, either from its perch or by flycatching.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book says it often launches out into the air to catch an insect flying past.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four spotted eggs",
+        "on": [
+         "wp:Behaviour/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest has the shape of a cup.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are spotted, and it is the female who sits on them.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The writer of an 1880 book on the birds of Ceylon had reason to believe that the bird breeds in the Western Province in May and June, but never managed to get its nest.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "In India, the same book says, it nests in June, July and August.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These birds will gather in small flocks.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1880 book says it may sometimes be seen in the company of another species that the book describes.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "generally diffused throughout Ceylon",
+       "to": "generally diffused throughout Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "In India it nests",
+       "to": "In India it nests"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the northern half, from Colombo to Jaffna",
+       "to": "the northern half, from Colombo to Jaffna"
+      },
+      "why": "a half of the island marked off by two towns; no area of the map’s set has these names, and the island is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "the south-west of the island",
+       "to": "the south-west of the island"
+      },
+      "why": "a part of the island for which the map’s set has no area; the island is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "the Western Province",
+       "to": "the Western Province"
+      },
+      "why": "a province of the island; the map’s set has no area for it, and the island is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range6",
+       "from": "On the continent",
+       "to": "On the continent"
+      },
+      "why": "the words name no land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka, the book’s Ceylon, is filled whole, though the book finds the bird more numerous in the northern half and not so frequent in the damper south-west. Colombo, Jaffna and the Western Province are named in the book and not drawn: the map’s set has no areas for them. India is filled whole for the book’s words that the bird nests in India; “the continent” names no land and is not drawn.",
+    "on": [
+     "range3",
+     "range4",
+     "nest1",
+     "nest2",
+     "range6"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found across the tropical south of Asia. Its range begins on the Indian subcontinent and reaches east as far as Indonesia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a resident, and it breeds where it lives.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book found it spread generally over the whole of Sri Lanka, which the book calls Ceylon, but more numerous in the northern half, from Colombo to Jaffna, than south of Colombo.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In the damper parts of the island’s south-west it was not so frequent, the book says.",
+      "on": [
+       "range4"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India are filled from an 1880 book: Sri Lanka as a land where the bird lives, for the book’s words that it is generally spread throughout the island, and India whole as a breeding land, for the book’s words that it nests there. Indonesia stays plain: the sentence of Wikipedia’s behind the first line below names it only as the eastern end of the range. The lands between the Indian subcontinent and Indonesia stay plain as well, since that sentence names none of them.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it a common bird that is found widely.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880 book on the birds of Ceylon says that on the continent this bird has a wider range than any other bird of its genus.",
+      "on": [
+       "range6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1880 book on the birds of Ceylon calls it the Little Minivet.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The scientific name over the book’s account is Pericrocotus peregrinus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article gives its scientific name as Pericrocotus cinnamomeus.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Two races that the article names are P. c. pallidus and P. c. malabaricus.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book says its small parties often hold several females with one male.",
+   "on": [
+    "food1"
+   ],
+   "why": "only the book’s passage food1 tells it, and that passage writes the bird’s note out in letters; a statement resting on it would show the passage whole, so nothing rests on it"
+  },
+  {
+   "say": "The book calls its note weak and hissing; the article calls its call high and thin.",
+   "on": [
+    "food1",
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "both sources that tell of the voice write it out in letters; no source in hand says what the sound is like without doing so, so the page has no line on the voice"
+  },
+  {
+   "say": "The book says a party moves on from one tree to another after insects.",
+   "on": [
+    "food1"
+   ],
+   "why": "the same passage food1; that insects are taken in trees stands on the article’s sentence, the moving from tree to tree is told by food1 alone"
+  },
+  {
+   "say": "The game card prints a wingspan of 28 cm, forest as habitat and invertebrates as food.",
+   "on": [
+    "card"
+   ],
+   "why": "only the card’s nest type is shown on a page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Small minivet”, the revision of 23 November 2026: no weight is given. Wikidata, item Q244251: no mass among the statements read. Legge, 1880: the passages of the account in hand (p. 367 and an unnumbered page) give none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Small minivet”, the revision of 23 November 2026: the article tells only that the wings are long. Wikidata, item Q244251: no wingspan among the statements read. Legge, 1880: the passages of the account in hand (p. 367 and an unnumbered page) give none."
+  }
+ ],
+ "doubts": [
+  "The voice: the book’s passage food1 and the article’s one sentence on the call both write the sound out in letters. No statement rests on food1, and the page has no line on the voice at all, since no source in hand tells of it without writing it out.",
+  "The colour below: the article calls the male orange underneath; the 1880 book, which tells of the bird in Ceylon, describes flame-red or scarlet. The article itself says that the races differ and that the male of the south has more scarlet. Both are shown, each with its source; the heading of the book’s paragraph is not among the passages, so the page says only that the book describes a bird so.",
+  "The clutch: the article gives two to four eggs, Wikidata a count of 3, which lies inside the span. The article’s span stands on the face and Wikidata’s figure behind it.",
+  "The scientific name: the 1880 book has the bird as Pericrocotus peregrinus, the article as Pericrocotus cinnamomeus. Both are shown under Its names.",
+  "The map, India: the book names India alone, and the map’s set has India whole and as its main part. The land is filled whole, as a land named alone is. The article’s sentence on the races puts one race in the peninsula and south of India and another in the northwest of the subcontinent; these are read as the places of two races, not as the limits of the bird in India, so India is not narrowed to the set’s southern region.",
+  "The map, kinds: India is drawn as a breeding land for the book’s plain words that the bird nests there; Sri Lanka as a land where it lives, because the book’s writer only had reason to believe that it bred in the Western Province and never got a nest. The line under the map gave that reason at first; its second reader doubted it (the hedged words cover a part of the island only), so the line now says only which words each fill rests on.",
+  "The map, Indonesia: the opening of the article names it only as the eastern end of the range, with no land named between. It was filled once as an end of the range; the second reader of that place read it false, because a land given only as a limit is not drawn. The place was taken out, Indonesia stays plain, and the line under the map says that it is named only as an end.",
+  "The map, regions: the article’s tropical south of Asia and its Indian subcontinent are not drawn. The set has no area for the subcontinent, and its area called Southern Asia is another thing: it runs west to Iran and does not reach Indonesia.",
+  "Ceylon is the 1880 book’s name for Sri Lanka; the page says Sri Lanka in its own lines and says once, under the map, that the book calls it Ceylon."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "bird": "Sarcoramphus papa",
+ "fills": [
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

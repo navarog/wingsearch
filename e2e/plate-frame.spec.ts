@@ -1,6 +1,6 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { test, expect, searchBox, tiles, PARTS_OF_A_PAGE } from './fixtures'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
 // the card's picture box, 446 by 684 pixels, and the bird fills a part of it. The page draws the
@@ -385,21 +385,21 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         })
       }
       /** Where every part of the sheet begins, how large the frame is and where the credit begins, from the sheet's own top. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         // A part that draws no box of its own (the way to propose a bird's page) stands where the
         // one thing it holds does: asked for its own place, it is at the window's corner wherever the page is.
         const drawn = (part: Element) => getComputedStyle(part).display === 'contents' ? part.firstElementChild : part
         const frame = sheet.querySelector('app-page-plate .frame').getBoundingClientRect()
-        // Not the sheet's height: below 1200px the plate is the last part of the page, no room is
-        // held for its credit there, and the sheet grows downwards by the credit, under everything.
+        // Not the sheet's height: where the plate is the last part of the page no room is held for
+        // its credit, and the sheet grows downwards by the credit, under everything.
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
           frame: [frame.width, frame.height],
           caption: at(sheet.querySelector('app-page-plate figcaption')),
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
       // A card fits its own text when its symbols and its fonts arrive, and a line inside it can
       // move by a part of a pixel then (fit-text.spec.ts and card-page.spec.ts hold the cards);

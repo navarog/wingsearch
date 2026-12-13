@@ -1,0 +1,803 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This raven looks black all over. But the feathers at the base of its neck are whitish, and that shows only when a strong wind ruffles them.",
+   "key_sha256": "706de28a9f27635e9e98f2668cc8a25e49ce1c00705002b5b53128ba81667d41",
+   "note": "The grounds say \"all-black\" and \"the base of […])\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That makes it look like the white-necked raven, a bird of east Africa.",
+   "key_sha256": "0eddf23f860c80e0f320f38e6c81a51e24b7ecd2b272778bea5dba8a543f180e",
+   "note": "The grounds say \"similar in appearance […]\". The line carries the same reason.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a native of Mexico and of the United States, and belongs to the family Corvidae.",
+   "key_sha256": "ae3cf4ff735764d20d1392ffe1039ae69c96daa293a7a206b1064396281fa5c8",
+   "note": "The grounds say \"a species in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How long it is: 44–51 cm",
+   "key_sha256": "09b2ca4f4086f17b2e59977da437157ffc08a6f85e7439812b062a02ecc88caf",
+   "note": "The figure \"(44–51 cm […])\" stands right after \"slightly larger than […]\". It can be read as the crow's length rather than this raven's, so it is unclear the sentence names it as the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its shape is a common raven’s, with a heavy bill. In size it is about level with a carrion crow, or a little bigger than an American crow.",
+   "key_sha256": "04906092a29d13d0334010a5efd2ba821f9651eb8513b7ca525ae1e8a14b08ca",
+   "note": "The grounds say \"The proportions resemble […]\". The line keeps the hedges \"about\" and \"a little bigger\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts among the smaller ravens. The world’s biggest are the common raven and the thick-billed raven.",
+   "key_sha256": "484454363e9087ba2adc8f700d5b84fa6719aeed6f212b3b38b452c97187c1b0",
+   "note": "The grounds say \"one of the […]\" and \"the common and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In good light its black feathers have a rich gloss of purple-blue.",
+   "key_sha256": "2069b8d5b70bcda449bdb0050648c5bdfa37ef56ec5d35f871bfa71294a34c98",
+   "note": "The grounds say \"all-black with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, its legs and its feet are black as well.",
+   "key_sha256": "4d7f2d5138d46da1731517c022c59226dc73aed91283497af6bfaacbe8b17c90",
+   "note": "The grounds say \"The bill, legs […].\"",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like the Australian raven, but the irises of its eyes are dark brown and the bases of its feathers are whiter.",
+   "key_sha256": "8474553fcbbbcaa269855eeed44cf65f74a8d63eda6e1e3390b35d69fcc1aaaa",
+   "note": "The grounds say \"similar in appearance […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats cereal grain, small reptiles, and insects along with many other invertebrates.",
+   "key_sha256": "40608d8bd78120f1415d3ac3e14f33835787174999bb5819c5b0e06c924a8fc2",
+   "note": "The grounds say \"cultivated cereal grains […]\". The line names part of that list, and leaving the rest out is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes eggs and nestlings, the fruits of cactuses, and carrion (dead animals).",
+   "key_sha256": "8ae17eca3ad21387a13a19a1efcc6025c1bac3909cc6c54279e0fc0d91afee53",
+   "note": "The grounds list \"carrion, cactus fruits […]\" among its foods. The line names these and leaves the rest out.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–7 eggs",
+   "key_sha256": "fc2a850548aed42977bc3e926a75d02ebd1b31be63c621a017ac59d3a8349959",
+   "note": "The sentence reads \"There are usually […]\". The number, the span and the hedge \"usually\" are all kept, and the figure is the count of eggs laid.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds its nest in a tree or in a large shrub.",
+   "key_sha256": "c77299a363d4e4f82ad7c19c8212e194340077be17b5d22401018b5df44e3a26",
+   "note": "The grounds say \"either trees, large […]\". The line leaves out the buildings, which is an omission and not a fault, and adds nothing.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "May is when it lays its eggs, which is rather late in the year.",
+   "key_sha256": "5f88ea657514c99d06cad473e1de55a21b5ee2787169149f57737f5a3b119377",
+   "note": "The grounds say \"laid relatively late […]\". The line's \"rather late in the year\" keeps the hedge of \"relatively\".",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That way there are insects to feed the young in the drier country where these ravens live.",
+   "key_sha256": "04e8fde0fdb909e003fb266a0ed95552c60c565bb1fd87dc1b8f43f8636349fb",
+   "note": "The grounds say \"so as to […]\". \"Drier country\" is a plain rendering of \"more arid environment\".",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share the work: both sit on the eggs, both feed the young, and both go on guarding the area round the nest.",
+   "key_sha256": "21c5733b650d64f16c29dde79d7755e62cf0189907a5b3ba38855cd649ce8075",
+   "note": "The grounds say \"Both the males […]\". The line says the same.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "par1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In rare cases they may let outsiders into their territory, to help defend it against possible predators.",
+   "key_sha256": "1eac245248edce6277b0dc15e16518899977f6eade4e19cd2ff676d410c45818",
+   "note": "The grounds say \"In rare cases […]\". The hedges \"rare\", \"may\" and \"potential\" are all kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its croaks are pitched slightly higher than a common raven’s, though the two birds sound alike.",
+   "key_sha256": "3aa8df1c06934a7633d30c8c9fe4bc81c23c8ece5f4fd121a5767991f63575d3",
+   "note": "The grounds say the voice is […]\". The line keeps both points.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the six states is filled whole, though the sentence names only a part of it: the south-east of Arizona and of Colorado, the south of New Mexico, the west of Kansas and of Oklahoma, the south and west of Texas. Mexico is filled whole too, though the sentence says only its north.",
+   "key_sha256": "bf6964226e75f62584e88bae6aacd9098cb2410bcc5a615a47cdea219676b3f0",
+   "note": "The sentence names only parts: southeastern Arizona and Colorado, southern New Mexico, western Kansas and Oklahoma, southern and western Texas, and northern Mexico. The legend fills all seven areas whole, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in the south-west and the Midwest of the United States, and in the north of Mexico.",
+   "key_sha256": "80f4244e7fd8899250e7f65f3b489813a840973547dcb5ff72504eb8d69af940",
+   "note": "The grounds say \"occurs in the […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That takes in the south and west of Texas, the west of Oklahoma and of Kansas, the south-east of Arizona and of Colorado, and the south of New Mexico.",
+   "key_sha256": "cc2723c24f796b12f65dade10fa19afb5179a68de81140780c1815e9984f79e7",
+   "note": "The grounds list \"southeastern Arizona, southern […]\", and the line gives the same areas with nothing added.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of its food is cereal grain that people grow.",
+   "key_sha256": "af31fd06fb8b511013e2c1031a46be6133e53f03cff2543d8fd39a5fbfbcde49",
+   "note": "\"It feeds on […]\" among other foods; \"part of its food\" fits a list of several foods.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it even nests in an old building.",
+   "key_sha256": "69ba138e5e602889559748727bd2e2fead8b1f9596c41576b5133e7e41882bb4",
+   "note": "\"sometimes even in […]\"; the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like all corvids, the birds of its family, it can copy sounds with its voice.",
+   "key_sha256": "da159b1d43aa9a6ea309e8c44ecc69157def7a6d7e2362b91863d37c5b1bf3d8",
+   "note": "\"Like all corvids […]\", and \"a species in […]\" carries \"the birds of its family\".",
+   "rests_on": [
+    "wp:Voice/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild that is rarely noted; most records are of birds in captivity.",
+   "key_sha256": "eff79fc1140eb3b44e51f208e98f71c4a1e680c0486c952aec81e551cfe3b37c",
+   "note": "\"mostly recorded in […]\"; the line keeps both \"mostly\" (as \"most records\") and \"rarely\".",
+   "rests_on": [
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nasal bristles reach about two-thirds of the way down the top of its bill. In no other species of Corvus do they go so far.",
+   "key_sha256": "667dcc60318762d3a7df4ecab06d39468d9f3eb39bcdc4cb60a240292b63855d",
+   "note": "\"extend further down […]\"; the hedge \"about\" and the comparison with all other Corvus species are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2005 study of DNA found that Chihuahuan ravens sit inside the common ravens’ family tree, going by their mitochondrial DNA.",
+   "key_sha256": "441c36b65e1ad994fd98217bd4f373643a7291e68f0ac77dbb89a13d21de3da4",
+   "note": "\"A 2005 molecular study ... found that Chihuahuan […]\"; \"sit inside the family tree\" is a plain rendering of \"nested within\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that DNA, common ravens of one group (the California clade) are closer to Chihuahuan ravens than to the common ravens of another group (the Holarctic clade).",
+   "key_sha256": "55248c38f0ac410b5b43f6b14bb3ba692dc89737e78781e4d4753bef60312b9c",
+   "note": "\"common ravens from […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Chihuahuan raven”, the revision of 19 August 2026: no sentence gives a weight, and neither does its box, a list or a caption. Wikidata, item Q997604, revision 2569599652: no mass.",
+   "key_sha256": "4bad7943ab4490304698eb679cc35741d111d97c5f724c900ce23892966b5de4",
+   "note": "No sentence, box row, caption or list item of the article gives a weight; the box has only status and classification rows. The Wikidata statements read show only P141 and P181, so there is no mass (P2067)."
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Chihuahuan raven”, the revision of 19 August 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q997604, revision 2569599652: no wingspan.",
+   "key_sha256": "3bb50fb704f24a5e0f4509751c01f94d3bfc99b5742254f5f17cddab9bfe4563",
+   "note": "The article gives only a length (44–51 cm) and nowhere a wingspan; the Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Chihuahuan raven”, the revision of 19 August 2026: no sentence speaks of either. Wikidata, item Q997604, revision 2569599652: the status alone.",
+   "key_sha256": "c0543721daf8168a39c7c1d2f5dd72084fe67771a662a7996666d325b126c70c",
+   "note": "No sentence, list, caption or box row of the article speaks of a threat or of numbers rising or falling; the box gives only 'Least Concern (IUCN 3.1)' and 'Secure (NatureServe)', which are statuses. Wikidata has P141 (least concern) and otherwise only a range-map image (P181), nothing on threats or trend."
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a snake for “reptiles”; the reptiles it eats are small ones.",
+   "key_sha256": "ba3e6ed3a152a0f91b01432cf196c2a223df84c10487622c5a7e5b9683b8f37a",
+   "note": "The pictures are a scarab beetle (stand-in for 'insects') and a snake (stand-in for 'reptiles'). The sentence says 'small reptiles', which carries 'the reptiles it eats are small ones'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. Of the United States, only the six states that the sentence names are filled, each of them whole, though it names just a part of each. Mexico is filled whole, though the sentence speaks of its north alone. The south-west and the Midwest of the first line below have no fill of their own: the six states stand for them. East Africa and California come up on this page with other ravens only, and are left plain.",
+   "key_sha256": "68f38ffaf2e986e48a64cc4d12b74ba1b22b2d2c1a5624dfb6d53fdd4989d11c",
+   "note": "The map lists exactly the six states and Mexico from the one distribution sentence, which names only parts ('southeastern Arizona', 'northern Mexico'). East Africa appears only with 'the white-necked […]' and California only with 'common ravens from […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "de5acd440503d47241d65f4d81438bedeef0a9822a48aa2ab684ba5a4c9efa48",
+   "note": "'occurs in … southeastern Arizona' says the bird lives there. It names only a part of Arizona, which the rule allows to fill the whole state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9038699077fd502b227b474d499931c087d0b4777674f1adfe466d9d36a40a4f",
+   "note": "'occurs in … southern New Mexico' says the bird lives there. It names only the south, which the rule allows to fill the whole state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colorado”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e62f5c6177173b415f4d1b1056d9c59e3129d094c6170636e602fe8a6313b0b8",
+   "note": "'occurs in … southeastern Colorado' says the bird lives there. It names only a part, which the rule allows to fill the whole state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kansas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kansas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8a3a568166fc8699d4295a768e2b0a76c9b2b6140c73925e3d9df4518462bce8",
+   "note": "'occurs in … western Kansas' says the bird lives there. It names only the west, which the rule allows to fill the whole state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oklahoma” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oklahoma”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "adee9deecf4c015326a126937d05e039c03fcd17aa6adb871fddd7186bfec55e",
+   "note": "'occurs in … western Oklahoma' says the bird lives there. It names only the west, which the rule allows to fill the whole state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e1563fae85be103c96a84b40026b4334f9c93bc753bdaae2db3634fa4bde277d",
+   "note": "'occurs in … southern and western Texas' says the bird lives there. It names only part of the state, which the rule allows to fill the whole of it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "15d5577f085a472bd2cece985e47ac05870631d5364164a07f29333353e1ecc1",
+   "note": "'occurs in … northern Mexico' says the bird lives there. It names only the north, which the rule allows to fill the whole country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hidden white",
+   "key_sha256": "6d42a2254435e3d36feae8d9f7bc427b87f638ca418d9f8d12219e374bd631c3",
+   "note": "The title fits the grounds: the base of […] and are 'seen only when […]'. That is what makes the white hidden.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8a6725af913b932148b49c1f63305ed3df334a395320dced7f42ebc9ad653b19",
+   "note": "What stands under the title is size ('44–51 cm', 'about the same […]') and appearance (plumage, bill, legs, irises). 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words introduce what the card prints, and the card prints 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its sounds, in Wikipedia’s words",
+   "key_sha256": "cb9325ae9adbb11504ea14525dfc4117a1e0a9931f6ff4a98d6de917f39c5327",
+   "note": "'pruk-pruk' is quoted from Wikipedia's sentence on the voice, which names it among the bird's sounds. 'One of its sounds' matches 'pruk-pruk sounds […]'.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "a01044bf18a211686f272a6af237d56e756c9c39d5f5836d7c9c28aff5228387",
+   "note": "Everything under the title rests on 'The voice is […].'",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "9628f07830876b1e60970f33b7cb9aef47cea904c91898f4d37774e193bd8dbd",
+   "note": "'Where it lives' stands over the range sentence, 'The Chihuahuan raven […] whole-state fill of the map is set out openly in the page's own note, and the title itself claims nothing more than range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "e2fcaa305009248642f062d22cc14a4cea4246004e62b5511f76984ccb51e3fa",
+   "note": "Under the title stand Wikidata's IUCN status 'least concern' and two links to people: it eats 'cultivated cereal grains' and nests 'sometimes even in […]'. The title claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Diet/p1/s1",
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "May is when it lays its eggs, which is rather late in the year. That way there are insects to feed the young in the drier country where these ravens live.",
+   "key_sha256": "8599556a6a72244cfcf90123db2f42541522714929c1334d093b716b1893da51",
+   "note": "The grounds say the eggs are \"laid relatively late […]\". The line keeps the month, the lateness and the reason in plainer words, and leaving out the clutch size is no fault.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "098c819e50e4bbc86746c64b9ce8683f7f091ecdaedd3e0600201495ed734697",
+   "note": "Everything under the title is about size (\"about the same […]\") or looks (proportions, gloss, black bill and legs, irises). \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A usual clutch",
+   "key_sha256": "debcbefb4aa24810c298cf8e46cf969e0a3789f57b04c3dd291e3d56e02d90d0",
+   "note": "The row shows \"usually 5–7 eggs\", from \"There are usually […]\". \"A usual clutch\" keeps the source's hedge \"usually\" and names the figure rightly as a number of eggs laid.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "These ravens live in drier country.",
+   "key_sha256": "5781a818bad8ad03eec4e3a6d5de6e2d1d6162e12a7687dea6f3235bf4593634",
+   "note": "The grounds say \"their more arid environment\", which carries \"live in drier country\"; both are comparative.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "May is when it lays its eggs, which is rather late in the year. That way there are insects to feed the young.",
+   "key_sha256": "dc43227dc9ce88946d7512708942272a4a3a6a779f3d87dd3ae60bc0803cc953",
+   "note": "The grounds say \"eggs laid relatively […]\". The hedge \"usually\" belongs to the clutch size of 5–7, which the line leaves out.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "977be38b3433b731a7a51f17544c9e3bbc941e51f45bf3c1c4366c0bac30f222",
+   "note": "Everything under the title is size, weight, plumage, bare parts and likeness to other ravens. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "ds:anage:15:00823:Adult weight (g)",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "a4453939a465aa5ea45e4fac524217c79951aa81da016b1a181fa45f31f1a2b9",
+   "note": "The one line under the title rests on \"The voice is […] ... at slightly higher pitches.\" The title fits it.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Conservation and people",
+   "key_sha256": "1542d513110c1cf8e2ea633e48a711b06f458d7c69761018b69669413a2c686b",
+   "note": "The Least Concern status, \"cultivated cereal grains\" and \"sometimes even in […]\" fit \"Conservation and people\". The AnAge line \"Maximum longevity (yrs): 21.8; Specimen origin: wild\" is neither conservation nor people, so the title does not plainly fit all that stands under it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Diet/p1/s1",
+    "wp:Nesting/p1/s1",
+    "ds:anage:15:00823:Maximum longevity (yrs)"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "802",
+   "verdict": "true",
+   "line": "Conservation, people and age",
+   "key_sha256": "fa782c2b069aa72bd2b87d95485a79c5c4e83401c756bfd7de8e1283c3067301",
+   "note": "The title stands over the Red List status \"least concern\" (conservation), cereal grains people grow and nests in old buildings (people), and AnAge's maximum longevity of 21.8 years (age). It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Diet/p1/s1",
+    "wp:Nesting/p1/s1",
+    "ds:anage:15:00823:Maximum longevity (yrs)"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "841",
+   "verdict": "doubt",
+   "line": "These ravens live in dry surroundings.",
+   "key_sha256": "039c840ab0217754a5c19ca699eee0cd4c77cbbda8173007e97cf709328d982f",
+   "note": "The ground says only \"in their more […]\", a comparison made in passing about egg-laying time. The line turns this into a plain statement that they live in dry surroundings, which loses the comparative and may say more than the sentence carries.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus cryptoleucus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "842",
+   "verdict": "true",
+   "line": "The surroundings these ravens live in are on the dry side.",
+   "key_sha256": "adc21f8d496fa8f91debf3f8630c856042d986c32af04c70eee10eb61821c4ca",
+   "note": "The grounds say 'their more arid environment'. 'On the dry side' is a plain, mild rendering of that comparative and adds nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  }
+ ]
+}

@@ -168,8 +168,9 @@ const BASE = '/wingsearch/'
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card' }
 
 // The card is held at the size the numbers of card-window.mjs go with, whatever the page around it
-// gives it: a bird's card opens as a page, on which the card is as wide as its column (380px in a
-// window of 1280px), and the picture this draws is of the card, not of that page.
+// gives it: a bird's card opens as a page, on which the card is as wide as its column (400px in a
+// window of 1280px, and less in a narrower one), and the picture this draws is of the card, not of
+// that page.
 const CARD_CSS = `
 .card-detail-panel .card-wrapper { width: ${CARD.width}px !important; min-width: 0 !important; max-width: none !important; }
 .card-detail-panel .card-content {
@@ -228,6 +229,14 @@ export async function drawOnCard(codec, buildDir, card, picture, pictureType) {
       await Promise.all([...document.querySelectorAll(selector + ' img')].map(img => img.decode().catch(() => null)))
       // The app fits its text on the next animation frame; give it two.
       await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+      // The page lays the card wherever what stands above it ends, which need not be a whole pixel
+      // of the device: a picture of a box that begins between two pixels is a row or a column larger
+      // than the card. So the card is put onto the device's pixels, by less than one of them.
+      const card = document.querySelector('.card-detail-panel .card-content')
+      const { left, top } = card.getBoundingClientRect()
+      const onPixel = at => Math.round(at * devicePixelRatio) / devicePixelRatio - at
+      card.style.translate = `${onPixel(left)}px ${onPixel(top)}px`
+      await new Promise(done => requestAnimationFrame(done))
     }, `.card-detail-panel .card-content > ${tag}`)
     if (!served) throw new Error(`The card did not ask for its bird picture (card ${card.id}); the preview would show the silhouette.`)
     if (errors.length) throw new Error(`The page reported: ${errors.join('; ')}`)

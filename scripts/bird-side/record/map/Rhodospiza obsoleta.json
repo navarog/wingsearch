@@ -1,0 +1,38 @@
+{
+ "bird": "Rhodospiza obsoleta",
+ "fills": [
+  {
+   "area": "sub-central-asia",
+   "kind": "lives",
+   "words": "inhabiting the great plains of Central Asia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "To state the range of the present bird over the highlands of Asia is beyond my power",
+   "why": "the writer says that to state the bird’s range over these highlands is beyond his power",
+   "fact": "nd1"
+  },
+  {
+   "words": "as familiar to the Kirghiz and other inhabitants of those desert countries",
+   "why": "the Kirghiz are named as a people who know the bird, not as a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "it never crosses the Himalayas towards the south",
+   "why": "a range of mountains, named as a limit that the bird does not pass",
+   "fact": "nd3"
+  },
+  {
+   "words": "but seldom descends to the lower countries of Russia and Siberia on the north",
+   "why": "the book says the bird but seldom goes down to these two lands: a hedge, and a land named with a hedge is not filled",
+   "fact": "nd4"
+  },
+  {
+   "words": "as the Greenfinch and Chaffinch are to the people of England",
+   "why": "England is named only to compare: two other birds are familiar to its people, and the book does not place this bird there",
+   "fact": "nd5"
+  }
+ ]
+}
