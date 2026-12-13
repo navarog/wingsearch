@@ -3094,9 +3094,9 @@ after an open list of the form has had the key;
 a window that crosses the width;
 that whether the filters are open is kept nowhere;
 every control of the open filters whole inside the frame at 1280x800 and at 360x640;
-a food's picture inside its button beside the list,
-with the reach of the keyboard's ring free on either side,
-and the strike of a food that must not be there across the picture;
+a food's picture inside its tile beside the list,
+with the reach of the keyboard's ring free of every picture,
+and what a food that must not be there says on its picture and in its word;
 the parts of the page in the order of Tab;
 what the count is told,
 and that it is told nothing for the filters that stand open when the page opens or for a window that changes its width;
@@ -11510,7 +11510,7 @@ That was in the list and on a card's page, at 1280×800, 390×844, 360×640, 844
 `e2e/egg-rows.spec.ts` holds the card to it where a browser draws it (see "Tests"), and a rule that gives an egg a smaller share turns it red.
 **No other place lays eggs side by side.**
 Birdle's tile shows one egg over the number (`.eggs .icons img` in `daily-tile.component.scss`).
-The tile of the egg limit in the card in words of a card's page shows the number and one egg, and the filter panel one egg beside the eggs slider.
+The tile of the egg limit in the card in words of a card's page shows the number and one egg, and the eggs' group of the filters one egg at its head and one in each step, beside the step's number.
 Birdle's reveal and a link's preview picture draw the card itself, and so its eggs by the card's rule.
 
 ### A script that the text families do not hold has a font of its own

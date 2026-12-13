@@ -3613,9 +3613,11 @@ and no cards taken by a scroll while the list is not drawn;
 Escape only after an open list of the form has had the key.
 A window that crosses 1080px opens and closes them, and whether they are open is kept nowhere: not in the address, a cookie or a store, and a page loaded again opens as a first one does.
 At 1280x800 and at 360x640 every control of the open filters is whole inside the frame, which does not scroll sideways.
-Beside the list a food's picture stands inside its button with 4px free on either side,
-which is how far the keyboard's ring reaches,
-and the strike of a food that must not be there lies across the picture's middle and is as long as the picture is across.
+Beside the list a food's picture stands inside its tile,
+and no picture is nearer to another tile than the 5px the keyboard's ring reaches;
+a food that must not be there has "not" on its picture,
+a dashed edge round it and its word struck through,
+with the picture where it was.
 Tab goes from the band to the search field, the button that clears it, the row's two buttons, the filters while they are open, and the list.
 The count is told nothing for the filters that stand open when the page opens or for a window that changes its width,
 and `filters-hidden`,
