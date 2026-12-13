@@ -1,0 +1,83 @@
+{
+ "bird": "Lagopus muta",
+ "fills": [
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "including some parts of Greenland",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USK",
+   "kind": "lives",
+   "words": "in the U. S. except Alaska",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "Iceland",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Norway, Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Norway, Sweden",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "the Siberian Far East",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "lives",
+   "words": "Svalbard",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "not S. to the U. S.",
+   "why": "the book says the bird is missing there: it does not come so far south",
+   "fact": "nd1"
+  },
+  {
+   "words": "supposed not to occur from N. Labrador northward, that region being prudently reserved for L. r. reinhardti; allowed on those Aleutian islands which are not reserved by the classifiers for some other Rock Ptarmigan",
+   "why": "from the north of Labrador northward the book supposes the bird to be missing; of the Aleutian islands it allows only some, and no area of the map’s set has their name",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. Asia",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "S. of the Gulf of St. Lawrence",
+   "why": "a limit: the book says the bird has never been found south of that gulf",
+   "fact": "nd4"
+  },
+  {
+   "words": "In the Barren Grounds",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "Arctic America",
+   "why": "a part of a continent, its arctic north; no area of the map’s set has that name",
+   "fact": "nd6"
+  }
+ ]
+}

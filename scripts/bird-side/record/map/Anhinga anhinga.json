@@ -1,0 +1,100 @@
+{
+ "bird": "Anhinga anhinga",
+ "fills": [
+  {
+   "area": "US-FL",
+   "kind": "all-year",
+   "words": "a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-LA",
+   "kind": "all-year",
+   "words": "a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AL",
+   "kind": "all-year",
+   "words": "a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-GA",
+   "kind": "all-year",
+   "words": "a constant resident in the Floridas, and the lower parts of Louisiana, Alabama, and Georgia",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "breeds",
+   "words": "I have found it in Texas",
+   "fact": "map2",
+   "why": "“where it breeds”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "US-NC",
+   "kind": "breeds",
+   "words": "some proceed as far as North Carolina in spring, and breed along the coast",
+   "fact": "map4"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CUB",
+   "kind": "lives",
+   "words": "Cuba",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRD",
+   "kind": "lives",
+   "words": "Grenada",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "mainly east of the Andes in South America, east to the islands of Trinidad and Tobago",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "lives",
+   "words": "mainly east of the Andes in South America, east to the islands of Trinidad and Tobago",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Few remain during winter in South Carolina",
+   "why": "the book says only that few stay there in winter, and nothing more of the bird in that state",
+   "fact": "nd4"
+  },
+  {
+   "words": "It rarely ascends the Mississippi beyond the neighbourhood of Natchez",
+   "why": "a river, and a limit on it (“beyond”): the words name the river Mississippi, not the state",
+   "fact": "nd1"
+  },
+  {
+   "words": "any district to the eastward of that State",
+   "why": "a direction (“to the eastward”); the words name no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "the waters of Buffalo Bayou, and the St. Jacinto river",
+   "why": "waters, not lands; Texas, where the book finds them, is drawn",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,1120 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerina caerulea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a deep blue bird, with black and brown in his wings as well.",
+   "key_sha256": "81b2e6212039dd27751ac0f58b52a970a5e9f14fda212f90b0300bd0e8580dbb",
+   "note": "The ground says 'deep blue, with […]'. The line keeps both colours and the wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown for the most part, with blue feathers scattered over her upper parts.",
+   "key_sha256": "2910cf10c9eaad393e831696a19240181b70147baf0238222a724e4114541dad",
+   "note": "The ground says 'mainly brown with […]'. 'Brown for the most part' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike can be told by a big, deep bill and two brown bars on the wing.",
+   "key_sha256": "1ea3525d330743aee8e0e1a5d70eed5ae5d05566c6ec7951aee4e0d5fce1ab13",
+   "note": "'Both sexes are […]'. The colour 'brown' is carried for each sex by 'two brown wing bars'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those marks and its larger size set it apart from the indigo bunting.",
+   "key_sha256": "31623c7adfd742dba01078ed8c96c2f3683f0632c9e1cb51f01869d24f5a1af3",
+   "note": "'These features, as […]' carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives the grown male’s general colour as deep purplish-blue, and his chin as black.",
+   "key_sha256": "4201e39ba606bac1f65dad48c978f26a0e58db00b7851ad974a3dd050226ebfd",
+   "note": "Audubon's Birds of America, vol. 3, 1840–44, says of the adult male: 'general colour of the plumage is deep purplish-blue. Lore, chin … black'. The line leaves out the lore and mandible line, which is allowed.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–19 cm",
+   "key_sha256": "7d99f72dfd91abbb27d2203c6f1522bfbc8df13b3ef6e19600163c0a0287ba73",
+   "note": "'Length can range […]' gives the same number, unit and span, said of the length.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 26–29 cm",
+   "key_sha256": "9d9ee9764bb0f15c9051e2281cfe85c69c0ac4c50d93efcb42d5125886bfcba8",
+   "note": "'wingspan is from […]' gives the same figure, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 26–31.5 g",
+   "key_sha256": "13672aa7a141230571e117018cdf393cdd432a4eb061ef9f8e501a86578f174c",
+   "note": "'Body mass is […]'. 'Usually' keeps the hedge of 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in partly open country with scattered trees, and in scrub, thickets, hedgerows, overgrown fields, farmed land, the edges of woods and woods along rivers.",
+   "key_sha256": "611c9281b7a0cc63c628865e610fd38d654c75d049f1335604b15e28d024bcc6",
+   "note": "Every habitat in the line is in the sentence: 'partly open habitat […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it seldom enters deep woods and prefers low ground, or large, level, abandoned fields covered with rank grass and patches of low bushes.",
+   "key_sha256": "34e7c8cb3bd09a49945fb34f48e83cce9ce20d70cf40c35354afffc799477e70",
+   "note": "Audubon 1840–44 says 'seldom enters deep woods, but prefers such low grounds as I have described above, or the large and level abandoned fields covered with rank grasses and patches of low bushes'. The line drops 'such … as I have described', which makes 'low ground' a little broader, but adds nothing else.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840–44 book calls it shy and bashful: it withdraws to the edges of the almost stagnant waters stored to water the rice plantations.",
+   "key_sha256": "b8ba7e95c9598885a7ed37f7e4f3eae1d369bb167659d9a83d5e667d6f1546b3",
+   "note": "\"shy and bashful, retires to the borders of the almost stagnant waters used as reservoirs for the purpose of irrigating the rice plantations\". The source is Audubon's Birds of America, 1840–44.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects make up most of its food. It will also take seeds and grains, wild fruits, spiders and snails.",
+   "key_sha256": "d7d14c358897c731ab39605f36d106ae0eb1ca8ae6003341ec6d7354f3584ada",
+   "note": "\"It eats mostly […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food mainly on the ground.",
+   "key_sha256": "7c2e280a9ab982547fb8d9a60dd7ab31c046b114d6e69a4055bc99bc2370b946",
+   "note": "\"forages mainly on […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1840–44 its food is chiefly seeds of different sorts; in spring and summer it is fond of those of rice and of every kind of grass.",
+   "key_sha256": "7aa36ab926379ba2f5cd2d07e2484f727c15f75bf370f589714c7985000d9dc5",
+   "note": "\"consists principally of different sorts of seeds. They are fond of those of rice and grass of all kinds during spring and summer.\"",
+   "rests_on": [
+    "food7"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits in a tangle of plants, a bush or a low tree, usually about 1 to 2.5 metres above the ground and often where an open place begins.",
+   "key_sha256": "6a36868b257debb31569617d4a3c258e0347c6712795224badcc1b493e8fa1f6",
+   "note": "\"in a low […]\". The hedges \"usually\", \"about\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has it in the upright fork of a small, slender bush, or fastened to the tall blades of a tuft of rank grass.",
+   "key_sha256": "5ce35dfdf297da2cc5fdf5dfb7d97b34f3f791355dcfa51d7cf90aa47b0870ca",
+   "note": "\"placing it in the upright fork of some small slender bush, or attaching it to the tall blades of a tuft of rank grass\" (1840–44).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840–44 book counts seldom more than four eggs, but two broods raised in a season.",
+   "key_sha256": "6242bda681f162d734798f8b814b74381790e8e4fbb9da77d696e16b8be706be",
+   "note": "\"There are seldom more than four eggs, but two broods are raised in the season.\"",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the place is silent and the weather calm, says a book of 1840–44, this cautious bird slowly climbs a high tree and sings from its top, while the female sits on her eggs in a low bush close by.",
+   "key_sha256": "a2c243182c378a6df2888ceaf0ae4dc59a298c357d831886f444fa4f627cac5b",
+   "note": "\"If the place is silent, and the weather calm, this cautious bird gradually ascends some high tree, from the top of which it pours forth its melting melodies, the female sitting ... in some low sheltered bush hard by\". \"Slowly climbs\" is a plain rendering of \"gradually ascends\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840–44 book calls its song prolonged or quickly renewed, and like the Rice-bird’s. It seldom sings after the breeding season.",
+   "key_sha256": "f8274662550cbbe6b16ec9ab96efc6dfee855a7e0589bdc2a60f83682012845b",
+   "note": "\"The song ... is prolonged or rapidly renewed, and resembles that of the Rice-bird ... but it seldom sings after the breeding season.\"",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840–44 book writes its common call as a single “chuck”. Males, which arrive before the females, give it often to attract them.",
+   "key_sha256": "ec4e68d482f8b6e3b064f7b127e5de52b9951463cd13863f7b1e95ac07095701",
+   "note": "\"the males appearing eight or ten days before the females ... when their common call-note, a single chuck, is frequently uttered to attract the females\". The book says this of arrival in lower Louisiana; the line leaves out the place.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “our Southern States” the whole United States is filled; Kentucky, where the book says the bird is never seen, lies inside it. Louisiana is filled whole for its lower parts.",
+   "key_sha256": "8553ec6b451932889cb024cdfb44aa86e984f17b3447c5ca02d490d9cc090c84",
+   "note": "The legend gives Lives: “our Southern States” on the map as United States of America, and Lives: “the lower parts of Louisiana” as Louisiana. The book says “nor is it ever seen in Kentucky”. The line describes this correctly and claims nothing more, though it shows that the map's fill goes beyond the book's words.",
+   "rests_on": [
+    "voice1",
+    "voice2",
+    "habitat6",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is a migrant. It nests in the north of Mexico and the south of the United States; for the winter it goes to Central America.",
+   "key_sha256": "3a1bc5833ec8265292b37b1e6918e3453524fafa5efe3b09183e83f9d376b03d",
+   "note": "“It is mainly […]”. “Mostly” keeps the hedge of “mainly”.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the last century or two its range has spread north, probably helped by people cutting down forests. It is now regularly seen nesting in much of the Northeastern United States and the Midwest.",
+   "key_sha256": "09f92cdd3275e2b0fc7b46aa13bf0078e778034dff2ef3eccb928a13dce53951",
+   "note": "“expanded northward over […]” and “now regularly observed […]”. The hedge “likely” is kept as “probably”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1840–44 it is rarely found beyond New Jersey along the Atlantic coast, and never seen in Kentucky.",
+   "key_sha256": "1d94bf3efe48180dbe08d1cdd1ac10fee5f506821e3c5c8595760955e4c26d3d",
+   "note": "“nor is it ever seen in Kentucky” and “Along the Atlantic coast it is rarely found beyond the State of New Jersey”. The source is a book of 1840–44, as the line says.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840–44 book has it reach the lower parts of Louisiana about the middle of March, the males eight or ten days before the females, and leave for the south about the first days of September.",
+   "key_sha256": "3237204ee048a48e19a6c138c9a6b13e684b369b11b09aca6cc7f18d011dfe4f",
+   "note": "“arrives in the lower parts of Louisiana about the middle of March, the males appearing eight or ten days before the females” and “about the first days of September, they all depart southward”.",
+   "rests_on": [
+    "voice2",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest known bird: 10 years",
+   "key_sha256": "949278ad199491f1cb1f9ea909bfaf399bc74ca43f062cbb66511522490c9b36",
+   "note": "“A blue grosbeak […]”. It is the oldest known bird as of that sentence.",
+   "rests_on": [
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "old-before",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The record before: 7 years",
+   "key_sha256": "181572b9af396cb30298cf0a4a0f8779deefa554fe93d21a969fbab7d08a3513",
+   "note": "“the previously known […]”.",
+   "rests_on": [
+    "wp:Lifespan/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives on average, nobody has estimated.",
+   "key_sha256": "b6195d87b6f441cff3a66376efcaa2562baded6b9d3072f34aaa526b4b7e1163",
+   "note": "“No estimates exist […].”",
+   "rests_on": [
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within its range it is an uncommon bird.",
+   "key_sha256": "d80c5c1f9475ea4c50ef1445009c8af41751432e685f8ded6b9b8ec4b20f4d37",
+   "note": "“They are uncommon […]”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it a rather scarce bird in the Southern States, where it spends the spring and summer.",
+   "key_sha256": "2b7c8d50eb7d50e8695bc9eaf7dbb6ee502b66495933d07ba072bf87265b1fb3",
+   "note": "“spends the spring and summer in our Southern States, it must be considered as a rather scarce bird there”. The source is a book of 1840–44, as the line says.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 tells of a very tame one: if a gold or silver coin was thrown on the table near it, it took the coin up in its bill and tossed it about, apparently with pleasure.",
+   "key_sha256": "62d665a1426c971c0aa256b948dc842a543f423030a14c259cb3d2e435001747",
+   "note": "The source has \"extremely tame\" and \"if a gold or silver coin was thrown on the table, while he was near, he went to it, took it up in his bill, and tossed it about apparently with pleasure\". The line keeps the hedge \"apparently\" and is dated rightly as Audubon's 1840–44 book.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It often sang in the night, and it generally perched on the head-dress of the writer’s wife.",
+   "key_sha256": "d28c4c6837ab8f0b71a8e28af57fa813700d64fdd29a4c23206782d3896e0999",
+   "note": "\"Frequently sang in the night\" carries \"often\". But the source says \"generally perched on the head-dress of my wife, or on the heads of other members of the family\", and by dropping the other heads the line makes the wife's head-dress the usual perch by itself.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It picks up gravel from the ground to mix with its food, a book of 1840–44 says.",
+   "key_sha256": "bf2020f43e477415011dbaa782fd91a565f9e22399de5d5599a919fb6c51bcff",
+   "note": "The source says \"They hop on the ground, where they pick up gravel to mix with their food\", in Audubon's book of 1840–44.",
+   "rests_on": [
+    "nest14"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus of Sweden described it for science in 1758, under the name Loxia caerulea. Caerulea is Latin for blue.",
+   "key_sha256": "3902c5fbb6132ceebc0015031b83d37c9ea82b3201f2a91c013dd05c63c01ae6",
+   "note": "The source has \"formally described by […] ... Loxia caerulea\" and \"caerulea is the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus went by the “blew gross-beak” that Mark Catesby had described and drawn in a book of 1729–1732. Catesby gave Carolina as its place.",
+   "key_sha256": "e6197588b98bb9f45770722c264d9c361336538a9c597d163a1121d2a54c0339",
+   "note": "The source says Linnaeus \"based his […]\". It also says \"The book had […]\" and \"Catesby gave the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “The Blue Grosbeak” and gives the scientific name Coccoborus cœruleus.",
+   "key_sha256": "cd9747e93324e9e19bbd34d66c7dbeb8e5a9812549977e08cd802500d2cda915",
+   "note": "The heading reads \"THE BLUE GROSBEAK. Coccoborus cœruleus, Linn.\", in Audubon's book of 1840–44, p. 204.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some scientists once put it in a genus of its own, Guiraca. It now stands in Passerina, among the buntings of North America.",
+   "key_sha256": "41d066fee103e27d33fec99624d188207be6c010e62b9a6885ebe31138ab52ac",
+   "note": "The source has \"Some taxonomists placed […]\" and \"now placed with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word. “Seeds” is a word of a book of 1840–44.",
+   "key_sha256": "e6cb9838263f3972224e309abad4ff87188f5cb3d3a108200f2c1cad4ba815b2",
+   "note": "\"Insects\" stands in the Wikipedia sentence \"It eats mostly insects\". \"Seeds\" stands in the book's \"The food of this species consists principally of different sorts of seeds\" (1840–44). The beetle picture is marked as a stand-in, which fits \"stands for\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food7"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Mississippi farther up than the neighbourhood of Natchez”, and the map does not draw it: a limit on a river: the book’s writer never saw the bird farther up the Mississippi.",
+   "key_sha256": "4e3fc15289958840e5fa75f14eec8db16b29a405546d1e373db007021d6c9481",
+   "note": "The book says \"I never observed this species on the Mississippi farther up than the neighbourhood of Natchez\". That is a limit on a river, put as the writer's own observation, as the line says.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “nor is it ever seen in Kentucky, or in any other part of the western country”, and the map does not draw it: the book says the bird is never seen there; these lands get no fill of their own.",
+   "key_sha256": "64384d21634f1eeaac727b8d3e2ea5831f27362b561c85c006a12729b2ad9243",
+   "note": "The book says \"nor is it ever seen in Kentucky, or in any other part of the western country\". The line rightly reads this as a statement that the bird is never seen there.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rarely found beyond the State of New Jersey”, and the map does not draw it: a limit (“beyond”): the book says how far along the Atlantic coast the bird is found; the state gets no fill of its own.",
+   "key_sha256": "b40af0d9ac4443c16c4fbe02164a1c1bf9cc7c8818212827d8281504b35dbc9a",
+   "note": "The book says \"Along the Atlantic coast it is rarely found beyond the State of New Jersey\". That is a limit of the range along the coast, not a statement that the bird lives in New Jersey, so leaving the state unfilled is right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Texas to New Jersey, and up the Mississippi to Memphis”, and the map does not draw it: limits (“from … to”, “up … to”): the ends of the range and a point on a river, not places of their own.",
+   "key_sha256": "2a97b180a5c1e5ad032d48b033690aa5fd04646dc39c629edd53aeb469850c35",
+   "note": "\"From Texas to New Jersey, and up the Mississippi to Memphis\" gives the ends of the range and a point on a river, so it is a limit. Texas is filled from a different passage (\"abundant and breeding in the Texas\"), not from these words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extends to the Rocky Mountains”, and the map does not draw it: a limit (“extends to”), and a range of mountains.",
+   "key_sha256": "33ee2e9bdb3572ca9253e53a33cadcf80abde3dcd1701382b7cff3ec03eb0d65",
+   "note": "\"The Blue Grosbeak extends to the Rocky Mountains\" is a limit (\"extends to\") and names a range of mountains, so the page rightly does not draw it.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and six of its states are filled from a book of 1840–44, Mexico and Central America for words of Wikipedia’s. The first line below names only the north of Mexico and the south of the United States; the map fills both lands whole.",
+   "key_sha256": "76be36fd58d46cf07534bd1ac2b8967751015a43574e93a0861487c1caa9c735",
+   "note": "The map fills the United States plus six states (Louisiana, Alabama, Georgia, North Carolina, South Carolina, Texas) from the 1840–44 book, and Mexico and Central America from Wikipedia. Wikipedia says \"breeding in northern […]\", and the map fills both countries whole, as the note says.",
+   "rests_on": [
+    "voice1",
+    "voice2",
+    "voice2",
+    "habitat6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “our Southern States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "315c9db9edea943d9b13966cd887bf4efb05ea4154ace312fbf14250d9b4c72e",
+   "note": "The book says the bird \"spends the spring and summer in our Southern States\". That shows it is found there, but \"our Southern States\" names a region, and it is unclear whether these words count as a name or shorter name for \"United States of America\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the lower parts of Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "df83f94dbc580add3bcc9f8db1d9d6e7f7dacaa732105d3186007736a1d7f238",
+   "note": "\"It arrives in the lower parts of Louisiana\" names Louisiana and says the bird is found there. The book means only part of the state, which the rule allows.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alabama” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Alabama, Georgia, and the Carolinas”. The legend’s word rests on: “in all which districts they breed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "22788acd600f22976aefc9165483cc9c40addbbacd474125edc11c3adfa69045",
+   "note": "\"They proceed through Alabama, Georgia, and the Carolinas, in all which districts they breed\" names Alabama and says the bird breeds there.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Alabama, Georgia, and the Carolinas”. The legend’s word rests on: “in all which districts they breed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed5326009410afd13f88602b9d7731c844e26efdc85565e3d63b35a6a991bef3",
+   "note": "\"Alabama, Georgia, and the Carolinas, in all which districts they breed\" names Georgia and says the bird breeds there.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Alabama, Georgia, and the Carolinas”. The legend’s word rests on: “in all which districts they breed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "218deca77fccc22c48c0e6e548baa3b3cb94e85c4d4a3aa1dc3cc61995a33bd1",
+   "note": "\"the Carolinas, in all which districts they breed\": \"the Carolinas\" is a shorter name covering North Carolina, and the book says the bird breeds there.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Alabama, Georgia, and the Carolinas”. The legend’s word rests on: “in all which districts they breed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51ad93dc5a5aac9f5e8a31fe995c42942fda753bee34b1d7b7bdc9e451e94f0d",
+   "note": "\"the Carolinas, in all which districts they breed\": \"the Carolinas\" is a shorter name covering South Carolina, and the book says the bird breeds there.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “abundant and breeding in the Texas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68dc0f630384495f5110fa2bb0e6f6a9e8d944eea6ef7d7d1c32f4e53e53de2b",
+   "note": "The book says \"I found it abundant and breeding in the Texas\", which names Texas as a place where the bird nests. That matches \"Breeds\".",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "195c39a732400750b1fe60d967415af4a9e098417a00289f9786746b50305c3e",
+   "note": "The sentence says \"breeding in northern Mexico\", a part of Mexico. Under the page's rule a part fills the whole land. The word \"mainly\" hedges \"migratory\", not the breeding place.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "14b229a0f29ee6fed6d9fd1a0fa989c429c0c48778786ecf9bf26752e5feb09e",
+   "note": "The sentence says \"wintering in Central America\", which names the land as a wintering place. The word \"mainly\" hedges \"migratory\", not where it winters.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The deep-blue male",
+   "key_sha256": "7571817a14bbdbfa00cbec5f61f8b0b855968b5df8cae1b4c6e137c45083d146",
+   "note": "The grounds say \"The male blue […]\", and Audubon gives \"deep purplish-blue\". The title claims nothing beyond these, though the part also covers the female and both sexes.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3cdda01d185414fb10760414acdec72b529438c3972ab99bbba9d21ff5600063",
+   "note": "The grounds say \"Length can range […]\", which matches the row and its name.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Male’s length, 1840–44 book",
+   "key_sha256": "68e032bf67aa8068e6378d49912d8cd333808fdf85a562c50d9b0de16f77547b",
+   "note": "The grounds show \"Length 7½ inches\" (19.1 cm, correct) from a book of 1840–44. They do not say this length is the male's; only another item's quote from the same page is headed \"Adult Male\".",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2ac8f6206eeaaad5d2b53811e027dd01a6ce0ca03bc597a392360e7f49b03bbe",
+   "note": "The grounds say \"wingspan is from […]\", and \"Its wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Male’s wings spread, 1840–44 book",
+   "key_sha256": "7d3b0d216c32aa4a882cc2967085f40226aa3023ceb8816ad6256f846f4b15e5",
+   "note": "The grounds say \"extent of wings 11\" (inches, so 27.9 cm), from a book of 1840–44. They do not show that this figure is the male's.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "146e2d159a20ea8730af652402d45aea563ab20a5a4d1ff4a5a68948b3c9eff1",
+   "note": "The grounds say \"There are seldom more than four eggs\", which concerns the number of eggs in a nest. \"Eggs in a clutch\" does not claim more than that.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of a book of 1840–44.",
+   "key_sha256": "17a89c64016b7dc552a489869932a599c9fbc1766682691a22aa7e49a665b5fc",
+   "note": "The words \"seldom more than four eggs\" are quoted from Audubon's The Birds of America, vol. 3, 1840–44, p. 205. The line names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label \"On the game card, the nest is:\" stands over \"bowl\". It claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cea1e9fa796ad440f64281fb0251c835602848dcc6b39df9d8ad2bb848be8a49",
+   "note": "Everything under the title is about how the bird acts and sounds: it \"ascends some high tree\" to sing, its song is \"prolonged or rapidly renewed\", and its call-note is \"a single chuck\". \"Behaviour and voice\" claims nothing beyond these.",
+   "rests_on": [
+    "nest1",
+    "nest14",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "197bb39fe8f461f10dca6135cd30c156f78bc67a8eac43685a5a222c33844a7c",
+   "note": "Under the title stand the IUCN status \"least concern\", the age records (10 years, beating the earlier seven), \"No estimates exist […]\" and how uncommon or scarce the bird is. Those are conservation and life span; the ages are records, which the title does not overstate.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Louisiana is filled whole for its lower parts. New Jersey, the book’s limit on the coast, and Kentucky, where it says the bird is never seen, lie inside the United States, filled for Wikipedia’s words.",
+   "key_sha256": "58b0d3ddae4de831f14bd55384eef469203ddaa8ac0b824382d0bd4a9f02e09d",
+   "note": "The book says the bird arrives in \"the lower parts of Louisiana\" and is \"rarely found beyond the State of New Jersey\" along the Atlantic coast; it is never \"ever seen in Kentucky\". The legend fills Louisiana under Lives and the United States of America under Breeds for Wikipedia's words.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1840–44 book has it reach the lower parts of Louisiana about the middle of March and leave for the south about the first days of September.",
+   "key_sha256": "3c5ac57555f3bd6dfeee92e0e66233b7bc97569cca4be0fde2ef5ca794bc256a",
+   "note": "The book says \"arrives in the lower parts of Louisiana about the middle of March\" and \"about the first days of September, they all depart southward\". The book is vol. 3, 1840–44.",
+   "rests_on": [
+    "voice2",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It often sang in the night, and it generally perched on the head-dress of the writer’s wife or on the heads of others in the family.",
+   "key_sha256": "b79f8c042033dc8249684a14bbc43a9e308a11e1d15952d24318a1ce2ad9d8e6",
+   "note": "\"frequently sang in the night\" is rendered as \"often\". \"generally perched on the head-dress of my wife, or on the heads of other members of the family\" is kept.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “our Southern States”, and the map does not draw it: a region named as a whole: the words name no single state.",
+   "key_sha256": "7d3d66b2924c74811ab19c0c60de14af669aacf708c85a5ebfeff4a6f8df4c1f",
+   "note": "The book says \"spends the spring and summer in our Southern States\". The words name a region and no single state, and the map lists it as not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Six states are filled from a book of 1840–44; its “our Southern States” are not drawn. The other fills rest on Wikipedia, which names only the north of Mexico and, of the United States, the southern half and much of the Northeast and Midwest.",
+   "key_sha256": "062e6f01d6aaab41acee92ed99bf363abacdc80280ac6b4ee60b48bdbcf7049d",
+   "note": "The six book-filled states (Louisiana, Alabama, Georgia, the two Carolinas, Texas) and \"northern Mexico\" match the grounds. But Wikipedia says \"most of the […] the line's \"the southern half\" drops \"most of\" while it keeps \"much of\" for the Northeast and Midwest.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "habitat6",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” is filled and listed under “Breeds”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0ed1297d14b63784b3208ec358e41e034ec79299600d1880544acf737dc0ac5a",
+   "note": "\"nesting grounds across […]\" names a part of the land as a breeding area. Under the stated clause, a part fills the land whole under Breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its length in a book of 1840–44",
+   "key_sha256": "bbeec8a1af3a00a025df26f0d8b14f6d7e089a73de3a91df196f0590f427345a",
+   "note": "The book gives \"Length 7½ inches\", which is 19.05 cm and rounds to 19.1 cm. The row's name, length in a book of 1840–44, matches.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its wings spread in a book of 1840–44",
+   "key_sha256": "bfff0c3d5ffa4136415f6a66504d9f1f2a9ccc10046bf87887603252c1562d5e",
+   "note": "The book gives \"extent of wings 11\" inches, which is 27.9 cm. \"Wings spread\" is the extent of the wings, and the book is of 1840–44.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "false",
+   "line": "Six states are filled from a book of 1840–44; its “our Southern States” are not drawn. The other fills rest on Wikipedia, which names only the north of Mexico and, for the United States, most of its southern half and much of the Northeast and Midwest.",
+   "key_sha256": "e9b1a61a377b004af047dd96aa00bf7cfaf47037f342e5bb225b5221ee3277c5",
+   "note": "The six book fills (Louisiana, Alabama, Georgia, North and South Carolina, Texas) and the undrawn \"our Southern States\" match the grounds. But the line says Wikipedia names \"only\" northern Mexico and parts of the United States, while its sentence \"wintering in Central America\" also names Central America, which the map fills under Winters.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "habitat6",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Six states are filled from a book of 1840–44; its “our Southern States” are not drawn. Mexico, Central America and the United States are filled for words of Wikipedia’s. For Mexico those words name the north; for the United States, most of its southern half and much of the Northeast and Midwest. Both lands are filled whole.",
+   "key_sha256": "bd37f159d75a468e4c527b62267b5e840dc6c4000b46ac7b7d035442d7f4fc1d",
+   "note": "Most of the note holds. The six states (Louisiana, Alabama, Georgia, the two Carolinas, Texas) come from the 1840–44 book, \"our Southern States\" is listed as not drawn, \"northern Mexico\" is right, and \"filled whole\" is a fair caution. But the United States is filled under \"On the page: United States\" for only one sentence: \"most of the […]\". The Midwest and Northeastern sentence stands elsewhere on the page and is not given as a ground of the fill, so \"those words\" claims more than the fill's own words.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "habitat6",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Six states are filled from a book of 1840–44; its “our Southern States” are not drawn. Mexico, Central America and the United States are filled for words of Wikipedia’s. Mexico and the United States are filled whole, though the words name Mexico’s north and, for the United States, most of its southern half.",
+   "key_sha256": "75dff9c0e1e973b310bb4a5b40f93934a3b3285893f59f1dddada92e4293260f",
+   "note": "The map fills six states from Audubon's 1840–44 book (Louisiana, Alabama, Georgia, North Carolina, South Carolina, Texas) and lists \"our Southern States\" under \"Named in the book, not drawn\". It fills Mexico, the United States and Central America from Wikipedia's sentences, which speak only of \"northern Mexico\" and \"most of the […]\", just as the note says.",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "habitat6",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "doubt",
+   "line": "Louisiana is filled whole for its lower parts. Kentucky, where the book says the bird is never seen, is left plain. New Jersey, the book’s limit on the coast, is filled as part of the Northeast, for Wikipedia’s words.",
+   "key_sha256": "3128cd9d29d656e7aea53ba7783f0fdaeef7e7be42d6f2ca21ab48289a4bbb4c",
+   "note": "Louisiana is filled under Lives for \"the lower parts of Louisiana\", and Kentucky (\"nor is it ever seen in Kentucky\") is not among the filled areas, so those parts hold. The grounds do not say that New Jersey (\"rarely found beyond the State of New Jersey\") falls inside the map's \"Northeast (United States of America)\" area, so that claim is not carried by them.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The United States is filled in its parts only: six states from a book of 1840–44, and the Midwest and Northeast, where Wikipedia has it nesting in much of the land. The book’s “our Southern States” are not drawn, nor is the country’s southern half as a whole, most of which Wikipedia gives the bird. Mexico is filled whole, though Wikipedia names its north.",
+   "key_sha256": "d327daccf533b5796972ff8ba6a1fee09362089c4109bacc1567ef7926f9187f",
+   "note": "The six states are Louisiana, Alabama, Georgia, North Carolina, South Carolina and Texas, all from the 1840–44 book. The Midwest and Northeast rest on \"nesting across much […]\", and the southern half on \"nesting grounds across […]\". \"Our Southern States\" is listed as not drawn, and Mexico is filled though Wikipedia says \"northern Mexico\".",
+   "rests_on": [
+    "voice2",
+    "voice2",
+    "habitat6",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "607",
+   "verdict": "true",
+   "line": "On the map the areas “Midwest (United States of America)” and “Northeast (United States of America)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Midwest and Northeastern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8e1836f704bf44442b2ce3160f8c2e03877cc2e80680b081d414798953be32f6",
+   "note": "\"Regularly observed nesting […]\" names both lands as places where the bird breeds, which carries the Breeds fill. The hedge \"much of\" makes them parts, and the page fills them under its rule that a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "607",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e448a602df44d08ce69e74270115275885264ee5d196205f2b8e79c818e4dccd",
+   "note": "Under the title stand the Red List status \"least concern\", the age records \"10 years old\" and \"previously known record ... at seven years\", and the notes \"uncommon within their range\" and \"a rather scarce bird\". These fit \"Conservation and life span\" in plain words.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Lifespan/p1/s2",
+    "wp:Lifespan/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina caerulea",
+   "fact": "which",
+   "kind": "say",
+   "round": "608",
+   "verdict": "true",
+   "line": "Louisiana is filled whole for its lower parts. Kentucky, where the book says the bird is never seen, is left plain. New Jersey, the book’s limit on the coast, has no fill from the book; the Northeast is filled for Wikipedia’s words.",
+   "key_sha256": "a2d8b389d291d60b4f725d24e920981129287574bc40aa5cbda21d51bdca3a48",
+   "note": "The legend fills all of Louisiana under Lives for \"the lower parts of Louisiana\", and Kentucky (\"nor is it ever seen in Kentucky\") is listed only as named in the book, not drawn. New Jersey (\"rarely found beyond the State of New Jersey\") is likewise not drawn from the book, while the Northeast is filled under Breeds for Wikipedia's \"Midwest and Northeastern […]\", as the line says.",
+   "rests_on": [
+    "voice2"
+   ]
+  }
+ ]
+}

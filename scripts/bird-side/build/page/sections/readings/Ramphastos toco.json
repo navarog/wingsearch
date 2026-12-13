@@ -1,0 +1,1324 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ramphastos toco",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Measured against the size of its body, no bird has a bigger bill than the Toco Toucan.",
+   "key_sha256": "4ce5fbc1954f267e914dbd785d18c1615479bbc5ae78b6f32773bdaa8c9ea19c",
+   "note": "The ground says 'the largest bill […]', but adds that the sword-billed […]'. Without that caveat, 'no bird has a bigger bill' can be read to cover length too.",
+   "rests_on": [
+    "wp:Bill/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of the bird’s surface that is bill: 30–50%",
+   "key_sha256": "b3f8b2f06477c1c76ddb715f8148d671140dc8ac2dd53c3e2eab53a521ec5564",
+   "note": "'comprising 30-50 […]': the number, the span and what it is a share of all match.",
+   "rests_on": [
+    "wp:Bill/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "bill-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill: 173–215 mm",
+   "key_sha256": "4472ce3f844b9984961201e70578fceaf3af360dff5895385a8d7549d6895a0a",
+   "note": "'173 to 215 mm ... in male toucans': the beak length range for males is given exactly.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "bill-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s bill: 158–202 mm",
+   "key_sha256": "8d0f49b38c75f130bed03fdc122d820eef94d626e76e2c816d820de2918ad8e7",
+   "note": "'158 to 202 mm ... in females': the beak length range for females is given exactly.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is yellow-orange. Its base is black, and a big dark spot marks the tip.",
+   "key_sha256": "c87fe7744ec23bc4e0ebaaa62bf75a9426e9f8a522ba9d427227587a437b4187",
+   "note": "'yellow-orange with […]' is restated faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks heavy, yet it is fairly light: most of the inside is hollow, as in other toucans.",
+   "key_sha256": "d95d048e54d98b23cab00aca8a83d8ae391cb6fcc380baae2b9839f25714d977",
+   "note": "'looks heavy, but […]': 'fairly light' and 'most of the inside is hollow' keep the source's hedges.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 56 cm",
+   "key_sha256": "bc0311174d3f42992d5dacdab396fae42716aaf938490e17f72aba4332690870",
+   "note": "'with an average […]': the figure, the unit and the averaging match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 540 g",
+   "key_sha256": "bc69cd7781b5cfc7258609707992a2f5cba607b9ab17e110278e1fac02ce2c88",
+   "note": "'the toucan's body […]': the figure is the body mass, and 'about' keeps 'around'.",
+   "rests_on": [
+    "wp:Diet/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the body is glossy black. Throat, upper breast and rump are white; under the tail it is red.",
+   "key_sha256": "d7f71404b83af812271035f5fd11a11375a1f9edddd3198d0e074b07dbeab8a5",
+   "note": "'mainly glossy black […]' and 'The rump is […] ... is red' are all carried by the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike but for size. Young birds are duller than adults, with shorter bills.",
+   "key_sha256": "1b3128fa112d45a9c0bc2b6b21d69df2f640c72e433cac19ae039b96aa6b7d63",
+   "note": "'Other than the […]' and 'Juveniles are duller […]' match the line.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book: a young bird’s beak takes a considerable time to gain its rich colour and full size.",
+   "key_sha256": "adf88b83a5616a0c7a1659fae5d17bd72f82e403370f7d0bd8629731412a718e",
+   "note": "Gould 1834: the beak 'is a considerable time before it attains its rich colouring and perfect size'. The source kind and year match.",
+   "rests_on": [
+    "look5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other toucans live in closed forest. The Toco Toucan lives mainly in half-open country of many kinds.",
+   "key_sha256": "2639af3defd9bf8c61cff0028d6fe826981506194899d7e9be71125e005309d0",
+   "note": "'Unlike other toucans […]'. The line keeps the hedge 'primarily' as 'mainly'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it lives: up to 1,750 m",
+   "key_sha256": "ecff68af6c7a36df5f779656c52b24e02b34dfe7df66d12539ef74b5af97a9dd",
+   "note": "'inhabit altitudes of […]'. The number, unit and 'up to' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers savannas, woodlands, forests near water, groves, orchards and plantations to the dense Amazon.",
+   "key_sha256": "a57d75fc3191f87aae48cd5fdbd4bcd2d899e429466ffdb77044f906226eb512",
+   "note": "'they prefer gallery […]'. The line leaves some habitats out but adds none.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil’s cerrado, a tropical savanna, and the Pantanal’s wetlands are where it is especially common.",
+   "key_sha256": "2f2a51282d15232c2a3e32215e85cea54f4269062837dff47bebc8f6f5dc5368",
+   "note": "'especially common in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fleshy fruit is what it mainly eats. It commonly adds insects, eggs and other birds’ nestlings.",
+   "key_sha256": "7e32d271c3b31590b858150bdbff317924442c05cf7aab41350fb78706cb273b",
+   "note": "'primarily feed on […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Among the fruits it is known to eat, guavas, figs, peppers and oranges stand out.",
+   "key_sha256": "9a177667d20d9e7b8f7dc3e29b874dc52fa321546859f4238e88f1e20fa2fe2a",
+   "note": "The ground says 'Toucans are known […]'. It may speak of toucans in general rather than this species, while the line says 'it'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Termites and caterpillars are the insects it eats most often.",
+   "key_sha256": "e2135e1200a323435275897e746baeb79f2326b26eb47cac685dedca0fcefa8a",
+   "note": "'The insects most […]'.",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book: it is said to be extremely fond of the banana.",
+   "key_sha256": "b7606d0104aa8904e000c6eff90aa1cf7eea0682f6f65faf37d64ec7a2c2598b",
+   "note": "Gould 1834: 'it is said to be extremely partial to the banana'. The hedge 'is said' is kept, and the source kind and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "98ca347dd41a1f4a6e7726c4337517dd1e27e58bfe1e9b2b0a96292fd860673d",
+   "note": "'Females lay two […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 17–18 days",
+   "key_sha256": "bc8e6c2bc47b05e2aa43c5f2d8a5795902c86ad94f4ccc4ca4228772b940a1bd",
+   "note": "The ground says \"incubated by both […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 43–52 days",
+   "key_sha256": "77fb90460122928fa4e6acc3bce099b9808df5418078025a8be978ce45abfd81",
+   "note": "The ground says \"Chicks fledge 43 […]\", which matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in a hole, usually in a tree, or else in a stream bank or a termite mound.",
+   "key_sha256": "47c2564c141dbcfc11fe9e569dd48ae87c02786a2116066cadba99554b1de704",
+   "note": "The ground says cavities are \"usually made […]\" but \"can also be […]\". The hedge \"usually\" is kept, and dropping the tree species is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs. Hatchlings get mostly insects at first, then more and more fruit as they grow older.",
+   "key_sha256": "458a359cca47e7dd67a1679cbda60cfdb5e8d53cddde37cdc7d6df6887436563",
+   "note": "The grounds say \"incubated by both parents\" and hatchlings are \"initially […]\". The line keeps \"mostly\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is typically seen in flight, or feeding in the treetops, hopping between branches.",
+   "key_sha256": "a9f93a5bec4ed912a25607bd18c0b2b671488d8f0aa12e5b89b84c651cd52085",
+   "note": "The ground says \"typically seen when […]\". The line keeps \"typically\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book was told that it is extremely shy and keeps to the tops of the highest trees.",
+   "key_sha256": "42a2e7caa87bddbbe7fbfb1b36b5703d69d1df869d8b6b0408979f4fe94e2631",
+   "note": "The ground is Gould's 1834 monograph, a book. It reports \"according to the information afforded me by my friend Dr. Such\" that the bird \"is extremely shy\" and keeps \"to the tops of the highest trees\", so \"was told\" is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other toucans are more sociable. This one usually feeds alone or in a small group, at trees in fruit.",
+   "key_sha256": "11fb7d1a9ba09d8ee89bd7578d2503d67e4b6290a74bf72d8ae094b5886d4694",
+   "note": "The ground says \"less gregarious than […]\". \"Usually\" is kept, and the singular \"a small group\" adds nothing.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its notes grunt, croak or snore, much like the sounds that toads make.",
+   "key_sha256": "755450af09cf1c4f7ef7c273c68d517dc10a99b19c87e88af8b91fdf1d408d14",
+   "note": "The ground says \"a variety of […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "notes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Notes in a minute: up to 50 notes",
+   "key_sha256": "c354d34d2ad4719551843f6aafde24280ebd214b4b305d4c0a33d1675261fb31",
+   "note": "The ground says \"with up to […]\". The hedge \"up to\" and the unit are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "water",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Width of water it can fly across: over 5 km",
+   "key_sha256": "ab15134bcb4e789aa879c5d42d919a64c7c819f1b691319b8284c4499db7650b",
+   "note": "The ground says the bird is \"able to sustain […]\". The number, \"over\" and the name all match.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina and Maranhão are filled whole, though the sentence names the north of the one and the coast of the other.",
+   "key_sha256": "91e9f21b293da9d65572ffeea15b9007b3187c284c853303339eca5b54071fff",
+   "note": "The legend maps \"coastal Maranhão\" to Maranhão and \"northern Argentina\" to Argentina, and both are filled whole, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is its only home. Its wide range reaches north to the Guianas, and south to Uruguay and the north of Argentina.",
+   "key_sha256": "1315156a174626250db683b3b388dabb58d5961498d77af3be9c5c8f7391e1a3",
+   "note": "\"endemic to South America … wide distribution from […]\" carries the line, with \"only home\" standing for endemic.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book on the toucans gives it the widest range of any species, from the River Plate to Guiana.",
+   "key_sha256": "d3368bbafb4c13c16cf59376891255ff53b23e467ad2c05f76addd2f10fe1e41",
+   "note": "Gould's 1834 Monograph of the Ramphastidae, a book on the toucans, says \"has the widest range of any species … from the River Plate to Guiana\". The line leaves out \"wooded districts\", which is an omission and not a fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of its range it lives in several separate populations. One of them is in the Guianas.",
+   "key_sha256": "84f2075db2e717004be7b5699857f692d868f5e1f1c321dfaacd87bf353c5630",
+   "note": "\"In the northern […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large. Away from the range’s outer parts the bird is typically fairly common.",
+   "key_sha256": "736706ef1bd6789f2875cb5610061576d0ec61ccc0659b4de0a6515783857af1",
+   "note": "\"It has a […]\": the line keeps \"typically\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it prefers open country, the wide clearing of forest in South America’s tropics is likely to help it.",
+   "key_sha256": "73ce69dc88b8b6ad3052002488ecccf394272532dc07075a57f6b61c311b9def",
+   "note": "\"Because it prefers […]\": the hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hunt it for its meat and take it for the pet trade. What hunting does to its numbers is unknown.",
+   "key_sha256": "9e2384f369d4a0499bc8580b57f5520f2831bb8f0499f40ba2a201f2aaf6b36f",
+   "note": "\"hunted for their […]\" and \"The impact of […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill works as a radiator: by changing how blood flows through it, the bird can give off body heat. In this it can be compared to an elephant’s ears.",
+   "key_sha256": "d068b7db19991f538dfc0ffe3f2da5c21f390c35f19015f2b382a3d12b33c67a",
+   "note": "\"ability to modify […]\" and \"In its capacity […]\" carry the line. \"Works as\" is a plain rewording of \"can be used as\".",
+   "rests_on": [
+    "wp:Bill/p2/s2",
+    "wp:Bill/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds tuck the bill under a wing, which may keep it insulated and cut heat loss during sleep.",
+   "key_sha256": "639e70c5c0cc8ba6c818f15db55df9688d8e0f110d52e73eee71bb69dafe52bf",
+   "note": "\"placing their bills […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Bill/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1555 the Frenchman Pierre Belon, the first European to write of the bird, had only its bill. He guessed that it was a web-footed bird that ate fish.",
+   "key_sha256": "8858f551f4894862eca814bf3b7c95d589874b4a5d17d0e4994585a0dd3399e6",
+   "note": "\"first European account … French naturalist Pierre […]\" and \"possessed only a […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the manduvi tree it does more than 83% of all seed-spreading, and in that tree’s hollows the hyacinth macaw nests almost only. Yet over half of the macaw eggs lost to predators are taken by this toucan.",
+   "key_sha256": "f1f358af0bf9f98a05818f872ce585218ca49d2675d0f3731b259de32726c917",
+   "note": "\"over 83% of […]\" and \"responsible for over […]\" carry each part of the line.",
+   "rests_on": [
+    "wp:Interactions_with_other_species/p2/s1",
+    "wp:Interactions_with_other_species/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word “toco” goes back to the Guarani for toucan, Tucá or Tucán; its meaning may be “bone-nose”.",
+   "key_sha256": "2a35d57f81564ba44f4ff0aef181aa9a72864a1c69ef1cf2715afc153e4c6da3",
+   "note": "\"comes from either […]'\": the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1834 book heads its account “Toco Toucan” and calls the bird a magnificent species.",
+   "key_sha256": "c3ea500bd267ee8309efd8b5b5ddc66cf0a9c323bab5e01fc0016e9f53ce83d2",
+   "note": "Gould's 1834 monograph heads the account \"RAMPHASTOS TOCO, Auct. Toco Toucan.\" and says \"This magnificent species\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Toco toucan”, the revision of 30 November 2026: no sentence, list, table or caption gives one; the article gives the wing chord, 22 to 26 cm. Wikidata, item Q376038, revision 2578836408: no wingspan. Gould, 1834, the bird’s account: “wings, 10”, a measure in inches of the wing, not of the wings spread.",
+   "key_sha256": "ee117713fe63128fab4d3cc591af9ed0a4a32d857b8a4bbcc07669a6de3aad7b",
+   "note": "No part of the article gives a wingspan; it gives \"the wing chord […]\". The Wikidata statements hold no P2050, and Gould's \"wings, 10\" is a wing measure in inches."
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two do not agree: the old book’s is the greater.",
+   "key_sha256": "df3bf3718db2280d71fcc58112fa19ef43f0f52f613be1f885af98e633f903b9",
+   "note": "Wikipedia's \"average length of […]\" against Gould's \"Total length, 27 inches\" (68.6 cm): the book's figure is the greater.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a beetle for “insects”. “Fruits” is an 1834 book’s word; the others are Wikipedia’s.",
+   "key_sha256": "523ee30fc924c8101f0b140b207e7459ef88c034b39c2f4ac88bcdd53bfb1b7a",
+   "note": "The cherry and the beetle stand under \"fruits\" and \"insects\". \"fruits\" is grounded in Gould 1834's \"fruits compose the principal part of its food\"; \"insects\" and \"caterpillars\" are grounded in Wikipedia's sentences.",
+   "rests_on": [
+    "food1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the River Plate to Guiana”, and the map does not draw it: a limit (“from … to …”): the book gives the two ends of the range and names no land between them, and the first of the two is a river.",
+   "key_sha256": "f69ae2ab00d7e0db53ed5a65236d680e3b7ad1c1d239241df2a848a64751acdd",
+   "note": "\"from the River Plate to Guiana\" gives only the two ends of the range, names no land between them, and the River Plate is a river.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s; Brazil is filled in nine states they name, not whole. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+   "key_sha256": "e30d26330356f6a695e0471c305c1d6d891336b67844033721485fe3cca16f74",
+   "note": "The map lists nine Brazilian states (Maranhão, Piauí, Bahia, São Paulo, Rio […], Rio Grande do Sul, Goiás, Minas Gerais) and does not fill the Guianas, Amazonas or Peru. \"disjunct populations, including […] ... eastern Amazonas\" and \"Pampas del […]\" match the reasons given.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s3",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maranhão” is filled and listed under “Lives”, for these words of Wikipedia’s: “coastal Maranhão”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e96d14a76b0f4a2dd602c414817ccf05c31c087d7b065b511b533c063af152bf",
+   "note": "\"It is also […]\" says the bird lives there, though only on the coast. The sentence names only a part of the state, and the page fills the whole state by its rule's clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Piauí” and “Bahia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Piauí and Bahia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21467b7d0a65f8d92afd817e4bc872457d9771c8c82b236890b0161c916f70d5",
+   "note": "\"as well as […]\" names both states, without a hedge, as lands where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "2aef91c92ba383ba8c3a59456a8bba72bdb68ef5e7cf16b19d72b3964e506029",
+   "note": "The sentence says \"It is also […]\". That names Bolivia as part of where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2158d246efb91f29a05a523fb90ecdde599980ade529c4535ccf05d5d7dbf2d5",
+   "note": "The sentence says the bird is found \"south through Piauí […]\", so it lives in part of Argentina. The sentence names only the north, not the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "72e7d8ca3fe82e44b8182cec2d849d30719b2950c32b1936bb4ef64b8cfae6d0",
+   "note": "The sentence says the bird is found \"to northern Argentina […]\", which names Uruguay as part of its range and carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “São Paulo”, “Rio […]” are filled and listed under “Breeds”, for these words of Wikipedia’s: “São Paulo, Rio […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "be3a08915bab0d61cb10bcb792cf2599eca1ced4b2ebc604a270652b2d336747",
+   "note": "\"Breeding has been […]\" says plainly that the bird breeds in each of these four areas.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Rio Grande do Sul” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Rio Grande do Sul”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "deb212d23e67cae9a58770bc43145a2e568c311736fa4a09e3b64615f4a900a2",
+   "note": "The sentence says only \"In eastern Argentina […]\". By itself it does not say what \"it\" is, so it is unclear whether breeding is meant.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Goiás” and “Minas Gerais” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Goiás, Minas Gerais”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d10ab6b4baff0f187e72f5f6522a6274b44ec0e086ac1dae5a7d528833c8873a",
+   "note": "The sentence says only \"in Goiás, Minas […]\". By itself it does not name breeding, so the \"Breeds\" fill is not plainly carried.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ce5535972504620fd40492de851276084f150225cd8ea0d4e246dc239881000e",
+   "note": "\"It is considered […]\" states the same status as Wikidata's, gives no year, and names no other Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1f7e2baab095bfe47104b6bb70133b86aff9a10f4333175b33e77dcf3fb9b86e",
+   "note": "\"It is therefore […]\" states the same status as Wikidata's, gives no year, and names no other Red List status.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The giant bill",
+   "key_sha256": "dab48fbdf8b9755cc6009c43c27754a3ef08a504fda3d5ebf7edf51a63526c5b",
+   "note": "The ground \"Its most conspicuous […]\" and the lines beneath, which are all about the bill, carry the title \"The giant bill\".",
+   "rests_on": [
+    "wp:Bill/p1/s1",
+    "wp:Bill/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "4dcc03b1d45d65b9d739b086ebe09a89675f6420456a004465fdf1a9e1ea4986",
+   "note": "The ground \"with an average […]\" carries the row name \"Its length, on average\" over 56 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1834 book",
+   "key_sha256": "dbb18cbde2c2ffd877b7191bb46afddf6608a467b3e17008233fd23470e636bb",
+   "note": "Gould's 1834 monograph gives \"Total length, 27 inches\", and 27 in is about 68.6 cm. The row name gives the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9c441fd57c58871db26b1060f83389b2357241493cf24ee8ba50ced36dd1a394",
+   "note": "Everything under the title is about size or appearance: the average length of […], body mass \"around 540 g\" (shown as \"about\"), Gould's 27 inches, plumage, the sexes and the young. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Diet/p3/s4",
+    "number1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "look5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "982a3d71023721cf968264f63c939e79810ff8772449d8da4ecad58008d0bc85",
+   "note": "What stands under the title is behaviour (feeding in treetops, shyness, being \"less gregarious\", flight over water \"over 5 km\") and voice (grunting and croaking notes, \"up to 50 […]\"). The title fits all of it.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "habitat1",
+    "wp:Behavior_and_ecology/p2/s2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3e29fcd6b2016426276680a2668294eee0fa86417a6f324d0e69174f655166c9",
+   "note": "Everything under the title concerns where the bird is found or breeds: \"endemic to South America\", \"from coastal Maranhão…to northern Argentina […]\", the breeding provinces, the disjunct populations and Gould's \"River Plate to Guiana\". \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s3",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "For the size of its body, no bird has a bigger bill than the Toco Toucan. Set length against length, though, and the sword-billed hummingbird’s bill is longer.",
+   "key_sha256": "fbccfc5ae854b65a3e9e23151bda5228ce6dd0bc89899b523b93f3bc3790d568",
+   "note": "The source says the sword-billed […]'. 'Set length against length' can be read as a plain comparison of bill lengths, which the source does not say.",
+   "rests_on": [
+    "wp:Bill/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Toucans are known to eat many fleshy fruits: most notably guavas, figs, peppers and oranges.",
+   "key_sha256": "2e6b11ae46880dc92824e210e4cee2db70c265326d6b0b3d076aa857693ce4e3",
+   "note": "The source says 'a variety of […]'. The line lists the same fruits in another order and keeps 'most notably'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina and Maranhão are filled whole, though the sentence names the north of the one and the coast of the other.",
+   "key_sha256": "afbc208e8996ca69835fd8fa9ac9c705102a3109803d4040f4a744ee28f68147",
+   "note": "The legend fills Argentina for 'northern Argentina' and Maranhão for 'coastal Maranhão', which is just what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s; Brazil is filled in six states they name, not whole. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+   "key_sha256": "a09a5861a9ba682441a2881cebf62fbd92ae29dfc1d2e71bd2d6e76d0aa02ce7",
+   "note": "Six Brazilian states are filled (Maranhão, Piauí, Bahia, São Paulo, Rio […]). The Guianas and eastern Amazonas are named for 'disjunct populations' in the north, Peru only for 'Pampas del Heath […]', and Gould's 1834 book gives 'from the River Plate to Guiana', which is not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The giant bill",
+   "key_sha256": "e3d6967f250089ba0205df0ff3ca7a23c3bc0bbd73bd095f407e4a5e04d33c0a",
+   "note": "The title stands over lines on the bill's size, length, colour and lightness, and the article calls it 'its huge beak'. It claims nothing more.",
+   "rests_on": [
+    "wp:Bill/p1/s1",
+    "wp:Bill/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3dfeb382390420e65ef5b9ef19f94e5c199cfea973fba25e5ffdb808b4ff17f9",
+   "note": "The title stands over range sentences ('is also found […]…', 'endemic to South America', 'from the River Plate to Guiana') and the map. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "For the size of its body, no bird has a bigger bill than the Toco Toucan. The sword-billed hummingbird’s bill, though, is longer when held against the length of its own body.",
+   "key_sha256": "cb5cf89993ab996a5532c0ea661b68c54fe1b94b148801fdade25570ba16e1f1",
+   "note": "Grounds: \"has the largest […]\" and \"the sword-billed […]\"; the line says both and adds nothing.",
+   "rests_on": [
+    "wp:Bill/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The giant bill",
+   "key_sha256": "2d3bf920db47837b8e970f43201a5cde4363cc37bcad725e9866cf60f151873c",
+   "note": "Everything under the title is about the bill, and the grounds call it \"its huge beak\" and \"the largest bill […]\", which carry \"giant\".",
+   "rests_on": [
+    "wp:Bill/p1/s1",
+    "wp:Bill/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Other toucans live in closed forest. The Toco Toucan lives mainly in half-open country.",
+   "key_sha256": "1a5d8716a634916187366c11f86ae8147784a52481d4f38439750021122d9a9e",
+   "note": "The line keeps the source's hedge: \"Unlike other toucans […]\" and \"primarily inhabit a […]\" become \"mainly in half-open country\". Leaving out the altitude is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, in the lands and states they name: neither South America nor Brazil is filled whole, and of Brazil only six states. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+   "key_sha256": "77ac8e4f23ce48905e882730abb100698c2c9e5d95cb15122d0c73b28e2e59a8",
+   "note": "The map fills six Brazilian states (Maranhão, Piauí, Bahia; São Paulo, Rio […] neither South America nor Brazil whole; the Guianas, Amazonas and Peru stay unfilled. This matches \"disjunct populations, including […] … eastern Amazonas\" and \"Pampas del […]\". The 1834 book's \"from the River Plate to Guiana\" is listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Argentina and Maranhão are filled whole, though the sentence names the north of the one and the coast of the other.",
+   "key_sha256": "d7845726435726c5731fc37286781cfccd433cfe665ba1fa29af5dd71826a4a7",
+   "note": "The legend maps “coastal Maranhão” to Maranhão and “northern Argentina” to Argentina, both filled under Lives. So both are filled whole though the sentence names only the coast of one and the north of the other.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, in the lands and states they name: neither South America nor Brazil is filled whole, and of Brazil only six states. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+   "key_sha256": "1b3c89af0bd5106292fa946161b67e09bbf0f444803d3d348b73c6b0f04517d7",
+   "note": "Six Brazilian states are filled (Maranhão, Piauí, Bahia, Paraná, Rio de Janeiro, São Paulo), and none is the whole of Brazil or South America. The grounds carry the rest: “disjunct populations, including […]”, and the 1834 book's “from the River Plate to Guiana”; none of these is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the areas “Paraguay”, “Paraná”, “Rio de Janeiro” and “São Paulo” are filled and listed under “Breeds”, for these words of Wikipedia’s: “São Paulo, Rio de Janeiro, Paraná, and Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d249967323d7e9f04ecf0d57230e2dbe81b7298c5b10f267e5e2a1a515380ad8",
+   "note": "“Breeding has been […]” names each of these lands as a place where the bird breeds, with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "630",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "3c0403b7e327032e6b593fd9a0f956ba0663a198d7cbac0dd0e3a85225cd5ba9",
+   "note": "The title stands over range statements such as “endemic to South America”, “It is also […] …” and the breeding places. “Where it lives” claims nothing more than these say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1834 book: a young bird’s beak takes a considerable time to gain its rich colour and full size.",
+   "key_sha256": "4f6603f1205309ebbeba1ba2d7877a6295f4a7e5dc573414d2226353905dd73d",
+   "note": "The 1834 book says the young bird's beak 'is a considerable time before it attains its rich colouring and perfect size'. The line says the same in plainer words.",
+   "rests_on": [
+    "look5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "food3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1834 book: it is said to be extremely fond of the banana.",
+   "key_sha256": "9667eddeddc47530b73ebfe20c26c7abba6f5b95fa403d567ab462dded3055fc",
+   "note": "The book says 'it is said to be extremely partial to the banana'. 'Extremely fond' renders this, and the hedge 'is said' is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1834 book was told that it is extremely shy and keeps to the tops of the highest trees.",
+   "key_sha256": "0c0c0d440771b5b43b5ae8ae1dd1f476d805364b16220e2d2940854469701ea5",
+   "note": "The book has 'according to the information afforded me by my friend Dr. Such, is extremely shy … keeping to the tops of the highest trees'. 'Was told' rightly marks this as reported information.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1834 book on the toucans gives it the widest range of any species, from the River Plate to Guiana.",
+   "key_sha256": "fac607ac410171bf701d6de6449adccb4dc3a6981ad8d1304fdb848ded710c45",
+   "note": "The book says 'has the widest range of any species, being distributed … from the River Plate to Guiana'. The line keeps both the superlative and the two ends.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1834 book heads its account “Toco Toucan” and calls the bird a magnificent species.",
+   "key_sha256": "855c6e8c2231df38fb594ab86ef33fb0b8711ce9ec86cd5b7d0627533ad8da33",
+   "note": "The book's heading reads 'RAMPHASTOS TOCO, Auct. Toco Toucan.' and its text begins 'This magnificent species'.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The two do not agree: the old book’s is the greater.",
+   "key_sha256": "1a322f62f6e60b2762110024688cb47a4a3a0a948ea3fa1aecf637cf054acd7c",
+   "note": "Wikipedia gives an average length […]. The book's 'Total length, 27 inches' is about 68.6 cm, so the book's figure is the greater and the two do not agree.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a beetle for “insects”. “Fruits” is an 1834 book’s word; the others are Wikipedia’s.",
+   "key_sha256": "f73c2452c5433f9b8ce13293cffdbbe2161d7e266426bdfbfa76ee9077e6b2dc",
+   "note": "'Fruits' on the page rests on the 1834 book's sentence. 'Insects' and 'caterpillars' rest on Wikipedia's sentences. The line names the cherry and the beetle as what stands for 'fruits' and 'insects'.",
+   "rests_on": [
+    "food1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, in the lands and states they name: neither South America nor Brazil is filled whole, and of Brazil only six states. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+   "key_sha256": "7933788609459fab7bef5620b7aaa066ef7811fdee6a025e1565b24d649269f0",
+   "note": "The map fills six Brazilian states (Maranhão, Piauí, Bahia, Paraná, Rio de Janeiro, São Paulo) and does not fill South America or Brazil whole. The Guianas and Amazonas are named in the disjunct-populations sentence and are left plain; the line says so, which T1 permits, though I judged by the T2 entry, which is not the owner's ruling. Pampas del Heath is a small part of Peru, left unfilled as T12 allows, and the River Plate and Guiana are only the limits of the book's range, so leaving them undrawn is correct.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Its length in an 1834 book",
+   "key_sha256": "9ed1de5bb4e9611f886cf6eb80de541ca5574219044ec32caf3f24ef4f41707a",
+   "note": "The book gives 'Total length, 27 inches', which is 68.6 cm. The row name says no more than that.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a6e16ce60c04b953a31c65dbfd62637ba80eff7b699d351cd18ec8f704d6513a",
+   "note": "The title stands over length, mass, plumage, the likeness of the sexes and the look of the young. All of these are matters of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Diet/p3/s4",
+    "number1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "look5"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0af95287a46545777971f3ccd3dba6bfe85f5fb7e03807a9955bc444116bbb5f",
+   "note": "Everything under the title is behaviour (seen flying or feeding […], shy, feeds alone or in […], flight over water bodies over […]) or voice (grunting, croaking or […], up to 50 per minute). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "habitat1",
+    "wp:Behavior_and_ecology/p2/s2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ramphastos toco",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c3cf1a87b512575845a17043a871ce8e6d38e2761979cf1d53d0eb5a8ced5cce",
+   "note": "Everything under the title is range and distribution: endemic to South America, found from coastal Maranhão to northern Argentina […], populations in the Guianas, the 1834 book's 'from the River Plate to Guiana', and places where breeding was observed. All of these say where it lives, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p2/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is brilliant red, with a black mask on his face that runs down to his upper chest.",
+   "key_sha256": "f4bd88028bdda5ec275c762f9cd80a98bc214dbf50f92df12728a831e640cb45",
+   "note": "The ground says \"brilliant crimson red […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Plumage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the grown male “Rich red, usually vermilion, sometimes rosy”, with a “jet-black mask on face”.",
+   "key_sha256": "b1db490ff503a49d386133df852fda75fb75ed306a71adca94d95217116ea174",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which reads \"Rich red, usually vermilion, sometimes rosy\" and \"A jet-black mask on face\". The quotes, the hedges and the year all match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is fawn-coloured, mostly greyish brown, with a slight red tint on her crest, wings and tail.",
+   "key_sha256": "3b65efe5c0aa910acc49e2eb98754784b06405793d592fc1d1162b92d488a2bd",
+   "note": "The ground says \"fawn-colored, with […]\". The line keeps \"mostly\" and \"slight\".",
+   "rests_on": [
+    "wp:Plumage/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s red comes from carotenoids, pigments in his food. A male fed on yellow pigments alone turns a pale red.",
+   "key_sha256": "a61045c5af2c0c7b08e893d52bc775d770ce26cac907c1837eb01680693f66ba",
+   "note": "The grounds say \"produced from carotenoid […]\" and \"When fed only […]\". \"Alone\" matches \"only\".",
+   "rests_on": [
+    "wp:Plumage/p2/s1",
+    "wp:Plumage/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 21–23.5 cm",
+   "key_sha256": "6ec3d8faae87168dccf5d0fbb37d2f71f2f0f903386122a3f13b9e6cbe1be652",
+   "note": "The ground says \"a body length […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 25–31 cm",
+   "key_sha256": "8269cd88914349c4cefa4af23bd63e7671e8318d03ed0e993747f9bfbb131769",
+   "note": "The ground says \"a wingspan of […]\". The figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 33.6–65 g",
+   "key_sha256": "8543f9e05bb6d1c4cada2eaf98194a4bd3020b9b14b368d22d0cbce1e5cbcaf1",
+   "note": "The ground says \"The adult weighs […]\". The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until autumn a young bird, male or female, is coloured much like a grown female; then it moults and grows adult feathers.",
+   "key_sha256": "31cf1a0d690ef13fb278e1ac71ebe0efd3f754c50a5473ee76b30cedf71ac61c",
+   "note": "The ground says \"Young birds, both […]\".",
+   "rests_on": [
+    "wp:Plumage/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in woods and gardens, in shrubby country and in wetlands.",
+   "key_sha256": "071455b68cd7df1d0c75e10b8ca9de8889f6320a1c258200f95ea159f265832a",
+   "note": "The ground says \"woodlands, gardens, shrublands […]\". \"Shrubby country\" is a plainer word for shrublands.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it in “thickets, tangle, and undergrowth of all kinds”.",
+   "key_sha256": "fbd4f2de1f614208621f5664e7ed6f00cc63f0edc7d0008fd5f3f33787a37512",
+   "note": "The 1903 Coues book says it \"inhabits thickets, tangle, and undergrowth of all kinds\". The quote is exact and the source and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through its range it is found in neighbourhoods where people live.",
+   "key_sha256": "4c229fec8298520bf7a7c73d7f69ecfc80129b9f725bc46f56ac68119e47f78e",
+   "note": "The source says 'found in residential […]'. 'Neighbourhoods where people live' is a plain rewording of that.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruits, grains and weed seeds in an adult’s food: up to 90%",
+   "key_sha256": "9e3afde6cea6621fa60cd3d63e7c83ffb61e21bd8c56f5caead4061c1ca97ab6",
+   "note": "The source says 'mainly (up to […]' for the adult. The figure keeps the 'up to' and names the right foods and the adult.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on the ground, hopping along among trees or bushes to find food.",
+   "key_sha256": "9e97eb93d51a2f761b3fce0549704ff73f1f05e45f11ae43fd3342a38255ca5b",
+   "note": "The source says 'a ground feeder […]'. 'Bushes' is a fair plain word for shrubbery.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats snails and insects, such as grasshoppers, cicadas and beetles. Its young get almost nothing but insects.",
+   "key_sha256": "91247d16a2ccb6737c3c86dca4bb6969de94bba2bb6ed558636b32a4dc65d093",
+   "note": "The source says 'snails and insects […]'. 'Almost nothing but insects' keeps the 'almost'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "4f206a743b728d620614c51c322fd1fc7d79f499b38dce130ff9c152415060af",
+   "note": "The source says 'usually three or […]'. The hedge 'usually' is kept, and leaving out the 1–5 extremes is allowed.",
+   "rests_on": [
+    "wp:Eggs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "7cba07822c78d13fd6170d6e2a325389df44f624e5607df60f5ba4e5858f4131",
+   "note": "The source says 'Incubation takes 12 […]'. Writing this as 12–13 days and calling it 'days the eggs are sat on' is accurate.",
+   "rests_on": [
+    "wp:Eggs/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 10–11 days",
+   "key_sha256": "b81f9cdd101a34d1f55c973a729d4f90e8300ce29d05032732e9f108f6f26be8",
+   "note": "The source says 'Young fledge 10 […]'. Calling this the days in the nest after hatching matches.",
+   "rests_on": [
+    "wp:Eggs/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, tinged with brown, blue or green. Blotches of brown, grey or lavender mark them, most thickly round the bigger end.",
+   "key_sha256": "fa9c83cb11730d13a2a05b7e80c3a5b4523fe60f1f09361b7c30be080d997df5",
+   "note": "The source says 'white, with a […]'. The line matches both.",
+   "rests_on": [
+    "wp:Eggs/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup, built mostly by the female. She hides it well in a low tree or a dense shrub, 1 to 3 m above the ground.",
+   "key_sha256": "b9ac5c411666668d7bb356a0883ae638aafa31dfbe76d663f0be72674b6f3382",
+   "note": "The sources say the female 'does most of […]' and builds 'a cup […] off the ground'. The line says no more than this.",
+   "rests_on": [
+    "wp:Nests/p1/s2",
+    "wp:Nests/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is “built loosely of bark-strips, twigs, leaves, and grasses”, in “a bush, vine, or low thick tree”.",
+   "key_sha256": "5e84a1ce5e1c6c87882a58a29315431ee9188036593319499daf5be3f01ad883",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which makes it a 1903 book. Both quotations, 'built loosely of bark-strips, twigs, leaves, and grasses' and 'a bush, vine, or low thick tree', are word for word.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male looks after each brood and feeds it while the female sits on the next clutch.",
+   "key_sha256": "e2284f5915965fcfdbb2d0d6756af03066f3ed424f89f213fae95f8771f9774e",
+   "note": "The ground says \"The male cares […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Eggs/p2/s8"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male marks his territory with song: a whistle, loud and clear, from a treetop or some other high perch. He chases off other males that come in.",
+   "key_sha256": "e7506db3322753363c1be5d13d12e36fa7560a6453a3b9127079a227b18a8316",
+   "note": "Every part is in the grounds: \"marking out his […]\" and \"He will chase […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sing: clear, whistled patterns that they repeat several times and then vary.",
+   "key_sha256": "0c95c46c5ab4435678a53c655791d5b83b18d0624fe008f2211d7898609acb0d",
+   "note": "The ground says \"Both sexes sing […]\", which the line follows exactly.",
+   "rests_on": [
+    "wp:Songs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book speaks of its “brilliant vocal powers” and “rich rolling whistling notes”.",
+   "key_sha256": "ff3a8898715ecbd44410562ed42c12eb174952790ab0bd31797a2b21e6766ad3",
+   "note": "Both quotes, \"brilliant vocal powers\" and \"rich rolling whistling notes\", stand on p. 456 of Coues's Key to North American Birds, dated 1903, which is a book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "cold1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter a cardinal fluffs up its down feathers to hold warm air against its body. In the cold it shivers to make heat.",
+   "key_sha256": "dc74868f3c8bf59a28089a2d4e077b032a4f6b74f8e902bfc6649f237b1e88be",
+   "note": "The grounds say they \"fluff up their […]\" and \"will shiver ... to generate heat\". Leaving out the tensing of muscles is only an omission.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S.” the main part of the United States is filled whole, the west too, though the book ends the range at the Great Plains. “About this map” lists the limits the book names.",
+   "key_sha256": "ff5c52b86e917dab9bb94473a99e94f0faf81ee48ce33f202da11570a09ed25f",
+   "note": "The legend fills \"United States (main part)\" for \"Eastern U. S.\", while the book says \"W. to the Great Plains\", and the line states this overfill openly. The map's \"Named in the book, not drawn\" list carries the claim that the limits are listed.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is numerous in the east of the United States, from Maine (its southern half) to Minnesota and to the border of Texas with Mexico. It also lives in New Mexico and in the south of Arizona and of California.",
+   "key_sha256": "945198cdfd818aff545a6afcd9eb57a421f64c1c0471af8b02094aa310345564",
+   "note": "The first ground gives \"numerous across the […]\". The second gives \"New Mexico, southern […]\" for where it can be found, and the line does not call it numerous there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Canada it lives in the south of Nova Scotia, New Brunswick, Quebec and Ontario.",
+   "key_sha256": "db78c32c52c571bdcfceffe59189231bb1e5f0523a582ca13b5536229d927206",
+   "note": "The ground says \"in Canada in […]\". Only the order of the provinces is changed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southward it lives through Mexico as far as the Isthmus of Tehuantepec, and in the north of Guatemala and of Belize.",
+   "key_sha256": "2f5fac6c02657e913fc746164bc9405df796443d65a623816cc68cdc216b2dd0",
+   "note": "The ground says \"south through Mexico […]\", and the line keeps every limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People introduced it to Bermuda, in 1700, and in 1929 to Hawaii, where it is found on all the major islands.",
+   "key_sha256": "0d5dcfed58ad263dbacff5a862f87ef32e1f4237383f10d1cf1ceecdf992bb45",
+   "note": "The grounds give \"introduced to Bermuda […]\". Because Bermuda's date is given apart as 1700, the 1929 date belongs to Hawaii.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says it came seldom as far north as the Connecticut Valley, the lower Hudson Valley and the Great Lakes region.",
+   "key_sha256": "f9b4a1ba798b1896ced66ba7226e51f581928ac807a77a8e5b3c09030f777cb4",
+   "note": "The book reads \"seldom N. to the Connecticut Valley; lower Hudson Valley, and Great Lakes region\". The semicolon leaves it unclear whether \"seldom\" covers the Hudson Valley and Great Lakes or only the Connecticut Valley, yet the line applies \"seldom\" to all three.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world holds some 100 million cardinals, and their populations appear to be stable or growing.",
+   "key_sha256": "b7425d0e8d331d87af43a260f7f7087b64c75b0a7827dff02352af8fd8ce6107",
+   "note": "\"a global population […]\" and \"Populations appear to […]\": the line keeps both \"some\" and \"appear\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:Relationship_with_humans/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once prized cardinals as pets. A United States law of 1918 protects the bird and banned its sale as a cage bird.",
+   "key_sha256": "a48a042d9468634ed328cb0f215515849d40eb2ecf1e0a1ea49c8cf85cd904e6",
+   "note": "\"once prized as pets\" and \"protected under the […]\" carry the line.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Relationship_with_humans/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the Cardinal “a favorite cage-bird”.",
+   "key_sha256": "0ca6b8f8b8b6e646f63381a51bcf3aeb51da5dd25bb938ed14f5524515b3a8df",
+   "note": "\"the Cardinal is a favorite cage-bird\" is in Coues, Key to North American Birds, 1903, so the kind of source and the year are right.",
+   "rests_on": [
+    "cage"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male may mistake his own image in a shiny surface for a male that is invading, and he will fight it without letting up.",
+   "key_sha256": "100e0864b9e236b00bd42152e36ee9178333a238bc1b4bacade630db761e5e77",
+   "note": "\"He may mistake […]\": the line keeps \"may\", and \"without letting up\" renders \"relentlessly\".",
+   "rests_on": [
+    "wp:Territoriality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seven states of the United States have it as their state bird. No other species has so many.",
+   "key_sha256": "fb110b0d2d7b93c80d207b9a95220dd689e32fa0e202bf9edfeff7875497efb9",
+   "note": "\"the state bird […]\" carries both sentences of the line.",
+   "rests_on": [
+    "wp:U.S._state_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few rare cardinals are yellow in beak and feathers: they lack the enzyme that turns carotenoids into red pigments. Their face mask is still black.",
+   "key_sha256": "4089bd7214edc53e2066c5613637fff1c1c7c9bfdab406b6becda6130858caf2",
+   "note": "\"A few rare […])\" carries the line.",
+   "rests_on": [
+    "wp:Plumage/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758. Its first scientific name was Loxia cardinalis; today Loxia holds nothing but crossbills.",
+   "key_sha256": "99179d3cbef83fd05e6e4f987d54445e90979415ab26fc86e10b056ad84382f0",
+   "note": "\"described by Carl […]\" and \"originally categorized as […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name comes from the Roman Catholic Church, whose cardinals wear red robes and red caps. “Northern”: no other known cardinal species lives so far north.",
+   "key_sha256": "d87765d45d272c5d5ce91ff6f5d3576714794d571600acdea4b06b7e861df9ad",
+   "note": "\"named after cardinals […]\" and \"the northernmost cardinal […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first English name a 1903 book gives it is “Cardinal Grosbeak”. Among the others it lists are Cardinal Redbird and Virginia Nightingale.",
+   "key_sha256": "9397668e19da414f639af675a77e01cd8801496da3359f6f3182deef3c1ebd70",
+   "note": "The 1903 Coues list begins \"Cardinal Grosbeak\" and also names \"Cardinal Redbird\" and \"Virginia Nightingale\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its author calls the doubled name Cardinalis cardinalis a “miserable tautonymy”, which the rules oblige him to use.",
+   "key_sha256": "14a74baf1164b0f551e6a612969f6d1121351264227b7d2b22ce4d784b7e5c76",
+   "note": "Coues writes \"by the canons of the A. O. U. ... I am obliged to use the miserable tautonymy of Cardinalis cardinalis\". The line keeps both the quoted words and the obligation.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “fruits”, a beetle for “insects”.",
+   "key_sha256": "e24b378ead3df22f05a7506ae79b0612dae56da8391b41400d934fbec717970c",
+   "note": "The grounds list the cherry picture under \"fruits\" and the beetle picture under \"insects\", each marked \"stand-in\". The article names beetles among the insects eaten.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “seldom N. to the Connecticut Valley; lower Hudson Valley, and Great Lakes region, and only casually further N.; W. to the Great Plains”, and the map does not draw it: limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, by two river valleys, a region of lakes and the plains.",
+   "key_sha256": "c1dba0821932c85bd36b374db46b4e62e122eeb2e6f3580e6d008e8330736135",
+   "note": "The quoted words are limits (\"N. to\", \"further N.\", \"W. to\") set by the Connecticut and lower Hudson Valleys, the Great Lakes region and the Great Plains. The note describes what kind of words they are and does not restate their hedges as range.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the Mexican border shading into other varieties”, and the map does not draw it: a border and not a land; the book says that there the bird shades into other varieties.",
+   "key_sha256": "774ebf0eacedf57cadcba8b0cc55e9f228516978fdfa64529c80b47b56046b39",
+   "note": "The book says \"along the Mexican border shading into other varieties\". That is a border, not a land, and the note says what the book says of it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident and abundant from the Middle States southward”, and the map does not draw it: a limit and a direction (“from … southward”), and no area of the map’s set is named the Middle States.",
+   "key_sha256": "c76d2911c690597fb799e9465a4b52cf79733d475b48feede88f63d7eb53d620",
+   "note": "\"from the Middle States southward\" is a limit with a direction. The map's listing names no area called the Middle States.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada, Mexico, Guatemala and Belize are filled whole for sentences of Wikipedia’s; these name the south of the provinces and the north of Guatemala and of Belize. Hawaii, where the bird was introduced, is not filled.",
+   "key_sha256": "66289873b3734120b926c80d8dbd944b32c4be87f41c553e7dd49ac922207be7",
+   "note": "The 1903 book gives \"Eastern U. S.\" and \"resident in the Bermudas\". Wikipedia gives \"southern portions of […]\" and \"through Mexico ... northern Guatemala, and […]\". The map's list has no Hawaii, though the sentences say the bird was introduced there.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "926276e7da71c99f9de69eb4ce2efbbba6a6e3cd79203de4c001f8fd72287cc0",
+   "note": "\"Eastern U. S. southerly\" says the bird is found in the United […] book means only the east, which under the rule is no fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident in the Bermudas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "397c0e5e9dc4eff4faef28f30aae118790c8c1737561a9418652e01668d06eb8",
+   "note": "\"resident in the Bermudas\" names Bermuda by an older name. \"Resident\" means it stays the whole year, which fits \"All year\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ontario”, “Québec”, “New Brunswick” and “Nova Scotia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Ontario, Quebec, New Brunswick and Nova Scotia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "61ae7a53a639b8297be5eeeb2bc12f400056d2c0b49768a449a9e88244c269f8",
+   "note": "The sentence says cardinals are numerous \"in the southern […]\". These are only parts, filled whole by the page's stated clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6e82fa0e8514f4c6dc019848d4f0f7298e9f5b9e13c524079616c0df3039c1d4",
+   "note": "\"Its range also […]\" names Mexico as a place where the bird lives, without a hedge. The sentence means the part north of the isthmus.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Guatemala” and “Belize” are filled and listed under “Lives”, for these words of Wikipedia’s: “northern Guatemala, and […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e10bc567e414fe7fd9d3885153307d3d656c6e94b56d41f54790c0fb5e6978ad",
+   "note": "The sentence says only that the range extends to \"northern Guatemala, and […]\". The clause that lets a part fill the whole land is given for a book's words, not for a Wikipedia sentence, so filling both countries whole may claim more than the sentence carries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The red bird",
+   "key_sha256": "adb2d66db243d1e07f06e9d125069598276bdfd99dd916292f62d15855b6e2e8",
+   "note": "Only \"The adult male […]\". The female beneath this title is \"fawn-colored […] only \"a slight reddish tint\", so calling the bird as a whole red may say of both sexes what the grounds say of the male.",
+   "rests_on": [
+    "wp:Plumage/p1/s1",
+    "size1",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p2/s1",
+    "wp:Plumage/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ef74ebbc8fb9f7819f6961a2b413c8f73e36599ec9b4934118203c9812cf49e6",
+   "note": "The figure 21–23.5 cm is the \"body length\" in the sentence, so \"Its length\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "a296380698c80df7b796bf8628b042dfcd2d0391e119e67e0a9d7e31b88bc474",
+   "note": "The figure 25–31 cm is the \"wingspan\" in the sentence, which \"Its wings, spread\" names fairly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a28a09c36c66fe8ae72dfe3b2ce1ec57c1d50ba62c4bd1c30671073d7e60d3c1",
+   "note": "Under the title stand the body length, wingspan, weight (33.6–65 g) and young birds' colouring, which are all size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Plumage/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A common phrase, as Wikipedia writes it",
+   "key_sha256": "8c75873e6b89f66f1ff16f3a055392283e5577b5930ce2fe1b6520a530c362fb",
+   "note": "Wikipedia says \"Some common phrases […]\" and lists \"cheer, cheer, cheer […]\" among them, so calling it a common phrase in Wikipedia's words is carried.",
+   "rests_on": [
+    "wp:Songs/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ed30e090bf1b591620b172d2b0494bd82d72da457f5923b4db73b3b17f137c0f",
+   "note": "Under the title stand territorial song, the male chasing off other males, both sexes singing, the 1903 book's \"brilliant vocal powers\", and winter fluffing and shivering. All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3",
+    "wp:Songs/p1/s2",
+    "wp:Songs/p1/s1",
+    "voice1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S.” the main part of the United States is filled whole, the west too, though the book ends the range at the Great Plains. “About this map” lists the limits the book names.",
+   "key_sha256": "1ea05600a7a80c276d8c23e8f2ec6adc3409d764557f17412ff4312ca1e2a66f",
+   "note": "The legend maps \"Eastern U. S.\" to \"United States (main part)\", so the whole main part, west included, is filled. The book says \"W. to the Great Plains\", and that limit, with the others, stands under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says it came seldom as far north as the Connecticut Valley.",
+   "key_sha256": "a248d3a35554eefd7e2c10cdf1db80f07095f68c342d6621b4ce58f46e39ad47",
+   "note": "The book of 1903 says \"seldom N. to the Connecticut Valley\", which is what the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada and Mexico are filled whole for sentences of Wikipedia’s, which name only the south of the provinces. Guatemala and Belize, of which the article names the north, are not filled; nor is Hawaii, where the bird was introduced.",
+   "key_sha256": "e56ffbcabaa1e2874635a02f817c610cb1783b18b940d4888ea32e1c3f2c9765",
+   "note": "Mexico too is \"filled whole\", yet its sentence names it only \"through Mexico to […]\", and the note marks that limit only for the provinces. Guatemala and Belize are left unfilled as places whose north the article names, but another sentence names \"Mexico, Belize, and Guatemala\" whole.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male’s red",
+   "key_sha256": "15c5f5990d503f67543b64337dc8b787c1d876f80b676a8b8cf66504f35037e3",
+   "note": "Under the title stand the adult male's \"brilliant crimson red\" and the 1903 book's \"Rich red\", with the red coming from \"carotenoid pigments […]\". The title claims nothing beyond these, though the part also speaks of the female.",
+   "rests_on": [
+    "wp:Plumage/p1/s1",
+    "size1",
+    "wp:Plumage/p1/s3",
+    "wp:Plumage/p2/s1",
+    "wp:Plumage/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada and Mexico are filled whole for sentences of Wikipedia’s; the article names only the south of the provinces, and has the range run through Mexico as far as the Isthmus of Tehuantepec. Guatemala and Belize are not filled: one sentence names them whole, another only their north. Nor is Hawaii, where the bird was introduced.",
+   "key_sha256": "b62435f9e0e5397d65065845375e0d3d6234e4e805c4d92fbfe0b079144325d4",
+   "note": "Each claim matches its grounds. The map fills the main part of the United States from Coues's \"Eastern U. S.\" and Bermuda as All year from \"resident in the Bermudas\" (1903). Canada fills on \"southern portions of […]\", and Mexico on \"south through Mexico […]\". Guatemala and Belize are named whole in \"south through Mexico […]\" and only in part in \"northern Guatemala, and […]\", and the map fills neither. Hawaii is unfilled and \"introduced in Hawaii\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S.” the main part of the United States is filled whole, the west too, though the book ends the range at the Great Plains. “About this map” lists the limits the book names.",
+   "key_sha256": "d12105b14110730a6ef7d0cd2107f4bb2b9eb3d2ddb4afe211d396a7826c9b7f",
+   "note": "The book says \"Eastern U. S.\" and \"W. to the Great Plains\". The map fills \"United States (main part)\" whole and lists the book's limits, Great Plains among them, under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "habitat1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada and Mexico are filled whole for sentences of Wikipedia’s; the article names only the south of the provinces, and has the range run through Mexico as far as the Isthmus of Tehuantepec. Guatemala and Belize are filled whole too: the article’s opening names the two lands, another sentence only their north. Hawaii, where the bird was introduced, is not filled.",
+   "key_sha256": "76b29210a67e653dcf1b476bbe862fc6b5ab07cbd73aaaf7f0b2399da8f1b0fe",
+   "note": "The grounds carry most of the note: Coues 1903's \"Eastern U. S.\" and \"resident in the Bermudas\", the \"southern portions\" of the four provinces, \"through Mexico to […]\", and Hawaii introduced but not on the map. Nothing in the grounds shows that the sentence naming \"Mexico, Belize, and Guatemala\" is the article's opening, so \"the article's opening\" is not carried.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Guatemala” and “Belize” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belize, and Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e89245f70cfc6705e53a285ab44387dce09c9668cea4d0f08f1b679368cdb68c",
+   "note": "\"It can be […]\" names both lands as places the bird lives, with no hedge, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada and Mexico are filled whole for sentences of Wikipedia’s; the article names only the south of the provinces, and has the range run through Mexico as far as the Isthmus of Tehuantepec. Guatemala and Belize are filled whole too: one sentence of the article names the two lands, another only their north. Hawaii, where the bird was introduced, is not filled.",
+   "key_sha256": "2c72fb1c0bc91eda187216612974f2d5d202ea070d9eddc98e8545f5b39e0bdc",
+   "note": "The book's words 'Eastern U. S.' and 'resident in the Bermudas' support the US and Bermuda fills. The Wikipedia sentences name 'southern portions of […]' and 'Mexico, Belize, and Guatemala', and the map's Lives list leaves out the introduced Hawaii, all as the note says.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cardinalis cardinalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9a4af6a0a3705f573c42d19aa6829892461ba2d178f974fab4e5ff6973086e7e",
+   "note": "The title stands over the male's territorial singing and chasing, the song of both sexes, the 1903 book's \"brilliant vocal powers\", and fluffing feathers and shivering in the cold. All of these are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Territoriality/p1/s2",
+    "wp:Territoriality/p1/s3",
+    "wp:Songs/p1/s1",
+    "voice1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s4"
+   ]
+  }
+ ]
+}

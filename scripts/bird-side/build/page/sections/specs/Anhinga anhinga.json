@@ -1,0 +1,830 @@
+{
+ "bird": "Anhinga anhinga",
+ "slug": "anhinga",
+ "name": "Anhinga",
+ "sources": {
+  "wikipedia": "Anhinga",
+  "wikidata": "Q469940"
+ },
+ "why": [
+  "The lead is the neck: Wikipedia and the 1840–44 book both tell that the swimming bird shows little more than its neck and then looks like a snake, and the book tells how it sinks its body to do so. The page has no picture: the leaves of the book’s account hold no figure.",
+  "Where the sources give numbers they are drawn: Wikipedia’s length, wingspan and weight as figures, and its length beside the book’s spread wings on one ruler. The book’s other measures (its bird’s length, the female, the eggs, the nest, a fish) stand in the book’s own words or in lines, in the book’s own inches, feet and pounds. The map shows six states from the book and five lands from two sentences of Wikipedia’s; South America is filled whole for a part of it, and the legend shows the sentence’s words with that part."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The snake-bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A swimming anhinga shows only its neck above the water and looks like a snake about to strike: hence its name.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1840–44 tells how: as an enemy nears, the bird sinks its body deeper and deeper, until it swims off with only head and neck above the surface.",
+      "on": [
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Head and neck then somewhat resemble a snake’s head and part of its body: hence, says the book, the name Snake-bird.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its neck is “kinked”: where the eighth neck bone meets the ninth, the joint has the form of a hinge.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "75–95",
+        "unit": "cm",
+        "as": "75–95 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44:",
+        "stat": {
+         "id": "len-book",
+         "word": "number1",
+         "from": "35¾ inches",
+         "to": "35¾ inches"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.14",
+        "unit": "m",
+        "as": "1.14 m",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "1.22",
+        "unit": "kg",
+        "as": "on average around 1.22 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings, spread, in a book of 1840–44",
+        "other": true,
+        "stat": {
+         "id": "span-book",
+         "number": "number3"
+        }
+       }
+      ],
+      "note": "The book gives inches: 44 across the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "fem",
+      "say": "The book’s grown female: 34 inches to the end of the tail, 43 across the wings, weight 2 pounds 15 ounces.",
+      "on": [
+       "size22"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male is black-green and glossy, his tail glossy black-blue. The upper back and wings have white spots or streaks.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "On the female, neck, head and upper chest are pale grey-buff or light brown.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The birds of its genus live the world over in warm, shallow water and swamplands.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1840–44 says it much prefers inland rivers, lakes, bayous or lagoons, always in the lowest, most level country.",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The book’s writer never met with one fishing in salt water.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians”, a beetle for “insects”: both are Wikipedia’s words. No picture here shows a fish."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is wetland fish of middling size, amphibians, insects, and water animals without backbones.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts under water, kicking its webbed feet in pursuit of fish or amphibians, and spears them by shooting its bent neck out fast.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It stalks fish mainly where some plants grow.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It brings the catch up to the surface, throws it backward and gulps it down head first.",
+      "on": [
+       "wp:Diet/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A book of 1840–44 says the nest is always over the water: sometimes in low bushes, at most eight or ten feet above it if the place is secluded, or in the highest trees.",
+      "on": [
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "One nest in the book measured fully two feet across: dry sticks below, and above them green myrtle branches with leaves, Spanish moss and slender roots.",
+      "on": [
+       "size11",
+       "size10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In the 1840–44 book the eggs average two and five-eighths inches long. They look dull whitish; under a chalky coat the shell, carefully scraped, is light blue.",
+      "on": [
+       "size13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A chick hatches bald; in a few days it gets tan down, which white down replaces within two weeks. The first feathers of a young bird appear at three weeks.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2",
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Unlike a duck, it cannot oil its feathers from a gland. Its body feathers are not waterproof and soak through under water.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It rests like a cormorant, perched by the water with wings out and feathers fanned, its back to the sun, to dry off and soak up the sun’s heat.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "With soaked feathers it cannot fly far. Trying to fly while wet, it flaps hard and “runs” a short way over the water.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A book of 1840–44 writes the whistling note of birds courting on the wing as “eek, eek, eek”, the first loudest.",
+      "on": [
+       "voice7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-FL",
+       "US-LA",
+       "US-AL",
+       "US-GA"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a constant resident in the Floridas",
+       "to": "Alabama, and Georgia"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "I have found it in Texas",
+       "to": "I have found it in Texas"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range1",
+       "from": "where it breeds",
+       "to": "where it breeds"
+      }
+     },
+     {
+      "area": "US-NC",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "some proceed as far as North Carolina in spring",
+       "to": "breed along the coast"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "Few remain during winter in South Carolina",
+       "to": "Few remain during winter in South Carolina"
+      },
+      "why": "the book says only that few stay there in winter, and nothing more of the bird in that state"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "It rarely ascends the Mississippi",
+       "to": "the neighbourhood of Natchez"
+      },
+      "why": "a river, and a limit on it (“beyond”): the words name the river Mississippi, not the state"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "any district to the eastward of that State",
+       "to": "any district to the eastward of that State"
+      },
+      "why": "a direction (“to the eastward”); the words name no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "the waters of Buffalo Bayou, and the St. Jacinto river",
+       "to": "the waters of Buffalo Bayou, and the St. Jacinto river"
+      },
+      "why": "waters, not lands; Texas, where the book finds them, is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Louisiana, Alabama and Georgia are filled whole for their lower parts; South America whole, though its subspecies is found mostly east of the Andes. South Carolina (few stay the winter, says the book) and the river Mississippi are not drawn.",
+    "on": [
+     "range1",
+     "wp:Distribution_and_migration/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_migration/p1/s4",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "CUB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_migration/p1/s4",
+      "from": "Cuba"
+     }
+    },
+    {
+     "area": "GRD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_migration/p1/s4",
+      "from": "Grenada"
+     }
+    },
+    {
+     "area": [
+      "con-south-america",
+      "TTO"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_migration/p1/s3",
+      "from": "mainly east of the Andes in South America",
+      "to": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Six states of the United States are filled from a book of 1840–44, not its whole south; the other lands for Wikipedia’s words, South America whole though its subspecies is found mostly east of the Andes.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "One subspecies is found in Mexico, Cuba, Grenada and the south of the United States; the other in South America, mostly east of the Andes, east to Trinidad and Tobago.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s2",
+       "wp:Distribution_and_migration/p1/s3",
+       "wp:Distribution_and_migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Only birds at the far north or south of the range migrate; in winter they move nearer the equator.",
+      "on": [
+       "wp:Distribution_and_migration/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody has estimated how many anhingas there are.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the United States a law protects the anhinga: the 1918 Migratory Bird Treaty Act.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An anhinga has no nostrils on the outside. It breathes only through its epiglottis.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1840–44 tells of an anhinga, about seven months old, that swallowed whole, head first, a fish nine and a half inches long and two inches thick.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Young alligators were among the things the writer of an 1840–44 book found in many anhingas, along with fishes, leeches, tadpoles, water-lizards and water-snakes.",
+      "on": [
+       "food12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name comes from a'ñinga, a word of Brazil’s Tupi language; it means “snake bird” or “devil bird”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In everyday talk it has been called “swamp turkey” or “water turkey”.",
+      "on": [
+       "wp:Behavior/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its long tail, shaped like a fan, resembles a turkey’s: that earned it the name “water turkey”.",
+      "on": [
+       "wp:Behavior/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A book of 1840–44 heads its account “American Anhinga or Snake-bird”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Florida’s anhingas eat chiefly bass and sunfishes, killifishes, and fishes that bear live young.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long; Food keeps the general line and how the bird hunts"
+  },
+  {
+   "say": "In Alabama its food includes mullet, catfish, suckers, crayfish, crabs, small terrapins and water snakes.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "a long list for one state; the 1840–44 book’s list among the fun facts names much the same"
+  },
+  {
+   "say": "A fish too big for it gets stabbed over and over, then released.",
+   "on": [
+    "wp:Diet/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Finding a fish, it opens its bill part-way and stabs; on a bigger fish it uses both jaws, on a small one perhaps the lower jaw alone.",
+   "on": [
+    "wp:Diet/p2/s2",
+    "wp:Diet/p2/s3"
+   ],
+   "why": "a detail of the stab; the line on the hunt says enough"
+  },
+  {
+   "say": "The 1840–44 book: back at the surface the bird shakes its fish and, if it is not too large, often throws it up into the air, takes it in its bill and swallows it at once.",
+   "on": [
+    "food5"
+   ],
+   "why": "the page ran long; Wikipedia’s line tells the same toss"
+  },
+  {
+   "say": "Flocks of migrating anhingas often travel with other kinds of birds; someone likened them to paper gliders, black ones.",
+   "on": [
+    "wp:Distribution_and_migration/p3/s1"
+   ],
+   "why": "the page ran long; the three fun facts are things of the bird’s body and appetite"
+  },
+  {
+   "say": "Anhingas have turned up as far to the north as New York, Wisconsin and Pennsylvania, states outside their traditional range.",
+   "on": [
+    "wp:Distribution_and_migration/p2/s2"
+   ],
+   "why": "the page ran long; three more lands that the map would have to leave plain"
+  },
+  {
+   "say": "The 1840–44 book’s writer found it in Texas in May, where it breeds, and was told that it spends the winter there.",
+   "on": [
+    "range1"
+   ],
+   "why": "the legend shows Texas under “Breeds”; the page ran long"
+  },
+  {
+   "say": "It is like the double-crested cormorant in size, shape and ways; the anhinga’s tail is wider and longer, its bill has no hooked tip, and only it can glide.",
+   "on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2",
+    "wp:Description/p5/s3"
+   ],
+   "why": "needs the other bird explained; the page ran long"
+  },
+  {
+   "say": "The subspecies of South America is the larger and has broader buff tips to its tail.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a detail of the subspecies; Range tells where the two live"
+  },
+  {
+   "say": "Its typical length is about 89 cm, and its weight runs from 1.04 to 1.35 kg.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the span of the length and the average weight are shown; two more figures would crowd the part"
+  },
+  {
+   "say": "The bill is yellow, sharply pointed and about two times as long as the head; the feet are webbed and yellow.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "The female’s lower chest is chestnut and her back browner than the male’s; a young bird is mostly brown until it first breeds.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long; the look keeps one line for each sex"
+  },
+  {
+   "say": "The 1840–44 book calls the flight swift and at times well sustained; the bird spreads wings and tail before it leaves its perch or the water, which often gave a hunter a good chance to shoot it.",
+   "on": [
+    "habits14"
+   ],
+   "why": "the page ran long; Behaviour keeps the wet feathers and the voice"
+  },
+  {
+   "say": "The 1840–44 book: on the water the birds’ calls so much resemble the rough grunting cries of the Florida Cormorant that its writer often mistook them.",
+   "on": [
+    "voice7"
+   ],
+   "why": "the page ran long; the whistle written out is the better line"
+  },
+  {
+   "say": "The 1840–44 book calls the amount of fish this bird eats astonishing.",
+   "on": [
+    "size5"
+   ],
+   "why": "the fish swallowed whole shows it better than the word"
+  },
+  {
+   "say": "The 1840–44 book: the bird is now and then seen close to the sea and at times breeds not far from it; the eggs are one and a quarter inches across; the nest was flat.",
+   "on": [
+    "habitat3",
+    "size13",
+    "size11"
+   ],
+   "why": "details left out of three lines to keep the page under its length"
+  },
+  {
+   "say": "Wet feathers, dense bones and a body that neither rises nor sinks in water let it go fully under to hunt; it loses body heat fairly fast, and its sunning pose helps it make up for that.",
+   "on": [
+    "wp:Behavior/p1/s5",
+    "wp:Behavior/p2/s3",
+    "wp:Behavior/p1/s4"
+   ],
+   "why": "the page ran long; the lines on the wet feathers and the drying pose say the main of it"
+  },
+  {
+   "say": "An anhinga in its drying pose resembles a male turkey, a second reason given for the name water turkey.",
+   "on": [
+    "wp:Behavior/p2/s4"
+   ],
+   "why": "Its names keeps the reason of the tail"
+  },
+  {
+   "say": "It breathes by way of small opercula at the beak’s corners.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "a hard word; the fun fact keeps the missing nostrils and the epiglottis"
+  },
+  {
+   "say": "Its status rests on how often it occurs across its range.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "the page ran long; the status tile says what the status means"
+  },
+  {
+   "say": "It belongs to the darter family; its close relatives are the Oriental, the African and the Australasian darter.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names of this bird"
+  },
+  {
+   "say": "A fossil bird of its genus has been described from Australia.",
+   "on": [
+    "wp:Distribution_and_migration/p1/s5"
+   ],
+   "why": "about another species"
+  },
+  {
+   "say": "A book of 1840–44 says it rarely goes up the Mississippi beyond the neighbourhood of Natchez.",
+   "on": [
+    "range1"
+   ],
+   "why": "taken off the face in the second pass, when the legend got its long words for South America, to keep the page within its length; the book’s words stand under “About this map”"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “Anhinga”, the revision of 22 November 2026: no sentence gives a number of eggs, and nothing else in the article does. Audubon, 1840–44, vol. 6, pp. 443–454, the passages kept from the bird’s account: the size and the colour of the eggs, not their number. Wikidata, item Q469940 (revision 2569015377): no clutch; one “litter size”, 3.9, which is no whole number and by its look a mean, so this page does not show it as a count."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives about 89 cm with a span of 75–95 cm. The 1840–44 book’s grown male is 35¾ inches to the end of the tail and its female 34 inches; both lie inside Wikipedia’s span. The span stands as the figure and on the ruler; the book’s 35¾ inches stand under it in the book’s own words, since the build’s checker cannot hold a book’s number with a fraction sign as a figure.",
+  "The book’s 35¾ inches and its 44 inches of spread wings are the measures of a grown male (the data’s labels say so). The passages the second reader is given do not hold the word “male”, so the page does not say it; the line on the grown female follows the ruler.",
+  "The wingspan: Wikipedia has 1.14 m, the book’s male 44 inches (111.8 cm) and its female 43 inches, the card 114 cm. Wikidata’s 120 cm names as its source a work this site links and never copies, and is not shown.",
+  "The weight: Wikipedia gives an average of about 1.22 kg (1.04 to 1.35 kg); the book gives 2 lbs. 15 oz. for a grown female, which the page says in the book’s own pounds and ounces and does not convert.",
+  "The clutch: no source in hand gives one. Wikidata’s “litter size” of 3.9 is a count with a fraction and is not shown.",
+  "The size of the range: the article’s sentence on the status gives 15,000,000 with a unit of length (km) beside square miles. The page shows no figure for it.",
+  "The name: Wikipedia says only the neck shows above the water, the book the head and neck. Each stands with its source in the lead. The article’s opening sentence, which gives the names darter, American darter and snakebird, is not cited anywhere: the build’s checker does not find it as plain words in the pinned bytes. So those three names are not on the page; the lead’s title is the book’s “Snake-bird”, and Its names keeps the two turkey names from a later sentence.",
+  "The habitat line of Wikipedia’s rests on a sentence about the genus, and is worded as of the genus.",
+  "The nest of two feet: the book’s passage begins “It measured”; the page takes “It” for a nest, since the passage ends by likening its upper layer to any nest of the Heron tribe and the passage before it is on the nest.",
+  "The book’s list of what it eats: the passage says the things were found in many individuals; the page does not say where in the bird. The fish of the fun fact was given to the bird by the book’s writer and Dr. Bachman.",
+  "The food pictures: the build has no picture of a fish, the first food the article names. A frog and a beetle stand for two of the other foods (pairs a reader of pictures has held), and the line under them says that no picture shows a fish.",
+  "The map, the United States: the book names seven states; six are filled, each for the book’s words (a land of which a source names parts the set has is filled in those parts). Wikipedia’s sentence places one subspecies in the south of the United States; neither the whole land nor the set’s region South, which holds seventeen states up to Delaware and Oklahoma, is filled for it. The line under the map says that the land is filled in six states only.",
+  "The map, South Carolina: first drawn as “Lives” for the book’s words that few remain there during winter. A second reader doubted that the words carry a fill, since they stress how few the birds are; so the state is not drawn and the words stand under “About this map” and in the line under the legend.",
+  "The map, North Carolina: named after “as far as”, with the words that some go there in spring and breed along the coast. It is filled as “Breeds” and the second reader passed it. With South Carolina plain it still touches a filled state, Georgia.",
+  "The map, Texas: drawn as “Breeds”. That the bird winters there the book’s writer had only been told, so the state is not drawn as “All year”.",
+  "The map, the Mississippi: the book names the river and a town on it, Natchez, as a limit; the state of that name is not filled.",
+  "The map, South America: first filled whole (the clause “part”) under the continent’s name alone. A second reader doubted that those words carry the whole continent, and it was taken out, Trinidad and Tobago with it. It was tried once more, so that the legend shows the sentence’s whole phrase with its part. The generator lets one land have six words of the article at most, and the phrase has eight; so the two lands stand as one row of lands under one clause (“part”), from the phrase’s first word to the islands’ name. The second reader passed it. The line under the legend and the line under the map both say that South America is filled whole though its subspecies is found mostly east of the Andes. Chile, the Falkland Islands and the other lands west and south of that part are filled with it.",
+  "The map, the rest: Mexico, Cuba and Grenada are filled as named lands, for a sentence about one of the two subspecies. Central America is named by no sentence and stays plain between Mexico and South America. The opening calls it a bird of the Americas’ warmer parts; that is not drawn: the Americas are filled in the parts that are named. New York, Wisconsin and Pennsylvania, where anhingas have been found outside the traditional range, are not filled and not named on the page.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s box also gives a rank of NatureServe, which is no sentence and is not shown.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), and “diel cycle: diurnality”, a hard word that says little to a child.",
+  "Length: 56 statements and 1,006 words on the face. The first draft had 62 statements and 1,485 words; the cuts are among the candidates. In the second pass the legend’s words for South America added 16 of Wikipedia’s words (31 in all), and the book’s line on the Mississippi went to the candidates. In the third pass the ruler got Wikipedia’s span of the length in the place of the book’s 35¾ inches, and with it the fixed line on the fainter end of a bar."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}
