@@ -33,7 +33,9 @@ export const drawAskDialog = (data: DrawAskData): MatDialogConfig<DrawAskData> =
   disableClose: true,
   width: '560px',
   maxWidth: 'calc(100vw - 24px)',
-  maxHeight: 'calc(100% - 24px)',
+  // A length of the window's own and no share of the pane's holder: Material hands the limit down to
+  // what scrolls by `max-height: inherit`, and a share handed down is a share of a box without a height.
+  maxHeight: 'calc(100dvh - 24px)',
   autoFocus: 'dialog',
   ariaLabelledBy: DRAW_ASK_TITLE,
 })

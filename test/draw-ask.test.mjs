@@ -285,10 +285,14 @@ test('every text of the place is said through the lookup, by its own element', (
   // Nothing is written between the tags: each text is handed to `appWords`, which marks English inside another language.
   // But for the bird's name, and the one space that parts it from the words over it for a screen reader.
   const between = place.replace(/\{\{card\['Common name'\]\}\}/, ' ').replace(/&ngsp;/, ' ').replace(/<[^>]+>/g, ' ')
-    .replace(/@(if|for) \([^)]*\) \{|\}/g, ' ').trim()
+    .replace(/@if \([^)]*\) \{|\}/g, ' ').trim()
   assert.equal(between, '', `the place's template writes a text itself: "${between.slice(0, 60)}"`)
-  for (const member of ['sign', 'noPictureWords', 'whatFor', 'line', 'staysYours', 'licence', 'statements', 'next', 'goOn', 'account'])
-    assert.match(place, new RegExp(`\\[appWords\\]="${member}"`), `the place says \`${member}\` through the lookup`)
+  // A line of the two lists is handed over by its place in its list, so that the list is seen to be a list of texts.
+  for (const member of ['sign', 'noPictureWords', 'whatFor', 'picture[0]', 'picture[1]', 'staysYours', 'licences[0]', 'licences[1]',
+    'statements', 'next', 'goOn', 'account'])
+    assert.ok(place.includes(`[appWords]="${member}"`), `the place says \`${member}\` through the lookup`)
+  assert.equal(words.PICTURE.length, 2, 'the picture has two lines')
+  assert.equal(words.LICENCES.length, 2, 'the form has two licences')
   assert.match(place, /<span class="bird" \[appEnglish\]="nameInEnglish">\{\{card\['Common name'\]\}\}<\/span>/, 'the bird\'s name says when it is the English one')
 })
 

@@ -15,17 +15,15 @@
 
   <!-- What the picture has to be, and its file. -->
   <ul class="picture">
-    @for (line of picture; track line) {
-      <li [appWords]="line"></li>
-    }
+    <li [appWords]="picture[0]"></li>
+    <li [appWords]="picture[1]"></li>
   </ul>
 
   <!-- What its maker keeps and gives. -->
   <p class="yours" [appWords]="staysYours"></p>
   <ul class="licences">
-    @for (licence of licences; track licence) {
-      <li [appWords]="licence"></li>
-    }
+    <li [appWords]="licences[0]"></li>
+    <li [appWords]="licences[1]"></li>
   </ul>
   <p class="statements" [appWords]="statements"></p>
 

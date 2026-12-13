@@ -9735,7 +9735,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   sixteen names of a guess,
   the two ends,
   the two paths,
-  the 63 names of controls,
+  the 65 names of controls,
   the 7 names of screens,
   the 8 names of what a page meets and a name for every member of the 33 families),
   and holds the service to it whatever it is handed.
@@ -9794,7 +9794,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   and the language.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A control that is used is counted by a name of its own, once for a page load.**
-  `CONTROL_NAMES` in the service is the one list of the names, 63 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
+  `CONTROL_NAMES` in the service is the one list of the names, 65 names, and `ControlName` is its type: what `used()` takes and what a template hands over.
   A name is small letters and hyphens.
   **A control's fixed name says which control was used and nothing more**: nothing that was typed, no ruling's id, no number a field or a step was set to, no bird and no day.
   It goes to the visits address as an event (`e=true`), as a guess of Birdle does, the first time its control is used after a page has loaded.
@@ -9977,7 +9977,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   And `filters-opened` is sent less from a wide window, where the filters stand open when the page opens and a press that shows them follows one that hid them.
   **The list of fixed names is to stay short.**
   `count.service.spec.ts` and `test/count.test.mjs` hold the names of controls under seventy and write the names of screens and of what a page meets out.
-  **The list has 63 names.**
+  **The list has 65 names.**
   The limit was "under sixty" while the list had 59 names,
   and was raised by one,
   on purpose,
@@ -9987,6 +9987,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   Nothing sends them any more, so a number beside one of them in the counter is from the days between 11 Dec 2026 and the day the question left the site.
   That left 57, and the limit was raised to seventy, on purpose and in both tests, when the band's two links and the three buttons of the filters' frame got their names.
   The sixty-third is the chip of what is set.
+  The sixty-fourth and the sixty-fifth are the sign that asks for hand-made art under a card and the link to the form in the place that the sign opens (see "The sign that asks for hand-made art").
   The next time the list meets the limit, the limit is raised on purpose again, in both, or a name is given up.
   The members are as many as the site's data has, and a card that is added brings its name with it.
   **To count another control**:
@@ -10111,7 +10112,15 @@ Those requests are the whole count: no script of the counter's is loaded.
   as before,
   and `bird-page-form`,
   which a bird's page has with the part about the bird and without it.
-  And five controls that only some cards' pages have say nothing there: `plate-credits`, `translation-note`, `translation-english`, `ruling-original` and `correction-link` (`SOME_CARDS_CONTROLS`).
+  And seven controls that only some cards' pages have say nothing there (`SOME_CARDS_CONTROLS`):
+  `plate-credits`,
+  `translation-note`,
+  `translation-english`,
+  `ruling-original`,
+  `correction-link`,
+  and `art-wanted-sign` and `art-wanted-form`,
+  the sign under the card of a bird for which no free painted plate was found and the link to the form in the place it opens.
+  That sign leaves Birdle for the card's own address, where the place lies over the card's page, and that card is one the router came to from Birdle: neither press says anything there.
   The service is told a name and not where its control stands, so the footer's "Plate credits" says nothing either while Birdle is on the screen.
   **What a press there said before that day is said as it was**,
   and some of it is something of the card:
@@ -10347,7 +10356,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   and what it leaves unsaid where a card's own number is not sent:
   each kind of file that a card's page asks for,
   when it was asked for there and when it fails there,
-  the second name of a link of a card's page and the five controls that only some cards' pages have,
+  the second name of a link of a card's page and the seven controls that only some cards' pages have,
   and `src/app/count-part.spec.ts` which site a link of the part leads to and which maps a page has.
   `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page to handing the count one name for a card that is opened over it,
   whichever card and from wherever,
@@ -10564,6 +10573,8 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `link-species` | A link to the bird on another site: eBird, All About Birds or Wikipedia | Under the card of a bird's page, and at the end of the part about the bird | `src/app/bird-side/bird-side.component.ts`, `src/app/species-links/species-links.component.html` |
 | `link-source` | A link to where something comes from: a ruling's source, a plate's scan or its licence, the credit of a picture of "Fan art", a source of the part about the bird, the one who drew Robbie's birds | A card's page, a bonus card's dialog, a ruling among the cards, the rules question page, the list of plate credits, the note of Robbie's birds | `src/app/bird-card/bird-card-detail/bird-card-detail.component.html`, `src/app/bird-side/bird-side.component.ts`, `src/app/bonus-card/bonus-card-detail/bonus-card-detail.component.html`, `src/app/fan-art/fan-art.component.html`, `src/app/page-plate/page-plate.component.html`, `src/app/plates/plate-credits-dialog.component.html`, `src/app/ruling-card/ruling-card.component.html`, `src/app/ruling-finder/ruling-finder.component.html`, `src/app/ruling-note/ruling-note.component.html`, `src/app/search/asset-pack-dialog/asset-pack-dialog.component.html` |
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
+| `art-wanted-sign` | The sign "Draw this bird?" under the card, which opens the place that says what is asked | A bird's page, where no free painted plate was found for the bird and the display is the historical plates | `src/app/art-wanted/art-wanted.component.html` |
+| `art-wanted-form` | The link "Continue on GitHub", which leads to the form a picture is sent with | The place that the sign opens over a bird's page | `src/app/art-wanted/draw-ask.component.html` |
 | `home-link` | The link with the site's name, which leads to the list | The band at the page's head, in a window from 1024px wide | `src/app/band/band.component.html` |
 | `cards-link` | The door "Cards", which leads to the list | The band at the page's head | `src/app/band/band.component.html` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
