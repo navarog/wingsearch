@@ -2464,7 +2464,6 @@ test('the Emu\'s plate is held back while its record stands on the ground that r
 // two it is, so such a record is named here, with why.
 const HELD_BEFORE_IT_WAS_SHOWN = {
     37: 'the Black-Crowned Night-Heron: the edit of the print its record is of was faulted in the change that brought the record',
-    60: 'the Canada Goose: the change that brought its record held the plate back with it, for what is not known of the print and no kind of note says',
 }
 const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 const notTakenProblems = (guide, records = everything, lines = held, neverShown = HELD_BEFORE_IT_WAS_SHOWN) => {
