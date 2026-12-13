@@ -9,6 +9,7 @@ import { LANGUAGES, Language } from './store/languages'
 import { tryRulesPage } from './store/rules-page'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, BROWSER_LANGUAGES, SITE_LANGUAGES, ViewAddressService } from './view-address.service'
+import Today from '../../test/languages-today.json'
 
 // Which language the count without cookies is told the site is shown in, and when: the one a
 // visit starts in once its words are on the page, and another when a visitor has picked it.
@@ -136,10 +137,13 @@ describe('CountShown, on a first visit', () => {
     LANGUAGES.map(language => language.code === code ? { ...language, state: 'shipped' } : language)
   const GERMAN_BROWSER = ['de-AT', 'de', 'en']
 
-  it('tells English at once on the site as it is, whatever the browser asks for: English is the one language that has shipped', () => {
-    expect(LANGUAGES.filter(language => language.state === 'shipped').map(language => language.code)).toEqual(['en'])
+  it('tells English at once on the site as it is, for a browser that asks for a language the site does not show by itself', () => {
+    // Which languages those are is said in test/languages-today.json: a language that changes its state changes no line here.
+    const today = Today.languages as { [code: string]: { firstVisit: string } }
+    const notShown = LANGUAGES.filter(language => language.code !== 'en' && today[language.code].firstVisit !== 'shown')
+    expect(notShown.length).toBeGreaterThan(0)
 
-    const address = start(GERMAN_BROWSER, LANGUAGES)
+    const address = start([notShown[0].code, 'en'], LANGUAGES)
 
     expect(address.current.language).toBe('en')
     expect(told()).toEqual(['en'])
@@ -166,10 +170,10 @@ describe('CountShown, on a first visit', () => {
   })
 
   it('tells English where the browser\'s language has shipped with neither an edition nor a reader: the site only offers it', () => {
-    const portuguese = LANGUAGES.find(language => language.code === 'pt')
+    const portuguese = LANGUAGES.find(language => language.code === 'pt-BR')
     expect([portuguese.edition, portuguese.read]).toEqual([undefined, undefined])
 
-    const address = start(['pt-BR', 'pt'], shipped('pt'))
+    const address = start(['pt-BR', 'pt'], shipped('pt-BR'))
 
     expect(address.current.language).toBe('en')
     expect(told()).toEqual(['en'])

@@ -415,8 +415,9 @@ export class SearchComponent implements OnInit, AfterViewInit {
 
   // ---- What is set ----
   //
-  // One list says what the filters have set (what-is-set.ts). The chips over the list, the line at
-  // the head of each group and the number on the buttons that show the filters are made of it.
+  // One list says what the filters have set (what-is-set.ts). The chips in the row with the count,
+  // the line at the head of each group and the number on the buttons that show the filters are
+  // made of it.
   // It is made anew when the form's query changes, and when a bonus card gets another name.
   private readonly asked = signal<SearchQuery>(this.query)
   private readonly bonusNow = this.store.selectSignal(({ app }) => app.bonusCards)
@@ -452,7 +453,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   }
 
   /**
-   * A chip over the list was pressed: its filter is taken off. The chip is gone with it, so the
+   * A chip of the row was pressed: its filter is taken off. The chip is gone with it, so the
    * keyboard goes to the chip that stands in its place now, or to the last one, or, with none
    * left, to the button of the row that shows the filters.
    */
@@ -465,7 +466,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
     }
     this.onQueryChange('chips')
     afterNextRender(() => {
-      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.results app-filter-chips .tag')
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.found app-filter-chips .tag')
       const next = chips[Math.min(index, chips.length - 1)] ?? this.rowToggle?.nativeElement
       next?.focus({ preventScroll: true })
     }, { injector: this.injector })

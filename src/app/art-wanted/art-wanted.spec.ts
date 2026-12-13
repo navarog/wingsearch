@@ -405,9 +405,10 @@ describe('the list', () => {
     it(`draws no sign with ${name} as the display, and none when the display changes`, () => {
       const tiles = draw({ assetPack: chosen })
       expect(fixture.nativeElement.querySelector('a')).toBeNull()
-      // A tile says its card's name, under the card, and no word of a sign.
-      expect(tiles.map(tile => text(tile)))
+      // A tile is named after its card, and says no word of a sign: no word stands in it beside the card.
+      expect(tiles.map(tile => tile.querySelector('mat-card').getAttribute('aria-label')))
         .toEqual(['Abbott\'s Booby', 'Acorn Woodpecker', 'American Golden-Plover', 'Short-Tailed Woodstar', 'Anatomist'])
+      expect(tiles.map(tile => text(tile))).toEqual(['', '', '', '', ''])
 
       store.setState(state({ displayedCards: CARDS, assetPack: chosen === PLATES ? SILHOUETTES : PLATES }))
       fixture.detectChanges()

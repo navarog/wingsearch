@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, COUNTER, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { watchThePage } from './page-watch'
+import { TODAY } from './languages-today'
 
 // The plate of a bird's page and the "Bird display" list (src/app/page-plate/, src/app/store/asset-packs.ts),
 // in the real build. The list says how the cards are painted, in the list of cards and on a card's
@@ -756,8 +757,8 @@ const misplaced = (page: Page) => credit(page).evaluate(caption => {
 // sizes: the credit's lines in the language's words (and marked as English where the language has
 // none), nothing wider than the plate's column, nothing cut, nothing on another thing, and every
 // line of the credit taking a press at its middle. A test a language, with two pages loaded.
-test('the site has eleven languages beside English, each with a language file in the build', () => {
-  expect(LANGUAGES.length).toBe(11)
+test('the site\'s languages beside English are the ones test/languages-today.json names, each with a language file in the build', () => {
+  expect([...LANGUAGES].sort()).toEqual(Object.keys(TODAY).sort())
   for (const language of LANGUAGES) expect(Object.keys(data(`i18n/${language}.json`).other).length, language).toBeGreaterThan(0)
   expect(CREDITS_OF[ROADRUNNER.id].edited, 'the Greater Roadrunner\'s plate was edited after the cut').toEqual(['background removed', 'edges softened'])
   expect(CREDITS_OF[RUFF.id].scene, 'the Ruff\'s painted scene was left out').toBe('removed')

@@ -469,6 +469,14 @@ strong[applink] {
 }
 
 @font-face {
+    // Cardenio Modern has no Greek letter, and neither has Amatic SC after it. The Greek letters of
+    // a name are Open Sans', as in Jost and Pangolin (the head of _fonts.scss says why and how).
+    font-family: CardenioModernBold;
+    src: url('assets/fonts/open-sans-greek-wdth75-400-normal.woff2') format("woff2");
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
     // Amatic SC Bold (Vernon Adams, Ben Nathan, Thomas Jockin; SIL Open Font License 1.1) is the
     // fallback for Cardenio Modern Bold, mainly for Cyrillic. It replaces Silici Strong, whose
     // licence could not be established. Credits and licences: src/assets/fonts/README.md.

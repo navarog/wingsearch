@@ -53,11 +53,18 @@ export const star = (page: Page) => group(page, 'wingspan').locator('button.pill
 /** The line under the fields of a range: what is wrong with what was typed, or that no card holds such a number. */
 export const rangeSays = (page: Page, of: 'points' | 'wingspan') => page.locator(`#${of}-say`)
 
-/** The chips of what is set, under the row with the count of cards, at the head of the list's column. */
-export const setChips = (page: Page) => page.locator('app-search section.results app-filter-chips button.tag')
+/**
+ * The rail of the chips of what is set: one line of them, in the row with the count of cards
+ * after Reset, or in a window narrower than 700px right under that row. It moves sideways where
+ * the chips are wider than it, and it draws no box while nothing is set.
+ */
+export const chipsRail = (page: Page) => page.locator('app-search .found app-filter-chips')
+
+/** The chips of what is set, in the row with the count of cards. */
+export const setChips = (page: Page) => chipsRail(page).locator('button.tag')
 
 /** A chip by its name, which is what it says and what a press does: "fish. Remove.", "not fish. Remove.". */
-export const setChip = (page: Page, says: string) => page.locator(`app-search section.results app-filter-chips button.tag[aria-label="${says}. Remove."]`)
+export const setChip = (page: Page, says: string) => chipsRail(page).locator(`button.tag[aria-label="${says}. Remove."]`)
 
 /** What the chips say, in their order. */
 export const chipsSay = (page: Page) =>
