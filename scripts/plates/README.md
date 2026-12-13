@@ -476,7 +476,7 @@ ground the site prints "The artist died more than 100 years ago" and after it a 
 those who drew it, who are the names of the credit's first line, and names the one of them who
 died last. A record can have a year of death for someone else as well: the author of the plate's
 book, where the scan's page names him in its Artist field. He is counted only where the record
-names no one who drew the plate, which is a credit that ends "and others" (the four plates of
+names no one who drew the plate, which is a credit that ends "and others" (the five plates of
 *Nederlandsche Vogelen*): there the line counts everyone the record has a year for. The import
 refuses a record whose line names anyone else (`last_counted()` in `import-plates.py`), and
 `test/plates.test.mjs` reckons the same for every record and for the site's file.
@@ -2710,7 +2710,7 @@ quotes no line of the print and says so:
 ```json
 "artist": "Ann Example",
 "notes": [{ "kind": "maker-line-unread", "where": "in the frame under the picture",
-            "readings": ["one word of about nine letters, not readable letter for letter", "a guess: one small sloping word"],
+            "readings": ["one word of about eight letters, not readable letter for letter", "a guess: one small sloping word"],
             "role": "author", "quotes": [{ "field": "Author", "words": "<the page's words that name Ann Example>" }] }]
 ```
 
