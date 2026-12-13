@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 623 plates: 586 birds and 37 hummingbirds; 503 are files of Wikimedia Commons and 120 are leaves of books at the Internet Archive. The scans of 40 of them are under a licence that asks for credit, 40 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 16 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 8 held to be looked at again. 368 credits name who the scan comes from.
+The pack holds 624 plates: 587 birds and 37 hummingbirds; 504 are files of Wikimedia Commons and 120 are leaves of books at the Internet Archive. The scans of 40 of them are under a licence that asks for credit, 40 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 16 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 8 held to be looked at again. 369 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -314,7 +314,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 492 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 493 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 21 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 40 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 47 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -1095,7 +1095,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 146 plates of that kind have had their scene taken away since (the
+  any plate was edited. 147 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1248,7 +1248,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and one more file of Wikimedia Commons, whose picture was cut on
   12 December 2026 ("The plate that came in after the answers of 12 December 2026: card 406", below), a row of that table too:
   the Little Egret (406);
-  it had a painted scene; six
+  it had a painted scene;
+  and one more file of Wikimedia Commons, whose picture was cut by
+  12 December 2026 ("The plate that keeps its scene inside an oval: card 61", below), a row of that table too:
+  the Canvasback (61);
+  it had a painted scene, and a part of it stays inside an oval that fades to nothing all round; six
   of the eighty-two others
   had no painted scene and are counted for their credits'
   words: the Red-Crowned Crane, which stood on bare paper, the Least
@@ -1474,6 +1478,7 @@ masks:
 | Brazilian Merganser (616) | the cut kept the scan's paper where the two legs close it in, a wedge between them, and specks of the print's small lettering under the left end of the mound: both are taken away by the masks of the bird and its mound, in two small regions round those places | background removed |
 | California Scrub-Jay (583) | the cut that left the scene out had left the painter's initials out with three rectangles, which cut the leaf above them in flat steps and took that leaf's narrow end and its stalk, and its box clipped the tip of a leaf at the top, lay on the tail's edge and ended the twig above its painted foot: the plate is cut again with a wider box, so that the leaf's tip, the tail's edge and the twig's foot are whole, the initials are taken away along the leaf's lower edge, round its narrow end and along its stalk, and the top is softened over the one leaf that the print's own frame cuts | recut, background removed, edges softened |
 | Canada Goose (60) | the plain cut kept the whole painted scene (reeds, bank and dark ground, up to the print's straight edges) and took the throat end of the standing goose's white cheek, with the head's outline there, for paper: the bird's own mask stands, which brings the cheek back whole, keeps a soft patch of the rock under its feet and takes away the rest of the scene, and with the scene the plate's second goose, which is drawn half hidden behind reed blades and cannot be parted from them; a small rest of a reed leaf stays at the throat, under the tip of the white cheek (about two pixels of the card) | background removed, edges softened |
+| Canvasback (61) | the plain cut kept the painted scene as a hard square, a bay with a far town, water, a rock and a bank, and took the pale sky for paper but for a ragged rest of cloud: the plate is cut again so that the sky is whole, and the scene then stays only inside one oval that is solid in its middle and fades to nothing all round, with the three ducks whole by their own masks; the swimming duck stays on its water, and what the print draws of it under the water, its legs and feet, stays with the water and fades with it; the bank between the legs of the duck at the left stays with that duck | recut, background removed, edges softened |
 | Chiloé Wigeon (618) | the sheet is a mount with two clippings, and the cut showed both and took the white faces, breasts and bellies of the lower clipping's two birds for paper: the recut takes the lower clipping, whose printed caption names its figures; the two birds are kept by their own mask with the two turfs they stand on, so that the painted water, the caption, a size mark and the clipping's edge go, and two small regions take away the paper between each bird's legs; those two regions clear the turfs' own pale washed ground between the legs, not scan paper, and end it in straight lines (about 2 pixels of the card each) | recut, background removed |
 | Clay-Colored Thrush (619) | the plain cut kept the painted wash round both birds, the sheet's second figure with the branch it sits on, a rock, stems, loose leaves and the two printed figure numbers: the card's bird is kept by its own outline, with the branch under its feet, which holds a leaf that lies in its fork behind the left leg, and the two leaves that grow from that branch, each by its outline, and with the drawn lines where two of these parts touch; the wash and everything else are taken away, all but one grey patch of the wash that shows through the branch's fork right of the left leg (about 17 by 7 pixels of the card's picture): the branch's outline holds it, and an outline that lets it go also lets go drawing of the leaf, of the branch and at the feet, so it stays and reads as a pale part of the branch; where the left leg crosses the branch a few pixels are half see-through; and the branch runs out softly at the right, where it goes on behind the twining stems | background removed |
 | Common Merganser (87) | the cut had taken the pale breast, the front of the neck, the white of the wing and the belly for paper, with the engraved lines that draw them (30% of the bird, the head hung by the nape): they come back from the bird's own mask, in the scan's own cream | background removed |
@@ -1991,18 +1996,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-489 of the 623 plates have a larger picture: 489 from the scan's own pixels and none
+490 of the 624 plates have a larger picture: 490 from the scan's own pixels and none
 enlarged by an upscaler. 134 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 118 that were edited after the cut and have no larger picture of their edit
-(133 of the 251 plates that were edited after the cut have the larger picture of their edit: "An
+(134 of the 252 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 36.3 MB (the card's pictures are 16.9 MB); the mean is 74 kB and
+Together the larger pictures are 36.3 MB (the card's pictures are 17.0 MB); the mean is 74 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2044,9 +2049,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 251 plates that were edited, 15 have a scan that gives no larger picture worth its file (cards
+Of the 252 plates that were edited, 15 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668 and 706), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 236 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 237 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2087,8 +2092,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and thirty-three edited plates
-have the larger picture of their edit, and the pack has 489). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and thirty-four edited plates
+have the larger picture of their edit, and the pack has 490). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2118,7 +2123,7 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and thirty-three larger
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and thirty-four larger
 pictures of edited plates, the pack's larger pictures are 36.3 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
@@ -3299,6 +3304,9 @@ and the Kelp Gull's (card 299).
 One more file of Wikimedia Commons had its picture cut on 12 December 2026, went through an edit
 after the cut and is told below ("The plate that came in after the answers of 12 December 2026: card 406"):
 the Little Egret's (card 406).
+One more file of Wikimedia Commons had its picture cut by 12 December 2026, went through an edit
+after the cut and is told below ("The plate that keeps its scene inside an oval: card 61"):
+the Canvasback's (card 61).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above).
@@ -4299,6 +4307,26 @@ One plate came into the pack on 13 December 2026, after it was answered on 12 De
 | Little Egret (406) | The page: the file's name "GouldBirdsEuropeIVLittle Egret.jpg" (the page gives the bird no other name, and the print's own lettering ties it); the credit is Edward Lear · The Birds of Europe · 1837. The print: under the picture, in spaced capitals, "LITTLE EGRET.", and under it "Ardea garzetta" with an author's short name in brackets (both readings, the letters sure); in the picture, at the lower left, on the ground, a name in small capitals with a year under it; under the picture's corners two very small lines, a draughtsman's at the left and a printer's at the right; by hand, in pencil, a number up the left margin. | edited after the cut (recut, background removed, edges softened): the table of "The edit", above, has its row |
 
 The Little Egret's plate: the plain cut lost the white bird with the toned paper and kept only its legs and feet on a strip of ground with grasses; the cut is made again with a lower threshold so that the pale sand under the feet stays whole, the bird stands by its own outline from the bill's tip to the claws (a mask from the style tool's own mask step, a model that only says where the bird is and draws nothing), the painted sky with a very small bird flying far off, the grasses behind the legs, the printed title, the signature on the ground and the pencil number are taken away, and a soft oval of the sand stays under the feet.
+
+### The plate that keeps its scene inside an oval: card 61
+
+One more bird that had no plate has one: the Canvasback (card 61), from a file of Wikimedia Commons that is not of the first import and was found by the bird's name. The cutter's plain cut was looked at on 12 December 2026, and it was answered that day that the scene round the birds be cut or blurred in the shape of an ellipse, so that it is no square. The plate then went through the three steps of "The edit", above, and the picture in the pack is the edited one.
+
+**The file of Wikimedia Commons.** The plate is a print of John James Audubon's *The Birds of America*: three ducks before a bay with a far town, one of them swimming. Its file page and its scan, the rendition 960 pixels wide, are in `fetched.tsv` as they were fetched on 11 December 2026, one row each. The record quotes under `read.name` the words of its page that give the card's scientific name, the category the page files the print under; it has a `grade` and none of the survey's readings. What the print itself is lettered with was read on the scan, which no script reads: it was read twice, and a piece of lettering stands in quotation marks below only where both readings give it letter for letter.
+
+**The print letters another name than the card's.** It is lettered Canvas backed Duck, and the card's bird is Aythya valisineria. The record has a note of the kind `name-tie-category` ("How a name is tied", above), which quotes the category the file's page files the print under, "Aythya valisineria (illustrations)", and nothing else: the credit says that the plate's page files it under the card's bird.
+
+| plate | what the page gives and the print is lettered with | what became of the cut |
+|---|---|---|
+| Canvasback (61) | The page: Author "John James Audubon (1785–1851)"; Date "between 1827 and 1838"; Source "University of Pittsburgh"; category "Aythya valisineria (illustrations)"; the credit is John James Audubon · The Birds of America · 1827–1838. The print: above the picture "PLATE CCCI" and a part number; under it the name in English, "Canvas backed Duck", with a name in Latin, a line that numbers the three figures and a line on the view behind them that were not read for certain; under the picture's two lower corners one line each in very small type, of who drew the plate and of who engraved, printed and coloured it. | edited after the cut (recut, background removed, edges softened): the table of "The edit", above, has its row |
+
+**The scene stays inside an oval.** One of the three ducks swims. By rule 7 of the style's rules ([style/RULES.md](style/RULES.md)) a swimming bird stays in its water, and the water stays inside an oval; by rule 3 a scene that must stay stays inside one ellipse. The three ducks fill the scene from side to side, so the oval is wider than the birds together and taller than a patch of ground may be: it is a ground of the kind `oval`, the record's one ground, and the tool's `ground` check holds it in the way rule 3 gives for an oval. The scene's edge is an ellipse that is solid in its middle and fades to nothing all round, the bottom too. The plate's row of the table of edited plates says what was done: the plain cut kept the painted scene as a hard square, a bay with a far town, water, a rock and a bank, and took the pale sky for paper but for a ragged rest of cloud: the plate is cut again so that the sky is whole, and the scene then stays only inside one oval that is solid in its middle and fades to nothing all round, with the three ducks whole by their own masks; the swimming duck stays on its water, and what the print draws of it under the water, its legs and feet, stays with the water and fades with it; the bank between the legs of the duck at the left stays with that duck.
+
+A first look, by eyes that had not made the plate, sent it back on 12 December 2026 for one thing: a strip of the swimming duck's black tail lay outside the bird's outline and let the ground show through. The plate got its one mend for that, one entry more in the bird's mask, 34 pixels of the scan. A second look passed it on 13 December 2026 and let pass what the row above names: the swimming duck's legs and feet, which the print draws through the water, fade with the water, and the bank between the left duck's legs stays with that duck. A third look, of 13 December 2026, found nothing else against the picture and left one question for a person: whether feet that the print shows through the water are the bird's or the water's. The plate is in the pack with that question open.
+
+**The record's word for the edit.** The record of the edit named its outcome `remove-background` when it was first written. Its operations are a new cut and a removed background, and the import takes an edit whose operations include a new cut under the outcome `recut` alone, so the record says `recut` (answered on 13 December 2026). Nothing else of the record changed for it, no operation, no mask, no box of the oval and no word of the reason, and the tool makes the picture and the larger picture with that word as it made them before, byte for byte. The credit's words follow the operations and not that word.
+
+**The day of the cut is not on record.** Nothing that came with the plate names the day on which the cutter made its picture. That picture is cut from the rendition, which was fetched on 11 December 2026, and it was there before the edit that a first look saw on 12 December 2026: it was made by 12 December 2026, and the lists that name the plates by the day of their cut name this one so.
 
 ## The American Bittern's wider scan
 

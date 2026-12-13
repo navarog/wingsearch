@@ -1277,3 +1277,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 406	page	https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIVLittle_Egret.jpg	2026-12-12T02:03:40Z	85392	fb11c46dba0484752076d00c7311aa67e7f8fab761dbf6475fc4b6aee8ac00c2
 406	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/GouldBirdsEuropeIVLittle_Egret.jpg/960px-GouldBirdsEuropeIVLittle_Egret.jpg	2026-12-12T02:03:46Z	113247	9ea400a6181e558ad35f1949514f76b112e24502e949a5b42168da1bd62bb3f0
 -	species	https://species.wikimedia.org/wiki/Egretta_garzetta	2026-12-12T02:06:32Z	114624	9f04674ada39ac6297bdc9bec46b102e3831e724927fdc162e6a08e0f9e9a190
+61	page	https://commons.wikimedia.org/wiki/File:301_Canvas_backed_Duck.jpg	2026-12-11T16:52:11Z	105990	fb3e10c1c8f13a742bd0d7a171411c141fdb2ba2ab9ac9d3b1be7c89de86a0c6
+61	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/301_Canvas_backed_Duck.jpg/960px-301_Canvas_backed_Duck.jpg	2026-12-11T16:57:13Z	143754	43befc74dc7693c426a9ee94b341ed952db912636024d64ea0e752c86e73ce60
