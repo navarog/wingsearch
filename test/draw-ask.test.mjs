@@ -13,6 +13,8 @@
 //   sign's first words are retired and stand nowhere.
 // - The place is one heading, its texts, one link that leaves the site and one button; the sign is
 //   one link that stays on the site; each tells the count its own name.
+// - The front README and the guide of scripts/ say of the sign what is so: its words, where it is,
+//   that the list has none, and that it opens a note on the site before the form.
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -215,14 +217,14 @@ test('every string is a row of the template and of every workbook, once, and a k
   }
 })
 
-test('this change writes no translation: every new row is empty in every language', () => {
-  for (const language of LANGUAGES) {
-    const { other } = JSON.parse(read(`src/assets/data/i18n/${language}`))
-    const translated = KEYS.filter(text => typeof other[text]?.Translated === 'string' && other[text].Translated.trim())
-    // A translator's later text is welcome: this holds only what the list itself brings.
-    assert.equal(list.translations, undefined, `${LIST} brings no translation`)
-    assert.ok(translated.length <= KEYS.length)
-  }
+test('the list of strings brings no translation, and the script writes none but what a list brings', () => {
+  // A translator's later text in a workbook is welcome, so no language file is held to an empty row
+  // here: what is held is that neither the list nor the script puts a translation into one.
+  assert.equal(list.translations, undefined, `${LIST} brings no translation`)
+  assert.deepEqual(Object.keys(list).sort(), ['about', 'retired', 'strings'], `${LIST} holds its note, its strings and the retired ones, and nothing else`)
+  // The script writes into a workbook's translation cells from one place, the list's own block.
+  const script = read(SCRIPT)
+  assert.deepEqual([...script.matchAll(/\.get\('translations'/g)].length, 1, `${SCRIPT} reads translations from the list's block alone`)
 })
 
 test('the sign\'s first words are retired: in no workbook, no language file, no translation memory and no file of the app', () => {
@@ -238,6 +240,44 @@ test('the sign\'s first words are retired: in no workbook, no language file, no 
     for (const file of [...filesUnder('i18n/tm'), ...filesUnder('src/app'), ...filesUnder('tools')].filter(file => /\.(jsonl|ts|html|mjs)$/.test(file)))
       assert.ok(!read(file).includes(text), `${file} still says "${text}"`)
   }
+})
+
+test('the front README and the scripts\' guide say of the sign what is so: its words, under the card of a bird\'s page, none in the list, and the note it opens', () => {
+  const front = read('README.md')
+  const bullets = front.split('\n').filter(line => line.startsWith('- **Would you draw a bird?**'))
+  assert.equal(bullets.length, 1, 'README.md has one bullet on the sign that asks for hand-made art')
+  const [bullet] = bullets
+  // The sign's words as the app has them, between quotation marks, and none of the words it had before.
+  assert.ok(bullet.includes(`"${words.SIGN_WORDS}"`), `README.md does not give the sign's words as ${WORDS} has them: "${words.SIGN_WORDS}"`)
+  // Where the sign is: on the bird's page, under its card, and not in the list.
+  assert.match(bullet, /the bird's page has a small sign under its card/, 'README.md does not say that the sign is under the card of the bird\'s page')
+  assert.match(bullet, /The list has no sign\./, 'README.md does not say that the list has no sign')
+  assert.doesNotMatch(bullet, /in the list and on the bird's page|its silhouette carries/, 'README.md still puts the sign into the list or onto the silhouette')
+  // What the sign does: it opens a note on the site, and one link leads on from there to the form.
+  assert.match(bullet, /The sign opens a short note on the site/, 'README.md does not say that the sign opens a note on the site')
+  assert.match(bullet, /from there one link leads to the form/, 'README.md does not say that the form is one link further')
+  assert.doesNotMatch(bullet, /\bIt leads to the form\b/, 'README.md still says that the sign leads to the form')
+  assert.ok(bullet.includes('(CONTRIBUTING.md#sending-your-own-picture)') && bullet.includes('(src/app/art-wanted/art-wanted.json)'))
+
+  const guide = read('scripts/README.md')
+  assert.match(guide, /has a sign under the card that asks for hand-made art/, 'scripts/README.md does not say where the sign is')
+  assert.doesNotMatch(guide, /carries a sign on its silhouette/, 'scripts/README.md still puts the sign onto the silhouette')
+
+  // No guide for readers still gives the words the sign had. (CLAUDE.md names them once, where it says that they are retired.)
+  for (const file of ['README.md', 'scripts/README.md', 'CONTRIBUTING.md', 'e2e/README.md', ...filesUnder('docs').filter(name => name.endsWith('.md'))])
+    for (const text of RETIRED)
+      assert.ok(!read(file).includes(text), `${file} still gives the sign's words as "${text}"`)
+  const retiredInGuide = read('CLAUDE.md').split('\n').filter(line => RETIRED.some(text => line.includes(text)))
+  assert.equal(retiredInGuide.length, 1, 'CLAUDE.md names the retired words once')
+  assert.match(retiredInGuide[0], /are retired/)
+
+  // The reading is tried on the bullet as it was, and on one with the old words in the new sentence.
+  const before = '- **Would you draw a bird?** Where no free painted plate was found for a bird, its silhouette carries a small sign in the display '
+    + '"Historical plates", in the list and on the bird\'s page: "Draw this bird for Wingsearch?". It leads to the form a hand-made picture is sent with.'
+  assert.ok(!before.includes(`"${words.SIGN_WORDS}"`))
+  assert.match(before, /in the list and on the bird's page|its silhouette carries/)
+  assert.match(before, /\bIt leads to the form\b/)
+  assert.ok(!bullet.replace(`"${words.SIGN_WORDS}"`, `"${RETIRED[0]}"`).includes(`"${words.SIGN_WORDS}"`))
 })
 
 test('the translators\' guide has a line for each string and says to promise nothing the English does not', () => {

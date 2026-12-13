@@ -748,6 +748,7 @@ where the card's place holds the card alone and is no positioned box,
 and where the sign is gone once the players' file has a picture of the bird;
 the place opened by the page while the address names it and closed when it does not,
 the keyboard handed back to the sign,
+and on a page without a sign to the page's own dialog where nothing of the page has it,
 and no place opened by a page that the daily puzzle opens over itself;
 and a card that is drawn by itself,
 as the daily puzzle draws one,
@@ -1557,6 +1558,12 @@ with no translation brought;
 the sign's first words to standing in no workbook,
 no language file,
 no translation memory and no file of the app;
+the front README's bullet on the sign and the guide of `scripts/` to the sign as it is:
+its words as the app has them,
+under the card of a bird's page,
+none in the list,
+and a note on the site before the form,
+with the words the sign had in no guide for readers;
 `i18n/README.md` to telling translators of each row;
 the place's template to one heading,
 one link that leaves the site,
@@ -3215,6 +3222,8 @@ that address with a view after the card's number;
 the address for a bird with a plate,
 whose place lacks its first sentence,
 for a visitor who chose the silhouettes,
+each with the keyboard on the page's own dialog once the place has closed,
+where Page Down scrolls the page and Tab comes to the page's bar,
 for a bonus card,
 which shows the card and no place,
 and for a number that is no card,
@@ -12980,7 +12989,12 @@ It is shown to a visitor whose display is the historical plates, on the bird's p
     An Enter that is held on "Close" presses it once (`enterPressesOnce()`).
     While the place is open Escape is the place's, and the next Escape leaves the card.
   - **The keyboard goes to the place when it opens and back to the sign when it closes**, and Tab stays inside the place while it is open.
-    Where the page has no sign, as on the page of a bird with a plate, the keyboard goes back to what had it before the place opened.
+    Where the page has no sign, as on the page of a bird with a plate, a control of the page that had the keyboard before the place opened has it again.
+    Where nothing of the page had it,
+    which is a place that was opened by its address while the page was opening,
+    the page's own dialog takes it,
+    as when a page opens (`showPlace()` in `BirdCardDetailComponent`).
+    Left to the dialog that closes, the keyboard was on the document behind the page there: Page Down scrolled nothing, and Tab went on to the band of the list.
   - **It scrolls by itself where it is taller than the window.**
     Its height limit is a length of the window (`calc(100dvh - 24px)`).
     Material hands the limit down to what scrolls with `max-height: inherit`,
