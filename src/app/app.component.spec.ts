@@ -12,7 +12,6 @@ import { MatInputModule } from '@angular/material/input'
 import { MatSelectModule } from '@angular/material/select'
 import { MatTooltipModule } from '@angular/material/tooltip'
 import { NoopAnimationsModule } from '@angular/platform-browser/animations'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { Title } from '@angular/platform-browser'
 import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
@@ -606,7 +605,7 @@ describe('AppComponent with the search form drawn', () => {
     TestBed.configureTestingModule({
       imports: [
         RouterTestingModule, NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
-        MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule, MatSelectModule, MatTooltipModule, NgxSliderModule,
+        MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule, MatSelectModule, MatTooltipModule,
       ],
       declarations: [AppComponent, SearchComponent, TranslatePipe, ...WORDS],
       providers: [
