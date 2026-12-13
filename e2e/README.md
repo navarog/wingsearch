@@ -2465,8 +2465,10 @@ In a window narrower than 1080px the open filters stand in the list's place,
 where a card that is not drawn paints no bird and a list that is not drawn takes no cards,
 so a test that has looked at the field or made a choice there shows the list again before it looks at the cards.
 With nothing chosen,
-every card of the list's first page whose bird has a plate is painted with it and prints its beak direction,
-and every other card keeps its silhouette;
+every card of the list's first page whose bird has a plate is painted with it,
+every other card keeps its silhouette,
+and no card of that page draws a beak mark,
+which a card of the list draws only while a beak filter is on;
 each picture is asked for once,
 no credits file and no larger picture is asked for by the list,
 nothing has opened,
@@ -2483,7 +2485,8 @@ the pack's note opens when it is chosen,
 under the pack's name.
 With nothing chosen,
 in English and in German,
-the Common Grackle shows its plate (loaded from the site itself) with the printed beak direction beside it,
+the Common Grackle shows its plate (loaded from the site itself) with no beak mark in the list,
+the card of its page draws the printed beak direction,
 and its page shows the plate whole in a place of its own with the credit under it:
 one line names the library the scan comes from and the source,
 whose name is the link to the scan,
@@ -2597,6 +2600,7 @@ The test waits until the page is shown before it hits anything: a page holds bac
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
+Both are cards of the list, which draws the marker only while a beak filter is on, so each test opens the list at an address with a beak filter that lists its bird.
 A choice of the silhouettes is stored and is the next visit's display,
 the plates chosen again take the stored choice away,
 and a stored choice of the plates or of Robbie's birds is kept and shown;
@@ -2620,7 +2624,7 @@ which stands in the foot of the filters,
 the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not among the filters),
 the three options,
 the note of Robbie's birds with Close,
-the cards of the list's first page that show a plate and the printed-direction marker on each,
+the cards of the list's first page that show a plate (no beak filter is on in the walk, so none draws its beak mark: `beak-mark.spec.ts` presses that mark on a first visit),
 the page's plate,
 the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
@@ -2791,14 +2795,15 @@ the plate must be there with its credit,
 line for line as the build's file of credits gives it,
 with the link to the scan's page opening a tab of its own and the button "Plate credits";
 the card on the page must be painted as the visitor's display has it,
+with the one beak mark the card of a page has whatever it is painted with,
 and the plate must stand under the card,
 in the page's container "Bird":
 at 1280px in a column of its own to the right of the fan art,
 and on a phone after the fan art.
-For the three whose display is the plates (the two who chose nothing and the one whose stored pack is gone) the card is painted with the plate and prints its beak direction,
+For the three whose display is the plates (the two who chose nothing and the one whose stored pack is gone) the card is painted with the plate,
 the list behind the page paints its cards with plates,
 and every picture of the pack that was asked for is the picture of a bird that has a plate.
-For the two who chose another display the card is the silhouette or Robbie's drawing without the printed beak a card has under a plate;
+For the two who chose another display the card is the silhouette or Robbie's drawing;
 of the pack the page must ask for the credits,
 the boxes and that one picture,
 and the list behind it must paint no card with a plate and ask for nothing more.
@@ -2861,15 +2866,13 @@ One test is about the sentence that ends a bird's credit, "The beak icon shows t
 It opens the build's first bird with a plate that faces one way and the first that faces neither way,
 for a visitor who chose the silhouettes:
 the card of the first has its beak icon under the eggs,
-the card of the second has none,
+the card of the second has both icons,
+struck through,
 both credits say the sentence,
-and the second page says the direction among the tiles of the card in words,
+and the second page says the direction among the tiles of the card in words as well,
 in words for a screen reader.
-For a visitor who chose nothing the second bird's card must print both icons, struck through, under its picture.
-For a visitor who chose the silhouettes the credit speaks of an icon that such a page does not draw:
-that is known,
-the sentence is a row of the translators' sheets,
-and the test pins what the page does until the site's owner has ruled.
+For a visitor who chose nothing the second bird's card must draw the same mark: both icons, struck through.
+(While the page's card of a silhouette drew no icon for a bird that faces neither way, the credit spoke there of an icon the page did not draw, and this test pinned that.)
 The link leaves the site,
 so that test opens a browser profile of its own in which every address of another host is answered by the test,
 as the licence's link is followed in `plates-licence.spec.ts`:
@@ -2914,7 +2917,7 @@ with the plate of a bird that has one,
 no card that is far may be,
 and the pictures that were asked for must be exactly the pictures of the painted cards,
 each once.
-A card that waits must be whole but for its bird, and a card must print its beak direction exactly where it shows or will show a plate.
+A card that waits must be whole but for its bird, and no card may draw a beak mark, painted or waiting, because no beak filter is on.
 At 1280x800 the list stands beside the open filters, where its first page is five rows of four cards: the first four rows are near and the fifth is far.
 The three other sizes have more cards that are far.
 A card that stands within 40px of the line between near and far is asked nothing of, because the page settles while it loads.
@@ -2928,6 +2931,122 @@ and no picture may be asked for twice.
 A visitor who chose the silhouettes must be asked to wait the same way and must be sent no plate.
 And a page that is told it goes to paper (`beforeprint`) must paint every card that still waits, without a scroll.
 A test of another spec that reads the picture of a tile brings the tile near first.
+
+[beak-mark.spec.ts](beak-mark.spec.ts) is about a card's beak mark, the small picture of the direction the printed card's beak points (`.beak` in `src/app/bird-card/bird-card.component.html`).
+A card of the list draws it only while a beak filter is on, the card of a bird's page always, and the card the daily puzzle reveals never.
+It finds its birds in the card data by what they are (a count of eggs, a facing, a plate or none) and names none.
+Most tests run for a visitor who chose nothing, whose cards are painted with plates, and for one who chose the silhouettes.
+With no beak filter no card of the list may draw a mark: on the first page, after two more pages and in a list of hummingbirds.
+With a filter on every bird and hummingbird card of the list must draw exactly one,
+with the icons of its printed direction,
+and no bonus card any:
+with the left beak alone,
+the right beak alone and neither way by their tiles,
+by the address of each of the three,
+and by a search that is read as a sentence (`birds facing left`),
+whose chip the test waits for.
+A tile of the filters is found by what it is called (`tile` of `filter-controls.ts`: its name also says what it is set to),
+it is pressed with the filters open,
+and the list is brought back after it (`showList`):
+in a window narrower than 1080px the open filters stand in the list's place,
+where the list is not drawn and takes no cards.
+A card that still waits for its picture must draw its mark all the same (in a window 1280x450 and on the phone, where cards of the first page are far from the screen).
+A card with two birds that face left must show one beak, a card that faces both ways both, and a card that faces neither way both, faint, under a stroke that is not faint and at least 2px thick.
+The marks must go at a second press on the tile that is on,
+at Reset,
+when the chip that a beak has above the list is pressed,
+when the chip of a sentence's beak is removed and when Back leads to a view without the filter,
+and must be there again when the filter is pressed on again and at Forward;
+a mark that the test put on the window before the first press must still be there at the end,
+so nothing was loaded again.
+For each count of eggs from none to six the mark of a card of the list is measured, on a bird with a plate for both visitors.
+On the desktop it is measured twice,
+because the list's cards have two sizes there:
+beside the open filters,
+as the page opens,
+where the card is 330.9px high,
+and across the page with the filters hidden,
+where it is 307.1px high.
+Each time it must be so:
+one mark,
+the last thing of the left column,
+its height 2.7% of the card's height,
+to half a pixel,
+which is the share the page's mark had of the page's card at 1280x800 when the size was settled,
+under the eggs for up to four eggs (under the points on a bird without an egg) and beside the last row of eggs for five and six,
+clear of the eggs,
+the nest,
+the points,
+the wingspan and the power band,
+and in the same box with a plate and with a silhouette.
+(In a list of one column,
+a window 320 to 329px wide,
+the mark of a bird without an egg and the box of the line its points stand on share 0.2 to 0.7px,
+where nothing drawn touches:
+the test's two sizes have no such list.)
+On the tallest cards of a list with more than one column the mark of a bird with six eggs must stand beside the eggs as well:
+with two cards across in a window 494px wide,
+on the phone,
+and with four across beside the open filters in a window 1399px wide,
+on the desktop.
+There the test also reads where the mark would end under the eggs,
+with the class of its place beside the eggs taken off for the measure:
+at the power band's top,
+to half a pixel,
+or above it by less than 2px (it was 0.4px and 1.1px above when the test was written).
+The mark has its one place in every list with more than one column, so a rule for a card of the list that goes by a lower height than 400px turns the test red.
+On a bird's page the mark must stand where the page's card of a silhouette had it before a card of the list had such a mark,
+and be as large:
+16px high,
+at the left column's edge,
+9.6px under the lowest egg at 1280x800 and 8.42px on the tests' phone,
+two icons 36.46px wide.
+Those numbers were measured on the build before,
+on the page as it is since a card's page is a bar,
+a head and its containers,
+which the test's comment says,
+and on that build the test fails only at the mark's title,
+which is checked last and softly for that reason.
+The page's card is 395 to 624px high by the window's width and its mark is 16px on each, so the two sizes of that test say nothing of the cards between them.
+At eight widths of window,
+a test a width and a visitor (320, 360, 380 and 385px on the phone, 761, 860, 920 and 935px on the desktop),
+five marks are measured on their pages:
+of a bird with five eggs and of one with six,
+each with a plate,
+of a bird with three rows of eggs that faces neither way,
+and of two birds that face both ways,
+the one with three rows of eggs and the one with the most eggs of the others.
+Each must be 16px high and on one line, end at or above the power band, to half a pixel, and touch neither an egg, the nest nor the wingspan.
+Which place it must have is asked of the card's own height.
+On a card of at most 480px the mark of a bird with three rows of eggs must stand right of the left column,
+on the line of the last row of eggs:
+its foot 1.6px under the eggs' feet,
+which is how an icon of a text hangs under its line.
+On a higher card, and for a bird with fewer eggs on every card, it must stand in the column's place under the eggs.
+The page's card is low in a window up to 381px wide and in one of 860 to 925px, where it stands beside what the card says.
+The windows of 380 and 385px, and of 920 and 935px, are on either side of that height, with cards of 478 and 485px and of 477 and 486px.
+At 761px the card stands alone and is as large as it gets, 624px high, and 860px is the narrowest window in which it stands beside what it says, 441px high.
+The test says which windows have a low card.
+Before a low card had its rule the mark of such a bird ended 4px inside the band at 320px wide,
+and the two icons of a bird that faces both ways stood on two lines in a window under 351px wide,
+the second of them in the band.
+The page of a bird that faces neither way must draw both icons under a stroke with a plate and with a silhouette,
+a hummingbird's page its mark with either,
+and a page's card its mark whatever filter the list behind it has:
+a test for each of the two visitors.
+The card the daily puzzle reveals must draw no mark, after a visit to the list with a beak filter on and on a visit that begins at the puzzle, and the page that card opens must draw one.
+On a first visit, at 1280x800, 1000x800 and 390x844, a press at the middle of a mark must land on its card and open the card's page, and Tab through the list must stop on no mark.
+After a card Tab must come to the next card, or first to the card's own sign that asks for hand-made art, which is a link after the card in its tile.
+A card that carries that sign is tried by itself: the bird with the most eggs of those that carry it and face left or right, by the list of those birds and the card data.
+Its sign,
+with the ring the keyboard draws round it,
+must lie clear of its beak mark,
+and a press at the mark's middle must be the card's:
+in the list with a beak filter on,
+on the bird's page,
+and on that page in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
+where a mark that stands beside the eggs must stand under the sign.
+And with a beak filter on, at 320x568, 390x844 and 1280x800, every card of the list must be the size it is without the filter, every mark whole inside its card, and the page no wider than its window.
 
 [art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
 a link on the silhouette of a bird for which no free painted plate was found,
@@ -3862,7 +3981,7 @@ and by one whose stored choice is the plates:
 the game asks for no file of the plates' credits,
 the reveal's card is painted with the plate's file,
 loaded,
-and prints the beak's direction under it as a tile of the list does,
+and draws no beak mark,
 a guessed bird that has a plate is drawn with it and one that has none as a silhouette,
 and the reveal's card opens the page where the plate has its credit.
 With `localStorage` refused the game is played and the page says nothing can be kept.

@@ -661,7 +661,7 @@ with what the note gives where a language puts it;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
-the printed beak direction on a card that shows a plate,
+the printed beak direction on a card that shows a plate once the card is told to draw it,
 the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
@@ -694,10 +694,35 @@ the cards that are drawn together looked at once,
 a card far down the page told when the page is scrolled to it,
 a wait that was ended,
 every waiting card told when the page goes to paper,
-a bird's and a hummingbird's card that paint no bird while they wait and print their beak direction all the same,
+a bird's and a hummingbird's card that paint no bird while they wait and draw their beak mark all the same where they are told to,
 a card of the list's first screen painting its bird in the turn it is drawn in,
 a card that is not the list's painting its bird at once,
 and a card that follows a change of the display once it paints.
+`src/app/bird-card/beak-mark.spec.ts` holds a card's beak mark to its one rule (see "Beak direction" under "The historical plates"):
+the one fact that a beak filter is on,
+through the real reducer,
+for the left beak alone,
+the right beak alone and neither,
+for a search that was read as a sentence that sets a beak,
+and no again once both beaks are on,
+for a sentence that sets none and for a sentence whose chip is removed;
+a card that is not told to draw the mark,
+which draws none whatever it is painted with and reads nothing of the search itself;
+a card that is told to,
+which draws one,
+the last thing of its left column,
+with a plate,
+a silhouette and a drawing of Robbie's alike;
+every bird's printed direction,
+with both icons under a stroke for a bird that faces neither way,
+and never the direction of the Fan Art Pack's card;
+the cards with five or six eggs,
+whose mark may stand beside the eggs;
+the mark's title and that it is no control;
+a hummingbird's card;
+and the list,
+with the real cards,
+handing the fact to every bird and hummingbird card and taking it back on the cards that are there.
 `src/app/art-wanted/art-wanted.spec.ts` holds the sign that asks for hand-made art (see "The sign that asks for hand-made art"):
 which cards carry it,
 a card of the list that has no plate,
@@ -2214,7 +2239,7 @@ and the view in the address (a reload, a copied address in a second browser, Bac
 and the historical plates (with nothing chosen,
 in two languages:
 the plate on a bird that has one,
-with the printed beak direction,
+with no beak mark on a card of the list and the printed beak direction on the card of the bird's page,
 and the silhouette on every other card of the list,
 nothing opened and nothing stored,
 the "Bird display" field saying "Historical plates",
@@ -2358,8 +2383,8 @@ the link to its scan and "Plate credits" taking a press at the middle,
 the link and the button then pressed,
 and no cookie written;
 a bird that faces neither way,
-whose card has no beak icon for a visitor who chose the silhouettes while its credit speaks of one,
-and has both icons struck through for a visitor who chose nothing;
+whose card has both beak icons struck through for a visitor who chose the silhouettes and for one who chose nothing,
+as its credit speaks of the icon for both;
 and in every other language of the site,
 for a visitor who chose the silhouettes,
 the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
@@ -2953,6 +2978,57 @@ each asked for once,
 and moving no card;
 a visitor who chose the silhouettes asked to wait the same way and sent no plate;
 and a page on its way to paper painting every card that still waits.
+`e2e/beak-mark.spec.ts` holds a card's beak mark on the build (see "Beak direction" under "The historical plates"),
+for a visitor who chose nothing and for one who chose the silhouettes:
+no mark on any card of the list while no beak filter is on,
+after two more pages of the list and among the hummingbirds too;
+one mark on every bird and hummingbird card,
+showing the printed direction,
+with the left beak alone,
+the right beak alone and neither,
+by their tiles,
+by an address and by a sentence that is read as a beak filter,
+on a card that still waits for its picture as well;
+`LL` as left,
+`LR` as both and `N` as both icons faint under a stroke;
+the marks gone without a reload at a second press on the tile that is on,
+at Reset,
+at the filter's chip above the list,
+when the sentence's chip is removed and at Back,
+and there again when the filter is on again and at Forward;
+the mark's place and size in the list for every count of eggs from none to six,
+at 390x844 and at 1280x800,
+there beside the open filters and across the page with the filters hidden,
+under the eggs up to four eggs and beside the last row of eggs for five and six,
+in the same box on a card with a plate and on one with a silhouette,
+at the share of the card's height that the page's mark has;
+the mark of a bird with six eggs beside the eggs on the tallest cards of a list with more than one column as well,
+in a window 494px wide and beside the open filters in one of 1399px,
+where it would have its room under the eggs;
+on a bird's page the mark where the page's card of a silhouette had it and as large,
+by numbers that were measured on the build before and are in the test's comment,
+with a plate and with a silhouette,
+both icons under a stroke for a bird that faces neither way,
+a hummingbird's mark with either,
+and a page's mark whatever filter the list behind it has;
+on a bird's page at eight widths of window from 320 to 935px,
+the mark of a bird with five or six eggs ending above the power band,
+beside the last row of eggs on a card of at most 480px and under the eggs on a higher one,
+and the two icons of a bird that faces both ways on one line;
+no mark on the card the daily puzzle reveals,
+and one on the page that card opens;
+on a first visit at 1280x800,
+1000x800 and 390x844,
+a press on a mark opening its card's page and Tab stopping on no mark,
+with the sign that asks for hand-made art as the one stop between two cards;
+a card that carries that sign with the sign clear of its beak mark,
+in the list with a beak filter on and on the bird's page,
+on a low card of the page too;
+and with a beak filter on,
+at 320x568,
+390x844 and 1280x800,
+no card of the list another size than without,
+no mark cut off and the page no wider than its window.
 `e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
 the page on a plain ground in the page's ink and on no picture;
 a card's name and the line after the last card standing on the ground itself,
@@ -8607,9 +8683,9 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   **With nothing chosen that display is the historical plates** (see "The display a visitor starts with"):
   a row shows the plate of a guessed bird that has one,
   cut to the card,
-  and the reveal's card is painted with the day's bird's plate where it has one and prints the beak's direction under it,
-  as a tile of the list does,
-  without the plate's credit:
+  and the reveal's card is painted with the day's bird's plate where it has one,
+  as a tile of the list is,
+  with no beak mark (see "Beak direction" under "The historical plates") and without the plate's credit:
   the credit is on the bird's page,
   which the card opens.
   The puzzle itself never asks for `plates.json`.
@@ -12392,8 +12468,8 @@ Until December 2026 it was the silhouettes, and the plates were a pack to be cho
   where no language had translated it.
 - **The link previews are still the silhouettes** (see "A real page for every card"), and the page of a bird still shows its plate whole to every visitor (see "A bird's page").
   The card on that page is painted with the plate for a visitor who has chosen nothing,
-  with the printed beak direction under it,
-  so the credit's sentence about the beak icon is about an icon that visitor's card has (see "Beak direction" under "The historical plates").
+  and draws its beak mark under its eggs whatever it is painted with,
+  so the credit's sentence about the beak icon is about an icon every visitor's card has (see "Beak direction" under "The historical plates").
 
 ### A card of the list asks for its picture when it is near
 
@@ -12418,7 +12494,7 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
 - **Only the list says so**: `[artWhenNear]="true"` on the two cards in `display.component.html`.
   The card of a bird's page, of the daily puzzle's reveal and of a link's preview picture is handed no such wish and paints its bird at once.
 - **A card that waits has no picture at all**, so the browser asks for nothing.
-  Everything else of the card is drawn: its name, its numbers, its symbols, and the printed beak direction of a card that will show a plate.
+  Everything else of the card is drawn: its name, its numbers, its symbols, and while a beak filter is on its beak mark.
   The bird is a background of the card, so its arrival moves nothing.
 - **Once it is told, a card paints for good** and follows the chosen display from then on; a card that is taken out of the list ends its wait.
 - **It holds for every display**: the silhouettes and Robbie's birds wait the same way.
@@ -13084,33 +13160,111 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and neither has the American Bittern's,
   whose record is of a wider scan than the one the survey read (it called that one the card's way).
   The beak filter and the bonus cards count the printed direction.
-  So every card that shows a plate,
-  whatever the reading says,
-  also shows the printed direction as a beak icon under the picture,
-  beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
-  in the grid and on the card of the bird's page,
-  and the credit under the page's plate says so in words.
-  **That sentence of the credit is about a card that is painted with the plate, and the page's plate is shown to every visitor.**
-  The card of a visitor who has chosen nothing is such a card, and for that visitor the sentence is true of every bird.
-  The card of a visitor who chose the silhouettes or Robbie's birds shows no plate,
-  so it has the beak icon a card on its page always had,
-  under the eggs,
-  and that icon is drawn for a beak that faces left,
-  right or both.
-  On the pages of the birds that have a plate and whose beak faces neither way such a visitor's card then draws no beak icon (21 birds when they were counted on 8 Dec 2026),
-  and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
-  the direction is one of the tiles of "The card in words".
-  The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
-  It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
-  The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
-  `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
-  It is not under the eggs,
-  where the beak icon of a card on its page goes when it shows no plate:
-  a bird with five or six eggs fills that column,
-  and in the grid the marker ran 6px into the power band on the plates of such birds (40 when it was measured).
-  The strip it stands in is free on every plate because the cutter lays each one out in the same box of the card canvas,
+  So a card can draw the printed direction as a beak mark,
+  whatever the reading says and whatever picture the card is painted with:
+  one icon for a beak that faces left or right (`LL` counts as left and only left, `LeftBeakDirections`),
+  both for one that faces both ways,
+  and both icons,
+  faint,
+  under a stroke for a bird that faces neither way.
+  **One rule says when a card draws it, and the rule is the same for a plate, a silhouette and a drawing of Robbie's** (answered on 12 December 2026).
+  The card of a bird's page always draws it, and so does the card of a hummingbird's page.
+  A card of the list draws it only while a beak filter is on.
+  The card the daily puzzle reveals never draws it.
+  Until then a card drew the mark wherever it showed a plate,
+  in the list as well,
+  larger and beside the eggs,
+  and a card that showed a silhouette drew a mark on its page alone,
+  and none there for a bird that faces neither way.
+  **"A beak filter is on" is one fact of the store** (`beakFilterOn()` in `app.interfaces.ts`):
+  the search's two beaks are not both on,
+  which is one beak alone or neither,
+  and in the filters the tile for left,
+  for right or for neither way that is on,
+  however it came to be so (a tile, an address, Back),
+  or the search was read as a sentence that sets a beak.
+  A sentence moves no control and leaves the stored query alone (see "Reading a search as a sentence"), so its reading says it: `Understood.beak`, which `searchSentence` sets.
+  The list reads the fact once and hands it to its bird and hummingbird cards (`[showBeakDirection]` in `display.component.html`), and no card asks the store for it.
+  So the marks come and go with the filter,
+  on the cards that are there and with no reload:
+  by a second press on the tile that is on,
+  by the filter's chip above the list,
+  by Reset,
+  by a sentence's chip that is removed and by Back.
+  **The mark is one element, the last of the card's left column, directly under the eggs** (`.beak` in `bird-card.component.html`), and under the points on a bird without an egg.
+  On a page it is as large as the mark of a page's silhouette card always was, 16px, the text size the card is handed there, and stands where that mark stood.
+  It has no size of its own there on purpose: a link's preview picture copies the page's card with the text size it inherits (see "A real page for every card").
+  On a card of the list it is 2.7% of the card's height (`2.7cqh`).
+  In a window 1280px wide that is 8.9px on the list's card beside the open filters, which is 330.9px high, and 8.3px on its card across the page, with the filters hidden, which is 307.1px high.
+  That share is what the page's mark had of the page's card at 1280x800 when the size was settled (16px of 592.8px).
+  The page's card is 624px high there since a card's page has its new look, of which 16px are 2.56%.
+  **Three rows of eggs fill the column of a card of the list.**
+  Under five or six eggs the mark would end inside the power band on most cards of a list with more than one column:
+  by 6.9px on the lowest of them,
+  232.9px high in a window 990px wide,
+  and in a window 1280px wide by 2.8px across the page and by 1.5px beside the open filters.
+  So on those cards, 74 of the 707 birds, the mark stands beside the last row of eggs, right of the column, at the same size (`.beak.beside`), wherever the card is at most 400px high.
+  That is every card of a list with more than one column, which the list has in every window from 330px wide: the tallest such card is 376.6px high, beside the open filters in a window 1399px wide.
+  **On the tallest of those cards the mark stands beside the eggs although it would have its room under them** (answered on 13 December 2026).
+  Under the eggs it would end at the band's top to half a pixel, or above it, and beside them its place does not change inside one step of the grid.
+  They are the cards of a list of two columns in a window 473 to 494px wide,
+  347.8 to 364.0px high,
+  where the mark under the eggs would end from 0.5px inside the band to 0.4px above it,
+  and the cards beside the open filters in a window 1323 to 1399px wide,
+  347.5 to 376.6px high,
+  where it would end from 0.5px inside the band to 1.1px above it.
+  In a window 320 to 329px wide the list is one column of cards over 470px high, and the mark has its room under the eggs there, 10.8px of it and more.
+  **A page's card is 395 to 624px high, and its mark is 16px on every one of them.**
+  Under three rows of eggs that mark ends above the power band only on a card over 480px high:
+  by 0.57px at 480.2px,
+  by 1.18px on the 491px card of a phone 390px wide and by 13.4px on the 624px card of a wide window.
+  On a lower card it would end inside the band, by 0.3px at 465px and by 4px at 395px.
+  So on a page's card of at most 480px (`:host-context(.card-page)`),
+  which is a window under 382px wide,
+  where the card is 88% of what the page's container "Card" holds,
+  or one of 860 to 925px,
+  where the card stands beside what it says in a column of 38%,
+  the mark of a bird with five or six eggs stands beside the last row of eggs as well:
+  one row of eggs higher,
+  on that row's line,
+  and right of the column,
+  15 to 24px above the band.
+  On every higher card of a page it stands under the eggs, as it does for every other bird on every card of a page.
+  The two sizes of the browser tests have page cards of 491 and 624px, and a link's preview picture copies a card of 570px.
+  **The two icons of a bird that faces both ways stay on one line** (`white-space: nowrap`).
+  They are 36.5px wide at the page's size and the left column of a card under 281px wide is narrower:
+  on a second line they reached into the band,
+  by 9px under two rows of eggs and by 28px under three,
+  on such a bird's page in a window under 351px wide.
+  On one line they reach past the column's edge on such a card, to 21.4% of the card's width at the most.
+  The strip beside the eggs is free on every plate because the cutter lays each one out in the same box of the card canvas,
   which the card paints down to 62.3% of its height while the row ends at 69.7%;
-  a plate drawn outside that box would run under the marker.
+  a plate drawn outside that box would run under the mark.
+  It is free under the two drawings of Robbie's that such birds have.
+  **It is not free under three silhouettes**:
+  the soft edge of the Stubble Quail's,
+  the Orange-Footed Scrubfowl's and the Bearded Reedling's shadow reaches under the mark there (read from the pictures on 12 Dec 2026,
+  for every picture a card can be painted with at fourteen widths,
+  again on the list as it is since its new look,
+  and on 13 Dec 2026 at the sizes a card has beside the open filters and across the page).
+  All three birds have a plate, so it shows only to a visitor who chose the silhouettes or Robbie's birds, in the list, while a beak filter is on.
+  On a low card of a page the place beside the eggs is free under every plate and under both drawings too,
+  and not under those three silhouettes (read the same day at the eleven sizes of low card that were measured on the new page);
+  on the lowest card a few pixels of the Carolina Wren's shadow lie there as well,
+  under less than a fiftieth of the mark's box.
+  Under the eggs the mark's place is free of the picture on every card, in the list and on a page.
+  **The sign that asks for hand-made art and the mark do not meet** (see "The sign that asks for hand-made art").
+  The sign's room begins at 25% of the card's width and lies from 26% to 49% of its height.
+  A mark in the left column ends left of that room, and a mark beside the eggs begins at 61.4% of the height, under it.
+  A bird that carries the sign and faces neither way draws both icons under a stroke on its page, where its silhouette card drew no mark before.
+  `e2e/art-wanted.spec.ts` holds the sign to lying on none of its card's marks on every card that carries it, and `e2e/beak-mark.spec.ts` holds the two apart with a beak filter on.
+  **The mark is no control.**
+  It takes a press as the card around it does, Tab does not stop on it, and its title is "Beak direction", a row the sheets had.
+  The credit under the page's plate says in words that the plate may face the other way and that the beak icon shows the printed direction,
+  and the card beside it draws that icon for every bird and for every visitor.
+  (While the card of a visitor who chose the silhouettes or Robbie's birds drew no icon for a bird that faces neither way,
+  the credit spoke there of an icon that was not drawn:
+  21 birds when they were counted on 8 Dec 2026.)
   `Beak direction` and the beak filter are untouched.
   The other treatment,
   leaving such plates out,

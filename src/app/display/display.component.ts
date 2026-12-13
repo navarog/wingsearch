@@ -2,7 +2,7 @@ import { AfterViewInit, Component, DestroyRef, ElementRef, Injector, OnInit, Vie
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
-  BirdCard, BonusCard, RulingCard, englishOnly, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
+  BirdCard, BonusCard, RulingCard, beakFilterOn, englishOnly, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
 import { artWanted } from '../art-wanted/art-wanted'
@@ -53,6 +53,8 @@ export class DisplayComponent implements OnInit, AfterViewInit {
   // What the list's edge is made anew for (display.component.html): the counts of a result.
   result$: Observable<unknown>
   suggestionsFor$: Observable<string | null>
+  /** Whether a beak filter is on, which is when the list's bird and hummingbird cards draw their beak mark. */
+  beakFilterOn$: Observable<boolean>
   /**
    * How many cards the list shows and how many were found: cards, not rulings, which span the list
    * and stand before the cards. Null where no card was found.
@@ -115,6 +117,7 @@ export class DisplayComponent implements OnInit, AfterViewInit {
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.result$ = this.store.select(({ app }) => app.displayedStats)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
+    this.beakFilterOn$ = this.store.select(({ app }) => beakFilterOn(app))
     this.count$ = this.store.select(({ app }) => app).pipe(
       map(({ displayedCards, displayedCardsHidden }) => {
         const shown = displayedCards.filter(card => !isRulingCard(card)).length
