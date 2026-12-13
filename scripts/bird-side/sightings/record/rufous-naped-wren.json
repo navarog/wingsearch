@@ -1,0 +1,322 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rufous-Naped Wren",
+ "box": [
+  -1305.3,
+  -355.2,
+  447.2,
+  298.9
+ ],
+ "by_step": [
+  18,
+  8,
+  3,
+  1,
+  0
+ ],
+ "card": 672,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -215,
+   -23,
+   3554
+  ],
+  [
+   -213,
+   -23,
+   223
+  ],
+  [
+   -216,
+   -22,
+   14
+  ],
+  [
+   -214,
+   -22,
+   599
+  ],
+  [
+   -225,
+   -21,
+   3
+  ],
+  [
+   -215,
+   -21,
+   2
+  ],
+  [
+   -213,
+   -21,
+   4
+  ],
+  [
+   -209,
+   -19,
+   20
+  ],
+  [
+   -210,
+   -18,
+   84
+  ],
+  [
+   -208,
+   -18,
+   1
+  ],
+  [
+   -207,
+   -17,
+   101
+  ],
+  [
+   -205,
+   -17,
+   20
+  ],
+  [
+   -201,
+   -17,
+   2
+  ],
+  [
+   -202,
+   -16,
+   1
+  ],
+  [
+   -200,
+   -16,
+   3
+  ],
+  [
+   -201,
+   -15,
+   1
+  ],
+  [
+   -199,
+   -15,
+   2
+  ],
+  [
+   -195,
+   -15,
+   1
+  ],
+  [
+   -196,
+   -14,
+   1
+  ],
+  [
+   -194,
+   -14,
+   1
+  ],
+  [
+   -195,
+   -13,
+   1
+  ],
+  [
+   -193,
+   -13,
+   2
+  ],
+  [
+   -194,
+   -12,
+   29
+  ],
+  [
+   -192,
+   -12,
+   18
+  ],
+  [
+   -190,
+   -12,
+   5
+  ],
+  [
+   -193,
+   -11,
+   6
+  ],
+  [
+   -191,
+   -11,
+   36
+  ],
+  [
+   -189,
+   -11,
+   3
+  ],
+  [
+   -188,
+   -10,
+   1
+  ],
+  [
+   -175,
+   -9,
+   10
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "sub-central-america",
+ "hexagon_width": 10,
+ "hexagons": 30,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 6,
+ "keys": [
+  "QHSD"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Campylorhynchus rufinucha"
+ ],
+ "records": 4748,
+ "records_beyond": 0,
+ "records_left_out": 11,
+ "scientific": "Campylorhynchus rufinucha",
+ "slug": "rufous-naped-wren",
+ "where": {
+  "countries": [
+   [
+    "Mexico",
+    3055
+   ],
+   [
+    "Costa Rica",
+    68
+   ],
+   [
+    "Guatemala",
+    21
+   ],
+   [
+    "Colombia",
+    10
+   ],
+   [
+    "El Salvador",
+    6
+   ],
+   [
+    "Nicaragua",
+    5
+   ]
+  ],
+  "records": 4748,
+  "sea": 1583,
+  "states": [
+   [
+    "Veracruz",
+    2931
+   ],
+   [
+    "Chiapas",
+    122
+   ],
+   [
+    "Oaxaca",
+    2
+   ]
+  ],
+  "states_of": "Mexico"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 30 hexagons hold 4,748 records. Most records lie in Mexico (64%) and Costa Rica (1%). In Mexico most lie in Veracruz, Chiapas and Oaxaca. 33% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 11 records in 6 hexagons. The picture shows: 120° W to 75° W, 34° N to 6° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 11 records in 6 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 11 records in 6 hexagons. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Mexico (64%) and Costa Rica (1%). In Mexico most lie in Veracruz, Chiapas and Oaxaca. 33% lie at sea or on small islands the map does not name."
+ }
+}
