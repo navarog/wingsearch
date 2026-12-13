@@ -461,7 +461,7 @@ test('nothing in the filters moves when a tile is pressed, when the head of its 
   await openPanel(page)
   // Each control's box, measured from the first tile, and where that tile is on the page. The
   // figures on the first tiles are short after the first click, the head of a group says what
-  // was pressed in it, a chip comes above the list, and a number onto the button that shows the
+  // was pressed in it, a chip comes into the row with the count, and a number onto the button that shows the
   // filters: the tiles must not stand elsewhere for any of that. The filters beside the list scroll by
   // themselves, and the foot of the filters, with Reset, stays in the window while the filters are
   // scrolled: every look is taken with the page and the filters at their top, where the foot's
@@ -1046,10 +1046,12 @@ test.describe('on a first visit', () => {
       for (const says of SET) await expect(setChip(page, says), `the chip "${says}" at ${width}px`).toBeVisible()
       expect(await missed(setChips(page)), `the chips at ${width}px`).toEqual({ checked: SET.length, found: [] })
       // A chip never covers the middle of another control: of the row with the count, or of the
-      // filters beside the list.
+      // filters beside the list. The chips stand in one line that moves sideways, and a chip that
+      // stands beyond an end of that line is drawn as far as the end: what the line shows of it.
       const tags = await setChips(page).evaluateAll(chips => chips.map(chip => {
+        const rail = chip.closest('app-filter-chips').getBoundingClientRect()
         const { left, right, top, bottom } = chip.getBoundingClientRect()
-        return { left, right, top, bottom }
+        return { left: Math.max(left, rail.left), right: Math.min(right, rail.right), top, bottom }
       }))
       const covered = await page.evaluate(tags => {
         const others = Array.from(document.querySelectorAll(
@@ -1059,7 +1061,7 @@ test.describe('on a first visit', () => {
           const box = el.getBoundingClientRect()
           const x = box.left + box.width / 2
           const y = box.top + box.height / 2
-          return box.width > 0 && tags.some(tag => x >= tag.left && x <= tag.right && y >= tag.top && y <= tag.bottom)
+          return box.width > 0 && tags.some(tag => tag.left < tag.right && x >= tag.left && x <= tag.right && y >= tag.top && y <= tag.bottom)
         }).map(el => el.getAttribute('aria-label') || el.className)
       }, tags)
       expect(covered, `controls whose middle a chip covers at ${width}px`).toEqual([])

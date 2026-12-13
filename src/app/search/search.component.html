@@ -34,14 +34,19 @@
     }
   </ng-template>
   <!-- The row under the search row: the button that shows and hides the filters, how many cards
-       the list holds, as the page's heading, and Reset. -->
-  <div class="found" #foundRow>
+       the list holds, as the page's heading, Reset, and after it a chip for each filter that is
+       set: one line of them, which moves sideways where they are wider than its room, so that a
+       filter that is set moves neither the list nor the filters beside it. From 700px of window
+       the chips stand in the row itself, and in a narrower one in a line right under it. Not
+       drawn while the open filters stand in the list's place. -->
+  <div class="found" #foundRow [class.filters-open]="filtersOpen()">
     <button #rowToggle type="button" class="btn filters-toggle" aria-controls="site-filters" [attr.aria-expanded]="filtersOpen()"
       (click)="toggleFilters(rowToggle)"><span [appWords]="filtersOpen() ? 'Hide filters' : 'Filters'"></span><ng-container
         [ngTemplateOutlet]="howMany"></ng-container></button>
     <h1 class="count" aria-live="polite" aria-atomic="true" [appEnglish]="foundEnglish()">{{ foundLine() }}</h1>
     <button type="button" class="textbtn row-reset" appCount="filter-reset"
       (click)="clearFilter()"><span appWords="Reset"></span><mat-icon>filter_alt</mat-icon></button>
+    <app-filter-chips [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
   </div>
   <!-- For a screen reader, about the buttons of three states: a food, and a habitat among the counts
        (three-states.ts). The three lines describe a food by its state and are not drawn. The status
@@ -170,7 +175,7 @@
         </section>
         <section class="fgroup" aria-labelledby="fg-cost">
           <div class="fhead">
-            <h3 id="fg-cost"><img class="wide-mark" src="assets/icons/svg/food-cost.svg" alt=""><span appWords="food cost"></span></h3>
+            <h3 id="fg-cost"><span appWords="food cost"></span></h3>
             <span class="now" [class.is-set]="of('cost').length"><app-filter-chips [line]="true" [set]="of('cost')"></app-filter-chips></span>
           </div>
           <div class="steps">
@@ -339,10 +344,6 @@
       </div>
     </aside>
     <section class="results" [attr.aria-label]="words('Cards')">
-      <!-- A chip for each filter that is set, under the row with the count and above the list: at
-           the head of the list's own column, so that a filter that is set moves the list and never
-           the filters beside it. Not drawn, with the list, while the filters stand in the list's place. -->
-      <app-filter-chips [set]="set()" (removed)="unset($event.filter, $event.index)"></app-filter-chips>
       <div class="below-panel">
         <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became
              a filter. Above the list and across its width, so that it is in view with the filters closed. -->

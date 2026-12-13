@@ -9,8 +9,8 @@ import {
 
 /**
  * What the filters have set: one entry for each filter that takes something out of the list. The
- * chips over the list, the line at the head of each group and the number on the button that shows
- * the filters are all made of this one list, so they cannot disagree.
+ * chips in the row with the count, the line at the head of each group and the number on the button
+ * that shows the filters are all made of this one list, so they cannot disagree.
  *
  * It reads the form's query and nothing else. A filter that only a search read as a sentence set
  * is not in the form's query and so not here; neither is the language, which is no filter.
