@@ -206,7 +206,8 @@ for (const [width, height] of SIZES) {
     })
 
     if (width >= 850)
-      test('when the first chip appears the doors stay where they are, and the cards go down by the row of chips and no further', async ({ page }) => {
+      test('when the first chip appears the doors stay where they are, and the cards go down by the row of chips '
+        + 'and by the room the list keeps under it, and no further', async ({ page }) => {
         await firstVisit(page)
         const link = page.locator(FIRST_LINK)
         const before = {
@@ -220,9 +221,13 @@ for (const [width, height] of SIZES) {
         const row = await page.locator(ROW).boundingBox()
         expect(await link.boundingBox(), 'the first door, in the band').toEqual(before.link)
         // The row of chips is in the flow above the list: what it grew by is what the cards went down by.
+        // From the width at which the filters stand beside the list the list keeps no room above its
+        // first row while nothing stands above it, and its 20px under a row that does: there the cards
+        // go down by the row and by that room, to where they stood under such a row before.
         const grown = row.height - before.row.height
+        const kept = width >= FILTERS_BESIDE ? 20 : 0
         expect(grown, 'the row of chips took room').toBeGreaterThan(0)
-        expect((await tiles(page).first().boundingBox()).y - before.card, 'how far the first card went down').toBeCloseTo(grown, 1)
+        expect((await tiles(page).first().boundingBox()).y - before.card, 'how far the first card went down').toBeCloseTo(grown + kept, 1)
         // The row starts where the list's column does, right under the row with the count of cards.
         const results = await page.locator('app-search section.results').boundingBox()
         expect(row.x, 'the left edge of the row').toBe(results.x)

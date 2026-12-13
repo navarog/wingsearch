@@ -1,0 +1,446 @@
+{
+ "bird": "Haemorhous cassinii",
+ "slug": "cassins-finch",
+ "name": "Cassin's Finch",
+ "sources": {
+  "wikipedia": "Cassin%27s_finch",
+  "wikidata": "Q27075783"
+ },
+ "why": [
+  "The lead is the male’s raspberry red: of all the article tells about this finch’s look, that colour is what sets it apart; the family and the mountain forests stand beside it.",
+  "The article is short, so the page shows only two figures as the article writes them (the clutch and the days on the eggs) and tells every other number in words. Behaviour stands on one fact. Fun facts has none: the page shows there the line of a part that is not written."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The raspberry-red male",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male wears raspberry red: on his rump, his back, his breast and his head.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "His back is streaked, and so is the part under his tail.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a finch, and it breeds in mountain forests of conifers in the west of North America.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds have brown wings and a brown tail that is short and forked.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is longer than a purple finch’s.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The grown female is light brown above. Her pale underside is streaked with brown all over.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The markings on her face are fainter than a female purple finch’s.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding home is conifer forest in the mountains.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When winter comes it goes down to lower ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It can also nest in places that people have changed, such as farmland.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Together with buds, these are its main food. Some insects are eaten too, mostly in summer.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food in trees and, at times, among the plants on the ground.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "usually lives 4-5 eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "about 12-14 days",
+        "on": [
+         "wp:Reproduction/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is an open cup. Lichens, animal hair, plant fibres, grass, bark, roots, weeds and sticks can all go into it.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Most often it sits in a big conifer, and only now and then in a tree that sheds its leaves.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Brown and black spots mark the eggs, which are bluish green. Sometimes there are only 3 of them, sometimes as many as 6.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female sits on the eggs. Mother and father both feed the young, which are out of the nest about two weeks after hatching.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Outside the nesting time, small flocks often feed together.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Canada and the United States without Alaska and Hawaii are filled whole, though the sentence speaks only of mountain forest in the west of North America.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the mountains in the west of North America, south as far as Arizona and northern New Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Southern California has breeding birds too, close to Baja California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The birds that breed farthest north fly south, and so do some others all over the range. Many, though, stay all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Some birds that are not breeding go south for the winter, the farthest of them to the central inland part of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, for its words on the west of North America: Canada and the United States without Alaska and Hawaii, each whole. The first line below says how far south the bird breeds. Mexico, where some birds only spend the winter, is not filled; nor is Baja California, which the sentence names only as a neighbour.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "breeds",
+     "ruled": "Western N. Am.",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western North America"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 2019 it was moved down from Near Threatened, because the fall in its numbers seems to have slowed.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Even so, the number of these birds is still going down.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Droughts, disease, invasive species, logging, fire and also the stopping of fires are named among the dangers it faces now or may face later.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name honours John Cassin. He worked as a curator at an academy of natural sciences in Philadelphia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its family is the finches, Fringillidae, and its genus is Haemorhous.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article gives a group name to this finch and its nearest relatives.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the article sets that name in quotation marks, and the page shows no words that stand so; the genus is told under Its names"
+  },
+  {
+   "say": "It nests in big conifers.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "said already under Nesting, on the fuller sentence of the article’s part on reproduction"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Cassin's finch”, the revision of 19 May 2026, gives it only in a list of measurements under “Description”, which this page does not cite; no sentence gives one. Wikidata, item Q27075783: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The clutch: the article’s sentence writes “lives” where it must mean “lays”. The figure’s written form is shown as the sentence has it, with its hedge.",
+  "The clutch and the days on the eggs are the article’s (usually 4 to 5, about 12 to 14). AnAge lists 4 eggs and 13 days; those two lines are not asked for, because the page has the figures. AnAge’s weight, longest life, clutches a year and maturity are asked for.",
+  "How far south it breeds: the article’s wording leaves open whether the north alone is meant of Arizona as it is of New Mexico. The line says Arizona and northern New Mexico, which holds either way.",
+  "The map: one place, Canada and the main part of the United States as “Breeds”, drawn as the list of ruled words gives the words for the west of the continent, by the clause of a part (the sentence speaks of the mountains there). New Mexico, Arizona and California lie inside that fill and are no places of their own. Mexico is not filled: it is named as the southern end of where some birds winter, and for its central inland part only. Baja California is named as a neighbour and is not filled.",
+  "Wikidata’s only mass for this bird is 2.25 gram, marked “birth weight”; it is not shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it (least concern). The article gives the same status and adds that the bird was Near Threatened until 2019; that is shown as the second line of the status.",
+  "Fun facts: the part is not written. Its one statement rested on a single sentence of the article, and the old books that describe the bird (Cooper, 1870; Coues, 1903) do not bear it out."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

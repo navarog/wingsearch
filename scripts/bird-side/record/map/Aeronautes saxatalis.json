@@ -1,0 +1,119 @@
+{
+ "bird": "Aeronautes saxatalis",
+ "fills": [
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "occurs in Lower California",
+   "fact": "map1"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "lives",
+   "words": "occurs in Lower California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-CA",
+   "kind": "all-year",
+   "words": "California, southern Arizona, southern New Mexico, western Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "all-year",
+   "words": "California, southern Arizona, southern New Mexico, western Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "all-year",
+   "words": "California, southern Arizona, southern New Mexico, western Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "all-year",
+   "words": "California, southern Arizona, southern New Mexico, western Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "breeds",
+   "words": "Colorado and Wyoming",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WY",
+   "kind": "breeds",
+   "words": "Colorado and Wyoming",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "El Salvador, Guatemala, Honduras",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "El Salvador, Guatemala, Honduras",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "El Salvador, Guatemala, Honduras",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-CHP",
+   "kind": "winters",
+   "words": "Chiapas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Western U. S., Rocky Mts. to the Pacific",
+   "why": "a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists",
+   "fact": "nd1"
+  },
+  {
+   "words": "S. in winter to Guatemala",
+   "why": "a limit (“S. … to”): the book says how far south the bird goes in winter; Guatemala is filled for a sentence of Wikipedia’s",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. to Montana and Idaho; E. to W. Texas and eastern foothills of the mountains, as the Black Hills of S. Dakota",
+   "why": "limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes; of these states Texas is filled for a sentence of Wikipedia’s",
+   "fact": "nd3"
+  },
+  {
+   "words": "resident on and near our southern border",
+   "why": "a border, not a land; no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "on some of the islands",
+   "why": "the book does not say which islands; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.",
+   "why": "the book says the bird was not yet known from there",
+   "fact": "nd6"
+  }
+ ]
+}

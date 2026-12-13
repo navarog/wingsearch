@@ -1000,26 +1000,30 @@ The first card and the count are read by their boxes after a wait of the page's 
 [look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
-a card's name and the line after the last card must stand on the ground itself:
+the line after the last card must stand on the ground itself:
 until the list's page had its band it drew a bird's picture behind its head,
 as large as the window let it,
 which reached down behind the list,
 so the test makes the letters clear,
 takes the pixels a browser paints inside the boxes of their lines,
 and fails on a pixel that the text's colour is under 4.5 to 1 on,
-under the first rows at 640x900 and 560x900 and in a list of one card at 600x960,
-560x900 and 1024x1366;
+in a list of one card at 600x960,
+560x900 and 1024x1366 (the names that stood under the cards of the first rows were read in the same way at 640x900 and 560x900, until that line left the list);
 a card must have its edge and its tile no fill and no shadow;
 the cards in a row must be what the window's width says,
 at sixteen widths,
 with the filters hidden where a window opens them beside the list,
 and four or five beside the filters,
 where the list carries the class `beside-filters`;
-under 660px every tile must have its name under its card,
-the name its button says,
-hidden from a screen reader and inside what a press opens,
-and from 660px none;
-the tile of a card that hand-made art is asked for must hold its card and nothing else where a name stands under the card and where none does:
+every tile must be named by the name its card prints,
+which a screen reader is told once,
+with the card's place as the one thing its control holds and nothing under its card,
+for a bird,
+a hummingbird and a bonus card,
+in English,
+German and Japanese;
+the tile of a card that hand-made art is asked for must hold its card and nothing else,
+with nothing under the card:
 at eight widths it has no sign,
 no link and no box of its own for something laid over the card,
 and a press at the card's middle is the card's,
@@ -1044,6 +1048,24 @@ the line over the window's foot must lie apart from every control above the list
 a press at that line must find the list's own,
 each card of the first row must take a press at its middle and just inside its four corners wherever the window shows them,
 and no cookie may be written.
+
+[tile-is-the-card.spec.ts](tile-is-the-card.spec.ts) holds a tile of the list to being its card (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
+A card prints its name, and until December 2026 a line under the card said the name a second time in a window narrower than 660px.
+At 390x844,
+520x900 and 1280x800,
+a test a size for the birds,
+the hummingbirds and the bonus cards,
+what a press opens must be a button named after the card that holds the card's place and nothing else,
+with no word beside it;
+the tile and the control must end where the card ends,
+to a twentieth of a pixel,
+and no element of the tile may end under the card's foot;
+each name must be one button among what a screen reader is told;
+and each row must begin 16px under the foot of the row before it,
+which is the list's own room between two rows and wider than the 10px between two cards of a row,
+or 18px at the desk,
+where the filters stand beside the list.
+The file is red on a build whose tile has the line under its card: there the control holds two things at every size, and under 660px a tile ends 24px under its card, or 42px under a name of two lines.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -1933,12 +1955,14 @@ the three tiles of the beaks,
 the bonus cards field,
 the language's button,
 the tiles of the expansions and of the promo packs.
-**The chips of what is set are stops after the filters, at the head of the list.**
+**The chips of what is set are stops after the Reset of the row under the search row, before the filters.**
 One test sets a food and a step by the keyboard and holds Tab to reaching a chip for each,
 whole and in sight,
 with the ring of the form's own controls,
-after the Reset at the foot of the filters beside the list,
-and after the Reset of the row under the search row once the list is shown again where the filters stood in its place;
+after the Reset of the row under the search row:
+back up from the filters beside the list,
+and once the list is shown again where the filters stood in its place;
+after the chips Tab goes on into the filters where they stand beside the list;
 Enter on the first chip takes its filter off and leaves the keyboard on the chip that stands in its place,
 and Space on the last hands the keyboard to the button that shows the filters.
 **The counts between a phone's width and a desk's** are walked at six widths from 600 to 720px,
@@ -2016,7 +2040,7 @@ The bonus cards field's suggestions hang from that box and lie over one side of 
 so the test puts them away with Escape,
 which leaves the keyboard in the field,
 before it measures.
-The search field is no field of Material's: it has a ring, inside its edge.
+The search field is no field of Material's: it shows the keyboard on its bar, whose edge is heavier by 2px all round, inside, while the caret is in the field, and is measured round the bar.
 The sides are read on the row and the column through the control's middle.
 Where a step has a neighbour, two of the ring's three pixels show at 3 to 1 on that side: the third lies on the neighbour's edge, which is nearly the ring's colour.
 The measure is three tests, from the search field to the power colours, from the eggs to the beaks and from the bonus cards field to Reset, so that none is long.
@@ -3539,7 +3563,8 @@ Two tests are about where the row stands:
 it is in the flow at every width,
 begins the list's column and is as wide as it,
 and the first card goes down by the row's height when the chips appear,
-on the wide screen as on the phone;
+on the wide screen as on the phone,
+and from 1080px of window by the 20px more that the list keeps above its first row only while something stands above it;
 and twelve chips,
 typed with the filters shown,
 take more than one line and end above the cards instead of on them:
@@ -3548,7 +3573,8 @@ and once the filters are hidden where they stand in the list's place,
 where neither the row nor the cards are drawn while they are shown.
 Two more are the row and the list under it,
 at the project's size and at 900px wide:
-with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear;
+with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear,
+and from 1080px by those 20px more;
 with the filters shown twelve chips stand over the list beside the filters at 1280px,
 and where the filters stand in the list's place neither the row nor the list is drawn until they are hidden;
 in both,
@@ -3615,7 +3641,9 @@ with each of those sentences and one of sixteen chips,
 and then with the filters open,
 it has to end above the row,
 and take a press at its middle and just inside each end.
-A fourth (from 850px) holds the doors to where they were before the first chip appeared, and the first card to being lower by the row of chips and no further.
+A fourth (from 850px) holds the doors to where they were before the first chip appeared,
+and the first card to being lower by the row of chips and no further,
+which from 1080px is the row and the 20px the list keeps under it.
 
 [chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips and the doors of the band: "Cards", the daily puzzle's, and before it the rules question page's while the site has it.
 The chips and the list follow one another in the flow, and the doors are in another part of the page, at its head.
@@ -3657,6 +3685,7 @@ nothing slides on the filters or above the list,
 and the list ends where it began,
 by its place on the page,
 because the page is brought to the row with the count when the filters open in the list's place.
+The list's box starts 12px under the row with the count, and its first row 20px under that, or from 1080px of window at the box's own top, which is the line the filters' box begins on.
 Until the filters had a frame of their own they were a panel that kept a room under itself from 850px,
 which slid with the panel,
 and the tests held the list to going with the panel both ways;
@@ -3891,6 +3920,7 @@ and the page is at its top;
 a search text is kept the same way.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
+The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
 
@@ -4026,6 +4056,29 @@ and each mark is 4.5 to 1 or more on its band's colour and on that colour a tent
 which is a stripe.
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door of the band above the puzzle is cut or lies over another.
 
+[search-field-outline.spec.ts](search-field-outline.spec.ts) is about the one outline of the search field, on both screens.
+The field stands in a bar, a pill with an edge of 3px, and with the caret in the field the bar is what shows it: its edge in the ring's colour and 2px more of that colour inside the edge.
+The field itself draws no outline and no shadow.
+The tests read the pixels as the keyboard's walk does: a picture of the bar with the caret in the field and one without, and the pixels that differ between the two by 3 to 1 or more.
+Each pixel is taken by how deep inside the bar's rounded outline it lies.
+The pixels that differ by 3 to 1 are the 2px inside the edge,
+two deep on every side of the bar's middle and enough of them to go round the bar,
+and none lies anywhere else;
+no pixel differs at all deeper inside the bar,
+which is where a second line round the field would be,
+and none outside the bar,
+where a glow or a shadow would spread.
+Every box of the page's head, and the first card, is where it was and as large with the caret in the field.
+One test comes to the field with Tab,
+one presses it with a pointer and types,
+so that the bar holds the button that clears the field,
+one puts the keyboard on that button,
+which shows the look's ring of its own while the bar is at its plain edge,
+and one goes down the list,
+where the bar holds its button to the filters,
+which keeps its ring as well.
+The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
+
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.
 The field is a text field in a `search` landmark,
 named "Search birds and bonus cards" and described by the hint under the row;
@@ -4041,7 +4094,9 @@ A card that Tab comes to after a scroll, through two rows of cards and back by S
 The row under the search row holds exactly the button that shows and hides the filters,
 the count of cards as the page's one `h1`,
 which is the sum of the three counts of kinds and is told politely when it changes,
-and Reset.
+Reset,
+and after it the element of the chips of what is set,
+which draws no box while nothing is set.
 From 1080px the filters are a sidebar 320px wide at the list's left,
 open when the page opens,
 with Reset alone in its foot;
@@ -4146,8 +4201,8 @@ one end may stay open,
 and the line under the fields says what is wrong with what was typed,
 with a button that swaps two numbers.
 Reset takes everything off but the expansions and the promo packs, and the line under "Expansions" says so.
-What is set is a chip for each set filter under the row with the count,
-at the head of the list's column,
+What is set is a chip for each set filter in the row with the count,
+after Reset,
 with their number on the button that shows the filters,
 which a screen reader is told as "3 set",
 through ten states;
@@ -4159,9 +4214,11 @@ and no chip is drawn while the filters stand in the list's place,
 where the number stays on the button.
 **A filter that is set moves no control**:
 beside the list,
-with seven chips in the list's column,
+with seven chips in the row,
 every tile,
-step and pill stands where it stood and the row with the count is as tall;
+step and pill stands where it stood,
+the row with the count is as tall,
+the chips are one line and the first card begins where it began;
 on a phone 320px wide the number stands on the button's corner,
 inside the window,
 and the row is as tall as without it;
@@ -4191,6 +4248,114 @@ a typed range of wingspan that drops the flightless birds,
 a Reset that switches an expansion off,
 a typed number in what the count is told,
 and a range of steps of an address of before read without its last number.
+
+[filters-row.spec.ts](filters-row.spec.ts) is about the chips of what is set as one line of the row with the count, and about the line the list's first row begins on.
+Every test opens the page by an address that sets the filters,
+with a language kept,
+so that no first visit's line stands above the list:
+no filter,
+one chip (no promo pack),
+eight and twelve chips that leave cards in the list,
+and twelve chips of tiles,
+which Reset takes off.
+At 1080,
+1280,
+1440 and 1920px of window,
+in the desktop project,
+the row is as tall and the first card begins at one place with each of them,
+with the filters shown and with them hidden,
+and with the filters shown the first card begins on the line the filters' box begins on,
+to half a pixel.
+At 1280px the chips stand in one line after Reset,
+Reset is whole in the window,
+nothing lies over it and a press takes every chip of the tiles off;
+no tile,
+step,
+pill or field of the filters stands at another place with twelve chips than with none;
+Tab from Reset goes through the chips in their order,
+each whole in what the rail shows with the keyboard on it,
+and Enter and Space take a filter off and hand the keyboard on;
+a chip that the keyboard comes to from 1200px down the list is brought into the window under the search row;
+the wheel over the rail moves the rail,
+with the page where it was,
+until the rail is at its end,
+and then the page;
+and an end of the rail says that it fades,
+by its class and by its mask,
+exactly while more chips stand beyond it,
+which the test reads from the pixels of that end as well,
+holds two pixels from the rail's beginning and two pixels before its end,
+where both ends fade,
+and holds chip by chip as chips are removed.
+A test for each language of `i18n/languages.json` sets the bonus card whose name is the longest in that language,
+by the build's own files,
+among eight chips,
+and holds the row to one line,
+Reset to its press and the widest chip to being whole in view under the keyboard.
+At 900px the chips stand in the row and the first card where it stands with none.
+On phones 390,
+360 and 320px wide,
+in the phone project,
+the rail draws no box with nothing set,
+is one line right under the row's three things with one chip and with eight,
+with the first card at one place for both,
+lower than with none by that line;
+every chip takes a tap at its middle and just inside each end once it is brought into view;
+with the open filters in the list's place no chip is drawn;
+and a finger that goes sideways over the chips moves the rail and one that goes up moves the page (touches sent through the browser's debugging interface).
+On paper (print media, in the desktop project) the chips are no rail.
+At 559,
+794 and 1123px,
+the widths of an A5 sheet upright and of an A4 sheet upright and on its side at 96px an inch,
+with twelve chips and the rail moved to its end on the screen first:
+a chip for each filter,
+nothing that cuts the chips off or fades them,
+no chip's words cut short,
+every chip inside the sheet,
+more than one line of them,
+no chip over another,
+all of them under the row's three things,
+which are one line,
+and above the first card;
+and back on the screen they are the one line they were.
+With nothing set the chips draw no box on paper and the row is as tall as on the screen.
+On a sheet narrower than A5,
+483 and 420px wide,
+the chip of the bonus card with the longest name must stand with its words whole,
+in English and in Ukrainian:
+the words wrap inside the chip,
+their box cuts nothing off,
+every line of them lies inside the chip,
+every chip lies inside the sheet and none over another.
+The tests read the page under print media in a window as wide as the sheet; no PDF is made.
+The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
+Its tests of the paper are red on a build whose rail is a rail on paper too.
+Its tests of the narrower sheets are red on a build whose chip keeps its words on one line on paper.
+Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
+
+[filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
+A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
+The head of "Food cost" had a picture of its own words before those words,
+and has none now:
+one test holds it to no picture,
+to its words once,
+to words that begin at the head's left edge,
+as the words of "Nest" do and as those of "Wingspan" after its symbol do not,
+to a heading as tall as that of "Nest",
+to no picture of those words anywhere in a head,
+and to being the name of its group,
+whose steps are in it.
+A second test reads every head of the open filters:
+the groups in their order,
+each heading's words and the pictures in it,
+which are the three symbols and nothing else,
+each drawn,
+before its word on the word's line,
+with an empty `alt`;
+each group a `section` named by its heading;
+and the headings without a picture all as tall,
+with their words at the head's left edge.
+The file is red on a build whose head of "Food cost" has its picture.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
@@ -5865,6 +6030,7 @@ On the push that merged it, which still ran the shards, the slowest shard's job 
 The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
 The list of 12 Dec 2026, with 630 birds, is about a twentieth longer again, by the tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The list of 13 Dec 2026, with 655 birds, is about a fiftieth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 665 birds, on the same day, it is less than a hundredth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

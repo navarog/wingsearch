@@ -1,0 +1,44 @@
+{
+ "bird": "Melanerpes carolinus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "the eastern United States",
+   "fact": "map1",
+   "why": "“It breeds throughout this range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-IA",
+   "kind": "winters",
+   "words": "central Iowa",
+   "fact": "map2",
+   "why": "“abundant every year during the winter”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "collected in 17 States and Ontario",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far west as central Texas and eastern Colorado",
+   "why": "a limit (“as far west as”): the book says where the range ends in the west; the two states get no fill of their own",
+   "fact": "nd1"
+  },
+  {
+   "words": "as far north as New York, southern Ontario, southern Michigan, and southern Minnesota",
+   "why": "a limit (“as far north as”): the book says where the range ends in the north; these lands get no fill of their own for it",
+   "fact": "nd2"
+  },
+  {
+   "words": "received from Canada",
+   "why": "of Canada the book names one province by itself, Ontario; that province is filled, and not the whole land",
+   "fact": "nd3"
+  }
+ ]
+}

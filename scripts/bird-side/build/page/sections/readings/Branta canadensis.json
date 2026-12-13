@@ -1,0 +1,1082 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Branta canadensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This goose is known for the journeys it makes as the seasons change. A travelling flock flies in a formation shaped like the letter V.",
+   "key_sha256": "1e52855d9bd2c99ee4645f2841628fc46bfcdbbdc10db52276a304eddac2b581",
+   "note": "\"known for their […]\" and \"fly in a […]\" carry both sentences. Calling it a travelling flock adds nothing beyond the migration flight the source names.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying at the front of the V uses up the most energy, so the geese take turns in that place.",
+   "key_sha256": "7bbf8f190e77377a332203e9a155ca30bb10ec1b3c28ffac9ba21ff1114f02a4",
+   "note": "\"The front position […]\" carries both the reason and the taking of turns.",
+   "rests_on": [
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high a migrating flock flies: 1 km",
+   "key_sha256": "8d7fd3bb98482241300e0e6abcb0fe1184b9da059ffcc981d7027e1c92e85d06",
+   "note": "\"with an altitude […]\" gives the same number and unit, and names it as the migration height.",
+   "rests_on": [
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "alt-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A height reported for them: 9 km",
+   "key_sha256": "d01506920ed3519378bc0ca95384cc840b41243999167fc919223c8757d12afb",
+   "note": "\"they have been […])\" matches. The line keeps the hedge by calling it a reported height, not a maximum.",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 75–110 cm",
+   "key_sha256": "245e7be62a657e242274cab54f98e6417a56f377776f9a07cd90846e1249b0bc",
+   "note": "\"range from 75 […] ... in length\" gives the same span and unit, and it is the length.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 127–185 cm",
+   "key_sha256": "dfc6f4fe5abc741a532470a8ec8a21dd1936512bcccde37a763c63b4ab3e37fd",
+   "note": "\"have a 127 […]\" is the wingspan, not the wing, with the same span.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male: usually 2.6–6.5 kg",
+   "key_sha256": "099c3a439d55334fd41d20a92f1c08e86874901b52836c6e60fea06893d657c8",
+   "note": "\"The male Canada […]\" matches, and the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female: 2.4–5.5 kg",
+   "key_sha256": "8a7eb6819ac845c0c986075b711a23994fd7799e216f43b916d4ad3c80b09e07",
+   "note": "\"slightly lighter at […]\" is said of the female, and the sentence puts no hedge on that span.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One exceptionally large male: 10.9 kg",
+   "key_sha256": "e1bbde4fca7cfcc2cc7c3b514bad39c0c962b3b513f3a61a4633e587b17aaf36",
+   "note": "\"An exceptionally large […] ... weighed 10.9 kg\" matches. Leaving out the subspecies is an omission and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The body is brown; the head and the neck are black. The cheeks are white, and it is white under the chin as well.",
+   "key_sha256": "5bf90720168289493a2b4b97b1db19b615a64f18ac75862b3298d174899101e3",
+   "note": "\"black head and […]\" is restated without additions.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often on fresh water or close by. Lagoons, estuaries and brackish marshes commonly have it too.",
+   "key_sha256": "9073883c136a25d7bb2311f2d49c6749b1d06585b7b57d021b57e548209587c4",
+   "note": "The grounds say \"often found on […]\" and \"also common in […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets on well in places that people have changed. It has founded breeding colonies in towns and on farmed land, which give it food and hold few of the animals that would hunt it.",
+   "key_sha256": "8791e78604cfe83462d8e26a5602f7d41d32c15200438a799d192988bb8d4ba7",
+   "note": "The grounds say \"Adept at living […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This park bird has done so well that people often count it as a pest: for its droppings and its noise, for eating crops, and for the fierce way it guards its ground.",
+   "key_sha256": "eeddfd4b1d4b34edaf1c2e6cd961d32dfc584bbf5055dd632c69dcda63825b8c",
+   "note": "The grounds say \"success of this […]\", and give excrement, depredation of crops, noise and aggressive territorial behavior. The line keeps \"often\" and leaves out only the stalking and begging.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly plants. On land that means grasses of many kinds: the goose takes a blade in its bill, then tears it off by jerking its head.",
+   "key_sha256": "9938a33127701c01a82bbd170c343257cc33b5c764fe7477237c21c02c142936",
+   "note": "The grounds say \"primarily herbivores\", \"eats a variety […]\", and \"grasping a blade […]\". Leaving out the insects and fish is an allowed omission.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In water it slides its bill along the bottom to get at water plants. It eats seaweed too.",
+   "key_sha256": "6c99a8218b7b7f4cfef71dfce65a8ae1813ba406d1c340f06e8ab0de62cdafae",
+   "note": "The grounds say \"feeds from aquatic […]\" and \"also feeds on […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns, lawn grass is what it likes best. It is known to take food out of rubbish bins there, too.",
+   "key_sha256": "9943e92725451bf8ed87d2b2fb2e7e792121e58fd899714d1fd314ec7bbc0be5",
+   "note": "The grounds say \"prefer lawn grass […]\" and \"known to pick […]\" in urban areas.",
+   "rests_on": [
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–9 eggs",
+   "key_sha256": "1b628afa3faceb48193437e4f958f8ae0a5b269084f379fd960ce37bd1334220",
+   "note": "The grounds say \"The female lays […]\". The number, unit and span match the line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 24–32 days",
+   "key_sha256": "8e1606ac890e91ff136c5163952cb9ba7e29b721f4d5de92fd7b68244623d411",
+   "note": "The grounds say \"The incubation period… lasts for 24 […]\". The span and unit match the line.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest usually lies on a raised spot close to water: a stream, a lake, a pond. Sometimes the spot is a beaver lodge.",
+   "key_sha256": "5ff6149cd7ea9ef6838385e29c3ceaf683d78a947de7c4e464186b9d8d2950b8",
+   "note": "The grounds say \"usually located in […]\". The line keeps both \"usually\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that it sometimes breeds in trees.",
+   "key_sha256": "9216ca19d587134a456e62f8cd20300ce186cbf76e841e08fb5e909c6454795d",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, says \"It breeds in various parts of the northern U. S., sometimes in trees\". The line names a 1903 book, which is right, and keeps \"sometimes\"; dropping the place is an omission.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs lie in a shallow hollow that has a lining of down and plant material.",
+   "key_sha256": "dcb8922586c27f612818ba61b1c31d6daef774c7ae6795cc57dcb6b26c511113",
+   "note": "The ground says \"laid in a […]\". The line says just that in plainer words.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs smooth, and “pale dull greenish or whitish”.",
+   "key_sha256": "432aba20a06803d9051f5ab44e70b245aa7636e132b6160d8d50b5f86e06c062",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which has \"smooth, pale dull greenish or whitish\". The kind of source, the year and the quoted words all match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Canada goose finds a mate during its second year. Most pairs stay together for life; when one of the two dies, the one left may take another mate.",
+   "key_sha256": "2a09400dd0b2582a7ada4b2fe153f7b7f03829665f96daae81053356b5f3e980",
+   "note": "The grounds say \"During the second […]… find a mate\", \"most couples stay […]\" and \"the other may […]\". The hedges \"most\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A gosling can walk, swim and find its own food as soon as it has hatched.",
+   "key_sha256": "bba39ee708abd5612f00be3e06ed926d7aacd4bbe7240c8409f0f51111eed675",
+   "note": "The ground says \"As soon as […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often see the parents lead their young in single file, usually one adult first and the other last.",
+   "key_sha256": "c0649757b9268549e72dac2721a0587030199bc71ad5798e57db7ff7e48e497d",
+   "note": "The ground says \"often seen leading […]\". Both hedges are kept, and \"single file\" is a plain rendering of a line with one adult at each end.",
+   "rests_on": [
+    "wp:Reproduction/p4/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To guard their goslings, parents often drive off whatever comes near, be it a small blackbird or a person walking alone. They hiss a warning first; after that they bite, and hit with their wings.",
+   "key_sha256": "d06b0f7aaf63e38566915ed1efdff9c5f0ba04825f7dbd4a523e40fc9ee9e6f9",
+   "note": "The ground says \"often violently chase […]\". The line keeps \"often\", and dropping \"violently\" is only an omission.",
+   "rests_on": [
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s call is known as the honk. The female’s, the hrink, is similar but shorter and higher in pitch.",
+   "key_sha256": "e4b6802350a9c419f8ed675547d16d116db40ec531470245feddb288d9ebc3fb",
+   "note": "The grounds say \"The honk refers […]\" and \"the hrink is […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “North America at large”, and the map fills the whole continent for it. The main part of the United States is marked “Breeds” whole, though the book says only that the bird breeds in various parts of the north of it. Where the book says that many go farther north to nest, it names no land, and nothing is drawn for that.",
+   "key_sha256": "dd56488bde06e5f7ec72bd4533e4e276f68091366afa8ce695c10bb0c61b18d1",
+   "note": "The legend fills North America for \"North America at large\" and the main part of the United States as Breeds for \"various parts of the northern U. S.\". It also lists \"many individuals pass farther north to nest\" as named but not drawn, and the line describes all three correctly.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native home is North America, in the Arctic and in temperate regions. Canada and the north of the United States are where it breeds; in the south of that breeding range, geese stay all year.",
+   "key_sha256": "4aa1393b24c4ff066cbb40e696dff171ceaf62a0004ea121ba0c12ffe062c6d8",
+   "note": "The grounds say \"native to the […]\" and \"live year-round […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the most widely spread goose of the writer’s own country and, on the whole, the most plentiful.",
+   "key_sha256": "843e177878ae2eef77454b54f6849fdc3209aab3ac48dec452d3f7a3fef546e8",
+   "note": "Coues, 1903, says \"The most generally distributed and on the whole most abundant Goose of our country\". \"Most widely spread\" and \"on the whole, the most plentiful\" render this faithfully, with the hedge kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its range is the United States, or most of it. Across the southern United States, from California to South Carolina, and in northern Mexico it is mainly a winter visitor that has come from farther north.",
+   "key_sha256": "d06fa497dd8c78e2031e49712fe08a43802793fb827ca17bd49261b2481a2c9a",
+   "note": "The grounds give 'the wintering range […]' and 'Between California and […] … and in northern Mexico … mainly present as […]'. The line keeps 'most' and 'mainly'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People took this goose across the seas. It had settled in France, Great Britain and Ireland by the mid-1700s. New Zealand got it in 1905, as a bird to hunt.",
+   "key_sha256": "9168655340a08b4b380e04bdcaca3a5f36fc9af5547038b1746e3ca48fd7e758",
+   "note": "The grounds give 'By the middle […]' and 'introduced as a […]'. The line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the 1600s King Louis XIII of France was given several pairs; the explorer Samuel de Champlain had sent them.",
+   "key_sha256": "57503203b1ebd23c61022cf4d58e929b621875cdf3b671bccedc9fd4eb1736c5",
+   "note": "The grounds give 'in the early […]'. The line says the same.",
+   "rests_on": [
+    "wp:Eurasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the early 1900s far fewer of these geese were left in their native range: too many had been hunted, and places for them to live had been lost.",
+   "key_sha256": "3b0488a374d0e14ac637dc2465f9720c0b007257a607ef444fb15bf9b5d984ff",
+   "note": "The grounds give 'By the early […]'. 'Far fewer' is a plain rendering of 'serious decline'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2000 North America was reckoned to have between 4 and 5 million of them.",
+   "key_sha256": "8c48158fc0f508fbb746ac7753af5dcdcff27a0bf87d154fec9d7647ae919141",
+   "note": "The grounds give 'In 2000 … estimated to be […]'. 'Reckoned' keeps the hedge of 'estimated'.",
+   "rests_on": [
+    "wp:Population/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1950s people believed that the largest kind, the giant Canada goose, had died out. Then a small flock turned up in 1962, wintering at Rochester in Minnesota.",
+   "key_sha256": "4d4462834d4d156a22416a9eee817b001ef3e3a57cb8faf9e813cee7752e46b4",
+   "note": "The grounds give 'believed to be […]' and 'The largest subspecies […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life in the wild, once grown up: 10–24 years",
+   "key_sha256": "b10fa09091cba22ba00f65b19764d828aab438f961aa33974e5adbd3caaded2f",
+   "note": "The grounds give 'The lifespan in […]'. The number, the span and the name of the figure all match.",
+   "rests_on": [
+    "wp:Survival/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest goose on record: 33 years",
+   "key_sha256": "d38d9f6a46a5ee53f6c9dca50f2bd1a75d04ab90bdb59349a6d7db18a5896519",
+   "note": "The grounds give 'The oldest recorded […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No wild goose of any species on record was larger than one male giant Canada goose: his spread wings measured 2.24 m.",
+   "key_sha256": "e539e92b51cf71fa0566da706d4f48fc4a65b4e401ae8d685d82ced9c856045f",
+   "note": "The grounds give 'An exceptionally large […]' and 'the largest wild […]'. 'Spread wings' is the wingspan.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer the adults moult and lose their flight feathers, so for 20–40 days they cannot fly. They fly again at about the time their goslings first take to the air.",
+   "key_sha256": "efbe7370f93c55c8b9cba750be43f4071371f934ab1b888a83c70a504aa2aee3",
+   "note": "The grounds give 'annual summer molt … the adults lose […]'. The line keeps the span and 'about'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2009 US Airways Flight 1549 hit a flock of migrating Canada geese after take-off and lost the power of both engines. The crew set the plane down in the Hudson River, and no one died.",
+   "key_sha256": "0fadfe8f04e4995106f5017bb4a2420f288fd2e74b86dcf159a10453223e1216",
+   "note": "The grounds say \"a collision with […]\" and \"no loss of […]\". The line keeps all of that and adds nothing.",
+   "rests_on": [
+    "wp:Aircraft_strikes/p2/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second half of its scientific name, canadensis, means “from Canada” in Neo-Latin. The first half, Branta, goes back to an Old Norse name for a “burnt (black) goose”.",
+   "key_sha256": "3753bc51ac3b041f014832c46c4164486afa9adf20d0653831cc751542498273",
+   "note": "The grounds say \"Branta was a […]'\". \"Goes back to\" is a fair plain rendering of \"Latinized form of\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists many more names for it, among them Common Wild Goose, Cravat Goose, Bay Goose, Reef Goose and Honker.",
+   "key_sha256": "986dacd3cdc5dc66a53dc32828d9457bcd2481e2cd6411572c4c57fe064d9391",
+   "note": "The source is Coues, Key to North American Birds, 1903, which is a book of that year. All five names stand in its list: Common Wild Goose, Cravat Goose, Bay Goose, Reef Goose and Honker.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In everyday speech it also goes by “Canadian goose”.",
+   "key_sha256": "1e55ad414448c892bdca47850369c1b3f55fbb023dd617df3a528eaa9259d3cc",
+   "note": "The grounds say it is \"also colloquially […]'\", and \"in everyday speech\" renders \"colloquially\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cackling goose was at first counted as the same species, or as several of its subspecies. In July 2004 a committee of the American Ornithologists’ Union split the two, and the cackling goose became a full species.",
+   "key_sha256": "ae93a975868071a3824a37cdbc38d83dbc651aad61b0e9aa0302659e4f7ad421",
+   "note": "The grounds say it was \"originally considered […]\". In \"July 2004\" the AOU \"Committee on Classification […]\".",
+   "rests_on": [
+    "wp:Relation_to_the_cackling_goose/p1/s1",
+    "wp:Relation_to_the_cackling_goose/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high these geese can fly at the most is not known.",
+   "key_sha256": "5cccdc40e5ee25fe19b89b04ac73fb120b3cf6787b02757d0b59abdb803cfcf5",
+   "note": "The grounds say \"The maximum flight […]\", which carries the line.",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female looks nearly the same as a male and is slightly lighter.",
+   "key_sha256": "f0febebeb071f3ff08cb0941d430029954204a621e6d735bf7162323a357082d",
+   "note": "The grounds say \"The female looks […]\". \"Nearly the same\" renders \"virtually identical\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which the goose eats only sometimes. Both words are Wikipedia’s.",
+   "key_sha256": "e3163333a023226fc89ff036e5b34a0f5da930095989fc476ef643dbffa47342",
+   "note": "The grounds say \"primarily herbivores, although […]\", which carries \"only sometimes\". The beetle picture is judged a \"stand-in\", so \"stands for\" fits. Both \"grains\" and \"insects\" are the article's words.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many individuals pass farther north to nest”, and the map does not draw it: a direction (“farther north”): the book names no land there.",
+   "key_sha256": "8a7e8a3ae05bd224c5da8b36f97770a80e30f69c2b4197a4701e02ed556b5ebd",
+   "note": "The book's words \"many individuals pass farther north to nest\" give only a direction and name no land, so leaving it undrawn is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for a 1903 book’s “North America at large”, and the United States is marked “Breeds” for the same book. Canada, Mexico, France, Great Britain, Ireland and New Zealand are marked for sentences of Wikipedia’s; to the last four, people brought the bird. Each land is filled whole. The lines below say less: the goose breeds only in the north of the United States and winters over most of that land, and of Mexico they name only the north. The map has no “All year”, though the first line below has geese that stay.",
+   "key_sha256": "5690e6d14d364df324110c6a9a755e83c3ecf29998c23d24babd5433bc2af73e",
+   "note": "The map lists \"Lives: North America\" for \"North America at large\" and \"Breeds: United States\" for \"breeds in various parts of the northern U. S.\". Canada, Mexico, France, Great Britain (England, Scotland, Wales), Ireland and New Zealand rest on Wikipedia sentences, and the last four are introductions. The caveats match the lines (\"northern United States\", \"most of the […]\", \"northern Mexico\", \"live year-round\"). \"Filled whole\" is read as the whole drawn area, which the map calls \"(main part)\" for France and the United States.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest was a female. Ohio is where she first got her tag, in 1969.",
+   "key_sha256": "1af129ea61f8e3acb2c6133fb497e374c3be2e1d7982fc1e89e035b35ae17308",
+   "note": "The grounds say \"a 33-year […]\", which matches the line.",
+   "rests_on": [
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83a11e8c34af76147a1bb72119d2a03dfbaeff226b74af0a8da70251fd1a0776",
+   "note": "\"North America at large\" names the whole continent as where the bird is found, which carries \"Lives\" for the continent area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in various parts of the northern U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e16370f4d193dc4e11cd0df3cb506d318b45800bc8fcf54304b67e34e239d6df",
+   "note": "\"It breeds in various parts of the northern U. S.\" names the U.S. as a breeding place. The book means only the northern part, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e9554abcd9805704c06d1a1f41423c3485da6d289b8c78c90e9eeba6d5cbaa10",
+   "note": "\"It breeds in Canada\" names Canada as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "756940b9f404fb1ea4851d1d1cb48a6b1f7ecccdfda0dcd4ef9f9c12412d3a06",
+   "note": "\"in northern Mexico […] ... during the winter\" says they winter there. It names only a part of Mexico, which the rule's part clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “France (main part)”, “England”, “Scotland”, “Wales” and “Ireland” are filled and listed under “Lives”, for these words of Wikipedia’s: “France and Great Britain and also in Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "64fdb7fa1dac247721df5da6fd8101745a3d8853bfd950c297907e6d12f2a97a",
+   "note": "\"had established populations […]\" says the bird lives in these lands. Great Britain covers England, Scotland and Wales.",
+   "rests_on": [
+    "wp:Eurasia/p2/s3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6451b8284d6147236f460bf7f296a02e645baf8fa68b85c65c7cde72fdea44cf",
+   "note": "\"were introduced as […]\" says only that they were brought in. It does not say a population took hold or lives there, so it is unclear whether it carries \"Lives\".",
+   "rests_on": [
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The V in the sky",
+   "key_sha256": "8a74335a4f33d08dc56c3f652279b010adef64b933f474fb2844437bfb100d23",
+   "note": "The grounds say \"known for their […]\" and \"fly in a […]\". The title claims nothing beyond the flight and the V shown under it.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "2d0f87bf8ee113638fe2ed8fd5e76ed9d7c2bb0c30f40c5a5c6f5cd93194ef59",
+   "note": "The quote is from \"Elliott Coues, Key to North American Birds, vol. 2, 1903\", so it is a book of 1903.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d8e4065463743ed8736c7bad53e3e09e47d931ad8265dc19ab95b1c2616aa940",
+   "note": "The grounds say \"range from 75 […] ... in length\", so the figure under the row is the length.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "bdf33bbc3ca69743847660d2d2891f8b85610d074d3a3ffdfc0a36fd307cc805",
+   "note": "The row stands beside 127–185 cm, which the sentence gives as the 'wingspan'. 'Its wings, spread' names that figure rightly.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b76ff8791ea08323cb8c3827c1987710aac519ddf9311a22b97ccbd08fa851a5",
+   "note": "Everything under the title is size (length, wingspan, the weights of male, female and an exceptional male) or look (black head and […] and chin, brown body). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "size3",
+    "wp:Description/p3/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p3/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average, five.",
+   "key_sha256": "d4a6461c79e061b7e0eb2fcb2f7fd88386b1230c9f6742cb118bd64c0a78c0ee",
+   "note": "The sentence says 'from two to […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "128e1073ce0984c97a49c92339c9b853a55aa9a501744baccdd47721fda7d8d2",
+   "note": "The quotation is from Elliott Coues, Key to North American Birds, vol. 2, 1903, a book of 1903, as the line says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the line introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "461759b6c51052340bee9d3bcc7e0fabd1000b0b2e006b40beb2fc6de4462e6e",
+   "note": "What stands under the title is the bird's range: native range, breeding, winter range and introduced populations (France, Great Britain, Ireland, New Zealand). The title claims nothing beyond these, though the Champlain lines are history rather than range.",
+   "rests_on": [
+    "range1",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "nest1",
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range1",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1",
+    "wp:Eurasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "7bd20c43be4a056d7e9a22147d060f995cb0329679e38cf1961044824a968bbc",
+   "note": "Under the title stand the Red List status (Least Concern), the historical decline, the population estimate and the rediscovery of the giant […], which are conservation matters. The 10–24 year wild lifespan and the 33-year-old oldest record are life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Population/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Description/p3/s3",
+    "wp:Survival/p1/s1",
+    "wp:Survival/p1/s2"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book says “North America at large”, and the map fills the whole continent for it. The main part of the United States is marked “Breeds” whole, though the book says only that the bird breeds in various parts of the north of it. Where the book says that many go farther north to nest, it names no land, and nothing is drawn for that.",
+   "key_sha256": "468f6f7b2bffd9c4be9e1de008a3e43ba4a9ff503237f5e9cb3bca2f2d0e7ff0",
+   "note": "The book's \"North America at large\" stands behind the North America fill. The line rightly says that \"breeds in various parts of the northern U. S.\" is narrower than the whole-US \"Breeds\" fill, and that \"many individuals pass farther north to nest\" names no land and is not drawn, as the map's own words show.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "North America is filled whole for a 1903 book’s “North America at large”, and the United States is marked “Breeds” for the same book. Canada, Mexico, France, Great Britain and Ireland are marked for sentences of Wikipedia’s; to the last three, people brought the bird. Each land is filled whole. The lines below say less: the goose breeds only in the north of the United States and winters over most of that land, and of Mexico they name only the north. The map has no “All year”, though the first line below has geese that stay. New Zealand is not filled: its sentence says only that the bird was brought there in 1905.",
+   "key_sha256": "6e947c9964ddde0cd62e5a113c519f521c4e3a8ef1f9e268f767e63cf4176612",
+   "note": "Most of the note matches the legend and the sentences: \"introduced to France […]\", \"northern Mexico\", \"live year-round\". But \"breeds only in the north\" adds an \"only\" that \"It breeds in […]\" does not state. And \"says only that the bird was brought there in 1905\" overlooks the sentence's \"as a game bird\".",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Eurasia/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b5b68a2d0f31c2ea38761fd54c459412424208db6821ca6b42fda9d60db19b69",
+   "note": "The title \"Where it lives\" stands over range lines: native range, breeding, wintering, year-round birds and introductions, together with the map. All of these tell where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "range1",
+    "wp:Eurasia/p2/s3",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "nest1",
+    "range1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "range1",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1",
+    "wp:Eurasia/p2/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "North America is filled whole for a 1903 book’s “North America at large”, and the United States is marked “Breeds” for the same book. Canada, Mexico, France, Great Britain and Ireland are marked for sentences of Wikipedia’s; to the last three, people brought the bird. Each land is filled whole. The lines below say less: they have the goose breeding in the north of the United States and wintering over most of that land, and of Mexico they name the north. The map has no “All year”, though the first line below has geese that stay. New Zealand is not filled: its sentence tells that the bird was brought there in 1905, not that it lives there now.",
+   "key_sha256": "ea2d6b4a6023925e9839153d7be5a693729af346597e2a76b584532f1a6617b4",
+   "note": "Most of the note matches its grounds: 'North America at large' (1903), 'It breeds in various parts of the northern U. S.', 'wintering range being […]', 'northern Mexico', the introductions, no 'All year' fill, and New Zealand 'introduced as a […] ... in 1905'. But 'Each land is filled whole' clashes with the map's own wording, 'United States (main part)' and 'France (main part)', so the line may claim more than the map shows.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Eurasia/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "North America is filled whole for a 1903 book’s “North America at large”, and the main part of the United States is marked “Breeds” for the same book. Canada, Mexico, the main part of France, Great Britain and Ireland are marked for sentences of Wikipedia’s; to the last three, people brought the bird. Each of these areas is filled whole. The lines below say less: they have the goose breeding in the north of the United States and wintering over most of that land, and of Mexico they name the north. The map has no “All year”, though the first line below has geese that stay. New Zealand is not filled: its sentence tells that the bird was brought there in 1905, not that it lives there now.",
+   "key_sha256": "5a25ba7f0cfb56e8b8886c40ee5a79b07244e0605621748c4343b72a9013f8c3",
+   "note": "The note matches the map line: 'Lives: North America' rests on Coues 1903, 'North America at large', and 'Breeds: United States (main part), Canada' rests on 'breeds in various parts of the northern U. S.' and 'breeds in Canada […]'. It also matches 'Winters: Mexico', the introductions to France, Great Britain and Ireland, the lack of an All year class despite 'live year-round', and the 1905 New Zealand introduction, and it states plainly that the lines name only the northern United States and northern Mexico.",
+   "rests_on": [
+    "range1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Eurasia/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Behavior/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Eurasia/p2/s3",
+    "wp:New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Branta canadensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "The male and the female each have a call of their own. The two calls are alike, but hers is shorter and higher in pitch.",
+   "key_sha256": "0a92ba3b589bac63850d7d275a74396ffdb1cd234a45213cbbc55c76df0de124",
+   "note": "The grounds say 'the honk refers […]' and 'the calls are […]'. The line says the same in plainer words and leaves out the call names.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  }
+ ]
+}
