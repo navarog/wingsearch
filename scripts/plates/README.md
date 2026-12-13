@@ -1306,14 +1306,18 @@ below). What is known of them and kept:
 ## The edit
 
 Some plates are edited after the cut, so that the plates sit in one picture style: the whole bird,
-no frame, caption or plate number, no painted scene, and a cut edge of ground or perch that fades
-softly. The tool, its rules, its checks and its tests are in [style/](style/README.md); this is
-what the pack keeps of an edit.
+no frame, caption or plate number, no block of painted scene, and a cut edge of ground or perch
+that fades softly. A scene that has to stay, or the water a swimming bird sits on, stays inside an
+oval that fades to nothing at its rim (answered on 12 December 2026). The tool, its rules, its
+checks and its tests are in [style/](style/README.md); this is what the pack keeps of an edit.
 
 **What an edit does.** `style/plate_style.py` loads the cutter above as a module and changes the
 opacity of the cut and nothing else: `remove-frame` (the scan is cut again from a box just inside
 a drawn frame), `recut` (cut again with other settings), `remove-background` (what lies outside
-the bird's mask, and a perch's, is made clear; a soft ground patch may be kept under the feet) and
+the bird's mask, and a perch's, is made clear; a soft ground patch may be kept under the feet,
+or, by a ground that says `"kind": "oval"`, a scene or a swimming bird's water inside an oval that
+is solid in its middle and clear at its rim, which the tool's `ground` check holds in a way of its
+own: [style/RULES.md](style/RULES.md), rule 3) and
 `fade` (a straight cut edge fades to nothing over 28 pixels of the card, or over a width that
 the plate's row of the table below names, which is fewer where the faded thing is narrower than
 that and the record says so). Every pixel that shows
@@ -1714,7 +1718,9 @@ kind is involved. What the settings can do:
 - `threshold`, `minArea` and `holeArea`, the cutter's three numbers, as for any plate.
 
 What is left is the bird with its perch or the patch of ground it stands on. Where a bird is drawn
-among the leaves of its bush or the grass of its bank, those are its perch and stay.
+among the leaves of its bush or the grass of its bank, those are its perch and stay. That is the
+cut. A scene that does not come away from its bird this way may stay inside an oval, by an edit
+after the cut ("The edit", above; answered on 12 December 2026).
 
 <!-- rectangles -->
 Three plates of the pack have a rectangle left out, and each has its row here. Four of the five cuts that wait have one too, and the
