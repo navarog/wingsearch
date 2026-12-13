@@ -9,7 +9,7 @@ import { test, expect, tiles, firstPage } from './fixtures'
 // historical plate, which a visitor who has chosen nothing is shown, is a file some twenty times
 // the size of a silhouette. So a visit asks for the pictures of the cards it is near, and for the
 // others when the visitor scrolls to them. A card that waits is whole but for its bird: its name,
-// its numbers, its symbols, and the printed beak direction of a card that will show a plate.
+// its numbers, its symbols, and while a beak filter is on its beak mark.
 //
 // The Karma specs (src/app/near-screen.spec.ts) hold the wait itself, and that a card which is
 // near when it is drawn is told in the turn it is drawn in. They run in a frame of the test
@@ -29,7 +29,7 @@ const askedFor = (requests: string[]) => requests.filter(url => PICTURE.test(url
 interface Tile { name: string, top: number, bottom: number, at: number, picture: string | null, printedBeak: boolean, says: number }
 /**
  * The cards of the list in their order: where each stands from the window's top and in the page,
- * the picture it is painted with, if any, and whether it prints a beak direction under the picture.
+ * the picture it is painted with, if any, and whether it draws its beak mark.
  */
 const cards = (page: Page): Promise<Tile[]> => page.evaluate(() => [...document.querySelectorAll('.card-grid .card-tile')].map(tile => {
   const { top, bottom } = tile.getBoundingClientRect()
@@ -38,7 +38,7 @@ const cards = (page: Page): Promise<Tile[]> => page.evaluate(() => [...document.
     name: tile.querySelector('.title')?.textContent.trim() ?? '',
     top, bottom, at: Math.round((top + scrollY) * 2) / 2,
     picture: /assets\/cards\/birds[^/]*\/\d+\.webp/.exec(art?.style.backgroundImage ?? '')?.[0] ?? null,
-    printedBeak: !!tile.querySelector('.beak.printed'),
+    printedBeak: !!tile.querySelector('.beak'),
     // How much the card says, in letters, and how many symbols it draws.
     says: tile.textContent.trim().length + tile.querySelectorAll('img').length,
   }
@@ -99,13 +99,12 @@ for (const [width, height] of SIZES) {
       const painted = list.filter(tile => tile.picture).map(tile => tile.picture)
       expect(askedFor(guard.requests).sort()).toEqual(painted.sort())
 
-      // A card that waits is whole but for its bird: its name, what it says and its symbols, and
-      // the printed beak direction, which a painted card has exactly where it shows a plate.
+      // A card that waits is whole but for its bird: its name, what it says and its symbols. No
+      // card draws its beak mark, painted or waiting, with a plate or without: no beak filter is on
+      // (e2e/beak-mark.spec.ts holds the mark of a card that waits while one is).
       const waits = list.filter(tile => !tile.picture)
       expect(waits.filter(tile => !tile.name || tile.says < 20).map(tile => tile.name), 'cards that wait and say nothing').toEqual([])
-      expect(list.filter(tile => tile.picture && tile.printedBeak !== /birds-plates/.test(tile.picture)).map(tile => tile.name),
-        'painted cards whose printed beak direction does not go with a plate').toEqual([])
-      if (waits.length) expect(waits.filter(tile => tile.printedBeak).length, 'cards that wait and print their beak direction').toBeGreaterThan(0)
+      expect(list.filter(tile => tile.printedBeak).map(tile => tile.name), 'cards that draw a beak mark with no beak filter on').toEqual([])
     })
 }
 

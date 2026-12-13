@@ -3,7 +3,7 @@ import { Observable } from 'rxjs'
 import { Store } from '@ngrx/store'
 import { BirdCard, AppState, GroupType, BenefitType, englishOnly } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
-import { cardArtUrl, showsPlate } from '../store/asset-packs'
+import { cardArtUrl } from '../store/asset-packs'
 import { NearScreen } from '../near-screen'
 import { beakDirectionIcons } from '../store/fan-art'
 
@@ -23,6 +23,13 @@ export class HummingbirdCardComponent implements OnInit, OnDestroy {
 
   @Input()
   card: BirdCard
+
+  /**
+   * See BirdCardComponent: whether the card draws its beak mark. The card of a hummingbird's page
+   * always does, a card of the list while a beak filter is on.
+   */
+  @Input()
+  showBeakDirection = false
 
   /** See BirdCardComponent: a card of the list asks for its bird's picture when it comes near the screen. */
   @Input()
@@ -68,11 +75,7 @@ export class HummingbirdCardComponent implements OnInit, OnDestroy {
     return this.paintsBird() ? `background-image: url(${cardArtUrl(assetPack, this.card.id)})` : null
   }
 
-  /** See BirdCardComponent: a plate may face the other way than the printed card. */
-  plateShown(assetPack: string): boolean {
-    return showsPlate(assetPack, this.card.id)
-  }
-
+  /** See BirdCardComponent: the printed card's direction, whatever picture the card is painted with. */
   get printedBeakIcons(): string {
     return beakDirectionIcons(this.card['Beak direction'])
   }

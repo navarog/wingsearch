@@ -17019,6 +17019,18 @@
     },
     "Languages marked \u201cpartly translated\u201d show English where a text has no translation yet.": {
       "Translated": null
+    },
+    "The page of this plate says that it shows another bird than this card's: {bird}.": {
+      "Translated": null
+    },
+    "The scan ends before the bird does, and what is beyond its edge is not shown: {part}.": {
+      "Translated": null
+    },
+    "The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.": {
+      "Translated": null
+    },
+    "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
+      "Translated": null
     }
   },
   "parameters": {

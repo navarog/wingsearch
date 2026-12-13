@@ -872,6 +872,45 @@ test('the numbers the README and the project notes give for the larger pictures 
     assert.ok(bytes < 40e6, `the larger pictures are ${bytes} bytes`)
 })
 
+// The guide says how much room is left under that bound, in one sentence of two numbers: what a larger picture
+// weighs, in kilobytes, and how many more of that weight the pack has room for. The first is the pack's mean, rounded
+// to a kilobyte; the second is the bytes that are left under the bound over a picture of that many kilobytes, rounded
+// to a whole picture, which is how the sentence stood for every pack it was written for (76.60 of a picture of 77 kB
+// was "seventy-seven"). A plate that brings a larger picture moves both, and the sentence was once written with a
+// room that was rounded down. No other test reads it.
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']
+const UNITS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+    'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen']
+const inWords = n => n < 20 ? UNITS[n] : n < 100 ? TENS[Math.floor(n / 10)] + (n % 10 ? `-${UNITS[n % 10]}` : '') : String(n)
+const roomProblems = (guide, sizes, bound = 40e6) => {
+    const bytes = sizes.reduce((sum, size) => sum + size, 0)
+    const kilobytes = Math.round(bytes / sizes.length / 1000)
+    const room = Math.round((bound - bytes) / (kilobytes * 1000))
+    const said = guide.replace(/\s+/g, ' ').match(/\*\*When the 40 MB are full\.\*\* A larger picture is about (\d+) kB, so the pack has room for about ([a-z-]+|\d+) more\./)
+    if (!said) return ['the guide does not say how much room is left under the 40 MB']
+    return [
+        ...(Number(said[1]) === kilobytes ? [] : [`the guide says that a larger picture is about ${said[1]} kB, and the pack's mean is ${kilobytes} kB`]),
+        ...(said[2] === inWords(room) ? [] : [`the guide says that the pack has room for about ${said[2]} more, and it is ${inWords(room)} (${room}) at ${kilobytes} kB a picture`]),
+    ]
+}
+test('the guide\'s sentence on the room that is left under the 40 MB has the pack\'s two numbers', () => {
+    const guide = read('scripts/plates/README.md')
+    const sizes = ids.map(id => plates[id].large.bytes)
+    assert.deepEqual(roomProblems(guide, sizes), [])
+    // And the rule can fail: with a picture of the pack's mean more, which leaves room for one fewer, with pictures
+    // that are heavier by a tenth, and without the sentence.
+    const mean = Math.round(sizes.reduce((sum, size) => sum + size, 0) / sizes.length)
+    assert.match(roomProblems(guide, [...sizes, mean]).join('\n'), /the guide says that the pack has room for about [a-z-]+ more, and it is [a-z-]+ \(\d+\) at \d+ kB a picture$/)
+    assert.equal(roomProblems(guide, sizes.map(size => Math.round(size * 1.1))).length, 2)
+    assert.deepEqual(roomProblems(guide.replace('When the 40 MB are full', 'When the pack is full'), sizes), ['the guide does not say how much room is left under the 40 MB'])
+    // The rule is the sentence's own, by two packs it was written for: 441 pictures of 34,101,610 bytes, and 442 of
+    // 34,150,772, each with the mean it then said, 77 kB.
+    const made = (kilobytes, room) => `**When the 40 MB are full.** A larger picture is about ${kilobytes} kB, so the pack has room for about ${room} more.`
+    const pack = (count, bytes) => [...Array(count - 1).fill(Math.floor(bytes / count)), bytes - Math.floor(bytes / count) * (count - 1)]
+    assert.deepEqual(roomProblems(made(77, 'seventy-seven'), pack(441, 34101610)), [])
+    assert.deepEqual(roomProblems(made(77, 'seventy-six'), pack(442, 34150772)), [])
+})
+
 // The cutter and the upscaler each say in a comment what the sample gave, to say why a bound is what
 // it is. The table of that sample is in the folder's README, and the comments once gave the numbers
 // of an earlier sample beside it.

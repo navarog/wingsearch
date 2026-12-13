@@ -210,8 +210,10 @@ describe('a card of the list and its bird\'s picture', () => {
         expect(art(fixture.nativeElement)).toBe('')
         expect(fixture.nativeElement.querySelector('.content-wrapper').getAttribute('style') ?? '').not.toContain('url(')
         expect(fixture.nativeElement.textContent).toContain(bird['Common name'])
-        // The printed beak direction of a card that shows a plate does not wait for the picture.
-        expect(fixture.nativeElement.querySelector('.beak.printed')).not.toBeNull()
+        // The beak mark of a card that is told to draw one does not wait for the picture.
+        fixture.componentRef.setInput('showBeakDirection', true)
+        fixture.detectChanges()
+        expect(fixture.nativeElement.querySelector('.beak')).not.toBeNull()
 
         window.scrollTo(0, window.innerHeight * 5.5)
         await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)

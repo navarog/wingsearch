@@ -1,3 +1,6 @@
+<!-- A card of the list draws its beak mark only while a beak filter is on: one fact of the store,
+     read here once and handed to every bird and hummingbird card. -->
+@let beakMarks = beakFilterOn$ | async;
 <div class="card-grid" #grid>
   <!-- The query found nothing, so these cards are a guess at what it meant (see name-suggest.ts). Said
   above them rather than offered as a link, so the guess is visible without another tap. -->
@@ -19,14 +22,14 @@
         @if (isBirdCard(card)) {
           <mat-card appCount="card-opened-bird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
-            <div class="card-face"><app-bird-card [card]="card" [artWhenNear]="true"></app-bird-card></div>
+            <div class="card-face"><app-bird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-bird-card></div>
             <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
         @if (isHummingbirdCard(card)) {
           <mat-card appCount="card-opened-hummingbird"
             class="opens" routerLink="/card/{{card.id}}" appPressToOpen [attr.aria-label]="name(card)">
-            <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true"></app-hummingbird-card></div>
+            <div class="card-face"><app-hummingbird-card [card]="card" [artWhenNear]="true" [showBeakDirection]="beakMarks"></app-hummingbird-card></div>
             <span class="card-name" aria-hidden="true" [appEnglish]="nameInEnglish(card)">{{ name(card) }}</span>
           </mat-card>
         }
