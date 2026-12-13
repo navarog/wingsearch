@@ -93,7 +93,7 @@ where neither list speaks, and requires each refusal.
 | `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
 | `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
 | `record/texts/<bird>.tsv` | every other text of the page that is not a fixed word, with what it is made from |
-| `record/pages/<bird>.html` | the page's skeleton: the handed-over page with a name in the place of each piece |
+| `record/pages/<bird>.html` | the page's skeleton: the handed-over page with a name in the place of each piece. After the names of its style sheets it keeps, as written, the one rule the build's generator gives a page whose title has a long word (`TITLE_RULE` in `build/page/sections.py`); the rule is for the title in the handed-over page's own frame, and no file the site serves has it |
 | `record/map/<name>.json` | the bird's list for the map: the places, each with what it rests on |
 | `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
 | `borders.json` | how the base fills each place where maps of the world differ |

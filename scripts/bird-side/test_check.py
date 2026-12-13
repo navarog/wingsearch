@@ -1784,6 +1784,131 @@ MEASURES += (
 )
 
 
+# ---- a page whose title has a long word ----
+#
+# The build's generator gives a page whose title has a word of more than 13 letters one rule more, after its style
+# sheets, so that the title fits a narrow screen (page/sections.py: TITLE_RULE, title_rule). The way in keeps the rule
+# where it stands, in the page's skeleton (pieces.py), and the check holds every skeleton to it: after the sheets
+# stands the rule that the generator gives the card's name, and nothing where it gives none. No page of the repository
+# need have such a title. Here a page's card is given a name with a made-up long word, in memory: in the site's card
+# data, in the page's frame, where the card's name stands, and in the record's line of that name.
+
+A_LONG_WORD = 'Extraordinarily'              # 15 letters: made up for this test, and no bird's name
+A_LONGER_WORD = 'Extraordinarilymost'        # 19 letters
+THE_SHEETS_END = '</style>\n</head>'
+
+
+def the_builds_rule(name):
+    return check.build().sections.title_rule(name)
+
+
+def with_a_long_title(word=A_LONG_WORD, after_the_sheets=None, before_the_sheets=''):
+    """(slug, the changed files) of a page whose card is called by a long word and its own name. After the page's style
+    sheets stands what the build's generator gives that name, or what a fault puts there."""
+    slug = BIRDS[0]
+    cards_file = next(rel for rel in check.CARDS if any(c['Scientific name'] == NAME[slug] for c in REPO.json(rel)))
+    cards = REPO.json(cards_file)
+    card = next(c for c in cards if c['Scientific name'] == NAME[slug])
+    was, now = card['Common name'], '%s %s' % (word, card['Common name'])
+    card['Common name'] = now
+    rel = '%s/pages/%s.html' % (pieces.RECORD, slug)
+    skeleton = REPO.text(rel)
+    its_name = '<h1 data-card="common">%s</h1>' % html.escape(was)
+    sheets = re.search(r'<style>((?:\{\{css:[^}]+\}\})+)' + re.escape(THE_SHEETS_END), skeleton)
+    if skeleton.count(its_name) != 1 or not sheets or skeleton.count(THE_SHEETS_END) != 1:
+        raise CannotPlant('the frame of the page does not carry the card’s name once, or its own style is not its style sheets alone')
+    head, lines = rows(texts(slug))
+    named = [r for r in lines if (r['mark'], r['key'], r['text']) == ('data-card', 'common', was)]
+    if len(named) != 1:
+        raise CannotPlant('the record does not have the card’s name once')
+    named[0]['text'] = now
+    rule = the_builds_rule(now) if after_the_sheets is None else after_the_sheets
+    skeleton = skeleton.replace(its_name, '<h1 data-card="common">%s</h1>' % html.escape(now))
+    skeleton = skeleton.replace(sheets.group(0), '<style>' + before_the_sheets + sheets.group(1) + rule + THE_SHEETS_END)
+    return slug, {rel: skeleton, texts(slug): as_tsv(head, lines), cards_file: json.dumps(cards)}
+
+
+def with_after_the_sheets(more):
+    """(slug, the changed files) of a page as the repository has it, whose card's name has no long word, with something
+    more after its style sheets."""
+    slug = BIRDS[0]
+    rel = '%s/pages/%s.html' % (pieces.RECORD, slug)
+    skeleton = REPO.text(rel)
+    if skeleton.count(THE_SHEETS_END) != 1 or the_builds_rule(CARDS[NAME[slug]]['Common name']):
+        raise CannotPlant('the page’s own style does not end as this test knows it, or its card’s name has a long word')
+    return slug, {rel: skeleton.replace(THE_SHEETS_END, more + THE_SHEETS_END)}
+
+
+def f_long_title_without_the_rule():
+    return with_a_long_title(after_the_sheets='')
+
+
+def f_long_title_with_the_rule_of_another_word():
+    """The generator's rule in its own form, with the number it gives a longer word: the way in takes the form, and
+    only the check can say that the number is not this title's."""
+    other = the_builds_rule('%s %s' % (A_LONGER_WORD, 'x'))
+    if not other or other == the_builds_rule('%s %s' % (A_LONG_WORD, 'x')):
+        raise CannotPlant('the generator gives a word of %d letters no rule, or the rule of a word of %d' % (len(A_LONGER_WORD), len(A_LONG_WORD)))
+    return with_a_long_title(after_the_sheets=other)
+
+
+def f_long_title_with_the_rule_twice():
+    return with_a_long_title(after_the_sheets=2 * the_builds_rule('%s %s' % (A_LONG_WORD, 'x')))
+
+
+def f_long_title_with_a_rule_more():
+    return with_a_long_title(after_the_sheets=the_builds_rule('%s %s' % (A_LONG_WORD, 'x')) + '.sx-tile{display:none}')
+
+
+def f_long_title_with_the_rule_before_the_sheets():
+    return with_a_long_title(after_the_sheets='', before_the_sheets=the_builds_rule('%s %s' % (A_LONG_WORD, 'x')))
+
+
+def f_the_rule_on_a_page_whose_title_has_no_long_word():
+    return with_after_the_sheets(the_builds_rule('%s %s' % (A_LONG_WORD, 'x')))
+
+
+def f_another_rule_after_the_sheets():
+    return with_after_the_sheets('.sx-tile{display:none}')
+
+
+def a_long_title_with_the_builds_rule_is_taken():
+    """The other side of the faults below: a page whose card's name has a long word, with the rule the generator gives
+    that name after its style sheets, is named for nothing but its hashes; and the generator does give that name a rule."""
+    slug, changed = with_a_long_title()
+    its_rule = re.search(r'\}\}([^{}]*\{[^{}]*\{[^{}]*\}\})' + re.escape(THE_SHEETS_END), changed['%s/pages/%s.html' % (pieces.RECORD, slug)])
+    return bool(its_rule) and not beyond_the_hashes(check.problems(REPO.with_(changed), only=[slug]))
+
+
+def the_way_in_takes_every_rule_the_generator_gives():
+    """The way in reads the rule's form from the generator's own line, and takes each number the generator can put into
+    it: the rule of a word of 14 letters, of 15, and so on, as far as a title's word can go."""
+    sections = check.build().sections
+    form = pieces.generators_title_rule(REPO.text(pieces.GENERATOR))
+    rules = [sections.title_rule('a' * n + ' b') for n in range(1, 120)]
+    return (form == sections.TITLE_RULE and not any(rules[:sections.TITLE_WORD_FITS]) and all(rules[sections.TITLE_WORD_FITS:])
+            and all(pieces.is_title_rule(rule, form) for rule in rules[sections.TITLE_WORD_FITS:])
+            and len(set(rules[sections.TITLE_WORD_FITS:])) > 10)
+
+
+STYLE = ('style',)
+FAULTS += (
+    ('a title with a long word: the page’s own style has no rule for it after its style sheets', STYLE, f_long_title_without_the_rule),
+    ('a title with a long word: after the style sheets stands the build’s rule with the number of a longer word', STYLE, f_long_title_with_the_rule_of_another_word),
+    ('a title with a long word: the build’s rule stands twice after the style sheets', STYLE, f_long_title_with_the_rule_twice),
+    ('a title with a long word: a rule for the part follows the build’s rule', STYLE, f_long_title_with_a_rule_more),
+    ('a title with a long word: the build’s rule stands before the style sheets', STYLE, f_long_title_with_the_rule_before_the_sheets),
+    ('a title without a long word: the build’s rule for one stands after the style sheets', STYLE, f_the_rule_on_a_page_whose_title_has_no_long_word),
+    ('a title without a long word: a rule for the part stands after the style sheets', STYLE, f_another_rule_after_the_sheets),
+)
+MEASURES += (
+    ('a page whose title has a long word, with the rule the build’s generator gives that title after its style sheets, is named for nothing but its hashes',
+     a_long_title_with_the_builds_rule_is_taken),
+    ('the way in reads the rule from the generator’s own line and takes every number the generator can give a long word',
+     the_way_in_takes_every_rule_the_generator_gives),
+)
+
+
 def main(argv):
     if '--list' in argv:
         for words, kinds, _ in FAULTS:

@@ -11,7 +11,9 @@
 take-in.py wrote and nothing else, and says of every bird's page:
 
   the files     every file take-in.py wrote has the SHA-256 it was written with, and its folders hold no other file;
-  the page      the pieces of a page (pieces.py) give the page that was handed over, byte for byte;
+  the page      the pieces of a page (pieces.py) give the page that was handed over, byte for byte; its own style is
+                the build's style sheets, one after the other, and after them the one rule the build's generator
+                gives a page whose title has a long word, where the card's name has one, and nothing else;
   the texts     every text of the page stands in an element that says what it is; every statement has its line of
                 the record and every line its statement, word for word; so has every other text, and every title
                 and name; a fixed word is on the approved list;
@@ -668,6 +670,21 @@ class Check:
             wrong('card', '%s is no card of the site' % name)
         elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
             wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
+        # The page's own style is the build's style sheets, one after the other. After them the build's generator gives
+        # a page whose title has a long word one rule, so that the title fits a narrow screen (page/sections.py,
+        # title_rule), and the way in keeps that rule in the page's skeleton. The check holds the skeleton to it: the
+        # rule the generator gives this card's name, where it gives one, and nothing where it gives none.
+        elif self.own_style(slug) != sections.title_rule(card['Common name']):
+            wrong('style', 'the page’s own style is not the build’s style sheets, one after the other, with the build’s rule for a long word in the '
+                          'title after them where the card’s name has such a word (%s), and with nothing else' % card['Common name'])
+
+    def own_style(self, slug):
+        """What a page's own style holds after the build's style sheets, as the skeleton keeps it; None where the style
+        is not the sheets, one after the other, first."""
+        head = self.repo.text('%s/pages/%s.html' % (pieces.RECORD, slug)).split('<body>\n')[0]
+        styles = re.findall(r'<style>(.*?)</style>', head, re.S)
+        own = re.fullmatch(r'(?:\{\{css:[^}]+\}\})+(.*)', styles[1], re.S) if len(styles) == 2 else None
+        return own.group(1) if own else None
 
     def no_status(self, slug, p, part, facts, none, wrong):
         """A page that shows no status. Where Wikidata's item gives the bird none with a reference, the build writes no

@@ -1834,7 +1834,12 @@ a page whose Range shows a note in the map's place is taken without a list for t
 such a page with a list beside it and a page that draws a map without its list are refused,
 and a file on neither list,
 a new kind of file in a folder of its own,
-a pinned source of each kind and a page the record lacks are each refused.
+a pinned source of each kind and a page the record lacks are each refused,
+and a page that carries the build's rule for a long word in its title after its style sheets is taken,
+with the rule kept in its skeleton and no served file changed,
+and is refused with the rule twice,
+in another shape,
+before the style sheets or with its number in another form.
 It runs `scripts/bird-side/test_site_maps.py`,
 which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
 which paths hold a point,
@@ -7301,6 +7306,19 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the clutches of a year and the age of maturity in the part about nesting,
   and the longest life on record in the part about conservation.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
+  A page's own style is the build's style sheets,
+  one after the other,
+  and after them the generator gives a page whose title has a word of more than 13 letters one rule,
+  so that the title fits a narrow screen (`TITLE_RULE` and `title_rule` in the build's `page/sections.py`).
+  The way in keeps that rule where it stands,
+  in the page's skeleton (`record/pages/<bird>.html`),
+  and takes nothing else after the style sheets:
+  the line of the hand-over's own generator,
+  which may set the size of the title in the page's frame under a width of the window and nothing else,
+  with one number written as the generator writes one.
+  The rule is for the handed-over page's own frame, which the site does not draw, so no file the site serves has it and the part's style sheet is made from the build's style sheets alone.
+  The check holds each skeleton to the rule the generator gives the card's name, and to nothing after the style sheets where it gives none.
+  No page of the repository has such a title, and the tests give a page one in memory.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**

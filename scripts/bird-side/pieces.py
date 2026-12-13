@@ -7,7 +7,8 @@ exactly one of them:
 
   the fonts and the style sheets   files of the build (scripts/bird-side/build/page), named in the page's skeleton
   the skeleton                     scripts/bird-side/record/pages/<slug>.html: the page with a name in the place
-                                   of each font, each style sheet, the part and its boxes
+                                   of each font, each style sheet, the part and its boxes; the one rule that the
+                                   build gives a page whose title has a long word stays in it as it is written
   the part and its boxes           src/assets/data/bird-side/<slug>.json, the file the site's page is given
   the pictures                     src/assets/bird-side/<figure>.webp, files the site serves
   the map base                     src/assets/bird-side/map-base.svg, one file for every bird
@@ -92,6 +93,45 @@ PHONE_EM = 47.5
 SHEET_TAKES_MORE = 28
 
 
+# After its style sheets a page's style may hold one rule more: the rule that the build's generator gives a page whose
+# title has a long word, so that the title fits a narrow screen (build/page/sections.py: TITLE_RULE, with `%s` in the
+# place of its one number, and title_rule, which says which page gets it and with which number). It is a rule for the
+# title in the handed-over page's own frame (`.head h1`), which the site does not draw: so it stays in the skeleton,
+# where rebuild() finds it, and no file the site serves has it. Which rule that is, is read from the generator that
+# made the page: take-in.py hands cut() the line of the hand-over's own generator. Nothing is taken for the rule that
+# is not that line with one number in it, and no line is taken for the generator's that is not of this shape: the size
+# of the frame's title under a width of the window. A rule that reached the part would be lost on the site, which is
+# given the part and the build's style sheets and nothing else of a page's style.
+GENERATOR = BUILD + '/page/sections.py'
+TITLE_RULE_LINE = re.compile(r"^TITLE_RULE = '([^'\\\n]*)'[ \t]*(?:#.*)?$", re.M)
+A_RULE_FOR_THE_FRAMES_TITLE = re.compile(r'@media \(max-width:[0-9]+(?:\.[0-9]+)?em\)\{\.head h1\{font-size:%srem\}\}')
+PLACE = '%s'
+
+
+def generators_title_rule(generator):
+    """The rule for a long word in a title as a generator has it, `%s` in the place of its number: read from the text
+    of the generator (build/page/sections.py). None where the generator has no such line, has it twice, or has one that
+    is not the size of the frame's title under a width of the window: no rule is then taken for the build's."""
+    found = TITLE_RULE_LINE.findall(generator)
+    return found[0] if len(found) == 1 and A_RULE_FOR_THE_FRAMES_TITLE.fullmatch(found[0]) else None
+
+
+def is_title_rule(text, form):
+    """Whether a piece of a page's style is the build's rule for a long word in the title, once and whole: the
+    generator's line to the letter, and in the place of its `%s` one number written as the generator writes it, which
+    is a count of sixteenths of a rem, by `%g` (2.5, 2.375, 2: not 2.50, not .5, not 2,5)."""
+    if not form or form.count(PLACE) != 1:
+        return False
+    before, after = form.split(PLACE)
+    if not (text.startswith(before) and text.endswith(after) and len(text) > len(before) + len(after)):
+        return False
+    number = text[len(before):len(text) - len(after)]
+    if not re.fullmatch(r'[0-9]+(?:\.[0-9]+)?', number):
+        return False
+    value = float(number)
+    return value > 0 and (value * 16).is_integer() and '%g' % value == number
+
+
 class Refused(Exception):
     """A page, a style sheet or a record that is not of the shape this tool knows. Nothing is written."""
 
@@ -116,10 +156,12 @@ def has_map(part):
     return A_MAP.search(part) is not None
 
 
-def cut(page, fonts, sheets, figures, block):
+def cut(page, fonts, sheets, figures, block, title_rule=None):
     """A handed-over page in pieces.
 
     fonts {name: bytes}, sheets {name: text} and figures {name: bytes} are the build's files; block is the base's.
+    title_rule is the build's rule for a long word in a title, as its generator has it (generators_title_rule);
+    where none is given, a page's style is the style sheets and nothing else.
     Gives (skeleton, part, boxes, the names of the style sheets in the page's order, the names of the pictures).
     """
     if '{{' in page:
@@ -136,9 +178,12 @@ def cut(page, fonts, sheets, figures, block):
         if sheets[name] and sheets[name] in head:
             head = head.replace(sheets[name], '{{css:%s}}' % name)
     styles = re.findall(r'<style>(.*?)</style>', head, re.S)
-    if len(styles) != 2 or not re.fullmatch(r'(\{\{css:[^}]+\}\})+', styles[1]):
+    # ... the style sheets, one after the other, and after them nothing, or the build's one rule for a long word in the
+    # title: that rule once, whole, in the generator's form. It is kept where it stands, in the skeleton.
+    own = re.fullmatch(r'((?:\{\{css:[^}]+\}\})+)(.*)', styles[1], re.S) if len(styles) == 2 else None
+    if not own or (own.group(2) and not is_title_rule(own.group(2), title_rule)):
         raise Refused('the page’s style is not the build’s style sheets, one after the other')
-    used = re.findall(r'\{\{css:([^}]+)\}\}', styles[1])
+    used = re.findall(r'\{\{css:([^}]+)\}\}', own.group(1))
 
     a = body.find('<main class="bird sx"')
     between = '</main>\n</article>\n'
