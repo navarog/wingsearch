@@ -822,6 +822,10 @@ function pageFaults(page, count) {
     const number = COUNT_WORDS.includes(said) ? COUNT_WORDS.indexOf(said) : /^\d+$/.test(said) ? Number(said) : NaN
     if (number !== count) bad.push(`docs/credits.md says “${said}” of the maps that hold the records of their name in one region alone, and ${count} of the records that were taken in say a region`)
   }
+  // The line speaks of every such map at once, so it gives no reason that only some of them have. That a name holds
+  // another bird outside its region is said by some rows of the table of names and not by every one (the Australasian
+  // Pipit's says that its name also holds squares in other lands, and no file says whose those are).
+  for (const [line] of lines) if (/\banother bird\b/.test(line)) bad.push('docs/credits.md says of every map of one region that its name holds another bird elsewhere: the table of names says that of some of its rows with a region and not of all, so the line says that the name also holds records elsewhere, and no more')
   return bad
 }
 
@@ -841,6 +845,7 @@ test('the page of credits says of as many maps as the records say a region that 
     ['the sentence taken out', pageFaults(right.replace(first(COUNT_WORDS[count] ?? String(count)) + '\n', ''), count || 1), 'does not say how many maps'],
     ['the sentence twice', pageFaults(planted(first(COUNT_WORDS[count] ?? String(count)) + '\n' + first(COUNT_WORDS[count] ?? String(count))), count), 'says twice'],
     ['a record more that says a region', pageFaults(right, count + 1), 'of the records that were taken in say a region'],
+    ['another bird as the reason of every such map', pageFaults(right.replace(/^(\S+ maps? holds? the records of (?:their|its) name in one region alone)\b.*$/m, '$1, because the name holds another bird elsewhere, and the legend of each says so.'), count), 'says of every map of one region that its name holds another bird elsewhere'],
   ])
   else t.diagnostic('docs/credits.md has no such line: the faults are planted in made-up pages alone')
   named([
@@ -850,6 +855,8 @@ test('the page of credits says of as many maps as the records say a region that 
   assert.deepEqual(pageFaults('A bird’s page can also show a map of recorded sightings.\n', 0), [], 'a page need not speak of such maps where no record says a region')
   assert.deepEqual(pageFaults('One map holds the records of its name in one region alone, and its legend says so.\n', 1), [], 'one map is said as one')
   assert.deepEqual(pageFaults('13 maps hold the records of their name in one region alone.\n', 13), [], 'the number may stand in digits')
+  named([['a made-up page that gives another bird as the reason', pageFaults('Two maps hold the records of their name in one region alone, because the name holds another bird elsewhere.\n', 2), 'says of every map of one region that its name holds another bird elsewhere']])
+  assert.deepEqual(pageFaults('Two maps hold the records of their name in one region alone, because the name also holds records elsewhere.\n', 2), [], 'that the name also holds records elsewhere is what every row with a region says')
   assert.deepEqual(pageFaults(page, count), [])
   t.diagnostic(`${count} of the records that were taken in say a region; docs/credits.md: ${line ? `“${line}”` : 'no line about such maps'}`)
 })

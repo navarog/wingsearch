@@ -33,7 +33,7 @@ A bird's page can also show a map of recorded sightings since 2000, in one frame
 The sightings are counts of records by half-degree square from [GBIF](https://www.gbif.org/), from downloads whose DOI, date and licence the credit under a map names; the site uses them for no commercial purpose.
 727 of the 747 bird and hummingbird cards have such a map, from downloads of 9 and 10 December 2026.
 The other 20 have none: too few records, or a card that is one race of a species, which the counts have no line for.
-Four maps hold the records of their name in one region alone, because the name holds another bird elsewhere, and the legend of each says so.
+Four maps hold the records of their name in one region alone, because the name also holds records elsewhere, and the legend of each says so.
 Every map was looked at before it came in, by a language model and by no person.
 [scripts/bird-side/sightings](../scripts/bird-side/sightings) has the tool that draws the maps, the rules and each map's record.
 

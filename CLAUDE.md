@@ -1957,6 +1957,7 @@ because a record keeps hexagons and no squares;
 the American Flamingo's map rests on its own name in the Americas alone,
 and the Greater Flamingo's on no line of that name;
 the page of credits says of as many maps as the records say a region that they hold the records of their name in one region alone;
+and it gives all of them no reason that only some of them have;
 and no element of a map has a stroke but the coast's.
 Each of those looks is tried first on copies it makes in memory with one fault each, and fails on a fault it does not name.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -14465,6 +14466,10 @@ and the fonts.
   so a change that joins a name for a region,
   or frees one,
   changes the line there.
+  The line gives one reason for all of them,
+  that the name also holds records elsewhere:
+  that a name holds another bird there is said by some rows of the table of names and not by all,
+  and the test fails on a line that says it of every map.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
   the top of the American Crow's page (its head, the card, painted with the bird's plate, and what the card says) and the map of recorded sightings further down that page.
