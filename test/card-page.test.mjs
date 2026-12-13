@@ -66,7 +66,10 @@ const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1
 // And the six sentences a ground can have after it, which the credit takes from six constants.
 const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME|SHOWS_FEMALE) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
   .map(([, text]) => text);
-const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
+// And the sentences of a credit's notes, which say what is not known of a plate, from their constants. One of them
+// has an apostrophe, which the code writes with a backslash before it.
+const notes = [...plateService.matchAll(/export const NOTE_[A-Z_]+ =\s+phrase\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\(.)/g, '$1'));
+const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts, ...notes])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
 const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
 
@@ -84,6 +87,11 @@ test('the page takes its words from the translation, and the test finds them', (
     'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.',
     'The plate shows the female.'],
     'the six sentences a ground can have after it');
+  assert.deepEqual(notes, ['The page of this plate says that it shows another bird than this card\'s: {bird}.',
+    'The scan ends before the bird does, and what is beyond its edge is not shown: {part}.',
+    'The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.',
+    'The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.'],
+    'the four sentences of a credit\'s notes');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

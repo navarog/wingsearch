@@ -68,7 +68,7 @@ const BARBET = 376
 // Of the plates from books: two of the six from the book with the longest title, whose credit also
 // has a sentence after its ground, and one with the longest ground. Both of the two were edited
 // after the cut, which a credit says in a line more; the second's line names two things that were
-// done and takes two lines, and its credit is the longest of a bird's page.
+// done and takes two lines, and its credit was the longest of a bird's page until the last of this list came.
 // The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
@@ -83,7 +83,9 @@ const BARBET = 376
 // plate and the one who engraved it or put it on stone, which is a line more where the column is
 // narrow: a hummingbird's, which is then as tall as the tallest credit of a hummingbird's page, in a
 // column 320px wide in every language, and a bird's.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641]
+// The very last has everything the second of the plates from books has, and the sentence about a name
+// that was first given to another bird after it: it is the longest credit of a bird's page.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -1461,8 +1463,11 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
               return [...range.getClientRects()].some(line => line.left < box.left - 0.5 || line.right > box.right + 0.5)
                 || part.scrollWidth > part.clientWidth + 1
             }).map(part => part.textContent.trim())
-            // The link, line by line: it is what a finger has to reach.
+            // The link, line by line: it is what a finger has to reach. It is brought to the window's middle first:
+            // the longest credit is taller than the way from the page's bar to the credit's button on a screen 568px
+            // tall, and with the button in view its link was under the bar, which lies over whatever scrolls under it.
             const link = caption.querySelector('a')
+            link.scrollIntoView({ block: 'center' })
             const covered = [...link.getClientRects()].filter(line => {
               const at = document.elementFromPoint((line.left + line.right) / 2, (line.top + line.bottom) / 2)
               return !link.contains(at)

@@ -26,6 +26,12 @@ than the "edit" of a plate that was edited after the cut, further down. A plate 
 (answered on 11 December 2026): the cutter left its painted scene out and the plate was then
 edited. Its record says both, "picture" is the cut with the scene left out, "edit.picture" is the
 pack's file, and its credit says both ("scene" and "edited" in plates.json).
+Where the cutter cannot leave a scene out and an edit took it away after the plain cut, by the
+bird's mask (answered on 12 December 2026), the list brings the plate in as well: its row says
+"in", its record has that edit and no "scene", because the cut left nothing out, and its credit
+says what the edit did and what stays under the bird, in the edit's own words ("background
+removed", and "edges softened" where a soft patch of the scene is kept). Such a row is refused
+for a record without an edit that takes the background away with the bird's mask.
 
 A plate can also be under a licence that asks for credit ("licence" in the record): in the place of
 a ground, or beside one where the page of a scan states both, a public-domain mark for the plate
@@ -70,6 +76,20 @@ A plate can show the female alone where the sheet has no other figure of the bir
 "printedName" holds that word, so that the credit reads "The plate names this bird ...". Where the
 sheet letters none, the words are a fetched page's, and the credit has a sentence of its own for it
 ("shows" in the credit: "The plate shows the female.").
+
+A credit says what is not known (answered on 12 December 2026). A record can hold notes ("notes", a
+list): each has its kind and what the kind rests on, and credit() writes each into the plate's entry
+of plates.json, where the site has one sentence for it. The kinds are NOTE_KINDS: the plate's own
+page says that it shows another bird than the card's ("another-bird", with the page's words); the
+scan ends before the figure does ("scan-cuts-figure", with a measure: the figure's box touches the
+scan's edge); the plate shows the female alone and neither the sheet nor a fetched page says so, so
+that it was read from the plumage ("sex-from-plumage", in the place of the words under
+"read.shows"); the print names its maker in a line that was not read for certain ("maker-unsure":
+the pieces two readers read alike, and never a name); and no page and no lettering gives the plate's
+year ("year-not-known", with what was read; the credit then says "year not known" where the year
+stands, and the plate stands on a ground that does not rest on its year). The words that a note
+quotes are words of a fetched page, and the check of the fetched files finds them there, like
+every quote.
 
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
@@ -950,7 +970,7 @@ def read_problems(record):
     """Where each thing the site shows was read: an entry for everything shown, and nothing for what is not."""
     found, read = [], record.get('read') or {}
     evidence = record.get('evidence') or {}
-    shown = {'artist': True, 'date': True, 'work': 'work' in record,
+    shown = {'artist': True, 'date': text(record.get('date')) != YEAR_NOT_KNOWN, 'work': 'work' in record,
              'died': record.get('ground') in DIED_BY or 'painter' in evidence,
              'also': 'also' in record, 'scanBy': 'by' in (record.get('scan') or {}),
              'licence': record.get('licence') is not None, 'licenceAuthor': record.get('licence') is not None,
@@ -986,8 +1006,10 @@ def read_problems(record):
     if record.get('ground') == DIED_BY_1955 and not found:
         # Both years of this ground are read on a fetched page, and the record says on which: a field of
         # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
+        # A record that says "year not known" quotes no year: it has no "read.date" to look through here, and the
+        # notes' check names the ground, which rests on the year.
         for name in ('died', 'date'):
-            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read[name]):
+            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read.get(name) or []):
                 found.append(f'"read.{name}": where each year was read: the field of the plate\'s own page ("field"), the '
                              f'address of another fetched page ("in"), or the plate itself ("on": "plate")')
     if record.get('ground') in DIED_BY and not found:
@@ -1071,6 +1093,10 @@ def printed_name_problems(record):
 # quotes the whole lettering that was read on the plate, so that what was read is on record, and stands on a
 # ground that asks for no artist.
 ARTIST_NOT_NAMED = 'artist not named'
+# What stands where the year stands in the credit of a plate whose year no fetched page and no lettering gives
+# (answered on 12 December 2026). The record then has the note "year-not-known" with what was read, quotes
+# nothing under "read.date", and stands on a ground that does not rest on the plate's year (notes_problems()).
+YEAR_NOT_KNOWN = 'year not known'
 
 
 def shown_problems(record):
@@ -1103,7 +1129,7 @@ def shown_problems(record):
         short = i > 0 and re.search(rf'{years[0]}\D{{1,3}}{year[2:]}(?!\d)', date_words)
         if year not in date_words and not short:
             found.append(f'"read.date": the words quoted do not give {year}, which the credit shows')
-    if not years and date not in date_words:
+    if not years and date != YEAR_NOT_KNOWN and date not in date_words:
         found.append(f'"read.date": the words quoted do not say {date!r}, which the credit shows')
     scan = record.get('scan') or {}
     for name in ('by', 'cite'):
@@ -1133,6 +1159,15 @@ def notice_problems(record):
     return []
 
 
+def takes_the_background_away(record):
+    """Whether the record's edit takes the background away by the bird's mask: an operation remove-background that keeps it."""
+    edit = record.get('edit')
+    if not isinstance(edit, dict) or not isinstance(edit.get('ops'), list) or not isinstance(edit.get('masks'), dict):
+        return False
+    return 'bird' in edit['masks'] and any(isinstance(op, dict) and op.get('op') == 'remove-background' and 'bird' in (op.get('keep') or [])
+                                           for op in edit['ops'])
+
+
 def scene_problems(record, row):
     """A scene that was left out is said, and only that: the record's word and the list of painted scenes go together.
 
@@ -1141,9 +1176,16 @@ def scene_problems(record, row):
     leaves_a_wash_out = isinstance(cut, dict) and 'wash' in cut
     leaves_a_mark_out = isinstance(cut, dict) and 'leaveOut' in cut
     if scene is None:
-        if row is not None:
+        # A plate of the list is brought in by the cutter, which left its scene out, or by an edit that took the
+        # scene away after the plain cut (answered on 12 December 2026). The second says nothing under "scene":
+        # the cut left nothing out, and the credit says what the edit did. A cut that did leave a wash or a
+        # rectangle out is the cutter's way, whatever edit follows it, and its record says so.
+        if row is not None and (leaves_a_wash_out or leaves_a_mark_out or not takes_the_background_away(record)):
             return ['"scene": the plate is a painted scene that was brought in with its scene left out ("scenes" in decisions.json), '
-                    'and the record does not say so; its credit would not say that the plate was edited']
+                    'and the record does not say so; its credit would not say that the plate was edited '
+                    '(a plate whose scene an edit took away after the cut has an "edit" whose operation remove-background keeps the bird\'s mask)']
+        if row is not None and row.get('leaf') != (record.get('scan') or {}).get('page'):
+            return ['"edit": "scenes" in decisions.json brings in another leaf for this card than the record\'s "scan.page"']
         if leaves_a_wash_out:
             return ['"scene": the cut leaves a painted wash out ("cut.wash"), so the record says what was left out ("scene": "removed") '
                     'and the credit says that the plate was edited']
@@ -1329,8 +1371,10 @@ def lettered_female(record):
 
 def shows_credit(record):
     """What the credit says of what the plate shows, in a sentence of its own: the female, where the sheet letters no
-    word for her. Where it letters one, the sentence about the name the plate prints says it, and this is left out."""
-    return record['shows'] if record.get('shows') in SHOWS and not lettered_female(record) else None
+    word for her. Where it letters one, the sentence about the name the plate prints says it, and this is left out.
+    Where nothing says it and it was read from the plumage, the note's sentence says both, and this is left out."""
+    return (record['shows'] if record.get('shows') in SHOWS and not lettered_female(record)
+            and note_of(record, SEX_FROM_PLUMAGE) is None else None)
 
 
 def shows_problems(record):
@@ -1347,11 +1391,18 @@ def shows_problems(record):
         return ['"read.shows": words for something the record does not say ("shows")'] if 'shows' in (record.get('read') or {}) else []
     if record['shows'] not in SHOWS:
         return [f'"shows": what the plate shows of its bird where that is not what the card brings to mind ({", ".join(SHOWS)}); left out otherwise']
+    if note_of(record, SEX_FROM_PLUMAGE) is not None:
+        # Neither the sheet nor a fetched page says it: it was read from the plumage, and the note says so
+        # (answered on 12 December 2026). Words that say it and the note are one or the other.
+        if 'shows' in (record.get('read') or {}):
+            return [f'"read.shows": the record quotes words that say what the plate shows and has the note "{SEX_FROM_PLUMAGE}", '
+                    f'which says that nothing says it: a plate that says it needs no note, and one that does not has no such words']
+        return []
     entries = shows_entries(record)
     if not entries or not all(entry.get('on') == 'plate' or text(entry.get('field')) or text(entry.get('in')) for entry in entries):
         return ['"read.shows": the words the record rests on where it says that the plate shows the female alone: the sheet\'s '
                 'lettering ("on": "plate"), or words of a fetched page with the field of the file\'s own page ("field") or the '
-                'address of the other page ("in")']
+                f'address of the other page ("in"); where nothing says it, the note "{SEX_FROM_PLUMAGE}" under "notes"']
     if not any(FEMALE_PRINTED.search(plain(entry['words'])) for entry in entries):
         return ['"read.shows": the words quoted do not say that the plate shows the female: the sheet\'s own word for her, as it '
                 'is lettered ("on": "plate"), or words of a fetched page that say so']
@@ -1368,6 +1419,225 @@ def shows_problems(record):
         return ['"printedName": the credit of a plate that shows the female alone says so: "printedName" holds the name with the '
                 'sheet\'s word for the female, as the lettering quoted under "read.shows" has it ("The plate names this bird ...")']
     return []
+
+
+# ---- What a credit says is not known (answered on 12 December 2026) -------------------------------------------
+#
+# A record can hold notes: what is not known of its plate, or is so of it and has to be said. Each note has its kind
+# and what the kind rests on; credit() writes each into the plate's entry of plates.json, and the site has one
+# sentence for each kind. A record has at most one note of a kind.
+ANOTHER_BIRD = 'another-bird'            # the plate's own page says that it shows another bird than the card's
+SCAN_CUTS_FIGURE = 'scan-cuts-figure'    # the scan ends before the figure does
+SEX_FROM_PLUMAGE = 'sex-from-plumage'    # the plate shows the female alone, and nothing says so: read from the plumage
+MAKER_UNSURE = 'maker-unsure'            # the print names its maker in a line that was not read for certain
+YEAR_NOT_KNOWN_NOTE = 'year-not-known'   # no fetched page and no lettering gives the plate's year
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, MAKER_UNSURE, YEAR_NOT_KNOWN_NOTE)
+# The edges of a scan, each with where a figure's box [left, top, right, bottom] touches it in a scan of [width, height].
+EDGES = {'left': lambda box, size: box[0] == 0, 'top': lambda box, size: box[1] == 0,
+         'right': lambda box, size: box[2] == size[0], 'bottom': lambda box, size: box[3] == size[1]}
+# The words in which a print says who made it: who drew it, painted it, put it on stone, engraved it or printed
+# it, with the small words between them. A piece of a maker's line that is made of nothing else holds no name.
+LETTERED_CRAFT = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit', 'lith', 'lithog', 'sc', 'sculp', 'sculps',
+                  'sculpsit', 'fec', 'fecit', 'dir', 'direx', 'direxit', 'imp', 'impr', 'exc', 'excud', 'ad', 'nat', 'viv',
+                  'et', 'and', 'in', 'lap', 'lapidem', 'on', 'stone', 'by', 'from', 'nature')
+# Of those, the words that say who made the picture: a line of the print that holds one names its maker.
+LETTERED_MAKER = re.compile(r'\b(?:del|delt|delin|delineavit|pinx|pinxt|pinxit|lith|lithog|sc|sculp|sculps|sculpsit|fec|fecit)\b')
+# What a page can say a person is to a plate, in the credit's words.
+MAKER_ROLES = ('author', 'artist', 'creator', 'illustrator', 'engraver', 'lithographer', 'publisher')
+# The grounds that do not rest on the year of the plate: on who drew it and when they died, or on the word of the
+# picture's maker. A plate under a licence alone rests on no year either.
+GROUNDS_WITHOUT_THE_YEAR = ('artist', CC0)
+
+
+def notes_of(record):
+    """The notes of a record that are notes: each a dict with a kind."""
+    notes = record.get('notes')
+    return [note for note in notes if isinstance(note, dict)] if isinstance(notes, list) else []
+
+
+def note_of(record, kind):
+    """The record's note of this kind, or None."""
+    return next((note for note in notes_of(record) if note.get('kind') == kind), None)
+
+
+# The part of a bird that a scan's edge cuts off, as a credit's sentence gives it: at most twelve plain words in small letters
+# ("the tip of the tail"), so that no sentence of a record's own reaches the credit through it.
+PART_OF_A_BIRD = re.compile(r"[a-z][a-z'’-]*(?:,? [a-z][a-z'’-]*){0,11}")
+
+
+def note_quotes(note):
+    """The words a note quotes from a fetched page: the entries that have words and say where they stand."""
+    quotes = note.get('quotes')
+    return [quote for quote in quotes if isinstance(quote, dict) and text(quote.get('words'))] if isinstance(quotes, list) else []
+
+
+def quotes_problems(kind, note, needed=True):
+    """The quotes of a note: words of a fetched page, each with the field of the plate's own page or the address of
+    another fetched page. Never words read on the plate: a note says what the pages say, or that nothing says it."""
+    quotes = note.get('quotes')
+    if quotes is None and not needed:
+        return []
+    if not (isinstance(quotes, list) and quotes and len(note_quotes(note)) == len(quotes)
+            and all(quote.get('on') is None and (text(quote.get('field')) or text(quote.get('in'))) for quote in quotes)):
+        return [f'"notes" ({kind}): "quotes", the words of a fetched page the note rests on, each with the field of the plate\'s own '
+                f'page ("field") or the address of the other fetched page ("in")']
+    return []
+
+
+def unmarked(words):
+    """Words without the marks over their letters and the strokes through them, to tell one name in two spellings."""
+    return ''.join({'ø': 'o', 'ö': 'o', 'ó': 'o', 'ô': 'o', 'ò': 'o', 'ä': 'a', 'á': 'a', 'à': 'a', 'â': 'a', 'å': 'a', 'é': 'e', 'è': 'e',
+                    'ê': 'e', 'ë': 'e', 'ü': 'u', 'ú': 'u', 'ù': 'u', 'û': 'u', 'í': 'i', 'ì': 'i', 'î': 'i', 'ï': 'i', 'ç': 'c',
+                    'ñ': 'n'}.get(letter, letter) for letter in words)
+
+
+def lettered_makers(record):
+    """The lines the record quotes from the plate itself that say who made it ("read.artist", "on": "plate", with a word
+    such as del., pinx., lith. or sc.), as they are compared."""
+    entries = (record.get('read') or {}).get('artist')
+    lines = [plain(text(entry.get('words'))) for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate'] if isinstance(entries, list) else []
+    return [line for line in lines if LETTERED_MAKER.search(line)]
+
+
+def maker_problems(record):
+    """A credit names the one the plate prints as its maker: where the record quotes a line of the print that says who
+    made it, one of those the credit names is in that line. A credit that gives somebody else, the author of the
+    plate's book for one, is refused; where the line could not be read for certain the record has the note
+    "maker-unsure" and quotes no such line."""
+    lines, names = lettered_makers(record), drew(record)
+    if not lines or names is None or note_of(record, MAKER_UNSURE) is not None:
+        return []
+    # A print can spell a name in its own letters ("H. Grönvold del. et lith." for Henrik Grønvold): the marks over a
+    # letter and a stroke through it do not make it another name.
+    if any(unmarked(plain(name.strip().split(' ')[-1])) in unmarked(line) for name in names for line in lines):
+        return []
+    return [f'"artist": the print letters who made it ({"; ".join(lines)}), and the credit names {text(record.get("artist"))}, whom '
+            f'that line does not name. A credit names the one the plate prints as its maker; where the print\'s line could not be '
+            f'read for certain, the record says so in a note ("{MAKER_UNSURE}") and quotes no name from it']
+
+
+def notes_problems(record):
+    """"notes": what a record says is not known of its plate, or is so of it and has to be said, each with what it rests on."""
+    if 'notes' not in record:
+        found = []
+        if text(record.get('date')) == YEAR_NOT_KNOWN:
+            found.append(f'"notes": a record whose date is "{YEAR_NOT_KNOWN}" has the note "{YEAR_NOT_KNOWN_NOTE}", with what was read for the year')
+        return found
+    notes = record['notes']
+    if not (isinstance(notes, list) and notes and all(isinstance(note, dict) for note in notes)):
+        return ['"notes": a list of notes, each with its "kind" and what the kind rests on; leave the field out for a record without one']
+    kinds = [note.get('kind') for note in notes]
+    unknown = [kind for kind in kinds if kind not in NOTE_KINDS]
+    if unknown:
+        return [f'"notes": {unknown[0]!r} is no kind of note the site has a sentence for ({", ".join(NOTE_KINDS)})']
+    if len(set(kinds)) != len(kinds):
+        return ['"notes": one note of a kind']
+    found = []
+    for note in notes:
+        kind = note['kind']
+        if kind == ANOTHER_BIRD:
+            # The page's own words on which bird the plate shows, and the piece of them the credit gives.
+            found += quotes_problems(kind, note)
+            bird = text(note.get('bird'))
+            if not bird:
+                found.append(f'"notes" ({kind}): "bird", the bird the page says the plate shows, in the page\'s words')
+            elif not any(plain(bird) in plain(quote['words']) for quote in note_quotes(note)):
+                found.append(f'"notes" ({kind}): the words quoted do not hold {bird!r}, which the credit gives as the bird the page names')
+            # The credit says "The page of this plate says": the words are that page's, and never another page's.
+            if any(text(quote.get('in')) for quote in note_quotes(note)):
+                found.append(f'"notes" ({kind}): the words quoted are those of the plate\'s own page, each with its "field": the credit '
+                             f'says that the page of this plate names another bird, and a quote of another fetched page ("in") is none of its words')
+            if set(note) - {'kind', 'bird', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "bird" and "quotes", and nothing else')
+        elif kind == SCAN_CUTS_FIGURE:
+            # A measure: the size of the scan and the box of the figure in it, which touches the edge the note names.
+            measure, whole = note.get('measure'), lambda n: isinstance(n, int) and not isinstance(n, bool) and n >= 0
+            size, box = (measure.get('scan'), measure.get('figure')) if isinstance(measure, dict) else (None, None)
+            if not (isinstance(size, list) and len(size) == 2 and all(whole(n) and n > 0 for n in size)
+                    and isinstance(box, list) and len(box) == 4 and all(whole(n) for n in box)
+                    and box[0] < box[2] <= size[0] and box[1] < box[3] <= size[1]):
+                found.append(f'"notes" ({kind}): "measure", the size of the scan in pixels and the box of the figure in it: '
+                             '{"scan": [width, height], "figure": [left, top, right, bottom]}')
+            elif note.get('edge') not in EDGES:
+                found.append(f'"notes" ({kind}): "edge", the edge of the scan the figure ends at ({", ".join(EDGES)})')
+            elif not EDGES[note['edge']](box, size):
+                found.append(f'"notes" ({kind}): the figure\'s box {box} does not touch the {note["edge"]} edge of a scan of '
+                             f'{size[0]} by {size[1]}: the note says that the scan ends before the figure does, and the measure does not')
+            elif box == [0, 0, size[0], size[1]]:
+                found.append(f'"notes" ({kind}): the figure\'s box {box} is the whole scan of {size[0]} by {size[1]}: the measure is of the '
+                             f'figure, which ends at the {note["edge"]} edge, and not of the sheet')
+            if not text(note.get('part')):
+                found.append(f'"notes" ({kind}): "part", which part of the bird is beyond the scan\'s edge, in plain words')
+            elif not PART_OF_A_BIRD.fullmatch(text(note.get('part'))):
+                found.append(f'"notes" ({kind}): "part" is {note["part"]!r}: the credit sets it into its own sentence, so it is a part of the '
+                             f'bird in at most twelve plain words, small letters, with no full stop, figure or bracket')
+            if set(note) - {'kind', 'edge', 'part', 'measure'}:
+                found.append(f'"notes" ({kind}): the kind, "edge", "part" and "measure", and nothing else')
+        elif kind == SEX_FROM_PLUMAGE:
+            # What the figure shows, in plain words, and a description of the two sexes where one was found.
+            if record.get('shows') not in SHOWS:
+                found.append(f'"notes" ({kind}): the note goes with "shows" ({", ".join(SHOWS)}): it says how that was read')
+            if not text(note.get('figure')):
+                found.append(f'"notes" ({kind}): "figure", what the figure shows of the bird\'s plumage, in plain words')
+            found += quotes_problems(kind, note, needed=False)
+            if set(note) - {'kind', 'figure', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "figure" and, where a description of the two sexes was found, "quotes", and nothing else')
+        elif kind == MAKER_UNSURE:
+            # The two readings of the print's own line, piece by piece, and no name; and whom the page names, as what.
+            readings = note.get('readings')
+            if not (isinstance(readings, list) and len(readings) == 2
+                    and all(isinstance(reading, list) and reading and all(text(piece) for piece in reading) for reading in readings)):
+                found.append(f'"notes" ({kind}): "readings", the pieces of the print\'s line that each of two readers read for certain: two lists')
+            else:
+                named = [piece for reading in readings for piece in reading
+                         if any(word not in LETTERED_CRAFT for word in re.findall(r'[^\W\d_]+', plain(piece)))]
+                if named:
+                    found.append(f'"notes" ({kind}): {named[0]!r} holds more than the print\'s words for who did what: a name that was '
+                                 f'not read for certain is not given, in a note either')
+                elif not {plain(piece) for piece in readings[0]} & {plain(piece) for piece in readings[1]}:
+                    found.append(f'"notes" ({kind}): the two readings have no piece alike: what both readers read alike is what the note rests on')
+            role = note.get('role')
+            found += quotes_problems(kind, note)
+            names = drew(record)
+            if role not in MAKER_ROLES:
+                found.append(f'"notes" ({kind}): "role", what the page says the one the credit names is ({", ".join(MAKER_ROLES)})')
+            elif names is None:
+                found.append(f'"notes" ({kind}): the credit names nobody whom the page could name as the {role}')
+            elif not any(role in plain(text(quote.get('field')) + ' ' + quote['words'])
+                         and all(plain(name.strip().split(' ')[-1]) in plain(quote['words']) for name in names) for quote in note_quotes(note)):
+                found.append(f'"notes" ({kind}): the words quoted do not name {text(record.get("artist"))} as the {role}: the credit names '
+                             f'whom the page names, with what the page says they are')
+            if lettered_makers(record):
+                found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
+                             f'so the line was read: the credit names that one, and the note is left out')
+            if set(note) - {'kind', 'readings', 'role', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "readings", "role" and "quotes", and nothing else')
+        elif kind == YEAR_NOT_KNOWN_NOTE:
+            # What was read for the year, named: the fields of the page and the lettering.
+            read = note.get('read')
+            if not (isinstance(read, list) and read and all(text(place) for place in read)):
+                found.append(f'"notes" ({kind}): "read", where a year was looked for and not found: the fields of the page and the lettering, each named')
+            if text(record.get('date')) != YEAR_NOT_KNOWN:
+                found.append(f'"date": a record with the note "{kind}" says "{YEAR_NOT_KNOWN}" where the year stands; one that has a year has no such note')
+            elif record.get('ground') is not None and record.get('ground') not in GROUNDS_WITHOUT_THE_YEAR:
+                found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the record says that the '
+                             f'year is not known; such a plate stands on a ground that does not ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+            if set(note) - {'kind', 'read'}:
+                found.append(f'"notes" ({kind}): the kind and "read", and nothing else')
+    if text(record.get('date')) == YEAR_NOT_KNOWN and YEAR_NOT_KNOWN_NOTE not in kinds:
+        found.append(f'"notes": a record whose date is "{YEAR_NOT_KNOWN}" has the note "{YEAR_NOT_KNOWN_NOTE}", with what was read for the year')
+    return found
+
+
+def notes_credit(record):
+    """What the credit says of the record's notes: each kind, with the one thing of the note the site's sentence gives.
+
+    Every note of the record is here, in the record's order, so that the site says each. The year that is not known
+    stands where the year stands ("year": "year not known"), and its note has nothing more to give."""
+    given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role'}
+    notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given else {})}
+             for note in notes_of(record)]
+    return notes or None
 
 
 def account_on_years_read(record):
@@ -1452,6 +1722,8 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     found += changed_problems(record)
     found += embedded_problems(record)
     found += shows_problems(record)
+    found += notes_problems(record)
+    found += maker_problems(record)
 
     also = record.get('also')
     if also is not None and not (isinstance(also, list) and also and all(text(name) for name in also)):
@@ -1566,6 +1838,8 @@ def credit(record):
         'printedName': record.get('printedName'),
         # What the plate shows of its bird where the sheet letters no word for it: the credit has a sentence for it.
         'shows': shows_credit(record),
+        # What is not known of the plate, or is so of it and has to be said: the credit has a sentence for each kind.
+        'notes': notes_credit(record),
         # What the cutter left out of the plate for this site: the credit says that it was edited.
         'scene': record.get('scene'),
         # What this site did to the picture after it was cut, in the words the credit shows.
