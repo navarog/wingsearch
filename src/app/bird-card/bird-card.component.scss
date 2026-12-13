@@ -14,6 +14,12 @@
     isolation: isolate;
 }
 
+// The card's own box, and the box its parts are laid out against. A part that is taken out of the
+// flow (the Swift Start marker in the lower left corner, the wingspan's symbol) is laid out against
+// the nearest positioned box above it. Without `position: relative` here that was a box of whatever
+// draws the card: `container-type: size` does not make this one such a box (measured in the tests'
+// browser, December 2026). On a card's own page that box holds the card and the lines under it, so
+// the marker stood under the card, on the links to the species.
 .content-wrapper {
     width: 100%;
     height: 100%;
@@ -22,6 +28,7 @@
     background-position-x: right;
     background-repeat: no-repeat;
     container-type: size;
+    position: relative;
 }
 
 .grey-square {
@@ -325,6 +332,8 @@
     width: 7%;
 }
 
+// In the card's lower left corner, a twentieth of the card high: it is laid out against
+// `.content-wrapper`, so `bottom`, `left` and `height` are the card's wherever the card is drawn.
 .swift-start-indicator {
     border-bottom-left-radius: 8px;
     bottom: 0;
