@@ -24,7 +24,7 @@ Wingsearch is a web app for searching the cards of the board game Wingspan: its 
 ## Bird pictures
 
 The public site shows a bird as a plate from an old bird book where it has one for the bird, and as a silhouette otherwise.
-That is a plate for 624 of the 747 bird and hummingbird cards (83.5%).
+That is a plate for 625 of the 747 bird and hummingbird cards (83.7%).
 The plates are in the public domain; the scans of some are also under a Creative Commons licence, which the credit of each such plate names.
 In the "Bird display" list at the foot of the filter panel a visitor can choose the silhouettes for every bird, or Robbie's hand-drawn pictures.
 

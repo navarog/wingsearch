@@ -602,7 +602,7 @@ const CUT_ON_12_DECEMBER_CARDS_285_329_342 = ['285', '329', '342']
 // And the files that came into the pack on 13 Dec 2026, whose pictures were cut on 10 and 12 Dec 2026: they are held with the files found by the
 // bird's name, their file pages are of 9 and 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 // One of them, the Laughing Kookaburra's (card 303), is the print that took the place of the card's file of the first import on that day.
-const CAME_ON_13_DECEMBER = ['303', '457', '571']
+const CAME_ON_13_DECEMBER = ['303', '457', '571', '662']
 // And the files whose pictures were cut by 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_12_DECEMBER_CARDS_39 = ['39']
@@ -2505,7 +2505,7 @@ test('the guide says of every plate that was not taken with its batch and came i
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Plains-Wanderer's, the Greylag Goose's and the Purple Heron's, came")).join('\n'),
         /the sentence says that the Greylag Goose's plate came into the pack later, and it did not/)
-    assert.match(notTakenProblems(guide.replace('(four of them, the California Scrub-Jay', '(five of them, the California Scrub-Jay')).join('\n'), /"five of them" came into the pack later, and 4 did/)
+    assert.match(notTakenProblems(guide.replace('(five of them, the California Scrub-Jay', '(six of them, the California Scrub-Jay')).join('\n'), /"six of them" came into the pack later, and 5 did/)
     // A plate of the pack that is held back to be looked at again came in all the same; one that is held back for
     // another reason did not, and the sentence then has to say that its bird got a record that is held back.
     const again = { ...held, 325: { bird: 'Plains-Wanderer', why: 'The plate is to be looked at again. Its ground.' } }
@@ -2514,7 +2514,7 @@ test('the guide says of every plate that was not taken with its batch and came i
     const told = notTakenProblems(guide, everything, other).join('\n')
     assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
     assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
-    assert.match(told, /"four of them" came into the pack later, and 3 did/)
+    assert.match(told, /"five of them" came into the pack later, and 4 did/)
     // The same for the first plate that each sentence names as one that came in, whichever plates those are: the
     // trial reads them from the guide and types no card, so it holds while one of them is itself out for a look.
     const firstNamed = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(([, head, list]) => {
@@ -6298,8 +6298,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of 4 Dec 2026 or, the Laughing Kookaburra's, of 9 Dec 2026.
     const fetchedForThePlatesOf13December = commonsFiles.filter(row => CAME_ON_13_DECEMBER.includes(row.card_id))
     assert.deepEqual(fetchedForThePlatesOf13December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Laughing Kookaburra, rendition', '2026-12-09: Whooper Swan, page',
-            '2026-12-11: Giant Fish Owl, page', '2026-12-11: Laughing Kookaburra, page'],
+        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Red-Breasted Meadowlark, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Laughing Kookaburra, rendition',
+            '2026-12-09: Red-Breasted Meadowlark, page', '2026-12-09: Whooper Swan, page', '2026-12-11: Giant Fish Owl, page', '2026-12-11: Laughing Kookaburra, page'],
         'the files of the plates that came into the pack on 13 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are kept out of the
     // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of that day or of the day this list gives.
