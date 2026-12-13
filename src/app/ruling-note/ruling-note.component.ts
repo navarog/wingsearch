@@ -1,7 +1,6 @@
 import {
   ChangeDetectionStrategy, Component, ElementRef, HostListener, Input, OnChanges, OnDestroy, SimpleChanges, ViewChild, inject
 } from '@angular/core'
-import { AnalyticsService } from '../analytics.service'
 import { Correction, rulingCorrection } from '../correction/correction-address'
 import { LANGUAGE_WORDS } from '../language-words'
 import { NoteBox, Span } from '../note-box'
@@ -46,20 +45,11 @@ let notes = 0
 })
 export class RulingNoteComponent implements OnChanges, OnDestroy {
   private translate = inject(TranslatePipe)
-  private analytics = inject(AnalyticsService)
   private rulingTexts = inject(RulingTexts)
   private host = inject<ElementRef<HTMLElement>>(ElementRef)
 
   @Input()
   ruling: Ruling
-
-  /**
-   * Whether the link in the box reports "Ruling source", with the ruling's id. Set where the
-   * source control beside the note reports it (the list's panel, the rules question page), so
-   * that a visit to a source is counted the same from either link, and nowhere else.
-   */
-  @Input()
-  counted = false
 
   @ViewChild('mark', { static: true })
   private mark: ElementRef<HTMLButtonElement>
@@ -177,12 +167,6 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
   @HostListener('focusout', ['$event'])
   onBlur(event: FocusEvent) {
     this.note.focusOut(event)
-  }
-
-  sourceFollowed() {
-    if (this.counted) {
-      this.analytics.sendEvent('Ruling source', { event_category: 'engagement', event_label: this.ruling.id })
-    }
   }
 
   ngOnChanges(changes: SimpleChanges) {

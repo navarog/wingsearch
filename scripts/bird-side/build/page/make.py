@@ -37,6 +37,7 @@ import html
 import json
 import os
 import re
+import unicodedata
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -76,6 +77,40 @@ AXIS_ENDS = [25, 50, 100, 150, 200, 250, 300]          # cm; a ruler ends at the
 KIND_ORDER = ['lives', 'breeds', 'winters', 'all-year']
 SECTIONS = [('fun', 'Fun facts'), ('eats', 'What it eats'), ('built', 'How it’s built'), ('lives', 'Where it lives'),
             ('names', 'The name'), ('sources', 'Sources')]
+
+
+def slug_of(common):
+    """The name of a page's file, made of the bird's English name on its card: small letters, the marks over a letter
+    dropped (“Tūī”: tui; “Pūkeko”: pukeko), an apostrophe dropped (“Lewin’s Honeyeater”: lewins-honeyeater), every row
+    of other characters one hyphen. One way, for the generator and for the packet a writer is given."""
+    plain = unicodedata.normalize('NFKD', common).encode('ascii', 'ignore').decode('ascii')
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r'[’\']', '', plain.lower())).strip('-')
+
+
+def slug_as_landed(common):
+    """How a page's file was named before the fourth build: each row of characters outside a to z and 0 to 9 made one
+    hyphen, a letter with a mark over it among them (“Pūkeko”: p-keko; “Kākāpō”: k-k-p). Kept for one thing: a page that
+    has landed under such a name keeps it (name_of_page)."""
+    return re.sub(r'[^a-z0-9]+', '-', re.sub(r'[’\']', '', common.lower())).strip('-')
+
+
+def landed_names(folder=None):
+    """The names under which pages have landed: read from the lists of landed pages (page/sections/landed/*.sha256, a line
+    “<SHA-256>  sections/<name>.html” a page)."""
+    folder = folder or os.path.join(HERE, 'sections', 'landed')
+    names = set()
+    for n in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if n.endswith('.sha256'):
+            with open(os.path.join(folder, n), encoding='utf-8') as f:
+                names.update(m.group(1) for m in (re.match(r'[0-9a-f]{64}  sections/([^/]+)\.html$', line.rstrip('\n')) for line in f) if m)
+    return names
+
+
+def name_of_page(common, landed=None):
+    """The name of a bird's page: the one way (slug_of), but for a page that has landed under the name the old way gave
+    it. No page already made gets another name; every other page is named the one way."""
+    was = slug_as_landed(common)
+    return was if was != slug_of(common) and was in (landed_names() if landed is None else landed) else slug_of(common)
 
 
 def read_json(path):
@@ -286,9 +321,29 @@ def words(entry):
     return out
 
 
+# one figure as a book prints it: 16.9, 5·6, 1,200, 4½, ½. A comma stands in it only as a comma of thousands, before three
+# digits: “7,5” and “1,20” are no figures (a text layer that gives a point as a comma would pass ten times too large)
+A_FIGURE = r'(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:[.·]\d+)?[½¼¾]?|[½¼¾])'
+A_NUMBER = re.compile(r'\s*(%s)(?:\s*(?:–|\bto\b|\bor\b)\s*(%s))?\s*$' % (A_FIGURE, A_FIGURE))
+PARTS_OF_ONE = {'½': 0.5, '¼': 0.25, '¾': 0.75}
+NOT_A_NUMBER = ('the book’s number “%s” is not one figure, nor two joined by a dash, by “to” or by “or” (a figure is digits, with a point, a comma of thousands '
+                'or one of ½ ¼ ¾): it cannot be worked with as a number; give the words as a quotation')
+
+
+def printed_figures(value):
+    """The figure, or the two figures, of a book's number, each as the book prints it: “16.9”; “5·6”; “4½”; “16.5–17.8”,
+    “216 to 229” and “4 or 5” are two. None when the value is written another way."""
+    m = A_NUMBER.match(str(value))
+    return [g for g in m.groups() if g] if m else None
+
+
 def figures_of(value):
-    """The figure, or the two figures, of a number of the data (“16.9”, “16.5–17.8”)."""
-    return [float(x.replace('·', '.')) for x in str(value).split('–')]
+    """The figure, or the two figures, of a number of the data as numbers (“16.9”, “16.5–17.8”, “216 to 229”, “4½”).
+    A value that is no such number ends the run in a sentence that says so."""
+    printed = printed_figures(value)
+    if printed is None:
+        raise SystemExit(NOT_A_NUMBER % value)
+    return [float(x.rstrip('½¼¾').replace('·', '.').replace(',', '') or 0) + PARTS_OF_ONE.get(x[-1], 0) for x in printed]
 
 
 def ends_of(value):
@@ -676,6 +731,10 @@ class Bird:
                     line = 'The book’s own figure: %s%s %s%s. %s, so %s = %s %s.' % (
                         q_before, e['value'], e['unit'], q_after, conv['how'],
                         ' and '.join('%s × %s' % (v, conv['factor']) for v in e['value'].replace('·', '.').split('–')), conv['value'], conv['unit'])
+                elif conv and '–' not in e['value'] and len(printed_figures(e['value']) or []) == 2:    # two figures joined by a word ("216 to 229"): each times the factor
+                    line = 'The book’s own figure: %s%s %s%s. %s, so %s = %s %s.' % (
+                        q_before, e['value'], e['unit'], q_after, conv['how'],
+                        ' and '.join('%s × %s' % (v.replace('·', '.'), conv['factor']) for v in printed_figures(e['value'])), conv['value'], conv['unit'])
                 elif conv:
                     v = e['value'].replace('·', '.')
                     line = 'The book’s own figure: %s%s %s%s. %s, so %s × %s = %s %s.' % (

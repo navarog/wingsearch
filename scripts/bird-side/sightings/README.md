@@ -9,8 +9,10 @@ holds the repository to it, and the maps' records. [RULES.md](RULES.md) says wha
 it may say. The page's side of it, one frame for a bird's two maps, is in `src/app/bird-sightings/`, and
 `CLAUDE.md` has a section on it ("The map of recorded sightings").
 
-**No bird has such a map yet**: no download has been taken in. The tool, the way in and the frame are
-built and tested on made-up counts, which never come in.
+**727 of the 747 cards have such a map**, from the downloads of 9 and 10 December 2026: three files of
+counts, read as one by one run over every card. 18 cards fall back by the rule, and 2 are a race of a
+species. (They were 724 until 12 December 2026, when three own names that had waited were settled and
+joined.) The tool's own tests, and the frame's, are made on made-up counts, which never come in.
 
 Standard library of Python 3.9 or later. No package. Nothing here asks GBIF, `doi.org` or any other host
 for anything, in a command, a test or a check.
@@ -26,7 +28,9 @@ A person sends it; the tool sends nothing. The request asks for every bird **by 
 (…)`): the names are the ones the table of names marks as asked ("How a line finds its card" below). The
 full request asks every card's own name and a few beside; the request that follows it asks the names GBIF
 files a card's bird under that are not the card's own, and no name of the full one. `--cards 95,99` writes
-either request for those cards alone. The text is the request the tool's first download was made from, with
+either request for those cards alone, which is how a name that is marked later is asked: the first two
+downloads are the full request's and the one that follows it as the table stood then, and the third is
+`--cards 22,707,526 --other-names`, the three names that were marked or left unasked after them. The text is the request the tool's first download was made from, with
 two changes. It asked for records whose status is `PRESENT`; in a download a record's status is `DETECTED`
 or `NOT_DETECTED` (the two words were read in a download that counted its records by their status), so
 the word is `DETECTED`. And it asked for the birds by the numbers of the table of keys, which a download's
@@ -48,6 +52,9 @@ lies beside its file under the download's own name):
     python3 -I -B scripts/bird-side/sightings/sightings.py gbif-<key>.zip gbif-<second key>.zip \
         --keys scripts/bird-side/sightings/keys.tsv --map scripts/bird-side/map \
         --index src/assets/data/bird-side/index.json --cards all --out <run>
+
+The file of a later request that follows is named after them, in the order the downloads were made: the
+run of 10 December 2026 read three files as one.
 
 The files have to be of one shape. **A name's lines are read from one file**: the tool refuses two files
 that both hold lines of one name, in a sentence that names the name and both files, because a square's
@@ -116,6 +123,8 @@ It refuses the run whole, saying why bird by bird, when
 - a record says that its counts are made up, or does not name the SHA-256 of the file of counts, the DOI,
   the date or the licence, of its first file or of a further one, or does not say which keys the file gave
   for the bird's lines and which names they came under;
+- a record has a field that a record does not keep: it names a download by its DOI and a file of counts by
+  its SHA-256, never by the download's key at GBIF or by a file's name;
 - a record's lines came under a name that the table of names joins for a region alone and the record does
   not say so, or the other way round;
 - a bird is no card of the site;
@@ -127,14 +136,40 @@ It refuses the run whole, saying why bird by bird, when
 - a bird with fewer than eight drawn hexagons has a map;
 - the run's table and its records do not fit, or the records do not all name the same file or files.
 
-**3. Look**, then commit. `npm run test:data` holds every file to its hash and to the rule
-(`sightings_check.py`, through `test/bird-sightings.test.mjs`).
+**3. Look at every map, then commit.** No test knows a bird's range: a map that draws another bird under
+the card's name passes every check. For the downloads of 9 and 10 December 2026 the look was this, made on
+the run's own pictures (`<run>/<bird>.svg`) before the run was taken in:
 
-**4. The browser tests.** The frame's own tests answer their pages with made-up maps and do not change.
-Some tests of other files speak of a bird's page as it is while no bird has a map: of a part that is its
+- every picture on sheets of 24, each under its card's number, its bird's name and its hexagons and records;
+- first the maps whose records lie furthest from the lands that the bird's range map fills (a share by
+  numbers, from the map base's lands: it decides nothing, it is the order of the look), and the maps whose
+  frame a small far group of hexagons decides, which the run's report lists;
+- where a picture raised a question, the lands the bird's records lie in, read from its record (`where`);
+- each map of a name that the table joins by a person's yes or for a region, by itself and large, against
+  what `scripts/species/overrides.json` says of the bird.
+
+A map that plainly draws another card's bird waits: its name's cell in `names.tsv` is set to
+`to be confirmed` with a source that says which look found what, the tool's tests follow, and the run is
+made again. One map did (the American Flamingo's, above), until its name was joined for the Americas alone.
+A few light hexagons far from a range (a stray
+bird, a zoo, a cage bird that got out, a name that older lists used more widely) are what recorded sightings
+look like, and such a map was kept. The look was made by a language model, from pictures and tables, and by
+no person.
+
+`npm run test:data` holds every file to its hash and to the rule (`sightings_check.py`, through
+`test/bird-sightings.test.mjs`), and reads the records and the served files as plain data: which birds they
+name, what a record may say, every hexagon inside its frame, the credit, no map from a name that waits, the
+legend's line of a name joined for a region, and no stroke but the coast's.
+
+**4. The browser tests.** The frame's own tests (`e2e/map-two-views.spec.ts`) answer their pages with
+made-up maps, whatever the build holds. `e2e/sightings-maps.spec.ts` holds the build's own pages, on birds it
+chooses by rule from the build's lists, so that another download changes the birds and no line of it.
+Some tests of other files spoke of a bird's page as it was while no bird had a map: of a part that is its
 record's texts and no other, of a part that is the passed page element for element, of a page without the
-part that has no `app-bird-side`. They go red with the first maps and have to say what is so then;
-`e2e/README.md` names them, under the frame's tests.
+part that has no `app-bird-side`. Each says what is so with a map since the first maps came in, and
+`e2e/README.md` names them, under the frame's tests. They go by the lists, so a later download that gives a
+bird a map, or takes one away, should change none of them; a test that is added and needs a page without a
+map answers the request for the list with an empty list.
 
 **When the map base changes** (a later hand-over of the bird pages can bring another), the pieces no
 longer are what their records make, and the check says so. The records do not change:
@@ -184,7 +219,7 @@ They are for the tests and for pictures, and never reach the site.
 | `sightings_site.py` | the rule the way in and the check go by, and the file the site serves |
 | `sightings_take_in.py` | the one way in |
 | `sightings_check.py` | holds the repository to what the way in wrote |
-| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map, each a row of the translation workbooks (`../add-labels.py` adds them); last, the legend's line for each name that is joined for a region alone, which is a name and a place and no row |
+| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map, each a row of the translation workbooks (`../add-labels.py` adds them); last, the legend's line for each name that is joined for a region alone, which is a name and a place; `../add-labels.py` makes a row of it as of the others |
 | `taken-in.json`, `record/` | what was taken in: every file with its SHA-256, and each bird's record |
 | `keys.tsv` | the 747 cards, each with its scientific name and the number Wikidata states as its "GBIF taxon ID" (see "The table of keys") |
 | `names.tsv` | the table of names: every name a line may carry for a card, where it comes from, whether a request asks for it and whether a line under it is the card's |
@@ -213,7 +248,7 @@ said in the report; their squares are added up.
 | `name` | a name a line may carry: two or three words |
 | `kind` | what the name is to the card (below) |
 | `asked` | `yes`: the full request asks for it. `follow-up`: a request that follows the full one does. `no`: no request does |
-| `joined` | whether a line under the name is the card's: `yes`; `no`; `to be confirmed`; `confirmed on <day>` |
+| `joined` | whether a line under the name is the card's: `yes`; `no`; `to be confirmed`; `confirmed on <day>` (the day of a person's yes, or the day a card's own name that waited was settled by the card's printed name against the checklist: the source says which) |
 | `region` | empty, or the one region the name is joined for (`sightings_region.py`) |
 | `source` | where the name comes from: a file of this repository, or a document that was read, with the statement. No name is written from memory |
 
@@ -222,7 +257,7 @@ cards. The kinds, and where each comes from:
 
 | Kind | The name | Its source |
 |---|---|---|
-| `card` | the card's own scientific name | `keys.tsv`; where the name waits for a yes, or the species' review speaks of it, a second ground with that review's words (below) |
+| `card` | the card's own scientific name | `keys.tsv`; where the name waits for a yes, the species' review speaks of it, or it is joined for a region, a second ground that says why; where it was settled, a ground that says how and who chose (below) |
 | `earlier-request` | a name the tool's first request asked a card by | that request's own list |
 | `species-of-race` | the first two words of a card's name of three: the whole species of a card that is one race of it | `keys.tsv` |
 | `wikidata-taxon-name`, `wikidata-alias`, `wikidata-synonym` | the taxon name of the card's item at Wikidata, an English alias of it that is a scientific name, or the taxon name of an item it names as a synonym | the statement, with the item, its revision and the day it was read |
@@ -237,16 +272,48 @@ Which names are asked and joined:
   printed name is another bird's today, or names a species as it was before a split, and GBIF's list of
   names holds another name of that split, the card's own name waits for a person's yes**: its lines would
   draw another bird, or a part of the card's bird. Its cell says `to be confirmed`, its lines are read and
-  counted apart, and the card gets no square and no map until the cell says `confirmed on` and the day.
-  Four names wait: `Tyto alba` (the Barn Owl, card 22), `Setophaga petechia` (the Yellow Warbler, 707),
-  `Anthus novaeseelandiae` (the Australasian Pipit, 264) and `Campylorhynchus rufinucha` (the Rufous-Naped
-  Wren, 672). Each row's source quotes the review's words and says which other names of the split GBIF's
-  list holds. For the first two the review names the card's bird of today (`Tyto furcata`, `Setophaga
-  aestiva`); that name is a row of the kind `ebird`, asked by no request yet, and waits for its own yes.
+  counted apart, and they give the card no square until the cell says `confirmed on` and the day. Such a card
+  has a map only from another name of its bird that the table joins.
+  Two names wait: `Tyto alba` (the Barn Owl, card 22) and `Setophaga petechia` (the Yellow Warbler, 707).
+  Each row's source quotes the review's words and says which other name of the split GBIF's list holds. For
+  both the review names the card's bird of today (`Tyto furcata`, `Setophaga aestiva`); that name is a row
+  of the kind `ebird`, and it has its own yes, answered on 10 December 2026: its cell says `confirmed on
+  2026-12-10`, a request that follows the full one asks for it, and the card's map is drawn from its lines.
+  The card's own name goes on waiting beside it: its lines stay counted apart, and no square of them is
+  drawn.
+  **A name that waited so can be settled by the card's printed name against the checklist**, as answered on
+  12 December 2026. Where a card prints a species as it was before a split, every species of the split is
+  the card's bird, so the lines under the card's own name are the card's. Two names were settled so, and
+  each cell says `confirmed on 2026-12-12`. Each row keeps the review's words, and a ground of its own says
+  how the name was settled, gives the species of the split as the checklist has them (a code, the category
+  and the two names of each), and says who chose: a language model, and no person held the choice.
+  `Anthus novaeseelandiae` (the Australasian Pipit, 264) is joined for "Australia, Tasmania and New Zealand"
+  alone, because the name also holds squares in other lands. What GBIF files under the
+  other name of the split (`Anthus australis`) is in no download: a request that follows the full one would
+  ask for it.
+  `Campylorhynchus rufinucha` (the Rufous-Naped Wren, 672) is joined whole: its lines lie on the lands of
+  the card's bird, from Mexico to Costa Rica, but for stray squares. The checklist gives the name itself
+  to one of the split's three wrens, and what GBIF files under the names of the two others
+  (`Campylorhynchus humilis`, `Campylorhynchus capistratus`) is in no download. The map is thin south of
+  Mexico; whether those two names hold what it lacks there was not checked. A request that follows the full
+  one would ask for those two names.
   A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
   list holds neither of the two names that were split from it, so the name is the card's whole bird there,
   and the row's source says so.
-  The request asks for a name that waits as for any card's own name: it is the request that ran.
+  **A card's own name under which the look at its map found another card's bird is joined for one region
+  alone.** One is: `Phoenicopterus ruber` (the American Flamingo, 601). The maps of the first downloads had
+  its hexagons in Africa and Europe as well as in the Americas, and the flamingo of Africa and Europe is
+  another card's bird (the Greater Flamingo, 138, `Phoenicopterus roseus`): GBIF files birds of both cards
+  under the one name. The review of the species says nothing of it, and the name itself was never in doubt:
+  the checklist has the American Flamingo as a species of its own. The name waited (`to be confirmed`) until
+  it was settled by the card's printed name against the checklist, as answered on 12 December 2026. It is
+  joined for "the Americas" alone: its squares elsewhere are counted apart, and the other card's map is drawn
+  from the lines of its own name. The row's source says which look, where the hexagons lay, which card the
+  other bird is and how the name was settled, with the checklist's own code, category and name for each of
+  the two birds, and holds no count of a download. It also says who chose: a language model, and no person
+  held the choice.
+  The request asks for a name that waits, or that is joined for a region, as for any card's own name: it is
+  the request that ran.
 - A name of the card's Wikidata item is joined. It is asked, in a request that follows the full one, where
   GBIF's list of names holds it (the row's source says so, with the day of the list); the others are not
   asked.
@@ -284,10 +351,42 @@ Which names are asked and joined:
   numbers. The legend of such a map has one line more, `records filed under T. guttata, Australia only`:
   the name by its first letter and its second word, and the region's short word. A region is boxes in whole
   and half degrees, each edge with its reason, in `sightings_region.py`; nothing of it is drawn.
-  That line is a fixed word of `labels-approved.txt` and no row of the translators' sheets yet: every
-  language shows it as it is written, a name and a place. (`../add-labels.py` makes a row of every line of
-  the list, so its next run makes one of this line too; a language without a translation of it goes on
-  showing it as written.)
+  **A card's own name can be joined for a region alone as well.** Its row's source then says why in a second
+  ground, after ` | `, as the source of an own name that waits does; the tool refuses a table whose row names
+  a region for a card's own name without it.
+  The regions, each with the short word its line says:
+
+  | Region | Short word | What its boxes hold |
+  | --- | --- | --- |
+  | `mainland Australia and Tasmania` | Australia | the mainland with the islands in its coast's own squares, and Tasmania |
+  | `the Americas` | the Americas | the Americas as the map base draws them (its area `un-americas`): North, Central and South America with Greenland, the Caribbean, the Galapagos Islands, the Falkland Islands, South Georgia and the South Sandwich Islands; Hawaii and Easter Island are out |
+  | `Australia, Tasmania and New Zealand` | Australia and New Zealand | the first region's boxes, the islands of the strait between the mainland and Tasmania, New Zealand's main islands with the islands to their south, and the Chatham Islands |
+  | `South-East Asia, New Guinea and Australia` | South-East Asia to Australia | South-East Asia as the map base has it (its area of South-Eastern Asia, from Myanmar to the Philippines and East Timor), New Guinea with the islands off it as far as 154 east, and the first region's boxes; Bougainville and the islands beyond it are out |
+
+  **The legend's line of a name that is joined for a region is a fixed word of `labels-approved.txt`**, one
+  line for each such name, and `../add-labels.py` makes a row of the translators' sheets of it as of every
+  line of the list. The first region's line is such a row; the lines of the names that were joined for a
+  region after it are no rows yet, and the script's next run makes them rows. No language has translated
+  one: every language shows it as it is written, a name and a place.
+
+  **A card's own name that holds two groups of the checklist is joined for the lands of the card's group
+  alone.** One is: `Mirafra javanica` (Horsfield's Bushlark, 297). The checklist has the name as one
+  species with two groups, one from Africa to India and one from South-East Asia to Australia, and GBIF
+  files both under it; the card, of the Oceania expansion, prints the name the bird had as the second
+  alone. As answered on 12 December 2026 the name is joined for "South-East Asia, New Guinea and Australia"
+  alone, and its squares from Africa to India are counted apart. The name never waited: its cell goes on
+  saying `yes`, and the second ground of its source says why it is narrowed, with the checklist's code,
+  category and names for the species and its two groups, and that a language model chose and no person
+  held the choice. Over land the region's west edge lies in a gap of the name's own squares, 12.5 degrees
+  wide, which the edge's reason states; where a box cannot follow a border over land (the north of Myanmar,
+  the north of Vietnam) it holds a strip of India, of Bangladesh and of China, where the name has no square.
+
+  **No box lies across the meridian of 180 degrees.** A square's longitude runs from 180 west to the square
+  that ends at 180 east, so a region that reaches over the meridian has a box that ends at 180 east and
+  another that begins at 180 west (the Americas have the Aleutian Islands on both sides of it, and New
+  Zealand the Chatham Islands beyond it). The tool
+  refuses a box whose edges do not run from west to east inside the world, and a record at 180 degrees
+  exactly is counted with the square that begins at 180 west.
 
 **GBIF's own list of names** is a small download (a line for every name GBIF files records of birds under:
 `specieskey, species, genus, family, records`). With it and a run's folder,
@@ -351,13 +450,25 @@ to that rule. They also read the repository's review of the species the cards na
 
 **A card's own name can hold more than the card's bird, or less of it.** The table holds a card's own
 name back only where the repository's review of the species says that the name is another bird's today or
-a part of the card's bird, and GBIF's list holds another name of the split (the four names above). A split
+a part of the card's bird, and GBIF's list holds another name of the split (the names above: two wait, and
+two were settled by the card's printed name against the checklist). A name that was settled so is the
+card's bird and can still be a part of it alone: the Rufous-Naped Wren's map and the Australasian Pipit's
+are drawn from the lines under the card's own name, and what GBIF files under the other names of the split
+is on neither map until a request asks for those names. A split
 that the review does not speak of, a name under which GBIF files a second bird, or a bird whose records
 GBIF files under a name the table lacks is not seen by anything here: the map is drawn from the lines of
 the names the table joins, whatever they hold. `joined.tsv` has, for every card, the lines and the records
 that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
 of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
-map, before a map is taken in.
+map, before a map is taken in, and what it finds is one changed cell of the table: the American Flamingo's
+own name waited by it, and is joined for the Americas alone since (above).
+
+**A region does not say which bird a record was.** Inside a region every line of the name is drawn, whatever
+bird it was: a bird that was kept and got out is drawn like a wild one, and a bird of the other kind that
+strayed into the region, or was filed there by mistake, is drawn too. Outside the region nothing of the name
+is drawn, also where the card's bird did stray there. A region is boxes of whole squares: it holds the sea
+between its lands as well, and it is as good as the reasons of its edges, which `sightings_region.py` has
+beside each edge and the tool's tests hold to the map base.
 
 **A line without a name goes by its key, whatever the table says of the card's name.** A name that waits
 for a yes is held back by the name. A file without the column `species`, or a line whose cell there is

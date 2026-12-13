@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { Browser, BrowserContext, Page } from '@playwright/test'
-import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters } from './fixtures'
-import { events, leave, visitor } from './analytics-stand-in'
+import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters, showList } from './fixtures'
 import { flatPicture } from './made-up-plate.mjs'
 import { type Shift, watchThePage } from './page-watch'
 
@@ -11,7 +10,7 @@ import { type Shift, watchThePage } from './page-watch'
 // and last, always, the way to send a picture. Nothing in it stands under no picture: the part says
 // nothing of the publisher's Fan Art Pack, of whose cards the site has no picture (reported by the
 // site's owner, 6 Dec 2026: such a bird's part was a small heading and a credit, and looked empty).
-// Where that pack's card has another beak, the page says so with the card's facts, under the fold.
+// Where that pack's card has another beak, the page says so with the card's facts, under the tiles of the card in words.
 //
 // What a player's credit says, and what the part does while the players' file is on its way, is
 // tried with a players' file the test makes up: it answers the request for the file of records and
@@ -84,8 +83,11 @@ const ROWS: Row[] = [...data('master.json'), ...data('hummingbirds.json')].sort(
 const ROBBIE: Record<string, unknown> = data('extra-assets.json').robbie
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
 const FROM_PLAYERS: Record<string, Made> = data('community-art.json').pictures
-// The birds whose page goes on after the fan art, with the part about the bird itself, by their scientific names.
-const GOES_ON: Record<string, unknown> = data('bird-side/index.json').birds
+// The birds that have the part about the bird itself, by their scientific names, and the birds whose page goes on
+// after the fan art: with that part, or, for a bird without it, with the map of the bird's recorded sightings,
+// which the same element (`app-bird-side`) draws alone at the end of the page.
+const WITH_THE_PART: Record<string, unknown> = data('bird-side/index.json').birds
+const GOES_ON: Record<string, unknown> = { ...data('bird-sightings/index.json').birds, ...WITH_THE_PART }
 const goesOn = (card: Card) => String(ROWS.find(row => row.id === card.id)['Scientific name']) in GOES_ON
 // Which sides a beak's code names (`LL` and `L` are both the left alone), as the page's line about the pack's beak reads it.
 const sides = (code: unknown) => ['L', 'R'].filter(side => String(code ?? '').includes(side)).join('')
@@ -122,7 +124,7 @@ const KINDS = {
   // After the fan art such a page has the bird's historical plate, where the site has one, and nothing else.
   withoutTheBird: {
     is: 'bird with Robbie\'s drawing and a card in the Fan Art Pack whose page does not go on with the part about the bird',
-    fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !GOES_ON[String(row['Scientific name'])],
+    fits: (row: Row) => !!ROBBIE[row.id] && inPack(row) && !WITH_THE_PART[String(row['Scientific name'])],
   },
   // A page that ends with the fan art: nothing stands under the part, neither the bird's plate nor the part about
   // the bird itself. Such a page is looked up for the same reason.
@@ -150,7 +152,17 @@ const paintedWith = ({ id }: Card): Record<string, string> => ({
 
 const dialog = (page: Page) => page.getByRole('dialog')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
-const part = (page: Page) => page.locator('.card-page .sheet > app-fan-art')
+/**
+ * For a test that compares every element of a page that ends with the fan art: a visitor to a site whose list of
+ * recorded sightings names no bird, so that the page ends as it did before the maps. Most birds have a map of
+ * their sightings since the downloads of December 2026, and a bird without the part about the bird has it as the
+ * last thing on its page, after the fan art: its lands arrive when the map comes near, and a picture of the fan
+ * art that comes late pushes it down, as it pushes down whatever stands under the part. Those are the map's own
+ * arrivals and moves (e2e/map-two-views.spec.ts and e2e/sightings-maps.spec.ts hold them), not this part's.
+ */
+const withoutSightings = (page: Page) =>
+  page.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ json: { about: '', birds: {} } }))
+const part = (page: Page) => page.locator('.card-page .sheet app-fan-art')
 /** The picture the card at the top of the page is painted with, as the address in its style. */
 const cardArt = (page: Page) => sheet(page).locator('.card-content .content-wrapper').first()
   .evaluate((el: HTMLElement) => /assets\/cards\/[^"')]+/.exec(el.style.backgroundImage)?.[0])
@@ -273,7 +285,7 @@ const EACH: Shown[] = [
       expect(text).toBe(`Fan art No fan art for this bird yet. Submit your art ${NOTE}`)
       await expect(part(page).locator('h3, figcaption')).toHaveCount(0)
       // The pack's card has another beak, and that is said with the card's facts.
-      const beak = sheet(page).locator('.head > app-pack-beak')
+      const beak = sheet(page).locator('.in-words > app-pack-beak')
       await expect(beak.locator('.direction')).toHaveText([/^Fan Art card/, /^Regular card/])
       await expect(beak.locator('.direction img')).toHaveCount(2)
       await expect(beak.locator('.beak-note')).toHaveText('The beak filter uses the regular card.')
@@ -386,6 +398,8 @@ test('the part stays as it is when the choice is changed in the "Bird display" l
   await expect(note.getByRole('button', { name: 'Close' })).toHaveCount(1)
   await note.getByRole('button', { name: 'Close' }).click()
   await expect(note).toHaveCount(0)
+  // The list again: in a narrow window it is not drawn while the filters stand in its place.
+  await showList(page)
 
   const after = await visit()
   expect(after.art, 'the card follows the choice').toBe('assets/cards/birds-robbie/10.webp')
@@ -524,37 +538,9 @@ test('the link is the same in another language, from a filtered list and with an
   expect((await drawn(page)).pictures[0].alt).toBe(words.replace('{bird}', 'Eichelspecht').replace('{artist}', 'Robbie'))
 })
 
-// The link leaves the site, and the site counts nothing for it: no event when it is pressed, and
-// nothing new in what a page view says. Pressed here with the press kept from going anywhere.
-test('pressing the links of the part tells Analytics nothing', async ({ browser, baseURL }) => {
-  const told = await visitor(browser, baseURL, 'granted')
-  const { page } = told
-  await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
-  await open(page, WOODPECKER)
-  await expect.poll(() => events(told)).toEqual(['page_view'])
-  await reach(page)
-
-  // Whatever listens on a link hears the press; the browser is kept from following it.
-  await page.evaluate(() => addEventListener('click', event => {
-    if ((event.target as Element).closest('app-fan-art a')) event.preventDefault()
-  }))
-  const links = part(page).locator('a')
-  await expect(links).toHaveCount(4)
-  for (const link of await links.all()) await link.click()
-  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
-  await page.waitForTimeout(500)
-  expect(events(told), 'what Analytics was told of').toEqual(['page_view'])
-  expect(told.hits.map(hit => [...hit.keys()].filter(key => key.startsWith('ep')).join()), 'parameters of the page view').toEqual([''])
-  // Nothing of the part is in what was sent: not the form, not a player's name.
-  expect(told.attempts.filter(url => /github|issues|Jane|bird-art/i.test(url))).toEqual([])
-  expect(page.context().pages()).toHaveLength(1)
-  await leave(told)
-})
-
 // ---- a first visit ----
 
-// With the cookie question unanswered. The question stands in the list, behind the page of a card,
-// and the part's links are controls like any other: each has to take a press at its middle and just
+// The part's links are controls like any other: each has to take a press at its middle and just
 // inside both ends.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`on a first visit at ${width}x${height} every link of the part takes its own presses`, async ({ page, isMobile }) => {
@@ -562,8 +548,6 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     await page.setViewportSize({ width, height })
     await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
     await open(page, WOODPECKER)
-    // The question is unanswered: it stands in the list, which a screen reader is not shown while a page is open.
-    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
     await reach(page)
     await expect(part(page).locator('a')).toHaveCount(4)
     const { tried, missed } = await pressesMissed(page, '.card-page app-fan-art a')
@@ -594,8 +578,11 @@ const misplaced = (page: Page, expected: string[]) => page.evaluate(expected => 
   if (scroller.scrollWidth > scroller.clientWidth) found.push(`the page is ${scroller.scrollWidth}px wide in ${scroller.clientWidth}px`)
   if (document.documentElement.scrollWidth > innerWidth) found.push('the window scrolls sideways')
 
-  // The parts of the sheet: in the page's order, none on another.
-  const parts = Array.from(paper.children).filter(el => box(el).height > 0)
+  // The parts of the sheet: the head, each container's heading and what the containers hold, in
+  // the page's order, none on another.
+  const parts = Array.from(paper.querySelectorAll(
+    ':scope > .head, :scope > .box > :not(.cols), :scope > .box > .cols > .rail, :scope > .box > .cols > .rest > *',
+  )).filter(el => box(el).height > 0)
   const names = parts.map(el => el.tagName === 'APP-FAN-ART' ? 'fan art' : el.classList[0])
   if (names.join() !== expected.join()) found.push(`the parts are ${names.join(', ')}; expected ${expected.join(', ')}`)
   parts.forEach((a, i) => parts.slice(i + 1).forEach(b => {
@@ -607,7 +594,7 @@ const misplaced = (page: Page, expected: string[]) => page.evaluate(expected => 
     if (i && box(el).top < box(full[i - 1]).bottom - 0.5) found.push(`${name(el)} begins above the end of ${name(full[i - 1])}`)
   })
 
-  const art = paper.querySelector(':scope > app-fan-art')
+  const art = paper.querySelector('app-fan-art')
   if (!art) return [...found, 'the page has no "Fan art" part']
   const frame = box(art)
   if (frame.left < box(paper).left - 0.5 || frame.right > box(paper).right + 0.5) found.push('the part reaches out of the sheet')
@@ -668,14 +655,18 @@ const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[
   return { tried, missed }
 })
 
-// The parts a bird's page has, in the page's order, and a hummingbird's. `how` is the appendix entry,
-// which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. On the page
-// of a card the site has a historical plate for, the plate (`hero`) is one part more, after the fan
-// art, whatever the visitor chose as "Bird display". A page that goes on with the part about the
-// bird itself has `bird-side` as its last part: `partsOf` adds it for a bird of the part's index.
-const BIRD_PARTS = ['rail', 'head', 'bonus', 'rulings', 'fan art']
-const WITH_ENTRY = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
-const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
+// The parts a bird's page has, in the page's order, and a hummingbird's: the head, then the
+// container "Card" under its heading (`box-title`) with the card and its links (`rail`), the card
+// in words, the appendix entry (`how`), which the Acorn Woodpecker and Abbott's Booby have and the
+// other birds here do not, the bonus cards and the rulings, then the container "Bird" under its
+// heading with the fan art. On the page of a card the site has a historical plate for, the plate
+// (`hero`) is one part more, after the fan art, whatever the visitor chose as "Bird display". A
+// page that goes on with the part about the bird itself has `bird-side` as its last part:
+// `partsOf` adds it for a bird of the part's index. (The way to propose a page about the bird
+// draws no box of its own and is not among them; e2e/bird-page-forms.spec.ts holds its place.)
+const BIRD_PARTS = ['head', 'box-title', 'rail', 'in-words', 'bonus', 'rulings', 'box-title', 'fan art']
+const WITH_ENTRY = ['head', 'box-title', 'rail', 'in-words', 'how', 'bonus', 'rulings', 'box-title', 'fan art']
+const HUMMINGBIRD_PARTS = ['head', 'box-title', 'rail', 'bonus', 'box-title', 'fan art']
 const BIRD_SIDE = 'bird-side'
 /**
  * Those parts with the plate after them where the build has one for the card, and with the part about the
@@ -712,9 +703,8 @@ for (const width of [320, 390, 768, 1280, 1920]) {
       await returning(context, baseURL, { assetPack: choice })
       await open(page, card)
       // The part about the bird itself is put in when its file has come, which can be after the page is shown.
-      if (parts.includes(BIRD_SIDE)) await expect(sheet(page).locator('> app-bird-side')).toHaveCount(1)
-      // What the card says is folded, and on a phone the related rulings are too; both are looked at
-      // open, which is when the page is longest.
+      if (parts.includes(BIRD_SIDE)) await expect(sheet(page).locator('app-bird-side')).toHaveCount(1)
+      // On a phone the related rulings are folded; they are looked at open, which is when the page is longest.
       await sheet(page).locator('details').evaluateAll((folds: HTMLDetailsElement[]) => folds.forEach(fold => fold.open = true))
       await reach(page)
       expect(await misplaced(page, parts), `${card.name} with ${choice} chosen`).toEqual([])
@@ -730,7 +720,8 @@ for (const width of [320, 390, 768, 1280, 1920]) {
 /**
  * Where every element of the sheet stands, counted from the sheet's own corner, so that scrolling
  * changes nothing. Only what is drawn: an element without a size, or one kept for screen readers
- * in a box of one pixel, has no place of its own. `without` leaves the "Fan art" part out.
+ * in a box of one pixel, has no place of its own. `without` leaves the "Fan art" part out, and with
+ * it the container that holds the part, which is as tall as what it holds.
  * The picture of the page's plate is left out as well: it is put in when the plate's place comes into view,
  * into a frame that has its size from the start and is compared here like every other box.
  */
@@ -738,8 +729,10 @@ const places = (page: Page, without = false) => page.evaluate(without => {
   const paper = document.querySelector('.card-page .sheet')
   const corner = paper.getBoundingClientRect()
   const tenth = (n: number) => Math.round(n * 10) / 10
+  const art = paper.querySelector('app-fan-art')
   const drawn = Array.from(paper.querySelectorAll('*'))
-    .filter(el => !(without && el.closest('app-fan-art')) && !el.closest('.visually-hidden') && !el.matches('app-page-plate img'))
+    .filter(el => !(without && (el.closest('app-fan-art') || el.contains(art))) && !el.closest('.visually-hidden')
+      && !el.matches('app-page-plate img'))
     .map(el => [el, el.getBoundingClientRect()] as const)
     .filter(([, at]) => at.width > 1 && at.height > 1)
   return Object.fromEntries(drawn.map(([el, at], i) => [`${i} ${el.tagName.toLowerCase()}.${el.getAttribute('class') ?? ''}`,
@@ -763,6 +756,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   const card = PICK.withoutTheBird
   test.skip(!card, noneOf('withoutTheBird'))
   await returning(context, baseURL, { assetPack: 'silhouette' })
+  await withoutSightings(page)
   await page.addInitScript(watchThePage)
   await page.route(FILE, route => route.fulfill({ json: { pictures: { [card.id]: record(card) } } }))
   // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
@@ -788,7 +782,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   await birdTile(page, card.name).click()
   await shown(page, card)
   expect(await cardArt(page)).toBe(`assets/cards/birds/${card.id}.webp`)
-  await expect(sheet(page).locator('> app-bird-side'), 'a page without the part about the bird').toHaveCount(0)
+  await expect(sheet(page).locator('app-bird-side'), 'a page without the part about the bird and without a map of sightings').toHaveCount(0)
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
@@ -814,6 +808,7 @@ const WHOLE_WITHIN = 3000
 test('the page waits for the file of the players\' pictures, so that the part is drawn once', async ({ page, context, baseURL }) => {
   test.setTimeout(120_000)
   await returning(context, baseURL)
+  await withoutSightings(page)
   await page.addInitScript(watchThePage)
   let release: () => void
   let released: Promise<void>
@@ -894,6 +889,8 @@ for (const brings of ['nothing of the bird', 'a picture of the bird']) {
       test.skip(!card, noneOf('endsThere'))
       const pictures: Record<number, Made> = brings === 'nothing of the bird' ? {} : { [card.id]: record(card) }
       await returning(context, baseURL)
+      // The picture that comes late pushes down what stands under the part: on this page that is the part's own link alone.
+      if (brings === 'a picture of the bird') await withoutSightings(page)
       let release: () => void
       const released = new Promise<void>(done => release = done)
       await page.route(FILE, async route => {

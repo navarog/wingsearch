@@ -1,0 +1,885 @@
+{
+ "bird": "Acrocephalus palustris",
+ "slug": "marsh-warbler",
+ "name": "Marsh Warbler",
+ "sources": {
+  "wikipedia": "Marsh_warbler",
+  "wikidata": "Q210422"
+ },
+ "why": [
+  "The lead is the song: the article says the bird is known above all for a song built of copies of other birds, with a count of the species an average male copies, and the 1899 book already sets that song apart from its relatives’. The game card’s own line is about the same thing.",
+  "The book has no figure of this bird, so the page opens with the lead alone. The article gives no length and no weight: the length is the book’s, the spread wings and the days on the eggs are Wikidata’s, and the weight is AnAge’s line. The map is the 1899 book’s (England, Russia in Europe, Africa as winter land), with Georgia, and Norway and Sweden for Scandinavia, added from sentences; what the book gives as limits is listed, not drawn."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The copycat song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male marsh warbler weaves striking copies of many other birds’ voices into his own song. That song is what the bird is best known for.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Species one male copies, on average",
+       "stat": {
+        "id": "copies",
+        "fig": "75",
+        "unit": "species",
+        "as": "75 other species",
+        "on": [
+         "wp:Description/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "He copies rather more African birds than northern ones.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "All this learning seems to happen early: in the summer when he hatches, in Asia or Europe, and during his first winter in Africa. What he hears in later years he does not add.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Most often he copies other passerines. But calls of birds of other kinds, such as waders, pigeons and hornbills, have been noted in his song too.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead4",
+      "say": "An 1899 book says the male does not skulk like the Reed-Warbler: he boldly pours out a song far more melodious and imitative than those of the other birds of his genus.",
+      "on": [
+       "nest7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, in an 1899 book",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A warbler of medium size. Male and female look alike.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It looks very much like several of its relatives, the reed warbler among them, and can easily be mixed up with them. The male’s song helps to tell it apart: no other bird of the genus copies other birds to any real extent.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In western Europe it breeds mainly among rank plants where the soil is damp or flooded for part of the year. It is especially drawn to tall herbs such as meadowsweet, nettles and willowherbs, and to low woody plants such as young osiers.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Pure beds of reed, the reed warbler’s favourite home, it tends to avoid.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1899 book says it does not frequent reeds, and often breeds in cornfields far from any water but a small brook, though usually in some swampy thicket or osier-bed.",
+      "on": [
+       "voice7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Africa it winters mainly in dry places with plenty of plants.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high up it is found in Georgia",
+        "stat": {
+         "id": "alt-geo",
+         "fig": "3,000",
+         "unit": "m",
+         "as": "up to 3000m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "How high up it uses scrub, thickets and wood edges",
+        "other": true,
+        "stat": {
+         "id": "alt-win",
+         "fig": "2,400",
+         "unit": "m",
+         "as": "up to 2400m",
+         "on": [
+          "wp:Distribution_and_habitat/p3/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "It is mainly a lowland bird."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “berries” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are most of its food. Some spiders are taken too, and a small number of snails.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Generally it picks insects off the plants; sometimes it takes them from the ground or snatches them in mid-air.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "In autumn it may eat a few berries.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "Three to six eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "5–7 eggs",
+         "to": "5–7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "The breeding season, in mainland Europe at least",
+       "stat": {
+        "id": "season",
+        "fig": "52–55",
+        "unit": "days",
+        "as": "52–55 days",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a cup-shaped nest, mostly out of leaves and plant stems, usually in thick growth and at no fixed height.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nests never hang over the water, though they are often close to it, in low bushes or among rank meadow-sweet, cow-parsnip and nettles.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs: their ground colour is much whiter than in the Reed-Warbler’s, with spots and blotches of olive-brown and violet-grey.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually has just one mate. Yet the birds tend to take a new mate every year, and they do not necessarily come back to nest where they nested before.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Where they breed, each defends a territory. The territories often lie in groups, as loose colonies.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Females may sing a simple song with no copies in it. Only very occasionally does a female sing the copying song.",
+      "on": [
+       "wp:Description/p2/s7",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "first noticed in England as a spring-visitor",
+       "to": "first noticed in England as a spring-visitor"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "several nests have since been found",
+       "to": "several nests have since been found"
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "the breeding-range",
+       "to": "across Russia"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "the bird wintering in many parts of Africa",
+       "to": "the bird wintering in many parts of Africa"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest3",
+       "from": "Denmark, and Revel in Esthonia",
+       "to": "Denmark, and Revel in Esthonia"
+      },
+      "why": "the book gives the two as limits: they “appear to be the northern limits” of where it breeds"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "to South-western Siberia",
+       "to": "Persia"
+      },
+      "why": "ends of the range (“eastward it extends … to”): the book says how far east it goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "as far south as Natal",
+       "to": "as far south as Natal"
+      },
+      "why": "a limit (“as far south as”): the book says how far south in Africa it winters"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "South of the Baltic",
+       "to": "except in the extreme west"
+      },
+      "why": "Europe with two parts taken out, each told by a direction (south of a sea, not the extreme west); the book names no single land of it here"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "voice5",
+       "from": "undoubtedly breeds in Picardy",
+       "to": "as far west as Normandy"
+      },
+      "why": "the book names the two to say how far west it breeds (“as far west as”), and names no country with them"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "voice5",
+       "from": "the Spanish Peninsula",
+       "to": "the Spanish Peninsula"
+      },
+      "why": "the book says that no specimens have yet come from there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England is filled whole, though the book tells of the bird only in Somersetshire, near Bath, in Gloucestershire and in Oxfordshire. Russia is filled in its European part: the book names South-western Siberia apart, as an end of the range. Africa is filled whole for the book’s “many parts of Africa”.",
+    "on": [
+     "nest1",
+     "nest3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GEO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Georgia"
+     }
+    },
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "ruled": "Scandinavia",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Scandinavia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Georgia, Norway and Sweden, which sentences of Wikipedia’s add. Norway, drawn as its main part, and Sweden are filled for the word Scandinavia. The book’s Europe south of the Baltic is not drawn, so the lands south of that sea between England and Russia stay plain. Africa is filled whole as winter land; the line below on the winter says where in Africa the bird mainly winters.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw2",
+     "mapw3",
+     "nd4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands lie in the middle latitudes, across Europe and into western Asia. They start at the English Channel and stop about 70 degrees east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1899 book says Denmark, and Revel in Estonia, appear to be the northern limits of where it breeds. Wikipedia’s article says the range has grown northward in recent decades: more and more of the birds breed in north-west Russia and in Scandinavia.",
+      "on": [
+       "nest3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its main winter home is the south-east of Africa, from Cape Province up to Zambia and Malawi in the north.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "On the way from Europe to Africa they tend to go by the Middle East. Many cross Arabia and come to Africa at the Red Sea coast of Sudan.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the world its numbers are believed to be going up. It is a common bird in much of the range where it breeds, and in some areas it is spreading.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con-pop",
+      "say": "By an estimate, there are 10 to 27 million marsh warblers in all.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Britain it was never a widespread bird. From the 1930s on it vanished from many areas, and by now it has all but died out there as a breeding bird. Why it declined is not fully understood.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:lead/p2/s3",
+       "wp:Conservation/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs recorded in Worcestershire each year, by the 1970s",
+       "stat": {
+        "id": "pairs",
+        "fig": "40–70",
+        "unit": "pairs",
+        "as": "40-70 pairs",
+        "on": [
+         "wp:Conservation/p2/s2"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Once the young can fend for themselves, the grown birds usually soon leave the breeding grounds. The young follow about two weeks behind them.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It may breed on brownfield sites in towns where suitable plants grow: in Berlin, for instance.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Where its range ends in the north and west, as in England, the birds tend not to arrive until late May or early June.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Palustris, the second word of its scientific name, means “marshy” in Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book says that in French it is called the ‘Verderolle’, and finds the name fitting.",
+      "on": [
+       "voice5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book measured the wing, to the end of its longest primary, at 2·7 inches (6.9 cm): longer than the Reed-Warbler’s.",
+   "on": [
+    "size2",
+    "number2"
+   ],
+   "why": "a measure for someone with the bird in the hand; the ruler keeps the length and the spread wings"
+  },
+  {
+   "say": "In the east of its range it also nests in open woodland and on dry, shrubby hillsides.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat keeps the west, the reeds and the winter"
+  },
+  {
+   "say": "Nobody has studied in detail what it eats in Africa; it is known to look for food there much as it does elsewhere.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "says mostly what is not known"
+  },
+  {
+   "say": "An 1899 book: one brood only in a season; if the nest is taken, another is soon built, and fresh eggs have been found early in July.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the page ran long; the short season is shown as a figure"
+  },
+  {
+   "say": "Father and mother both carry food to the chicks.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long, and it is true of very many small birds"
+  },
+  {
+   "say": "In Africa they live mostly alone and may defend a territory to some degree.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the breeding grounds and the female’s song"
+  },
+  {
+   "say": "Most reach the coast of Sudan between the middle of August and the middle of September, the grown birds mostly in August and the young in September; the winter grounds are reached in December or January.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s6"
+   ],
+   "why": "a row of months; Range keeps the route, and the fun facts keep two of the times"
+  },
+  {
+   "say": "They start north in March or April; birds of south-east Europe may be back by late April, most others not before the middle of May.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "a row of months; the late arrival in England is the one a child would repeat"
+  },
+  {
+   "say": "The Worcestershire birds were as good as gone when the 1990s ended; a very small population that grew up in south-east England is close to dying out too.",
+   "on": [
+    "wp:Conservation/p2/s3",
+    "wp:Conservation/p2/s4",
+    "wp:Conservation/p2/s5"
+   ],
+   "why": "the page ran long; the line on Britain and the figure of the pairs tell the story"
+  },
+  {
+   "say": "An action plan for the bird in Britain notes that little is clear about what could be done, beyond guarding the known breeding places and keeping egg collectors and disturbance away.",
+   "on": [
+    "wp:Conservation/p2/s7"
+   ],
+   "why": "about a plan of people, and hard for a child of ten"
+  },
+  {
+   "say": "Johann Matthäus Bechstein, a naturalist from Germany, formally described the bird in 1798; the 1899 book sets his name after the bird’s.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ],
+   "why": "the page ran long; Its names keeps the meaning of the name and the French name"
+  },
+  {
+   "say": "Acrocephalus was made in 1811 by the Naumanns, father and son, from Greek words for “highest” and “head”; they may have taken the first to mean “sharp-pointed”.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a guess about a guess, and a name of the whole genus, not of this bird alone"
+  },
+  {
+   "say": "Stray birds have turned up in places as distant as Iceland and Madeira.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "true of many migrants; the three fun facts are more this bird’s own"
+  },
+  {
+   "say": "Now and then singing males are heard in Ireland, the last time in 2017.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a record of a year, not a fact a child would repeat"
+  },
+  {
+   "say": "Mixed pairs with the reed warbler and with Blyth’s reed warbler have been recorded now and then.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence says hybridisation, which the page could not explain from its sources"
+  },
+  {
+   "say": "In some areas, Bulgaria for one, common cuckoos parasitise many marsh warblers.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the sentence does not say what the cuckoo does, and a child needs that said; the page adds nothing a source does not say"
+  },
+  {
+   "say": "It may now and then breed in fields of crops.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the 1899 book’s cornfields stand under Habitat already"
+  },
+  {
+   "say": "Wikidata gives a mass of 1.85 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and the item does not say whether a chick or an egg is meant"
+  },
+  {
+   "say": "An 1899 book: in Oxfordshire the bird was watched year after year by Mr. W. Warde Fowler and others.",
+   "on": [
+    "nest1"
+   ],
+   "why": "about a watcher of 1899 more than about the bird"
+  },
+  {
+   "say": "An 1899 book says only that its food is similar to the Reed-Warbler’s.",
+   "on": [
+    "food1"
+   ],
+   "why": "tells nothing without the other bird’s account"
+  },
+  {
+   "say": "An 1899 book gives the size of an egg as ·73 by ·55 inch.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the book’s measure is no number of the proved data; the egg’s colours are shown"
+  },
+  {
+   "say": "An 1899 book heads its account “The Marsh-Warbler”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same name as today’s, with a hyphen"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives none. The 1899 book’s 5·25 inches (13.3 cm) stands on the face, named as the book’s.",
+  "The wingspan: the article gives none. Wikidata’s 20 cm (its reference is an address of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 20 too.",
+  "The clutch: Wikipedia has three to six, the 1899 book 5–7. Both are shown. Wikidata’s “litter size” is 3.9, by its look a mean: not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 13 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Wikidata’s only mass is 1.85 gram, marked “birth weight”; it is not shown. Neither the article nor the 1899 book gives the weight of a grown bird: the weight on the page is AnAge’s line, under the first line of Size and look.",
+  "AnAge’s lines: its row gives three, and all three stand. The adult weight is the smaller line under the first line of Size and look, whose four tiles were taken; the longest life on record is the smaller line under the line on Britain, the one line of Conservation that had none; maturity is a tile of its own in Nesting. The page has no other figure of a grown bird’s weight, of an age or of when the bird first breeds.",
+  "Not used from Wikidata: “diel cycle: diurnality”, whose source is given only as an item number. No statement of the item has a Cornell Lab address as its only reference.",
+  "The northern limit: the 1899 book has Denmark and Revel in Esthonia as what appear to be the northern limits of the breeding range; the article says the range has grown northward in recent decades, to north-west Russia and Scandinavia. The small line under the first line of Range gives both, each with its source; the page writes Estonia for the book’s Esthonia.",
+  "The winter: the book has many parts of Africa, as far south as Natal; the article has mainly the south-east, with Cape Province as the southern end, which lies beyond Natal. The map fills Africa whole for the book’s words; the line under it gives the article’s lands and says so.",
+  "Britain: the book of 1899 knew it as a spring visitor in small numbers to a few English counties, with nests found; the article says it is nearly gone from Britain as a breeding bird. The map fills England as “Breeds” for the book’s words; Conservation tells what the article says of Britain now.",
+  "The map, Russia: the book’s words are “eastward it extends across Russia to South-western Siberia, Turkestan and Persia”. The page reads Russia as a land the breeding range lies in and fills its European part (the book sets Siberia apart, as an end); the three names after “to” are read as ends and not drawn. A reader may take the whole clause for a direction.",
+  "The map, Africa: filled whole as “Winters” for “many parts of Africa”, by the rule that a named land is filled whole where the book means parts of it. That is far more land than either source gives the bird; the two lines under the map say so.",
+  "The map, places not drawn: the map’s set has no area for Picardy, Normandy, Turkestan or South-western Siberia, and Persia (Iran), Denmark, Estonia and Natal (KwaZulu-Natal) are named by the book as limits or ends. The reasons in “About this map” are given from the book’s own words.",
+  "The map, from sentences: Georgia is filled as “Lives” for the sentence on how high it is found there (clause “named”). France was filled at first as “Breeds” for the sentence that names its north; the sentence leaves open whether the bird still breeds there, a second reader doubted the fill, and it was taken out. So the map shows no land south of the Baltic between England and Russia, though both sources have the bird there. Norway (its main part) and Sweden are filled as “Breeds” for the sentence that has more and more birds breeding in Scandinavia: the map’s set has no area of that name, and the word is drawn as these two lands. Not added: Bulgaria (named for the cuckoos), Germany (named as the place the bird was described from), Berlin (no area of the set), Zambia, Malawi and Sudan (inside the filled Africa), Ireland, Iceland and Madeira (strays or occasional singers).",
+  "The altitude of 2,400 m stands in the article’s paragraph on the winter in Africa, but its own sentence names neither Africa nor the winter; the row of the ruler is named only for what that sentence says.",
+  "Reeds: the 1899 book says it does not frequent reeds; the article says it tends to avoid pure reed. They agree, and both stand under Habitat.",
+  "The population in Britain: the article’s sentences on Worcestershire and on south-east England are told in one line and one figure; the rest is among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Length: the page is a long one; the map with its legend and its six places not drawn takes more than a quarter of its statements. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

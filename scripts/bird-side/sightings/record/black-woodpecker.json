@@ -1,0 +1,867 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Black Woodpecker",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  28,
+  27,
+  27,
+  12,
+  14
+ ],
+ "card": 33,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   3,
+   -13,
+   1
+  ],
+  [
+   0,
+   -12,
+   2
+  ],
+  [
+   2,
+   -12,
+   1073
+  ],
+  [
+   4,
+   -12,
+   1010
+  ],
+  [
+   6,
+   -12,
+   23
+  ],
+  [
+   26,
+   -12,
+   1
+  ],
+  [
+   32,
+   -12,
+   1
+  ],
+  [
+   -1,
+   -11,
+   4860
+  ],
+  [
+   1,
+   -11,
+   18378
+  ],
+  [
+   3,
+   -11,
+   35431
+  ],
+  [
+   5,
+   -11,
+   3043
+  ],
+  [
+   7,
+   -11,
+   20
+  ],
+  [
+   11,
+   -11,
+   2
+  ],
+  [
+   13,
+   -11,
+   1
+  ],
+  [
+   19,
+   -11,
+   2
+  ],
+  [
+   27,
+   -11,
+   11
+  ],
+  [
+   33,
+   -11,
+   3
+  ],
+  [
+   -2,
+   -10,
+   441
+  ],
+  [
+   0,
+   -10,
+   121429
+  ],
+  [
+   2,
+   -10,
+   181413
+  ],
+  [
+   4,
+   -10,
+   44743
+  ],
+  [
+   6,
+   -10,
+   197
+  ],
+  [
+   8,
+   -10,
+   210
+  ],
+  [
+   10,
+   -10,
+   273
+  ],
+  [
+   12,
+   -10,
+   123
+  ],
+  [
+   14,
+   -10,
+   73
+  ],
+  [
+   16,
+   -10,
+   7
+  ],
+  [
+   18,
+   -10,
+   6
+  ],
+  [
+   20,
+   -10,
+   7
+  ],
+  [
+   22,
+   -10,
+   1
+  ],
+  [
+   28,
+   -10,
+   91
+  ],
+  [
+   30,
+   -10,
+   14
+  ],
+  [
+   32,
+   -10,
+   1
+  ],
+  [
+   -1,
+   -9,
+   53116
+  ],
+  [
+   1,
+   -9,
+   183298
+  ],
+  [
+   3,
+   -9,
+   9575
+  ],
+  [
+   5,
+   -9,
+   728
+  ],
+  [
+   7,
+   -9,
+   13125
+  ],
+  [
+   9,
+   -9,
+   1044
+  ],
+  [
+   11,
+   -9,
+   802
+  ],
+  [
+   13,
+   -9,
+   1434
+  ],
+  [
+   15,
+   -9,
+   120
+  ],
+  [
+   17,
+   -9,
+   198
+  ],
+  [
+   19,
+   -9,
+   803
+  ],
+  [
+   21,
+   -9,
+   59
+  ],
+  [
+   23,
+   -9,
+   30
+  ],
+  [
+   25,
+   -9,
+   7
+  ],
+  [
+   29,
+   -9,
+   44
+  ],
+  [
+   31,
+   -9,
+   1
+  ],
+  [
+   -4,
+   -8,
+   1040
+  ],
+  [
+   -2,
+   -8,
+   205307
+  ],
+  [
+   0,
+   -8,
+   76566
+  ],
+  [
+   2,
+   -8,
+   35081
+  ],
+  [
+   4,
+   -8,
+   3531
+  ],
+  [
+   6,
+   -8,
+   808
+  ],
+  [
+   8,
+   -8,
+   248
+  ],
+  [
+   10,
+   -8,
+   145
+  ],
+  [
+   12,
+   -8,
+   84
+  ],
+  [
+   16,
+   -8,
+   4
+  ],
+  [
+   18,
+   -8,
+   553
+  ],
+  [
+   20,
+   -8,
+   55
+  ],
+  [
+   22,
+   -8,
+   99
+  ],
+  [
+   24,
+   -8,
+   446
+  ],
+  [
+   26,
+   -8,
+   10
+  ],
+  [
+   28,
+   -8,
+   66
+  ],
+  [
+   30,
+   -8,
+   71
+  ],
+  [
+   32,
+   -8,
+   16
+  ],
+  [
+   34,
+   -8,
+   7
+  ],
+  [
+   -5,
+   -7,
+   517
+  ],
+  [
+   -3,
+   -7,
+   46691
+  ],
+  [
+   -1,
+   -7,
+   112999
+  ],
+  [
+   1,
+   -7,
+   18741
+  ],
+  [
+   3,
+   -7,
+   8750
+  ],
+  [
+   5,
+   -7,
+   734
+  ],
+  [
+   7,
+   -7,
+   848
+  ],
+  [
+   9,
+   -7,
+   179
+  ],
+  [
+   11,
+   -7,
+   1
+  ],
+  [
+   19,
+   -7,
+   130
+  ],
+  [
+   21,
+   -7,
+   1
+  ],
+  [
+   23,
+   -7,
+   11
+  ],
+  [
+   25,
+   -7,
+   4
+  ],
+  [
+   27,
+   -7,
+   1
+  ],
+  [
+   29,
+   -7,
+   46
+  ],
+  [
+   31,
+   -7,
+   93
+  ],
+  [
+   33,
+   -7,
+   640
+  ],
+  [
+   -4,
+   -6,
+   144
+  ],
+  [
+   -2,
+   -6,
+   4513
+  ],
+  [
+   0,
+   -6,
+   2
+  ],
+  [
+   2,
+   -6,
+   950
+  ],
+  [
+   4,
+   -6,
+   2007
+  ],
+  [
+   6,
+   -6,
+   190
+  ],
+  [
+   8,
+   -6,
+   763
+  ],
+  [
+   10,
+   -6,
+   99
+  ],
+  [
+   12,
+   -6,
+   35
+  ],
+  [
+   22,
+   -6,
+   18
+  ],
+  [
+   26,
+   -6,
+   5
+  ],
+  [
+   28,
+   -6,
+   19
+  ],
+  [
+   30,
+   -6,
+   189
+  ],
+  [
+   32,
+   -6,
+   36
+  ],
+  [
+   3,
+   -5,
+   1
+  ],
+  [
+   11,
+   -5,
+   60
+  ],
+  [
+   21,
+   -5,
+   74
+  ],
+  [
+   23,
+   -5,
+   194
+  ],
+  [
+   25,
+   -5,
+   3
+  ],
+  [
+   29,
+   -5,
+   8
+  ],
+  [
+   20,
+   -4,
+   2
+  ],
+  [
+   22,
+   -4,
+   17
+  ],
+  [
+   24,
+   -4,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 108,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "37VCZ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Dryocopus martius"
+ ],
+ "records": 1201128,
+ "records_beyond": 0,
+ "records_left_out": 6,
+ "scientific": "Dryocopus martius",
+ "slug": "black-woodpecker",
+ "where": {
+  "countries": [
+   [
+    "Sweden",
+    388967
+   ],
+   [
+    "Netherlands (main part)",
+    131776
+   ],
+   [
+    "France (main part)",
+    131157
+   ],
+   [
+    "Germany",
+    100238
+   ],
+   [
+    "Norway (main part)",
+    63575
+   ],
+   [
+    "Finland",
+    44723
+   ],
+   [
+    "Belgium",
+    43243
+   ],
+   [
+    "Switzerland",
+    35767
+   ],
+   [
+    "Denmark (main part)",
+    27926
+   ],
+   [
+    "Russia",
+    23728
+   ],
+   [
+    "Czech Republic",
+    20296
+   ],
+   [
+    "Poland",
+    19518
+   ],
+   [
+    "Estonia",
+    14259
+   ],
+   [
+    "Austria",
+    13615
+   ],
+   [
+    "Italy (main part)",
+    11852
+   ],
+   [
+    "Spain (main part)",
+    11090
+   ],
+   [
+    "Hungary",
+    5596
+   ],
+   [
+    "Slovakia",
+    4423
+   ],
+   [
+    "Ukraine",
+    3308
+   ],
+   [
+    "Serbia",
+    3240
+   ],
+   [
+    "Bulgaria",
+    3209
+   ],
+   [
+    "Croatia",
+    2607
+   ],
+   [
+    "Lithuania",
+    2416
+   ],
+   [
+    "Slovenia",
+    1953
+   ],
+   [
+    "Romania",
+    1490
+   ],
+   [
+    "Greece",
+    1119
+   ],
+   [
+    "Belarus",
+    1113
+   ],
+   [
+    "Latvia",
+    956
+   ],
+   [
+    "Luxembourg",
+    777
+   ],
+   [
+    "Georgia",
+    623
+   ],
+   [
+    "People's Republic of China",
+    579
+   ],
+   [
+    "Turkey",
+    516
+   ],
+   [
+    "Åland",
+    351
+   ],
+   [
+    "Hokkaido",
+    336
+   ],
+   [
+    "Mongolia",
+    309
+   ],
+   [
+    "Bornholm",
+    192
+   ],
+   [
+    "South Korea (main part)",
+    192
+   ],
+   [
+    "Bosnia and Herzegovina",
+    183
+   ],
+   [
+    "Montenegro",
+    126
+   ],
+   [
+    "Azerbaijan",
+    122
+   ],
+   [
+    "Iran",
+    122
+   ],
+   [
+    "Moldova",
+    102
+   ],
+   [
+    "Kazakhstan",
+    91
+   ],
+   [
+    "Albania",
+    81
+   ],
+   [
+    "North Macedonia",
+    60
+   ],
+   [
+    "Armenia",
+    35
+   ],
+   [
+    "North Korea",
+    6
+   ],
+   [
+    "Corsica",
+    1
+   ]
+  ],
+  "records": 1201128,
+  "sea": 83164,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 108 hexagons hold 1,201,128 records. Most records lie in Sweden (32%), the Netherlands (main part) (11%) and France (main part) (11%). 7% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 6 records in 4 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 6 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 6 records in 4 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Sweden (32%), the Netherlands (main part) (11%) and France (main part) (11%). 7% lie at sea or on small islands the map does not name."
+ }
+}

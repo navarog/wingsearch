@@ -18,8 +18,8 @@ import { ViewAddressService } from './view-address.service'
  * counted for the moment before it. A language whose file cannot be fetched is never told, and
  * neither is the English the page then stays in.
  *
- * A choice has no name of its own: a row of the language picker and the two buttons of a first
- * visit's line are not counted, and the language the site is then shown in is what is told.
+ * A choice is told elsewhere, by a name of its own: the search form tells a language that the
+ * visitor picks, and a first visit's line its buttons. What is told here is the language shown.
  *
  * What a first visit starts in follows the list of languages (store/language-choice.ts). Until a
  * visitor has said which language they want, the site goes by what their browser asks for, and

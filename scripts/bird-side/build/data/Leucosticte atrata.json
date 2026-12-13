@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leucosticte atrata",
+ "common": "Black Rosy Finch",
+ "card": {
+  "id": 576,
+  "common": "Black Rosy Finch",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Black rosy finches are endangered true finches that store food in gular sacs for their young.",
+  "power": "Draw 2 new bonus cards. Keep 1, and score the other now: For each point, lay 1 [egg] on this bird. Then, discard the scored bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Leucosticte atrata.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 47,
+  "volumes_not_searched": 0,
+  "headings_found": 26,
+  "lines_to_read": 36,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading in a volume of the build is this bird’s: “L. atrata … Ridgway’s Rosy Finch. Black Leucosticte.” in Coues’s Key (1903), vol. 1, leaf 443, a short entry of the Key: the plumage of the male and of the female set against the Gray-crowned Leucosticte’s, and two lines of where it is found. It tells nothing of how the bird lives, and it is not cited. Two more headings of the bird stand in texts that the list of held books marks as catalogues: the British Museum’s Catalogue of Birds, vol. 12, leaf 294 (“14. Montifringilla atrata.”), and Ridgway’s Birds of North and Middle America, part 1 (1901), leaves 110 and 111. Every other line the look names is another bird’s heading (other rosy finches in the Key, in Ridgway and in Elliot; the Black-throated Finch in the Key and in Cassin; Audubon’s Black-and-yellow-crowned Finch; birds under other genera with the same species word: Pipilo, Catharistes, Chrysomitris; a ground finch in Ridgway) or a line of an index or of a list. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

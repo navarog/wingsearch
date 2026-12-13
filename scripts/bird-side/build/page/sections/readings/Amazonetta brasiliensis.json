@@ -1,0 +1,799 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This duck has a genus to itself: no other living species belongs to Amazonetta.",
+   "key_sha256": "9e714439657b65af4739858f2fcf611e0a477dd32289aa8e481bda4adb62c8f6",
+   "note": "The grounds say it is 'the only […]' and 'the only living […]'. The line keeps the 'living' qualifier.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "There was once another. Amazonetta cubensis, an extinct species, is known from Cuba, from the Late Pleistocene.",
+   "key_sha256": "948bcc56c1a625e5f78388141eef8eae2d7e4cd265c2acdd64fc46495eadb046",
+   "note": "Matches 'The extinct species […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It shows that the genus was once spread more widely.",
+   "key_sha256": "856925847238bd838a59bc1bfe37c200341146556b81f09b6b139a23486d5a18",
+   "note": "Matches 'reveals that the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It used to be counted as a perching duck. Newer studies point to another place for it: among the dabbling ducks of South America.",
+   "key_sha256": "0b1d79a25686c4bbcf80fddafaaa3ec71a6cec96f03826975b7419f8edab7322",
+   "note": "Matches 'formerly considered a […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bronze-winged duck belongs to that group, as does the crested duck; the steamer ducks possibly do too.",
+   "key_sha256": "fd018b63ce634d3bcffcfd7d8737a2c089ea3b2a352f26966991212cba297df0",
+   "note": "Matches 'also includes the […]'. The hedge 'possibly' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a light brown duck. The male stands out by his red bill and red legs, and by a pale grey patch along the side of his head and neck.",
+   "key_sha256": "adea3beaec2817db61909aa8ab0988d84da136449cb8fb05ef3814636fc20a3e",
+   "note": "Matches 'light brown in colour' and drakes 'having red beaks […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The female’s legs are much duller in colour.",
+   "key_sha256": "32fe172be11d5cd459aecad273ac4fd8c2c223002ea108a788ba55527a9a74ee",
+   "note": "Matches 'The colour of […]'. In the grounds, 'limbs' refers to the legs.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina describes it as brown above and paler below, with a rusty red wash on the breast, a blackish bill and red feet.",
+   "key_sha256": "dd4a071d5f3e8a9bcf73702fa6eb30192fa0e3ed6904b0f13ddbd6daba0cf85b",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, has 'Above brown', 'beneath paler, washed on the breast with rusty red', 'bill blackish; feet red'. The source kind and decade are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the wing it found shining bronzy green feathers and broad white tips, with a black band between the two.",
+   "key_sha256": "8d09422118713250dee33819cab967f1f5993176bda7cc1e2042051a4d2b81a5",
+   "note": "The colours match the book: 'shining bronzy green', 'broad tips of the outer secondaries white, divided from the green colour by a black band'. But 'it found' is garbled and unclear in meaning. Also, the book gives green only on the outer webs of the inner primaries and the secondaries, not on whole 'feathers'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It likes best a stretch of fresh water inland, away from the sea, with thick plants growing close by.",
+   "key_sha256": "f460bf2e05f32cd60002b1fda92c05d5ca36f6a5a9b209ec008360df67a69062",
+   "note": "Matches 'preferred habitat is […]'. Using 'inland, away from the sea' for 'away from the coast' is plainer wording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina says it prefers water-courses near woods.",
+   "key_sha256": "71a98dd1f0295c79522c90e01cc0676e274fe3c9efa42dd26149b28b455bb07f",
+   "note": "The book (Argentine Ornithology, 1888–89, on the birds of the Argentine Republic) says it is \"preferring water-courses in the neighbourhood of woods\". An 1880s book is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Roots are part of its food too. Ducklings eat nothing but insects.",
+   "key_sha256": "1e6d9adac0a5aee4bb5c9a3712de512926c50b48521416db1345daa876a68d2a",
+   "note": "The grounds say \"They eat seeds […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Father and mother both take care of the newly hatched young.",
+   "key_sha256": "647cc515828a2eaee2536b656e7e0bead4b4e7b249ef763cd2e346e2353657e1",
+   "note": "The grounds say \"Both parents look […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "They go about as pairs, or in small flocks of twenty birds at most.",
+   "key_sha256": "bd1ccbbef9bab119b9652c216299916380845e0f6dcae2086ec82ba6840c4ece",
+   "note": "The grounds say \"in pairs or […]\". \"Twenty birds at most\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Near Buenos Ayres, an 1880s book says, it was usually met in pairs, though as many as five or six were sometimes seen together.",
+   "key_sha256": "f6a2eadcb2add50e77ebe2160321f50911ef543501e9efd1f30cc8ff615a68af",
+   "note": "The book says it \"is usually met with in pairs near Buenos Ayres, although as many as five or six are sometimes seen together\". The hedges are kept and the date of 1888–89 fits.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its flight is slow, the same book says, with the wings held very low, as when a duck is about to land on the water.",
+   "key_sha256": "34440c001973448b9f74919f9231b9c074c418e2fc6a2fb4278cfcc3749c162e",
+   "note": "The book says \"The flight is slow and with the wings very much depressed, as in a duck about to alight on the water\". \"Held very low\" is a plain rendering of that.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "That makes the blue, green and white patch on its wing very easy to see.",
+   "key_sha256": "ee4a4c2f3b19e30914fbb20b01ca9428368cfb7b0e6caef962dcd152886ead5f",
+   "note": "The book says \"the beautiful blue, green, and white speculum is thus rendered very conspicuous\". The speculum is a patch on the wing.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In the season of courtship the male gives a long, sad whistle, very pure and sweet. It is usually heard in the evening, the same book says.",
+   "key_sha256": "87c3fafc1d26c8526f357728d3a76cebe850b19b39e6c5581eeb7d9e9577f858",
+   "note": "The book says \"The note of the male in the love-season is a long plaintive whistle, singularly pure and sweet in sound, and heard usually in the evening\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book tells the range by its two ends. For Guiana, the northern end, the map fills Guyana, Suriname and French Guiana. The Straits of Magellan are water, and Buenos Ayres and La Plata are no areas of the map; none of them is drawn, and the continent is not filled whole.",
+   "key_sha256": "498082c9fe33fcf8b5a85c4e893d2fce127fcc7355f3c791ffab6112a83235d7",
+   "note": "The line agrees with the legend and the map's rule: Lives: Guyana, Suriname, French Guiana for \"from Guiana\", and the Straits of Magellan, near Buenos Ayres and La Plata are not drawn. The book does give the range by its two ends, \"from Guiana down to the Straits of Magellan\". I judged only what the line says of the map; whether a range-limit should be filled is a matter for the map item (T1).",
+   "rests_on": [
+    "habits1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is spread widely over the east of South America.",
+   "key_sha256": "d2f487f84a51b5379a0c44df84a588d7855f415ec9ca3e154670be231bbeb152",
+   "note": "The grounds say \"It is widely […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is found from the central parts of Brazil to Uruguay, and to the north and east of Argentina.",
+   "key_sha256": "61600635ffd6f58a2e30144a91b22ccdcc8b46f00c3e0515809887bf2bd78596",
+   "note": "The source has 'from central Brazil […]'. The line restates this and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikipedia’s article also names Paraguay, the east of Bolivia and of Colombia, the north-east of Peru, central Venezuela, Guyana, Suriname and French Guiana.",
+   "key_sha256": "fcf109bfef136702e4340c713f54aded90ee86c834ccd4a638e6cbb6eea3aadd",
+   "note": "The same sentence names Paraguay, central Venezuela […]. All are given correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina says it is spread widely in South America, from Guiana down to the Straits of Magellan.",
+   "key_sha256": "1c1b5a9df6244142e5583a3e8889de3eb8d4c803e7f24d9e1944274931308e9f",
+   "note": "The book has 'widely extended in South America from Guiana down to the Straits of Magellan'. Argentine Ornithology, 1888–89, fits 'an 1880s book on the birds of Argentina'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "There are plenty of them, Wikipedia’s article says.",
+   "key_sha256": "3f3d2037afc2d1a68319bc77fa558f9ce9ffd84aaec67fb3d70afe3e4c0167e0",
+   "note": "The article says 'They are plentiful'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina calls it a tree-duck in its habits: it was often seen perched on level branches.",
+   "key_sha256": "5ff14269513ddbaa5af4a07ed10e75cc55a11f25b01b72831900bd7666781358",
+   "note": "The book has 'In habits it is a tree-duck … is frequently seen perched on horizontal branches'. 'Often' and 'level' fairly render 'frequently' and 'horizontal'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In La Plata its everyday name was Pato Portugues, an 1880s book says: as things were understood in that region, that means Brazilian Duck.",
+   "key_sha256": "f405db10c2f1da8c01ec200877353ebb301f4b231ae92eef23a24cf4bfd31fdc",
+   "note": "The book has 'the vernacular name of this Teal in La Plata should be Pato Portugues, which means, as things are understood in that region, Brazilian Duck'. The book is from 1888–89.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book calls this a rather curious coincidence.",
+   "key_sha256": "4f62787d3d5465660dd2447929f898fe4148070fb1b5f1c09b823e50cb716847",
+   "note": "The book has 'It is a rather curious coincidence that…'.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is also called the Brazilian duck.",
+   "key_sha256": "6dd7b0c7886df5dd361bb67ee3191a2c523322b43c3f7c963af70a26fd03c038",
+   "note": "The article has 'The Brazilian teal […])'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Scientists count two subspecies of it.",
+   "key_sha256": "fcf7fe98e96448af8f517de0b2df8847c6f1291bdab06145f7b1a20ae5c1c222",
+   "note": "The article has 'Two subspecies are recognised'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it for science in 1789. He named it Anas brasiliensis: for him every duck, swan and goose belonged to the one genus Anas.",
+   "key_sha256": "a96b94ca8599aabb84e20e2d6744272a3b0824bccf40b74bf4f57cd8d5b7206c",
+   "note": "The article has 'formally described in […]' and 'placed it with […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "He went by a bird that Georg Marcgrave, another German naturalist, had described in 1648.",
+   "key_sha256": "f30c4dc6694ad2c5163c2538350ae8223d688b5d82d0a682702443ff4d3700e2",
+   "note": "The grounds say Gmelin based his […]. \"Another German\" leans on the earlier line about Gmelin, which the article calls German too.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its genus, Amazonetta, dates from 1929: Hans von Boetticher, a zoologist from Germany, set it up.",
+   "key_sha256": "4278c7e47e03d41613de65ab264b0b53a24821e3210ad8c8cd58a46b682e7abc",
+   "note": "The grounds say the genus Amazonetta \"was introduced by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1880s book on the birds of Argentina lists it under an older scientific name, Querquedula brasiliensis.",
+   "key_sha256": "16393ac5d4349b65acbc4fe179b9ed87bb65a52a04651c16115aca8eeaf576f8",
+   "note": "Sclater and Hudson's Argentine Ornithology, 1888–89, heads its entry \"349. QUERQUEDULA BRASILIENSIS (Gm.). (BRAZILIAN TEAL.)\". \"1880s\" fits that date, and the name is older than today's Amazonetta brasiliensis.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a whole number of eggs in a clutch. Read for it: Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives a number of eggs. Wikidata, item Q456423 (revision 2568849735): a “litter size” of 6.9, a count with a fraction, which looks like a mean; the item does not say so, and it is not shown. Sclater and Hudson, 1888–89, vol. 2, p. 133: nothing on the eggs.",
+   "key_sha256": "ed038e9c7c4307ac7cf0e7b58765873a1875eb2c7dacae669134ea1748450f8a",
+   "note": "No sentence, list, table or box of the article gives a number of eggs. Wikidata P7725 gives a litter size of 6.9, as the line says, and the book passages say nothing of eggs."
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q456423 (revision 2568849735): no mass among the statements read. Sclater and Hudson, 1888–89, vol. 2, p. 133: lengths only.",
+   "key_sha256": "5c75f449efdabd6ec7812cb7732c4466bc8603bea3791cc8016232f0931fa641",
+   "note": "The article has no weight anywhere. Wikidata has no P2067 statement, and the book gives only lengths (whole length 15·5 inches, wing 7·0, tail 3·3)."
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q456423 (revision 2568849735): no wingspan among the statements read. Sclater and Hudson, 1888–89, vol. 2, p. 133: the folded wing only (“wing 7·0”).",
+   "key_sha256": "d2a1b8229f41ad99e35d4c5823874f50e99432f2c98a36013051d14214d8b615",
+   "note": "Neither the article nor Wikidata (no P2050) gives a wingspan. The book has only \"wing 7·0\", a folded-wing length, not a wingspan."
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”.",
+   "key_sha256": "5efbc15765608cc378f39b8aec0f326dbb5c7be6a449a22862c0d188aed057e4",
+   "note": "The pictures under \"fruits\" and \"insects\" were seen as cherries and a scarab beetle and are held as stand-ins. The sentence names fruits and insect.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “widely extended in South America”, and the map does not draw it: the book names the continent and tells the range inside it by its two ends; the whole continent is not filled for that.",
+   "key_sha256": "d98125f04dcff93623c03616cea6852ba82a48da6dae776e30106be1e90055b5",
+   "note": "The book says \"widely extended in South America from Guiana down to the Straits of Magellan\": it names the continent and gives the range by its two ends. No ruling among T1–T12 asks that the continent be filled, and a limit is not drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “the Straits of Magellan”, and the map does not draw it: a strait, given as the southern end of the range; water, not a land.",
+   "key_sha256": "37edbc894adb508082adfda4b4fd1c472964d7cbfff252e032c42c639d76e8ad",
+   "note": "\"down to the Straits of Magellan\" is the southern limit of the range and names a strait, which is water. Limits are not drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book names “near Buenos Ayres”, and the map does not draw it: a city and its province; no area of the map’s set has that name.",
+   "key_sha256": "b543b777ca8e215ea259528bd74872dc6fcd716c389be08d4c53f6d7c94e9dd5",
+   "note": "The book says only \"near Buenos Ayres\", which reads as the city; calling it \"a city and its province\" goes beyond those words. The map's set of area names is not among the grounds, so \"no area of the map's set has that name\" cannot be checked.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “in La Plata”, and the map does not draw it: named for what the bird is called there; no area of the map’s set has that name.",
+   "key_sha256": "714da3eec4a7ad1f790c1d3687d1025f4ddd848a012de3ed7d467167452219a5",
+   "note": "The book names La Plata only to say what the teal is called there (\"the vernacular name of this Teal in La Plata should be Pato Portugues\"). La Plata is not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The map is filled from an 1880s book, which tells the range only by its two ends: only the lands of Guiana, the northern end, are filled. Brazil, Uruguay, Paraguay and the other lands of the lines below are not filled: the book names none of them, and of Argentina only Buenos Ayres.",
+   "key_sha256": "eb01d7b49c35aef3eb388b07281ebf6ef38a20c6fdabf1d7b23099e30e7950de",
+   "note": "The map does fill only Guyana, Suriname and French Guiana. But \"of Argentina only Buenos Ayres\" leaves out that the book also names La Plata and the Straits of Magellan, both touching Argentina. The line also does not say why \"near Buenos Ayres\" is not drawn, which T10/T11 would allow for a small part.",
+   "rests_on": [
+    "habits1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Guyana” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Guiana down to the Straits of Magellan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "267e2c5f18665ef7a594bcd63c81370a78b0d948911845833221de8a3f9bd51e",
+   "note": "\"Guiana\" is an older name that covers Guyana, but the book gives it as one end of a range (\"from Guiana down to the Straits of Magellan\"). The rule leaves a limit unfilled, so it is unclear whether the book says the bird is found in Guiana itself.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Suriname” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Guiana down to the Straits of Magellan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "176e5b1db784de4422ffc8c85cf7150c6dcdcf8978e1a0387368a24a39092b16",
+   "note": "\"Guiana\" of the 1880s took in Dutch Guiana (Suriname), but it stands only as the start of a range, \"from Guiana down to\". Whether that end-point carries \"Lives\" rather than being a limit is open.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “French Guiana” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “from Guiana down to the Straits of Magellan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a67ff8cb1b231c6e25b16a29da06de22a93fd72b8f59c20e9d595a73f294d272",
+   "note": "\"Guiana\" covers French Guiana, and per T12 only that part of France is filled. But the word is the starting limit of a range (\"from Guiana down to the Straits of Magellan\"), so it is unclear whether the book places the bird there.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "901",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fc31d382d02c266c4ddbfb93bd93ff52849376b43583e04c932a838cd5d3d8e8",
+   "note": "\"listed as of […]\" states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Alone in its genus",
+   "key_sha256": "3e6a70b2b23c466cbc0d10a4bc8c12b0f61c6a7fc6c0fd6e43784c792bcbcb27",
+   "note": "The grounds say it is \"the only […]\" and the section itself tells of the extinct Amazonetta cubensis. The bare title \"Alone in its genus\" drops \"extant\"/\"living\" and can be read as claiming more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Length in an 1880s book",
+   "key_sha256": "9668e9ec45171d9a126e0343ef8473b758a069812bee1fe16c755f7aed6fe75e",
+   "note": "The book is dated 1888–89 and gives \"length 15·5 inches\", which is 39.4 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "7750731495ae32488ff2f3d85f74618358b939fdc715f2c33a3069fa93ec4b3c",
+   "note": "\"length 15·5 inches\" is a length, and 39.4 cm matches it.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bc24041a3ab59b2d14ecd4cd238138530f340a5e0673afbc176057f254b5d3ee",
+   "note": "The part gives the length (15·5 inches) and the colours and markings from the article and the book, so \"Size and look\" fits what stands under it.",
+   "rests_on": [
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label 'On the game card, the nest is:' stands over 'ground', and the card prints 'nest: ground.' It claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "The same book says that part of the wing shines bronzy green, and that a black band divides the green from broad white tips.",
+   "key_sha256": "aa75ee84f8ef57fdfa946958096a6468b24b6587ab79fccc90b237e496462cf4",
+   "note": "The book says \"outer webs of the inner primaries and the secondaries shining bronzy green; broad tips of the outer secondaries white, divided from the green colour by a black band\". The line keeps this, in plainer words.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book says the bird is widely spread in South America, and the whole continent is filled for those words. Guiana and the Straits of Magellan are given as the two ends of the range and are not drawn as places of their own. Buenos Ayres is a city and La Plata is no area of the map: neither is drawn.",
+   "key_sha256": "1f4e8c784b837ad8d8f8134937e5e5be8658a305fa76665be91fd0c29ac041f3",
+   "note": "\"Widely extended in South America\" carries the fill of the continent, done whole as T4 and T5 say. \"From Guiana down to the Straits of Magellan\" is only the limit of the range, \"near Buenos Ayres\" names a city, and La Plata is no area of the map (T12): none of them is drawn.",
+   "rests_on": [
+    "habits1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “from Guiana”, and the map does not draw it: given only as the northern end of the range; an end of a range is not drawn as a place of its own.",
+   "key_sha256": "7db1ba43f5ffd791b1e487c357926435d14a36eddbea6022ccb75a7f2a776bf9",
+   "note": "\"From Guiana down to the Straits of Magellan\" gives Guiana only as the northern limit of the range. Such words are not drawn as a place.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “near Buenos Ayres”, and the map does not draw it: a city, near which the bird is usually met; a city is not a land that the map can fill.",
+   "key_sha256": "9143d0a8c2692885dbc66389ae49d2612a7fd08363d63a8c1aaca84e3ad4bb57",
+   "note": "The book says the bird \"is usually met with in pairs near Buenos Ayres\". That is a city, which is no area the map can fill.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map is filled from an 1880s book, which says the bird is widely spread in South America: the whole continent is filled. Guiana is named there only as the northern end of the range and is not marked by itself. Wikipedia’s article gives the bird less: the east of the continent, with the lands that the lines below name.",
+   "key_sha256": "3f59811be54c071df5cb3a6f11be47a0fbecff6e9cec252376aac1f69e04c490",
+   "note": "The book dates from 1888–89 and says \"widely extended in South America from Guiana\", with Guiana only as a limit. The article says \"widely distributed in […]\" and lists the lands, so it gives the bird less than the map does.",
+   "rests_on": [
+    "habits1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “widely extended in South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "af001af91305b2d13069d3b4b6f71a7e33d84e35ecffa685eca5c4d30b34aa94",
+   "note": "The book's words \"widely extended in South America\" name the area itself and say the bird is found there. Filling it whole under \"Lives\" follows the page's rule and T4/T5; the book sets no land of the continent apart.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "The only living Amazonetta",
+   "key_sha256": "1d4e4f6902569ecd44454990f4e4f6d2805bd5310f9de756909148d60b7a615f",
+   "note": "The article says it \"is the only […]\" and \"the only living […]\". Extinct A. cubensis is named below the title, so the title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazonetta brasiliensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ec7413acbdf0586a7093198dc6ad7f62fdbf27d09f1526b68f24d0697e567e76",
+   "note": "What stands under the title is the length (15·5 inches, given as 39.4 cm) and the bird's colours and parts. \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1",
+    "size1"
+   ]
+  }
+ ]
+}

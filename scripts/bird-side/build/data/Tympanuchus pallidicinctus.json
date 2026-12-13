@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tympanuchus pallidicinctus",
+ "common": "Lesser Prairie-Chicken",
+ "card": {
+  "id": 587,
+  "common": "Lesser Prairie-Chicken",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 61,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Like its greater cousin, this vulnerable landfowl chooses mates using a complex lek system.",
+  "power": "Draw 2 new bonus cards. Keep 1 and reveal the other. All players score the revealed bonus card at game end.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Tympanuchus pallidicinctus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 47,
+  "volumes_not_searched": 0,
+  "headings_found": 6,
+  "lines_to_read": 12,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading is this bird’s: “T. pallidicinc’tus. … Pale Pinnated Grouse. Lesser Prairie Hen.” in Coues’s Key to North American Birds (1903), vol. 2, leaf 221, lines 7 to 15. What stands under it is the entry of a key, nine lines: the meaning of the name, the marks of the plumage above and below, the scant feathering of the tarsi, the wing of male and female, one sentence of where it is found, and the older names with where each was printed. It is the short entry of a book that gives other birds an account, and no account. The line on leaf 211 of the same volume names the bird in a list of the genus’s species. “3. Tympanuchus pallidicinctus.” in the British Museum’s Catalogue of Birds, vol. 22 (leaf 104), stands over a catalogue’s entry (older names, the plumage of male and female, one line of where it is found, four skins), and leaf 582 of that volume adds one citation to it. The bird is written without a book, and the entry is not cited."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

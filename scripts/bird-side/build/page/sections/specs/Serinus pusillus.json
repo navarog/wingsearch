@@ -1,0 +1,385 @@
+{
+ "bird": "Serinus pusillus",
+ "slug": "fire-fronted-serin",
+ "name": "Fire-Fronted Serin",
+ "sources": {
+  "wikipedia": "Red-fronted_serin",
+  "wikidata": "Q621833"
+ },
+ "why": [
+  "Both of the bird’s English names point at one thing, the red forehead, and the article describes it: so the lead is the forehead, with the dark look of the grown bird beside it.",
+  "The article is eleven sentences long and the bird has no book and no picture. The page says what those sentences carry and no more: Nesting is one line (the bird breeds when kept; nothing is said of eggs or a nest), the map is filled for the three lands the sentences name outright, and the call is told in a line of the page’s own, without the letters the article writes it in."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red forehead",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its forehead is red, and the front parts of its body are sooty.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Grown birds look like very dark redpolls.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its plumage varies, though.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–12",
+        "unit": "cm",
+        "as": "11–12 cm",
+        "on": [
+         "wp:lead/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is a small bird, one of the passerines.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The head of a young bird is buff-brown.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes high mountain country best.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When not breeding, it is typically seen searching among patches of thistles.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "In captivity it thrives on small seeds, among them millet and the seed of canary grass.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p4/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In captivity it will breed.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Except when it is breeding, it is found in small flocks.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is quick and shrill, and is like a linnet’s.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "TUR",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Turkey"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": "IN-LA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Ladakh"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Turkey and Iran are filled whole, though the sentence speaks only of their higher mountains. Ladakh is filled whole too.",
+    "on": [
+     "wp:lead/p2/s1",
+     "wp:lead/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Turkey and Iran are filled whole, though the bird breeds in their higher mountains. Of India, Ladakh alone is filled: the rest of the Himalayas in India is not drawn. The Caucasus has no fill of its own. Greece, which only strays reach, is not filled; nor is Europe, where escaped cage birds are found now and then.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the Caucasus. In Turkey and in Iran its breeding places are the higher mountains.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found as well in the Himalayas of India: in Ladakh and in other parts.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In winter, stray birds now and then reach the Greek islands of the eastern Aegean.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As a cage bird it is popular.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It takes a bath every day, if it can get at water.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then, cage birds that got away are found all over Europe.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The article gives it two English names: red-fronted serin and fire-fronted serin.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In science it is Serinus pusillus, a member of the finch family, Fringillidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has one mass, 1.43 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, which the item does not say, so a page may not show it as a count of eggs"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it gives one. Wikidata, item Q621833, revision 2557329743: no wingspan among its statements."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it gives a weight. Wikidata, item Q621833, revision 2557329743: one mass, 1.43 gram, marked “birth weight”; none of a grown bird."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays. Wikidata has only a number with a fraction, 3.9, which a page may not show as a count.",
+   "looked": "Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: nothing in it speaks of eggs or of a nest. Wikidata, item Q621833, revision 2557329743: one “litter size”, 3.9, which is no whole number."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Red-fronted serin”, the revision of 16 October 2026: no sentence speaks of either. Wikidata, item Q621833, revision 2557329743: the status alone."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Fire-Fronted Serin; the article’s title is Red-fronted serin, and its first sentence gives both names. The page’s head is the card’s, and Its names tells both.",
+  "Nesting holds one line: of breeding the article says only that the bird breeds when kept; no sentence speaks of eggs or of a nest. The card’s nest (a bowl) stands beside that line, named as the card’s. That line is a fact of breeding, so it stands in Nesting and not beside the cage bird in Conservation.",
+  "The food: the one sentence that names seeds is about kept birds (it begins with breeding in captivity), so the line says “In captivity”. What wild birds eat the article does not say; the thistles are told as the sentence tells them, a place where the birds are seen searching, not as a food.",
+  "The article is short (167 words), so the page may show 8 of Wikipedia’s own words at most: the length as written, the three lands of the map’s legend and one word under a food picture (“seeds”, under a picture a reader has already held against that word).",
+  "The call: the article writes it out in letters. The page does not show them; a line of Behaviour says in the page’s own words what the sentence says of the call (quick, shrill, like a linnet’s).",
+  "The wingspan: the card prints 21 cm, and a page shows only the card’s nest; neither the article nor the item gives one.",
+  "Wikidata’s “litter size” of 3.9 is no whole number and is not shown; its only mass, 1.43 gram, is marked as a weight at birth and is not shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; no sentence of the article speaks of a status.",
+  "The map rests on sentences alone. Filled: Turkey and Iran (breeds, clause “part”: the sentence names their higher mountains, which the map’s set does not have, so each land is filled whole) and Ladakh (lives, clause “named”). India is filled in Ladakh only: the sentence names that part, which the set has, and beside it only other parts of the Himalayas in India, a mountain range without an area of its own.",
+  "Not filled: the Caucasus (no area of the set; the sentence names none of the lands that lie in it); Greece (the sentence gives it to vagrants, now and then, in winter: a hedge); Europe (escaped cage birds found now and then: a hedge, and no wild birds). The ruled row for a book’s “Throughout Europe … abundant in summer” was not taken as words of the same kind."
+ ],
+ "status_read": []
+}

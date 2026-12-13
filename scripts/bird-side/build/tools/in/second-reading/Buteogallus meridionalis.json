@@ -1,0 +1,28 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines of capitals; '(Lath.).' then '(BROWN BUZZARD.)'.",
+   "words": "299. HETEROSPIZIAS MERIDIONALIS (Lath.). (BROWN BUZZARD.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print sets 'Description.—Above' with the dash closed up (width of spaces only). Type is a little broken in 'slaty', 'chestnut' and 'narrow' (the a of 'slaty' and the n's of 'chestnut'/'narrow' look like u), but the words are read without doubt.",
+   "words": "Description. — Above slaty grey, passing into ferruginous rufous on the head, and blackish on the lower tail-coverts; wing-feathers chestnut, with narrow"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "'trans-verse' divided at the line end. Raised points in 20·0, 16·5 and 8·3 as in the words; the cut-out goes on with 'Female similar, but larger.', which is after the last word given.",
+   "words": "transverse black bars and long black ends; tail black, with a broad median white band and white tip: beneath clear ferruginous red, with narrow transverse black bars; bill black, yellow at the base; feet yellowish brown: whole length 20·0 inches, wing 16·5, tail 8·3."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This Buzzard inhabits the northern portion of the Argentine Republic, and is also found in the woods and marshes along the Plata basin, ranging south to Buenos Ayres."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The stomach of a gorged female examined contained only young grasshoppers."
+  }
+ }
+}

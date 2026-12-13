@@ -1,0 +1,206 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Stitchbird",
+ "box": [
+  1576.2,
+  353.0,
+  140.0,
+  93.9
+ ],
+ "by_step": [
+  4,
+  0,
+  4,
+  2,
+  0
+ ],
+ "card": 542,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   326,
+   44,
+   1
+  ],
+  [
+   328,
+   44,
+   4489
+  ],
+  [
+   329,
+   45,
+   1
+  ],
+  [
+   330,
+   46,
+   207
+  ],
+  [
+   329,
+   47,
+   1
+  ],
+  [
+   326,
+   48,
+   316
+  ],
+  [
+   328,
+   48,
+   373
+  ],
+  [
+   328,
+   50,
+   939
+  ],
+  [
+   330,
+   50,
+   2
+  ],
+  [
+   327,
+   51,
+   2473
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "NZ-region-north-island",
+ "hexagon_width": 10,
+ "hexagons": 10,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "6SC9M"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Notiomystis cincta"
+ ],
+ "records": 8802,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Notiomystis cincta",
+ "slug": "stitchbird",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    3383
+   ]
+  ],
+  "records": 8802,
+  "sea": 5419,
+  "states": [
+   [
+    "Wellington",
+    2475
+   ],
+   [
+    "Taranaki",
+    689
+   ],
+   [
+    "Waikato",
+    209
+   ],
+   [
+    "Auckland",
+    10
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 10 hexagons hold 8,802 records. Most records lie in New Zealand (38%). In New Zealand most lie in Wellington, Taranaki and Waikato. 62% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 169° E to 177° W, 34° S to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 88 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 88 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (38%). In New Zealand most lie in Wellington, Taranaki and Waikato. 62% lie at sea or on small islands the map does not name."
+ }
+}

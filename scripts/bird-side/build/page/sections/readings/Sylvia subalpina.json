@@ -1,0 +1,490 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Moltoni’s warbler is much like the western subalpine warbler. The main difference between the two is their voices.",
+   "key_sha256": "ed6cb2abbf44a586ec0372fca05ad6525ecfaf2c03774a77a529112cd2ce1384",
+   "note": "'similar to the […]' and 'The main difference […]' carry both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Until the 2000s it was counted as the same species as the subalpine warbler.",
+   "key_sha256": "4cb5427cc5f205f8f611d69e10289d2dd5e4a2079fe227e73ec4ce9009e4a7e8",
+   "note": "'regarded as a […]' carries being counted as the same species until the 2000s.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Then data on its build, its family tree and where it is found showed that it is a species of its own.",
+   "key_sha256": "13cfe6c8624fba9d79872aaadc337bb4717e2560012d8110d83c9b2572b4a401",
+   "note": "'morphological, phylogenetic and […]' matches build, family tree and where it is found, in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "size1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This warbler is small.",
+   "key_sha256": "5d8243e1efbc8aaa1d74b2c808df2a66275fd0bf9ddbadb9bd9f4cc23c663eae",
+   "note": "'is a small […]' carries 'small'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male is salmon pink underneath. A male western subalpine warbler is orange there.",
+   "key_sha256": "3aacf5c8d4bc0f57f9e0fc6c73a840e96dec263fa948d86f4d7843617a1d80c9",
+   "note": "'In the males […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its females and young birds look almost exactly like the western subalpine warbler’s.",
+   "key_sha256": "319deb43d5b4a97c98b326d36d2f273dd9bc52baddda23187c581bc81555b97e",
+   "note": "'The females and […]'; the hedge 'almost' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Mediterranean scrubland is where it breeds.",
+   "key_sha256": "62e9114ee354bf1418c5a250e79a6f4d6ec776fb67c1bf8cb2838462ec1baafc",
+   "note": "'It breeds in […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It spends the winter in semi-dry savanna where acacia is the main plant.",
+   "key_sha256": "0043b9ff1a26b2252978dd7ae298ed37d77f072ed7429dd0043603250ed25b3f",
+   "note": "'winters in semiarid […]' matches 'semi-dry savanna where acacia is the main plant'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "song1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its song is described as quicker and higher in pitch than the western subalpine warbler’s.",
+   "key_sha256": "f9957f3921cdb97311b65c3be877f1b3e688f6eb4db5838db18fe454349c570e",
+   "note": "'being described as […]'; the attribution 'described as' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "song2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The song is a quick run of notes that sound like an insect.",
+   "key_sha256": "035120dc919e784cc17d1f9c134f9ee19dea88e2fadf7cf91b3106d3c344ae8f",
+   "note": "'a rapid succession […]' carries 'a quick run of notes that sound like an insect'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "song2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The bird’s usual dry call is part of the song.",
+   "key_sha256": "9e2e987a04f51775883a7bd42a7a3150d038e1854de88ef9b2dd055483a90b05",
+   "note": "The grounds say \"the normal dry […]\". \"Usual\" is a plain word for \"normal\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The main part of Italy and all of Nigeria are filled, though the sentence names only the north of each. Niger and Nigeria are named as one end of the winter range.",
+   "key_sha256": "3b4dd97109149536c5cdbef7ed1ca5ca400e5dda5642181fb7accef62d1950c9",
+   "note": "The legend fills Italy (main part) for \"northern Italy\" and all of Nigeria for \"northern Nigeria\", and the line says so openly. T11 allows a land filled whole for a named part when the line says which. The sentence gives \"in between the […]\", so calling them one end of the winter range is fair.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its breeding places lie round the Tyrrhenian Sea, a part of the Mediterranean: on Sardinia, Corsica and the Balearic Islands, and in the north of Italy.",
+   "key_sha256": "e34b3e24cec98c4afbc024fd2fccb9d6d67c90838da9451fd94eca2238ecdd0d",
+   "note": "The grounds say \"breeds around the […]\". The line only reorders these places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It winters in the western Sahel, between Niger and northern Nigeria on one side and the Atlantic coast on the other.",
+   "key_sha256": "96183c44e0e22a84825b89c3d079caa4e6f21e030c4f4e9d0202e326aa702f1b",
+   "note": "The grounds say \"wintering in the […]\", which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It turns up in northwestern Europe as a vagrant, a stray bird.",
+   "key_sha256": "7374899dd8642cfc3ae6bf91812049479da8756e1058f64deba158aeb3920eae",
+   "note": "The grounds say \"It is a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "What was once one species, the subalpine warbler, is now counted as three: Moltoni’s warbler, an eastern subalpine warbler and a western one.",
+   "key_sha256": "499c6fc86bc6b2a5444a260e3d06c2d9b6bed4f085862f4ec6208aa82713b633",
+   "note": "The grounds say \"the subalpine warbler […], the Eastern subalpine warbler and Moltoni's warbler.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The name Moltoni’s warbler honours Edgardo Moltoni, an Italian who studied birds.",
+   "key_sha256": "150ea33b5462124280af5498bca5142e0005dd18fd109814ca5fce775e16d8b4",
+   "note": "The grounds say \"The common name […].\"",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Subalpina, a word in its scientific name, is Latin. It means under the mountains.",
+   "key_sha256": "cc6c409f4497c842eec0e5ad4c3aa834ecd5e85fde1ac2e1c67d7758395d7ab2",
+   "note": "The grounds say \"The specific name […]'\". \"Under\" is a plain word for \"below\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Coenraad Jacob Temminck, a Dutch zoologist, gave the bird its first formal description in 1820.",
+   "key_sha256": "28d36b805bbfcefaf9978b32a0a37e69291ff8ff0f561a429f2037b8c24606dd",
+   "note": "The grounds say \"first formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "He worked from specimens that came from northern Italy.",
+   "key_sha256": "ff4402d7cde867f68fd8fd57bddc8a11fe1a21f965ce8833ca5e74728fcca529",
+   "note": "The grounds say \"from specimens collected […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It belongs to a family of birds that is often called the typical warblers.",
+   "key_sha256": "8ef6858f17dc359edd67145879fa799510ad4dd4b9f412574877728a6c07c9a6",
+   "note": "The sentence says 'belonging to the […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Moltoni's warbler”, the revision of 15 November 2026: neither its sentences nor its box give one. Wikidata, the pinned item (revision 2561065600): the only statement with a reference of its own is the conservation status.",
+   "key_sha256": "dbca7b6f9aeb6a34796fadc0b581c3232f09d91d84c1115aedd60228699c79a5",
+   "note": "No sentence or box row of the article gives a weight. Wikidata's only statement is P141, the conservation status, with no P2067 mass."
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Moltoni's warbler”, the revision of 15 November 2026: neither its sentences nor its box give one. Wikidata, the pinned item (revision 2561065600): the only statement with a reference of its own is the conservation status.",
+   "key_sha256": "80b794182867adbb39397f1de3b801d38d9a525c71628dfe256f4f17d26ad39b",
+   "note": "No sentence or box row of the article gives a wingspan. Wikidata has no P2050; its only statement is P141."
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s article. The main part of Italy and all of Nigeria are filled, though the sentence names only the north of each. The winter range is told only by its ends: Niger and Nigeria are filled, and the lands between them and the Atlantic coast are not. Northwestern Europe, where the bird is a vagrant, is left plain.",
+   "key_sha256": "d47cdcbd777f164857583f16818c2947fd7f38a0c01732447446079c245a85ad",
+   "note": "The note matches the map as given: Italy (main part), Corsica, Sardinia and Balearic Islands under Breeds; Niger and Nigeria under Winters; the lands between them and the coast unfilled; northwestern Europe ('a vagrant') plain. It says rightly that the sentence names only 'northern Italy' and 'northern Nigeria' and gives the winter range by its ends.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Italy”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6feb93178cdfaf46634fbb607f9d1e23de9285cc3731bcda07a3ed228d49c396",
+   "note": "The sentence says the bird 'breeds ... in northern Italy'. Under T4, T6 and T11 a named part may fill the land whole as its main part, with the other parts left as their own areas (T12).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Corsica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26275eee5e61b6c88626e9ed60b89be6fb1271723546e19318c5c797ac467151",
+   "note": "The sentence says the bird 'breeds ... on the Balearic […]', naming Corsica as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Sardinia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3c13fb1266dec3f3e0df96d51ac9b18e8009ba772e815b9c35bc163cffc98d32",
+   "note": "The sentence names Sardinia among the lands where the bird 'breeds', with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Balearic Islands” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Balearic Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "540e47e44602bc7019e749cbb7ce47cea0a7e53af5a238ba3a2b9644860bd406",
+   "note": "The sentence says the bird 'breeds ... on the Balearic Islands', with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Niger” is filled and listed under “Winters”, for these words of Wikipedia’s: “Niger”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4a746a59e844b846c5f7b3ef5e8c9cb67f20b0ea19a97b3772f3d559fe415d15",
+   "note": "'wintering in the […]' gives Niger only as a limit of the winter range, not as a land the bird winters in. Limit words are not drawn whatever the entries say, and the page's own clause ('an end of the bird's range') admits this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Nigeria” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Nigeria”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f99b8d5fee458f749f66f134c64c7cfdffef3ddcc7f5cc3e89d2ea861be0e2e1",
+   "note": "'in between the […]' gives northern Nigeria only as an end of the winter range, so it does not carry a fill under Winters. Limit words are not drawn.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Told apart by its voice",
+   "key_sha256": "4b3194a2bd75d6f6f1c0ee1752b845850f3c4cb8c304c596297d204b6b489b4b",
+   "note": "The grounds say \"The main difference […]\" from the Western subalpine warbler, which carries the title. The title does not say \"only\", and the other lines under it, on its taxonomy, are carried by their own sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3c31c5d972a8adb2b02fdde1ffac42c70a8be89b2c89422f072f2b7714a24097",
+   "note": "The lines under the title are \"a small bird species\", the male's \"salmon pink\" underparts against the orange of the other bird, and that females and juveniles […]\". All of these are size and look.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its song",
+   "key_sha256": "f8baa061743ad9cdbb9d1ce0cb6435fb3d4ae62fccd78ef2ccb45366720ff6cf",
+   "note": "Every line under the title rests on the sentence about \"the song of […]\", and the call \"included in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "The main part of Italy is filled whole, though the sentence names only the north of the land. Sicily is not filled.",
+   "key_sha256": "0f8f0e0eb6286c893a06a054f378f817ba6fb8cb1a9489535fe8176e3ca19a5b",
+   "note": "The map fills \"Italy (main part)\" under Breeds for \"in northern Italy\", which is the north of the land only. T12 lists Sicily among Italy's parts that are not filled. Filling the land whole for a named part is allowed by T4 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s article. The main part of Italy is filled whole, though the sentence names only its north. The winter range in the western Sahel is not drawn: the sentence tells it only by its limits, with Niger and northern Nigeria on one side and the Atlantic coast on the other. Northwestern Europe, where the bird is a vagrant, is left plain.",
+   "key_sha256": "07e8ef27a02654a7a06adba5f7945b2b99b6564d1ecb397a8504be91364f457a",
+   "note": "The map rests on the one sentence and fills only Italy (main part), Corsica, Sardinia and the Balearic Islands, with Italy filled whole for \"northern Italy\". \"wintering […]\" gives the winter range by its limits and names no land in it, so it is fairly said to be undrawn; \"It is a […]\" is a straggler, and nothing there is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia subalpina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "904",
+   "verdict": "true",
+   "line": "Scrubland and savanna",
+   "key_sha256": "dedec1b78070085bb76b0a1e7ddaa95171bb333390d15be136a56a9655e76e87",
+   "note": "The title \"Scrubland and savanna\" stands over the lines on breeding and wintering habitat, and the source says \"breeds in Mediterranean […]\". The title is a plainer, shorter form that claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

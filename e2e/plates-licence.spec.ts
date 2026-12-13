@@ -1,10 +1,9 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
+import { test, expect, searchBox, tiles, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_1955_CREDIT, flatPicture } from './made-up-plate.mjs'
 import {
   ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, SPEAKS_AS_HOLDER_CREDIT, WAIVED_CREDIT,
 } from './made-up-licensed-plate.mjs'
-import { QUESTION } from './count-lines'
 
 // A historical plate whose scan is under a licence that asks for credit (src/app/plates/,
 // src/app/page-plate/, scripts/plates/), in the real build. The credit under the plate on the
@@ -128,11 +127,6 @@ const lines = (dialog: Locator) => credit(dialog).locator('.credit, .source, .li
 const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
 const rowOf = (page: Page, bird: string) =>
   creditsList(page).locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${bird}$`) }) })
-/**
- * The question about counting the visit, which a first visit has not answered. By its place in the
- * page and not by its role: behind an open dialog everything else is hidden from a screen reader.
- */
-const question = (page: Page) => page.locator('app-consent', { hasText: QUESTION })
 const outside = (baseURL: string) => (url: string) => /^(https?|wss?):/.test(url) && !url.startsWith(new URL(baseURL).origin)
 
 /**
@@ -310,9 +304,8 @@ test('the link to the licence opens the licence\'s address in a new tab, and not
   const context = await browser.newContext({ viewport, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block', baseURL })
   const leaves = outside(baseURL)
   const left: string[] = []
-  await context.route(url => leaves(url.href), route => ANALYTICS.test(route.request().url())
-    ? route.abort('blockedbyclient')
-    : route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for another site</title>' }))
+  await context.route(url => leaves(url.href),
+    route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>A stand-in for another site</title>' }))
   context.on('request', request => {
     if (leaves(request.url())) left.push(request.url())
   })
@@ -593,12 +586,12 @@ test('an old plate whose page speaks as the holder: the credit names the library
 })
 
 // A licensed plate's credit is the longest there is: it has a line more than the others. From
-// 1200px the plate has a column of its own and the page holds the credit's room before the file
+// 860px the plate has a column of its own and the page holds the credit's room before the file
 // of credits arrives, so that nothing under the column moves when it does. plates.spec.ts measures
 // that on plates without a licence; these are the bird and the hummingbird whose licensed credits
-// are the tallest, at the two widths of that column.
+// are the tallest, at the least window that has that column and at a wide one.
 const TALLEST = [269, 2017]
-for (const [width, height] of [[1200, 800], [1424, 900]]) {
+for (const [width, height] of [[860, 800], [1424, 900]]) {
   test(`nothing in the page of a licensed plate moves when its credit arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
@@ -610,14 +603,14 @@ for (const [width, height] of [[1200, 800], [1424, 900]]) {
         await route.continue()
       })
       /** Where every part of the sheet begins, from the sheet's own top, and how tall the sheet is. */
-      const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
+      const parts = () => page.locator('.card-page .sheet').evaluate((sheet, partsOfAPage) => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.querySelectorAll(partsOfAPage)].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
           sheet: Math.round(sheet.getBoundingClientRect().height * 10) / 10,
         }
-      })
+      }, PARTS_OF_A_PAGE)
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
       for (const id of TALLEST) {
@@ -645,17 +638,15 @@ for (const [width, height] of [[1200, 800], [1424, 900]]) {
     })
 }
 
-// The licence's link is a control the pack adds, so it is tried on a first visit too: the question
-// about counting the visit is still unanswered, and the visitor, who has chosen nothing, is shown
-// the plates.
+// The licence's link is a control the pack adds, so it is tried on a first visit too: the visitor,
+// who has chosen nothing, is shown the plates.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-  test(`on a first visit, with the cookie question unanswered, the licence's link takes its own press in both places, ${width}px wide`,
+  test(`on a first visit the licence's link takes its own press in both places, ${width}px wide`,
     async ({ page, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await expect(question(page)).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
 
       // A visitor who has chosen nothing is shown the plates, and nothing has opened to say so.
       await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -673,30 +664,26 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       expect(await misses(underThePlate), 'a press on the licence\'s link under the plate').toEqual([])
       const scan = credit(dialog).getByRole('link', { name: 'Wikimedia Commons' })
       expect(await misses(scan), 'a press on the link to the scan\'s page').toEqual([])
-      await expect(question(page)).toHaveCount(1)
 
       await openList(page, dialog)
       const inTheList = rowOf(page, AVOCET.name).getByRole('link', { name: CC_BY.name })
       expect(await misses(inTheList), 'a press on the licence\'s link in the list of credits').toEqual([])
-      // The question is still there to answer, and nothing was stored: the choice lasts as long as the page.
-      await expect(question(page)).toHaveCount(1)
+      // Nothing was stored.
       expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
     })
 }
 
 // The link to the licence a picture is offered under is one more control, which only the credit of
 // a picture under a ShareAlike licence has. A bird's page shows its plate to every visitor, so a
-// first visit by the card's address meets it with the question about counting the visit still
-// unanswered: each link of the credit and of the bird's row takes a press at the middle of each of
-// its lines, and the question is still there to answer afterwards.
+// first visit by the card's address meets it: each link of the credit and of the bird's row takes
+// a press at the middle of each of its lines.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-  test(`on a first visit, with the cookie question unanswered, both licence links of a ShareAlike credit take their own press in both places, ${width}px wide`,
+  test(`on a first visit both licence links of a ShareAlike credit take their own press in both places, ${width}px wide`,
     async ({ page, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await serveMadeUp(page, EDITED_CREDIT)
       const dialog = await openCard(page, Number(LICENSED_ID))
-      await expect(question(page)).toHaveCount(1)
       await expect.poll(() => said(lines(dialog))).toEqual([EDITED.credit, EDITED.source, EDITED.licence])
 
       const underThePlate = credit(dialog).locator('a')
@@ -710,8 +697,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(inTheList).toHaveCount(3)
       for (const pressed of await inTheList.all())
         expect(await misses(pressed), `a press on "${await pressed.textContent()}" in the list of credits`).toEqual([])
-      // The question is still there to answer, and nothing was stored.
-      await expect(question(page)).toHaveCount(1)
+      // Nothing was stored.
       expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
     })
 }

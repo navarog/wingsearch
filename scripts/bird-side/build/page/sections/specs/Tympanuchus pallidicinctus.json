@@ -1,0 +1,640 @@
+{
+ "bird": "Tympanuchus pallidicinctus",
+ "slug": "lesser-prairie-chicken",
+ "name": "Lesser Prairie-Chicken",
+ "sources": {
+  "wikipedia": "Lesser_prairie-chicken",
+  "wikidata": "Q19551"
+ },
+ "why": [
+  "The article names lekking and a booming call as what the bird is known for, so the lead is the display: the call, the male’s neck sacs and the ground a lek is held on.",
+  "The article is short but gives numbers for size, nest, eggs and losses, so each stands as a figure or a bar; the long story of the listing under a law is one line, and Its names is left out because no source in hand tells anything of the names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The booming display",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead-boom",
+      "say": "Lekking is what this bird is known for, and in particular the booming call that goes with its mating displays.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead-sacs",
+      "say": "A grown male has a pinkish-red sac on either side of his neck. The sacs swell up for his mating displays, and he can raise long head feathers to show them.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-ground",
+      "say": "For a lek, the birds usually prefer a wide and open place, such as a hill or a ridge with short grass.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "length",
+        "fig": "38–41",
+        "unit": "cm",
+        "as": "38 to 41 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "630–810",
+        "unit": "g",
+        "as": "630 to 810 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adults, by Wikipedia",
+        "of": "weight"
+       },
+       {
+        "label": "A male, by Wikidata",
+        "stat": {
+         "id": "weight-male",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A female, by Wikidata",
+        "stat": {
+         "id": "weight-female",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look",
+      "say": "Adults are birds of medium to large size with brown and white stripes. The greater prairie-chicken, a near relative, is striped the same way, but this bird is the smaller and paler one.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "tribe",
+      "say": "The bird belongs to the tribe of the grouse.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-male",
+      "say": "A grown male has yellow feathers that look like a comb over each eye.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab-plants",
+      "say": "It prefers places with shinnery oak and sand sagebrush. Various shrubs and grasses grow there too, and which ones depends on the area.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab-warming",
+      "say": "Some evidence suggests that global warming may be especially harmful, because it may shrink the sagebrush lands by a lot.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-sandhills",
+      "say": "About half of today’s birds, those that do not live in western Kansas, live in sandhills and on prairies.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "food-seeds",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "food-insects",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "food-fruits",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food-most",
+      "say": "Most of its food is insects, seeds and crops that it forages, along with fruits, leaves and the buds of forbs. It eats all of them the year round, when they are to be had.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-young",
+      "say": "Young birds under 10 weeks old tend to live mostly on insects, and adults do the same in warmer months.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food-fall",
+      "say": "Fall brings a shift, mostly to seeds; in the winter months leaves and flowers are eaten too.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-crops",
+      "say": "Corn, grains and other crops are eaten when they are there and have been left out.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "11–14",
+        "unit": "eggs",
+        "as": "usually contains 11–14 eggs",
+        "on": [
+         "wp:Behavior/p2/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub-days",
+        "fig": "23",
+        "unit": "days",
+        "as": "about 23 days",
+        "on": [
+         "wp:Behavior/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How deep the nest is dug",
+        "stat": {
+         "id": "nest-depth",
+         "fig": "5–10",
+         "unit": "cm",
+         "as": "about 5–10 cm",
+         "on": [
+          "wp:Behavior/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "How wide it is",
+        "stat": {
+         "id": "nest-width",
+         "fig": "20",
+         "unit": "cm",
+         "as": "up to 20cm",
+         "on": [
+          "wp:Behavior/p2/s2"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-hen",
+      "say": "The hen begins to nest after mating, most often in May. The nest is lined with feathers, leaves and grasses, and may lie in taller grass or under brush and shrubs, where it has shade and shelter.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "anage-clutches",
+      "ds": "clutches"
+     }
+    },
+    {
+     "line": {
+      "id": "nest-chicks",
+      "say": "Once out of the egg, a chick is fledged within 4 weeks. After 8 to 10 weeks the mother hen goes off to molt, and the young are left to themselves.",
+      "on": [
+       "wp:Behavior/p2/s4",
+       "wp:Behavior/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh-spring",
+      "say": "In April and May a male sets up an area for himself and for possible mates. As spring goes on, males usually turn territorial.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh-fall",
+      "say": "The same thing happens again in fall, though less strongly. It starts in late August at the earliest and is at its height in October.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh-return",
+      "say": "A male above all is likely to keep coming back to the same territory.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-CO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southeastern Colorado"
+     }
+    },
+    {
+     "area": "US-KS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western Kansas"
+     }
+    },
+    {
+     "area": "US-OK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western Oklahoma"
+     }
+    },
+    {
+     "area": "US-NM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern New Mexico"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Texas Panhandle"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the five states is filled whole, though the sentence names only a part of each: the Texas Panhandle, the west of Kansas and of Oklahoma, the east of New Mexico and the south-east of Colorado.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s. It shows five states whole; the first line below places the bird in only a part of each of them.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "range-half"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "range-half",
+      "say": "Western Kansas holds about half of the birds alive today. The other half is spread over the south-east of Colorado, the east of New Mexico, the Texas Panhandle with the Llano Estacado, and the west of Oklahoma.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "range-old",
+      "say": "Subfossil remains of the bird are known. One place they come from is Rocky Arroyo, which lies in the Guadalupe Mountains and outside the range of today. As the last ice age was going out, conditions there were less humid and there was more habitat.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "range-shrank",
+      "say": "The range apparently shrank by about 8000 BC at the latest.",
+      "on": [
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Habitat lost",
+        "stat": {
+         "id": "habitat-lost",
+         "fig": "85",
+         "unit": "%",
+         "as": "85%",
+         "on": [
+          "wp:Conservation/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Fewer birds since 1800",
+        "stat": {
+         "id": "birds-lost",
+         "fig": "97",
+         "unit": "%",
+         "as": "about 97%",
+         "on": [
+          "wp:Conservation/p1/s2"
+         ],
+         "q": "about"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "threats",
+      "say": "The bird can be harmed when its habitat is destroyed. The causes are a mix of oil contamination, droughts, land turned into farms, and woody plants moving in. The fall in its numbers since 1800 is put down in part to hunting without limits.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "patches",
+      "say": "Only around 0.1% of the patches of fitting habitat that remain are joined up well enough to keep even a smallest population of these birds going.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "law",
+      "say": "A law, the Endangered Species Act, has listed the bird twice: in 2014, which a challenge in court undid in 2015, and by a rule in force from March 2023. A judge threw that listing out in March 2025. A formal delisting on 26 February 2026 took away all the Act’s protection.",
+      "on": [
+       "wp:Threatened_and_endangered_species_listings/p1/s1",
+       "wp:Threatened_and_endangered_species_listings/p1/s4",
+       "wp:Threatened_and_endangered_species_listings/p1/s5",
+       "wp:Threatened_and_endangered_species_listings/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "fun-roads",
+      "say": "The birds have been seen using things that people built, such as oil platforms or roads, for their leks.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "fun-water",
+      "say": "Its food generally gives it enough water to stay alive.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "fun-drink",
+      "say": "It will rarely take a drink where there is no cover, unless it really has to.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s, vulnerable, and no year"
+  },
+  {
+   "on": "wp:Threatened_and_endangered_species_listings/p1/s1",
+   "why": "a listing under a law of the United States, not the Red List; it ended in 2015"
+  },
+  {
+   "on": "wp:Threatened_and_endangered_species_listings/p1/s3",
+   "why": "what a proposal of 2021 would have listed under that law, not the Red List"
+  },
+  {
+   "on": "wp:Threatened_and_endangered_species_listings/p1/s4",
+   "why": "a listing under that law by a rule of 2022, not the Red List; a court order ended it in 2025"
+  },
+  {
+   "on": "wp:Threatened_and_endangered_species_listings/p5/s2",
+   "why": "the word is said of a veto, not of the bird"
+  },
+  {
+   "on": "wp:Threatened_and_endangered_species_listings/p5/s4",
+   "why": "the end of the listings under that law, not the Red List"
+  }
+ ],
+ "candidates": [
+  {
+   "fact": "The greater prairie-chicken is known for lekking too.",
+   "why": "a fact about another bird"
+  },
+  {
+   "fact": "A proposal of 2021 to split the species into a northern and a southern segment, each with its own listing.",
+   "why": "a step on the way to the rule of 2022, which the page tells"
+  },
+  {
+   "fact": "The votes in the Senate in 2015 and 2023, the veto of 2023 and the preserve that was proposed and never made.",
+   "why": "politics around the listing, not worth a child’s while; the page tells where the listing stands"
+  },
+  {
+   "fact": "AnAge’s adult weight, clutch and incubation.",
+   "why": "the page has figures of these kinds from the article, so the data set’s are not shown"
+  },
+  {
+   "fact": "The wingspan the game card prints.",
+   "why": "a page shows only the nest of the card"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article as it stood on 29 November 2026 and the statements of Wikidata’s item Q19551: neither gives a wingspan."
+  }
+ ],
+ "doubts": [
+  "Wikidata’s weight of a female, 628 g, lies just under the article’s span for adults, 630 to 810 g; all three weights stand on one ruler, each named for its source.",
+  "AnAge’s weight (794.5 g), clutch (11) and incubation (23 days) are not asked for: the article gives a weight, a clutch and the days to hatching. AnAge’s clutches a year, maturity and longest life are asked for: neither the article nor the item tells them.",
+  "The map fills five states whole for one sentence that names a part of each. The Texas Panhandle and the south-east of Colorado are small beside their states; the ruling lets a small part be filled whole or left plain, and the page fills them and says so under the map.",
+  "The article gives the time after which the hen leaves her young as 8–10 with no unit; it is read as weeks, the unit of the figure just before it.",
+  "The article’s words on drinking are read as: rarely drinks in a place without cover.",
+  "Whether the year 1800 also belongs to the habitat’s 85% is not clear from the sentence; the row of the habitat names no year.",
+  "The listing by the law of the United States has ended, so it is no second line beside the status; it is told as an ordinary line of Conservation.",
+  "The game card prints a wingspan of 61 cm; no source of the page gives one, and the note says so."
+ ]
+}

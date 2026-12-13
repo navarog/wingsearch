@@ -32,53 +32,63 @@
  "headings": [
   {
    "id": "s",
-   "volume": "coues1903-1",
-   "leaf": 327,
-   "page": "271",
+   "volume": "audubon1840-2",
+   "leaf": 382,
+   "page": "152",
    "lines": [
     [
-     327,
-     14
+     382,
+     22
     ],
     [
-     327,
-     14
+     382,
+     24
     ]
    ],
    "parts": [
     {
-     "leaf": 327,
-     "page": "271",
-     "text_layer": "P. carolinen'sis. (Lat. of Carolina.) CAROLINA Chickadee.",
-     "text": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
+     "leaf": 382,
+     "page": "152",
+     "text_layer": "CAROLINA TITMOUSE., + Parus CAROLINENSIs, Aud. PLATE CXXVII.—Mate anp FEMALE.",
+     "text": "CAROLINA TITMOUSE. Parus carolinensis, Aud. PLATE CXXVII.—Male and Female.",
      "differences": [
       {
-       "text_layer": "CAROLINA Chickadee",
-       "scan": "Carolina Chickadee"
+       "text_layer": "CAROLINA TITMOUSE., + Parus CAROLINENSIs",
+       "scan": "CAROLINA TITMOUSE. Parus carolinensis"
+      },
+      {
+       "text_layer": "Mate anp FEMALE",
+       "scan": "Male and Female"
       }
      ]
     }
    ],
    "level": "species",
-   "speaks_of": "P. carolinensis, “Carolina Chickadee”",
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "speaks_of": "“Carolina Titmouse”, Parus carolinensis, Aud.: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
    "checks": {
     "words_script": "proved",
-    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the C of “CAROLINENSIS” is a small capital of the height of the letters after it, where the P of “PARUS” is a full capital, so the reader was right and the pick’s fix now reads “Parus carolinensis”; read again after the correction: the same",
     "second_reading_found": [
      {
       "same": false,
       "differences": [
        {
-        "words_have": "carolinen'sis (straight upright apostrophe as stress mark)",
-        "picture_has": "carolinen′sis (slanting stress mark, a prime-like stroke after the syllable)",
-        "class": "accent"
+        "words_have": "Parus Carolinensis, Aud.",
+        "picture_has": "Parus carolinensis, Aud.",
+        "class": "capital"
        }
       ],
-      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). Everything else agrees. The English name is set in capitals and small capitals (large C, C), which agrees with the capitals of the words.",
-      "words": "P. carolinen'sis. (Lat. of Carolina.) Carolina Chickadee.",
-      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+      "note": "The second line is set in capitals and small capitals: PARUS has a full capital P, but the C of CAROLINENSIS is a small capital of the same height as the letters after it, so the print has a small c. The rest agrees: CAROLINA TITMOUSE. / PLATE CXXVII.—MALE AND FEMALE. with full capitals M and F.",
+      "words": "CAROLINA TITMOUSE. Parus Carolinensis, Aud. PLATE CXXVII.—Male and Female.",
+      "then": "corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the C of “CAROLINENSIS” is a small capital of the height of the letters after it, where the P of “PARUS” is a full capital, so the reader was right and the pick’s fix now reads “Parus carolinensis”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Three printed lines: 'CAROLINA TITMOUSE.' in capitals, 'PARUS CAROLINENSIS, Aud.' in small capitals with a larger P and italic 'Aud.', 'PLATE CXXVII.—MALE AND FEMALE.' with small capitals after M and F; all letters, the comma, the three full stops and the long dash agree with the words. Before 'PARUS' stands a faint cross '+', paler and greyer than the type and unevenly drawn; it looks like a reader's pencil mark, not print, and is not in the words. A brown stain stands to the right of 'FEMALE.', outside the words.",
+       "words": "CAROLINA TITMOUSE. Parus carolinensis, Aud. PLATE CXXVII.—Male and Female."
+      }
      }
     ]
    }
@@ -86,39 +96,260 @@
  ],
  "items": [
   {
-   "id": "nest1",
+   "id": "habits1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 327,
-   "page": "271",
+   "volume": "audubon1840-2",
+   "leaf": 382,
+   "page": "152",
    "lines": [
     [
-     327,
-     18
+     382,
+     25
     ],
     [
-     327,
-     19
+     382,
+     28
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 327,
-     "page": "271",
-     "text_layer": "Nesting like 7^. atricapiUus; eggs similar, rather smaller.",
-     "text": "Nesting like P. atricapillus; eggs similar, rather smaller.",
+     "leaf": 382,
+     "page": "152",
+     "text_layer": "It was not until 1833 that I discovered the difference as to size and habits between this bird and the Black-cap Titmouse, which inhabits the Middle and Northern States, and which has been so well described by Wixson, Nourrarz and Swainson.",
+     "text": "It was not until 1833 that I discovered the difference as to size and habits between this bird and the Black-cap Titmouse, which inhabits the Middle and Northern States, and which has been so well described by Wilson, Nuttall and Swainson.",
      "differences": [
       {
-       "text_layer": "7^. atricapiUus",
-       "scan": "P. atricapillus"
+       "text_layer": "Wixson, Nourrarz",
+       "scan": "Wilson, Nuttall"
       }
      ]
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+    "https://archive.org/details/birdsofamericafr02audu/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     16
+    ],
+    [
+     387,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "This new species, the Carolina Titmouse, is a constant inhabitant of the Southern States, in which I have traced it from the lower parts of Louisiana . through the Floridas as far as the borders of the Roanoke river, which separates North Carolina from Virginia; and it is now ascertained that this species reaches eastward as far as the State of New Jersey, where it has been procured by my friend Epwarp Harris.",
+     "text": "This new species, the Carolina Titmouse, is a constant inhabitant of the Southern States, in which I have traced it from the lower parts of Louisiana through the Floridas as far as the borders of the Roanoke river, which separates North Carolina from Virginia; and it is now ascertained that this species reaches eastward as far as the State of New Jersey, where it has been procured by my friend Edward Harris.",
+     "differences": [
+      {
+       "text_layer": "Louisiana . through",
+       "scan": "Louisiana through"
+      },
+      {
+       "text_layer": "Epwarp Harris",
+       "scan": "Edward Harris"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     21
+    ],
+    [
+     387,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "In general it is found only in the immediate vicinity of ponds and deep marshy and moist swamps, rarely during winter in greater numbers than one pair together, and frequently singly.",
+     "text": "In general it is found only in the immediate vicinity of ponds and deep marshy and moist swamps, rarely during winter in greater numbers than one pair together, and frequently singly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     25
+    ],
+    [
+     387,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "The other species moves in flocks during the whole winter, frequenting the orchards, the gardens, or the hedges and trees along the roads, entering the villages, and coming to the wood-piles of the farmers. The southern species is never met with in such places at any time of the year, and is at all seasons a shyer bird, and more difficult to be obtained.",
+     "text": "The other species moves in flocks during the whole winter, frequenting the orchards, the gardens, or the hedges and trees along the roads, entering the villages, and coming to the wood-piles of the farmers. The southern species is never met with in such places at any time of the year, and is at all seasons a shyer bird, and more difficult to be obtained.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     30
+    ],
+    [
+     387,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "Its notes are also less sonorous, and less frequent, than those of the Titmouse found in the Middle and Northern Districts.",
+     "text": "Its notes are also less sonorous, and less frequent, than those of the Titmouse found in the Middle and Northern Districts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     32
+    ],
+    [
+     387,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "My friend Jonn Bacumawn is of opinion that the smaller species partially retires from South Carolina during winter, in consequence of the small number met with there at that season.",
+     "text": "My friend John Bachman is of opinion that the smaller species partially retires from South Carolina during winter, in consequence of the small number met with there at that season.",
+     "differences": [
+      {
+       "text_layer": "Jonn Bacumawn",
+       "scan": "John Bachman"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
    ],
    "cut": {
     "start": false,
@@ -131,34 +362,147 @@
    }
   },
   {
-   "id": "smaller",
+   "id": "nest1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 327,
-   "page": "271",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
    "lines": [
     [
-     327,
-     14
+     387,
+     34
     ],
     [
-     327,
-     16
+     387,
+     37
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 327,
-     "page": "271",
-     "text_layer": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish.",
-     "text": "Averaging smaller than P. atricapillus, with relatively as well as absolutely shorter tail, which is rather shorter than wings; wings and tail very little edged with whitish.",
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "On referring to my journals, written in the Floridas, in the winter of 1831-32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February.",
+     "text": "On referring to my journals, written in the Floridas, in the winter of 1831–32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February.",
+     "differences": [
+      {
+       "text_layer": "1831-32",
+       "scan": "1831–32"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the cut-out of the lines at the scan’s full size; the stroke between “1831” and “32” is about as wide as a figure and longer than the hyphens the page sets inside words, so the reader was right and the passage is now built with the dash between two figures (“1831–32”), listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "winter of 1831-32, I find",
+        "picture_has": "winter of 1831–32, I find",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The mark between 1831 and 32 is a short dash about as wide as one of the figures, longer than the hyphens this book sets inside words (Black-cap, wood-piles, cup-shaped in the other cut-outs); the words have a hyphen. Not certain: there is no hyphen in this cut-out to measure it against, and I judged its length by eye. All else agrees.",
+      "words": "On referring to my journals, written in the Floridas, in the winter of 1831-32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February.",
+      "then": "corrected: looked at on the cut-out of the lines at the scan’s full size; the stroke between “1831” and “32” is about as wide as a figure and longer than the hyphens the page sets inside words, so the reader was right and the passage is now built with the dash between two figures (“1831–32”), listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All words, the five commas and the final full stop agree. One mark not certain: the dash between '1831' and '32' is a short horizontal stroke about as wide as one figure, which looks like the en dash the words have, but at this size I cannot rule out that the print has a plain hyphen there. The cut-out also shows 'number met with there at that season.' before the first word given; not compared.",
+       "words": "On referring to my journals, written in the Floridas, in the winter of 1831–32, I find that they are mentioned as being much more abundant than in the Carolinas, and as breeding in the swamps as early as the middle of February."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 387,
+   "page": "153",
+   "lines": [
+    [
+     387,
+     38
+    ],
+    [
+     387,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 387,
+     "page": "153",
+     "text_layer": "The Carolina Titmouse breeds in the holes abandoned by the Brownheaded Nuthatch; but I have not yet examined either its eggs or its nest, having at first carelessly supposed the bird to be identical with the northern species, as my predecessors had done.",
+     "text": "The Carolina Titmouse breeds in the holes abandoned by the Brown-headed Nuthatch; but I have not yet examined either its eggs or its nest, having at first carelessly supposed the bird to be identical with the northern species, as my predecessors had done.",
+     "differences": [
+      {
+       "text_layer": "Brownheaded",
+       "scan": "Brown-headed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n274/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
+   "lines": [
+    [
+     388,
+     2
+    ],
+    [
+     388,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "I have named it so, partly because it occurs in Carolina, and partly because I was desirous of manifesting my gratitude towards the citizens of that State, who by their hospitality and polite attention have so much contributed to my comfort and happiness, whenever it has been my good fortune to be among them.",
+     "text": "I have named it so, partly because it occurs in Carolina, and partly because I was desirous of manifesting my gratitude towards the citizens of that State, who by their hospitality and polite attention have so much contributed to my comfort and happiness, whenever it has been my good fortune to be among them.",
      "differences": []
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
    ],
    "cut": {
     "start": false,
@@ -171,45 +515,85 @@
    }
   },
   {
-   "id": "len",
-   "kind": "number",
-   "volume": "coues1903-1",
-   "leaf": 327,
-   "page": "271",
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
    "lines": [
     [
-     327,
-     17
+     388,
+     7
     ],
     [
-     327,
-     17
+     388,
+     10
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 327,
-     "page": "271",
-     "text_layer": "Length about 4.50",
-     "text": "Length about 4.50",
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "A nest was presented to me by Dr. Bacuman, who found it in a hollow stump, at the height of about four feet from the ground, is cup-shaped, two inches in diameter at the mouth internally, three externally, its depth two inches.",
+     "text": "A nest was presented to me by Dr. Bachman, who found it in a hollow stump, at the height of about four feet from the ground, is cup-shaped, two inches in diameter at the mouth internally, three externally, its depth two inches.",
+     "differences": [
+      {
+       "text_layer": "Bacuman",
+       "scan": "Bachman"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
+   "lines": [
+    [
+     388,
+     10
+    ],
+    [
+     388,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "It is composed of fine wool, cotton, and a few fibres of plants, felted together so as to be of uniform thickness throughout. The eggs are pure white.",
+     "text": "It is composed of fine wool, cotton, and a few fibres of plants, felted together so as to be of uniform thickness throughout. The eggs are pure white.",
      "differences": []
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
    ],
-   "label": "Length",
-   "value": "4.50",
-   "unit": "inches",
-   "qualifier": "about",
-   "conversion": {
-    "unit": "cm",
-    "factor": 2.54,
-    "decimals": 1,
-    "value": "11.4",
-    "how": "1 inch = 2.54 cm"
+   "cut": {
+    "start": false,
+    "end": false
    },
    "checks": {
     "words_script": "proved",
@@ -218,51 +602,224 @@
    }
   },
   {
-   "id": "range",
+   "id": "look1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 327,
-   "page": "271",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
    "lines": [
     [
-     327,
-     17
+     388,
+     26
     ],
     [
-     327,
-     18
+     388,
+     33
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 327,
-     "page": "271",
-     "text_layer": "S.Atlantic and Gulf States; X. to New Jersey, Illinois, and Missouri.",
-     "text": "S. Atlantic and Gulf States; N. to New Jersey, Illinois, and Missouri.",
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat . and fore neck. Between these patches of black, there is a band of greyishwhite, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted.",
+     "text": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat and fore neck. Between these patches of black, there is a band of greyish-white, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted.",
      "differences": [
       {
-       "text_layer": "S.Atlantic",
-       "scan": "S. Atlantic"
+       "text_layer": "throat . and",
+       "scan": "throat and"
       },
       {
-       "text_layer": "X. to",
-       "scan": "N. to"
+       "text_layer": "greyishwhite",
+       "scan": "greyish-white"
       }
      ]
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
    ],
    "cut": {
-    "start": true,
+    "start": false,
     "end": false
    },
    "checks": {
     "words_script": "proved",
     "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the cut-out of the lines at the scan’s full size; “greyish-” ends a line and “white,” begins the next, and the same word stands as “greyish-white” inside a line four lines lower, so the reader was right and the pick now has the fix that gives the word its hyphen back; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "a band of greyishwhite, from",
+        "picture_has": "a band of greyish-/white, from (greyish- ends the line, white, begins the next)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The words give greyishwhite as one unhyphened word. In the print it stands across a line end, greyish-/white, which by the rule for line ends would be one word; but four lines lower in this same cut-out the same compound is printed inside a line as greyish-white with its hyphen (and so are greyish-blue, bluish-grey, ash-grey), so the hyphen is the word's own and the words leave it out here. Reported as a difference for that reason; at this one spot the picture alone cannot prove it. The comma after white is a little blotted but reads as a comma. All else agrees.",
+      "words": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat and fore neck. Between these patches of black, there is a band of greyishwhite, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted.",
+      "then": "corrected: looked at on the cut-out of the lines at the scan’s full size; “greyish-” ends a line and “white,” begins the next, and the same word stands as “greyish-white” inside a line four lines lower, so the reader was right and the pick now has the fix that gives the word its hyphen back; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All eight lines agree with the words in letters, hyphens, commas and full stops. 'greyish-' ends the third line and 'white,' begins the fourth, so the print itself cannot show whether that hyphen belongs to the word or to the line end; the same compound is printed 'greyish-white' with a hyphen inside the seventh line, as the words have it. The 's' of 'patches' (third line) is slightly broken but reads as 's'. A small speck stands in the margin well to the right of 'throat' at the end of the second line; it looks like a spot on the paper, not a full stop.",
+       "words": "Bill black. Iris dark brown. Feet bluish-grey. The whole upper part of the head and the hind neck pure black, as is a large patch on the throat and fore neck. Between these patches of black, there is a band of greyish-white, from the base of the bill down the side of the neck, becoming broader and greyer behind. Back and wing-coverts ash-grey, tinged with brown. Quills brown, margined with greyish-blue, as is the tail, which is more tinged with grey. Lower parts greyish-white, tinged with brown, the sides more deeply tinted."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
+   "lines": [
+    [
+     388,
+     34
+    ],
+    [
+     388,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "Length 4} inches",
+     "text": "Length 4¼ inches",
+     "differences": [
+      {
+       "text_layer": "4}",
+       "scan": "4¼"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
+   ],
+   "label": "Length, adult male",
+   "value": "4¼",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
+   "lines": [
+    [
+     388,
+     34
+    ],
+    [
+     388,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "Length 4} inches",
+     "text": "Length 4¼ inches",
+     "differences": [
+      {
+       "text_layer": "4}",
+       "scan": "4¼"
+      }
+     ]
+    },
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "extent of wings 6",
+     "text": "extent of wings 6",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "audubon1840-2",
+   "leaf": 388,
+   "page": "154",
+   "lines": [
+    [
+     388,
+     36
+    ],
+    [
+     388,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 388,
+     "page": "154",
+     "text_layer": "Adult Female. The female is similar to the male, but somewhat fainter in its tints.",
+     "text": "Adult Female. The female is similar to the male, but somewhat fainter in its tints.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr02audu/page/n275/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
     "words_second_reading": "read against the picture a second time; the same"
    }
   }
@@ -271,10 +828,21 @@
   "new_layout": {
    "all": {
     "items": [
+     "habits1",
+     "habitat2",
+     "voice1",
+     "habits2",
+     "voice2",
+     "winter1",
      "nest1",
-     "smaller",
-     "len",
-     "range"
+     "nest2",
+     "name1",
+     "size1",
+     "lining1",
+     "look1",
+     "number1",
+     "number2",
+     "female1"
     ]
    }
   }
@@ -282,21 +850,210 @@
  "left_out": [],
  "dropped": [
   {
-   "item": "size1",
-   "leaf": 327,
+   "item": "range1",
+   "leaf": 382,
    "parts": [
     [
-     "Length about 4.50;",
-     "and Missouri."
+     "Indeed, I never",
+     "just procured."
     ]
    ],
    "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 387,
+   "parts": [
+    [
+     "The large size",
+     "struck me."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 387,
+   "parts": [
+    [
+     "On my return",
+     "of Mexico."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 387,
+   "parts": [
+    "We both went to the woods, and procured some specimens."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 387,
+   "parts": [
+    [
+     "I wrote to several",
+     "of Baltimore."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 387,
+   "parts": [
+    [
+     "The parent birds",
+     "the farmers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 387,
+   "parts": [
+    [
+     "My friend Jonn",
+     "that season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 388,
+   "parts": [
+    "Biog., vol. ii. p. 341; vol. v. p. 474."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 388,
+   "parts": [
+    [
+     "Feet of ordinary",
+     "arched, acute."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 393,
+   "parts": [
+    [
+     "The supple jack",
+     "Southern States."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 393,
+   "parts": [
+    [
+     "Its slender stem",
+     "hundred pounds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 393,
+   "parts": [
+    [
+     "Nothing ever gave",
+     "its habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 393,
+   "parts": [
+    [
+     "I had frequently",
+     "seeing it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 393,
+   "parts": [
+    [
+     "On the 18th of",
+     "five miles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 393,
+   "parts": [
+    [
+     "Having traversed an",
+     "our fortune."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 393,
+   "parts": [
+    [
+     "This I managed",
+     "Canada Titmouse."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 393,
+   "parts": [
+    "One had been shot, anda nest had been found."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 388,
+   "parts": [
+    [
+     "Length 4} inches,",
+     "tarsus $3."
+    ]
+   ],
+   "why": "the line of measures holds twelfths the text layer garbles; its length and its extent of wings are kept as number1 and number2"
   }
  ],
  "uses": [
+  "habits1",
+  "habitat2",
+  "voice1",
+  "habits2",
+  "voice2",
+  "winter1",
   "nest1",
-  "smaller",
-  "len",
-  "range"
+  "nest2",
+  "name1",
+  "size1",
+  "lining1",
+  "look1",
+  "number1",
+  "number2",
+  "female1"
  ]
 }

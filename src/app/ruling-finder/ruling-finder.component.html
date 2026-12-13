@@ -5,7 +5,7 @@
   </button>
 </div>
 
-<mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
+<mat-form-field appearance="fill" class="finder-field">
   <mat-label appWords="Ask a rules question"></mat-label>
   <!-- The address follows the typing a moment late. Leaving the box brings it up to date at once, so
   that a link followed straight after the last letter leaves the whole question behind it. -->
@@ -56,7 +56,7 @@ as leaving it too. -->
       @if (group.card; as card) {
         <p class="card-page" [appSentence]="group.line.words" [fill]="group.line.fill">
           <ng-template appPart="card">
-            <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
+            <a class="card-link" appCount="card-link"
               routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
           </ng-template>
         </p>
@@ -74,7 +74,7 @@ as leaving it too. -->
                     <span [appEnglish]="rulingTexts.headingInEnglish(entry.name)" [innerHTML]="rulingTexts.heading(entry.name) | iconize"></span>
                   } @else {
                     @for (card of entry.cards; track card.id) {
-                      <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
+                      <a class="card-link" appCount="card-link"
                         routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                     }
                   }
@@ -82,7 +82,7 @@ as leaving it too. -->
                 <!-- The source as the card's dialog gives it: a link out, or a note where it is a
                 rulebook, with the name the dialog gives it. -->
                 @if (entry.source.startsWith('http')) {
-                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id" appCount="link-source"
+                  <a class="source" appCount="link-source" countOf="ruling"
                     [href]="entry.source" target="_blank" rel="noopener noreferrer"
                     appLabel="Ruling source: {source}" [fill]="{ source: entry.source | rulingSource }">
                     <mat-icon svgIcon="externalLink"></mat-icon>
@@ -93,8 +93,8 @@ as leaving it too. -->
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </span>
                 }
-                <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
-                <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
+                <!-- What the text is. -->
+                <app-ruling-note class="in-row" [ruling]="entry"></app-ruling-note>
               </div>
               <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(entry.text)" [innerHTML]="rulingTexts.text(entry.text) | iconize | safe" appLinkWatcher></div>
               <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
@@ -105,7 +105,7 @@ as leaving it too. -->
                 <div class="ruling-cards">
                   <span class="label" appWords="Applies to" after=":"></span>
                   @for (card of shownCards(entry); track card.id) {
-                    <a class="card-link" appAnalyticsEvent="Ruling card link" appCount="card-link" [eventLabel]="cardName(card)"
+                    <a class="card-link" appCount="card-link"
                       routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize" [appEnglish]="nameInEnglish(card)"></a>
                   }
                   @if (entry.cards.length > CARD_LIMIT) {
@@ -128,7 +128,7 @@ as leaving it too. -->
       <!-- The examples are questions to the rulings, which are English: they are asked as written. -->
       <ul class="examples">
         @for (example of examples; track example) {
-          <li><button type="button" appEnglish (click)="ask(example, box)">{{ example }}</button></li>
+          <li><button type="button" appEnglish appCount="rulings-example" (click)="ask(example, box)">{{ example }}</button></li>
         }
       </ul>
     </div>

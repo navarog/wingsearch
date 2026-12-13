@@ -4,8 +4,6 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, firstValueFrom, of } from 'rxjs'
-import { AnalyticsEventDirective } from '../analytics-event.directive'
-import { AnalyticsService } from '../analytics.service'
 import { IconizePipe } from '../iconize.pipe'
 import { TranslatePipe } from '../translate.pipe'
 import { initialState } from '../store/app.reducer'
@@ -344,22 +342,19 @@ describe('CommunityArtService', () => {
 describe('FanArtComponent', () => {
   let fixture: ComponentFixture<FanArtComponent>
   let store: MockStore
-  let sent: jasmine.Spy
 
   const state = (more: object = {}) => ({ app: { translatedContent: {}, language: 'en', assetPack: 'silhouette', ...more } })
 
   // `players` is what the file answers with; with `null` the file is fetched, by the service itself.
   const configure = (players: Observable<CommunityArt | null> | null = of(EMPTY), assetPack = 'silhouette') => {
-    sent = jasmine.createSpy('sendEvent')
     TestBed.configureTestingModule({
-      declarations: [FanArtComponent, IconizePipe, TranslatePipe, AnalyticsEventDirective],
+      declarations: [FanArtComponent, IconizePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: state({ assetPack }) }),
         TranslatePipe,
         provideHttpClient(),
         provideHttpClientTesting(),
         ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
-        { provide: AnalyticsService, useValue: { sendEvent: sent } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -976,20 +971,6 @@ describe('FanArtComponent', () => {
       expect(el.querySelector<HTMLImageElement>('.piece img').alt).toBe('Eichelspecht, fan art by Robbie')
     })
 
-    it('counts nothing when it is pressed', () => {
-      configure(of(pack([WIGEON])))
-      const el = show(WIGEON)
-      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('a'))
-      expect(links.length).toBe(3)
-
-      for (const link of links) {
-        // The press is heard by whatever listens on the link, and goes nowhere.
-        link.addEventListener('click', event => event.preventDefault())
-        link.click()
-      }
-      expect(sent).not.toHaveBeenCalled()
-      expect(el.querySelector('[appAnalyticsEvent]')).toBeNull()
-    })
   })
 
   describe('in the visitor\'s language', () => {

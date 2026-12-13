@@ -1,0 +1,493 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Audouin's Gull",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  8,
+  11,
+  9,
+  7,
+  3
+ ],
+ "card": 18,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   18
+  ],
+  [
+   -1,
+   -9,
+   7
+  ],
+  [
+   1,
+   -9,
+   128
+  ],
+  [
+   -4,
+   -8,
+   6
+  ],
+  [
+   -2,
+   -8,
+   76
+  ],
+  [
+   0,
+   -8,
+   2
+  ],
+  [
+   2,
+   -8,
+   23
+  ],
+  [
+   -5,
+   -7,
+   75
+  ],
+  [
+   -3,
+   -7,
+   141
+  ],
+  [
+   -1,
+   -7,
+   1419
+  ],
+  [
+   1,
+   -7,
+   78
+  ],
+  [
+   3,
+   -7,
+   3
+  ],
+  [
+   5,
+   -7,
+   13
+  ],
+  [
+   -10,
+   -6,
+   26
+  ],
+  [
+   -6,
+   -6,
+   1059
+  ],
+  [
+   -4,
+   -6,
+   35757
+  ],
+  [
+   -2,
+   -6,
+   64728
+  ],
+  [
+   0,
+   -6,
+   3208
+  ],
+  [
+   2,
+   -6,
+   1193
+  ],
+  [
+   4,
+   -6,
+   1004
+  ],
+  [
+   6,
+   -6,
+   218
+  ],
+  [
+   -9,
+   -5,
+   1
+  ],
+  [
+   -5,
+   -5,
+   9961
+  ],
+  [
+   -3,
+   -5,
+   16635
+  ],
+  [
+   -1,
+   -5,
+   45
+  ],
+  [
+   1,
+   -5,
+   798
+  ],
+  [
+   3,
+   -5,
+   191
+  ],
+  [
+   5,
+   -5,
+   657
+  ],
+  [
+   7,
+   -5,
+   11
+  ],
+  [
+   -8,
+   -4,
+   1
+  ],
+  [
+   -6,
+   -4,
+   1200
+  ],
+  [
+   6,
+   -4,
+   2
+  ],
+  [
+   -9,
+   -3,
+   2
+  ],
+  [
+   -7,
+   -3,
+   643
+  ],
+  [
+   -18,
+   -2,
+   37
+  ],
+  [
+   -8,
+   -2,
+   619
+  ],
+  [
+   -6,
+   -2,
+   310
+  ],
+  [
+   -17,
+   -1,
+   12
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 38,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "6N5PM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ichthyaetus audouinii"
+ ],
+ "records": 140307,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Ichthyaetus audouinii",
+ "slug": "audouins-gull",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    51186
+   ],
+   [
+    "Portugal (main part)",
+    11546
+   ],
+   [
+    "Balearic Islands",
+    8098
+   ],
+   [
+    "Morocco",
+    2723
+   ],
+   [
+    "Corsica",
+    860
+   ],
+   [
+    "Italy (main part)",
+    720
+   ],
+   [
+    "Western Sahara",
+    495
+   ],
+   [
+    "Turkey",
+    452
+   ],
+   [
+    "Senegal",
+    423
+   ],
+   [
+    "Greece",
+    366
+   ],
+   [
+    "Sardinia",
+    331
+   ],
+   [
+    "France (main part)",
+    261
+   ],
+   [
+    "Sicily",
+    172
+   ],
+   [
+    "The Gambia",
+    134
+   ],
+   [
+    "Algeria",
+    94
+   ],
+   [
+    "Cyprus",
+    86
+   ],
+   [
+    "Tunisia",
+    42
+   ],
+   [
+    "Switzerland",
+    37
+   ],
+   [
+    "Israel",
+    28
+   ],
+   [
+    "Canary Islands",
+    24
+   ],
+   [
+    "Poland",
+    21
+   ],
+   [
+    "Mauritania",
+    20
+   ],
+   [
+    "United Kingdom",
+    19
+   ],
+   [
+    "Croatia",
+    17
+   ],
+   [
+    "Romania",
+    11
+   ],
+   [
+    "Suriname",
+    10
+   ],
+   [
+    "Germany",
+    9
+   ],
+   [
+    "Hungary",
+    8
+   ],
+   [
+    "Bulgaria",
+    7
+   ],
+   [
+    "Trinidad (main part)",
+    7
+   ],
+   [
+    "Bosnia and Herzegovina",
+    6
+   ],
+   [
+    "Montenegro",
+    6
+   ],
+   [
+    "Austria",
+    5
+   ],
+   [
+    "Belgium",
+    3
+   ],
+   [
+    "Libya",
+    3
+   ],
+   [
+    "Netherlands (main part)",
+    3
+   ],
+   [
+    "Albania",
+    2
+   ],
+   [
+    "Egypt",
+    2
+   ],
+   [
+    "Guyana",
+    2
+   ],
+   [
+    "Cape Verde",
+    1
+   ],
+   [
+    "Denmark (main part)",
+    1
+   ],
+   [
+    "Guinea",
+    1
+   ]
+  ],
+  "records": 140307,
+  "sea": 62065,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 38 hexagons hold 140,307 records. Most records lie in Spain (main part) (36%), Portugal (main part) (8%) and the Balearic Islands (6%). 44% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (36%), Portugal (main part) (8%) and the Balearic Islands (6%). 44% lie at sea or on small islands the map does not name."
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a great mound. Plant matter rots inside it, and the heat of the rotting incubates the eggs.",
+   "key_sha256": "6bb4a2c1ebb8ecd597598ec0cde005ed66ca0dd37025fcc62c395192b5dbfcfc",
+   "note": "The grounds say it 'nests in […]'. 'Plant matter rots' is a plain rendering of the decomposing leaf litter.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "mound-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high a mound may get: 4.5 m",
+   "key_sha256": "1a0b77c4a3d12bda1b3ef0898c1cc1f09c854493deee8ffeef73c12e2a484195",
+   "note": "The grounds say the mounds 'may reach 4.5 […]'. The figure, the unit and the hedge 'may' are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "mound-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How wide it may get: 9 m",
+   "key_sha256": "d56418703172796117e30db582267cb3f37cd92ae348935352291eea2ae21d7d",
+   "note": "The grounds say the mounds may reach '9 m (30 […]'. 'Wide' is a fair plain word for diameter, and 'may' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a megapode, a small one of the family Megapodiidae. Other megapodes nest in mounds as well.",
+   "key_sha256": "3c1d373e05f88d5f1ca480c5a6c4e9f44f0c891259974e547b70040c345abf55",
+   "note": "The grounds say it 'is a small […]' and 'As with other […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of the Australian form of this bird. It promises that its habits “will be read with even greater interest” than those of Talegallus and Leipoa, novel and extraordinary as those may have seemed.",
+   "key_sha256": "db804b7a8493a565218e26a7318f3f6250d6c03d90bc22d8fe3386ce07fdd510",
+   "note": "Gould's 1865 Handbook, on the form tumulus, says 'novel and extraordinary as those of Talegallus and Leipoa may have been considered, this will be read with even greater interest'. 'This' is the account of its habits, so the line fairly renders it.",
+   "rests_on": [
+    "notes1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the ground and is as big as a farmyard chicken. It is dark in colour; its strong legs are orange, and a pointed crest stands at the back of its head.",
+   "key_sha256": "4adac901e904ccc6be01ec7be8eccc7449dc746b76ac080c9443b9e3b7ce6216",
+   "note": "The grounds say: 'terrestrial bird the […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes the Australian form: head and crest a very deep cinnamon-brown, back and wings cinnamon-brown, the back of the neck and all the underside very dark grey, legs and feet bright orange.",
+   "key_sha256": "1e76710e433e73311e24311010d232756ebc3d8133108494345fd0a91e4b73f6",
+   "note": "Gould 1865, p. 177, on tumulus, gives: 'Head and crest very deep cinnamon-brown; back of the neck and all the under surface very dark grey; back and wings cinnamon-brown; ... tarsi and feet bright orange'. Every part of the line matches.",
+   "rests_on": [
+    "size17",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that book, the Australian form is about as big as a hen pheasant.",
+   "key_sha256": "d748415a8e76c52e36d2234b5ba42b5f11e6c355e685acf1d11dfb087ec98189",
+   "note": "Gould 1865, on tumulus, says: 'The size of this bird is about that of a hen Pheasant'. The hedge 'about' is kept.",
+   "rests_on": [
+    "hen1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forest and scrub of several kinds are home to it.",
+   "key_sha256": "1fcb282dda55b23cd32b4a5510252f1e54f5d06b93076b89bbcbf6594074b3e8",
+   "note": "The grounds say: 'It utilises a […]'. 'Several kinds' is a fair rendering of 'a range'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the suburbs of Darwin it is plentiful in people’s gardens.",
+   "key_sha256": "aba53e43592dff0409684be24c9ea504565a18ec88317a56a7111f5ecffb9ecf",
+   "note": "The grounds say: 'It is prolific […]'. 'Plentiful in people's gardens' in the suburbs matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats seeds, fruit that has fallen to the ground, and invertebrates of the land, which are animals without a backbone.",
+   "key_sha256": "8ebd3f62585f5c9a94e7eb4c45accb728e260b67250919cc1f6f56a3b2a7018e",
+   "note": "The source says \"feeds on seeds […]\". The line only explains the term in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest mound is made of sand, fallen leaves and other loose litter.",
+   "key_sha256": "4eda663a358d8d8032b045962b862a9a0c187582408698596c28ad60b42a8413",
+   "note": "The source says \"mounds of sand […]\". \"Fallen leaves\" and \"loose litter\" are plainer words for the same things.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the mounds and keeping them up goes on all through the year.",
+   "key_sha256": "3660de6c0c5339df7ca68ef1987de0628b14d96d98acd1453d170604aaddb5e5",
+   "note": "The source says \"Construction and maintenance […]\". The line leaves out the sizes, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book knew the bird only from the Cobourg Peninsula on its north coast. New Guinea and the islands off the east coast, which the book also names, are not drawn; “About this map” says why.",
+   "key_sha256": "47cfad4042223615985268c414dfeb924283982883982abde69cbcf0f0ed4241",
+   "note": "The legend fills \"Australia (main part)\" from \"the whole of the Cobourg Peninsula on the north coast\". New Guinea and the islands off the east coast are listed as \"Named in the book, not drawn\". The \"only\" is carried by \"future research will doubtless require us to assign to it a much wider range\". What \"About this map\" says is not in the grounds and could not be checked.",
+   "rests_on": [
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the north of Australia, the south of New Guinea and many of the Lesser Sunda Islands.",
+   "key_sha256": "e89d908d87d0d720b23812823e709044ee9b9f5662f71e6a90bc350ed82d296c",
+   "note": "The source says \"native to many […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All over its range it has also spread to many small islands.",
+   "key_sha256": "8f88afdd20a00efa25eae08973b00025b8227f81d6a2c67cbfba1e16baa2e94d",
+   "note": "The source says \"has colonised many […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book knew the Australian form from the Cobourg Peninsula, on Australia’s north coast: it was rather numerous all over the peninsula.",
+   "key_sha256": "01742113cfdf432b763cfc31ec7cdc49ed308fadd854d19259593cca4ec4a746",
+   "note": "Gould's 1865 Handbook, of the form tumulus, says it is \"rather numerously spread over the whole of the Cobourg Peninsula on the north coast of the Australian continent\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book expected that later research would give it a much wider range, probably on many of the islands off the east coast.",
+   "key_sha256": "ddde1a133a163a01bceaa4fb9f20c20d9006921f440f7cd87116ca0632ef30ba",
+   "note": "The book says \"future research will doubtless require us to assign to it a much wider range, probably over many of the islands lying off the east coast\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All in all, its numbers seem to be holding steady.",
+   "key_sha256": "745fc53b3942b21eda44c3ce8c52e750ae2f9c98dd05cf92eb7c34d9cf062fe7",
+   "note": "The source says \"In general, populations […]\". \"All in all\" and \"seem\" keep both hedges.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People in Darwin have pet names for it: bush chook, bush chicken and bush turkey. The one heard most is bush boiby.",
+   "key_sha256": "2bd1aa4f72dc220dc0e8cd3793ef3025e5ae055e5e6727bd28664f55b45efc45",
+   "note": "The source says only that \"people refer to […]\" these names \"in suburban Darwin gardens\", with \"most commonly, the […]\". Calling them \"pet names\" suggests a fondness the source does not state.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book was not surprised that a species of Megapodius had been found in Australia: New Guinea and the islands near it, the book says, are “the great nursery” of this tribe of birds.",
+   "key_sha256": "567eac53ee2ceb1cc78c3f1eef30453266b7fa86bc7e7880b2589f099bac8ea2",
+   "note": "Gould 1865 says the find in Australia \"is no more than might have been expected\" since \"New Guinea and the adjacent islands are the great nursery of this extraordinary tribe of birds\". The line keeps the sense and the quoted words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are orange-footed megapode and, for short, scrubfowl.",
+   "key_sha256": "b2f46823d4fd80bac8743a3947e86d24d0e98077a6bc07ed712fa3a2713fd5fa",
+   "note": "The ground has \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kurrukurldanj is its name among the Kunwinjku, a people of the west of Arnhem Land in the north of Australia.",
+   "key_sha256": "6a1cdf6bc7c03b394851df785aef694ce3d2c1f723ce5f884f2d531f30e548bc",
+   "note": "The ground has \"The Kunwinjku people […]\".",
+   "rests_on": [
+    "wp:In_Aboriginal_language_and_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wodon is what people on Flores, in Indonesia, call it.",
+   "key_sha256": "692c5d6820f81b81fd06c68d49acd83326b74253073eca9265c16005f28bb169",
+   "note": "The ground has \"The people of […]\".",
+   "rests_on": [
+    "wp:In_Aboriginal_language_and_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives the Australian form a scientific name of its own, Megapodius tumulus, and calls it the Australian Megapode.",
+   "key_sha256": "481ac216df5c4419edc996ca8b4546ca93da06b4f4f13695145cb653f9bb7876",
+   "note": "Gould 1865, p. 167, has \"MEGAPODIUS TUMULUS, Gould. Australian Megapode.\", given for the form tumulus.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It notes two more names of its day: Oooregoorgā, used by Aborigines of the Cobourg Peninsula, and Jungle-fowl, used by the colonists of Port Essington.",
+   "key_sha256": "ad3f8018bff7f2e3f3dbcb23e3f7b1a3208ebbd8f703112e785c955fbb0b5f69",
+   "note": "Gould 1865, p. 167, has \"Oooregoorgā, Aborigines of the Cobourg Peninsula\" and \"Jungle-fowl, Colonists of Port Essington\".",
+   "rests_on": [
+    "native1",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies are not sorted alike by everyone. Some may be treated as species of their own, the Tanimbar scrubfowl among them.",
+   "key_sha256": "658ce6e5424e7a8494fd4361a326a0a2951fa798348afc0b21f4e1d357d9da4f",
+   "note": "The ground has \"Some of the […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Others may be put under a different species; one of them is sometimes counted with the dusky megapode.",
+   "key_sha256": "cc60b3545b653e951c2844a4ab2329999e7621239680b6593b6ee770501bca11",
+   "note": "The ground has \"other subspecies may […])\". The hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs are in a clutch. Read for it: Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence gives a number of eggs, and neither does its box, a list or a caption. Wikidata, item Q1047217, revision 2533950716: one “litter size”, 5.5, which is no whole number, so this page does not show it. Gould, 1865, vol. 2, pp. 167–177: the passages in hand give no number of eggs.",
+   "key_sha256": "35e7b6b196ad7fa2f0b4352456119da99f848ebd2971df44a6ff01947dfeeec8",
+   "note": "No sentence, box row, list item or caption of the article gives a number of eggs. Wikidata has only litter size 5.5, and the Gould passages in hand give none."
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q1047217, revision 2533950716: no wingspan. Gould, 1865, vol. 2, pp. 167–177: the passages in hand give no spread of the wings.",
+   "key_sha256": "18ed71982ae5998e1c884b69cf013fd8d35df7789da78fcf260ef098b38b6104",
+   "note": "The article gives no wingspan in its sentences, box, lists or caption. Wikidata has no P2050 statement, and the Gould passages give no spread of the wings."
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Orange-footed scrubfowl”, the revision of 23 November 2026: no sentence names a threat; one says that its numbers seem steady, which this page tells. Wikidata, item Q1047217, revision 2533950716: the status alone. Gould, 1865, vol. 2, pp. 167–177: the passages in hand name none.",
+   "key_sha256": "493ae3e2c7dbf13c74d9c2a80281472685d03507c8770bc4c9a690abdbff5dc7",
+   "note": "No sentence, list, table or box of the article names a threat. Conservation/p1/s1 says only \"populations seem to […] \"Least Concern\". Wikidata's statements and the book passages name no threat either."
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are sizes that a mound may reach.",
+   "key_sha256": "c5da9191d37eb36685afc4c294ad470039a894bc8588a60e983333fa45703cba",
+   "note": "Breeding/p1/s2: the mounds \"may reach 4.5 […]\". Both figures are sizes a mound may reach, hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s figures.",
+   "key_sha256": "01a0b70aa53beb37762317d8307dd440d7cd15fe770b10c10e3f900363449a41",
+   "note": "Both figures are Wikidata's P2067 statements: 888 gram (female, adult weight) and 129 gram (birth weight).",
+   "rests_on": [
+    "wd:P2067:3",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruit”. Both words are Wikipedia’s.",
+   "key_sha256": "5bea65510f822afc61cd71fd7bba7ca390de8352a535ac330cd148712a269aef",
+   "note": "The picture under \"fruit\" is delapouite/cherry. Diet/p1/s1 has both words: \"feeds on seeds […]\". The cherry picture itself was not read, so only its file name carries the note.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “New Guinea and the adjacent islands”, and the map does not draw it: the book names them as the nursery of the whole tribe of birds, not as a place of this bird; and New Guinea is an island that two lands share.",
+   "key_sha256": "d80a27fca983aa0307bb08cd03e6ef52695f0705624959dd90b7fa68252287ea",
+   "note": "The book does name New Guinea \"and the adjacent islands\" as \"the great nursery of this extraordinary tribe of birds\", not as this bird's range, so that part holds. But \"New Guinea is an island that two lands share\" is not in the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many of the islands lying off the east coast”, and the map does not draw it: a guess of the book’s about what later research would find (“probably”), and islands told only by the coast they lie off: no area of the map’s set has that name.",
+   "key_sha256": "bf2e256328ea6686a9f35af6c4173c9e1a07ce4e9fe83252bb10b25f7b0539a2",
+   "note": "The book says \"probably over many of the islands lying off the east coast\" of what \"future research will doubtless require\". That is a hedged guess, and the islands are named only by the coast they lie off.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865 that speaks of the Australian form alone. The mainland of Australia is filled whole, though the book names only the Cobourg Peninsula on the north coast, and the first line below only Australia’s north. Not drawn: the Lesser Sunda Islands (the map’s set has no area of that name, and the line does not say which of the islands), New Guinea (an island that two lands share), and Indonesia, which “Its names” mentions only for a word used on Flores (a name is not a place).",
+   "key_sha256": "f8b641ef6073dd517bd9b2582f8835c3b0600eab7d62332379610340935fb5ca",
+   "note": "Most of the note holds: the book is of 1865 and \"of the form tumulus\", the Cobourg Peninsula is \"on the north coast\", the lead says \"many islands in […]\", and Flores/Indonesia appears only for the name \"wodon\". But the claim that New Guinea is shared by two lands is not in the grounds.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "range2",
+    "wp:In_Aboriginal_language_and_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the whole of the Cobourg Peninsula on the north coast of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b078087b9ca27a6dbde09443f9032136b74c5fb2d4314cd384ecca0b3ab2c5ae",
+   "note": "\"rather numerously spread over the whole of the Cobourg Peninsula on the north coast of the Australian continent\" names Australia and says the bird is found there. It means only a part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "610ba664987f3855c5ffd8b3fce234a2398e7dcc07472a87020f211e9ebdb0ff",
+   "note": "Conservation/p1/s1 states only \"Least Concern\" and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mound builder",
+   "key_sha256": "3d067fea74206ebd2b99b155ad4e7e6c6d1d080268d44fc76a2c3aaa0571589d",
+   "note": "\"it nests in […]\" and \"Construction and maintenance […]\" carry the title \"The mound builder\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Breeding/p1/s1",
+    "notes1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "bdb602787847bc6869e7da3d440149a099a806898e01f03ab941db0b13cca283",
+   "note": "Wikidata gives mass 1.098 kilogram, marked male organism, with the role adult weight. That carries \"A grown male weighs\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "14ee9843ef23b76b4ad855d8beaeb991914d69ae59d30e091b1b96d9689f13e4",
+   "note": "The figure is Wikidata's: item Q1047217, mass 1.098 kilogram, with its stated source.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "c641cde28a50f319a93e53c2b4bda18c9fce060a7e0e67faf96af9f8cfbac42b",
+   "note": "Wikidata gives mass 888 gram, marked female organism, with the role adult weight. That carries \"A grown female weighs\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "8b74b967198d2a1f983f86f23fa009e953e20141c4d92733fcef4fda2a8c9851",
+   "note": "The figure is Wikidata's: item Q1047217, mass 888 gram, with its stated source.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female",
+   "key_sha256": "07e0730b2d4ba7c347a7d65286969a6f505c7d6ecf3e80dd25668ebcd6d769fe",
+   "note": "The row name \"A grown female\" matches Wikidata's \"female organism\" and \"adult weight\" for 888 gram.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "d985ef5089ff532d7b9c1dbbef20879789d14926bc8a23e24ddb560e11fe1c75",
+   "note": "Wikidata marks 129 gram with the role \"birth weight\", which the row name says plainly.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "74ea313b524f0d3c420fe6a276d2afe37d663005877f567c87f2b4750490c146",
+   "note": "Under the title stand weights and descriptions of size and colour: \"the size of […]\", \"dark-coloured\" and the 1865 plumage text. The title \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "size17",
+    "H:s",
+    "hen1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\". The words before it claim only that this is what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the gardens of Darwin’s suburbs, people have names of their own for it: bush chook, bush chicken and bush turkey. The one heard most is bush boiby.",
+   "key_sha256": "b5fd133e3aed407b8c8b11af057019c67ec678f2b79982dca9067c18b6f0fa7d",
+   "note": "The source says \"suburban Darwin gardens […]\". The line keeps these names and keeps \"most commonly\" for bush boiby.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “New Guinea and the adjacent islands”, and the map does not draw it: the book names them as the nursery of the whole tribe of birds, not as a place of this bird.",
+   "key_sha256": "2037c5d7a2d2a87f7e81f6c262331a7e9f02c8912ea028f5efd6101a8d51770e",
+   "note": "The book says \"New Guinea and the adjacent islands are the great nursery of this extraordinary tribe of birds\". That speaks of the whole tribe, not of this bird's range, so leaving it undrawn fits the words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865 that speaks of the Australian form alone. The mainland of Australia is filled whole, though the book names only the Cobourg Peninsula on the north coast, and the first line below only Australia’s north. Not drawn: the Lesser Sunda Islands and New Guinea (the map’s set has no area of either name, and the line names only many islands of the one and the south of the other), and Indonesia, which “Its names” mentions only for a word used on Flores (a name is not a place).",
+   "key_sha256": "e4c4d4391b9059555280726bda4fae86fdafa8b5298fb0f88b60ea276ed897aa",
+   "note": "Most of the note matches its grounds: \"of the form tumulus\", \"Lives: Australia (main part)\" against \"the whole of the Cobourg Peninsula\", \"many islands in […]\", and Flores named only for the word \"wodon\". But the claim that \"the map's set has no area of either name\" rests on a list of the map's areas that is not among the grounds, so it cannot be checked.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "range2",
+    "wp:In_Aboriginal_language_and_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 that speaks of the Australian form alone. The mainland of Australia is filled whole, though the book names only the Cobourg Peninsula on the north coast, and the first line below only Australia’s north. Not drawn: the Lesser Sunda Islands and New Guinea, of which the first line below names only parts (many islands of the one, the south of the other); and Indonesia, which “Its names” mentions only for a word used on Flores (a name is not a place).",
+   "key_sha256": "c31ac13229675e482ef81862df2196909235815cd6b01501cb20d489153cc99d",
+   "note": "The map's own words (\"Lives: Australia (main part)\"; New Guinea and the islands \"named in the book, not drawn\") match the note, as does Gould 1865 \"of the form tumulus\" naming only \"the whole of the Cobourg Peninsula on the north coast\". The first line names \"the north of Australia, the south of New Guinea and many of the Lesser Sunda Islands\", and Indonesia stands only in \"Wodon is what people on Flores, in Indonesia, call it\"; the grounds do not show that this line sits under \"Its names\" or that the first line comes first.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "range2",
+    "wp:lead/p1/s1",
+    "range2",
+    "range2",
+    "wp:In_Aboriginal_language_and_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Megapodius reinwardt",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "A cherry stands for “fruit”. Both words are Wikipedia’s.",
+   "key_sha256": "d63f1a61c834b3a1d526eca7f83b35347a10a8d18f332b5a255718719eaf59c8",
+   "note": "The sentence 'feeds on seeds […]' contains both 'seeds' and 'fruit'. The line says only that the cherry picture stands for 'fruit', not that the bird eats cherries, and dropping 'fallen' only leaves something out.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  }
+ ]
+}

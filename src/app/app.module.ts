@@ -8,14 +8,12 @@ import { MatButtonModule } from '@angular/material/button'
 import { MatCardModule } from '@angular/material/card'
 import { MatChipsModule } from '@angular/material/chips'
 import { MatDialogModule } from '@angular/material/dialog'
-import { MatExpansionModule } from '@angular/material/expansion'
 import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
 import { MAT_SELECT_CONFIG, MatSelectModule } from '@angular/material/select'
 import { MatTooltipModule } from '@angular/material/tooltip'
 import { ServiceWorkerModule } from '@angular/service-worker'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
 import { EffectsModule } from '@ngrx/effects'
 import { StoreModule } from '@ngrx/store'
@@ -35,10 +33,10 @@ import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.co
 import { BonusCardComponent } from './bonus-card/bonus-card.component'
 import { RulingCardComponent } from './ruling-card/ruling-card.component'
 import { IconizePipe } from './iconize.pipe'
-import { StatsComponent } from './stats/stats.component'
+import { FilterTileComponent } from './search/filter-tile/filter-tile.component'
+import { FilterRangeComponent } from './search/filter-range/filter-range.component'
+import { FilterChipsComponent } from './search/filter-chips/filter-chips.component'
 import { CookiesService } from './cookies.service'
-import { AnalyticsService } from './analytics.service'
-import { ConsentComponent } from './consent/consent.component'
 import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-detail.component'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
@@ -47,7 +45,7 @@ import { WordsModule } from './words.directive'
 import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
-import { AnalyticsEventDirective } from './analytics-event.directive'
+import { COUNTED_ERRORS, COUNTED_FILES } from './count-errors'
 import { CountShown } from './count-shown'
 import { CountDirective } from './count.directive'
 import { ApplinkDirective } from './applink.directive'
@@ -66,14 +64,17 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
+import { BandComponent } from './band/band.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
+import { ArtWantedComponent } from './art-wanted/art-wanted.component'
 import { CorrectPageComponent } from './bird-page-forms/correct-page.component'
 import { ProposePageComponent } from './bird-page-forms/propose-page.component'
 import { BirdSideComponent } from './bird-side/bird-side.component'
 import { BirdTextsNoteComponent } from './bird-side/bird-texts-note.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
+import { CardPageHeadComponent } from './bird-card/card-page-head/card-page-head.component'
 import { CardPageSignComponent } from './bird-card/card-page-sign/card-page-sign.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
@@ -95,14 +96,14 @@ import { SitePlatformLocation } from './browser-history'
     BonusCardComponent,
     RulingCardComponent,
     IconizePipe,
-    StatsComponent,
-    ConsentComponent,
+    FilterTileComponent,
+    FilterRangeComponent,
+    FilterChipsComponent,
     BirdCardDetailComponent,
     BonusCardDetailComponent,
     TranslatePipe,
     LanguageDialogComponent,
     AssetPackDialogComponent,
-    AnalyticsEventDirective,
     ApplinkDirective,
     PressToOpenDirective,
     RulingSourcePipe,
@@ -118,14 +119,17 @@ import { SitePlatformLocation } from './browser-history'
     SafePipe,
     SpeciesLinksComponent,
     DailyLinkComponent,
+    BandComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     FanArtComponent,
+    ArtWantedComponent,
     ProposePageComponent,
     CorrectPageComponent,
     BirdSideComponent,
     BirdTextsNoteComponent,
     CardPageBarComponent,
+    CardPageHeadComponent,
     CardPageSignComponent,
     CardTilesComponent,
     PackBeakComponent,
@@ -143,13 +147,11 @@ import { SitePlatformLocation } from './browser-history'
     MatCardModule,
     MatChipsModule,
     MatDialogModule,
-    MatExpansionModule,
     MatFormFieldModule,
     MatIconModule,
     MatInputModule,
     MatSelectModule,
     MatTooltipModule,
-    NgxSliderModule,
     ReactiveFormsModule,
     WordsModule,
     CountDirective,
@@ -160,11 +162,11 @@ import { SitePlatformLocation } from './browser-history'
     EffectsModule.forRoot([AppEffects]),
   ],
   providers: [
-    AnalyticsService,
     CookiesService,
     TranslatePipe,
     // HttpClientModule is gone; the effects layer fetches the i18n files with HttpClient.
-    provideHttpClient(),
+    provideHttpClient(COUNTED_FILES),
+    COUNTED_ERRORS,
     // A single-selection option gained a trailing checkmark in v15; v9 marked the selected one by
     // highlighting it alone. The language and asset-pack lists are already keyed by flag and
     // artwork, so the tick only crowded them.

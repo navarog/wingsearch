@@ -16,34 +16,52 @@ facts, Its names; then the links out and the sources. (G, T)
 
 - The **lead** is the page's own: the one thing the bird is known for, under a title of its own ("The
   dive", "The bill", "The acorn store", "The crossed bill").
-- A part has **two to four tiles**; Fun facts has two or three facts. A tile is one of: a line (with at most
+- A part has **one to four tiles**; Fun facts has one to three facts. A tile is one of: a line (with at most
   one smaller line under it), a figure or two, a ruler, a row of food pictures, the status, a block of
-  Wikipedia's own words. In Range the map counts as one tile. What the game card prints stands as a dashed
-  line beside the tiles and is not counted. (G, T)
+  Wikipedia's own words. In Range the map counts as one tile, and so does the note that stands in its
+  place; a line of the Range stands beside it, and the checker asks for one (section 10). What the game card prints stands as a dashed
+  line beside the tiles and is not counted: a part that would hold nothing but the card's line is no part,
+  and is left out (it then shows the line of section 6). Until 9 Dec 2026 a part had two tiles or more; a
+  part with one sourced fact now stands with that one. (G, T)
 - A part's heading is a heading (`h2`), one per part, and carries no sign (S5). A part may carry its own
   title ("Size and look", "Where it lives"); the row of names at the top lists the parts as titled and
   stays (S8). (T)
 - **The top bar of a page is only an "×" on the right.** (T)
 - Nesting shows the eggs in a clutch as a figure, a line on the eggs, a line on the nest, and the card's
-  nest type named as the card's. Conservation shows the status, the year of the source Wikidata names for
+  nest type named as the card's. A Nesting of one tile shows what there is: the clutch, or one line with
+  the note that no number of eggs was found; the card's nest type stands beside it. Conservation shows the status, the year of the source Wikidata names for
   it, what the status means, and that it was read from Wikidata alone. Range shows the map. (T)
-- A part with nothing sourced is **left out** (section 6). Two thin parts may stand as one under one of the
-  two places in the order.
+- A part with nothing sourced is not written, and the page says so in its place: the part's heading and one
+  fixed line (section 6). The Range and the Conservation part stand on every page, because each has words
+  of its own where its source has nothing (a note in the map's place, section 10; "Wikidata gives no status
+  with a reference", section 2). Two thin parts may stand as one under one of the two places in the order,
+  under a title of the page's own ("Where it lives" for the Range with what there is of the habitat); the
+  part that carries the other names it in the spec (`"with": ["habitat"]`), and no line is then shown for
+  the part so named (section 6). (G, T)
 - **A bird may come without a page in the first layout, and without a book** (ruled on 6 Dec 2026). Its
   page is then held to its card as the twenty are to theirs: the spec's bird is the card's scientific name,
   its name the card's English name, its address the name in small letters with hyphens. A page without a
   book is made from Wikipedia in this site's own words, from Wikidata and from the card; it shows no
   picture from a book, and its map is section 10's. (G, T)
-- **A page is not shown thin.** The thinnest of the twenty keeps 26 statements when its book's are taken
-  away. A page with fewer than 26 statements is not built: the generator ends with the words "SET ASIDE",
-  and the bird is listed with its count (`tools/batch_aside.py`), not shown. (G, T)
+- **A thin page is built and shown** (9 Dec 2026: a page with what there is beats no page). No number of
+  statements is asked of a page; until then a page had 26 or more, and a bird with fewer was set aside.
+  **The least a page must have** is the lead and one more part, each holding a statement that rests on a
+  pinned source: a sentence of the pinned article, a statement of the pinned item (the status read from
+  Wikidata counts), a passage of a book. What the game card prints does not count, and neither does a note
+  of what was looked for and not found, nor a line made of a row of a data set (section 2). For a page with less the generator ends with the words "SET ASIDE",
+  and the bird is listed (`tools/batch_aside.py`), not shown. Every rule on copied words, on a statement's
+  record and on its second reading holds for a thin page as for any other; a measure of copied words keeps
+  its number (a page whose article is short shows fewer of Wikipedia's own words, or none). (G, T)
 
 ## 2. Every line has its own source, in pinned bytes
 
-A page rests on four kinds of source and on nothing else. Every statement of a page has at least one line in
+A page rests on five kinds of source and on nothing else. Every statement of a page has at least one line in
 `FACTS.tsv`, with the source in the form that file had for the first layout's pages, and thirteen more columns
 for the new kinds (`part`, `source_kind`, `source_revision`, `licence`, `sentence_sha256`, `sentence_words`,
 the five columns of the measure of section 4, `shown_as`, `second_reader`).
+A line that rests on a row of a data set is kept in the same columns, and no column is added for it: its
+`source_kind` is `dataset`, its `kind` is `ds`, and its `entry` is the place of the cell,
+`ds:anage:<build>:<key>:<column>`.
 
 | Source | What a line may take from it | What the record keeps | Held |
 |---|---|---|---|
@@ -51,6 +69,7 @@ the five columns of the measure of section 4, `shown_as`, `second_reader`).
 | Wikipedia (CC BY-SA 4.0) | a fact, in our own short words; a figure with its unit, its span and its hedge; never a sentence, never a paragraph; its own words only as section 4 says | the article, the revision number, the place of the sentence (`wp:<section>/p<n>/s<n>`), **the SHA-256 of the sentence and the number of its words, not the sentence** (S9), the pinned file and its SHA-256, the licence | T: the sentence is read anew from the pinned revision at that place and must have the recorded hash; a figure must stand in it with its unit and its hedge |
 | Wikidata (CC0) | the value of a statement that carries a reference of its own, in Wikidata's own label | item, property, value, the reference as Wikidata gives it, the revision | G, T: the value stands in the pinned item with a reference |
 | The game card | what the card prints (the nest type), named as the card's | the site's own data file and its commit | T |
+| A row of an open data set (AnAge, CC BY 3.0) | the number of one cell, set into a fixed pattern of this site's words that names the data set; the cell's own number with every digit, in the column's unit, and after it in brackets the same number in a second unit where a fixed sum gives it; never a figure the cell does not hold, never a word the cells do not say | the data set, its release, the row's key and the column (`ds:anage:<build>:<key>:<column>`), the cell and the five cells that qualify it, each with its column, the archive and the member with their SHA-256, the licence | G, T: every recorded cell is read anew from the pinned archive and must be the cell at that place; the line must be what its pattern makes of its cells |
 
 - **Pinned** means: each file was fetched once, is listed in `build/tools/sections-sources.json` with its
   address, the time of the request, its bytes and its SHA-256, and the test refuses a file that is not the
@@ -102,6 +121,80 @@ the five columns of the measure of section 4, `shown_as`, `second_reader`).
 - **Nothing of the Cornell Lab's sites** is on a page but links: no text, no figure, no map, no picture. (T:
   their names stand only inside the links out.)
 
+**The fifth kind: a row of an open data set** (taken in on 9 Dec 2026). The data set is AnAge, the table of
+life-history figures that the Human Ageing Genomic Resources keep. Its rule, its pin, its readings and its own
+tests are the folder `build/dataset/`, which stands by itself; `build/dataset/README.md` says what each file is.
+At the points below, T is a test of that folder (`dataset/test_anage.py`, run with the pinned archive) or a test
+of the checker, which holds every such line of a page against the archive again.
+
+- **A data set is pinned** as every other source is: the address of the archive and of the page that offers it,
+  the time of each request, the bytes and the SHA-256 of the archive and of each member, the release's own name
+  and date, the licence with the page and the line that state it, and what the host asks as a credit. The pin is
+  a file of its own (`dataset/anage.pin.json`) and not a line of `tools/sections-sources.json`, because the
+  archive is no file of the build: it lies outside, and every tool is given its place (`ANAGE_ARCHIVE`). A tool
+  refuses an archive of which one byte is not the pinned one. (G, T) The archive is never handed over:
+  `build/tools/sections_handover.py` refuses a folder that holds it, or a file out of it, outside a folder
+  `sources`. (T)
+- **The place of a line is "release, key, column".** AnAge says of its keys: "As previously, the release of a new
+  build means that HAGRID numbers were reshuffled." So a line names the build it was read in, a pin of another
+  build refuses every line, and no line is carried from one build to the next: each is made again. (G, T)
+- **A bird's row** is the row of class Aves whose `Genus` and `Species` together are the bird's scientific name,
+  letter for letter. No row, no fact: a name of three words, a name that AnAge has under another genus and two
+  rows for one name give nothing. The row's common name is not looked at. (G, T)
+- **Six facts, each from the column that names it, each in one part:** the adult weight (`Adult weight (g)`) in
+  Its size; the longest life on record (`Maximum longevity (yrs)`) in Conservation (section 7); and in Nesting
+  the clutch (`Litter/Clutch size`), the incubation (`Gestation/Incubation (days)`), the clutches a year
+  (`Litters/Clutches per year`) and maturity (`Female maturity (days)`, `Male maturity (days)`). No other column
+  is read, and the part of each fact stands in one table of the rule (`dataset/anage_rule.py`, `FACTS`). (G, T)
+- **A line is a fixed pattern filled with the cell's own number.** Nobody writes it and nobody judges it: the
+  patterns are listed, letter for letter, in `dataset/anage-words-approved.txt`, and a test holds every line to its
+  pattern and its cells. The figure is the cell's number with every digit, in the column's unit. After it, in
+  brackets, the same number stands in a second unit where a fixed sum gives it, and nowhere else: whole years
+  where a number of days is a whole multiple of 365 ("730 days (2 years)"), and from 1,000 g kilograms to three
+  digits that count, with the word "about" ("38,925 g (about 38.9 kg)"). Nothing else is rounded, nothing else is
+  turned into another unit, and no span is made of one number. (T)
+- **Nothing is said that the cells do not say.** No "on average", no "usually"; a sex only where the column names
+  one. The longest life says "in the wild" or "in captivity" as `Specimen origin` does, and neither when that cell
+  says "unknown"; it says "at least" when `Sample size` is "tiny" or "small". (T)
+- **A row rated "low" or "questionable"** in `Data quality` gives no line at all. (G, T)
+- **A count with a fraction** (a clutch of 4.5) gives no line, as for Wikidata: it is by its look a mean, and the
+  file does not say so. (G, T)
+- **The record keeps the cells:** the fact's own cell and the five that qualify it, each with its column
+  (`Specimen origin`, `Sample size`, `Data quality`, `Source`, `References`). The test reads each of them anew
+  from the pinned archive. A `Source` cell that names a person ("…, pers. comm.") is kept as "a personal
+  communication": neither the record nor the page names the person. (T)
+- **A row's references are numbers of a list that this site does not hold.** The line stands as AnAge's own
+  figure, and the box behind its "i" says so: "AnAge cites the references for this entry by number. This site has
+  not read them." The box shows the cell with its column, the release and its licence, and links AnAge and the
+  licence; the list of sources names the release once, with who keeps it and with the holder of its copyright by
+  the name the host's page on its terms gives (the licence asks for the author's name where it is supplied, and
+  asks that a changed work says so: a figure in a second unit stands in brackets, and the line of the sources says
+  that this site worked it out); the top of the page names AnAge among
+  "Facts from". (T)
+- **How a page asks for such a line.** Its spec names the fact and gives no words:
+  `{"id": "anage-weight", "ds": "weight"}`, as a line of its own or as the smaller line under a line (section 1).
+  The generator refuses such a statement where it carries words, grounds or a hedge, where its id is not
+  `anage-<fact>`, in another part than the fact's, for a bird without a row, for a fact of which the rule makes
+  no line, and in a tile of another kind: no figure, bar or ruler is made of a number of the data set (section 8).
+  The lines of the data set do not count for the least a page must have (section 1): a part that holds
+  nothing but such a line is not the part that the least asks for beside the lead. (G)
+- **Section 3 for this kind:** a second reader reads each pattern once, and not each line. The reader is given
+  the pattern, the name of its column and ten lines drawn by a seed, each with the cells it is made of
+  (`dataset/anage_read.py hand`), and answers yes or no with a reason (`dataset/anage_read.py take`). The file
+  `dataset/anage-patterns-read.json` keeps the verdict with the SHA-256 of the pattern's words as they were
+  read: a pattern whose words have changed since is unread again. No page shows a line whose pattern has no
+  "true" on the words it has today. (R, T)
+- **Section 5 for this kind:** a figure of the data set stands only where the page has no figure of that kind
+  from a book, from Wikipedia or from Wikidata, and no sentence that states the thing in words. Where it cannot be
+  told whether the page has one, the line is held back as well: the generator refuses it and names what the page
+  has. Beside such a line a page keeps no note that a weight or a clutch was looked for and not found (section 6),
+  and in Nesting the data set's line of a clutch stands where the figure or the note would (section 1). (G, T)
+  The page's sentences are read for that with nets of words, and a net proves nothing: the writer who asks for
+  such a line reads the part of the page it stands in (section 12).
+- **No page that landed before 9 Dec 2026 shows such a line.** A page that has landed keeps its bytes; which of
+  those pages could take a line, and which figures of theirs differ from AnAge's, is listed for a person to read
+  and is decided line by line.
+
 ## 3. A second reader for every line of ours
 
 A script can tell that a sentence stands in a file. It cannot tell that our line says what the sentence says.
@@ -119,6 +212,10 @@ its grounds, the line is unread again. (R, T)
 The reader is a fresh model call with no tools and no memory of the writing; it is given the line, its
 grounds and the one question. A reader's doubt is not argued with: the line is written again until its
 grounds carry it, or it is dropped.
+
+A line that rests on a row of a data set (section 2) is not a line of ours in this sense: nobody wrote it. What
+is ours is its pattern, and each pattern is read once, with ten lines it makes; the line itself is held to its
+pattern and its cells by a test.
 
 What the readers caught on the seventeen new pages was of the same few kinds as on the three: a hedge lost
 ("often", "usually", "may", "can", "only", "estimated"), a thing added that the source does not name, a
@@ -203,11 +300,17 @@ disk, boxes and all, against every sentence of the pinned revision, cited or not
 - no paragraph has all its sentences on a page, a marked block counted (a word or two that head a list,
   shorter than five words, are no paragraph);
 - no text of a box, a note or the sources shares a run of five words with a sentence;
+- **a name in its own place is left out of these two measures, and nothing else is** (10 Dec 2026; two halves
+  had met it): the title of a book in a citation of that book, the article's title in a citation of the
+  article, and the card's name where the page prints it as the bird's name (at the head, and in the page's
+  title). Each is set by its source and by no writer, and an article that names the same book, or the bird,
+  shares those words by need. The same words anywhere else (a line, a note, a box, the citation of another
+  source) are measured as before, and so is everything else a citation holds;
 - **the words of Wikipedia's a page shows are few**: at most 80 words and at most 5% of the words of the
   article's text, counted twice: as the generator knows them (the block, the words under food pictures, the
   names in the map's legend, how figures are written), and in the page's own text (every word that stands in
   a row of five or more which a sentence of the article has too; a book's passage that meets one by chance
-  is counted as well). On a short article 5% is 20 to 40 words: the writer spends them on the figures that
+  is counted as well, the names of the point before in their places are not). On a short article 5% is 20 to 40 words: the writer spends them on the figures that
   matter and says the rest in a line.
 
 **How a reader is told which words are under which licence.** Three places, and they say the same:
@@ -252,12 +355,38 @@ in the box of …". Which stands on the face:
 
 Every disagreement met while writing a page is kept in its spec (`doubts`), with how it stands on the page.
 
+**A figure of a data set goes the narrower way** (section 2): it is not set beside a figure of the same kind
+from a book, from Wikipedia or from Wikidata, neither on the face nor behind an "i". Where the page has the
+figure, the data set's is not shown at all; a pair that differs is listed for a person to read.
+
 ## 6. When nothing sourced exists for a part
 
-The part is **left out**. No line stands in its place on the face of the page: not "No sourced note on
-nesting yet", and never a sentence that fills the gap. What was looked for and not found is said **once, in
-the sources**, each on a line of its own: "Looked for, and not found: a wingspan." Each has an "i", and the box
-behind it says what was read for it (the article's revision, the item's revision, the book's pages). (T)
+The part is **not written, and the page says so in the part's place**: the part's heading, and under it
+one fixed line, letter for letter:
+
+> Not written yet: no free source was found for this part.
+
+The line is one constant of the generator (`UNWRITTEN`) and one line of the approved labels, so that it
+goes to translation as every fixed label does. It says nothing of the bird. It carries no "i", it is no
+statement of the record and is not counted as one, and the part holds nothing else. The part's section
+carries the mark `data-unwritten="<part>"` and not the mark of a part that stands (`data-top`), so that a
+script can tell the two apart; the row of names at the top leads only to the parts that stand. The line
+stands once for each part of the one order that the page is without, never in a part that stands, and never
+for the Range or the Conservation part, which have words of their own (section 1). A part that stands as
+one with another under a title of the two (`"with"`, section 1) shows no line: what there is of it stands
+under that title, and the line's words would not be true of it. No page says of a missing part that it
+will come: no "TBD", no "coming soon", no other word of promise. (G, T)
+
+**After the line stands the link to the form on which anyone can propose the part.** The page itself
+does not write it: a page asks for nothing and links only to the listed hosts, and the site's frame adds
+the link by its own function. The section carries the form's file name for it
+(`data-propose="bird-page-correction.yml"`); the form's file name and its address stand in one constant of
+the generator (`PROPOSE`), and the address is written into no page. (G, T)
+
+What was looked for and not found is still said **once, in the sources**, each on a line of its own:
+"Looked for, and not found: a wingspan." Each has an "i", and the box behind it says what was read for it
+(the article's revision, the item's revision, the book's pages). These notes are of single things inside a
+part that stands (a weight, a wingspan, the number of eggs); the fixed line is of a whole part. (T)
 
 **"Not found" is said of the whole article, not of its sentences.** The reader of the article cuts its
 running text into sentences and cites nothing else; a weight that stands in a list of measurements or in a
@@ -279,20 +408,27 @@ list by whoever has the generator open, never by a writer. (G, T) The twenty use
 wingspan (four), threats (two). Two more kinds are the generator's own and stand where their part is: the
 **map** (section 10) and the **status** (section 2).
 
-Why left out, and not one honest line: a line "nothing on X yet" in the middle of a page reads as a promise
-and as a hole, on every page that has one, and a child reads it as a fact about the bird. In the sources it
-is what it is: an account of the search. A second reader checks each such note against the article, the
-item and the passages; the article is given whole, with its lists, tables, captions and box, and the reading
-is held to the SHA-256 of that text. (R)
+Why one line in the part's place, where until 9 Dec 2026 the part was left out. The reason for leaving it
+out was that a line "nothing on X yet" in the middle of a page reads as a promise and as a hole, and that a
+child reads it as a fact about the bird. That reason no longer decides, for three reasons. A page may now
+be thin (section 1), and a thin page that silently lacks most of its parts tells its reader nothing of
+what is missing or why. The line that stands now is not a sentence about the bird: it is the same on every
+page, it says only that the part is not written and that no free source was found, and it is followed by
+the way to propose the part. And its words were put to the owner of the site and stand as agreed. What the
+old reason still holds is the rest: no sentence fills a gap, nothing is promised, and the account of a
+search for a single thing stays in the sources. A second reader checks each "not found" note against the
+article, the item and the passages; the article is given whole, with its lists, tables, captions and box,
+and the reading is held to the SHA-256 of that text. (R)
 
 ## 7. Fun facts
 
-Two or three on a page. A fun fact is a fact from a source like any other line: it has its "i", its line in
+One to three on a page (until 9 Dec 2026 two or three). A fun fact is a fact from a source like any other line: it has its "i", its line in
 the record and a second reader's "true". It is picked by this rule, in this order:
 
 1. **True of this species**, and said so by the source. Not of its family, not of one continent's birds.
 2. **Surprising to someone who knows nothing of the bird**: a thing done, counted or dated that a reader
-   would repeat. A record ("the oldest known lived 19 years") is not, by itself.
+   would repeat. A record ("the oldest known lived 19 years") is not, by itself. So the longest life on
+   record that a data set lists (section 2) is no fun fact: it stands in Conservation.
 3. **Short**: one sentence of ours, at most one smaller line under it.
 4. **Not said elsewhere on the page.** What the bird is known for is the lead, not a fun fact.
 5. **A guess of an old writer is told as a guess**, with the writer's year, or left out.
@@ -468,6 +604,9 @@ measured in the browser on every page at every width from 320 to 1920 px, see `B
   where the words before the name tell (a part, an end, a hedge), and the reader holds each place chosen
   with its clause. That a land the writer left out should have been filled, no code and no reader sees.
 - That a "threats" note is true: the kind is the reader's alone (section 6).
+- That no sentence of a page states what a line of the data set states (section 2). The generator reads the
+  page's own statements with nets of words; a sentence in words no net has is found only by the writer who
+  asks for the line.
 
 ## 13. What changed since the three pages
 
@@ -513,7 +652,7 @@ listed in the report of that work, file by file and line by line; the rules it c
 
 | | Ruling or note | What the build does now |
 |---|---|---|
-| B1 | a bird without a book | a page from Wikipedia, Wikidata and the card; a map from sentences alone, or Range without a map; not shown thin (sections 1, 10) |
+| B1 | a bird without a book | a page from Wikipedia, Wikidata and the card; a map from sentences alone, or Range without a map; since 9 Dec 2026 shown also when it is thin (sections 1, 10) |
 | B5 | no status with a reference on Wikidata | a note in the status's place (section 2) |
 | N14 | the sheet for translation held a label its page does not show | the sheet is made from what the page shows; a test holds every row against its page |
 | N15 | "in the same sentence" (Lewin's Honeyeater) | "which stands beside it"; and "about half the bird's length" for "smaller than half", which the figures do not carry |
@@ -540,7 +679,7 @@ Sea-Eagle). What they showed that no rule held yet, and what holds it now:
 | An item's statement whose only reference is "imported from Wikimedia project" or a "Wikimedia import URL" | no source of its own (section 2): the value is not shown, and a status so referenced counts as "none with a reference" |
 | A statement whose value is a file (a range map, an image, a sound) | never shown: the file is someone else's, and nothing is read from a map of someone else's (section 10) |
 | The look in the held books found the bird's own heading, and under it a catalogue's entry: older names, plumage, measures, one line of where it is found | no account (section 1): the bird is written without a book, and its data file says which leaves were read and what stands there. A heading set as a numbered line ("3. Haliaetus pelagicus.") is now found by the look |
-| A page with fewer statements than 26 | not built (section 1); `tools/batch_aside.py` lists the bird and moves its spec out of the build |
+| A page with fewer statements than 26 | until 9 Dec 2026 not built. Now built and shown; a page with less than the least a page must have (section 1) is not built, and `tools/batch_aside.py` lists the bird and moves its spec out of the build |
 | A page that has landed must stay the bytes that landed while batches are added | `tools/batch_landed.py`: one list of hashes a half; the checker holds every landed page against it, and a half proves its own pages (`tools/batch_prove.sh`) |
 | "Two or three clutches" could not stand as a figure | the unit `clutches` |
 | A figure "per bird" whose sentence says "eagles", not "birds" | the unit `birds` is found in the sentence also as the plural of the last word of the bird's own name (`sections.unit_words`) |

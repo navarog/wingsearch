@@ -1,0 +1,724 @@
+{
+ "bird": "Psophodes olivaceus",
+ "slug": "eastern-whipbird",
+ "name": "Eastern Whipbird",
+ "sources": {
+  "wikipedia": "Eastern_whipbird",
+  "wikidata": "Q898027"
+ },
+ "why": [
+  "Both sources begin with the voice: the article has the long note that ends in a crack and gave the bird its name, and the 1865 book calls the bird renowned for that note. So the call is the lead, with the duet of male and female beside it.",
+  "The article is short (35 sentences), so the page is short too. Where the sources give numbers they are drawn: the weight of the article against Wikidata’s male and female on one ruler. The map shows how the knowledge grew: one state from the book of 1865, two more from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The whip-crack call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "First comes one long, drawn-out note, then a crack like a whip’s, then a few notes more. The bird’s common name comes from that crack.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Usually two birds make the call together, as a duet. The male sings the long note and the crack, and the female adds the notes that follow.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Males sound much the same all over the bird’s range. The females’ notes are reported to differ a great deal.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book calls the bird renowned for its singular note: loud and full, and ending sharply like a whip being cracked.",
+      "on": [
+       "voice1",
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "About how long",
+       "stat": {
+        "id": "len",
+        "fig": "26–30",
+        "unit": "cm",
+        "as": "26–30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "About how heavy",
+        "stat": {
+         "id": "weight",
+         "fig": "47–72",
+         "unit": "g",
+         "as": "47–72 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        },
+        "other": true
+       },
+       {
+        "label": "A grown female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s span. The other two are Wikidata’s weights."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A slim, olive-green bird whose head and breast are black. On its head is a small black crest, and on its cheek a white patch.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its belly is paler. The tail is long and dark olive green, with white at the tip.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The two sexes wear much the same feathers, but the male is a little larger.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is wet temperate forest, rainforest as well as wet sclerophyll forest, and generally it is close to water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book found it only in dense brushes, where it generally keeps in the midst of the densest foliage and among the thickest climbing plants.",
+      "on": [
+       "habits1",
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, the word of an 1865 book."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects, which it gets out of the leaf litter on the ground of the forest.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1865 book tells how: it scratches up the leaves and turns over small stones, and gets almost all its food from the ground.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       },
+       "also": {
+        "label": "An 1865 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs1",
+         "from": "said to lay two",
+         "to": "said to lay two"
+        }
+       }
+      },
+      {
+       "kicker": "How high the nest sits",
+       "stat": {
+        "id": "nest-h",
+        "fig": "3–4",
+        "unit": "m",
+        "as": "less than 3–4 m",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "q": "under"
+       }
+      },
+      {
+       "kicker": "Care for fledged young",
+       "stat": {
+        "id": "care-w",
+        "fig": "6",
+        "unit": "weeks",
+        "as": "6 weeks",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a loose bowl of sticks and twigs, lined with softer stuff such as grass, in a shrub or a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Breeding starts late in winter and lasts through spring; there may be several broods in the long season.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg is pale blue, spotted and splotched with a blackish colour, and measures 28 by 20 mm.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book had eggs that were greenish white, sparingly dotted with black and greyish black.",
+      "on": [
+       "eggs1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female sits on the eggs and keeps the nestlings warm. The male helps to feed them, and does more once the young have left the nest.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is generally a shy bird. People hear it far more often than they see it.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Early morning is when it calls most. It calls through the day as well, a little more around noon and at sunset.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "many parts of New South Wales",
+       "to": "many parts of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "those at Maitland, Manning, Illawarra",
+       "to": "those at Maitland, Manning, Illawarra"
+      },
+      "why": "places the book names for their brushes; no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the cedar-brushes of the Liverpool range",
+       "to": "the cedar-brushes of the Liverpool range"
+      },
+      "why": "a range of mountains, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "to which portion of the Australian continent",
+       "to": "it appears to be confined"
+      },
+      "why": "the book names the continent only to say that the bird appears to keep to one portion of it, New South Wales, which is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "All three states are filled whole, though the sources name parts of them. The brushes and the mountain range that the book names are not drawn; “About this map” lists them.",
+    "on": [
+     "voice1",
+     "habits1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Queensland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1865, Victoria and Queensland for a sentence of Wikipedia’s. The sources name parts: “many parts” of the first, the east of the second, the middle of the third and its wet tropics in the north, where Cooktown and Townsville lie. Australia is not filled whole: the sources name its east coast and these three states.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to Australia’s east coast. Its range begins in the east of Victoria and runs north as far as the middle of Queensland.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "North Queensland’s wet tropics, between Cooktown and Townsville, are home to a northern race. Some know it as the northern whipbird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book knew it from New South Wales alone: the bird, it says, appears to be confined to that part of Australia.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "At least one study found that it is a specialist in its choice of habitat, and that urbanisation, the growth of towns, threatens it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The book of 1865 found it very abundant in many parts of New South Wales.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its call is in the movies. Many films use recorded samples of it, The Dark Crystal (1982) and Bush Christmas (1983) among them.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On some of its eggs an 1865 book saw marks like writing: commas, small slanting dashes and “crooked Hebrew-like characters”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1801 John Latham described it twice by mistake, as two different species: working from early colonial pictures, he named a white-cheeked crow and a coachwhip flycatcher.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two names became common for it: stockwhip bird and coachwhip bird.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1865 book heads its account “Coach-whip-bird”, under the scientific name Psophodes crepitans.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Djou is an Aboriginal word for the bird, recorded by John Gould. It comes from the Hunter Region, a part of New South Wales.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus name, Psophodes, was made from a Greek word that means “noisy”. Its species name, olivaceus, comes from its olive colour.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Of all the sounds of the bush in eastern Australia the call is among the most distinctive, and in the forests there it is a familiar one.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; the lead’s title and first line already make the call the thing the bird is known for"
+  },
+  {
+   "say": "An 1865 book has the woods constantly ringing with the note, and says the bird also has a low inward song of considerable melody.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page ran long; the lead keeps the book’s words on the crack itself"
+  },
+  {
+   "say": "The eye is brown, the bill black and the feet blackish.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long, and the 1865 book gives the eye and the feet other colours (told in the doubts)"
+  },
+  {
+   "say": "An 1865 book says the sexes are much alike in colour, the female smaller and with more obscure plumage.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "it agrees with the article’s line on the two sexes; left out for length"
+  },
+  {
+   "say": "Young birds are olive-brown and duller, without the dark throat or the white stripes on the cheeks; the 1865 book has first-year birds much browner, soon changing to the adult plumage.",
+   "on": [
+    "wp:Description/p1/s6",
+    "young1"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "An 1865 book: the climbing plants it keeps to may twine through the tallest trees or make almost impenetrable masses near the ground; it visits both alike.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s dense brushes and thick foliage in one line"
+  },
+  {
+   "say": "Whipbirds are monogamous.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a hard word that the sentence does not explain, and it is said of whipbirds in general"
+  },
+  {
+   "say": "An 1865 book calls it a shy and recluse species that rarely exposes itself to view.",
+   "on": [
+    "habits2"
+   ],
+   "why": "it says what the article’s line on the shy bird says; left out for length"
+  },
+  {
+   "say": "The bird is divided into two subspecies.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the article does not name the two in a sentence; the line on the northern race tells what a child can picture"
+  },
+  {
+   "say": "An 1865 book names the dense brushes at Maitland, Manning and Illawarra, and the cedar-brushes of the Liverpool range.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a list of places of 1865; the box “About this map” lists them as places not drawn"
+  },
+  {
+   "say": "An 1865 book lists the name as Djou, of the Aborigines of New South Wales.",
+   "on": [
+    "range1"
+   ],
+   "why": "the article’s sentence says the same and more (who recorded it, and where)"
+  },
+  {
+   "say": "An 1865 book likens both the call and the way of feeding to those of a bird it calls the Menura, and says the places that suit the Menura and the Wattled Talegalla suit this bird too.",
+   "on": [
+    "voice2",
+    "food2",
+    "habits1"
+   ],
+   "why": "the sources in hand do not say which birds these old names stand for, so a child could not be told"
+  },
+  {
+   "say": "An 1865 book gives an egg as about an inch and an eighth long by thirteen-sixteenths of an inch broad, with the spots most numerous at the larger end.",
+   "on": [
+    "eggs1"
+   ],
+   "why": "the article’s measure in millimetres stands in the line on the egg; the book’s is in old units and says much the same"
+  },
+  {
+   "say": "An 1865 book describes the male feather by feather: three side feathers of the tail tipped white on each side, a white patch on the middle of the belly, eyes brownish red, feet reddish brown.",
+   "on": [
+    "size3"
+   ],
+   "why": "the look has its lines from the article; the book’s eye and feet differ from the article’s and are told in the doubts"
+  },
+  {
+   "say": "The family it belongs to has changed: some place it with the crows in a wide sense, others with the quail-thrushes, and a family of whipbirds and wedgebills has been proposed.",
+   "on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "a matter of classification, hard for a child of ten"
+  },
+  {
+   "say": "Vigors and Horsfield soon moved it into a new genus, Psophodes.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "Its names keeps to what the names mean"
+  },
+  {
+   "say": "Latham’s two scientific names of 1801 were Corvus olivaceus and Muscicapa crepitans.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the fun fact tells the story with the English names; the book’s crepitans stands under Its names"
+  },
+  {
+   "say": "Its colours are black and a dark olive green; the cheek patch is white and stands out, the crest black.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "said under Size and look from the fuller sentences of the description"
+  },
+  {
+   "say": "Wikidata gives 17 days for the eggs to hatch.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is a work this site links and never copies, so the page may not show it; the article gives no such figure"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Eastern whipbird”, the revision of 17 November 2026: no sentence gives one. Wikidata, item Q898027, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 312–314: the passages in hand give no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The names: the card says Eastern Whipbird; the 1865 book has the bird as Psophodes crepitans, the Coach-whip-bird. The article tells that Latham described the bird twice in 1801, once with the species name olivaceus and once with crepitans; the book uses the second, today’s name the first. The page says so under Its names and among the fun facts.",
+  "The range: the 1865 book thought the bird confined to New South Wales; the article has it from Victoria to Queensland. Both are on the page, each with its source, and the map shows the three states.",
+  "The eye and the feet: the article gives a brown iris and blackish feet; the 1865 book says the irides are brownish red and the feet reddish brown. Neither is on the face; both are among the candidates.",
+  "The eggs: the article has them pale blue with blackish marks, the 1865 book greenish white with black and greyish-black dots. Both are shown, each named.",
+  "The clutch: the article says two, the book that the bird is said to lay two, Wikidata 2 (from a paper on clutch sizes). They agree; the article’s is the figure, the book’s words stand under it, Wikidata’s is behind the “i”.",
+  "The weight: the article gives 47–72 g; Wikidata 68 g for a grown male and 57 g for a grown female, citing the Handbook of Australian, New Zealand and Antarctic Birds. Both lie inside the article’s span; all three stand on one ruler.",
+  "The length and the weight stand in the article after the word “some”, which the generator does not count as a hedge; the names over the two figures begin with “About” so that the hedge is not lost.",
+  "Days on the eggs: the article gives none. Wikidata’s 17 days cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The map, the book: New South Wales is filled whole for the book’s words on its many parts. The book’s places for the brushes (Maitland, Manning, Illawarra, the Liverpool range) are no areas of the map’s set and are not drawn. The continent, which the book names only to say that the bird keeps to one portion of it, is not filled.",
+  "The map, the article: Victoria and Queensland are filled whole by the clause “part” for the one sentence that gives the two ends of the range, the east of Victoria and the middle of Queensland. Both join New South Wales, so the clause “end” would fill them as well. Another sentence places a northern race in Queensland’s far north; the state is filled once. Australia is not filled whole, though two sentences name its east coast and its east: the sources name states, which the map has as areas of their own, so the states are filled and not the whole land.",
+  "The map, small areas: the Australian Capital Territory and the Jervis Bay Territory lie inside New South Wales as areas of their own in the map’s set. No source names them, and they are not filled.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3. The article names no Red List status; its one sentence with the word “threatened” reports a study on the growth of towns.",
+  "The food picture: the build has a beetle that a reader of pictures has held as a stand-in for “insects”; the word under it is the 1865 book’s, so that the few words of Wikipedia’s the page may show go to the figures."
+ ],
+ "status_read": []
+}

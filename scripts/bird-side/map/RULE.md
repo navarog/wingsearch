@@ -10,7 +10,7 @@ the files beside this note.
 |---|---|
 | `base.svg` | The land of the world, once: one colour, and the coast as its only line. No colour of a bird, no text. |
 | `areas.json` | 759 named areas. Each resolves to the paths of the base that it fills, and has an extent. |
-| `frames.json` | 1,136 frames. A frame is a box on the base. A map shows exactly one frame. |
+| `frames.json` | 1,142 frames. A frame is a box on the base. A map shows exactly one frame. |
 | `build-numbers.json` | The counts and sizes of the last build. |
 | `TEST-RED.txt` | The test run on two changed copies of the rule (red) and on the rule (green). |
 | `COUNTS.json` | What the rule gives for every area filled alone and for every pair of countries. |
@@ -148,7 +148,13 @@ lies in: `IN-AR` is the cell of Arunachal Pradesh (68,929 km²) and 13,993 km² 
 lies in Jammu and Kashmir but for 99 km² in India; `IN-LA` lies wholly in Jammu and Kashmir.
 
 A continent or sub-region holds the parts that Natural Earth puts there, part by part. So French Guiana
-counts for South America and not for Europe.
+counts for South America and not for Europe. Natural Earth files every part of Spain and of Portugal under
+“Southern Europe”, also the Canary Islands and Madeira (which it puts in Africa) and the Azores (which it puts
+in the open ocean). A sub-region does not follow it there: where the parts of a country all stand under one
+sub-region and under more than one continent, the sub-region holds the parts in the country's own continent
+and no other. So “Southern Europe” holds the main parts of Spain and of Portugal and the Balearic Islands,
+and not the three island groups; they are filled by their own ids, or with “Spain” and “Portugal” whole. No
+other sub-region changes by this: Spain and Portugal are the only countries it meets.
 
 An id that is not in the list is an error. A phrase of a source that fits no area is not drawn. It goes
 into the bird's list of words that are not drawn, with the reason.
@@ -173,7 +179,8 @@ east–west axis goes round: of the ways to lay the members out, the narrowest i
 | One per two neighbours that share a border (`pair-MEX-su-USB`) | 335 |
 | One per two sub-regions, or two continents, whose extents meet (`pair-sub-northern-africa-sub-southern-europe`) | 44 |
 | One per area of `borders.json` and the group of states that its state was in (`pair-B00-IN-region-northeast`, `pair-KAS-IN-region-north`) | 2 |
-| All | 1,136 |
+| One per small part of a country that stands apart from it alone in the sea, with that country (`land-su-NZC`, “New Zealand and Chatham Islands”) | 6 |
+| All | 1,142 |
 
 A frame is the extent of what it is made for (its `cut_for`), 6% more on every side, at least 14° of
 longitude wide, and grown until its width is between one and two times its height. 38 frames cross the cut.
@@ -185,8 +192,22 @@ round (12 would have been on the base of 4 December; not counted again): past th
 
 **The rule.** From the filled areas only their extent is taken: the box round all of them. Then:
 
+0. Where all that is filled lies in one small part of a country that stands apart from it alone in the sea, a
+   group of islands, the frame is the one cut for that part with its country: the Chatham Islands are drawn
+   with New Zealand's main islands, the Galapagos with Ecuador. Alone in a frame of their own such islands
+   cannot be placed by a reader. “Small” is at most 5% of the country's land; “apart” is outside the country's
+   own extent, and so near that the two together are at most 30° wide and high; “alone in the sea” is that the
+   frame cut for the part itself shows no other land. The 6 parts: the Galapagos; the Bonin Islands (Japan);
+   New Zealand's subantarctic islands and the Chatham Islands; the Azores; the Prince Edward Islands. A state
+   or a group of states that lies inside such a part gets the same frame. A part that is farther off (Hawaii,
+   Easter Island, Réunion) or larger (Ascension, French Guiana) keeps its own frame: with its country it would
+   be a map of an ocean. So does a part whose own frame shows other land, by which a reader can place it: 8
+   parts are small and near and keep their own frame for that (Bornholm, with the coasts of Sweden, Germany
+   and Poland; the Canary Islands and Madeira, with the coast of Morocco; Corsica, with France's and Italy's;
+   Nanseishoto, with Taiwan; Jejudo and Ulleungdo, with Korea's main part; Suqutra, with Somalia). Such a
+   frame is given to no other list of areas.
 1. The frame that was cut for exactly that extent, if the list has one. So an area filled alone gets the
-   frame made for it.
+   frame made for it (but for the parts of rule 0).
 2. Else the smallest frame that holds the extent, and whose own `cut_for` holds the middle of the extent:
    a frame must be about the place, not merely wide enough.
 3. Of frames of one size, the one whose middle is nearest the middle of the extent. Then the lesser id.
@@ -205,16 +226,19 @@ every filled area, or the frame is one of the world (`frame_words` in `map_rule.
 
 **What the rule gives, counted** (`COUNTS.json`, made by `map_count.py`):
 
-- Each of the 759 areas, filled alone: 726 get the frame cut for them under their own id; 8 a frame of the
-  same extent and the same name under another id; 19 a frame of the same extent under another name, a twin
-  (“Spain (main part)” gets “Spain”, “China” gets “People's Republic of China”, “Christmas Island” gets
-  “Australian Indian Ocean Territories”, “Chatham Islands (New Zealand)” gets “Chatham Islands Territory”); 6
-  get “The world with Antarctica” (the four areas of Antarctica and the two of the Seven seas). None gets a
-  neighbour's frame. The Bay of Plenty gets “Bay of Plenty”.
+- Each of the 759 areas, filled alone: 717 get the frame cut for them under their own id; 10 the frame of
+  their country with them (rule 0: the 6 parts and four areas inside them, as “Chatham Islands Territory”
+  and the Auckland Islands); 8 a frame of the same extent and the same name under another id; 18 a frame of
+  the same extent under another name, a twin (“Spain (main part)” gets “Spain”, “China” gets “People's
+  Republic of China”, “Christmas Island” gets “Australian Indian Ocean Territories”); 6 get “The world with
+  Antarctica” (the four areas of Antarctica and the two of the Seven seas). None gets a neighbour's frame.
+  The Bay of Plenty gets “Bay of Plenty”.
 - Each of the 28,920 pairs of countries: 11,554 get a frame of the world. 17,366 get a smaller frame: for
-  4,118 of them its name is true of both countries and is printed; for 13,248 it is not and the page prints
-  the edges only. By what the frame was cut for: two sub-regions 7,476, two continents 2,789, the Americas
-  1,861, a continent 1,901, a sub-region 1,712, two countries 1,220, a country 343, a part of a country 41,
+  4,048 of them its name is true of both countries and is printed; for 13,318 it is not and the page prints
+  the edges only (70 pairs of Spain or Portugal with a country of Southern Europe or of a sub-region beside it
+  went from the first number to the second when the island groups left “Southern Europe”: the frame is the
+  same, and its name is no longer true of Spain or Portugal whole, which hold islands outside it). By what
+  the frame was cut for: two sub-regions 7,476, two continents 2,789, the Americas 1,861, a continent 1,901, a sub-region 1,712, two countries 1,220, a country 343, a part of a country 41,
   two parts 15, a group of states 5, a state 3. A pair of countries taken at random is not a bird's range;
   the count shows what the rule does everywhere, not how often a bird will meet it.
 
@@ -409,12 +433,12 @@ On the rule as it is: 33 pass.
 13. **A frame can be cut for one side of what it shows.** Two lands across an ocean may get the frame of one
     of them with the other at its edge: the United Kingdom with the United States gets the frame cut for
     the Americas; Aruba with Andorra the same. The picture holds everything filled, and the page does not
-    print the name (13,248 of the 28,920 pairs of countries are so; `COUNTS.json` has twelve examples). A
+    print the name (13,318 of the 28,920 pairs of countries are so; `COUNTS.json` has twelve examples). A
     rule that knew which areas lie in which could do better, but then two ranges of one extent could get
     two frames, which the owner ruled out.
 14. A frame of two sub-regions follows Natural Earth's sub-regions, with its odd one (fault 2): “Melanesia”
     there holds the Chatham Islands, so its frames reach far south.
-15. Twins: 19 areas have the same extent as another area of another name and get that one's frame (list in
+15. Twins: 18 areas have the same extent as another area of another name and get that one's frame (list in
     `COUNTS.json`). The picture is the same; the name printed is the twin's, and it is true of the area
     (“Spain” for the main part of Spain).
 

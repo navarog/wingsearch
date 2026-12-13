@@ -1,0 +1,851 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Serinus serinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Of all the birds in the finch family, this one is the smallest. It is a close relative of the Atlantic canary.",
+   "key_sha256": "f2e936f98234a4da7e38802496e8e5d114aa18b594a957b8d9796f628409e54e",
+   "note": "The grounds say 'the smallest species […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is a lively bird, and often easy to see.",
+   "key_sha256": "fae1eef408da8c8aedc4886f080acb6aad78190c8d6e5b132569f1a5049351fb",
+   "note": "The grounds say 'an active and […]'. The line keeps the hedge 'often', and 'lively' is a plainer word for 'active'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "f94eb8e806e13413f446c276f3b95ec0e28e68d504b4b3ca85e1fd71ed29dfb9",
+   "note": "The grounds say '11–12 cm […]'. The number, unit and span match, and 'How long' names length correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its tail is short. Above, it is greyish green with dark streaks, and its rump is yellow.",
+   "key_sha256": "5ecf307099d2d77c0097efe7bdc8b90ec71b4f95bf43cba511f18ee50ad1caa4",
+   "note": "The grounds say 'short-tailed' and 'upper parts are […]'. The line carries both faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Heavy streaks also mark its yellow breast and its white belly.",
+   "key_sha256": "dac9ef0e53f7abbf10316b22837dd5904861e288b5504a1d7dc00175b7417645",
+   "note": "The grounds say 'The yellow breast […]', which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The male’s face and breast are a brighter yellow. He also has yellow bars on his wings and yellow sides to his tail.",
+   "key_sha256": "c7ea85f361d1e308054d785fbbbb64bf36f59cc9de927d167fb00745a9f3240e",
+   "note": "The grounds say 'The male has […]', which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book on British birds: in winter both sexes are duller, and the young of the first autumn show hardly any yellow.",
+   "key_sha256": "b3c89ed7b73c253d987d7ba333b891187128758a348552e52efbdcbff4707c46",
+   "note": "The source is Saunders, An Illustrated Manual of British Birds, 1899, so 'an 1899 book on British birds' is correct. The content keeps 'both sexes are duller' and 'hardly any yellow tint' of the young in their first autumn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "habl1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "For breeding it prefers open woods and farmed land, often where some conifers grow.",
+   "key_sha256": "f677c94528a085998d7bcea8b98356f0f977514e3ab54654ed9ff6739677938a",
+   "note": "The grounds say 'Open woodland and […]'. The line keeps the hedge 'often' and the word 'some'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "habl2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "An 1899 book on British birds says it is generally found at the foot of mountains that border the plains.",
+   "key_sha256": "880bb5f8ecff518588e316776e794c65bc295609f56f66513c4ca4c113550762",
+   "note": "In the book, 'generally at the foot of mountains skirting the plains' is said of the bird 'Southward', in the greater part of Europe. The line drops 'Southward', so it can be read as true of the bird everywhere. The kind of source and the year 1899 are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "food-a",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Seeds are its main food. In the breeding season it eats insects as well.",
+   "key_sha256": "6218874299d8ff1e19f9fb96e7a856bfb863fe0c3baa277fb9228ffac5a9adab",
+   "note": "The grounds say 'The food is […]'. The line keeps 'main' and limits the insects to the breeding season.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "food-ab",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book on British birds says its food is chiefly seeds of various kinds.",
+   "key_sha256": "2922757026d8803bc973fdabff81f752a73ab0a7a2cad30fc1327c1263569c95",
+   "note": "The 1899 Saunders manual says \"The food chiefly consists of various kinds of seeds.\" The year, the kind of book and the hedge \"chiefly\" all match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "food-b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Buds and seeds together make up most of what it eats.",
+   "key_sha256": "84b2bd6b4294722e1f34ecfb9c13911d1212c7f2b6a717e1c3f3d8e811689e62",
+   "note": "The source says \"Its diet consists […].\" \"Most of what it eats\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "21146f77d129491de160277417fcc49e9ff2787c734e2944383e7ff5a3d574d9",
+   "note": "The source says \"laying 3–5 eggs\". The figure and the span match, and the name of the figure fits.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "site1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The nest sits in a tree or a shrub.",
+   "key_sha256": "6063711406ff52d46c028fa7d6688dc0c28f2d92979fce337267609ce5845b78",
+   "note": "The source says \"It builds its […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "site1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book on British birds puts it in the fork of a tree, or about breast-high in a bush.",
+   "key_sha256": "e214159b8f1eccdbef08301d35743ad03c8ed8946e5ef5df240701fc15bdd4e1",
+   "note": "The 1899 manual says \"placed in the fork of some tree or about breast-high in a bush\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "made1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The 1899 book says the nest is built of fine roots, grass stalks, lichens and grey moss, and lined with softer stuff.",
+   "key_sha256": "13e6e11632d8521ec98d5130ff015acd74fe89f821674a7f97545619fccbf2ef",
+   "note": "The manual says \"built of fine roots, bents, lichens and grey moss, with a lining of softer materials\". \"Grass stalks\" is a fair plainer word for \"bents\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "eggs-look",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The eggs are pale greenish-white, with light red-brown spots and a few darker blotches, the 1899 book says.",
+   "key_sha256": "e9d2f77ee5b6492698562a92d66db1e09521ad8b73e2051d48b5d829b8f5692e",
+   "note": "The manual says \"pale greenish-white, with light reddish-brown spots and a few darker blotches\". The line leaves out the egg count and the measurements, which is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its song is a buzzing trill. In the countries around the Mediterranean it is a very familiar sound.",
+   "key_sha256": "c4f3f9d428bb5bf1c581f87cb6e3070850a0404be86c15354d6794c7a994d96b",
+   "note": "The source says \"a buzzing trill […]\", which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Away from the breeding season it gathers in flocks, and now and then other finches are mixed in.",
+   "key_sha256": "0502050312b7716eb241352faa2a3ffb5df9faf51c53590f82b86b6cfb5fe7d6",
+   "note": "The source says \"forms flocks outside […]\". \"Now and then\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "8156e6a37991d6f806db666fc309db2dc161cba591b428e6c1632d4c99bafc01",
+   "note": "Wikidata gives \"diel cycle: diurnality\", which means active by day.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Turkey is filled whole for the book’s Asia Minor, an older name for the greater part of that land. Europe is not filled as a continent for the book: it says the greater part, and by its own words the bird only visited Holland and the British shores. The book’s Sinai, Egypt, Schleswig, Heligoland and United States fill nothing either.",
+   "key_sha256": "3fa34fb4305d04bafbb5dd42690d8f63a874f2f4f34cf886c25ad41d515bcf46",
+   "note": "Turkey for 'Asia Minor … resident' fits T4/T5, and Sinai, Schleswig, Heligoland and the United States are rightly not drawn. But the book never says the bird 'only visited Holland and the British shores': it also gives a breeding range to Darmstadt and the Rhine and Moselle. Saying 'the book's … Egypt … fill nothing' is also unclear, since Egypt is filled within Northern Africa (T13) for Wikipedia's words.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its breeding lands are the south and the middle of Europe, and North Africa as well.",
+   "key_sha256": "9606fbb53f82d895cb8415f2ffd1698f5d652794c04eb267a7746876fae38bb8",
+   "note": "'It breeds across […]' carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Birds of the south and of the Atlantic coast mostly stay all year. Those that breed in the north spend the winter further south, still within Europe.",
+   "key_sha256": "f2afe351aaf4ddf7d11a699aba84dca6835f7da96fd987699d41051608fbfb32",
+   "note": "'largely resident' is kept as 'mostly stay all year', and 'northern breeders migrate […]' is matched.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Further south, an 1899 book on British birds says, it is found through the greater part of Europe and on both sides of the Mediterranean. In Asia Minor, the book says, it stays all year and is extremely common.",
+   "key_sha256": "1f44a75aad20dc3d25034ad42fb33d22f0a4bd3eb762df72823ea31ca9f2bd62",
+   "note": "'Southward … throughout the greater part of Europe, and on both sides of the Mediterranean; in Asia Minor it is resident and extremely abundant' matches, and so do the 1899 manual of British birds and its hedges.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It had also been traced to Sinai and Egypt, the book adds.",
+   "key_sha256": "5ff43d42b221dc73269b1803fd10d196d27c5a45265ce1f4dde523c233e8c119",
+   "note": "'it has been traced to Sinai and Egypt' matches.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book says the Serin then bred no further from Britain than Luxemburg, and was probably a true visitor to British shores.",
+   "key_sha256": "589c42e4cce4a24ada73376917c3ce43a253e014ec97e72a95a9311079f8cf76",
+   "note": "'it breeds no further off than Luxemburg, it is probably a genuine visitor to our shores' matches, with 'probably' kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "rngl3b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In Holland, where it used to be rare, it was by then caught almost every autumn; the book names Blaauw for this. It had wandered to Schleswig.",
+   "key_sha256": "15461e0343181d4d67f13a7976c13578384e1eab7885c3f027e155fe596a1ba8",
+   "note": "'In Holland, where the Serin was formerly rare, it is now captured almost every autumn (Blaauw); it has wandered to Schleswig' matches.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book on British birds calls it a very common cage bird in other countries.",
+   "key_sha256": "1cf67d54dc0b932c331139651091ba53f59d8b6f62dcdfefda600b1d5130597b",
+   "note": "'the Serin is a very common cage-bird abroad' matches, and the 1899 book of British birds is named rightly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "By 1899 the Serin had been introduced in the United States, the same book says.",
+   "key_sha256": "835998bd8298cded0709e97d8087133dbce1b44282adf9587f0ba335267ecc1b",
+   "note": "'The Serin has been introduced in the United States' is in the same 1899 book, p. 178.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1766 and gave it the scientific name Fringilla serinus.",
+   "key_sha256": "51dfcc963cb5a2a97c0ca71dc79d23df82aaa6907bf33e0f1c7595a9773ff60c",
+   "note": "'described by Carl […]' matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Serin is what the French call a canary; the Latin name serinus was made from that word.",
+   "key_sha256": "6d815ed91351104242b2fefdc6357bb6eb5a61263794f5663debc70434a4a311",
+   "note": "The grounds say \"The Latin serinus […]\", which is all the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The French word may itself be a worn-down form of the Latin citrinus, which means the colour of a lemon.",
+   "key_sha256": "0b0b6b033e1b29eacd65b59efbfe283b3bec4f5efd8629f68acc47206e35a630",
+   "note": "The grounds say \"may be a […]'\". The line keeps the \"may\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book on British birds calls it the Serin, with the scientific name Serinus hortulanus.",
+   "key_sha256": "65977e5d6c2d13be8ba251a0fda119457b5b09b3144ba81a5776bf860e982e4c",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899, p. 177: \"THE SERIN. Serínus hortulánus\". The kind of book, the year and the name all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “European serin”, the revision of 18 November 2026: no sentence gives a weight. Wikidata, item Q271807 (revision 2569105458): its only mass is 1.21 gram, marked as a birth weight. Saunders, 1899, pp. 177–178: no weight.",
+   "key_sha256": "680e1bfa530604d41310828ab4d347b32c71f3140c7f83dc1cd51d33a7d639d7",
+   "note": "No sentence, list, table or box of the article gives a weight. Wikidata's only mass is 1.21 gram marked as birth weight. The Saunders passages give no weight."
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book names “throughout the greater part of Europe”, and the map does not draw it: the book gives the bird the greater part of the continent, not the whole, and that part is no area the map can draw; in the same account the bird only visits Holland and the British shores and has wandered to Schleswig.",
+   "key_sha256": "a2cc79a76cc23837144b86d5f4a07ed6b7596315cc60f0f656349fffc8788e8c",
+   "note": "The book says only that the bird is \"probably a genuine visitor to our shores\", and the line drops the \"probably\". For Holland it says \"captured almost every autumn\", not that the bird only visits there. The line's \"only visits Holland and the British shores\" says more than the book.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “on both sides of the Mediterranean”, and the map does not draw it: the shores of a sea, not a land; no area of the map’s set has that name.",
+   "key_sha256": "f25f2b564c4d10ec7d06790ce5c3281934e7d2cb1e576eccf117d020d6ca53c1",
+   "note": "\"on both sides of the Mediterranean\" names the shores of a sea, not a land of the map's set. A sea gives no ground for a fill.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book names “it has been traced to Sinai and Egypt”, and the map does not draw it: the book says only that the bird has been traced there, which is less than saying it lives there; Sinai is no area of the map’s set.",
+   "key_sha256": "a33ed96c253e47a709a88a20c671d11b6143dac6803036877cd2cc1409cd3664",
+   "note": "\"has been traced to Sinai and Egypt\" is rightly read as less than living there, and Sinai is no area of the set. But T13 shows Egypt filled under \"Northern Africa\", so saying the map \"does not draw\" these words can mislead about Egypt.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “introduced in the United States”, and the map does not draw it: people brought the bird there; it is no land of the bird’s own range.",
+   "key_sha256": "a18aba8e555b53ffa7b304aa54ff4252f57bba7c6a9a46b69928706b6e4c9708",
+   "note": "The book says \"The Serin has been introduced in the United States\". \"People brought the bird there\" is a plain rewording, and leaving it out of the range is fair.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "901",
+   "verdict": "false",
+   "line": "The book names “In Holland, where the Serin was formerly rare, it is now captured almost every autumn”, and the map does not draw it: the book says only that it is captured there almost every autumn, where it was rare before: birds on an autumn visit, not a land where it lives or nests.",
+   "key_sha256": "f50417c5ecfba8f34801740bfd353aae4663030d77df68ecccc29b4dcb6e0d43",
+   "note": "The book has the bird \"captured almost every autumn\" in Holland, and \"formerly rare\" there. That makes Holland a land of a seasonal visitor, which by T3 is filled; by T2 rare is not a straggler. The line leaves Holland unfilled as \"birds on an autumn visit\", against ruling T3.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "The book names “it has wandered to Schleswig; at least a dozen examples have been obtained on Heligoland”, and the map does not draw it: a place the bird has wandered to and an island where a dozen single birds were got: stragglers; no area of the map’s set has these names.",
+   "key_sha256": "e76df58a7dcf9f5815917c1b77a99f694651069c57625e07f653b0f3af7872ae",
+   "note": "Schleswig (\"has wandered to\") and Heligoland are rightly read as straggler places and are no areas of the set. But the book says \"at least a dozen examples\", and the line's \"a dozen\" drops the \"at least\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “its northern breeding-range extends to Darmstadt and the upper portions of the Rhine and Moselle valleys”, and the map does not draw it: the northern limit of where it breeds, told by a town and two river valleys; no area of the map’s set has these names.",
+   "key_sha256": "8c6c8a17a3cb165319bd0c33b8c4b00d83d4e94f946ee096827483d58eb706bc",
+   "note": "\"its northern breeding-range extends to Darmstadt and the upper portions of the Rhine and Moselle valleys\" is a limit of the breeding range, given by a town and two river valleys. Such words are not drawn, so leaving it off the map is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book names “it is probably a genuine visitor to our shores”, and the map does not draw it: the shores of Britain, where the book has it only as a probable visitor noticed in spring or in autumn; no land where it lives.",
+   "key_sha256": "4be8ef25a626693765316d03318d912741c2e1ba51e4545493425c61be37fcb7",
+   "note": "\"it is probably a genuine visitor to our shores\" is hedged by \"probably\", and in a manual of British birds \"our shores\" means Britain's. The line keeps the hedge. It drops the book's \"Almost all of these\" before \"noticed either in spring or in autumn\", but it uses that only as a description.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Luxemburg and Turkey (the book’s Asia Minor) are filled from an 1899 book on British birds. Southern Europe and North Africa are filled for the sentence of Wikipedia’s that the first line below rests on; the middle of Europe, which it names too, is no area the map can draw and stays plain. The book’s greater part of Europe is not filled as a continent, and the lands it names only for visitors or wanderers stay plain: Britain, Holland, Schleswig. So does the United States, where the book says the bird was introduced.",
+   "key_sha256": "ae08f0f7bcf0d90663d420503553d8484ad7765824e1968c9c9e7de9e9a48037",
+   "note": "Most of the line agrees with the map's own text (\"Breeds: Luxembourg, Southern Europe, Northern Africa. All year: Turkey\"). But Holland is not named only as a wanderer: \"now captured almost every autumn\" makes it a land with a visitor of a season. T3 rules that such a land is filled, so the line's reason that Holland stays plain as a land named \"only for visitors\" goes against T3.",
+   "rests_on": [
+    "habitat1",
+    "habitat2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "habitat2",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "nest1",
+    "habitat1",
+    "range1",
+    "nest1",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Luxembourg” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds no further off than Luxemburg”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ad4ade4e133868f32e44df5ba3a23fa454261ee6bfddf7743a06429ac2f4745",
+   "note": "\"it breeds no further off than Luxemburg\" does imply breeding in Luxemburg. But it is said as a limit, the nearest point of the breeding range to Britain, much like \"as far as\", and the page's rule does not fill limits.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “in Asia Minor it is resident and extremely abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e1e5e8cfd9434e60c046ae5d2e1beccd8bd8c586c192a607230ff0c1fc722e6a",
+   "note": "\"in Asia Minor it is resident and extremely abundant\": Asia Minor is an older name for the main part of Turkey, and \"resident\" matches \"All year\". That the book means only that part of Turkey is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern and central Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "da8e88a36bd69a133364aabbf747b301b545c8c45bc676e47e1467698670442f",
+   "note": "\"It breeds across […]\" names southern Europe as a breeding place with no hedge, which carries the fill under \"Breeds\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7e6a2ca337e8c7e4480d7ba0a1d3661e28c58ad96942fb693f9b2dd7c576c727",
+   "note": "\"It breeds across ... North Africa\" names the land as a breeding place with no hedge. Under T5 the whole land is filled.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The smallest finch",
+   "key_sha256": "b52fdb1c6b82ba3d8edf1621c20cda5bc95bc446671ccb205a375291f008d25a",
+   "note": "\"is the smallest […])\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fed6599294dd41bd27d705334cd1ebe3bf45bbce7fbcfbadd9160fceb9e09b04",
+   "note": "\"11–12 cm […]\": the row name \"Its length\" names what the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e12ff948458b8d9aec9c5f4802674b26b98ba8ca9393c6b65f3bc8eae5b229d",
+   "note": "The lines under the title are the length (\"11–12 cm\"), the short tail and the plumage. \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "8c84bb2a5f0cbb1afc4c605a727c81ce670e31940e790fc4782527b4b743d5c6",
+   "note": "The ground is Howard Saunders, An Illustrated Manual of British Birds, 1899, a book of 1899, and it says \"The 4–5 eggs\", which matches the 4–5 eggs on the page.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "8bc8fc19df12059eb70f36e030d8a3c2cab793312b51608588297312582386ef",
+   "note": "Wikidata gives \"egg incubation period: 12 day\". \"Days the eggs are sat on\" is a plain word for the incubation period and claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "habl2",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "An 1899 book on British birds says that, southward through the greater part of Europe, it is generally found at the foot of mountains that border the plains.",
+   "key_sha256": "88d485f12c7bda7361d890d3eb4a41aa80780bab04c8ab0eac26fd5fa10e7a10",
+   "note": "The book says \"Southward, it is found—generally at the foot of mountains skirting the plains—throughout the greater part of Europe\"; the line keeps the hedge \"generally\" and the \"greater part\". Its title, An Illustrated Manual of British Birds, 1899, fits \"an 1899 book on British birds\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Turkey is filled whole for the book’s Asia Minor, an older name for the greater part of that land; Holland is drawn as the main part of the Netherlands, under Lives, for birds that the book has caught there almost every autumn. Europe is not filled as a continent for the book: it says the greater part, and in the same account it sets a northern limit to the breeding range. The book’s words on Luxemburg, Sinai, Schleswig, Heligoland and the United States fill nothing; Egypt is coloured only inside North Africa, for Wikipedia’s sentence.",
+   "key_sha256": "066f39002fc0cd5c2cad226b2d4137e5287ade45f0657f3661a07ed07f9f3e35",
+   "note": "The map's own words list Turkey (All year), the Netherlands (main part) under Lives, and Luxemburg, Sinai, Schleswig, Heligoland, the United States and the greater part of Europe among the words not drawn. T14 puts Egypt inside Northern Africa, filled for Wikipedia's \"North Africa\". \"Birds that the book has caught there\" is loose phrasing for the book's \"captured almost every autumn\", but it says nothing beyond the grounds.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “throughout the greater part of Europe”, and the map does not draw it: the book gives the bird the greater part of the continent, not the whole, and that part is no area the map can draw; the same account sets the northern limit of its breeding at Darmstadt and the upper valleys of the Rhine and the Moselle.",
+   "key_sha256": "3001a03860cc38269fb0a492efef2bdf2b2d002bedeb0cf4011977c6f42d71f7",
+   "note": "The book has \"throughout the greater part of Europe\" and \"its northern breeding-range extends to Darmstadt and the upper portions of the Rhine and Moselle valleys\". A part the map cannot draw stays unfilled under T10.",
+   "rests_on": [
+    "habitat2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “it has been traced to Sinai and Egypt”, and the map does not draw it: the book says only that the bird has been traced there, which is less than saying it lives there, so these words fill nothing; Sinai is no area of the map’s set, and Egypt is coloured only as a part of Northern Africa, for a sentence of Wikipedia’s.",
+   "key_sha256": "1cf385c1321074b53290be1780dd66118e2d4bc3f3477658d9a8900aefc160c5",
+   "note": "\"It has been traced to Sinai and Egypt\" gives only an extent, not a place where the bird lives, and Sinai is not in the map's set. T14 shows Egypt filled within Northern Africa for Wikipedia's sentence.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "902",
+   "verdict": "doubt",
+   "line": "The book names “it has wandered to Schleswig; at least a dozen examples have been obtained on Heligoland”, and the map does not draw it: a place the bird has wandered to and an island where at least a dozen single birds were got: stragglers; no area of the map’s set has these names.",
+   "key_sha256": "2a5dce6ac16f9bb87934432171d813a6684275d015d1eabd2ef65d9c8fc9f7b1",
+   "note": "\"Wandered to Schleswig\" carries a straggler, but the book says only that \"at least a dozen examples have been obtained on Heligoland\"; it does not call them stragglers, and T2 limits stragglers to one or two birds on record. \"Single birds\" also adds to the grounds, though neither name is an area of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “it breeds no further off than Luxemburg”, and the map does not draw it: the nearest point to Britain at which the book has it breed: an end of the breeding range, told as a limit, and a limit is not filled.",
+   "key_sha256": "f16a4fbca0ffb97a3c2162add45cb644f95df32febc052860015f5b0477a4fc4",
+   "note": "\"Considering that it breeds no further off than Luxemburg\" is told as the nearest end of the breeding range, that is, a limit, so it is rightly not filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "Turkey (the book’s Asia Minor) and Holland are filled from an 1899 book on British birds. Holland is drawn as the main part of the Netherlands and stands under Lives: the book has the bird caught there almost every autumn, and the legend has no word for such a visit. Southern Europe and North Africa are filled for the sentence of Wikipedia’s that the first line below rests on; the middle of Europe, which it names too, is no area the map can draw and stays plain. The book’s greater part of Europe is not filled as a continent. Luxemburg, named only as the near end of the breeding range, stays plain; so do Britain, where the book counts the bird a probable visitor, Schleswig, to which it has wandered, and the United States, where the book says it was introduced.",
+   "key_sha256": "49627e4b0ba8814d0837c330760398d1b1ca34b1490496ad90fa2e8843b79adb",
+   "note": "Each claim matches the map's words: Lives: Netherlands (main part); Breeds: Southern Europe, Northern Africa for \"It breeds across […]\"; central Europe left plain under T10. The not-drawn list matches: Luxemburg as a limit, Britain as \"probably a genuine visitor\", Schleswig \"wandered\", and the United States \"introduced\" (T7).",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "habitat2",
+    "habitat1",
+    "nest1",
+    "habitat2",
+    "nest1",
+    "range1",
+    "nest1",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "902",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Holland, where the Serin was formerly rare, it is now captured almost every autumn”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6dce26055b5c9b42e081e6283d3dd46be8b996571b6ec9071ee9c6bfc6a1a551",
+   "note": "Holland is an older, shorter name for the Netherlands, and \"now captured almost every autumn\" makes it a land of a seasonal visitor, which T3 fills (Lives is no fault). T6 draws a European land as its main part, and T12 confirms that main part.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Serinus serinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "The book names “it has wandered to Schleswig; at least a dozen examples have been obtained on Heligoland”, and the map does not draw it: no area of the map’s set has either name; and the book says of Schleswig only that the bird has wandered there.",
+   "key_sha256": "2f239b2a62e7d5bea1ad31f1aa62479e1eaff854d91399c0ea27e29b416e8568",
+   "note": "The book says \"it has wandered to Schleswig\", so wandering is all it says of Schleswig, and \"at least a dozen examples have been obtained on Heligoland\". Neither is a name of a land in the areas the rulings list (T12–T14). Heligoland and Schleswig are only parts of a land, and per T10/T11 such a part may stay unfilled with the book's words under the map, so leaving them undrawn goes against no ruling.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

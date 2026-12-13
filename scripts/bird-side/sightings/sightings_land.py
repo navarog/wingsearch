@@ -71,6 +71,12 @@ class Land:
             raise ValueError('the map base does not have its two marks once each')
         self.base = svg[svg.index(BASE_FROM):svg.index(BASE_TO) + len(BASE_TO)]
         self.areas = meta['areas']
+        # The filled maps' rule gives some frames to one small part of a country alone, a group of islands that stands
+        # apart from it in the sea: such a frame names the part (`for_a_part_alone`), and the rule asks whether a box
+        # lies in that part. So the frame carries the part's box here, for sightings_rule.frame_for.
+        for frame in self.frames.values():
+            if frame.get('for_a_part_alone'):
+                frame['the_part_alone'] = list(self.areas[frame['for_a_part_alone']]['extent'])
         self.leaf_country = meta['leaf_country']
         self.projection = Projection(meta['projection'])
         self.projection_words = meta['projection']

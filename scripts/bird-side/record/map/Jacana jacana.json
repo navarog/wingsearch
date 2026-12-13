@@ -1,0 +1,51 @@
+{
+ "bird": "Jacana jacana",
+ "fills": [
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "western Panama",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Venezuela",
+   "why": "the northern end of the range, named only as a limit; the ends of a range are not drawn",
+   "fact": "nd6"
+  },
+  {
+   "words": "South America",
+   "why": "the book gives the continent only as the stretch between two ends; the whole continent would be more than its words carry",
+   "fact": "nd1"
+  },
+  {
+   "words": "down to Buenos Ayres",
+   "why": "the southern end of the range, and a part of Argentina that the map’s set does not have by itself; Argentina is left plain",
+   "fact": "nd2"
+  },
+  {
+   "words": "the southern part of the Plata district",
+   "why": "a district, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the course of the Plata",
+   "why": "a river, not a land",
+   "fact": "nd4"
+  },
+  {
+   "words": "the pampas",
+   "why": "plains, not a land; no area of the map’s set has that name",
+   "fact": "nd5"
+  }
+ ]
+}

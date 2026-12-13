@@ -1,0 +1,30 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in two lines: 'ATTAGEN ARIEL,' in capitals followed by 'Gould.' in italics, then 'Small Frigate Bird.' All letters, the comma and both full stops read clearly.",
+   "words": "ATTAGEN ARIEL, Gould. Small Frigate Bird."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The first word is printed as a capital T with 'HIS' in small capitals (type style, not counted). 'Attagen' is in italics; there is a small dark speck above the line between its 'g' and 'e', which looks like a spot on the paper and not a printed mark or accent. The apostrophe after 'Torres' is a curly one, as in the words. The words end at 'Straits.' in the third line; the print goes on after it.",
+   "words": "This species of Attagen, which may be distinguished from all the other members of the genus by its smaller size, is rather abundantly dispersed over the seas washing the shores of the tropical parts of the Australian continent, particularly those of Torres’ Straits."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All three lines read clearly; the semicolons after 'reflexions', 'red', 'horn-colour' and 'black', the hyphen in 'horn-colour' and the final full stop agree.",
+   "words": "The male has the entire plumage brownish black, the feathers of the head glossed with green, and the lengthened plumes of the back with purple and green reflexions; orbits and gular pouch deep red; bill bluish horn-colour; irides black; feet dark reddish brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All three lines read clearly; the hyphen in 'wing-coverts', the three semicolons, the commas and the final full stop agree.",
+   "words": "The female is similar to the male, but browner; is destitute of the coloured plumes on the back; has some of the wing-coverts and tertiaries edged with light brown, forming a mark along the wing; a collar at the back of the neck, the breast and upper part of the flanks white, washed with rufous."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Both lines read clearly; 'dark brown coloured' is printed without a hyphen, as in the words.",
+   "words": "A nestling bird in my collection is clothed in white down, except on the back and scapularies, where the dark brown coloured and perfect feathers have just been assumed."
+  }
+ }
+}
