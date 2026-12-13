@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, birdTile, drawsCard, searchBox } from './fixtures'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
+import { LISTED, TODAY } from './languages-today'
 import { languageFile, withLanguages } from './made-up-languages'
 import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAVER, WORDS, change, german } from './translated-cards'
 
@@ -13,8 +14,10 @@ import { BEHAVIORIST, CUCKOO, HUMMINGBIRD, LIST, MACAW, OSPREY, OWL, TEXTS, WEAV
 // button to the form for a better wording, says whether a machine wrote them, and has a button that
 // shows the English text in their place. While the box is open the named texts are tinted.
 //
-// No language of the build has such a text, so these tests answer the request for the German file
-// with one that has (translated-cards.ts): one card of each kind.
+// Which texts of which language are such texts in the build changes with the translations, so these
+// tests answer the request for the German file with one of their own (translated-cards.ts): German
+// as its workbook has it, and one card of each kind laid over it. The tests of the build as it is,
+// a test a language, go by what test/languages-today.json says of each language.
 //
 // The form is on GitHub and no test goes there: the page's `window.open` is the test's own, which
 // writes down what it was asked to open (correction-form.ts). One test lets the browser open the
@@ -263,19 +266,69 @@ test('no tile of the list has a mark, also of a card whose page has one', async 
   await expect(page.locator('.card-grid .mark, .card-grid [popover]')).toHaveCount(0)
 })
 
-test('the build as it is: a German card has no mark and the footer no sentence about translations', async ({ page }) => {
-  await page.goto(`./card/${MACAW}?lang=de`)
-  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
-  // No mark is true of a page that is not drawn yet: the page first draws the card, and is then shown.
-  await drawsCard(page, MACAW)
-  await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
-  await expect(page.locator('app-translation-note')).toHaveCount(0)
-  await expect(page.locator('footer .translated')).toHaveCount(0)
-  await page.goto(`./card/${BEHAVIORIST}?lang=de`)
-  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
-  await expect(dialog(page)).toBeVisible()
-  await expect(page.locator('app-translation-note')).toHaveCount(0)
-})
+// ---- the build as it is ----
+//
+// Whether a language has texts that a machine translated is said by name in
+// test/languages-today.json, a language at a time. A language that has none shows no mark on any
+// card and no sentence in its footer; one that has some shows the mark on the page of a card whose
+// file names such a text, with a row for each text the file names, and the footer's sentence.
+// A test a language: two pages in a language without such texts, two or three in one with them.
+for (const { code, english } of LISTED.filter(language => language.code !== 'en')) {
+  const file = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8'))
+  /** The fields of a card's entry that the file says are not the printed text of the card, where they hold a text. */
+  const named = (entry: { [field: string]: unknown, m?: string[], c?: { [field: string]: string } } = {}) =>
+    [...(entry.m ?? []), ...Object.keys(entry.c ?? {})].filter(field => String(entry[field] ?? '').trim())
+
+  if (!TODAY[code].machineTexts) {
+    test(`the build as it is, ${english} (${code}): no card has a mark and the footer no sentence about translations`, async ({ page }) => {
+      await page.goto(`./card/${MACAW}?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      // No mark is true of a page that is not drawn yet: the page first draws the card, and is then shown.
+      await drawsCard(page, MACAW)
+      await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
+      await expect(page.locator('app-translation-note')).toHaveCount(0)
+      await expect(page.locator('footer .translated')).toHaveCount(0)
+      await page.goto(`./card/${BEHAVIORIST}?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(dialog(page)).toBeVisible()
+      await expect(page.locator('app-translation-note')).toHaveCount(0)
+    })
+    continue
+  }
+
+  // The first bird and the first bonus card, by id, that the file names such a text of, and the
+  // first bird that it names none of, where there is one.
+  const firstOf = (sheet: { [id: string]: { [field: string]: unknown } }, has: boolean, ids: (id: number) => boolean) =>
+    Object.keys(sheet).map(Number).filter(ids).sort((a, b) => a - b).find(id => (named(sheet[id]).length > 0) === has)
+  const bird = firstOf(file.birds, true, id => id < 1000)
+  const bonus = firstOf(file.bonuses, true, () => true)
+  const printed = firstOf(file.birds, false, id => id < 1000 && String(file.birds[id]['Common name'] ?? '').trim() !== '')
+
+  test(`the build as it is, ${english} (${code}): a card with a text that is not printed has the mark, with a row for each such text, and the footer its sentence`, async ({ page }) => {
+    expect(bird, 'a bird with a text that is not printed').toBeDefined()
+    for (const [id, entry] of [[bird, file.birds[bird]], ...(bonus === undefined ? [] : [[bonus, file.bonuses[bonus]]])] as [number, { [field: string]: unknown }][]) {
+      await page.goto(`./card/${id}?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(dialog(page)).toBeVisible()
+      await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
+      await expect(mark(page)).toHaveCount(1)
+      await mark(page).click()
+      await expect(box(page)).toBeVisible()
+      await expect(rows(page), `card ${id}: a row for each text the file names`).toHaveCount(named(entry).length)
+      await page.keyboard.press('Escape')
+      await expect(box(page)).toBeHidden()
+    }
+    await expect(page.locator('footer .translated')).toHaveCount(1)
+    if (printed !== undefined) {
+      await page.goto(`./card/${printed}?lang=${code}`)
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      // As above: no mark is true of a page that is not drawn yet.
+      await drawsCard(page, printed)
+      await expect(dialog(page).locator('.card-page.arriving')).toHaveCount(0)
+      await expect(page.locator('app-translation-note'), `card ${printed} is printed throughout`).toHaveCount(0)
+    }
+  })
+}
 
 test('the note\'s words are English, and say so, in a language that has none of them', async ({ page }) => {
   await open(page, MIXED.id, false)

@@ -21,7 +21,8 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { ABOUT, SERVED_FOLDER, run, servedLanguages } from '../../scripts/i18n/sheets.mjs'
-import { places } from '../../scripts/i18n/site.mjs'
+import { Memory } from '../../scripts/i18n/memory.mjs'
+import { FLAGS, places } from '../../scripts/i18n/site.mjs'
 import { readWorkbook, table } from '../../scripts/i18n/workbook.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -53,10 +54,18 @@ test('each workbook is, byte for byte, the one the maker makes of the repository
 test('a workbook\'s rows are the texts of the language file this build serves: as many, and each text once', () => {
   for (const { code } of languages) {
     const file = JSON.parse(read(join('assets', 'data', 'i18n', `${code}.json`)))
+    // A flag that the language's memory has no line for is the English card's and no text of the language: the builder
+    // gives a bird that the translators' workbook says nothing of the flags of its English card.
+    const memory = Memory.load(join(places(root).memories, `${code}.jsonl`))
+    const ofTheEnglishCard = (part, entry, field) => {
+      if (part !== 'birds' || !FLAGS.includes(field)) return false
+      const line = memory.get('flag', field, entry['English name'])
+      return !line || Boolean(line.orphan)
+    }
     // The texts of the build's file, counted here: every field of a card or a goal that holds one, and every translated word of the site.
     const texts = [
       ...['birds', 'bonuses', 'goals'].flatMap(part => Object.entries(file[part]).flatMap(([id, entry]) => Object.entries(entry)
-        .filter(([field, value]) => !['English name', 'm', 'c', 'o'].includes(field) && value !== null)
+        .filter(([field, value]) => !['English name', 'm', 'c', 'o'].includes(field) && value !== null && !ofTheEnglishCard(part, entry, field))
         .map(([field, value]) => JSON.stringify([part, Number(id), field, value])))),
       ...Object.entries(file.other).filter(([, entry]) => entry.Translated !== null).map(([label, entry]) => JSON.stringify(['other', label, entry.Translated])),
     ]

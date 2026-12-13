@@ -378,7 +378,7 @@ test('the site has more than five languages beside English, each with a test of 
 })
 
 for (const code of OTHER_LANGUAGES) {
-  test(`in another language of the site, as the build has it, the words are English and say so (${code})`, async ({
+  test(`in another language of the site, as the build has it, each word is the language's where its file has it, and English, saying so, where it has not (${code})`, async ({
     page, context, baseURL,
   }) => {
     test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
@@ -391,12 +391,12 @@ for (const code of OTHER_LANGUAGES) {
     // Each text in the language's words where its file has them, and in English, saying so, where it has not.
     for (const [selector, text] of [['h2', 'The bird'], ['.propose-none', NONE], ['a', PROPOSE], ['.propose-note', NOTE]]) {
       const translated = other[text]?.Translated
-      await expect(block(page).locator(selector), `${code}: ${text}`).toHaveText(translated || text)
-      await expect.poll(() => says(block(page).locator(selector)), `${code}: ${text}`).toBe(translated ? '' : 'en ltr')
+      await expect(block(page).locator(selector), text).toHaveText(translated || text)
+      await expect.poll(() => says(block(page).locator(selector)), text).toBe(translated ? '' : 'en ltr')
     }
-    await expect(block(page).getByRole('link'), code).toHaveAttribute('href', proposes(HUMMINGBIRD))
+    await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(HUMMINGBIRD))
     const at = await places(page)
-    expect(at.page[0], `${code}: the page is no wider than its window`).toBeLessThanOrEqual(at.page[1])
+    expect(at.page[0], 'the page is no wider than its window').toBeLessThanOrEqual(at.page[1])
   })
 }
 
