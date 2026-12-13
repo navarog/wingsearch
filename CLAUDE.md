@@ -3299,6 +3299,8 @@ on every side of the bar and nowhere else,
 with no box of the guess box anywhere else,
 the same after a press with a pointer,
 and "Guess" with a ring of its own;
+the same field in a forced-colours mode,
+where the bar's edge is two pixels heavier by an outline that no other mode has;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
@@ -8685,7 +8687,9 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The element of the name is out of `src/index.html`,
   its rules and the painting's are out of `src/styles.scss`,
   and no stylesheet draws `assets/flycatcher.webp`,
-  so the build has no copy of it under `media/` and the service worker's list does not name it.
+  so the build has no copy of it under `media/` and no list that the service worker fetches by itself names it.
+  The file itself is still there and still ships under `assets/`, where nothing asks for it and the worker's lazy group names it, as it names every file of that folder (see "Two asset pipelines").
+  `tools/card-pages/build-output.test.mjs` holds the build to having no copy under `media/` and to naming the painting in no list that the worker fetches by itself.
   The box around the app is still called `.flycatcher`: it is as tall as the window, and from 850px a column, which the list was measured in (the comment in `src/styles.scss` says what depends on it).
 - **The puzzle's parts are in the site's look.**
   Every colour,
@@ -8749,6 +8753,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   drawn as a shadow that grows inward and has no blur.
   So no box of the row moves, nothing is drawn outside the bar, and the 2px are the room between the bar's edge and "Guess", where the heavier edge ends.
   A press with a pointer in the field shows the same, as a text field does.
+  **In a forced-colours mode the 2px more are an outline.**
+  Such a mode (a high-contrast theme) draws no shadow and gives the edge the theme's own colour with the keyboard and without,
+  so the heavier edge would not be seen there and the caret alone would say where the keyboard is.
+  So in such a mode,
+  and in no other,
+  the bar has an outline of 2px with the caret in the field,
+  in the edge's colour and inside the edge,
+  where the shadow lies otherwise (`@media (forced-colors: active)`, `outline-offset: -5px`).
   "Guess" has a ring of its own when the keyboard is on it, and the bar is then as it is without the keyboard (`:has()`; a browser that does not know it draws both).
   That ring is 2px off the button, which is where the bar's edge lies above, under and after the button: there it lies on the edge, and before the button it is a line of its own on the field's surface.
   The notes of the sheet that says how to play are the look's fine type:
@@ -11663,7 +11675,7 @@ A fourth was the painted flycatcher,
 which stood behind the site's large name above Birdle's page:
 no page has that name since Birdle's page has the band,
 no stylesheet draws the painting,
-and `media/` and the worker's list are without it as well.
+and `media/` and the list of the pictures that the worker fetches by itself are without it as well.
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,

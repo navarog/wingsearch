@@ -268,6 +268,21 @@ function jpegSize(buffer) {
   return null
 }
 
+// No stylesheet draws the painted flycatcher any more, so the build has no copy of it among the
+// stylesheets' pictures and the service worker fetches it for nobody ahead of time. The file itself
+// still ships under assets/, as every file of that folder does, where nothing asks for it: the
+// worker's lazy group names it and keeps it only once a request for it has passed through.
+test('the painted flycatcher is drawn by no stylesheet: media/ has no copy of it and no list the service worker fetches by itself names it', () => {
+  const ngsw = JSON.parse(read('ngsw.json'))
+  assert.deepEqual(readdirSync(join(dist, 'media')).filter(name => /flycatcher/.test(name)), [], 'copies of the painting among the stylesheets\' pictures')
+  for (const name of readdirSync(dist).filter(name => /\.css$/.test(name)))
+    assert.doesNotMatch(read(name), /flycatcher\.webp/, `${name} draws the painting`)
+  const ahead = ngsw.assetGroups.filter(group => group.installMode === 'prefetch')
+  assert.ok(ahead.length >= 2, 'the groups that the worker fetches by itself were read')
+  for (const group of ahead)
+    assert.deepEqual([...group.urls, ...(group.patterns ?? [])].filter(url => /flycatcher/.test(url)), [], `the group ${group.name}, which the worker fetches by itself`)
+})
+
 test('every card page names its own preview picture, and the home page keeps the site picture', () => {
   for (const { card, html } of pages) {
     const image = previewUrl(card.id)

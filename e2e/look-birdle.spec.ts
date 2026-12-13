@@ -191,7 +191,8 @@ test('"Cards" leads from the puzzle to the list at the site\'s own address, Back
   await expectPath(page, 'birdle')
   await closeHelp(page)
 
-  // A game with two guesses and half a name typed.
+  // A game with two guesses. (A name that is typed and not guessed is not kept across the way to
+  // the list and back, as it was not before the band was that way: no test holds it.)
   const guessed = wrongGuesses(2)
   for (const name of guessed) await guess(page, name)
   await atRest(page)
@@ -742,11 +743,70 @@ test('with the caret in the guess field the bar itself shows the keyboard, by a 
   expect(around.strong, 'enough of it to be seen: the height of the button and more').toBeGreaterThanOrEqual(Math.floor(around.box.height))
 })
 
+// A forced-colours mode (a high-contrast theme of Windows, and any other) draws no shadow and
+// gives an edge the theme's own colour, with the keyboard and without. There the heavier edge of
+// the bar would not be seen, and the field's own outline is gone, so the caret alone would say
+// where the keyboard is. So in such a mode, and in no other, the bar has an outline with the caret
+// in the field: 2px in the colour of the edge, inside the edge, where the shadow lies otherwise.
+// Read from the pixels as above: with the caret in the field the bar's edge is two pixels heavier
+// on every side. One thing more differs there, the caret itself: such a mode gives the caret a
+// colour of its own, so the picture cannot be taken without it as the pictures above are. It is
+// one column of pixels, no taller than the field, and nothing else differs further in.
+test('in a forced-colours mode the guess field\'s bar still shows the keyboard, by an outline inside its edge that no other mode has', async ({ page }) => {
+  await openDaily(page)
+  await page.evaluate(() => document.fonts.ready)
+  const bar = page.locator('app-daily-page .guess .field')
+  const field = guessBox(page)
+  const go = bar.locator('button.go')
+  /** The bar's outline and its edge, as the browser worked them out. */
+  const outlined = () => bar.evaluate(el => {
+    const style = getComputedStyle(el)
+    return { style: style.outlineStyle, wide: style.outlineWidth, off: style.outlineOffset, colour: style.outlineColor, edge: style.borderTopColor, shadow: style.boxShadow }
+  })
+
+  // As the page is: no outline on the bar, with the caret in the field or without.
+  expect((await outlined()).style, 'the bar\'s outline without the keyboard').toBe('none')
+  await field.focus()
+  await expect(field).toBeFocused()
+  await drawn(page)
+  expect((await outlined()).style, 'the bar\'s outline with the caret in the field, as the page is').toBe('none')
+
+  // In a forced-colours mode.
+  await page.emulateMedia({ forcedColors: 'active' })
+  expect(await page.evaluate(() => matchMedia('(forced-colors: active)').matches), 'the browser is in a forced-colours mode').toBe(true)
+  await drawn(page)
+  const forced = await outlined()
+  expect(forced.shadow, 'such a mode draws no shadow').toBe('none')
+  expect([forced.style, forced.wide, forced.off], 'the bar\'s outline there: 2px, inside the 3px of the edge').toEqual(['solid', '2px', '-5px'])
+  expect(forced.colour, 'its colour there is the edge\'s, so the two are one heavier edge').toBe(forced.edge)
+  const seen = await focusDraws(page, field, bar)
+  expect(Math.min(seen.sides.left, seen.sides.right, seen.sides.above, seen.sides.below),
+    `the heavier edge is two pixels deep on every side of the bar (${JSON.stringify(seen.sides)})`).toBeGreaterThanOrEqual(2)
+  expect(Math.max(seen.sides.left, seen.sides.right, seen.sides.above, seen.sides.below),
+    `and no deeper than its 2px and a pixel that is part edge (${JSON.stringify(seen.sides)})`).toBeLessThanOrEqual(3)
+  expect(seen.strong, 'enough of it to go round the bar').toBeGreaterThanOrEqual(Math.floor(1.4 * (seen.box.width + seen.box.height)))
+  expect(seen.columns, `the pixels that differ further inside the bar stand in one column, the caret's (${seen.inside} pixels)`).toBeLessThanOrEqual(1)
+  expect(seen.inside, 'and are no more than the field is tall').toBeLessThanOrEqual(Math.ceil((await field.boundingBox()).height))
+  expect(seen.outside, 'pixels that differ outside the bar').toBe(0)
+  expect((await outlined()).style, 'the bar\'s outline there without the keyboard').toBe('none')
+
+  // The button at the field's end has its own ring there, and the bar has no outline then.
+  await field.focus()
+  await page.keyboard.type(wrongGuesses(1)[0].slice(0, 3))
+  await expect(go).toBeEnabled()
+  await page.keyboard.press('Tab')
+  await expect(go).toBeFocused()
+  await drawn(page)
+  expect((await outlined()).style, 'the bar\'s outline while the keyboard is on "Guess"').toBe('none')
+  expect(await go.evaluate(button => getComputedStyle(button).outlineStyle), 'the ring on "Guess" in a forced-colours mode').toBe('solid')
+})
+
 /**
  * What the keyboard's focus draws on and around the bar `around` while `target` has it: the pixels
  * that differ by 3 to 1 or more between a picture with the focus and one without, how many there
  * are, how deep they stand on each side of the bar's middle, and how many of them lie inside the
- * bar further in than its edge (6px and more from its outline) or outside it (a pixel and more).
+ * bar further in than its edge (6px and more from its outline, with the number of columns of
+ * pixels they stand in) or outside it (a pixel and more).
  * The bar is a pill: its outline is a straight line above and below and half a circle at each end.
  * The caret is not drawn in either picture. `target` is left without the focus.
  */
@@ -775,11 +835,12 @@ async function focusDraws(page: Page, target: Locator, around: Locator) {
     return radius - Math.hypot(px - (px < radius ? radius : box.width - radius), py - radius)
   }
   let [strong, inside, outside] = [0, 0, 0]
+  const columns = new Set<number>()
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       if (!differs(x, y)) continue
       strong++
-      if (within(x, y) >= 6) inside++
+      if (within(x, y) >= 6) { inside++; columns.add(x) }
       if (within(x, y) <= -1) outside++
     }
   }
@@ -795,7 +856,7 @@ async function focusDraws(page: Page, target: Locator, around: Locator) {
     above: deep(0, midY, y => differs(midX, y)),
     below: deep(midY, height, y => differs(midX, y)),
   }
-  return { strong, inside, outside, sides, box }
+  return { strong, inside, outside, columns: columns.size, sides, box }
 }
 
 // Every text of the puzzle's page and of its three sheets stands out from its ground: 4.5 to 1,

@@ -3826,6 +3826,14 @@ The bar is a pill, so how far in a pixel lies is reckoned from a straight line a
 Every box of the guess box is where it is without the keyboard, to a hundredth of a pixel.
 A press with a pointer in the field shows the same.
 "Guess" has the look's ring when Tab comes to it, the bar is then as it is without the keyboard, and the ring before the button, on the field's surface, is 3 to 1 against what was there.
+A test of its own puts the browser into a forced-colours mode,
+which draws no shadow and gives the bar's edge one colour with the keyboard and without:
+there,
+and in no other mode,
+the bar has an outline of 2px inside its edge with the caret in the field,
+in the edge's colour,
+and the same measure holds the pixels that differ to standing two deep on every side of the bar.
+Further in, one thing more differs there, the caret itself, in one column of pixels: such a mode gives the caret a colour of its own, so the picture cannot be taken without it.
 Every text of the sheet that says how to play,
 of the band,
 of an empty game,

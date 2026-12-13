@@ -56,6 +56,21 @@
         box-shadow: none;
     }
 
+    // A forced-colours mode (a high-contrast theme) draws no shadow and gives the edge the theme's
+    // own colour with the keyboard and without, so the heavier edge would not be seen there. In
+    // such a mode alone the 2px more are an outline in the colour of the text, which lies where
+    // the shadow lies, inside the edge. No other mode has it: there the bar is drawn as above.
+    @media (forced-colors: active) {
+        &:focus-within {
+            outline: 2px solid;
+            outline-offset: -5px;
+        }
+
+        &:has(.go:focus-visible) {
+            outline: none;
+        }
+    }
+
     input {
         flex: 1;
         min-width: 0;
