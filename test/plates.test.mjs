@@ -4664,8 +4664,10 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         assert.equal(inOtherWords.code, 0, inOtherWords.stderr)
     })
     // On the pack's own records the rule holds: the import passes them (above). Card 303's plate is another print now, which
-    // letters its maker so that the name was read: it is in the pack, with no line under "held" and without the note.
-    assert.ok(!('303' in held), 'card 303\'s plate is another print since 13 December 2026, whose maker\'s name was read: it has no line under "held"')
+    // letters its maker so that the name was read: no line under "held" holds it back for its maker, and its record is
+    // without the note. A line that holds the plate back to be looked at again says nothing of its maker and is no such line.
+    assert.ok(!('303' in held) || /^The plate is to be looked at again\./.test(held['303'].why),
+        'card 303\'s plate is another print since 13 December 2026, whose maker\'s name was read: no line under "held" holds it back for its maker')
     assert.equal(noteOf(everything['303'], 'maker-unsure'), undefined)
 })
 
