@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand decisions for birds the two automatic passes cannot place, or place wrongly. Keyed by the card's own scientific name. `code` is an eBird species code, or null for no link. `reason` says why; it is the review record, so keep it specific. `wikipedia: \"card name\"` makes the Wikipedia link follow the card's own scientific name instead of the eBird code, for a bird eBird lumps and Wikipedia does not.",
+  "_comment": "Hand decisions for birds the two automatic passes cannot place, or place wrongly. Keyed by the card's own scientific name. `code` is an eBird species code, or null for no link. `reason` says why; it is the review record, so keep it specific. `wikipedia: \"card name\"` makes the Wikipedia link follow the card's own scientific name instead of the eBird code, for a bird eBird lumps and Wikipedia does not, or for a bird whose eBird code is on a Wikidata item other than the species' own.",
   "Taeniopygia castanotis": {
     "card": "Australian Zebra Finch",
     "code": "zebfin2",
@@ -53,17 +53,23 @@
   },
   "Anthus novaeseelandiae": {
     "card": "Australasian Pipit",
-    "code": null,
-    "reason": "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis). The card is from the Oceania expansion, which covers both countries, and names the pre-split species; nothing on it picks one. No eBird link rather than a guess."
+    "code": "auspip3",
+    "reason": "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis). The card is from the Oceania expansion, which covers both countries, and names the pre-split species; nothing on it picks one by its English name or its range. Its scientific name does: Anthus novaeseelandiae is now the New Zealand Pipit alone, so the links go to that species (answered on 13 December 2026). It is one of the two species the card's bird was split into, not the whole of it: the Australian Pipit is as much the card's bird, and the map of recorded sightings goes on counting both, as far as they are filed under the card's name."
   },
   "Cinnyris jugularis": {
     "card": "Olive-Backed Sunbird",
-    "code": null,
-    "reason": "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird, and the old code olbsun4 went to Ornate Sunbird (Cinnyris ornatus), with Sahul Sunbird (Cinnyris frenatus) split off as well. The card lists Asia and Oceania, the range of all three together, so nothing on it picks one. No eBird link rather than a guess."
+    "code": "olbsun31",
+    "reason": "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird, and the old code olbsun4 went to Ornate Sunbird (Cinnyris ornatus), with Sahul Sunbird (Cinnyris frenatus) split off as well. The card names the pre-split species and lists Asia and Oceania, the range of all three together, so neither its English name nor its range picks one. Its scientific name does: the links go to Garden Sunbird, which kept the name printed on the card (answered on 13 December 2026). It is one of the species the card's bird was split into, not the whole of it."
   },
   "Campylorhynchus rufinucha": {
     "card": "Rufous-Naped Wren",
     "code": null,
     "reason": "eBird split Rufous-naped Wren into Veracruz Wren (Campylorhynchus rufinucha), Sclater's Wren and Rufous-backed Wren. The card lists Central America and names the pre-split species; nothing on it picks one. No eBird link rather than a guess."
+  },
+  "Eudyptes chrysocome": {
+    "card": "Western Rockhopper Penguin",
+    "code": "rocpen2",
+    "reason": "The card, eBird (Western Rockhopper Penguin, rocpen2) and Wikipedia name one bird here, and the code is the one the card's scientific name finds by itself. The entry is here for the Wikipedia link alone: the Wikidata item that carries the eBird code is the item of the subspecies Eudyptes chrysocome chrysocome, which has no English article, so the link follows the card's own scientific name to the item of the species and its articles (answered on 13 December 2026).",
+    "wikipedia": "card name"
   }
 }
