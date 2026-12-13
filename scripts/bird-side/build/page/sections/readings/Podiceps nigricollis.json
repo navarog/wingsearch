@@ -1418,6 +1418,38 @@
     "wp:Etymology/p1/s4",
     "range6"
    ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Breeding birds give a quiet call that starts high in pitch and rises. Outside the breeding season the bird is silent, as it is when it feeds or rests.",
+   "key_sha256": "b32d94a70d050f55444573935031654f4d665d154e005261918cdf309778718f",
+   "note": "The grounds say the bird gives a quiet […]\" when breeding, and is \"silent when […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "774a44ff0c050368bcdc89d38cc5485f8ac79c5243a7b21f7fa82a221f25d355",
+   "note": "The lines under the title cover sociability (\"highly gregarious\"), calls (the \"ooeek\", Naumann's \"beeb\"/\"bidder\") and diving. All of these are behaviour or voice, so \"Behaviour and voice\" claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s4",
+    "food1",
+    "wp:Movement/p2/s1",
+    "wp:Movement/p2/s2"
+   ]
   }
  ]
 }

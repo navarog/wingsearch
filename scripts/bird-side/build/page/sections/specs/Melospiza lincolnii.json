@@ -345,13 +345,13 @@
      }
     },
     {
-     "wp": {
+     "line": {
       "id": "call",
-      "wpq": "wp:Vocalizations/p2/s1",
-      "from": "one is an aggressive",
-      "to": "buzzy zeet"
-     },
-     "lead_in": "Its two calls, in Wikipedia’s words"
+      "say": "It has two calls. One is flat and aggressive; the other is soft, buzzy and high in pitch.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     }
     }
    ]
   },
