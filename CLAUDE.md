@@ -5471,8 +5471,8 @@ There is no compile-time locale build.
   a line in `test/languages-today.json`,
   an import and a line in `src/app/store/i18n.spec.ts`,
   a row in "The languages today",
-  and its place in the row of `language-shown-<code>` of the count's table of families,
-  which says how many languages the list has and writes their codes out while they are twelve or fewer (see "The count without cookies").
+  and its place in the rows of `language-shown-<code>` and of `language-picked-<code>` of the count's table of families,
+  each of which says how many languages the list has and writes their codes out while they are twelve or fewer (see "The count without cookies").
   The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
@@ -10368,7 +10368,10 @@ Those requests are the whole count: no script of the counter's is loaded.
   and nothing says the language that was offered until its button is pressed,
   which is a pick like any other (`language-picked-<code>`).
   They say nothing of a browser whose language the site only lists or does not have: such a visit draws no line.
-  **No language has shipped but English today, so no page draws a line and neither name is sent.**
+  **A page draws a line only for a language that a first visit is shown by itself or is offered,
+  and which languages those are today is said in one place (see "The languages today"):
+  where there is none,
+  no page draws a line and neither name is sent.**
   **`visit-installed`** is sent with the visit where the page is shown by the installed app:
   in a window of its own (the media query `(display-mode: standalone)`, which the site's manifest asks for) or where iOS says so (`navigator.standalone`).
   The service asks once, when the page is first seen.
