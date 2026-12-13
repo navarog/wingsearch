@@ -12,7 +12,7 @@ Most plates are by John James Audubon, by John Gerrard Keulemans, or from the bo
 
 ## How many, and which are held back
 
-The 620 plates are in the public domain; the scans of 41 of them are also under a Creative Commons licence (40 under CC BY 2.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the plate is to be looked at again.
+The 622 plates are in the public domain; the scans of 41 of them are also under a Creative Commons licence (40 under CC BY 2.0 and one, the Scarlet Ibis's, under CC BY-SA 4.0, which is what that plate's record rests on), and the credit of each names that licence, with a link to its text, and the library it asks to be named. A further 15 plates have a record and are held back, because the file was changed after the scan was made, because its page says that the plate shows another bird, because cutting the plate to the card loses a pale bird with the paper, because the bird cannot be taken out of its painted scene whole, or because the plate is to be looked at again.
 
 ## Every plate, from a scan to a card
 

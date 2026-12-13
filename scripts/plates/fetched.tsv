@@ -1268,3 +1268,9 @@ card_id	what	address	log_time_utc	bytes	sha256
 674	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Red_Curlew.jpg/960px-Red_Curlew.jpg	2026-12-12T02:15:30Z	215166	18eeda73cb8fd25fdfe2ca77776fd9134ca4dc6d4c7349a4f0b7c4c018856fcc
 335	rendition	https://ia801803.us.archive.org/BookReader/BookReaderImages.php?id=birdsAustraliav6Goul&itemPath=%2F17%2Fitems%2FbirdsAustraliav6Goul&server=ia801803.us.archive.org&page=n207_w960.jpg	2026-12-12T10:35:16Z	1019937	26ee916f98a5c221db34b52077a4fd61c900941158045965c9590f909764a727
 -	book	https://archive.org/metadata/birdsAustraliav6Goul	2026-12-12T00:14:07Z	59173	e98672e82c9478872b17795f1b4c610a90862cf8c011b4585701f15baf6173b4
+-	book	https://archive.org/metadata/birdlore111909nati	2026-12-12T10:49:19Z	88134	8712c8a497ebc4d4121df59d491fc2bb4dd96fca15c47f53c88b41f1bd0d3f12
+16	rendition	https://ia600906.us.archive.org/BookReader/BookReaderImages.php?id=birdlore111909nati&itemPath=%2F21%2Fitems%2Fbirdlore111909nati&server=ia600906.us.archive.org&page=n21_w960.jpg	2026-12-12T10:53:20Z	173398	4567aebcf547c24298ec1d7be4f8066b2beadc1f51e8cfa2539aa6279f55113f
+700	rendition	https://ia600106.us.archive.org/BookReader/BookReaderImages.php?id=reportonunitedst02unit&itemPath=%2F24%2Fitems%2Freportonunitedst02unit&server=ia600106.us.archive.org&page=n814_w960.jpg	2026-12-12T01:47:54Z	200587	cb85b078395f3ce11c180850ed39bcb632709985c375a385cc003f5227be3c9d
+-	book	https://archive.org/metadata/reportonunitedst02unit	2026-12-12T01:43:22Z	203107	eb42d5c66128d308a14c7071df05ba47c2f816beddf3738a1cc367451e79c327
+-	book	https://ia600106.us.archive.org/24/items/reportonunitedst02unit/reportonunitedst02unit_hocr_searchtext.txt.gz	2026-12-12T01:43:32Z	720750	8996fd955a8ad89bd57f301ba8c2e33da99de4a46269e6228b6d81c85b37d66b
+-	species	https://species.wikimedia.org/wiki/Auriparus_flaviceps	2026-12-12T01:49:18Z	81335	1dd0f2fef9fe5f4c96f19bb9b15b4ed8f975c887f17b8616213bcce8102a9f6d
