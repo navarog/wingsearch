@@ -1,0 +1,769 @@
+{
+ "bird": "Passerculus sandwichensis",
+ "slug": "savannah-sparrow",
+ "name": "Savannah Sparrow",
+ "sources": {
+  "wikipedia": "Savannah_sparrow",
+  "wikidata": "Q287893"
+ },
+ "why": [
+  "Both sources open with how plentiful this sparrow is: the article has it widespread and abundant on open grassland, the book of the 1840s (Audubon) among the most abundant and the hardiest finches of its country. So the lead is that, with the bird’s length set against its spread wings on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "The article is short and says nothing of nest or eggs, so the old book carries Nesting whole and much of Habitat, Behaviour and voice and the fun facts, in its own words where they are lively; its measures stand in a line, in inches as printed. The map rests on sentences of the article alone: the book gives its places as ends of a range, a river, mountains and groups of states, none of which the rule of names fills."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Small, plentiful and hardy",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small sparrow lives in open grassland in North America. It is widespread there, and abundant.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "11–17",
+         "unit": "cm",
+         "as": "11 to 17 cm",
+         "on": [
+          "wp:Description/p2/s7"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "18–25",
+         "unit": "cm",
+         "as": "18 to 25 cm",
+         "on": [
+          "wp:Description/p2/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1840s book calls it “one of the most abundant of our Finches”, and one of the hardiest too: it stands the winter of the book’s “Middle Districts”.",
+      "on": [
+       "range1",
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "That book names the bird the Savannah Bunting, and in its text the Savannah Finch.",
+      "on": [
+       "H:s",
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "15–29",
+         "unit": "g",
+         "as": "15 to 29 g",
+         "on": [
+          "wp:Description/p2/s7"
+         ]
+        }
+       },
+       {
+        "label": "Wikidata’s adult weight",
+        "other": true,
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bsize",
+      "quote": "size2",
+      "from": "Length 5½ inches",
+      "to": "extent of wings 8½"
+     },
+     "more": {
+      "id": "bsize2",
+      "say": "So an 1840s book measures it, in inches. That length is about 14 cm.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is brown with dark streaks, as is typical of sparrows. Its underparts are whitish, with brown or blackish streaks on the breast and flanks.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Whitish stripes run over the crown and above each eye, sometimes with some yellow in them, more often close to the beak. The cheeks are brown, the throat white.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male and the female look the same, but the species as a whole varies quite a lot in its looks.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Its forms differ mainly in how dark their plumage is. In general those of Alaska and the interior are the palest, and those of the south-western coasts the darkest.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found on grazed grassland with low growth too, in winter above all.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1840s book: in winter it is often seen on wide open plains, thinly covered with tall grasses or low clumps of trees and briars.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1840s book has it “crowding our old fields and open woods of the south from October to April”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Belding’s Savannah sparrows stay all year in salt marshes on the Pacific coast of California.",
+      "on": [
+       "wp:Large-billed_sparrows/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are its main food. In the breeding season it eats insects as well.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It finds its food on the ground, or among low bushes.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "from four to six",
+        "to": "from four to six"
+       },
+       "whose": "From an 1840s book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1840s book: the nest is placed on the ground, at the foot of a tuft of rank grass or of a low bush.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is formed of dry grasses and sunk in the soil or among the grass; the inner part is finished with straw and finer blades.",
+      "on": [
+       "habitat5",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1840s book: the eggs are of a pale bluish colour, softly mottled with purplish-brown.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "An 1840s book: in what it calls the Middle States the bird generally breeds twice in a season; eastward of Massachusetts, never more than once.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "While breeding, these birds are typically met with in pairs or as families. For the winter migration they gather into flocks.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1840s book: during winter it keeps company with the Field Sparrow and the Bay-winged Sparrow.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song",
+      "say": "Its song mixes chirps with trills. On the wing it gives a thin call, which the article writes “seep”.",
+      "on": [
+       "wp:Behavior/p1/s6",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice-q",
+      "quote": "voice1"
+     },
+     "more": {
+      "id": "voice-q2",
+      "say": "So wrote the author of an 1840s book, who would not call its notes a song.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1840s book: in spring, when disturbed and forced from its perch, it flies quite low over the ground “in a whirring manner”, and alights again as soon as it has the chance.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guatemala"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, as “Lives”: the sentences name its north, its middle and its Pacific coast for breeding, and its south for the winter. Mexico is “Lives” too: one sentence has the bird wintering there, another breeding there. For “Central America” six lands are filled; Guatemala is marked “Breeds”.",
+    "on": [
+     "wp:lead/p2/s1",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. The north of South America, where the second line below ends the winter range, is not filled. Nor are the places of the 1840s book filled for its words: Labrador, Nova Scotia, Texas and Maryland stand there as ends of its range, the Columbia is a river, and the “Southern States” are a group of states, not a land of the map.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2",
+     "rngq",
+     "rngb"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in Alaska and Canada, in the north, the middle and along the Pacific coast of the United States, and in Mexico and Guatemala.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "The breeders of the Pacific and of Mexico stay all year. The others migrate: their winter range begins in the south of the United States, runs on through the Caribbean and Central America, and ends in the north of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngq",
+      "quote": "habitat9"
+     },
+     "more": {
+      "id": "rngb",
+      "say": "So an 1840s book sums up where the bird is found. It also says that it is extremely abundant during winter in all the Southern States, breeds from Maryland eastward, and ranges as far north as Labrador.",
+      "on": [
+       "habitat9",
+       "range6",
+       "range7",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Taken in the broad sense, the species is counted as threatened by the IUCN.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its subspecies are sorted into several groups, and some of the groups have at times been counted as species of their own.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The Ipswich sparrow was formerly counted as a species, as a rule; the large-billed sparrows, too, are sometimes treated as one.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Large-billed_sparrows/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1840s book likens its notes to a cricket’s: perched on a fence rail, the top of a stone, or a tall grass or bush, the bird is “mimicking as it were the sounds of the common cricket”.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A specimen of it was collected in May 1778, on the third voyage that James Cook made to the Pacific.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The specimen itself no longer exists. But William Ellis drew the bird in colour on the voyage, and London’s Natural History Museum holds his drawing today.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1840s book believed that it crosses the broad Gulf of St. Lawrence without resting.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its English name comes from Savannah, in Georgia. Alexander Wilson, who first saw it on the coast near there, gave it the name in 1811.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word sandwichensis in its scientific name is for Sandwich Sound in the south of Alaska, which is called Prince William Sound now: the first specimen came from there.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789. He put it with the buntings and named it Emberiza sandwichensis.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1840s book prints its scientific name as Emberiza savanna. Today it is the only species in a genus of its own, Passerculus, which Charles Bonaparte, a French naturalist, introduced in 1838.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised",
+       "stat": {
+        "id": "subsp",
+        "fig": "17",
+        "unit": "subspecies",
+        "as": "Around 17 subspecies",
+        "on": [
+         "wp:lead/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Very rarely, a stray bird turns up in western Europe.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "cut for length when the page stood at 61 statements; a land named for a stray is not filled, and the line under the map would have had to name it"
+  },
+  {
+   "say": "In the subspecies that carries the species’ own name, the weight averages 20.1 g.",
+   "on": [
+    "wp:Description/p2/s8"
+   ],
+   "why": "it lies inside the span on the ruler, where Wikidata’s adult weight stands beside it; “nominate subspecies” would need explaining"
+  },
+  {
+   "say": "The 1840s book calls its flight rather irregular, yet “considerably protracted”.",
+   "on": [
+    "habits1"
+   ],
+   "why": "cut for length; the crossing of the Gulf is the half a child would repeat"
+  },
+  {
+   "say": "The 1840s book: a Mr. Townsend found it on the Rocky Mountains and about the Columbia river, where it was common.",
+   "on": [
+    "habitat7"
+   ],
+   "why": "the book’s own line of places, quoted in the Range, already names the Columbia river; the Range is full"
+  },
+  {
+   "say": "The 1840s book: it extends along the coast of the Gulf of Mexico to within Texas.",
+   "on": [
+    "range4"
+   ],
+   "why": "the book’s line of places names Texas already"
+  },
+  {
+   "say": "The 1840s book’s other measures: bill along the ridge 5⁄12, along the gap 6⁄12; tarsus 10⁄12.",
+   "on": [
+    "size2"
+   ],
+   "why": "twelfths of an inch for the bill and the leg: too fine for a child’s page"
+  },
+  {
+   "say": "The Savannah sparrows proper all migrate, and where they winter overlaps widely.",
+   "on": [
+    "wp:Savannah_sparrows_proper/p1/s1"
+   ],
+   "why": "the sentence stands under a heading that the reader of a line is not given, and the groups of subspecies would need explaining; the Range says who migrates"
+  },
+  {
+   "say": "The San Benito sparrow stays all year on islands of that name, off Baja California; one stray was seen on Cedros Island in April 1906.",
+   "on": [
+    "wp:Large-billed_sparrows/p3/s1"
+   ],
+   "why": "one group of subspecies on a few small islands; Habitat has Belding’s sparrows as its example of birds that stay"
+  },
+  {
+   "say": "Four further subspecies have lost general acceptance.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "a detail of the count of subspecies, which stands as a figure"
+  },
+  {
+   "say": "Feet, legs and the lower half of the bill are horn-coloured; the bill’s upper half is dark grey, and the eyes are dark.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the look has two tiles already"
+  },
+  {
+   "say": "Blackish-brown flight feathers, edged light brown or white.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the look has two tiles already"
+  },
+  {
+   "say": "A DNA study of 2005 found the Ipswich sparrow to be a well-marked subspecies and the large-billed sparrow of the south-west more distinct.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "hard for a child of ten; the small line under the groups says what the two were counted as"
+  },
+  {
+   "say": "Migrants of the Savannah sparrows proper can usually not be traced with certainty to the population they bred in.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "needs the groups of subspecies explained"
+  },
+  {
+   "say": "Wikidata calls it a bird of the day (“diurnality”).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source there is named only by an item’s number, and neither the article nor the book speaks of it"
+  },
+  {
+   "say": "Gmelin worked from two earlier descriptions, Latham’s Sandwich bunting of 1783 and Pennant’s of 1785.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a chain of names for a grown-up; Its names keeps Gmelin, Wilson and the book"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler; no picture file was opened.",
+  "The book’s year: the citation gives 1840–44 for the work (volume 3), so the lines say “an 1840s book” and name no single year.",
+  "The book’s names for the bird: its heading has “Savannah Bunting” with the scientific name Emberiza savanna, and its text says “the Savannah Finch”. The two English names are told once, in the small line under the lead’s first line from the book, where the page first quotes it; the scientific name stands under Its names.",
+  "The status: Wikidata gives Least Concern (the Red List’s edition 2021.3). One sentence of the article (Behavior, the fifth) says that the species in the broad sense is held to be threatened by the IUCN; it names no category and no year. The two do not agree, and both are shown, each as its source’s: the article’s as the second line of the status tile. The article’s own box gives Least Concern, as Wikidata does, but a page cites sentences alone. Nothing in hand settles what the sentence rests on.",
+  "The song: the 1840s book says the bird cannot be said to have a song and likens its notes to a cricket’s; the article describes a song of chirps and trills. Both are shown, each as its source’s.",
+  "The length: the article has 11 to 17 cm; the book’s 5½ inches is about 14 cm and lies inside that span. It stands in a line, in the book’s own words with the centimetres after them in ours, and not as a figure or a row of a ruler: the checker cannot hold a number written with a fraction sign, so no statement of the kind “number” is used. The book’s spread of the wings, 8½ (inches, going by the passage’s first measure: about 21.6 cm), lies inside the article’s 18 to 25 cm; the page quotes it and does not convert it, since the passage names the unit once only. The game card prints a wingspan of 18 cm (not shown).",
+  "The weight: the article’s span of 15 to 29 g stands on a ruler with Wikidata’s adult weight of 19.5 g, which lies inside it. The article’s average for the nominate subspecies (20.1 g) went to the candidates.",
+  "The clutch: the article gives none (no sentence speaks of eggs or of a nest), so the 1840s book’s words stand as the figure. Wikidata’s “litter size” is 4.5, a number with a fraction: by its look a mean, and not shown. The game card’s nest, “ground”, agrees with the book.",
+  "The broods: the book’s “Middle States” and “to the eastward of Massachusetts” are told as the book’s; the page does not say which states are meant.",
+  "The map rests on sentences alone. By the rule of names the 1840s book fills nothing: Labrador (“as far north as”), Nova Scotia (“to”), Texas (“to within the Texas”; “From Texas to the Columbia river”) and Maryland (“from Maryland eastward”) are ends of a range, or a start with a direction; Massachusetts is named for what lies east of it; the Columbia is a river and the Rocky Mountains a range; the “Middle Districts”, the “Middle States” and “all the Southern States” are groups of states of the 1840s, which the map’s set does not have under those names. The book’s words stand in the second tile of the Range and in the line under the map; a map that no book fills has no list of places not drawn (its box may not speak of a book).",
+  "The Southern States: this is the one place of which the book says plainly that the bird is there (extremely abundant during winter), and it is not filled. The set has a region “South (United States of America)”, but that is a fixed group of today’s states which holds Texas, a land the book names apart; and the rulings of 7 Dec 2026 draw an old book’s “Western U. S.” as the United States, not as the set’s region “West”. Following that row would fill the main part of the United States as a winter land. I was not sure that the words are of the same kind (they do not hold the land’s name), so the guide’s rule of names was followed, as for “the Middle and Northern States” on an earlier page, and the question goes to the builder. Filled from the book, either area would also have kept the sentences’ fill of the United States off the map: the generator lets no sentence paint over a book’s fill.",
+  "The United States: the sentences name its north, its middle and its Pacific coast for breeding and its south for the winter. None of these is an area of the set under that name, so the main part of the land is filled whole by the clause “part” (not Alaska, which has a place of its own, and not Hawaii, which no sentence names). It is marked “Lives”, the one word of the legend that is true of the whole land: “Breeds” would be wrong of its south, “Winters” of its north. Mexico is “Lives” for the same reason: one sentence has the bird wintering there, another breeding there, and a third calls the Mexican breeders resident.",
+  "The Caribbean and the lands of Central America are filled as winter lands (clause “named”: the winter range runs across them). For “Central America” six lands are filled; Guatemala, the seventh, is named as a breeding land and marked so. Not filled: the north of South America (the end of the winter range; the set has the continent alone for it), western Europe (a very rare stray; that line went to the candidates), and California and Baja California by themselves for Belding’s sparrows and the San Benito sparrow (single groups of subspecies; California lies inside the fill).",
+  "The lead’s title says “hardy” on the book’s word alone (one of the hardiest); the article does not use the word.",
+  "Belding’s sparrows: the sentence gives them a double name in brackets, Savannah or large-billed; the page calls them Belding’s Savannah sparrows.",
+  "Plain words for hard ones: “supercilium” is told as a stripe above each eye, “sexually monomorphic” as males and females looking alike, “sensu lato” as “in the broad sense”, “resident” as staying all year.",
+  "The flight call: the article’s one word for it stands in quotation marks inside a line that says the article writes it so; the sources say that words in quotation marks are a book’s unless the page marks them as Wikipedia’s.",
+  "The specimen of May 1778: the sentence on Cook’s voyage does not call it the first specimen; the opening says that the first specimen came from the same sound. The fun fact says “a specimen” and rests on both sentences.",
+  "Not used from Wikidata: the range map image (a file, with no source), the litter size (above) and “diel cycle: diurnality” (candidates).",
+  "Food pictures: grain under “seeds” and a beetle under “insects” (a stand-in, named under the pictures) were both read before, so no picture waits for a reader. The book has no passage on food.",
+  "Conservation is thin: neither the article nor the book speaks of a threat or of a trend in numbers, so the part has the status with the article’s line beside it, and one tile on the groups that have been counted as species, which is what “in the broad sense” turns on."
+ ]
+}

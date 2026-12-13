@@ -1,0 +1,959 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spizella passerina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chipping sparrow is fairly tame. Before house sparrows were brought to North America it lived in cities in large numbers, in much the same role that they have there now.",
+   "key_sha256": "50224f04b24263d96f830cf1d8cb3dd8eb20e426abfc32a5ab8663bfa25b9a2a",
+   "note": "The grounds say \"fairly tame\" and \"filled much the […]\"; the line says no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where there are no house sparrows, it is still found around people’s homes, and it is relatively unafraid of people.",
+   "key_sha256": "b3df527df2929c6c712a093a174af9d7ab4e0ef6665a5aa33172cf2797b5733d",
+   "note": "The grounds say \"continue to be […]\", which the line follows closely.",
+   "rests_on": [
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the most familiar species about houses, in gardens and elsewhere.",
+   "key_sha256": "cdecd37ef0816048781561a2645b598091cb3bb8519301e756f6fadbd34ce001",
+   "note": "The citation names Coues, Key to North American Birds, 1903, which matches the line's \"A 1903 book\". The book says \"the most familiar species about houses, in gardens, and elsewhere\".",
+   "rests_on": [
+    "home"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is gray underneath and orangish-rust on top, all year round.",
+   "key_sha256": "3df525092ffee424c43517b4cec119b9917ea3a4390c5c3d4ad733768e1480b4",
+   "note": "The grounds say \"Throughout the year […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "moult1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It moults two times each year.",
+   "key_sha256": "1065ad78494b843ac3edf9d267fcb1b49d5be4c57e7d5d7534ed6a29b90404f1",
+   "note": "The grounds say \"It molts twice […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage its reddish cap is distinctive. It also has a black line through the eye and a nearly white eyebrow stripe.",
+   "key_sha256": "38eb8f2304569ccdc9f800cc1b9411bacce9368619a2e235a4178fd0791d1201",
+   "note": "The grounds give \"a distinctive reddish cap\" in breeding plumage, \"a nearly white […])\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A non-breeding adult is less clearly marked in the face: its eye-line is dark, its eyebrow dusky and its cap brownish.",
+   "key_sha256": "96de0e6f0d69214f512025237bbb442f3df22a6c1c9f6cf6084e4d886e91c0cc",
+   "note": "The grounds say non-breeding adults are \"less prominently […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is strongly streaked underneath. Its dark eye-line, like that of a non-breeding adult, reaches both before the eye and behind it.",
+   "key_sha256": "8a3d701bb1b26ecfe540fba6795bab6e69fd27693bede69e18843c0ec4ecbed0",
+   "note": "The grounds say juveniles are \"prominently streaked below\" and, \"Like non-breeding adults\", have a dark eye […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a young bird the cap and the eyebrow vary, and are generally indistinct.",
+   "key_sha256": "dbdb909736769be2555ae2c995104336db71d67a21d2b4ccd69edacffe3c2a82",
+   "note": "The grounds say the cap and eyebrow \"are variable […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it smaller than the Tree Sparrow. It gives two measures, a length and an extent, and names no unit beside them.",
+   "key_sha256": "06be61c636a3802f53a1a72b19d0fb1b5b074b112573f1b4e2e02b0d157f75dc",
+   "note": "The book says \"Smaller than the Tree Sparrow; length 5.00–5.50; extent 8.00–9.00\" and names no unit. The citation gives the year 1903.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places differ. Western birds take mainly to forests of conifers; in the east it is parks, gardens, farmland and woodland that they choose.",
+   "key_sha256": "ebadf207b79a113f30bd8927c82b616e4c8070a7c2c40dc59e95abca24316110",
+   "note": "Matches \"In the west […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open, grassy clearings in woodland and in grass fields with shrubs.",
+   "key_sha256": "eaeb00c88a6592a52c6f348f4c47e5d48748885c577577f79ea47efc952cb3ee",
+   "note": "Restates \"breeds in grassy […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whatever the season, it searches for food on the ground where there is cover, often by the edge of a field.",
+   "key_sha256": "4a903662de74f4fd291ac7e804143fd375d45b8595e88fc83ef46fad80dc611d",
+   "note": "Restates \"Throughout the year ... forage on the […]\", keeping \"often\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds are on its menu the whole year. While it breeds, though, most of what it eats is insects.",
+   "key_sha256": "215d2bc431e2fa67501657bba5ff96ccf8038fe74a48d0a12f4aaf6dd93f58e6",
+   "note": "Matches \"feeds on seeds […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it takes spiders too.",
+   "key_sha256": "c708c6de657b54374f70d495ab3ce9a3ecc481e44a15226c309a4eb745ab560c",
+   "note": "Matches \"Spiders are sometimes taken\", keeping \"sometimes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it forages on the ground, where it finds seeds and more to eat besides. It clambers about in trees and on plants as well, eating small arthropods and buds.",
+   "key_sha256": "49a59205f71f3b0ba543b922eb0e70231fb3d184c0a4a9a6ec5b17e618da5776",
+   "note": "Matches \"mostly forage on […]\".",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In spring the seeds of the plant Taraxacum officinale are important food. So are seeds of other plants, among them Stellaria media and Chenopodium album.",
+   "key_sha256": "9b681eeb54dd9fe4405fa5ca778fc76c01229fd1c07ab93ffa34d7aa211d9cc5",
+   "note": "The ground's sentence is garbled: \"and seeds from […] ... Stellaria media, Chenopodium album ... and others\" has no verb of its own. It is unclear whether it calls these seeds \"important\", or important \"during spring\", as the line's \"So are\" can be read to say.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–7 eggs",
+   "key_sha256": "6a62e3244c2a092866bf2f2affda896b87e7c8878d56dae4016a8c8e4d7cbebd",
+   "note": "Matches \"lays a clutch […] ... eggs\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 10–15 days",
+   "key_sha256": "88e637579ec4807262993ced2fbda5a30cbcf5a95719a516b493a6d30d091597",
+   "note": "Matches \"incubated by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, normally below: 6 m",
+   "key_sha256": "a79bb2d54695a21154a2246bc5c9af65be3b323e3b9560ad3e9fe7e98ec852f4",
+   "note": "Matches \"normally above ground […]\"; the hedge \"normally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest height, on average: about 1 m",
+   "key_sha256": "5df6647304e4a67d923dbfca0d487b57d588146fa3cc82b9b24318de89adb5a6",
+   "note": "The ground says the nest is \"about 1 metre […]\". The figure, the unit, the hedge \"about\" and the name \"on average\" all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding gets going in late April and in May. Often the nest is built in a tree, and that tree is usually a conifer, above all a short, thick, young one; or it is in a bush.",
+   "key_sha256": "034887f13c7e55a4222bbcd4a09d2fdce9f7373cf049077b43eaf418f55b1c44",
+   "note": "The grounds say \"Breeding starts in […]\" and \"usually a conifer […]\". The hedges \"often\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s4",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds it in about four days: a loose platform made of rootlets and grass, with an open cup inside, of animal hair and plant fibre.",
+   "key_sha256": "dc64fcfbfe06ca173cce946b7e1c218fc15289ec59191530703daff17d23ddfe",
+   "note": "The grounds say \"constructed by the […]\" and \"loose platform of […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white to pale blue, with markings of purple, brown or black. An egg is about 17 mm by 12 mm, and it is the female that sits on the eggs.",
+   "key_sha256": "31dd4853d53df1c90e90b694951f2a41d3a76459bd433b846c32d38e20ae973f",
+   "note": "The grounds say \"pale blue to […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: eggs bluish, sparsely speckled with blackish-brown, chiefly about the larger end, and with purplish shell-markings.",
+   "key_sha256": "a320105cebad7e5bd5c4f916b4f94df67ba25cb847b59a15bd3230f37429c45c",
+   "note": "Coues 1903 says \"bluish, speckled sparsely and chiefly about the larger end with blackish-brown, with purplish shell-markings\". The source is a book and the year 1903 matches.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird sings a trill.",
+   "key_sha256": "de9d472cbd9b1a07f709cf7af39cc2f2f45bd96951d97fcd915f538b9eafd787",
+   "note": "The ground says \"The song is […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male starts to sing soon after the female has arrived, to find a mate and court her.",
+   "key_sha256": "eedc8149c357ba8b8a6b3bb7e6cb42f7227f4625ac99c220550ba9e2d60c3dbc",
+   "note": "The ground says \"The female arrives […]\". The plain reading of \"soon after\" is after the female's arrival, which is what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males come to the breeding grounds first. A female follows one to two weeks behind.",
+   "key_sha256": "76e084a669872d006d65f353e8a08202d30d94ffd0b42d7e95d9e900f428eaf0",
+   "note": "The grounds say males \"start arriving at […]\" and \"The female arrives […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a pair has formed, nesting starts. That is about two weeks, or less, after the female arrived.",
+   "key_sha256": "388fc9343fec657177b7781c4e0c74c83e3224a9d22f45e81a62f56316a8f327",
+   "note": "The ground says \"After pair formation […])\". The line's \"about two weeks, or less\" renders \"within about two weeks\" faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter makes them sociable: they gather in flocks, and sometimes join birds of other species.",
+   "key_sha256": "f41a2cd4d77e654f14f3195c23fd4aba57bdd7830c7a1e203d62e97c28d89a48",
+   "note": "The ground says \"In the winter […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States are filled whole, without Alaska and Hawaii, though the sentence names only their south as a winter land. Alberta and Ontario are filled whole as well; the sentence names the south of the one and the north of the other.",
+   "key_sha256": "9c0888ec6936694616cd8fc38986d709d8e92b93f853fb3d0a22db106d8908df",
+   "note": "The legend maps \"southern United States\" to United States (main part), \"southern Alberta\" to Alberta and \"northern Ontario\" to Ontario. The line states this mapping correctly.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only part of the birds migrate. Those of the north fly south in the fall, spend the winter in Mexico or in the south of the United States, and fly north again when spring comes.",
+   "key_sha256": "a82520185a625a5cca5cf7a9dc23a88afe0462f643b7117e03453dfa392db204",
+   "note": "\"a partial migrant […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males start to reach the breeding grounds in March in the more southern areas, Texas for one. In the south of Alberta and the north of Ontario the first come in mid-May.",
+   "key_sha256": "af43b5c0741533abb4e9f29bbebe54f463789513471d59a93f8aa351bd90ae2b",
+   "note": "\"start arriving at […])\" carries both parts of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as eastern North America, north to the subarctic regions, west to the Rocky Mountains and south into Mexico. The book calls it migratory in most regions, but breeding throughout its range.",
+   "key_sha256": "2e7bcad6fb6cf45aa613af57387af47d98b45cc402b12fe78882a8fafc225cd6",
+   "note": "The words follow Coues, Key to North American Birds, 1903: \"Eastern N. Am., N. to subarctic regions, W. to Rocky Mts., S. into Mexico; migratory in most regions, but breeding throughout its range\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is found over a wide area, and in most of its range in North America it is common.",
+   "key_sha256": "2dec894987e35b94cf0a8d661371c7ef5cd3a14e74330fe2128412144a92749e",
+   "note": "\"widespread ... and common across […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it extremely abundant.",
+   "key_sha256": "ba1ed39b1e5d2b3b3c756783a111f95de55592bc77d7519c7dc5ddb830ab0c80",
+   "note": "Coues 1903 says \"extremely abundant\".",
+   "rests_on": [
+    "home"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates at night, and as it does so its piercing flight call can be heard.",
+   "key_sha256": "3bd28da4a8c348eca8f1b9857e80e413658472895af6f44089d61213981dccd0",
+   "note": "\"a piercing flight […]\" carries both night migration and the call.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds are brood parasites, and they often choose this sparrow’s nest. When they do, the nest is usually abandoned.",
+   "key_sha256": "208c99e0852a72de9bc7e7a37710790dfc2ed0ecb7d45f068b16e4d01445c596",
+   "note": "\"often brood parasitized […]\". The line keeps both \"often\" and \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists “Hair-bird” among the bird’s names.",
+   "key_sha256": "b490661dcffc8d60b951021186efc96330dd769c6e12e64c3a2995c8fe3b999d",
+   "note": "Coues 1903, p. 435, lists \"Hair-bird\" among the names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book describes its nest: fine dried grass, lined with hair.",
+   "key_sha256": "405ac6a00fd83c71a0d66c77f0051da4ee17f2e95c70bb7cf461e6e7f4c1d150",
+   "note": "Coues 1903 says \"nest of fine dried grass, lined with hair\".",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with several English names, among them Social Sparrow and Chip-bird or Chippy.",
+   "key_sha256": "4e460cd88dc33fcf18d33805be29a3e805b85f4b13d67c76ea7b4398ee0e7ec4",
+   "note": "The 1903 Coues passage opens with \"S. socia'lis\" and then lists \"Social Sparrow. Chipping Sparrow. Chip-bird or Chippy. Hair-bird.\" So several English names head the account, these two among them.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book names the species S. socialis, and explains the Latin word socialis: given to society, sociable.",
+   "key_sha256": "eedd3d87c62a7922e1f96ffedbdc2be2a91ec85e17e8be894f9debd7f96232c9",
+   "note": "The passage gives \"S. socia'lis. (Lat. socialis, given to society, sociable.\" exactly as the line has it.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Spizella passerina. It belongs to the New World sparrows, whose family is called Passerellidae.",
+   "key_sha256": "ee4b04479c0ede93c678d39b0981dd464c6677a454ae8c1be69f19ed449ae93b",
+   "note": "\"The chipping sparrow […].\" The line only puts this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are five subspecies of it.",
+   "key_sha256": "ecb5a613feaf34482560e8d7f39540515877e6b9e3de55f5662b84d0d46f072c",
+   "note": "\"The chipping sparrow […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q645203, as it stood on 15 November 2026: no mass. Coues, 1903, vol. 1, p. 436: none.",
+   "key_sha256": "f41384700aabc58b7946a4051950265cdafb18ab5a4506184442d99062ba8410",
+   "note": "The weight stands only in the Description list (\"Weight: 0.4–0.6 oz (11–17 g)\") and in no sentence. The Wikidata statements have no P2067 mass, and the Coues passages give no weight."
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q645203, as it stood on 15 November 2026: no wingspan. Coues, 1903, vol. 1, p. 436: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "key_sha256": "f6d61bf8370455e1e60524caa2f52f4949dc67cc3dabc910b7accf0102a7211f",
+   "note": "The wingspan stands only in the Description list (\"Wingspan: 8.3 inches (21 cm)\") and in no sentence. Wikidata has no P2050. Coues gives \"extent 8.00–9.00\" with no unit, as the line says."
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall. Read for it: Wikipedia, “Chipping sparrow”, the revision of 17 October 2026: no sentence says whether its numbers rise or fall. The article calls the bird common in most of its range, and says that cowbirds often cause a nest to be abandoned. Wikidata, item Q645203, as it stood on 15 November 2026: nothing on it. Coues, 1903, vol. 1, p. 436: the book calls the bird extremely abundant, and says nothing of numbers rising or falling.",
+   "key_sha256": "8dcc3faff5b7f8a8721a9f31b44042e130d0bd0486aafaefb1b7a9dae78a89c8",
+   "note": "No sentence, list or box row speaks of a trend; the box gives only \"Least Concern (IUCN 3.1)\". \"common across most […]\" and \"often brood parasitized […]\" are fairly reported, as is Coues's \"extremely abundant\"."
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "046830f4afc1fe41ce83e4dd51627cf417061b853f6df07a7be4667f9b86ac5b",
+   "note": "The picture under \"insects\" is a scarab beetle, held as a stand-in. Both \"seeds\" and \"insects\" come from \"feeds on seeds […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high a nest sits. Normally it is off the ground.",
+   "key_sha256": "296446df3818d2928785beede510deecdc26d175a613d4a218e9019c2c36fdac",
+   "note": "\"The nest is […]\". The line keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s, each land whole. One names Mexico and the south of the United States as winter lands; the other names Texas, Alberta and Ontario as places where males arrive to breed. The range a 1903 book gives, in the last line below, is not drawn.",
+   "key_sha256": "a6cf0e7bb84e88bc8f0e6224c386264be1e26b192808f9b142e65b8ee29ac08a",
+   "note": "The map's lands come from \"overwinter in Mexico […] from \"arriving at the […] ... such as Texas ... southern Alberta and […]\". The words \"each land whole\" disclose that only parts are named. The Coues range is given in a line and is not in the map's fill.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2901713b8728fb273f200fa1b599747a7895b37790ac825ba2a0a2cd6ace5be",
+   "note": "The sentence says northerly populations fly south \"to overwinter in Mexico\", which carries Winters for Mexico.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2321189d75ff32afd7763a3cbeef6f1c05d95f079243cc60c35a03580258aa8f",
+   "note": "\"overwinter in ... the southern United States\" names only a part of the land, and under the rule a part fills it whole. The sentence means the southern part only.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cc707f766abdb4291fc27d3ee9895e6268e6b3b2a900f60d56700155006784a2",
+   "note": "Males arrive \"at the breeding […])\", which names Texas as a place where the bird breeds.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Alberta”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "419fc5223a3485ba85c60fa07fa94ce9eb32ce0958aab22b0aacc9a953d34a2e",
+   "note": "The breeding grounds include \"southern Alberta\". Under the part rule that fills Alberta, though only its south is named.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8df14e4c5a9eab3939803004f3ed24259c615efc0427b11c7050109b54c607f2",
+   "note": "The breeding grounds include \"northern Ontario\". Under the part rule that fills Ontario, though only its north is named.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A sparrow close to people",
+   "key_sha256": "f0b50c1d76aa85c08c6a4b20c35a50c800b27db716c3e3991ee22e00775f2ca7",
+   "note": "The grounds say \"fairly tame\", \"associated with human […]\", and the 1903 book says \"most familiar species about houses\". Together these carry \"close to people\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s1",
+    "home"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1c66eff85e208f7dd054a7e44153da8897b0c6b33e2bcaaeb5c24d5d1e18064e",
+   "note": "The part gives plumage descriptions and, from the 1903 book, \"Smaller than the Tree Sparrow; length 5.00–5.50\". So it does cover both size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Behavior/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Behavior/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "66900c4d04ff7a9c71a016cd362b110d0fd217fe9cbd478521a992a20c3bde41",
+   "note": "The quotation \"eggs 4–5\" is cited to Coues, Key to North American Birds, 1903, so \"A 1903 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "315d66c29ac60fdbbfd97cb1ce90dd9b776b831bea9a847c6623264de7730d6e",
+   "note": "The part holds the song (\"The song is […]\"), singing to court a mate, arrival and nesting, and winter flocking. All of this is behaviour and voice.",
+   "rests_on": [
+    "wp:Behavior/p1/s4",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "food3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In spring the seeds of the plant Taraxacum officinale are important food.",
+   "key_sha256": "0d59c5898e2a0fd4c6fb8258e16fad1b46bc7e4f619658597abd0619ada11f75",
+   "note": "The ground says \"Taraxacum officinale seeds […]\"; the line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The United States are filled whole, without Alaska and Hawaii, and marked “Lives”, not “Winters”: one sentence names only their south, as a winter land, and a second has males arrive to breed in Texas, one of their states. Alberta and Ontario are filled whole as well; the second sentence names the south of the one and the north of the other.",
+   "key_sha256": "dd3159f2559238c1d65d200c30785a1a14c21a7e4322958802a794420113b93f",
+   "note": "The line matches its grounds. The first sentence names only the \"southern United States\" as a winter land, and the second has males arrive at breeding grounds \"in more southern […]\" and \"in southern Alberta […]\". The map lists the United States (main part) under Lives and Alberta and Ontario under Breeds.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from two sentences of Wikipedia’s, each land whole. One names Mexico and the south of the United States as winter lands; the other names Texas, Alberta and Ontario as places where males arrive to breed. With a winter land in their south and a breeding place in Texas, the United States are marked “Lives”. The range a 1903 book gives, in the last line below, is not drawn.",
+   "key_sha256": "2eeac3ae539c977d8f62f140469ec318d71d9a35eae494a90e28a8dfa6014bbe",
+   "note": "The two sentences give Mexico and the […]\" as places to \"overwinter\", and Texas, southern Alberta and […] as places where males arrive at breeding grounds. The map's lands come only from these, so the 1903 Coues range (\"Eastern N. Am., N. to subarctic regions…\") is indeed not drawn.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5d97a7553a5973e0fb6af0597d6a7ebdb92cd8548d010383e3f68d4b2edcf3a4",
+   "note": "The sentence says birds \"overwinter in … the southern United States\", so the bird is found there and the weaker word \"Lives\" is carried. The sentence names only a part (\"southern\"), which the named clause lets fill the main part whole.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "922c4f7b1058b3f5643e2b6a7c55dffbf5f2aed11ae9732e5d0a39d459276a38",
+   "note": "The line only reports the owner's ruling for the book's words \"Eastern N. Am.\", and those words stand in the 1903 Coues ground. The ruling's whole fills go past the book's \"W. to Rocky Mts.\", but the line does not say otherwise.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Canada and the United States, without Alaska and Hawaii, are filled whole and marked “Lives” for the book’s “Eastern N. Am.”, though the book ends the range at the Rocky Mountains. Texas, Alberta and Ontario are marked “Breeds”, each whole: a sentence of Wikipedia’s has males arrive to breed in Texas, in the south of the one province and in the north of the other.",
+   "key_sha256": "c538f0d343395d0089f5dfefe1ef2b4aae6997b7da8e6516dc7f88204f285bb4",
+   "note": "The legend and map grounds show Canada and the United States (main part) under Lives for \"Eastern N. Am.\", and the book does say \"W. to Rocky Mts.\". The Wikipedia sentence has males arriving at the […] in Texas, southern Alberta and […], as the line says.",
+   "rests_on": [
+    "range",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book names “N. to subarctic regions, W. to Rocky Mts., S. into Mexico”, and the map does not draw it: three limits (“N. to”, “W. to”, “S. into”): the book says how far the range reaches each way.",
+   "key_sha256": "93e3bee8cc1f5c28c9cb996ef49bb30ad9a8a604e6e6dc55ff66db8b2717fa19",
+   "note": "The book's \"N. to subarctic regions, W. to Rocky Mts., S. into Mexico\" are three limits of reach, and the map ground lists them as named but not drawn. \"Each way\" here means the three named ways.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, for its “Eastern N. Am.”; the other fills are from two sentences of Wikipedia’s, each land whole. One names Mexico as a winter land; the other names Texas, Alberta and Ontario as places where males arrive to breed. The south of the United States, a winter land in the first of those sentences, is not marked as one.",
+   "key_sha256": "4b40775159893702ef08714af89d7dc18e360851aa1d43e77f34cacfd4ec55ca",
+   "note": "Mexico comes from \"overwinter in Mexico […] Texas, Alberta and Ontario come from the males' arrival sentence. The map ground shows no Winters fill for the southern United […] the book's year, 1903, matches.",
+   "rests_on": [
+    "range",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbfbc799cf99bc429e3269ad5a4468d785ffaa3658023de87819e0bbf29893de",
+   "note": "This is judged by the ruling that fills Canada whole for \"Eastern N. Am.\". The book means only eastern Canada, \"N. to subarctic regions\" and \"W. to Rocky Mts.\", which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spizella passerina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b3ab587e60105eafd10abbd6b9749ca9ffbfe9c071192ce804e05f3cf9ca3b82",
+   "note": "This is judged by the ruling that fills the main part of the United States whole for \"Eastern N. Am.\". The book covers only the part east of the Rocky Mountains, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  }
+ ]
+}

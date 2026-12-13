@@ -1,0 +1,857 @@
+{
+ "bird": "Ramphastos sulfuratus",
+ "slug": "keel-billed-toucan",
+ "name": "Keel-Billed Toucan",
+ "sources": {
+  "wikipedia": "Keel-billed_toucan",
+  "wikidata": "Q47501"
+ },
+ "why": [
+  "The bird is known for its bill, which gave it the name rainbow-billed toucan: so the lead is the bill, with the 1834 book’s colours beside the article’s and the bird measured against its bill on one ruler. The page has no picture, because the packet names no figure of the book.",
+  "The 1834 book is a monograph of the toucans, strong on the bill, its colours and the old names, and silent on nest, eggs and food: those parts rest on the article. The map is the book’s Mexico alone; the lands the article names beyond it stand in the lines of Range, and the line under the map says which are left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rainbow bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its large, bright bill is green in the main, with orange sides and a red tip. Another name for the bird is the rainbow-billed toucan.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "An 1834 book calls this bird Ramphastos carinatus, the Sharp-billed Toucan. It gives the upper half of the bill as green, with a spot of “orange yellow” on each side; the lower half is “blue shaded with green”, and the tips are red.",
+      "on": [
+       "H:s",
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "bk1b",
+      "say": "The same book gives these measures: “Total length, 20 inches; bill, 6.”",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, bill included",
+        "stat": {
+         "id": "len",
+         "fig": "42–55",
+         "unit": "cm",
+         "as": "around 42 to 55 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its bill, on average",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "12–15",
+         "unit": "cm",
+         "as": "around 12–15 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Length in an 1834 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "light",
+      "say": "The bill seems big and unwieldy. In fact it is spongy, hollow bone under a coat of keratin, a protein that is hard and very light.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Typical weight",
+       "stat": {
+        "id": "weight",
+        "fig": "380–500",
+        "unit": "g",
+        "as": "about 380–500 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of its feathers are black. Neck and chest are yellow; at the foot of the yellow runs a narrow band of red, and the feathers under the tail are red too.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "spot",
+      "say": "The 1834 book found the orange spot on the side of the bill almost missing in some birds, split into a row of small spots in others, or widened into a broad band nearly as long as the bill.",
+      "on": [
+       "keel1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "feet",
+      "say": "Its feet are blue, and the tail has red feathers at its end.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "feet-b",
+      "say": "The 1834 book calls the toes violet, like the bare skin round the eye, and the eyes light green.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "toes",
+      "say": "On each foot two toes point forwards and two backwards. This may help it to stay on branches and to jump from one to the next.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of tropical forests. It roosts up in the canopy of rainforests: tropical, subtropical and lowland ones.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Altitude of its forests",
+       "stat": {
+        "id": "alt",
+        "fig": "1,900",
+        "unit": "m",
+        "as": "up to altitudes of 1,900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "Several toucans often roost together in a hole in a tree. A single hole could take five or six of them, in cramped quarters.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p1/s3",
+        "from": "snakes"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is fruit of many kinds. It may also take lizards, insects, eggs and nestlings.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "carrion",
+      "say": "In 2018 researchers in Costa Rica saw this toucan eating carrion: possibly the first time a toucan was seen to do so.",
+      "on": [
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It takes a fruit apart with its bill, then throws its head back and swallows the fruit whole.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "seeds",
+      "say": "Its meals matter to the plants. Large seeds that the birds have digested and thrown up are more likely to sprout than seeds that were not eaten.",
+      "on": [
+       "wp:Food_and_feeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–4",
+        "unit": "eggs",
+        "as": "1–4 white eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "15–20",
+        "unit": "days",
+        "as": "approximately 15–20 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Chicks’ eyes stay shut",
+        "stat": {
+         "id": "eyes",
+         "fig": "3",
+         "unit": "weeks",
+         "as": "approximately 3 weeks",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Time in the nest",
+        "other": true,
+        "stat": {
+         "id": "innest",
+         "fig": "8–9",
+         "unit": "weeks",
+         "as": "approximately eight to nine weeks",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The chicks hatch with no feathers. In the nest their bills finish growing."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole in a tree, either a natural one or one that was already made.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Chicks have pads on their heels, formed well enough to help them on the nest’s bottom, which is covered in seeds.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Both parents take turns sitting on them, and later take turns again to feed the chicks.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a very social bird, rarely seen alone. Small flocks of about six to twelve fly through the lowland rainforest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight",
+      "say": "It flies slowly, in waves: six to ten fast wing beats, then a glide. In the glide the beak reaches forward and dips, as if it were pulling the bird along.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p4/s1",
+      "from": "sounds like",
+      "to": "\"rrrk\""
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "loud",
+      "say": "The call of a louder male carries for a kilometre.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "the southern provinces of Mexico",
+       "to": "the southern provinces of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "brought to this country from Jamaica",
+       "to": "received from the adjacent continent"
+      },
+      "why": "the passage says only that one bird was brought from Jamaica, where it had probably been received from the mainland: not a place where the bird lives; “the adjacent continent” is no name of a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the book speaks of its southern provinces. Jamaica is not drawn: the book says only that a bird was brought from there.",
+    "on": [
+     "habits1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1834 and shows Mexico alone; the book and Wikipedia both speak of its south only. Central America, Belize, and Colombia and Venezuela in the far north-west of South America, named in the two lines below, are not filled. Nor are Costa Rica, where the bird was watched eating carrion, and Jamaica: the book says only that a bird was brought from there.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "carrion",
+     "nam2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives from southern Mexico through Central America to Colombia and Venezuela, in the far north-west of South America.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Belize, one of its homes, has it as national bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are falling moderately fast. It is losing its living space, faster in recent years, and people hunt it and trap it for the trade in wild animals.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Sold against the law, one bird could bring as much as $2,000 in 2015.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated loss, past three generations",
+        "stat": {
+         "id": "dec-past",
+         "fig": "10–19",
+         "unit": "%",
+         "as": "10–19%",
+         "on": [
+          "wp:Status/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Estimated loss still to come",
+        "other": true,
+        "stat": {
+         "id": "dec-fut",
+         "fig": "20–29",
+         "unit": "%",
+         "as": "20–29%",
+         "on": [
+          "wp:Status/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Both are estimates; the first is the rate as of 2021."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "They “play ball”: a fruit is tossed up by one bird and caught by another.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They often “duel” with their bills too, and fruit gets thrown into one another’s mouths.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To fit into a small hole in a tree, it folds its tail up over its body and lays its big beak along its back. It sleeps in this position.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s3",
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A remark passed on by the 1834 book: one drawing of such a bird from life is worth ten from dead ones, because after death the bills always lose their beautiful colours.",
+      "on": [
+       "drawing1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The book’s writer concluded that the season has a great effect on the colours of the beak, and that they are surely at their finest at pairing time.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It also goes by the name sulphur-breasted toucan.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The 1834 book is certain that a man named Edwards saw this bird alive in 1759, and described it as the Yellow-breasted Toucan.",
+      "on": [
+       "name2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book tells, after him, that it had been brought from Jamaica, where it had most likely been received from the mainland nearby.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The people of Mexico, the same book says, call it Pito canoa.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1834 book took the southern provinces of Mexico for the bird’s true and natural home.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the map’s legend already shows the book’s own words for Mexico, and the two lines at the map speak of them; said once more it only made the part longer"
+  },
+  {
+   "say": "It also signals without its voice: wings are beaten and beaks clacked.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ],
+   "why": "left out for length; Behaviour has its four tiles, the calls among them"
+  },
+  {
+   "say": "It can be seen too in plantations and pastures near the forest, and in second-growth forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It typically flies only a short way, with its feet pulled up to the front.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "left out for length; the line on its flight says how it flies"
+  },
+  {
+   "say": "Apart from size, male and female look much alike.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "a plain fact; Size and look has its four tiles"
+  },
+  {
+   "say": "The article gives the length of a wing, in millimetres.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the measure of one wing, which a child would take for a wingspan; the sources say once that no wingspan was found"
+  },
+  {
+   "say": "Someone has suggested that the colour of the bill may help the bird with its body heat, through the many blood vessels in it.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "a suggestion the article gives without a name; the lead has its four tiles"
+  },
+  {
+   "say": "It moults once a year.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a plain fact, left out for length"
+  },
+  {
+   "say": "Two subspecies are accepted; they blend into each other where they meet.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the article names the two only in a list, which this page does not cite"
+  },
+  {
+   "say": "It looks for holes some 3 to 27 m above the ground, with a smaller hole as the way in.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the sentence runs two hedges together before its figure, so it cannot stand as a figure; left out for length as a line"
+  },
+  {
+   "say": "The floor of a sleeping hole is often covered with the stones of fruit the birds have eaten.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "the line on the chicks’ heel pads already tells of the seeds at the nest’s bottom"
+  },
+  {
+   "say": "A group has a family structure.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "the article says no more than that there is one"
+  },
+  {
+   "say": "Collared forest falcons and hawk-eagles prey on it.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Courting birds pass fruit to one another.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the fun facts already have fruit thrown and caught; Nesting has its four tiles"
+  },
+  {
+   "say": "There can be up to 3 broods in a year.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Wikidata has a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside Wikipedia’s 1–4, which stands as the figure; the item does not say whether 2 is a usual clutch or a mean"
+  },
+  {
+   "say": "Wikidata has it as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a bare word; no sentence in hand says more of it"
+  },
+  {
+   "say": "The bill is surprisingly nimble and lets the bird use many fruits it might not reach otherwise.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "left out for length; the line on how it eats shows the bill at work"
+  },
+  {
+   "say": "It typically eats up in the trees, from the middle storey to the canopy, and rarely on the forest’s floor.",
+   "on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Now and then a larger toucan, the chestnut-mandibled, follows it to food and then drives it off.",
+   "on": [
+    "wp:Food_and_feeding/p4/s1"
+   ],
+   "why": "more about the other toucan than about this one"
+  },
+  {
+   "say": "People sometimes keep it; a captive bird needs much fruit and is prone to a disease of iron storage. It and the Toco are the toucans most often kept as pets.",
+   "on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2"
+   ],
+   "why": "a page for children should not make a pet of a bird that is trapped for the trade; Conservation tells of the trade"
+  },
+  {
+   "say": "The 1834 book tells this toucan from others by the “carinated form” of its upper bill, whose “culmen” it calls invariably yellow.",
+   "on": [
+    "keel1"
+   ],
+   "why": "“carinated” and “culmen” need a gloss that no source in hand gives; the page does not explain a word on its own account"
+  },
+  {
+   "say": "The 1834 book speaks of another drawing and description of a toucan, called the Brazilian Pie.",
+   "on": [
+    "name3"
+   ],
+   "why": "the passage as held does not say plainly that the drawing is of this bird"
+  },
+  {
+   "say": "The 1834 book has the throat and breast “delicate lemon yellow”, a scarlet band, and the rest “shining black”.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s colours stand in the line on its feathers; of the book’s the bill, the toes and the eyes are shown"
+  },
+  {
+   "say": "The writer of the 1834 book saw a series of specimens at Berlin and was convinced that the colours of the bill and of the bare skin round the eye change a good deal after death.",
+   "on": [
+    "range1"
+   ],
+   "why": "the third fun fact already tells of the colours lost after death"
+  },
+  {
+   "say": "Folded up so in its hole, a sleeping bird also keeps its body at a normal warmth.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ],
+   "why": "the fun fact on the hole says that it sleeps so; the warmth made the line long"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Keel-billed toucan”, the revision of 7 December 2026: it gives the length of a wing, and no span of the two. Wikidata, item Q47501, revision 2578836382: no wingspan. Gould, 1834, the bird’s account on an unnumbered page: the passages held give a total length and a bill only."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book (the plate’s leaf was not fetched), so the page has no hero and opens with its lead.",
+  "The book’s name for the bird: Gould (1834) heads the account “Ramphastos carinatus, Swainson. Sharp-billed Toucan.” The page says so once, in the second line of the lead, where the book is first quoted; after that it is “the 1834 book”.",
+  "The map is the book’s alone. Its one fill is Mexico, for “the southern provinces of Mexico” (the rule of names fills the land whole; the article too speaks of southern Mexico only, and the set has no area for Mexico’s south). No place rests on a sentence: the three that were tried did not hold (the next three notes).",
+  "Central America is not on the map. The set’s area of that name holds Mexico too, and the generator refuses a place of Wikipedia’s that would paint over the whole of the book’s fill. A place that listed the seven other lands of the area (Guatemala, Belize, El Salvador, Honduras, Nicaragua, Costa Rica, Panama) for the words “Central America” was doubted by the second reader in round 601: the article names those lands only as a region. The place was taken out; a request is written. The map therefore shows less than the first line of Range says, and the line under the map says so.",
+  "Belize is not on the map. The one sentence that names it as a land of the bird says “this includes” it and leans on the sentence before for what “this” is; a place on it was doubted by the second reader in round 602 (the sentence alone does not say that the bird lives there), and a place of the map can rest on one sentence only. The place was taken out; the second line of Range tells of Belize.",
+  "Colombia and Venezuela are not filled: their sentence names them as the far end of the range, and without Central America they would stand apart from the filled lands (an end that stands apart is not filled). South America as a continent is not filled either: the opening names only its far north-west, a small part of it.",
+  "Jamaica is not filled: the book says that the bird Edwards saw was brought from Jamaica, where it had probably been received from the mainland, which is no statement that the bird lives there; no sentence of the article names Jamaica. The line under the map says so, because a line under Its names tells the story. Whether the guess about the mainland is Edwards’s or the book’s own, the passage does not settle; the page gives it to neither.",
+  "Costa Rica is named in the line on carrion (one sighting, in a sentence about what the bird ate): a land named in passing, not filled, and said under the map.",
+  "Length: the article has some 42 to 55 cm, bill included; the book’s 20 inches (50.8 cm) lie inside that span and stand as a third row of the ruler. The bill: the article has an average of about 12–15 cm; the book’s “bill, 6” has no unit of its own in the passage, so it stands only in the book’s words.",
+  "The weight: its sentence has two hedges, “typically” and “about”. The figure carries “about”, and the name over it says “Typical weight”.",
+  "The feet: the article calls them blue; the 1834 book calls the toes violet (with the tarsus and the bare skin round the eye). Both are shown, each as its source’s.",
+  "The clutch: the article has 1–4 eggs; Wikidata has 2, with a reference of its own. The article’s span is the figure; Wikidata’s 2 is under candidates.",
+  "The “louder male”: the article says that a louder male is heard a kilometre off, without saying louder than what; the page keeps the article’s word.",
+  "The remark on drawings from life (the third fun fact): the passage says “he observes” and does not name the man in its own words; in the account it follows what the book tells of Edwards. The page calls it a remark that the book passes on and names nobody.",
+  "The book’s guess that the bill is brightest at pairing time is told as its writer’s conclusion, not as a fact.",
+  "“This country” in the book’s sentence on Jamaica is not named in the passage; the page says only that the bird was brought from Jamaica.",
+  "S3: one sentence of the article names a status (near threatened, the same as Wikidata’s, no year); it is in status_read, and a line of Conservation rests on it for the falling numbers. The sentence after it gives 2021 as the year of an estimate of the decline, not of a listing; Wikidata’s reference is the Red List’s edition 2021.3. No “also”.",
+  "The wingspan: no source in hand gives one (the article has the length of a wing; the game card prints 55 cm, which a page does not show).",
+  "Food pictures: “fruits” under the cherry and “insects” under the beetle are pairs read before, both as stand-ins, and are named under the pictures; “snakes” under the snake is a new pair for the reader of pictures. Lizards, eggs and nestlings have no picture and stand in a line.",
+  "The block of Wikipedia’s words is the calls written out, which cannot be said otherwise.",
+  "Length: 55 statements and some 1,120 words on the face, of which about 250 are the sources; three rulers, the legend and the two lines at the map are counted. Twenty-six further facts were weighed and stand under candidates."
+ ]
+}
