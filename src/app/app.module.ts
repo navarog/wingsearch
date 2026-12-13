@@ -77,6 +77,7 @@ import { BirdTextsNoteComponent } from './bird-side/bird-texts-note.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardPageHeadComponent } from './bird-card/card-page-head/card-page-head.component'
 import { CardPageSignComponent } from './bird-card/card-page-sign/card-page-sign.component'
+import { NewVersionSignComponent } from './new-version/new-version-sign.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
@@ -157,6 +158,7 @@ import { SitePlatformLocation } from './browser-history'
     ReactiveFormsModule,
     WordsModule,
     CountDirective,
+    NewVersionSignComponent,
     StoreModule.forRoot({ app: appReducer, router: routerReducer }, {}),
     StoreRouterConnectingModule.forRoot(),
     StoreDevtoolsModule.instrument({ maxAge: 25, logOnly: environment.production }),
