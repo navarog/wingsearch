@@ -24,25 +24,27 @@
       <h2 id="page-card-title" class="box-title" appWords="Card"></h2>
       <div class="cols">
         <!-- What stands under the picture is a line each, inside the card's wrapper: the links to the
-             species, and room for more lines above them. The links' place is held until they are
-             known, and for a card that was drawn before they were. -->
+             species, and above them, for a bird for which no free painted plate was found, the sign
+             that asks for a hand-made picture of it. The links' place is held until they are known,
+             and for a card that was drawn before they were. -->
         <div class="rail" [class.links-pending]="links() === 'pending'" [class.links-late]="links() === 'late'">
           <mat-card class="card-wrapper">
-            <div class="card-content" [class.asks-for-art]="asksForArt(data.card)">
+            <div class="card-content">
               @for (card of cards; track card.id) {
                 @if (hummingbird) {
                   <app-hummingbird-card [card]="card" [showBeakDirection]="true"></app-hummingbird-card>
                 } @else {
                   <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
                 }
-                <!-- A bird for which no free painted plate was found: the sign that asks for a hand-made
-                     picture of it, over the silhouette as in the list. After the card: the card stays
-                     the first thing in its place. Not while the page knows of a picture a player sent. -->
-                @if (asksForArt(card)) {
-                  <app-art-wanted [card]="card" [sent]="sentByPlayer(card)"></app-art-wanted>
-                }
               }
             </div>
+            <!-- The sign: a line of its own under the card, so that it lies on nothing of the card,
+                 and the card alone is in the card's place. Not while the page knows of a picture a
+                 player sent. A press opens the place that says what a picture is asked to be, over
+                 this page (`showPlace()` in the component). -->
+            @if (asksForArt(data.card)) {
+              <app-art-wanted [card]="data.card" [sent]="sentByPlayer(data.card)"></app-art-wanted>
+            }
             <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
           </mat-card>
         </div>

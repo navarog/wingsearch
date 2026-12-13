@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
   PREVIEW, previewFile, previewUrl, renderRulingsPage, RULINGS_URL, RULINGS_TITLE,
-  renderDailyPage, DAILY_FILE, DAILY_URL, DAILY_NAME, DAILY_TITLE, DAILY_DESCRIPTION,
+  renderDailyPage, DAILY_FILE, DAILY_URL, DAILY_NAME, DAILY_TITLE, DAILY_DESCRIPTION, DAILY_PAGE_STYLE,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -228,7 +228,18 @@ test('the daily puzzle has a page with its own head tags, and it names no bird',
   assert.ok(html.includes(`<meta name="description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'description')
   assert.ok(html.includes(`<meta property="og:description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'og:description')
   // The puzzle's name heads the page and its link preview, and the line under it says what it is.
-  assert.match(html, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  // Above the summary stands the room of the band, which the app draws at the page's head: the
+  // summary begins where the puzzle's page then begins.
+  assert.match(html, /<app-root>\s*<div class="band-room" aria-hidden="true"><\/div>\s*<article class="card-summary daily-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  // The page says the room's height and the summary's place in its own head, once, so that it
+  // stands at one place before the stylesheet is there and after. The room's colour is the look's
+  // token for the band, and the page writes no colour out.
+  assert.equal(html.split(DAILY_PAGE_STYLE).length - 1, 1, 'the page\'s own rules, once')
+  assert.ok(html.indexOf(DAILY_PAGE_STYLE) < html.indexOf('</head>'), 'the page\'s own rules are in its head')
+  assert.match(DAILY_PAGE_STYLE, /^<style>\.band-room\{height:\d+px;background:var\(--ws-band\)\}/)
+  assert.doesNotMatch(DAILY_PAGE_STYLE, /#[0-9a-f]{3,8}\b|rgba?\(|hsla?\(/i)
+  // No other page has the room: a card's page and the rules question page are drawn over the list.
+  assert.doesNotMatch(renderRulingsPage(SHELL), /band-room/)
   assert.ok(DAILY_TITLE.startsWith('Birdle – '), 'the title begins with the name')
   assert.ok(html.includes(`<meta property="og:title" content="${escapeHtml(DAILY_TITLE)}">`), 'og:title')
   // The link preview keeps the site's picture: a picture of the day's bird would give it away.

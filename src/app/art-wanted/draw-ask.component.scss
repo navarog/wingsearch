@@ -1,0 +1,123 @@
+// The place that says what a hand-made picture is asked to be: a panel of the page, over a card's
+// page. Its pane is the overlay's and is dressed in styles.scss (`.draw-ask-panel`); this is what
+// the panel holds. Every colour, face, size of type and corner is a token of the look.
+:host {
+    display: block;
+    color: var(--ws-ink);
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-small);
+    line-height: 1.45;
+}
+
+.ask {
+    padding: var(--ws-s5);
+}
+
+// The one heading: the sign's words in small letters, and under them the bird's name.
+h2 {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 var(--ws-s3);
+    font: inherit;
+    letter-spacing: normal;
+}
+
+.kicker {
+    color: var(--ws-ink-3);
+    font-size: var(--ws-t-fine);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.bird {
+    font-family: var(--ws-f-head);
+    font-size: var(--ws-t-h3);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+p {
+    margin: 0 0 var(--ws-s2);
+}
+
+ul {
+    margin: 0 0 var(--ws-s2);
+    padding-left: 1.2em;
+}
+
+li + li {
+    margin-top: var(--ws-s1);
+}
+
+.yours {
+    margin-bottom: var(--ws-s1);
+}
+
+// The link and the way back, side by side, each a finger's height.
+.go {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ws-s3);
+    margin: var(--ws-s4) 0 var(--ws-s2);
+}
+
+.continue,
+.close {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 var(--ws-s4);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    font: inherit;
+    font-weight: 600;
+    letter-spacing: normal;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
+
+.continue {
+    border-color: var(--ws-accent);
+    background-color: var(--ws-accent);
+    color: var(--ws-on-accent);
+
+    &:hover span {
+        text-decoration: underline;
+    }
+
+    mat-icon {
+        width: 0.8em;
+        height: 0.8em;
+        margin-left: 0.35em;
+    }
+}
+
+.close {
+    background-color: transparent;
+    color: var(--ws-ink);
+
+    &:hover {
+        background-color: var(--ws-sunken);
+    }
+}
+
+.account {
+    margin: 0;
+    color: var(--ws-ink-3);
+    font-size: var(--ws-t-fine);
+}
+
+@media (max-width: 599px) {
+    .ask {
+        padding: var(--ws-s4);
+    }
+}

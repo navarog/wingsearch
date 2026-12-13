@@ -1,0 +1,23 @@
+{
+  "about": "The words of the sign that asks for hand-made art and of the place it opens, in English (src/app/art-wanted/draw-ask-words.ts). Each is a key of the translation workbooks' Other sheet; scripts/art-wanted/add-strings.py adds the ones a workbook lacks, and test/draw-ask.test.mjs holds this list to the app's words and to every language file. The value says where the string stands and what it does, for whoever translates it. A string nobody has translated is shown in English. The place says what the form a picture is sent with says (.github/ISSUE_TEMPLATE/bird-art.yml), shortened: a translation promises nothing that the English does not.",
+  "strings": {
+    "Draw this bird?": "The sign under the card on the page of a bird for which the site has no painted picture, a small link, and the line over the bird's name at the head of the place it opens. It asks for a hand-made picture of the bird. A few words: the sign is small. Promise nothing in it",
+    "Wingsearch has no painted picture of this bird.": "The first sentence of the place that says what a hand-made picture is asked to be, on a bird whose card shows a grey silhouette. `Wingsearch` is the site's name and stays as it is",
+    "Your hand-made picture of this bird can be shown on its page, under \"Fan art\", with the name you give, which is public.": "In the place that says what a hand-made picture is asked to be: what a picture is for and where the site shows one. \"Fan art\" is the name of that part of a bird's page; where your language has another name for it, use that name. `can be shown`, not `will be shown`: a picture is reviewed first",
+    "Drawn or painted, on paper or on a screen, with no watermark of another site.": "In the same place, the first line of a list of two about the picture: how it has to be made",
+    "One PNG or JPEG, at most 10 MB, 2 wide by 3 tall, at least 900 by 1350 pixels; plain or transparent background; top fifth and bottom quarter clear.": "In the same place, the second line of that list: the picture's file. The numbers are the form's and stay as they are. `PNG` and `JPEG` are kinds of file. `clear`: nothing of the bird is drawn there",
+    "It stays yours under either licence.": "In the same place, the line over the two licences a sender chooses between: the picture stays its maker's under both",
+    "CC BY 4.0: anyone may use it, with credit to you.": "In the same place, the first of the two licences. `CC BY 4.0` is the licence's name and stays as it is",
+    "Wingsearch only: permission to show it on Wingsearch, with credit to you.": "In the same place, the second of the two. `Wingsearch only` is what the form calls this choice; `Wingsearch` is the site's name",
+    "You state: \"I made this myself\", \"It is not AI-generated\", \"I'm 13 or over\".": "In the same place: the three statements a sender ticks in the form. The form is in English, so a translation says what the three mean and may keep the English words beside it",
+    "The maintainer reviews it and answers in the public issue. It is shown only after it has passed.": "In the same place: what happens after a picture is sent. `issue` is what GitHub calls the public page that the form opens. Say no more of the review than this",
+    "Continue on GitHub": "The one link of that place that leaves the site: it opens the form a picture is sent with, on GitHub, in a new tab. `GitHub` is a name. It stands on a button",
+    "You need a GitHub account.": "The small line under that link"
+  },
+  "retired": {
+    "about": "Strings the site showed once and shows no more, each with why. add-strings.py takes the row of each out of the template and out of every language workbook, with whatever a translator wrote in it, and test/draw-ask.test.mjs holds the language files and the app to having none of them. A sentence that is reworded gets a new key, and its old key goes here.",
+    "strings": {
+      "Draw this bird for Wingsearch?": "The sign's words while it lay on the silhouette, in the list and on a card's page. The sign is smaller now and stands under the card on a card's page alone, with fewer words; the place it opens says what the picture is for. No language had this one translated"
+    }
+  }
+}

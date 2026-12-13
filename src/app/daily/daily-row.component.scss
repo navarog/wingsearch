@@ -6,17 +6,20 @@
 
 // On a phone: the picture at the left, the name over the seven tiles. From 900px the row is one
 // line, and the tiles of every row stand in the same columns under the labels of the board.
+// A row stands in the panel of the guesses (daily-page.component.scss), on the panel's surface. Its
+// corners are the panel's, so that the ring the keyboard shows on it, which is drawn inside it,
+// stays inside the panel's own corners on the first and on the last row.
 .row {
-    @include daily.panel;
     display: grid;
     grid-template-columns: 40px minmax(0, 1fr);
     grid-template-areas: 'thumb who' 'thumb tiles';
     gap: 4px 8px;
     padding: 8px;
+    border-radius: var(--ws-r-panel);
+    color: var(--ws-ink);
 
     &:focus-visible {
-        outline: 3px solid #0b57d0;
-        outline-offset: 2px;
+        @include daily.ring(-3px);
     }
 }
 
@@ -31,7 +34,7 @@
     margin: -8px -4px -8px -8px;
     padding: 8px 4px 8px 8px;
     border: 0;
-    border-radius: 10px 0 0 10px;
+    border-radius: var(--ws-r-panel) 0 0 var(--ws-r-panel);
     background: none;
     color: inherit;
     font: inherit;
@@ -39,15 +42,14 @@
 
     // Inside the box: around it, the ring would be the row's own, which is for the row's sentence.
     &:focus-visible {
-        outline: 3px solid #0b57d0;
-        outline-offset: -3px;
+        @include daily.ring(-3px);
     }
 }
 
 // Under the pointer, the button's ground darkens and the line under the name grows heavier,
 // whichever of the two the pointer is on. Nothing changes its size.
 .open:hover, .row:has(.name:hover) .open {
-    background-color: rgba(0, 0, 0, 0.07);
+    background-color: var(--ws-sunken);
 }
 
 .thumb {
@@ -55,7 +57,7 @@
     display: block;
     width: 40px;
     height: auto;
-    border-radius: 3px;
+    border-radius: var(--ws-r-card);
 
     // A picture that did not arrive keeps its room and shows nothing, not the browser's broken picture.
     &.lost {
@@ -73,25 +75,25 @@
 }
 
 .label {
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 12px;
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-fine);
     line-height: 16px;
-    color: daily.$quiet;
+    color: var(--ws-ink-3);
 }
 
 // The name is the label of the row's button. The thin line under it is the sign that it can be
 // pressed, for a finger too, which has no pointer to hold over it.
 .name {
-    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
+    font-family: var(--ws-f-head);
     font-size: 22px;
     line-height: 22px;
-    color: daily.$ink;
+    color: var(--ws-ink);
     overflow-wrap: anywhere;
     cursor: pointer;
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 2px;
-    text-decoration-color: rgba(31, 31, 31, 0.45);
+    text-decoration-color: var(--ws-ink-3);
 }
 
 .name:hover, .row:has(.open:hover) .name, .row:has(.open:focus-visible) .name {
@@ -101,11 +103,11 @@
 
 .note {
     flex-basis: 100%;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 13px;
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-fine);
     line-height: 18px;
-    font-weight: 500;
-    color: #8a3b00;
+    font-weight: 600;
+    color: var(--ws-warm-ink);
 }
 
 .tiles {
@@ -144,7 +146,7 @@
     }
 
     .name {
-        font-size: 26px;
+        font-size: var(--ws-t-h3);
         line-height: 26px;
     }
 
