@@ -1247,8 +1247,8 @@ test('the line about the artist ground names who died last of those the credit s
     assert.deepEqual([manifest['681'].artist, manifest['681'].last, manifest['681'].died], ['Claude W. Wyatt', 'Claude W. Wyatt', 1900])
     // His year is still in the record, as it was read.
     assert.deepEqual(everything['681'].read.died.map(entry => [entry.who, entry.died]), [['Claude W. Wyatt', 1900], ['Richard Bowdler Sharpe', 1909]])
-    // Only a credit that ends "and others" does not say who drew its plate, on this ground: the four plates of Nederlandsche Vogelen.
-    assert.deepEqual(countsEveryone.map(id => everything[id].artist), Array(4).fill('Cornelius Nozeman, Christiaan Andreas Sepp and others'))
+    // Only a credit that ends "and others" does not say who drew its plate, on this ground: the five plates of Nederlandsche Vogelen.
+    assert.deepEqual(countsEveryone.map(id => everything[id].artist), Array(5).fill('Cornelius Nozeman, Christiaan Andreas Sepp and others'))
 
     // The rule itself, on made-up people.
     const people = [['A. Painter', 1850], ['B. Engraver', 1880], ['C. Author', 1901]]
@@ -2397,7 +2397,6 @@ test('the Emu\'s plate is held back while its record stands on the ground that r
 // was held back to be looked at again before the site ever showed its plate. No file says of a record which of the
 // two it is, so such a record is named here, with why.
 const HELD_BEFORE_IT_WAS_SHOWN = {
-    37: 'the Black-Crowned Night-Heron: the edit of the print its record is of was faulted in the change that brought the record',
     60: 'the Canada Goose: the change that brought its record held the plate back with it, for what is not known of the print and no kind of note says',
 }
 const IN_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
@@ -2465,38 +2464,43 @@ test('the guide says of every plate that was not taken with its batch and came i
         assert.match(out, new RegExp(`the sentence says that the ${bird}'s plate came into the pack later, and it did not`))
         assert.match(out, new RegExp(`"${count} of them" came into the pack later, and ${IN_WORDS.indexOf(count) - 1} did`))
     }
-    // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names, and is held
-    // back to be looked at again: the sentence as it once stood said that the plate came into the pack.
+    // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names. It was held
+    // back to be looked at again before the site ever showed its plate, and the sentence as it once stood said that
+    // the plate came into the pack. The plate is in the pack since, so this part is tried on what stood while the
+    // record was held back: the card's line under "held" and its line in the list of the records that were held
+    // back before the site showed their plate, both copied here from the files as they were then.
     // Two more plates of that list have a record since (the Canada Goose's, card 60, and the Daurian Jackdaw's, card
     // 455), and the list's sentence speaks of all three. So what follows is tried on the list as it stood when the
     // Night-Heron's was its one such plate: the sentence with that bird's clause alone, and the records without the
     // two that came after it. The guide as it is, with all three, is held by the test's first line.
-    assert.ok('37' in everything && '37' in held, 'this part of the test is about a record that is held back: card 37')
+    const heldThen = { ...held, 37: { "bird": "Black-Crowned Night-Heron", "why": "The plate is to be looked at again. On the edited picture the mask of the bird ends short of the black outline of the bill: the upper of the two black lines of the bill is partly gone and the lower one has a scalloped edge, where the scan has two clean black lines. The credit names all four people of the book, where the pack's four other plates of that book name the first two and others.", "seen": "On the edited picture the mask of the bird ends short of the black outline of the bill: the upper of the two black lines of the bill is partly gone and the lower one has a scalloped edge, where the scan has two clean black lines. The credit names all four people of the book, where the pack's four other plates of that book name the first two and others" } }
+    const neverShownThen = { ...HELD_BEFORE_IT_WAS_SHOWN, 37: 'the Black-Crowned Night-Heron: the edit of the print its record is of was faulted in the change that brought the record' }
+    assert.ok('37' in everything && '37' in heldThen, 'this part of the test is about a record that is held back: card 37')
     const alone = guide.replace(/(Ten more plates were looked at with it and were not taken then )\([^()]*\)/,
         '$1(the bird of one of them, the Black-Crowned Night-Heron, got a record later, of another print, which is held back to be looked at again, as its line says)')
     assert.notEqual(alone, guide)
     const before = Object.fromEntries(Object.entries(everything).filter(([id]) => id !== '60' && id !== '455'))
-    assert.deepEqual(notTakenProblems(alone, before), [])
+    assert.deepEqual(notTakenProblems(alone, before, heldThen, neverShownThen), [])
     const cameInWords = alone.replace(/\(the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
         "(one of them, the Black-Crowned Night-Heron's, came into the pack later, by another print of the bird, as its line says)")
     assert.notEqual(cameInWords, alone)
-    assert.deepEqual(notTakenProblems(cameInWords, before).map(problem => problem.replace(/^"[^"]*": /, '')), [
+    assert.deepEqual(notTakenProblems(cameInWords, before, heldThen, neverShownThen).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the sentence says that the Black-Crowned Night-Heron's plate came into the pack later, and it did not",
         '"one of them" came into the pack later, and 0 did',
         "the Black-Crowned Night-Heron's plate is in the list and its bird got a record later that is held back, and the sentence does not say so",
     ])
     // And with the plate in the pack the sentence about a record that is held back is the one that is untrue.
-    const { 37: _, ...without } = held
-    assert.deepEqual(notTakenProblems(alone, before, without).map(problem => problem.replace(/^"[^"]*": /, '')), [
+    const { 37: _, ...without } = heldThen
+    assert.deepEqual(notTakenProblems(alone, before, without, neverShownThen).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
         'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
         'the birds of "one of them" got a record that is held back, and those of 0 did',
     ])
-    assert.match(notTakenProblems(alone.replace('(the bird of one of them, the Black-Crowned', '(the bird of two of them, the Black-Crowned'), before).join('\n'),
+    assert.match(notTakenProblems(alone.replace('(the bird of one of them, the Black-Crowned', '(the bird of two of them, the Black-Crowned'), before, heldThen, neverShownThen).join('\n'),
         /the birds of "two of them" got a record that is held back, and those of 1 did/)
     // The card's name in the list above is what tells its record from a plate of the pack that is out for a look:
     // without the name its record counts as a plate that came in, and the guide's sentence, which is true, is faulted.
-    assert.deepEqual(notTakenProblems(alone, before, held, {}).map(problem => problem.replace(/^"[^"]*": /, '')), [
+    assert.deepEqual(notTakenProblems(alone, before, heldThen, {}).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
         'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
         'the birds of "one of them" got a record that is held back, and those of 0 did',
