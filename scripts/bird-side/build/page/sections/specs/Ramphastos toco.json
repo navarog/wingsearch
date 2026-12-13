@@ -1,0 +1,895 @@
+{
+ "bird": "Ramphastos toco",
+ "slug": "toco-toucan",
+ "name": "Toco Toucan",
+ "sources": {
+  "wikipedia": "Toco_toucan",
+  "wikidata": "Q376038"
+ },
+ "why": [
+  "The lead is the bill: the article has it as the biggest of any bird when held against the body, and the 1834 book begins its account with it. The page has no picture, so the lead carries a ruler, a male’s bill beside a female’s.",
+  "Where the sources give numbers they are drawn: the bill’s share of the bird’s surface, the two lengths that do not agree, the days on the eggs beside the days until the chicks fledge. The map rests on sentences of the article alone, for the book gives the range only by its two ends, a river and a region."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The giant bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "For the size of its body, no bird has a bigger bill than the Toco Toucan. The sword-billed hummingbird’s bill, though, is longer when held against the length of its own body.",
+      "on": [
+       "wp:Bill/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of the bird’s surface that is bill",
+       "stat": {
+        "id": "share",
+        "fig": "30–50",
+        "unit": "%",
+        "as": "30-50%",
+        "on": [
+         "wp:Bill/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s bill",
+        "stat": {
+         "id": "bill-m",
+         "fig": "173–215",
+         "unit": "mm",
+         "as": "173 to 215 mm",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s bill",
+        "other": true,
+        "stat": {
+         "id": "bill-f",
+         "fig": "158–202",
+         "unit": "mm",
+         "as": "158 to 202 mm",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The bill is yellow-orange. Its base is black, and a big dark spot marks the tip.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "It looks heavy, yet it is fairly light: most of the inside is hollow, as in other toucans.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "56",
+        "unit": "cm",
+        "as": "56 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "540",
+        "unit": "g",
+        "as": "around 540 g",
+        "on": [
+         "wp:Diet/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "label": "Its length in an 1834 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The two do not agree: the old book’s is the greater."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of the body is glossy black. Throat, upper breast and rump are white; under the tail it is red.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look alike but for size. Young birds are duller than adults, with shorter bills.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1834 book: a young bird’s beak takes a considerable time to gain its rich colour and full size.",
+      "on": [
+       "look5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Other toucans live in closed forest. The Toco Toucan lives mainly in half-open country.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it lives",
+       "stat": {
+        "id": "alt",
+        "fig": "1,750",
+        "unit": "m",
+        "as": "up to 1,750 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers savannas, woodlands, forests near water, groves, orchards and plantations to the dense Amazon.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Brazil’s cerrado, a tropical savanna, and the Pantanal’s wetlands are where it is especially common.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p3/s1",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, a beetle for “insects”. “Fruits” is an 1834 book’s word; the others are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fleshy fruit is what it mainly eats. It commonly adds insects, eggs and other birds’ nestlings.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Toucans are known to eat many fleshy fruits: most notably guavas, figs, peppers and oranges.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Termites and caterpillars are the insects it eats most often.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1834 book: it is said to be extremely fond of the banana.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "17–18",
+         "unit": "days",
+         "as": "17–18 days",
+         "on": [
+          "wp:Breeding/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "43–52",
+         "unit": "days",
+         "as": "43–52 days",
+         "on": [
+          "wp:Breeding/p3/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a hole, usually in a tree, or else in a stream bank or a termite mound.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs. Hatchlings get mostly insects at first, then more and more fruit as they grow older.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is typically seen in flight, or feeding in the treetops, hopping between branches.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1834 book was told that it is extremely shy and keeps to the tops of the highest trees.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Other toucans are more sociable. This one usually feeds alone or in a small group, at trees in fruit.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its notes grunt, croak or snore, much like the sounds that toads make.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Notes in a minute",
+       "stat": {
+        "id": "notes",
+        "fig": "50",
+        "unit": "notes",
+        "as": "up to 50 notes",
+        "on": [
+         "wp:Vocalizations/p1/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Width of water it can fly across",
+       "stat": {
+        "id": "water",
+        "fig": "5",
+        "unit": "km",
+        "as": "over 5 km",
+        "on": [
+         "wp:Behavior_and_ecology/p1/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "BR-MA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "coastal Maranhão"
+     }
+    },
+    {
+     "area": [
+      "BR-PI",
+      "BR-BA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Piauí and Bahia"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "northern Argentina"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Uruguay"
+     }
+    },
+    {
+     "area": [
+      "PRY",
+      "BR-PR",
+      "BR-RJ",
+      "BR-SP"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Breeding/p2/s2",
+      "from": "São Paulo",
+      "to": "Paraguay"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Argentina and Maranhão are filled whole, though the sentence names the north of the one and the coast of the other.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, in the lands and states they name: neither South America nor Brazil is filled whole, and of Brazil only six states. Left plain: the Guianas and the state of Amazonas, homes of separate populations in the north, and Peru, named for one place in its far south-east. Not drawn either: the River Plate and Guiana, an 1834 book’s two ends of the range.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "South America is its only home. Its wide range reaches north to the Guianas, and south to Uruguay and the north of Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1834 book on the toucans gives it the widest range of any species, from the River Plate to Guiana.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the north of its range it lives in several separate populations. One of them is in the Guianas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. Away from the range’s outer parts the bird is typically fairly common.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Because it prefers open country, the wide clearing of forest in South America’s tropics is likely to help it.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People hunt it for its meat and take it for the pet trade. What hunting does to its numbers is unknown.",
+      "on": [
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The bill works as a radiator: by changing how blood flows through it, the bird can give off body heat. In this it can be compared to an elephant’s ears.",
+      "on": [
+       "wp:Bill/p2/s2",
+       "wp:Bill/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The birds tuck the bill under a wing, which may keep it insulated and cut heat loss during sleep.",
+      "on": [
+       "wp:Bill/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1555 the Frenchman Pierre Belon, the first European to write of the bird, had only its bill. He guessed that it was a web-footed bird that ate fish.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "For the manduvi tree it does more than 83% of all seed-spreading, and in that tree’s hollows the hyacinth macaw nests almost only. Yet over half of the macaw eggs lost to predators are taken by this toucan.",
+      "on": [
+       "wp:Interactions_with_other_species/p2/s1",
+       "wp:Interactions_with_other_species/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “toco” goes back to the Guarani for toucan, Tucá or Tucán; its meaning may be “bone-nose”.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2b",
+      "say": "An 1834 book heads its account “Toco Toucan” and calls the bird a magnificent species.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On average a male’s bill is 200.5 mm long and a female’s 178.6 mm.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the ruler shows both spans; two more figures of the same thing made the lead long"
+  },
+  {
+   "say": "An 1834 book: in some birds a narrow line of scarlet borders the white of the chest.",
+   "on": [
+    "look2"
+   ],
+   "why": "the article says as much of a red band that varies from bird to bird; the look has two lines already"
+  },
+  {
+   "say": "An 1834 book: the female may always be told by her smaller size and smaller beak.",
+   "on": [
+    "look4"
+   ],
+   "why": "the ruler of the two bills shows it with the article’s numbers"
+  },
+  {
+   "say": "An 1834 book notes an unusually short, square tail, covered at its base by large white feathers.",
+   "on": [
+    "look3"
+   ],
+   "why": "a comparison with other toucans that the page cannot show; the white rump is in the line on the colours"
+  },
+  {
+   "say": "An 1834 book: a few years before, the bird was rare in collections; by then every museum of any size had one.",
+   "on": [
+    "range2"
+   ],
+   "why": "about museums of the 1830s, not about the bird"
+  },
+  {
+   "say": "In the dry season, when fruit gets scarce, it also eats flowers.",
+   "on": [
+    "wp:Diet/p2/s2"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "It feeds mostly high in the trees, but also comes down to the ground for fallen fruit.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It robs nests of many birds; the largest known are those of the hyacinth macaw and the buff-necked ibis.",
+   "on": [
+    "wp:Diet/p3/s3",
+    "wp:Diet/p3/s4"
+   ],
+   "why": "the macaw’s eggs are in the third fun fact; a killing told in detail is not for this page"
+  },
+  {
+   "say": "Some nests are in holes that other birds dug, those of cream-backed woodpeckers and of campo flickers among them.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long; the line on the nest names the kinds of hole"
+  },
+  {
+   "say": "In the wild it usually breeds once a year; the season differs from region to region.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "a list of months and regions is hard to show; Nesting keeps to the eggs and the chicks"
+  },
+  {
+   "say": "Its flight is somewhat wavy: heavy flapping takes turns with gliding.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the page ran long; the small line under the first Behaviour line is the old book’s"
+  },
+  {
+   "say": "After the breeding season it sometimes gathers in large flocks that look for fruit.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It also makes sound without its voice, by striking a branch with its bill.",
+   "on": [
+    "wp:Vocalizations/p1/s5"
+   ],
+   "why": "the page ran long; the voice has a line and a figure"
+  },
+  {
+   "say": "A home range measures 86 hectares on average.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s3"
+   ],
+   "why": "a figure a child cannot picture without a comparison the sources do not give"
+  },
+  {
+   "say": "Uruguay has records only from recent times; before, the range ended in Brazil, at Lagoa dos Patos. Escaped cage birds or a change in nature may be behind the spread.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "the page ran long; the map shows Uruguay and the first Range line names it as the southern end"
+  },
+  {
+   "say": "In Tucumán, in Argentina, it was thought gone when the 1990s ended, and was found again early in the 2010s.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "one province, which the map’s set does not have; Argentina is filled whole"
+  },
+  {
+   "say": "A study of 2023 found it the second most traded toucan between 1975 and 2018, and the dearest.",
+   "on": [
+    "wp:Conservation/p1/s6",
+    "wp:Conservation/p1/s7"
+   ],
+   "why": "prices in dollars have no unit the page can draw; the line on hunting names the pet trade"
+  },
+  {
+   "say": "Its droppings carry many whole seeds far from the parent plant; one study has medium-sized seeds land 269–449 m away.",
+   "on": [
+    "wp:Interactions_with_other_species/p1/s3",
+    "wp:Interactions_with_other_species/p1/s4"
+   ],
+   "why": "the manduvi tree among the fun facts is the more telling case of the same thing"
+  },
+  {
+   "say": "In Portuguese it is the tucanuçu; in Spanish, tucán toco or tucán grande.",
+   "on": [
+    "wp:Taxonomy/p2/s6"
+   ],
+   "why": "the page ran long; Its names keeps where “toco” comes from and who named the bird"
+  },
+  {
+   "say": "Ramphastos, the name of its genus, goes back to a Greek word for a bill.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "the sentence gives Greek words in Greek letters, and the story of a misspelling is hard for a child of ten"
+  },
+  {
+   "say": "A Brazilian tale has the birds make the toucan king for his bill, seen sticking out of a hole, and then mock him.",
+   "on": [
+    "wp:Culture/p1/s4",
+    "wp:Culture/p1/s5"
+   ],
+   "why": "a legend about “the toucan”, not a fact about this species"
+  },
+  {
+   "say": "Remains of the species go back about 20,000 years; none older are known.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a record by itself; the fun facts are things done or guessed"
+  },
+  {
+   "say": "It also eats small animals with backbones, such as amphibians, lizards and small birds.",
+   "on": [
+    "wp:Diet/p3/s2"
+   ],
+   "why": "the page ran long; the first Food line names eggs and nestlings"
+  },
+  {
+   "say": "It generally stays in one place all year, but at times many move together in search of food.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "the page ran long; Range keeps two lines under the map"
+  },
+  {
+   "say": "It is known to live around airports and new roads, and it is one of the few large fruit-eating birds that stay on in towns.",
+   "on": [
+    "wp:Conservation/p1/s1",
+    "wp:Interactions_with_other_species/p1/s2"
+   ],
+   "why": "the page ran long; the Conservation line keeps what the clearing of forest does for the bird"
+  },
+  {
+   "say": "A German zoologist, Statius Müller, gave it its scientific name in 1776, from specimens that came from Cayenne.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long; who named it says little to a child, and the place lies in French Guiana, a land the map leaves plain"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Toco toucan”, the revision of 30 November 2026: no sentence, list, table or caption gives one; the article gives the wing chord, 22 to 26 cm. Wikidata, item Q376038, revision 2578836408: no wingspan. Gould, 1834, the bird’s account: “wings, 10”, a measure in inches of the wing, not of the wings spread."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives an average of 56 cm, the 1834 book a total length of 27 inches, which is 68.6 cm. Wikipedia’s stands as the figure; a ruler under it sets the book’s beside it, with a note that the two do not agree.",
+  "The bill: the article measures it in millimetres (a male’s 173 to 215), the book gives “bill, 7½” in inches, which is no number of the proved data and is not shown. The body is given in centimetres and the bill in millimetres, so the page cannot set the bird against its bill on one ruler; the lead’s ruler is the two sexes.",
+  "The clutch: Wikipedia has two to four eggs. Wikidata’s “litter size” is 2, from a paper on clutch sizes; it is the lower end of Wikipedia’s span and is not shown.",
+  "The eye: the 1834 book has red irides, blue eyelids and red bare skin round the eye; the article has a brown eye, a narrow blue ring and yellow to orange skin. The two do not agree, and the page says nothing of the eye.",
+  "Shyness: the 1834 book was told of an extremely shy bird of the highest treetops; the article has it living near airports and new roads and staying on in towns. The book’s is on the page as the book’s; the article’s is among the candidates, cut for length.",
+  "The widest range: the book’s “of any species” is said in a monograph of the toucans; the page says “an 1834 book on the toucans” and keeps the book’s words “of any species”.",
+  "The map, the book: its only words for the range are the two ends, the River Plate and Guiana. The first is a river; the second, in 1834, was a region that held several of today’s lands (the map’s set has Guyana, Suriname and French Guiana), and it is named as an end. Nothing is filled for the book, and the map is filled from sentences alone. The book’s words stand in the first Range line and in the line under the map; the box “About this map” of a map that no book fills names no book (the checker holds that), so the spec has no map of the book’s and no list of places not drawn.",
+  "The map, Brazil: sentences name states that the map’s set has, so by the ruling of 6 Dec 2026 Brazil is filled in those states and not whole, though other sentences name the land (its south-west, its cerrado). Six states are filled: Maranhão, Piauí and Bahia as “Lives” for the Distribution sentence; Paraná, Rio de Janeiro and São Paulo as “Breeds” for a Breeding sentence. Rio Grande do Sul, Goiás and Minas Gerais were tried in round 601 as “Breeds” for the next Breeding sentence, whose subject is a bare “it” carried over from the sentence before: the second reader doubted both places (the sentence by itself does not say that breeding is meant), and they were taken out. Mato Grosso and Mato Grosso do Sul, where the Pantanal lies, are named by no sentence. So the map shows less of Brazil than the lines say (ruling B of 7 Dec 2026).",
+  "The map, Amazonas: one Breeding sentence names it beside Maranhão, but the Distribution section has the birds of eastern Amazonas as one of several separate populations of the north. A land named for a cut-off population is not filled; the state is the largest of Brazil and would be the largest patch of the map.",
+  "The map, the Guianas: named as the northern end of the range and as the home of a separate population. An end that would stand apart from the other fills, and a cut-off population: not filled. French Guiana is named once more as the land the first specimens came from, in a sentence about the naming; no line of the page rests on it.",
+  "The map, Peru: the article names one place in its far south-east. A small part beside the land, and one district: not filled; the line under the map says so.",
+  "The map, Bolivia and Uruguay: each is filled as an end of the range that joins the other fills (clause “end”). Uruguay has records only from recent times, the article says, and the spread south may come from escaped birds; the Distribution section still names Uruguay twice as the southern end of the range, so it is filled.",
+  "The map, Paraguay: named only in a Breeding sentence, with three states of Brazil; filled as “Breeds”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same twice, names BirdLife International and no year.",
+  "The game card prints a wingspan of 120 cm. No source of the page gives a wingspan, and the page shows none.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The lead: a second reader doubted the first wording, which said only that no bird has a bigger bill for its body; the article sets a hummingbird’s longer bill beside it, and the line now carries both.",
+  "The fruits it eats: the article’s sentence on guavas, figs, peppers and oranges says “toucans”, as the Diet section does of this bird in other places. A second reader doubted a line that said “it”; the line now says “toucans”, as the sentence does.",
+  "The map, South America: the Range line says the bird lives only in South America, and the map’s set has the continent as an area. It is not filled: the sentences go on to say where in the continent, by lands and states that the set has, and by the ruling of 6 Dec 2026 those parts are filled and not the whole. The line under the map says so."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s5",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

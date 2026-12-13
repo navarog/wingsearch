@@ -1,0 +1,34 @@
+{
+ "bird": "Aprosmictus erythropterus",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the greater portion of the continent of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "received it from South Australia",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the rivers which intersect the Liverpool Plains",
+   "why": "rivers and plains; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "at Port Essington on the north coast",
+   "why": "a place on a coast; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "but not as yet from Swan River",
+   "why": "the book’s writer had not yet received the bird from there, and no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

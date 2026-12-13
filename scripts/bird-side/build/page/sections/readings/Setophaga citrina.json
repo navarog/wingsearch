@@ -1,0 +1,884 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga citrina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male wears a black hood that goes all round his yellow face: a mark that sets him apart.",
+   "key_sha256": "d57cec2d392ccbafc8d2947e5f09bb4ccf22c5d7ec1c71a89d1804c20b39ee16",
+   "note": "The grounds say \"Males have distinctive […]\". \"Sets him apart\" is a plain wording of \"distinctive\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 gives the male a “hind head and neck all round black”.",
+   "key_sha256": "3bfb89e0ebf83f4bacb15be17f0f48b33140e8059bee53e00c3f18bb606282c7",
+   "note": "The grounds are Audubon's The Birds of America, vol. 2, 1840–44, which says of the male \"hind head and neck all round black\". The kind of source, the years and the quoted words all match.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "hood-age",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when a male gets his hood: about 9–12 months",
+   "key_sha256": "548a89dd838f560c44674a608244a14b5bc190bdef12cbfcf4deb86a1431d238",
+   "note": "The grounds say \"Males attain their […]\". The number, the span and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Younger birds look all but the same as females, and the two are easy to confuse.",
+   "key_sha256": "ac7672639acaa69eac3361dee8f1314150e2ad38578ebecd7a395de351616d97",
+   "note": "The grounds say \"younger birds are […]\". \"All but the same\" keeps the hedge of \"essentially\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s cap is olive-green, and it stops short of her forehead, her ears and her throat.",
+   "key_sha256": "ada73598b9b6230f0e625010e9d7f1e21f38c39b4145f8c2027a2bcb245fa101",
+   "note": "The grounds say \"the female has […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: 13 cm",
+   "key_sha256": "9a178241909606836c00990a7637ca9b77c7975fa9c8720fcad02495bdf2f516",
+   "note": "The grounds give \"measuring 13 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, spread: 17.5 cm",
+   "key_sha256": "b28c1626f37f543ce728f758387a90e6333319e8f1a7149596680df1d3f33e39",
+   "note": "The grounds say \"has a wingspan […])\". \"Wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 9–12 g",
+   "key_sha256": "16f2ed07f4c5f1186b29408a3a32245d2f649287cb58983e47ddc529d4c700d1",
+   "note": "The grounds give \"weighing 9–12 […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the New World warblers. For a bird it is small; for a warbler, middle-sized.",
+   "key_sha256": "c267e9f49751ed1534cedb8ffb538615d8a771a60a697141dba13f6ce28c5b71",
+   "note": "The grounds say \"is a New […]\" and \"a small bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its back is plain, olive or green-brown, and its underside is yellow.",
+   "key_sha256": "3f4dc8a4f9c16681c8448b73e7d38aea6798cdf6152cbc2a9e01d3eb577c6e07",
+   "note": "The grounds say \"a plain olive […]\". Reading the slash as \"or\" is a fair plain wording.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The outer feathers of its tail, the rectrices, have whitish vanes.",
+   "key_sha256": "4c18da3e67181c1ee9b5fbf3343fe8023f3e0e526905e906bf2b47cf8abeb074",
+   "note": "The grounds say \"Their outer rectrices […]\". Rectrices are tail feathers, so the line only explains the word.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in broadleaved woods where the undergrowth is thick.",
+   "key_sha256": "15d9295219447584e40d8f1a2f29eb97d3be36eddaf7250dde8adeba346894fb",
+   "note": "The grounds give breeding habitats as \"broadleaved woodlands with […]\".",
+   "rests_on": [
+    "wp:Life_history/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it fond of secluded places: thick cane brakes, or the rank weeds and tangled bushes of the lowest swamps.",
+   "key_sha256": "f87e6e13a55ce77141e12321374cfa1c8dc4024cabee4737fbc3f17683587028",
+   "note": "Audubon, 1840–44: \"Fond of secluded places… thick cane brakes… or amid the rank weeds and tangled bushes of the lowest and most impenetrable swamps\". The line only leaves words out.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its food. Often it finds them among low plants, or takes them by flycatching.",
+   "key_sha256": "49b704120af1ad31a62ac9f958d97a5a19a5581812483691d51e4ea344ae4960",
+   "note": "The grounds say insects are \"often found […]\". The line keeps the hedge \"often\" over both ways.",
+   "rests_on": [
+    "wp:Life_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it catches the greater part of its insect prey on the wing.",
+   "key_sha256": "9d017ddada958ead04b313cf8a1c3f54adf54564663d4af3f90986473f6dd89c",
+   "note": "Audubon, 1840–44: \"securing the greater part of it on wing\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "43280dc83978ac1391284412b0afcf1a44d816b6783d67605ae7ac9ca7c0a9db",
+   "note": "The grounds say \"laying three to […]\", which is the same number and span.",
+   "rests_on": [
+    "wp:Life_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is shaped like a cup and sits low in a bush.",
+   "key_sha256": "e0b9f241e4d580ce64e8363cc243635ff8d5e31ea512a1af3dedc4e12fa144d6",
+   "note": "The grounds say \"nest in low […]\".",
+   "rests_on": [
+    "wp:Life_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says the nest is always placed low, generally on the forks of small twigs, and is lined with hair.",
+   "key_sha256": "40cbdd2e7e61d184d6d3a6c03fcda5f7ccd77d5e6cfa77f1e859cac16a6f63ec",
+   "note": "Audubon, 1840–44: \"always placed low, and is generally attached to the forks of small twigs\" and \"carefully lined with hair\".",
+   "rests_on": [
+    "nest4",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 describes the eggs as “of a dull white, spotted with reddish-brown towards the larger end”.",
+   "key_sha256": "f037823281d4ed913f049b3558a4fe3e13ffe79b95b905a3c5dbbe19289270c8",
+   "note": "The quotation matches the book's words exactly: \"of a dull white, spotted with reddish-brown towards the larger end\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "song-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1840–44 three notes of the bird sound like “weet, weet, weeteē”, with a marked stress on the last.",
+   "key_sha256": "bee3cdd079116181b9e1a1b7d183916bf980317c78e04e04cf074914c5fffa44",
+   "note": "Audubon, 1840–44: the song \"consists of three notes, resembling the syllables weet, weet, weeteē, a marked emphasis being laid on the last\".",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it calls, it gives a loud chip.",
+   "key_sha256": "e6b86bb9113aee432dbbf446ad6a84cd94c2b11615bf39d14165e9d38dd87f76",
+   "note": "Grounds: \"The call of […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "call-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says it takes a practised ear to tell its common call-note from the Painted Finch’s.",
+   "key_sha256": "fd0911237a4b1d23643020ef2caee7f2418c52bfac9ee8ccb56ae7fcdc8d5c8b",
+   "note": "Audubon, 1840–44: \"Its common call-note so resembles that of the Painted Finch or Nonpareil, that it requires a practised ear to distinguish them.\" The line matches, and the year is right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 says you know it at once by the graceful opening and closing of its broad tail, as it goes “gambolling from bush to bush”.",
+   "key_sha256": "32dc9c8d4f668a9cd394afbc4af790a18affe5503483c0b291b565f18e2ed2f0",
+   "note": "Audubon: \"the peculiar graceful opening and closing of its broad tail distinguishes it at once, as it goes on gambolling from bush to bush\". The line keeps the sense and quotes the words faithfully.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States and Florida are filled whole, though the book speaks of parts of them. The rivers, towns and limits it names are not drawn.",
+   "key_sha256": "6b768a3ea8b480f768461886c283f1aa25199299afacfbf23bbcf8533f75d7bd",
+   "note": "The legend fills United States (main part) for \"The Southern and Western States\" and Florida for \"the northern parts of the Floridas\", so both are filled whole for parts. The Mississippi, the Ohio, Cincinnati, New York, Memphis and \"From Texas to Virginia\" are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "range21",
+    "range2",
+    "range22"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range is the east of the United States, reaching into Canada’s far south (Ontario).",
+   "key_sha256": "f6d33ed0f45e27f91fa0e8033bfae510175d22be0e78ae18bbf0fea2e742ce60",
+   "note": "Grounds: \"breeds in eastern […])\". The line restates this in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely, a stray one turns up in western Europe.",
+   "key_sha256": "6a47003a791bcdf1119205718589a1df86cfc42a97da7a5289643ab968acfbe2",
+   "note": "Grounds: \"very rare vagrants […]\". \"Very rarely, a stray one turns up\" carries the same sense.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. Winter finds it in the West Indies and in Central America.",
+   "key_sha256": "484b9a5f0ae0bc203ffeded592e50879d81b0cdef6f43c6d6304909fcbd31a10",
+   "note": "Grounds: \"It is migratory […].\" The line names the same two places.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the middle of September, says a book of 1840–44, “they all retire farther south”.",
+   "key_sha256": "59b1146ee984a3907530d7d0750f1de0afecc85c365929422ec9e0a3fbfb68d7",
+   "note": "Audubon, 1840–44, p. 14: \"By the middle of September they all retire farther south.\" The quote and the year are right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where woods are protected, or where wooded land is coming back, its numbers are steady and may be growing.",
+   "key_sha256": "7ddcaacd0f6716e8a749c053cf6803911044e01a96dfc77fb150a6c3ed71caa2",
+   "note": "Grounds: \"protected woodlands or […] ... stable and possibly increasing\". \"May be growing\" keeps the hedge \"possibly\".",
+   "rests_on": [
+    "wp:Life_history/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds, which are brood parasites, often make it their victim, above all where its forests are broken into pieces.",
+   "key_sha256": "e546acb4d840c2999d6852c5bc05e5e4a2f8a17a41bdf1d272695a3103cfd8ac",
+   "note": "Grounds: \"often the victims […] ... forest habitats are fragmented\". The line keeps both \"often\" and \"especially\".",
+   "rests_on": [
+    "wp:Life_history/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cold makes it careless. A book of 1840–44 says that when chilly weather surprises this shy, wary bird, it at once stops minding its safety.",
+   "key_sha256": "99292c14bbe3f159a4b1484b9596adf4297378ce5404133224b0061faf0b7ca4",
+   "note": "The book says \"although at all other times a shy and wary bird, when chilly weather surprises it, it becomes at once careless of its safety\". The heading \"Cold makes it careless\" sums this up; the book's \"appears\" qualifies only how much it suffers from cold, not its becoming careless.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To remember its song, people commonly put words to it: a phrase about a red T-shirt, or one that calls you to the woods.",
+   "key_sha256": "e4754f00d20fbb46c289f87a52b4c3b853ea5a39f55cec7646819a77d856012d",
+   "note": "The source says \"a common mnemonic […]'\". The line paraphrases both phrases faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 calls it “extremely loquacious” in early spring, and almost silent the moment it has a brood.",
+   "key_sha256": "d935798010c553de74e4caf03dd39f4c8a8affcad894b189c68e2f0a00050dd7",
+   "note": "The book says \"extremely loquacious during the early part of spring, it becomes almost silent the moment it has a brood\". The line keeps both the quotation and the hedge \"almost\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Setophaga is made of two Ancient Greek words: phagos, “eating”, and ses, “moth”. Its second name, citrina, is the Latin word for citrine.",
+   "key_sha256": "152ecbb4e68c813f7a1d8fd106a3c57a548cc535b235b6adb9ac5822fc570140",
+   "note": "The source says \"from Ancient Greek […]\". The line only swaps the order of the two Greek words.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buffon described it in 1779 from a bird collected in Louisiana, without a scientific name. In 1783 Pieter Boddaert, a Dutch naturalist, coined one: Muscicapa citrina.",
+   "key_sha256": "93c75daeded34ee879e9e83be7146c589ce3d1bb1ce8862b03c0a76c40ce40ed",
+   "note": "Buffon \"described the […]\", and \"Neither the plate […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus used to be Wilsonia. The name Setophaga dates from 1827 and Wilsonia from 1838, so the older one, Setophaga, has priority.",
+   "key_sha256": "c15a73b8b006585ff23ff7e8ca18bb9c62badf995652a253a1624510176cc563",
+   "note": "The source says the bird was \"formerly placed […]\" and that \"Setophaga (published in […])\". The line matches both points.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 heads its account “The Hooded Flycatching-Warbler”.",
+   "key_sha256": "1162413873f8e0b3162410d51ac15002b9964ad31bb4d43927a17a985d024602",
+   "note": "The book's heading reads \"THE HOODED FLYCATCHING-WARBLER\", and the book is of 1840–44.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "5965f00c7b8e70f5856a207dd16f4fdfc842e1cb43154a4b4c71d70b04dbb5eb",
+   "note": "The page word is \"insects\", and the picture is described as a scarab beetle that was judged a \"stand-in\". So a beetle standing for insects is right.",
+   "rests_on": [
+    "wp:Life_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “None, I believe, are ever seen east of the State of New York”, and the map does not draw it: the book says here where the bird is missing; New York is named as the limit of that, not as a place of the bird.",
+   "key_sha256": "538844a516ef274b4a9f8c4f3b879f4587a1a505de98b8720dc32280c346f47c",
+   "note": "The book says \"None, I believe, are ever seen east of the State of New York\". This states where the bird is absent, with New York only as the limit, so leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the Mississippi, and by the Ohio nearly to Cincinnati”, and the map does not draw it: two rivers, and a town named as the end of the stretch along one of them (“nearly to”).",
+   "key_sha256": "bf96ac7e9c9cc1f655b2c92e38cd8ea40ea0891219d718868c9081a7f09d987f",
+   "note": "The words \"along the Mississippi, and by the Ohio nearly to Cincinnati\" name two rivers and a town that ends the stretch along the Ohio. None of these is a land the map can fill.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Texas to Virginia”, and the map does not draw it: the two ends of a stretch (“from … to …”): limits, with no land named between them.",
+   "key_sha256": "9700a7700a3e941a680c38a59e15d6afe61b6df18c6362c2ed44b5c0f6291a35",
+   "note": "The book's words are \"From Texas to Virginia\": two end points of a stretch, with no land between them named as where the bird is found. Calling them limits that are not drawn fits the rule.",
+   "rests_on": [
+    "range22"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the interior, as far as Memphis on the Mississippi”, and the map does not draw it: a limit (“as far as”), and it is a town on a river.",
+   "key_sha256": "1de20577832b18f8bcd1f52864f0544d9d528fc5b1d0fd09591d4ead64c691bb",
+   "note": "\"In the interior, as far as Memphis on the Mississippi\" is a limit (\"as far as\") naming a town on a river. Leaving it undrawn matches the rule.",
+   "rests_on": [
+    "range22"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: the main part of the United States, whole, for its “Southern and Western States”; Florida, whole, for “the northern parts of the Floridas”. Ontario, Central America and the Caribbean (“West Indies”) are filled for sentences of Wikipedia’s. Canada is not filled beyond Ontario: no other part of it is named. The Mississippi and the Ohio, rivers in the book, and the towns Cincinnati and Memphis are not drawn. Western Europe is not filled: only very rare vagrants reach it.",
+   "key_sha256": "b2b280752987e08224bba36bcd5b769a681ff66e5266d4669b55f15fc2cb9bf6",
+   "note": "The note matches the map line: US main part and Florida are filled from the book, and Ontario, Central America and the Caribbean from Wikipedia's \"southernmost Canada (Ontario)\" and \"wintering in Central […]\". The rivers and towns are listed as not drawn, and western Europe is unfilled for \"very rare vagrants\"; leaving out Georgia, the Carolinas and Louisiana is only an omission.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "nest2",
+    "range21",
+    "range21",
+    "range22",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Southern and Western States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "82cae42c9b81e8c367179c311944d91cc44246f67f523e22015095ccbf4cedd0",
+   "note": "\"The Southern and Western States are those to which this beautiful bird gives a preference\" names a region of the States, not plainly the land itself. It is unclear that \"States\" carries the whole main part of the United States. The area as filled also holds the north-east, which the book (per the page's map list) sets apart: \"None ... are ever seen east of the State of New York\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the northern parts of the Floridas, Georgia, and the two Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fcd901e85acaf54d6348e15d3be97ee901b2c3af45278e470b1770e22bcbb5dd",
+   "note": "\"It is equally plentiful in the northern parts of the Floridas\" says the bird is found there; \"the Floridas\" is an older name for Florida. The book means only the northern part, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the northern parts of the Floridas, Georgia, and the two Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cba2fa6f0a1236d3b662b3b7fbfb087dc78c997a53131f719338fe54b7abed93",
+   "note": "\"equally plentiful in ... Georgia\" says the bird is found in Georgia, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the northern parts of the Floridas, Georgia, and the two Carolinas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b32b9b25121f81ca497a33fb3b59e6e20d79ed5eba852a2ca978ddd2cc780b31",
+   "note": "\"equally plentiful in ... the two Carolinas\" covers North Carolina by a shorter name and says the bird is found there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It arrives in South Carolina in April, immediately constructs its nest”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc3c43f14318b83391ff7b8a20453282af7b9d4f6cb1224d8fd06898624e21a1",
+   "note": "\"It arrives in South Carolina in April, immediately constructs its nest\" says it nests in South Carolina, which carries \"Breeds\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It abounds in Louisiana”. The legend’s word rests on: “has young quite as soon as in Louisiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "060c2ccba36d2f5403b5e1b9c821e11960cc7de7911b331126db06e6806ca09d",
+   "note": "\"It abounds in Louisiana\" places the bird there. \"has young quite as soon as in Louisiana\" says it rears young there, which carries \"Breeds\".",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Ontario”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "819ae33426bb23aaf56c39fb1ed7614d0fa4337b851df29c05e972271ee85bbb",
+   "note": "\"It breeds in ... southernmost Canada (Ontario)\" says it breeds in Ontario, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ac7c18399e2f06e6e1f6ddef719d0daa067d4cac67567aefd2e2e35030ddda66",
+   "note": "The sentence says \"wintering in Central America\", with no hedge, so it carries the Winters fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c784e3f0fcb3759076757f31e5e2ffc1ec06ee4388cda6bcf8da7e1b4c42bf66",
+   "note": "\"wintering in ... the West Indies\" names the Caribbean islands as a winter place with no hedge, which carries the Winters fill for \"Caribbean\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black hood",
+   "key_sha256": "a0225475d087d8e8f56f32b03f5163828e7b6e35af62039fee37e72a46887446",
+   "note": "\"Males have distinctive […]\" carries a title about the black hood. The lines under it on the female's cap and on young males all bear on the hood.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "size21",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c58f7702c0c1b82c9d1a4102a052967821b374aa46111865450ec8a10296a70c",
+   "note": "The lines under it give length, wingspan, weight, plain back, yellow underparts and whitish rectrices, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1840–44 has:",
+   "key_sha256": "d8c45107f2a17df9205ac9295e5243f9893151cfab5dea721b5c7a56ad95d0ef",
+   "note": "The ground is Audubon's Birds of America, vol. 2, 1840–44, p. 13: a book of those years saying \"from four to six\".",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a season, in a book of 1840–44",
+   "key_sha256": "5890908150bd3924db1592a2460ea058ed4da055ef567a0153e1b860066e203a",
+   "note": "Audubon (1840–44) says \"they raise two, sometimes three, broods in a season\", which matches the name and the figure.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, as Wikipedia writes it",
+   "key_sha256": "6ffd97c8817798007c9654f079a633f774b414623f0e6bc816af4655e55ebdc6",
+   "note": "The block is Wikipedia's own words for the song: \"wheeta wheeta whee […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "tail",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1840–44 says you know it at once by the graceful opening and closing of its broad tail.",
+   "key_sha256": "bba6b7f783d536c5514b2245a43329d3923eb5b8fba42b11f93d9a050cec2f81",
+   "note": "Audubon (1840–44) says 'You recognise it instantly… for the peculiar graceful opening and closing of its broad tail distinguishes it at once'. The line keeps the sense and names the right book and years.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Florida is filled whole, though the book speaks only of the northern parts of “the Floridas”. Its “Southern and Western States”, its rivers, its towns and its limits are not drawn.",
+   "key_sha256": "7d5fd01a7576190cb2f93c8cc3dd0481bdb847004cf4ff684fd636109cecbece",
+   "note": "The book says 'the northern parts of the Floridas', and the map fills Florida. The map's 'not drawn' list holds the 'Southern and Western States', the Mississippi and Ohio, Cincinnati and Memphis, and the limits New York and 'From Texas to Virginia'.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range21",
+    "range2",
+    "range22"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To remember its song, people commonly put words to it, such as a phrase about a red T-shirt.",
+   "key_sha256": "1bf14a7eb349c1420c755d9fc55fb65421a475f847369a2710b2356e91c23d19",
+   "note": "The ground says 'a common mnemonic […]\"'. The line's 'commonly put words to it, such as a phrase about a red T-shirt' says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Buffon described it in 1779 from a bird collected in Louisiana. In 1783 Pieter Boddaert gave it the name Muscicapa citrina.",
+   "key_sha256": "ea9781af82020e5fe15a550ac20d704f8150d018839123d644b7d42dd287d9f3",
+   "note": "Buffon 'described the […]', and 'in 1783… Pieter Boddaert coined […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “The Southern and Western States”, and the map does not draw it: groups of states told by two directions; the words name no single land.",
+   "key_sha256": "50d1a9928eb37686bd4cca731c7c2b9104921169dcb277a4cc7a34da728ce907",
+   "note": "The book says 'The Southern and Western States are those to which this beautiful bird gives a preference'. The map's rule lists it as not drawn, and the words name groups of states, not one land.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga citrina",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1840–44: five states, Florida whole for “the northern parts of the Floridas”. Ontario, Central America and the Caribbean (“West Indies”) are filled for sentences of Wikipedia’s. The United States is not filled as a whole: a fill for its east, named in the first line below, would cover the book’s states. Canada is filled in Ontario only. New York, Texas and Virginia are not filled: the book names them as limits. Not drawn: the book’s “Southern and Western States”, which name no single land, its rivers Mississippi and Ohio, and its towns Cincinnati and Memphis. Western Europe is not filled: only very rare vagrants reach it.",
+   "key_sha256": "de067c6603152e12cf4a22fd503ea8d3062a0f8f5c0483993a00aa7a4118b348",
+   "note": "The book's fills are Florida, Georgia, North Carolina, South Carolina and Louisiana: five states, with Florida filled for 'the northern parts of the Floridas'. Ontario, Central America and […] come from Wikipedia's 'into southernmost Canada (Ontario)' and 'wintering in Central […]'; New York, Texas and Virginia are limits, and 'very rare vagrants […]' carries no fill. I could not check from the grounds which line stands first below the map, but the page does have 'Its breeding range is the east of the United States'.",
+   "rests_on": [
+    "range1",
+    "nest2",
+    "range21",
+    "range2",
+    "range21",
+    "range22",
+    "range22",
+    "voice1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

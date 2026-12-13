@@ -144,6 +144,7 @@ LEFT = (
     ('TEXTS-TO-TRANSLATE.tsv', 'the texts for a translation, which is not in the repository yet'),
     ('PARTS.tsv', 'the count of each page’s parts (those that stand, those that show the fixed line): a report'),
     ('build/tools/not-on-a-page.txt', 'the words that the hand-over’s own check looks for beside sentences and paths (since the fourth build): read where a hand-over is made, by its name in NOT_ON_A_PAGE'),
+    ('build/tools/not-in-a-note.txt', 'more words of that kind, for the working notes of a spec alone (since the sixth build): read where a hand-over is made, by tools/sections_scrub.py when it is run from the command line; the checker asks that tool for its other rule and does not read the file'),
     ('BIRDS-DONE.tsv', 'the table of a batch’s birds (statements, words, minutes): a report'),
     ('MAP-NAMED.tsv', 'the lines under the maps with the lands each names, as a batch reads them against the map’s rule: a report'),
     ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),

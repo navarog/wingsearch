@@ -1,0 +1,923 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is bright green and its wings are bright red. That goes for the male and for the female.",
+   "key_sha256": "8d4440ae50f6e39dcf439ecd543b4fe710b20e7ffccf05c3d25d9a05285fffd8",
+   "note": "The grounds say \"Both sexes have […]\", which is all the line says.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book says his pen cannot describe the extreme beauty of this bird, seen among the silvery branches of the Acacia.",
+   "key_sha256": "ff23c25a83c4b75f20e38165975025eb94bbedfaafdf2c780ea169fb83c947d1",
+   "note": "The line follows \"beyond the power of my pen to describe … the extreme beauty … when seen among the silvery branches of the Acacia\". The grounds name Gould's The Birds of Australia, vol. 5, 1848, which is a book of 1848.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all, he says, when a flock holds many grown males, whose scarlet shoulders stand out strikingly from all around them.",
+   "key_sha256": "80af8d2eb7981c3564ab2fded89853a82d1598076755321d8169fd4a9fe4a569",
+   "note": "The line follows \"particularly when the flocks comprise a large number of adult males, the gorgeous scarlet of whose shoulders offers so striking a contrast to the surrounding objects\". \"Grown males\" and \"above all\" are fair plain words for \"adult males\" and \"particularly\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two other common names for it are blood-winged parrot and crimson-winged parrot.",
+   "key_sha256": "21fc746f9a0678bba30aabdc10bb7c2f1f16b2a5fa65794d06ee2ca5e92c3970",
+   "note": "The grounds say \"Alternative common names […]\", the same two names.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, typically: about 30–33 cm",
+   "key_sha256": "ec71555fdb946e8cfe3edd1ac906511ef149c8a58f277993f1afbf0ba2840ba4",
+   "note": "The grounds say \"typically about 30 […] … in length\". The number, the unit, the span, the hedges \"typically\" and \"about\", and the name (length) all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill is orange and his feet are grey. His nape is black, his lower back and rump are blue, and the tip of his tail is yellow.",
+   "key_sha256": "5f48257baaf22e429e1c07e545913cff8875f0bb0a22e5f1a4d4b2c764fd691b",
+   "note": "The grounds say \"black nape, lower […]\". Each part is said of the male, as in the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book gives the male a black back, a rump of lazuline blue and wing-coverts of a deep, rich crimson-red.",
+   "key_sha256": "253b31e909bae46152a2ef7cdc5f8ecc2cb36a32992ac0d9f5d8131f76a63587",
+   "note": "Gould's 1848 book says of the male \"back black; rump lazuline blue; wing-coverts deep rich crimson-red\", which the line gives exactly.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female has a yellowish-green body, with red and pink trimmings on her wings. Her irises are dark and her lower back is light blue.",
+   "key_sha256": "38d8579d49122d739a6095efd6c60c9b233e8d35e33012b2dd367566c7ba72d3",
+   "note": "The grounds say \"yellowish-green body […]\" and \"dark irises and […]\", all of females.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "look-fb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1848 book a few of her wing-coverts are crimson-red and form a stripe down the wing.",
+   "key_sha256": "f641acce5736d1b62e690eecc9504a2551f754ae372cbdb56437ef32eca971ca",
+   "note": "Gould's 1848 book says of the female \"a few of the wing-coverts crimson-red, forming a stripe down the wing\", which the line gives exactly.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is coloured like a female, but its beak is orange or yellow and its irises are pale brown.",
+   "key_sha256": "dcef55970eadd6a2bb7b102967de20545160085f26b3be0e4834e0f564ff9bc8",
+   "note": "The grounds say \"Juveniles have orange […]\". \"Orange or yellow\" is a fair reading of \"orange/yellow\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "young-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male gets his adult feathers when he is about two years old, a female at about one and a half.",
+   "key_sha256": "c50d68befd9acf5f27e733c89fdac8919c3f787b47a1b914dbe44f48e8e2832a",
+   "note": "The ground says 'Males develop adult […]'. The line keeps both figures and both hedges.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of country: grassland, savanna and woodland, forest along rivers, the edges of forest, acacia scrub, mangroves and farmland.",
+   "key_sha256": "9ad20072bde9ed807fb388e56e39166612ca486c99d8455dd919e7e07a7fdf1f",
+   "note": "Every habitat in the line stands in one of the two sentences: 'grasslands, savannah, farmland […]' and 'riverine forests, forest […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often see it near water, as a pair or in a flock.",
+   "key_sha256": "d2bedad630b88d78fb2a00502d46324602a813c17d4c4587eabd28bfb5434df0",
+   "note": "The ground says 'seen often in […]'. The line keeps 'often' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book places it on dry plains, in great belts of Acacia pendula, roaming in small companies of six or eight or in much larger flocks.",
+   "key_sha256": "cc42399eb5a2fa3b99b4fd2261e96d811061a04643acc24ce31e967190c4067a",
+   "note": "Gould (1848, a book) writes 'extensive belts of Acacia pendula which stretch over ... the arid plains ... roaming about either in small companies of six or eight, or in flocks of a much greater number'. 'Great belts' and 'dry plains' are plainer words for the same thing.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it eats seeds of eucalyptus and acacia, and berries, flowers and insects as well.",
+   "key_sha256": "55f3428fd1099bcdf165e43c306d09bf3af15f6ceabcca199777731585c27b87",
+   "note": "The ground says 'Their diet typical […]'. The line keeps 'typically' and reads the list in a fair way.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book lists berries, the fruits of a kind of Loranthus, and the pollen of flowers.",
+   "key_sha256": "9ea1f2c436a77799421bdabd4bd7f1c878267c9c564943f02ea92f2f008e5d35",
+   "note": "Gould (1848) writes 'Its food consists of berries, the fruits of a species of Loranthus, and the pollen of flowers'. The line leaves out the insect, which the next line gives.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adds a scaly, bug-like insect that infests the branches of the bird’s favourite trees, and guesses that small caterpillars are eaten too.",
+   "key_sha256": "ea89e3668b1aeeeac336781fce0987e8d49df6bfdaa869a10b15b8109976e6a9",
+   "note": "Gould writes 'a species of scaly bug-like insect, which infests the branches of its favourite trees; in all probability small caterpillars also form a part'. 'Guesses' keeps the hedge of 'in all probability'; leaving out his reason (the crops of Platycerci) is allowed.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "season",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs laid in a season: usually 3–6 eggs",
+   "key_sha256": "15bce4855e3ff4cb04fa95bb349f430225d8048916c6db7fd38cb973d8ce9288",
+   "note": "The ground says 'Generally, three to […]'. 'Usually 3–6' keeps the number, the span and the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of an egg: 31 mm",
+   "key_sha256": "258877f461e4ade0a56de0800e37229aa1f45bec18a23be49a55ba3b1b42f6ab",
+   "note": "The ground says 'the eggs being […]'. The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually a hollow in a tree, 11 metres above the ground.",
+   "key_sha256": "9cdc0a0c1f353d8427d13273b2dd2f08ed018ec60e541d84769c256134dfa878",
+   "note": "The ground says 'A hollow space […]'. The line keeps 'usually' over the hollow and gives the same height.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: it breeds in holes of large Eucalypti on the banks of rivers.",
+   "key_sha256": "07a20f3f360c40c4260f141772e5fcf0faf8611b7a12cb47521f82f683a86693",
+   "note": "Gould 1848: \"It breeds in the holes of the large Eucalypti growing on the banks of rivers\". The book and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The female sits on them while the male goes looking for food.",
+   "key_sha256": "fbfe1168b7ad0d1ee9233baef95841691fa8ed329f98fb7416c11039a7060c52",
+   "note": "\"three to six […]\" and \"The female incubates […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically breeds in spring and summer, though the time depends on where the birds live.",
+   "key_sha256": "ab5db8d670fcc2327cfc58a52155aacffaaea97b0488a4a2848ba3f5435d4ef2",
+   "note": "\"typically breed in […]\". The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "breed1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young stay with father and mother for about five weeks.",
+   "key_sha256": "c63af0478c4ce1093ac3e0fe640d4addbd99a0ce8e37ce92496a580c7c5e9f0b",
+   "note": "\"stay with their […]\". \"Father and mother\" is only plainer wording, and \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls it shy and wary by nature, much harder to get near than most parrots, and seldom tame in captivity.",
+   "key_sha256": "a3d794b965afa7e9af46fa9ce7a2c0700f93877fd8a4cb618bd6477fe9662b98",
+   "note": "\"naturally shy and wary, it is much more difficult of approach than the generality of the Parrots ... it seldom becomes tame or familiar in captivity\". \"Seldom\" is kept.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are written as “ching-ching” or “chink-chink”; it also gives a thin screech.",
+   "key_sha256": "c3523593d2c00018719a7419c47d670e5ae784d13888967df3868a16746644c6",
+   "note": "\"The birds' call […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: a loud, piercing, screeching cry, which it often gives while flying.",
+   "key_sha256": "8e1e7117d64b9f88762f51bdf477eec7e0b7de062e19c24973a224528267fce6",
+   "note": "\"a loud screeching piercing cry, which it frequently utters during flight\". \"Often\" matches \"frequently\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The mainland of Australia is filled whole, though the book says “the greater portion”. South Australia lies inside it. New Guinea and Timor are not drawn: “About this map” lists them, with other places the book names.",
+   "key_sha256": "061ec1eb1830069fd63c98e3a599af55f1309dd1e9b62c4d7fbb3c342303a557",
+   "note": "The grounds carry the fills (\"Australia (main part), South Australia\") and list New Guinea and Timor as \"Named in the book, not drawn\". But no ground shows a part of the page called \"About this map\", nor whether South Australia lies inside the filled main part.",
+   "rests_on": [
+    "range1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native lands are Australia and New Guinea. In the south of New Guinea it is spotted now and then.",
+   "key_sha256": "832dfc5b81c6045cd9180c9b9faffa698dab05d68a4d57d1a743f96ca10532c0",
+   "note": "\"native to Australia […]\" and \"occasionally spotted in […]\". \"Now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from Western Australia’s Pilbara to Queensland’s Cape York Peninsula, and south as far as the north-east of South Australia. It can be seen almost everywhere in Queensland.",
+   "key_sha256": "b9eab92ab8fd6979525f30eafa56e336d6c7f0184a7d0c2c60a7ff66bdcaab2b",
+   "note": "\"from the Pilbara […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book takes its range to New Guinea and Timor too, and finds the birds from there and from Port Essington smaller than those of southern and eastern Australia.",
+   "key_sha256": "e2671c72bce9f61968072483209febac8b59a4e1e7550c415a4abdadf762469a",
+   "note": "Gould 1848: \"its range also extends to New Guinea and Timor\" and specimens from there and Port Essington \"are smaller in all their admeasurements than those from the southern and eastern portions of Australia\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says thousands of these birds lived in the belts of Acacia pendula on the dry plains.",
+   "key_sha256": "f93604c91fb8532d9f235e5b2f831867c1af257aca0827d2a31655bacab805f7",
+   "note": "\"The extensive belts of Acacia pendula which stretch over ... the arid plains of the great Australian basin, are tenanted with thousands of this bird\"; \"dry plains\" is a plainer word for \"arid plains\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the rivers of the Liverpool Plains it was rather thinly spread, the book says; towards the interior its numbers grew.",
+   "key_sha256": "bf131e2215e1fc770516ce186d44eee5ee7820699aef2268c1e278171b377d41",
+   "note": "\"It is rather thinly dispersed among the trees skirting the rivers which intersect the Liverpool Plains, but from thence towards the interior it increases in number.\"",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hybrids of this bird and the Australian king parrot exist. Some arose in the wild: Bell, in south-eastern Queensland, has records of them.",
+   "key_sha256": "30ca815c60f7e7dbee0011a5d532e72cade2dcbf25c6caebf68d2b5fecaf8442",
+   "note": "\"It has been […]\" and \"Naturally occurring hybrids ... have been recorded […].\" \"Bell ... has records of them\" treats Bell as the place where they were recorded, which matches \"recorded from Bell\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such a hybrid is fertile: it can have young of its own.",
+   "key_sha256": "9cedc900c3426e03709c13eb6699ac932e819bd76ef229ee88dbd0a00c4c7652",
+   "note": "\"The hybrid is […]\" carries \"fertile\" and \"can have young of its own\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says its wings move in flight totally unlike those of any other bird of its family the writer had seen: a heavy flapping like the Pewit’s, only slower and more laboured, like the Terns.",
+   "key_sha256": "ae44cb8942b6c9cba8667df5c22b779b5db59775ec30f0583d10234f5caa949e",
+   "note": "\"a motion of the wings totally different from that of any other member of the great family of Psittacidæ I have seen ... reminded me of the heavy flapping manner of the Pewit, except that the flapping motion was even slower and more laboured, like that of the Terns.\" The line puts as a likeness what the book says the flight reminded the writer of, which is a fair plain rendering.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Aprosmictus, the name of its genus, comes from an Ancient Greek word for “unsociable” or “solitary”.",
+   "key_sha256": "d75c5987d924d613e06095ee04c3aad02d5492dde009f2b963e4506606c9bef5",
+   "note": "\"the genus Aprosmictus\" and \"The genus name […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the bird “morose and indocile” in its ways.",
+   "key_sha256": "af4f1e7f377da469356fc0de4c56b66dc0bcc1716bb53eb507f57132b5033a87",
+   "note": "\"In its actions and disposition ... being morose and indocile.\"",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. He named it Psittacus erythropterus.",
+   "key_sha256": "6f7fad247578a132a2b5e535a825f7dd8b2c4a2a12618dee580f1dc89facacb4",
+   "note": "\"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His description rested on a “crimson-winged parrot” which John Latham, an English ornithologist, had described in 1781.",
+   "key_sha256": "067d2d1420dc11680ece83e55cdb5bae29148e1e893b7d0600848625e9cedfb5",
+   "note": "\"Gmelin based his […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Erythropterus is put together from Ancient Greek words for “red” and “-winged”.",
+   "key_sha256": "449a1bf98efc1531a779df5c23a026793d2c3573be4a8e6b0edec6544a58788b",
+   "note": "The grounds say erythropterus combines Ancient Greek eruthros, \"red\", with -pteros, \"-winged\"; the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it shares the genus Aprosmictus with the jonquil parrot. John Gould, an English ornithologist, introduced that genus in 1842.",
+   "key_sha256": "70bfe96de615ea6191e28e1c419740e9918c54e351d1db305f3003389b593590",
+   "note": "The grounds say it \"is now placed […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book heads its account Aprosmictus erythropterus and calls the bird the Red-winged Lory.",
+   "key_sha256": "0ef4c3efa90a4412964d49af7513681f6e436d8a9bd2ad2eb469e27b19e911b1",
+   "note": "Gould's The Birds of Australia, vol. 5, 1848, heads the account \"APROSMICTUS ERYTHROPTERUS. Red-winged Lory.\" The book and year are right.",
+   "rests_on": [
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Red-winged parrot”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q934646 (revision 2569438557): no mass. Gould, 1848, the bird’s account, one unnumbered page: no weight.",
+   "key_sha256": "0d05a09bd1e8ba2ef56ce0d13dd7b30fa663e420e3449c8a4ad68afa9bff1fc2",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The Wikidata statements read are P141, P181 and P7725, with no P2067 mass. Gould's passages give egg sizes but no weight of the bird."
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-winged parrot”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q934646 (revision 2569438557): no wingspan. Gould, 1848, the bird’s account, one unnumbered page: no measure of the wings.",
+   "key_sha256": "a428283f8698199921bdf029baa68b4e00b6a300565007785e989aef62a245d4",
+   "note": "The article gives only a length (30 to 33 cm) and an egg length, with no wingspan. Wikidata has no P2050. Gould describes the wings' colours and flight but gives no measure of them."
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Berries” is an 1848 book’s word; “seeds” and “insects” are Wikipedia’s.",
+   "key_sha256": "bcdc7c10eaaa4b4be8ce3215c230baf2359076d1bcdd20b992204a516a418e84",
+   "note": "The picture under \"insects\" is a scarab beetle judged a stand-in. \"Berries\" is shown from Gould 1848 (\"Its food consists of berries\"), and \"seeds\" and \"insects\" from Wikipedia's diet sentence, which also names berries; the line's attribution follows the grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “its range also extends to New Guinea and Timor”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "03062d922039ba591c48e804e9e4a2495ad2f6b714faabe017954bc0fcb59f0c",
+   "note": "The map's set of area names is not among the grounds, so the claim that no area has the name \"New Guinea\" or \"Timor\" cannot be checked. Sets of this kind often hold Papua New Guinea, Indonesia or Timor-Leste, which carry or cover those names.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the rivers which intersect the Liverpool Plains”, and the map does not draw it: rivers and plains; no area of the map’s set has that name.",
+   "key_sha256": "f88be7d8f72fb60140072aeb83b00438811e1bfd4cc75ca6bf5845eef3d79e4b",
+   "note": "\"the rivers which intersect the Liverpool Plains\" names rivers and a plain, not an area such as a state or country, so the map has nothing to fill under that name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Port Essington on the north coast”, and the map does not draw it: a place on a coast; no area of the map’s set has that name.",
+   "key_sha256": "0e7c8e43901ac5522233aee36a803e1df5e4957aef94aea89941ca952c558f89",
+   "note": "\"at Port Essington on the north coast\" names a place on a coast, not an area of a map's set of lands.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “but not as yet from Swan River”, and the map does not draw it: the book’s writer had not yet received the bird from there, and no area of the map’s set has that name.",
+   "key_sha256": "6d4f4c67138967ebed333d77786208147893cf0dbcae328d630e1f1b79d47c21",
+   "note": "The book says \"I have also received it from South Australia and the north-west coast, but not as yet from Swan River\", which matches \"had not yet received the bird from there\". Swan River is a river, not a map area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1848: the whole mainland of Australia. It does not mark the ends of the range that a line below names, and New Guinea and Timor are not drawn.",
+   "key_sha256": "0dc7c144788daeae5250d5d91ae64517b2f7c89b57d9a1c594d41322c4ce1981",
+   "note": "The map's rule fills \"Australia (main part)\" and \"South Australia\" whole, and lists \"New Guinea and Timor\" as not drawn. The note describes the map's fill, not the book's words: Gould says only \"the greater portion of the continent\", and the rule allows a whole fill for that.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the greater portion of the continent of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2df699805af7a942de85f297cdb40a72a3413c144d193348bd7a7148144b2b82",
+   "note": "\"very widely distributed over the greater portion of the continent of Australia\" names Australia as a place the bird is found. The book means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “received it from South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f34101a97e55587fa2f2588431e8cb6a9181803ecfc6a4c40be0f60efa3e147a",
+   "note": "\"I have also received it from South Australia\" names the area and implies the bird is found there, which carries \"Lives\". It says nothing of breeding.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red wings",
+   "key_sha256": "9241d983dfb9a6e53265ba448caff3fd376a978d63b432f29cc0ce0a59e9f4cb",
+   "note": "\"Both sexes have […]\", the scarlet shoulders of the males, and the names \"crimson-winged\" and \"blood-winged\" all bear out the title.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habits1",
+    "habits1",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9ce21a738616501101d323a971120d33e16ce4d5b554cca8846afee0307f14f2",
+   "note": "What stands under the title is length (\"about 30 to […]\") and plumage, bill, feet and irises for male, female and juvenile, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6442c1408703a21d99ee01ce9694cda16bda9245afd333f378a1c977b6643bb9",
+   "note": "Under \"It breeds in the holes...\", Gould writes \"the eggs... being four or five in number\", which is the eggs of one nesting.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of an 1848 book.",
+   "key_sha256": "dbcce3d87db597578db45231e5eaaea8051d9527ba207b6ca759915d13d884bb",
+   "note": "The figure quotes Gould's \"The Birds of Australia\", vol. 5, 1848.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "d2ada51476521449a3802d538c0619902d9055af40889cd2917f3b972e351f33",
+   "note": "\"about an inch and an eighth long by seven-eighths broad\" is quoted from Gould's 1848 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "52a99d36bce4d5ab2e18fb44d831098d84788de6de5154c2ba267f63e1fd9791",
+   "note": "What stands under the title is shy and wary disposition (Gould) and calls: \"ching-ching, chink […]\" and \"a loud screeching piercing cry\".",
+   "rests_on": [
+    "habits2",
+    "wp:Food_and_feeding/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and numbers",
+   "key_sha256": "09d4210779df75cd2d0481de561b428e0004436b78da7c1b2f8b2ff41250b005",
+   "note": "The title stands over a Red List status ('IUCN conservation status: least concern') and the 1848 book's words on abundance ('tenanted with thousands of this bird', 'rather thinly dispersed … increases in number'), so both 'conservation' and 'numbers' are carried and nothing more is claimed.",
+   "rests_on": [
+    "wd:P141",
+    "habitat1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book says “the greater portion”. South Australia is listed too. New Guinea and Timor are not drawn, nor are the Liverpool Plains, Port Essington and Swan River.",
+   "key_sha256": "0889495b912defa2f1ddc71433ab27165c5e5509043fcd6107fb6c9a6185f0a0",
+   "note": "The legend shows Lives: “the greater portion of the continent of Australia” on Australia (main part), and Lives: “received it from South Australia” on South Australia. The map's words list New Guinea and Timor, the Liverpool Plains, Port Essington and Swan River as named in the book but not drawn, so the line's account of the page matches.",
+   "rests_on": [
+    "range1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “its range also extends to New Guinea and Timor”, and the map does not draw it: the names of two whole islands, each shared by two lands; the map’s set has areas for parts of them (Papua New Guinea, East Timor) and none for either island.",
+   "key_sha256": "3b9b2c3b70bb76a07c587175846980b4bacebb5eb0305552ed7b922f92b7ab19",
+   "note": "The grounds show the book's words “its range also extends to New Guinea and Timor”. They do not give the map's set of areas, so the claims that each island is shared by two lands and that the set has Papua New Guinea and East Timor but neither island cannot be checked against them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “its range also extends to New Guinea and Timor”, and the map does not draw it: two islands, each named whole; no area of the map’s set is the island of New Guinea or the island of Timor.",
+   "key_sha256": "9d489e11ad1973b72d732b734e8ae0ecef22e28bbcde68e7167484f249ec8c53",
+   "note": "The book's words \"its range also extends to New Guinea and Timor\" are quoted rightly, and they name two islands whole. But the claim that \"no area of the map's set is the island of New Guinea or the island of Timor\" cannot be checked, because the map's set of names is not among the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book says “the greater portion”. South Australia is listed too. New Guinea and Timor are not drawn, nor are the Liverpool Plains, Port Essington and Swan River.",
+   "key_sha256": "555a2ea786811397ea8445c856886b12a148129ff666d97e13a24c0d7e1140a4",
+   "note": "The map's legend fills \"Australia (main part)\" and South Australia from the book's words \"the greater portion of the continent of Australia\" and \"received it from South Australia\", and the line admits the gap between \"whole\" and \"greater portion\". The book's \"New Guinea and Timor\", \"Liverpool Plains\", \"Port Essington\" and \"Swan River\" are not among the filled areas, so \"not drawn\" holds.",
+   "rests_on": [
+    "range1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1848: the whole mainland of Australia. It does not mark the ends of the range that a line below names, and New Guinea and Timor are not drawn.",
+   "key_sha256": "bcc2e3605162de9b53e1f0224c12de27b04a440f2246c575dcba9c6935a69f53",
+   "note": "The map rests on Gould's 1848 book and fills \"Australia (main part)\", with no mark for the article's \"from the Pilbara […] ... northeast South Australia\". New Guinea and Timor, named by the book and the article, are not filled; leaving out South Australia is only an omission.",
+   "rests_on": [
+    "range1",
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "Its body is bright green and its wings are bright red.",
+   "key_sha256": "82708d630fea3a7728dca5cff36615e238c5cc8855cc7706adec96c9d9ea92dc",
+   "note": "The ground says \"Both sexes have […]\". The line restates this and only leaves out \"both sexes\", which is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aprosmictus erythropterus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "650",
+   "verdict": "true",
+   "line": "The red wings",
+   "key_sha256": "bae88821e7c7221c70c42038ade173404168c753b1d14d197d46a56e158714eb",
+   "note": "Everything under the title concerns the red wings: \"bright red wings\", Gould's \"gorgeous scarlet of whose shoulders\", and the names \"crimson-winged\" and \"blood-winged\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habits1",
+    "habits1",
+    "wp:Taxonomy/p1/s7"
+   ]
+  }
+ ]
+}

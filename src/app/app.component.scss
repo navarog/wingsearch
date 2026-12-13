@@ -98,18 +98,55 @@ app-search ~ * {
     }
 }
 
-// The room the daily puzzle's page takes while its code is on the way, so the footer does not
-// jump up and down again. With the code in the browser's cache that is a moment.
+// The page's first screen: the band and, on Birdle, the puzzle under it. On the list the box holds
+// the band alone and is no box of the layout: the band is laid out as the shell's own child, as it
+// was. On Birdle the band and the puzzle's room together are at least as tall as the window, so the
+// footer begins at the window's foot or under it, with an empty game as with a long one, and while
+// the puzzle's code is on its way. The window's height is the one a phone has at the moment, with
+// its bars in or out (`dvh`).
+.first-screen {
+    display: contents;
+}
+
+.first-screen.of-puzzle {
+    display: flex;
+    flex-direction: column;
+    flex: none;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+// The puzzle's room: what the band leaves of the first screen, and as much more as a game takes.
+.puzzle-room {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+}
+
+// What the room holds while the puzzle's code is on the way, or could not be had: the room is as
+// tall with it as with the puzzle, so the footer does not jump up and down again. With the code in
+// the browser's cache that is a moment.
 .daily-wait {
-    min-height: 60vh;
-    padding: 24px 16px;
+    flex: 1;
+    padding: var(--ws-s5) var(--ws-s4);
     text-align: center;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 16px;
-    color: #333;
+    font: 400 var(--ws-t-body)/1.4 var(--ws-f-text);
+    color: var(--ws-ink);
 
     button {
-        margin-left: 8px;
-        font: inherit;
+        min-height: 44px;
+        margin-left: var(--ws-s2);
+        padding: 0 var(--ws-s4);
+        border: 2px solid var(--ws-edge);
+        border-radius: var(--ws-r-pill);
+        background: var(--ws-surface);
+        color: var(--ws-ink);
+        font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+        cursor: pointer;
+
+        &:focus-visible {
+            outline: 3px solid var(--ws-focus);
+            outline-offset: 2px;
+        }
     }
 }

@@ -1,0 +1,765 @@
+{
+ "bird": "Setophaga citrina",
+ "slug": "hooded-warbler",
+ "name": "Hooded Warbler",
+ "sources": {
+  "wikipedia": "Hooded_warbler",
+  "wikidata": "Q27075904"
+ },
+ "why": [
+  "The bird is named for one thing, the male’s black hood round a yellow face, and the article’s description turns on it: who wears it, from what age, and what the female has in its place. So the lead is the hood, with the age at which a male gets it as its figure; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (30 sentences), so the book of 1840–44 carries much of the page. Its writer watched the bird himself, and his words stand beside the article’s where the two can be compared (the eggs, the nest, the song) and alone where only he tells (the tail, the cold, the broods). The map is the book’s, with three places added for sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black hood",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male wears a black hood that goes all round his yellow face: a mark that sets him apart.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead-book",
+      "say": "A book of 1840–44 gives the male a “hind head and neck all round black”.",
+      "on": [
+       "size21"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Age when a male gets his hood",
+       "stat": {
+        "id": "hood-age",
+        "fig": "9–12",
+        "unit": "months",
+        "as": "about 9–12 months",
+        "on": [
+         "wp:Description/p1/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Younger birds look all but the same as females, and the two are easy to confuse.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A female’s cap is olive-green, and it stops short of her forehead, her ears and her throat.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length",
+        "stat": {
+         "id": "len",
+         "fig": "13",
+         "unit": "cm",
+         "as": "13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "17.5",
+         "unit": "cm",
+         "as": "17.5 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "w",
+        "fig": "9–12",
+        "unit": "g",
+        "as": "9–12 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It belongs to the New World warblers. For a bird it is small; for a warbler, middle-sized.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is plain, olive or green-brown, and its underside is yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The outer feathers of its tail, the rectrices, have whitish vanes.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in broadleaved woods where the undergrowth is thick.",
+      "on": [
+       "wp:Life_history/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1840–44 calls it fond of secluded places: thick cane brakes, or the rank weeds and tangled bushes of the lowest swamps.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Life_history/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its food. Often it finds them among low plants, or takes them by flycatching.",
+      "on": [
+       "wp:Life_history/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A book of 1840–44 says it catches the greater part of its insect prey on the wing.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Life_history/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 has:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "from four to six",
+         "to": "from four to six"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a season, in a book of 1840–44",
+       "stat": {
+        "id": "broods",
+        "word": "nest3",
+        "from": "two, sometimes three",
+        "to": "two, sometimes three"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is shaped like a cup and sits low in a bush.",
+      "on": [
+       "wp:Life_history/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1840–44 says the nest is always placed low, generally on the forks of small twigs, and is lined with hair.",
+      "on": [
+       "nest4",
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1840–44 describes the eggs as “of a dull white, spotted with reddish-brown towards the larger end”.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p1/s7",
+      "from": "wheeta wheeta whee-tee-oh",
+      "to": "wheeta wheeta whee-tee-oh"
+     },
+     "lead_in": "Its song, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "song-book",
+      "say": "In a book of 1840–44 three notes of the bird sound like “weet, weet, weeteē”, with a marked stress on the last.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "When it calls, it gives a loud chip.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "call-b",
+      "say": "A book of 1840–44 says it takes a practised ear to tell its common call-note from the Painted Finch’s.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail",
+      "say": "A book of 1840–44 says you know it at once by the graceful opening and closing of its broad tail.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-FL",
+       "US-GA",
+       "US-NC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "the northern parts of the Floridas",
+       "to": "the two Carolinas"
+      }
+     },
+     {
+      "area": "US-SC",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "It arrives in South Carolina in April",
+       "to": "constructs its nest"
+      }
+     },
+     {
+      "area": "US-LA",
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "range21",
+       "from": "It abounds in Louisiana",
+       "to": "It abounds in Louisiana"
+      },
+      "why": {
+       "id": "map4w",
+       "quote": "nest2",
+       "from": "has young quite as soon as in Louisiana",
+       "to": "has young quite as soon as in Louisiana"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "None, I believe, are ever seen east of the State of New York",
+       "to": "None, I believe, are ever seen east of the State of New York"
+      },
+      "why": "the book says here where the bird is missing; New York is named as the limit of that, not as a place of the bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range21",
+       "from": "along the Mississippi",
+       "to": "nearly to Cincinnati"
+      },
+      "why": "two rivers, and a town named as the end of the stretch along one of them (“nearly to”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range22",
+       "from": "From Texas to Virginia",
+       "to": "From Texas to Virginia"
+      },
+      "why": "the two ends of a stretch (“from … to …”): limits, with no land named between them"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range22",
+       "from": "In the interior, as far as Memphis on the Mississippi",
+       "to": "In the interior, as far as Memphis on the Mississippi"
+      },
+      "why": "a limit (“as far as”), and it is a town on a river"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "voice1",
+       "from": "The Southern and Western States",
+       "to": "The Southern and Western States"
+      },
+      "why": "groups of states told by two directions; the words name no single land"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ontario"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "West Indies"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Florida is filled whole, though the book speaks only of the northern parts of “the Floridas”. Its “Southern and Western States”, its rivers, its towns and its limits are not drawn.",
+    "on": [
+     "range1",
+     "voice1",
+     "range21",
+     "range2",
+     "range22"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1840–44: five states, Florida whole for “the northern parts of the Floridas”. Ontario, Central America and the Caribbean (“West Indies”) are filled for sentences of Wikipedia’s. The United States is not filled as a whole: a fill for its east, named in the first line below, would cover the book’s states. Canada is filled in Ontario only. New York, Texas and Virginia are not filled: the book names them as limits. Not drawn: the book’s “Southern and Western States”, which name no single land, its rivers Mississippi and Ohio, and its towns Cincinnati and Memphis. Western Europe is not filled: only very rare vagrants reach it.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range is the east of the United States, reaching into Canada’s far south (Ontario).",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Very rarely, a stray one turns up in western Europe.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates. Winter finds it in the West Indies and in Central America.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "By the middle of September, says a book of 1840–44, “they all retire farther south”.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Where woods are protected, or where wooded land is coming back, its numbers are steady and may be growing.",
+      "on": [
+       "wp:Life_history/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Brown-headed cowbirds, which are brood parasites, often make it their victim, above all where its forests are broken into pieces.",
+      "on": [
+       "wp:Life_history/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Cold makes it careless. A book of 1840–44 says that when chilly weather surprises this shy, wary bird, it at once stops minding its safety.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To remember its song, people commonly put words to it, such as a phrase about a red T-shirt.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1840–44 calls it “extremely loquacious” in early spring, and almost silent the moment it has a brood.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Setophaga is made of two Ancient Greek words: phagos, “eating”, and ses, “moth”. Its second name, citrina, is the Latin word for citrine.",
+      "on": [
+       "wp:Taxonomy/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Buffon described it in 1779 from a bird collected in Louisiana. In 1783 Pieter Boddaert gave it the name Muscicapa citrina.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus used to be Wilsonia. The name Setophaga dates from 1827 and Wilsonia from 1838, so the older one, Setophaga, has priority.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1840–44 heads its account “The Hooded Flycatching-Warbler”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A book of 1840–44 describes “an oblique patch of white on the inner webs of the three outer tail-coverts”.",
+   "on": [
+    "size21"
+   ],
+   "why": "the article’s whitish vanes of the outer tail feathers stand on the face; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 has it reach South Carolina in April, build its nest at once, and have young as soon as in Louisiana.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the map’s legend shows the book’s own words for South Carolina and for Louisiana; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 calls it plentiful in the north of “the Floridas”, in Georgia and in “the two Carolinas”, rare beyond them, and abundant in Louisiana; its writer believed that none are ever seen east of the State of New York.",
+   "on": [
+    "range1",
+    "range21",
+    "range2"
+   ],
+   "why": "the legend shows the book’s words for these states, and the words on New York stand under not_drawn; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says the Southern and Western States are those the bird prefers.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the words stand under not_drawn: they name no single land; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 sums up: from Texas to Virginia; in the interior as far as Memphis on the Mississippi; rather common; migratory.",
+   "on": [
+    "range22"
+   ],
+   "why": "limits, which the map does not draw; the words stand under not_drawn"
+  },
+  {
+   "say": "A book of 1840–44 has the bird “gambolling from bush to bush, now in sight, now hid from your eye, but constantly within hearing”.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "Behaviour has the tail from the same passage; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 says that once it has a brood its notes are heard only while the female sits on her eggs.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the fun fact tells of the silence; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 calls the nest neatly and compactly formed of mosses, dried grasses and fibrous roots, with, not unfrequently, a few large feathers in its lining.",
+   "on": [
+    "habitat4"
+   ],
+   "why": "the line on the nest keeps to where it is placed and to the hair; left out for length"
+  },
+  {
+   "say": "A book of 1840–44 calls the three notes rather loud, lively, yet mellow, and says the bird flies swiftly after its prey, full of activity and spirit.",
+   "on": [
+    "voice4",
+    "food1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "William Swainson, an English naturalist, set up the genus Setophaga in 1827.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "Its names has its four tiles; the year stands in the line on the two names"
+  },
+  {
+   "say": "Genetic research pointed to close kinship between this bird and the American redstart, each the type of its genus; a study of 2010 then led to one widened genus Setophaga for a whole group of warblers.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "a point of classification for grown readers; the line on the two names’ years tells the outcome"
+  },
+  {
+   "say": "North America’s classification committee and the IOC’s world list accept the change; South America’s committee still lists the bird under Wilsonia.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ],
+   "why": "a point of classification; a line that named South America would also have to be answered under the map"
+  },
+  {
+   "say": "Martinet engraved a plate of the bird, coloured by hand, to go with Buffon’s text.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Another phrase people sing to its tune calls the listener into the woods, where alone the bird will be seen.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the fun fact keeps to the phrase about the T-shirt; left out for length"
+  },
+  {
+   "say": "Buffon’s description gave the bird no scientific name, nor did the caption of the plate; Pieter Boddaert, who coined one, was a Dutch naturalist.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out of the line on its first names for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and no picture was opened. The lead has one figure (the age at which a male gets his hood) and no ruler: no source gives two figures of one unit for the hood. The ruler stands under Size and look.",
+  "The map, the book’s fills (Audubon, 1840–44). Florida is filled whole as “Lives” for “the northern parts of the Floridas” (a part the map’s set lacks; “the Floridas” taken as an older name of Florida), Georgia by its name, North Carolina for “the two Carolinas”. South Carolina is filled as “Breeds” for the words that have the bird arrive there in April and build its nest at once; Louisiana as “Breeds” for “It abounds in Louisiana”, the legend’s word resting on the young the other passage gives it there.",
+  "The United States as a whole is not filled. (1) The book’s “Southern and Western States” was tried once, in round 601, as a fill of the main part of the United States, by the row “Western U. S.” of the rulings’ table (taken as words of the same kind: a part of that land told by direction). The second reader doubted it: the words name a region of the States and not plainly the land, and the area would take in the north-east, where the book has the bird missing. It was taken out without rewording; the words stand under not_drawn. (2) The article’s sentence on the breeding range names the east of the United States; by the rule of parts and by the same row the land would be filled whole, but the generator refuses a sentence’s fill that lies over the whole of the book’s fills (the five states). That was not gone around with the land’s other id; the line under the map says that the land is not filled as a whole, and why.",
+  "Canada: the sentence names its far south and, in brackets, Ontario. A land of which a sentence names a part that the set has is filled in that part: Ontario alone, as “Breeds”, by the clause “named” (read true in round 601). On the map Ontario stands apart from the book’s states: it is filled as a place the sentence names, not as an end of the range. The region the sentence opens with, the east of North America, is not drawn by itself: the sentence goes on to name the two lands.",
+  "The winter lands: the sentence names two, the West Indies and Central America. The set has an area named Central America, filled whole as “Winters”; in this set that area also holds Mexico, which the sentence does not name. For the West Indies the set’s area Caribbean is filled, taken as another name of the same islands; read true in round 601.",
+  "Limits and rivers of the book, all under not_drawn: New York (its writer believed the bird is never seen east of it), Texas and Virginia (“From … to …”), Memphis and Cincinnati (towns; “as far as”, “nearly to”), the Mississippi and the Ohio (rivers there, not the states that bear those names).",
+  "Western Europe: the article has the bird there only as a very rare vagrant. It is not filled, and no “not here” is made.",
+  "The clutch: the article has three to five eggs, the book four to six; both are shown, the book’s under the figure. The broods (two, sometimes three in a season) are the book’s alone.",
+  "The nest: the card prints “bowl”; the article calls the nest cup-shaped. Both are shown, each as its source’s.",
+  "The wingspan: the article has 17.5 cm; the card has 18 cm, which is not shown (only the nest is taken from the card).",
+  "The song: the article’s way of writing it stands in a marked block. The two phrases that people sing to it are Wikipedia’s own words too and could not be shown beside it (the page may show 29 such words and shows 26), so the fun fact tells of one phrase in this site’s words. The book’s three notes: the passage as held begins “It is rather loud” and does not say whether it speaks of a song or of a call, so the line says “three notes of the bird”.",
+  "The passage on what the nest is made of (habitat4) begins with “It is” and follows the passage on the nest (nest4) in the book; the line on the nest cites both.",
+  "The book’s heading as held is “THE HOODED FLYCATCHING-WARBLER.”; the scientific name the book uses stands in no kept passage, so the page does not tell it.",
+  "The status: no sentence of the article speaks of a Red List status, of the IUCN or of a listing, so status_read is empty and nothing stands beside Wikidata’s. The sentence on woods that are protected or recovering tells of the bird’s numbers, not of a status.",
+  "Wikidata: the one other statement the reader tool knows is a range map image without a source: a file of someone else’s, not shown, and nothing was read from it.",
+  "Food picture: a beetle under “insects”, a pair read before as a stand-in and named so under the picture; no new pair.",
+  "The rectrices are the article’s word; the line says they are the outer feathers of the tail.",
+  "Length: 55 statements and about 890 words on the face. A first build had 58 statements and 1,091 words; three lines went to candidates and several were shortened before the first round, three more after it, when the line under the map grew."
+ ]
+}

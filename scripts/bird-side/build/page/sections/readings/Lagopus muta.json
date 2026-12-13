@@ -1,0 +1,1077 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lagopus muta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird’s camouflage changes with the seasons. Its winter feathers are white; in spring or summer it moults into grey and brown ones.",
+   "key_sha256": "64cc5a463d0d84e038760ae41b72f2ecdcf8d8bc7846d6b3387c600750df7442",
+   "note": "The ground says 'camouflaged to match […].' The line says the same, keeping 'spring or summer'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the whole plumage is white but for two black marks: a line at the eye and the outer feathers of the tail.",
+   "key_sha256": "97105fb9bfc3af1b0348adc1be4f07c47442464541b7a02b649b3b6fd5a87f20",
+   "note": "The ground says 'completely white except […].' The line matches it.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the black stripe on the head usually shows at all seasons, though the female may lack it.",
+   "key_sha256": "60e34ffc5beff20540278c9f26a22050fee451d122778d1ecd0f6de953b30386",
+   "note": "Coues 1903 says 'usually evident at all seasons, but may be lacking in the ♀'. The line keeps both hedges and names the right year and kind of source.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the summer plumage of male and female: barred with blackish-brown and brownish-yellow, mostly in rather coarse zigzags, except on much of the wings and on the tail.",
+   "key_sha256": "09888f6690cc166d1be6fe1530038e984e204914ee12d012b69baff7d38295ee",
+   "note": "Coues 1903 says '♂ ♀, in summer: Plumage, excepting much of wings, and tail, barred with blackish-brown and brownish-yellow, mostly in rather coarse zigzags'. The line leaves out only the blotching on the back.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–36 cm",
+   "key_sha256": "89d14576339c25a494243188092fcd245c0290f1797a6dd363f4f5c11aa85fe5",
+   "note": "The sentence says '34–36 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 54–60 cm",
+   "key_sha256": "afd668e7b1a2b6d20abd42a610552a66558746b4540c6d4371aec211d7b07ac1",
+   "note": "The sentence says 'a wingspan of […]', so this is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 440–640 g",
+   "key_sha256": "21e664856a7381fcd1ab9834e6419509952aa9a59f1d330e454fadf15a2acd73",
+   "note": "The sentence says 'a weight of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 8 cm",
+   "key_sha256": "0692b3fc6186081d3c11ad4af3b66f9dbf78043307bd11cb5e7f7fe19e1ba02a",
+   "note": "The sentence says 'with an 8 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on rocky mountainsides and on tundra. In winter it can be told from the willow ptarmigan by where it lives: its own preference is for higher places and barer ones.",
+   "key_sha256": "a19fd7d5e9d220afe6b05fec98e0faaa288498f044197a6bee9f9683020954ac",
+   "note": "The grounds say it 'breeds ... on rocky mountainsides […]' and 'can be distinguished […].' The line says no more than this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is remote, so only a few animals hunt it, notably the gyrfalcon, the golden eagle and the arctic fox. People can get surprisingly close to it.",
+   "key_sha256": "cfe22c1f6b3f30e9412e04610c2bd10f54715e39d65f2d504b2c548b9b95dd1f",
+   "note": "The ground says 'Because of the […].' The line's plainer wording keeps that meaning.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the bird “the Rocker” and says it is “so characteristic” of the Barren Grounds.",
+   "key_sha256": "239f74e2a346ab534978510b111a40abed4903e530fc5cb8e790d632d484f361",
+   "note": "Coues, Key to North American Birds, 1903 says \"the Barren Grounds, of which the Rocker is so characteristic\"; the kind of source and the year match.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it eats can differ tremendously from one region to another. In Alaska its staple food in winter is buds of aspen, with buds and catkins of dwarf birch and willow.",
+   "key_sha256": "ef867d8da33a5ba283b22be107b824c8edf3871d667afa7aefb069279d2c6ab7",
+   "note": "\"Food sources can […]\" and, in Alaska, \"aspen buds, dwarf […]\" are both rendered faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring those birds change over to the shrubs of crowberry and of lingonberry.",
+   "key_sha256": "34d76d22a5f4decdd3132658d14cfe4e9aa805fd73aa10c52349b51e9ebe9f7f",
+   "note": "\"They transition their […]\" refers back to the Alaska birds, which the line keeps as \"those birds\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is most varied in early summer, when it eats willow leaves, plus leaves and flowers from Dryas and from locoweed. Between late summer and autumn it also takes birch buds, berries and the seeds of bistort.",
+   "key_sha256": "378a102fe52de0d81a2e61f6a7c49e962d9f90dc26cebcdd92ac46f773ace01e",
+   "note": "\"Greatest variety… during early summer… willow leaves, as […]\" and \"berries, bistort seeds […]\" match the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks eat snails, larvae and insects.",
+   "key_sha256": "8fe28ab0582e02de76c88dfb41bbcc1a91639d206283d3804f779543505fcb6f",
+   "note": "\"Insects, larvae and […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that in the Barren Grounds the eggs are laid in June and July.",
+   "key_sha256": "5cf6df76fb07bc095f3e349580394c0893957c288bccfe577d7b45ff01d3ca4d",
+   "note": "The 1903 Coues book says \"In the Barren Grounds… the eggs are laid in June and July.\"",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that in North America the lands where it has its nest are practically the same as those where it is found at all.",
+   "key_sha256": "03e31d7a5e65e834bd1e15f386c30cac3725ce558250bad01d7f2e9abb10d6fd",
+   "note": "\"In North America its breeding range is practically coincident with its general distribution\" comes from the same 1903 Coues book, and the hedge \"practically\" is kept.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males make a whole set of throaty snores and rattles. In the breeding season these are most often meant for other males.",
+   "key_sha256": "655c33bd688338f3d9cbc18826cc9c6a3fc34700f436804228350b6baa6c1f5d",
+   "note": "\"Repertoire of guttural […]\": the hedge \"most often\" is kept.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship in the air: a male flies forward fast on quickly beating wings, then glides upward with his tail fanned out. The last, sung part of his cry comes as he glides back down.",
+   "key_sha256": "7d1956f3b98a1125665067d41abeee99790f9b48b2359ecae1defad40fbbb575",
+   "note": "\"Fast forward flight […]\" and \"the sung latter […]\" match; the second sentence names the male as the one displaying.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p2/s1",
+    "wp:Sounds_and_displays/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground a male guards his space with calls and by chasing other males. Males that hold a territory rarely come to blows with each other.",
+   "key_sha256": "e0c7890316ac8b44af0d68f72028125d8d3abb1660cbdd162edfaf1fd1f12db1",
+   "note": "\"Male ptarmigans defend […]\" and \"Physical conflicts between […]\" match the line.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p3/s1",
+    "wp:Sounds_and_displays/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Arctic America” names no land of the map’s set. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada is filled whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means",
+   "key_sha256": "03dde56dbde07a63f5212a152028e3a26e3199c60add78f1835864dec1392be2",
+   "note": "The book says \"Arctic America … not S. to the U. S.\" The line names the 7 Dec 2026 ruling, says Canada is filled whole, and admits that this is more land than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada is filled whole for the book’s “Arctic America”, and Greenland whole though the book says “some parts”: both are more land than the book means. Of the United States only Alaska is filled, as the book has it. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "2c4c88d329aa16c2da9c69e2f9a821e3750c3df400591e59988abcfa29b6f90a",
+   "note": "The book says \"some parts of Greenland\" and \"never been found … anywhere in the U. S. except Alaska\", and the line admits the over-fill for both Canada and Greenland. The map's text lists the book's places that are not drawn (N. Asia, the Aleutians, N. Labrador, the Barren Grounds and others), as the line says.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across the Arctic and Subarctic, in Eurasia and in North America, Greenland included. Over the Arctic of Eurasia it is widespread, from Norway and Sweden east as far as the far east of Siberia.",
+   "key_sha256": "10ce83831182fa1a0df97806e9f399d25c55e646ccdfa26209e39d44d7fda29e",
+   "note": "The grounds say \"breeds across Arctic […])\" and \"widespread … across the Eurasian […]\". Leaving out the Arctic Cordillera is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cut-off groups also live on mountains: in the Alps, the Pyrenees, Bulgaria and Scotland, among others, and in Japan, where Mount Haku and the Japanese Alps are its only places.",
+   "key_sha256": "c8b3de6ca2f198e398b841caf8c4e6cd8df2ec735cec3d6c4e68c52a07015d61",
+   "note": "The grounds say \"isolated populations in […] …\", and the line's \"among others\" covers the rest. The grounds also say \"Japan, where it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "mov1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it stays where it lives. The cut-off southern groups, such as those of Japan and Scotland, do no more than move a little downhill in winter, to lower and more sheltered places. Farther north it wanders more, and in the Arctic there is much movement.",
+   "key_sha256": "92e3531feba137de7b88a2fc1f14bb07954e0f62ec6de547e2a13997aa1b3304",
+   "note": "The grounds say \"largely sedentary\" and that southerly populations such as Japan and Scotland \"show no more […]\". They add \"more dispersive\" farther north and \"extensive movement\" in the Arctic.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "strait",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Width of the Denmark Strait, which birds crossed: 300 km",
+   "key_sha256": "6ef10c329d784ed26aa4b63272431852fa0b319d885e8b93fff76fd722c63cc7",
+   "note": "The grounds say \"having crossed the […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "ringed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One ringed bird, found farther south: over 1,000 km",
+   "key_sha256": "a87d2976ee4f2f80ca6ee074518e75b6bc31baf6e07ed501942baf0041579bea",
+   "note": "The grounds say \"a bird ringed […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Iceland banned the hunting of rock ptarmigans in 2003 and 2004, because their numbers were falling.",
+   "key_sha256": "dd91acde68d2222c5c2a0f87a097f45303a75f8c82f18a6bdedab0b058dc87a2",
+   "note": "The grounds say \"banned in Iceland […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2005 it may be hunted there again, but only on chosen days that are set anew every year, and nobody may trade in the birds.",
+   "key_sha256": "cc6dc471aa88224678580f45d2ac3ffe1e70dfd72102a7d332af4f28e7e7a827",
+   "note": "The grounds say \"allowed again since […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rock ptarmigan is ready to breed at six months old, and it is common for it to have up to six chicks. With so high a breeding rate, things such as hunting make very little difference to how large the population is.",
+   "key_sha256": "2988606c24ac32426c33218038935be20d1119e2bef1a3998ae818c2870491f8",
+   "note": "The grounds say \"sexually mature at […]\" and \"Because of this […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often say the male’s display cry sounds like a stick dragged quickly over a picket fence, slat after slat.",
+   "key_sha256": "c37b055e5ad61d20b3cf9d17d1e3307aeeeb63d5857fb3ee6841d9fab6cb11fd",
+   "note": "The grounds say the male's display sound \"is often […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Sounds_and_displays/p2/s2",
+    "wp:Sounds_and_displays/p2/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most rock ptarmigans carry at most 20 grams of body fat, all year round. Without food, that reserve can help out for 2 days.",
+   "key_sha256": "b98f199a7c6d9df4f0fd49a24fb767c1629443b38d2764e55411609965e190ff",
+   "note": "The grounds give \"Most rock ptarmigan […]\" and \"these reserves can […]\". The line keeps \"most\" and \"at most\".",
+   "rests_on": [
+    "wp:Energy_storage_and_assimilation/p1/s1",
+    "wp:Energy_storage_and_assimilation/p2/s7",
+    "wp:Energy_storage_and_assimilation/p2/s8"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rock ptarmigan of Svalbard puts on about 100 grams, which can keep it going through up to 10 days without food.",
+   "key_sha256": "a813b827f0493fee960f9bda52c755a58a77c227e1f2b63f06992fe077b9e56a",
+   "note": "The grounds say the Svalbard rock ptarmigan \"gains about 100 grams\" and that this serves \"for up to […]\". The line keeps both hedges, \"about\" and \"up to\".",
+   "rests_on": [
+    "wp:Energy_storage_and_assimilation/p2/s9",
+    "wp:Energy_storage_and_assimilation/p2/s10"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “p” in ptarmigan is there by mistake. The word is Gaelic, from tarmachan, “croaker”; the p- was put in front by people who wrongly thought it came from Greek.",
+   "key_sha256": "def6d3a91ae24133d681ddd9f91ede9f4e0f382347e530382fe344f8b46faca2",
+   "note": "The grounds say the word comes \"from the […]\" and \"The p- was […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Etymology/p3/s1",
+    "wp:Etymology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lagopus, the name of its genus, is made of two Ancient Greek words, for “hare” and for “foot”: the bird has feathered legs.",
+   "key_sha256": "87f7240dd587d9106f969b202e167667f432c3dc45467c6267ef86e4a9ea39b0",
+   "note": "The grounds say Lagopus comes from Ancient Greek lagos \"hare\" + pous \"foot\", \"in reference […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species name muta means “mute”, a nod to the male’s simple, croaking song. For a long time it was wrongly spelt mutus.",
+   "key_sha256": "b3ce676e2a82e0dd8bf9a66b4601034b5089f7a1c976cd1b520e183017e39bbf",
+   "note": "The grounds say muta means \"mute\", \"referring […]\", and \"for a long […]\".",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the bird as L. rupestris, a name it explains from the Latin for a rock, and as “Rock Ptarmigan” in English.",
+   "key_sha256": "02ab5f7ba3d0de733ab75b48566bd0826543412bd18599e636549c54a1134796",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, a book, so \"a 1903 book\" is right. It gives \"L. rupes'tris. (Lat. rupestris, relating to rupis, a rock...) Rock Ptarmigan.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls the European bird, which it names “L. mutus or alpinus”, a near relative of this one: not to be told apart in winter plumage, but separable in summer.",
+   "key_sha256": "268c081ec2e0685b43ee1aff6d31a7360d28c56b447a82cea273fc5f0ae08e79",
+   "note": "The book says the bird \"is a near relative of the European L. mutus or alpinus, indistinguishable in winter plumage, separable in summer\". The line matches this.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe people call it simply the ptarmigan. In Nunavut, in Canada, it is the aqiggiq. In Japan it goes by raichō, a name that means “thunder bird”.",
+   "key_sha256": "593cb4d5ce5b2b7f9a9f2e5ec7eaa8b8f3b0694f39f2dcdfd0a86f57d784e64c",
+   "note": "The grounds say it is \"known […]\", \"known as the aqiggiq\" in the Canadian territory […], and \"raichō (雷鳥), which means […]\\\"\" in Japan.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Berries” and “seeds” are Wikipedia’s words; the seeds it names are those of bistort.",
+   "key_sha256": "cbdf47d085ecc6f2129222fe7c33d12a603e3853a469d1618197979937d86155",
+   "note": "The sentence reads \"It also feeds […]\": \"berries\" is Wikipedia's word, and the only seeds it names are bistort seeds.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not S. to the U. S.”, and the map does not draw it: the book says the bird is missing there: it does not come so far south.",
+   "key_sha256": "187e6e4a1b21d76fdfdbe3616f03d330f6955ab2827681a1d931859d2ace6598",
+   "note": "The book's words 'not S. to the U. S.' say the bird does not reach so far south, which is what the line says, and the map does not draw it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “supposed not to occur from N. Labrador northward, that region being prudently reserved for L. r. reinhardti; allowed on those Aleutian islands which are not reserved by the classifiers for some other Rock Ptarmigan”, and the map does not draw it: from the north of Labrador northward the book supposes the bird to be missing; of the Aleutian islands it allows only some, and no area of the map’s set has their name.",
+   "key_sha256": "8cec7a78edfd3d4fd2aa8998409c507cfc029926cc0b6e08f7fe45701a2e4125",
+   "note": "The book says 'supposed not to occur from N. Labrador northward' and allows the bird only on 'those Aleutian islands which are not reserved…'. The line keeps the hedge ('supposes') and the 'only some'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. Asia”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "b80ea110dc929a390d3ef8f9075205c6aa78d47d46dec6fef86f0cf0e0a7f0e6",
+   "note": "'N. Asia' is a part of a continent given by a direction, so leaving it undrawn and naming it so is borne out by the book's words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. of the Gulf of St. Lawrence”, and the map does not draw it: a limit: the book says the bird has never been found south of that gulf.",
+   "key_sha256": "64e47af6c557466e17eb45f6c4d7eb61ea7987f7e1bf416a4d2387569b2c038e",
+   "note": "The book says 'The bird has never been found S. of the Gulf of St. Lawrence', a limit, which the line gives faithfully.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Barren Grounds”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d9cb018c095deced3d50a5b0c7f64d0d2e9584147a647b4684b021797fb6daab",
+   "note": "'In the Barren Grounds' is the book's own place name. The line says only that no area of the map's set bears it.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, Greenland, Alaska and Iceland are filled from a book of 1903, each whole; the book means less of Canada and of Greenland. For sentences of Wikipedia’s the map adds Norway (main part), Sweden and Svalbard, and the part of Russia that lies in Asia: filled whole, though the sentence names only the far east of Siberia. Finland and Russia in Europe are not filled: the sentence does not name them, though its range runs from Sweden east to Siberia. Scotland, Bulgaria and Japan are not filled: the birds there are cut off from the rest. The Pyrenees, the Alps and the book’s Barren Grounds are not drawn: the map’s set has no such areas.",
+   "key_sha256": "3253e72b0145d6ee49870328a610d4f0859fcc81b46511e747d5a99d254857cf",
+   "note": "The note matches the map's listing (Lives: Canada, Greenland, Alaska, Iceland, Norway (main part), Sweden, Russia (in Asia), Svalbard). It matches the sentences 'from Norway, Sweden […]' and 'isolated populations in […]… and Japan'. It owns that the book means less ('some parts of Greenland') and that only the far east of Siberia is named.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Energy_storage_and_assimilation/p3/s2",
+    "eggs1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, birds were found in Iceland that had minerals from Greenland in their gizzards. The ringed bird had been marked one summer on Disko Island, which lies off Greenland’s west coast; the next winter it turned up in Qaqortoq.",
+   "key_sha256": "16087e5be952aae708b3891cca01987c7d68e711bc3818a26cfc52471036fe9b",
+   "note": "The sentence says birds were 'found in Iceland […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Arctic America”. The legend’s word rests on: “Arctic America” names no land of the map’s set. This page’s rule for such words, a ruling of 7 Dec 2026 for its maps: Canada is filled whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c18662adac1c3b7ee7f3c379cdd106cd3f45a6739deb41551765bb67762ba18b",
+   "note": "'Arctic America' names no area of the set, and the item names the ruling of 7 Dec 2026 that fills Canada whole, so I judged by that ruling. The book does set apart 'N. Labrador northward', which the line admits as 'more land than the book means'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “including some parts of Greenland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c227e5116206ad94a73b9063616bfb9c5558e7ad07f7b77d97276922700a56e1",
+   "note": "'Arctic America, including some parts of Greenland' names Greenland as a place where the bird is found. That the book means only 'some parts' is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the U. S. except Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9cadb2e98bb3d9f48281c19c638a24a283f4e42eed8551070c412695379bf45b",
+   "note": "'never been found… anywhere in the U. S. except Alaska' means, by its exception, that the bird is found in Alaska, which carries the fill under 'Lives'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1e08a77b1e3d93f85713dcd6b223dcd8f7c15ce43915b5e359172fdcf13c26cc",
+   "note": "The 1903 book's range list ends with \"Iceland\" as a place where the bird is found, which carries \"Lives\" for the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “Norway, Sweden”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "58af0dac08b33c32fefc07829be55759c215dc4eca0eada66a201ac999fff019",
+   "note": "\"widespread ... across the Eurasian […]\" places the bird in Norway and Sweden as the western end of its range. The sentence means only their Arctic parts, but the lands are named as places of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Siberian Far East”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e05bff8fc5aa1fbb5bfe4b1cdf5ecb76cc9dc02fb4c378d8b3214bf19379abc6",
+   "note": "\"from Norway, Sweden […]\" gives the eastern end of a range that is said to be widespread across the Eurasian Arctic, which lies within Russia in Asia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Svalbard” is filled and listed under “Lives”, for these words of Wikipedia’s: “Svalbard”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b489dc6add3b5cdd021fe1feebf133f4d62fe8b7ee00cd1fd7893db4e12a410",
+   "note": "\"food availability is […]\" names Svalbard as part of the bird's range, with a sub-population there in winter. No hedge is used.",
+   "rests_on": [
+    "wp:Energy_storage_and_assimilation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "White in winter",
+   "key_sha256": "66712edc2c7892b943d0e8d53d5c636ddbbb1ae5c427cf43a09909dde7f7313e",
+   "note": "Under the title, the grounds say the feathers moult \"from […]\" and that winter plumage \"becomes completely […] tail and eye line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "look1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1445c5281756f77fe9378e7b557cffdd6323a3baa48014ed26e414fc841deb26",
+   "note": "\"34–36 cm […]\" is a length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "175bc73edd09a004f7272df125e5d5023a8000072a609e9de1cc03cc92fb6e66",
+   "note": "\"a wingspan of […]\" is the spread wings, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "6267b6b622172cbffb0502bb935476baeb77721a79fb7faeb68567a8708a7235",
+   "note": "The book counts the eggs laid, \"usually 6–10, rarely more\", which is the number in a clutch.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "9e79d43c62c55b98333d3bbb2c84fda61c6c28789f16559cff41f67ea3cb7674",
+   "note": "The figure comes from Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 745, so \"a 1903 book\" is right.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "005bf291108725763763bb5e9c895c4337931f89ed0f37fd63db073ceec86adc",
+   "note": "Wikidata gives \"egg incubation period: 22 day\", which is the days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "483b15fd6b328fdaba644e0aeeb013e8cf7531a80396aa90984f839a395869e0",
+   "note": "The figure \"22 days\" rests on Wikidata's statement \"egg incubation period: 22 day\" (Q205930), so calling it Wikidata's figure claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under this lead-in.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s cry at the peak of his display, in Wikipedia’s words",
+   "key_sha256": "5ec4a18c4828bad759e7b54f15883a23c8001c841898482f838b69c3e44e8b6a",
+   "note": "Wikipedia says \"The male, at […]!'\", which the label describes exactly.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and display",
+   "key_sha256": "d3aff9ef83de08ec8b66d1a0bd8997396546d850ce04bed68c2447971fec5d88",
+   "note": "The section holds the male's \"guttural snores and rattles\" and his cry (voice), and the aerial courtship and ground defence by \"calling and […]\" (display), so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p1/s1",
+    "wp:Sounds_and_displays/p2/s2",
+    "wp:Sounds_and_displays/p2/s1",
+    "wp:Sounds_and_displays/p2/s2",
+    "wp:Sounds_and_displays/p3/s1",
+    "wp:Sounds_and_displays/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "“Arctic America” names the north of a continent and no land of the map’s set. The map fills Canada for it, whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means",
+   "key_sha256": "5f1f507c4e1273529f0a3a58819d0bd9871a33d13ee63cb3a55a0b7aa05af01e",
+   "note": "The book says \"Arctic America\" and \"not S. to the U. S.\", and the line rightly says Canada is more land than that. But its words \"the bird does not reach\" the United States say more than \"not S. to\": the same entry allows the bird \"on those Aleutian islands\", which are part of Alaska, so part of the United States.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Arctic America”. The legend’s word rests on: “Arctic America” names the north of a continent and no land of the map’s set. The map fills Canada for it, whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71768f572949d7400b430c6975c5090b69804bcded0a6936d3ae79decae5c741",
+   "note": "\"Arctic America\" is not Canada's name, nor an older or shorter name for Canada. It names a region across several lands (with Greenland and the Aleutians named apart), so the book's words do not name the area Canada and do not carry the fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "“Arctic America” names the north of a continent and no land of the map’s set. For such words this page’s maps do not go by a name: they fill Canada for it, whole. The main part of the United States is left out: the book says “not S. to the U. S.”. That is more land than the book means",
+   "key_sha256": "fbd36a062ef461ec65c45473a40a60fe754ef554943a0be22b095af1d3027742",
+   "note": "The book does say \"Arctic America\" and \"not S. to the U. S.\". The note itself admits that filling Canada whole is more land than the book means. That Canada is filled is the page's own practice, not a claim about the book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "621",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Arctic America”. The legend’s word rests on: “Arctic America” names the north of a continent and no land of the map’s set. For such words this page’s maps do not go by a name: they fill Canada for it, whole. The main part of the United States is left out: the book says “not S. to the U. S.”. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "58c44eb759786617bc6dc56b5400ddbb3ea2e99117d62f47466bd84923f93538",
+   "note": "\"Arctic America\" names the north of a continent, not Canada by any name, older name or shorter name. It also takes in lands outside Canada, such as Alaska and Greenland. And the book sets apart \"N. Labrador northward\", so the words do not carry a whole-Canada \"Lives\" fill under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "623",
+   "verdict": "doubt",
+   "line": "“Arctic America” names no land of the map’s set. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States for words such as “Temperate N. Am.”; the page takes “Arctic America” as words of that kind and fills Canada whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means",
+   "key_sha256": "950cdb97210a6cab5935008fee1c4dfce74dbe9559ea039b968523a03064f86c",
+   "note": "It is true that “Arctic America” names no land of the set, that the book says “not S. to the U. S.”, and that filling Canada whole is more land than the book means. But the book also allows the bird “on those Aleutian islands”, which are part of the United States, so “the book says the bird does not reach it” overstates “not S. to the U. S.”.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "623",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Arctic America”. The legend’s word rests on: “Arctic America” names no land of the map’s set. A ruling of 7 Dec 2026 for this page’s maps fills Canada and the United States for words such as “Temperate N. Am.”; the page takes “Arctic America” as words of that kind and fills Canada whole. The United States is left out, for the book says the bird does not reach it. That is more land than the book means. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28d2e71c620e799cad8880ad1a7289bebd3d5b04f14c6083e8fd72c5b0bdd2bd",
+   "note": "“Arctic America” is not a name, older name or shorter name of Canada; it is a region that the book itself says includes Greenland and the Aleutians. The fill rests only on stretching the 7 Dec 2026 ruling for words “such as ‘Temperate N. Am.’”, and it is unclear that the ruling carries this phrase or a fill of Canada alone.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "which",
+   "kind": "say",
+   "round": "624",
+   "verdict": "true",
+   "line": "Greenland is filled whole though the book says “some parts”: that is more land than the book means. Of the United States only Alaska is filled, as the book has it. The book’s “Arctic America” is not drawn, so Canada has no fill. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "650ca336f7db169f9d1b03ef0c12f316f98adc68483de3dcc4e9ce9b11b7b3ea",
+   "note": "The map fills Greenland, Alaska and Iceland, which fits the book's \"including some parts of Greenland\" and \"anywhere in the U. S. except Alaska\". \"Arctic America\" stands among \"Named in the book, not drawn\", and Canada has no fill.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "624",
+   "verdict": "true",
+   "line": "The book names “Arctic America”, and the map does not draw it: a part of a continent, its arctic north; no area of the map’s set has that name.",
+   "key_sha256": "9b5ac9e0e289d035df6b699742e895318a3e0abac1c7455fb942a0a7bbac6d38",
+   "note": "The book's \"Arctic America\" is listed as not drawn on the map. The note only says it is a region with no area of that name in the set; the set's names are not given here, but nothing in the grounds contradicts this.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "624",
+   "verdict": "doubt",
+   "line": "Greenland, Alaska and Iceland are filled from a book of 1903, each whole; the book means less of Greenland. Canada is not filled: the book names only “Arctic America”, and the map’s set has no such area. For sentences of Wikipedia’s the map adds Norway (main part), Sweden and Svalbard, and the part of Russia that lies in Asia: filled whole, though the sentence names only the far east of Siberia. Finland and Russia in Europe are not filled: the sentence does not name them, though its range runs from Sweden east to Siberia. Scotland, Bulgaria and Japan are not filled: the birds there are cut off from the rest. The Pyrenees, the Alps and the book’s Barren Grounds are not drawn: the map’s set has no such areas.",
+   "key_sha256": "1f705b039685880b16393da7e57153435b9925d5476eb9965c93b47d3b19c724",
+   "note": "\"The book names only 'Arctic America'\" for Canada is too strong: the book also names N. Labrador, the Gulf of St. Lawrence and the Barren Grounds, where \"the eggs are laid in June and July\". Svalbard rests only on a sentence about winter food \"in Svalbard than […]\"; the rest matches the grounds (\"isolated populations\", \"from Norway, Sweden […]\").",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Energy_storage_and_assimilation/p3/s2",
+    "eggs1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "625",
+   "verdict": "doubt",
+   "line": "Greenland, Alaska and Iceland are filled from a book of 1903, each whole; the book means less of Greenland. Canada is not filled: the book has no name of a land for it. It has “Arctic America”, limits at Labrador and at the Gulf of St. Lawrence, and the Barren Grounds, and none of these is an area of the map’s set. For sentences of Wikipedia’s the map adds Norway (main part), Sweden and Svalbard, and the part of Russia that lies in Asia: filled whole, though the sentence names only the far east of Siberia. Finland and Russia in Europe are not filled: the sentence does not name them, though its range runs from Sweden east to Siberia. Scotland, Bulgaria and Japan are not filled: the birds there are cut off from the rest. The Pyrenees, the Alps and the book’s Barren Grounds are not drawn: the map’s set has no such areas.",
+   "key_sha256": "93c50a7fbb096f9aa9661598442354c7d186a07d32f5edebf2a4f3e0f6fa05af",
+   "note": "Most of the note matches its grounds: Coues 1903 has \"some parts of Greenland\", \"anywhere in the U. S. except Alaska\" and \"Iceland\". The Wikipedia sentence runs \"from Norway, Sweden […]\", and the Svalbard sentence speaks of \"other parts of […]\". But nothing shown says the map leaves out Scotland, Bulgaria and Japan because their \"isolated populations\" are cut off; the map's list only omits them, so that stated reason is not carried by the grounds.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Energy_storage_and_assimilation/p3/s2",
+    "eggs1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "626",
+   "verdict": "true",
+   "line": "Greenland, Alaska and Iceland are filled from a book of 1903, each whole; the book means less of Greenland. Canada is not filled: the book has no name of a land for it. It has “Arctic America”, limits at Labrador and at the Gulf of St. Lawrence, and the Barren Grounds, and none of these is an area of the map’s set. For sentences of Wikipedia’s the map adds Norway (main part), Sweden and Svalbard, and the part of Russia that lies in Asia: filled whole, though the sentence names only the far east of Siberia. Finland and Russia in Europe are not filled: the sentence does not name them, though its range runs from Sweden east to Siberia. Scotland, Bulgaria and Japan are not filled, though cut-off groups of the bird live on mountains there. The Pyrenees, the Alps and the book’s Barren Grounds are not drawn: the map’s set has no such areas.",
+   "key_sha256": "4babcf160c6ea7a494ce3a2f95a65ee4f84e253d5a80e304d480d2e007c3672c",
+   "note": "The note matches its grounds. The 1903 book has \"some parts of Greenland\", \"Iceland\", and \"never been found ... in the U. S. except Alaska\" (which carries Alaska). For Canada it has only \"Arctic America\", limits at N. Labrador and the Gulf of St. Lawrence, and the Barren Grounds. The map's Lives list agrees with what the note says is filled and not filled, from \"Norway, Sweden […]\", the Svalbard sentence and the isolated mountain populations of Scotland, Bulgaria and Japan.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Energy_storage_and_assimilation/p3/s2",
+    "eggs1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lagopus muta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "950",
+   "verdict": "true",
+   "line": "Voice and display",
+   "key_sha256": "37f56f8d465181ac81063e6a2971d05b922df1903d2ffa2a2b85a69c29b2770f",
+   "note": "The grounds speak of 'a repertoire of […]' (voice), 'aerial courtship rituals' with a 'rasping' cry at 'the peak […]' (display), and males defending space 'by calling' (voice). The chasing of other males fits under the title too, and the title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Sounds_and_displays/p1/s1",
+    "wp:Sounds_and_displays/p2/s1",
+    "wp:Sounds_and_displays/p2/s2",
+    "wp:Sounds_and_displays/p3/s1",
+    "wp:Sounds_and_displays/p3/s2"
+   ]
+  }
+ ]
+}

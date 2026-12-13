@@ -1,0 +1,754 @@
+{
+ "bird": "Tyrannus melancholicus",
+ "slug": "tropical-kingbird",
+ "name": "Tropical Kingbird",
+ "sources": {
+  "wikipedia": "Tropical_kingbird",
+  "wikidata": "Q1273578"
+ },
+ "why": [
+  "Both sources dwell on its temper: the article has it stand up to birds far larger than itself and gives the meaning of its Latin name, and the book of 1888–89 calls its temper perhaps the boldest among the tyrant-birds. So the lead is the temper. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (30 sentences), and the few words of its own that the page may show (34) go to the figures: length, wingspan, weight, the clutch and the days of nesting. The book, written from Argentina by two men, one of whom watched the bird for hours, stands beside the article where it saw more: the attacks, the cries, the skimming over water. The map is the book’s Mexico and Central America, with four lands added from one sentence of the article. The page is kept near 900 words on its face, so much that was weighed stands under candidates."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bold and violent temper",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large tyrant flycatcher. It defends its territory aggressively against intruders, even far bigger birds such as hawks, caracaras, toucans or magnificent frigatebirds.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 says the violent and bold temper that most tyrant-birds show in the breeding season is perhaps carried further in this species than in any other.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "One of the writers of a book of 1888–89 often spent hours watching a male attack every bird, big or little, that came near its nest tree.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its species name, melancholicus, is Latin. It means “melancholic”, that is to say “bad-tempered”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult’s length",
+        "stat": {
+         "id": "len",
+         "fig": "22",
+         "unit": "cm",
+         "as": "22 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "An adult’s wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "38–41",
+         "unit": "cm",
+         "as": "38–41 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "39",
+        "unit": "g",
+        "as": "39 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, as adult weight:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head is pale grey, with a darker mask over the eyes, an orange stripe on the crown and a heavy grey bill.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The back is greyish green; the wings and the forked tail are brown. The throat is pale grey, the breast olive, the rest of the underside yellow.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in semi-open country with shrubs and trees, gardens and roadsides included.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It ranks among the most conspicuous and most widespread birds of scrub, farmland, forest edge and open forest.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Breeding/p2/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Breeding/p2/s4",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "From an open perch that stands out, usually high up in a tree, it makes long, acrobatic flights to snatch insects from the air. Sometimes it hovers and picks food off plants.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The insects it catches include dragonflies, grasshoppers, moths, butterflies, termites, wasps, bees and beetles.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It also takes some fruit and berries, common guava and gumbo-limbo among them, even where the habitat is disturbed.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "typical clutch of two to four eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "four in number",
+         "to": "four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "16",
+        "unit": "days",
+        "as": "approximately 16 days",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Further days until fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "18–19",
+        "unit": "days",
+        "as": "18 or 19 days",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: bulky, shallow and sloppy-looking, of twigs, vines, rootlets, grasses and weeds, lined with hair or unlined.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest site is typically a fork well up in a tree, as high as 20 m, but at times only a few metres up, above water.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs, which are pale pink or whitish with dark blotching in varying amounts.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It seems to be monogamous. In most parts of its range, pairs stay together all year round.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is a twittering trill, pitched high. At dawn the male sings a more complex form of it.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A book of 1888–89 tells of “shrill, angry cries”, heard incessantly after the birds arrive.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Grown tropical kingbirds are known to have fallen prey to aplomado falcons. Chestnut-mandibled toucans and swallow-tailed kites have attacked eggs and young.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "MEX",
+       "sub-central-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Mexico and Central and South America",
+       "to": "Mexico and Central and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "South America down to Buenos Ayres",
+       "to": "South America down to Buenos Ayres"
+      },
+      "why": "the continent is named with an end, “down to Buenos Ayres”; filled whole for these words, it would hold land beyond that end"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AZ",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "southern Arizona"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Texas"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "South America"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad and Tobago"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico and Central America are filled for the book’s words. South America, named in the book down to Buenos Ayres, is filled for Wikipedia’s sentence instead.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "Mexico and Central America are filled from a book of 1888–89; Arizona, Texas, South America, and Trinidad and Tobago from a sentence of Wikipedia’s. The two states and South America are each filled whole, though the first line below names only the south of Arizona, the lower valley of the Rio Grande in Texas, and South America as far south as eastern Peru and central Argentina. The rest of the United States is not filled. For the book’s words “South America down to Buenos Ayres” nothing is filled; Buenos Ayres is not drawn by itself.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw4",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range reaches from the south of Arizona and, in Texas, the lower valley of the Rio Grande, through Central America, into South America as far south as eastern Peru and central Argentina. It breeds on Trinidad and Tobago too.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "After breeding, the birds of the northernmost breeding areas, and of the southern ones, migrate to parts of the range that are warmer.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In most parts of its range it is a permanent resident.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 says these birds arrive in Buenos Ayres in September.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By the IUCN’s account its population is growing.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The world’s breeding population is put at around 200 million, by an estimate of Partners in Flight.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 says this species never alights on the ground: its legs are exceedingly short, its feet used for perching only.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A book of 1888–89 says these birds frequently skim over the water like swallows, to drink and to dip their feathers.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Louis Pierre Vieillot, a French ornithologist, described it formally in 1819, under the name Tyrannus melancholicus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1888–89 lists it as Tyrannus melancholicus, with “Vieill.” after the name, and calls it the “Melancholy Tyrant”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s, and no year; a line of Conservation tells what else it says, that the numbers are growing"
+  },
+  {
+   "on": "wp:Status/p1/s4",
+   "why": "a score that Partners in Flight gives on a scale of its own, not a Red List status, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A book of 1888–89 says that to someone who hears its “incessant distressful screams” for many days or weeks, the name melancholicus does not seem altogether inappropriate.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the lead gives the name’s meaning, and Behaviour the book’s cries"
+  },
+  {
+   "say": "A book of 1888–89 calls it one of the largest of its kind, nearly nine inches in total length.",
+   "on": [
+    "size2"
+   ],
+   "why": "the same book’s description gives the whole length as 8·5 inches, which stands behind the article’s figure as another source; a second length from one book only crowds it"
+  },
+  {
+   "say": "A book of 1888–89 gives the folded wing as 4·6 inches and the tail as 4·0, and says the tail is deeply forked.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of a skin in inches; the forked tail is told from the article"
+  },
+  {
+   "say": "A book of 1888–89 describes a concealed crest of scarlet and yellow on the head.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length; the article’s orange stripe on the crown stands"
+  },
+  {
+   "say": "Male and female are similar. A young bird has pale buff edges to its wing coverts.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1888–89 says its wings are long and suited for a life in the air.",
+   "on": [
+    "size3"
+   ],
+   "why": "the same passage gives the first fun fact, that it never alights on the ground; once is enough"
+  },
+  {
+   "say": "Wikidata has a mass of 4.41 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it"
+  },
+  {
+   "say": "A book of 1888–89 has it most abundant in “marshy, littoral forests”, and fond of marshy places and water-courses.",
+   "on": [
+    "nest1",
+    "food2"
+   ],
+   "why": "left out for length; the article’s two lines carry Habitat"
+  },
+  {
+   "say": "It keeps mainly to the trees’ upper levels, so it gains little by following the mixed flocks that feed in the understory.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of 1888–89 says they pursue large insects on the wing, and usually return to their stand after each capture.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on the perch and the flights says the same; left out for length"
+  },
+  {
+   "say": "A book of 1888–89 calls them extremely active, with endless aerial battles, and says they keep a jealous watch from their stand on all winged things about them.",
+   "on": [
+    "food1"
+   ],
+   "why": "the lead already tells of the attacks, from the same book"
+  },
+  {
+   "say": "A book of 1888–89 says they perch on a tall stalk in marshy places to watch for insects.",
+   "on": [
+    "food2"
+   ],
+   "why": "the passage gives the second fun fact; left out for length"
+  },
+  {
+   "say": "On average a nest is about 13.2 cm wide and 7.6 cm high; its inner cup is about 7.6 cm wide and 4.1 cm deep.",
+   "on": [
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length; as figures the four would also cost more of Wikipedia’s own words than the page may show, and two of them stand apart from their hedge"
+  },
+  {
+   "say": "Before a site is chosen, male and female look over possible ones together.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "left out for length; the line on the nest site keeps where the nest is put"
+  },
+  {
+   "say": "A book of 1888–89 says a tall tree is usually chosen, and the nest is “not unfrequently” on its very topmost twigs, “as if in defiance of birds of prey”.",
+   "on": [
+    "food3"
+   ],
+   "why": "the last line taken off, to bring the face from 926 words to about 900; the lead keeps the book’s account of the attacks"
+  },
+  {
+   "say": "A book of 1888–89 calls the eggs small for the bird, pointed and parchment-white, with dark brown spots at the larger end.",
+   "on": [
+    "nest6"
+   ],
+   "why": "left out for length; the book’s count of the eggs stands under the clutch"
+  },
+  {
+   "say": "A book of 1888–89 says the parasitical Cow-bird never enters this bird’s nest, and adds that this is not strange.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a third fun fact; a child would need the cow-bird’s habit explained, and the passage does not explain it"
+  },
+  {
+   "say": "A book of 1888–89 has the birds chase one another through the air and among the trees, driven by love, jealousy and rage.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a writer’s fancy about what moves the birds; the cries and the month of arrival are told from the same passage"
+  },
+  {
+   "say": "Partners in Flight scores the species 4 on a scale of concern that runs to 20, which marks a low concern for it.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "dry for a child, and a score that needs its scale explained; named in status_read"
+  },
+  {
+   "say": "In one study in a national park of Colombia, two kinds of blood parasite were found in these birds, and not often.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "not worth a child’s while; the land is named in passing, for one study"
+  },
+  {
+   "say": "Other plants whose fruit it takes: tamanqueiro, the Annonaceae and Cymbopetalum mayanum.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "names a child will not know; two plants stand for the list"
+  },
+  {
+   "say": "Vieillot’s description rested on the Suirirí-Guazú of Félix de Azara, a naturalist from Spain, who had described it in 1805.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It has three subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the sentence only heads a list, and the page does not name the three"
+  },
+  {
+   "say": "The article calls catching insects in flight hawking, and picking food off plants gleaning.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "two terms of the trade; the line of Food says both things plainly"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, the book’s part (Sclater and Hudson, 1888–89, p. 158: the line that begins “Hab.”): the words “Mexico and Central and South America” fill two areas, each whole: Mexico and the set’s Central America, which holds Mexico too. The first draft also filled the continent South America for these words, as the guide’s rule of names has it (a continent the book names; the end after “down to” kept as words). In round 601 the reader of that fill answered false: the area holds land beyond the end the book gives. The fill was taken out, not argued: “South America down to Buenos Ayres” now stands under the map as named and not drawn, which is also how the table of ruling 3 of 7 Dec 2026 draws “Asia down to the Himalayas”.",
+  "The map, ruling 2 of 7 Dec 2026: the article does not name Mexico. Mexico is the neighbour of Arizona and Texas, which the article names, and lies between them and Central America, which it names too; so the book’s fill stands, as the guide says.",
+  "The map, South America: it is filled for the article’s sentence, which has the bird breed through South America as far south as the middle of Argentina and the east of Peru. By the guide a land that a sentence names is filled whole, however large, and by ruling 4 a land of which a sentence names a part the set lacks is filled whole by the clause “part”, with the part said under the map. I was not sure whether the row “Asia down to the Himalayas” of ruling 3 (not drawn) holds for a sentence that gives a continent with an end as well; so the guide is followed.",
+  "The map, Wikipedia’s part: one sentence of the opening has the bird breed in the south of Arizona, in the lower valley of the Rio Grande in Texas, through Central America and South America, and also on Trinidad and Tobago. Arizona, Texas and South America are filled whole by the clause “part”, Trinidad and Tobago by the clause “named”, all four as “breeds”. Central America keeps the book’s fill. The United States is named in the same sentence, and again in the Status section (its south-west, as the start of a stretch that ends with Argentina): since the sentence names parts that the set has, only the two states are filled, and the line under the map says so. The table of ruling 3 draws “Western U. S.” as the United States; I was not sure a south-west named beside two of its states is of that kind, and kept to the guide.",
+  "The map shows more of South America than either source gives the bird: the book ends at Buenos Ayres, the article at the middle of Argentina and the east of Peru. No sentence names a land where the bird is missing, so nothing is taken out; the line under the map says where the article ends and that the book’s end is not drawn.",
+  "Length: Wikipedia has 22 cm for an adult; the book’s description gives a whole length of 8·5 inches (21.6 cm, as the build turns it), and its text says nearly nine inches. The article’s figure stands on the ruler, with the description’s behind its “i” as another source; the second book figure is under candidates.",
+  "Weight: Wikipedia has 39 g, Wikidata 37 gram marked as adult weight (from a paper on avian body sizes). Both are shown, Wikidata’s under the article’s.",
+  "Wingspan: Wikipedia has 38–41 cm; the game card prints 40 cm, which lies inside it and is not shown (only the card’s nest is).",
+  "Clutch: Wikipedia gives two to four eggs as the typical clutch; the book says the eggs are four in number; Wikidata’s litter size is 3.2, by its look a mean, which the rules do not let a page show. The article’s span is the figure, with its hedge; the book’s words stand under it.",
+  "Days on the eggs: Wikipedia has approximately 16. Wikidata’s 16 days cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The nest’s measures are averages with an “about” before two of the four figures. They are not shown: as figures two of the numbers would stand apart from their hedge, and the page’s allowance of Wikipedia’s own words is small; as a line they were weighed and left out for length (candidates).",
+  "The crown: the article has an orange stripe on the crown, the book a concealed crest of scarlet and yellow. The article’s stands on the page; the book’s is under candidates, for length.",
+  "The eggs: the article has them pale pink or whitish, blotched with dark, the book parchment-white with dark brown spots at the larger end. The article’s stand on the page; the book’s are under candidates, for length.",
+  "The call: the article writes the call out in letters. The page tells it in a line of its own words and does not show the letters: as a marked block they would cost about a third of the words of Wikipedia’s that this page may show.",
+  "The book’s first person: the account is written as “I” in a book by two men, so the lead says “one of the writers”.",
+  "S3: two sentences of the Status section are named in status_read. One gives the same status as Wikidata’s, with no year, and says the population is increasing, which a line of Conservation tells. The other is a score by Partners in Flight on its own scale; the generator’s words do not find it, and it is named all the same.",
+  "Food pictures: both pairs were read before (the beetle under “beetles” as a stand-in, the twig of berries under “berries” as fitting). Grasshoppers and the other insects have no picture that was read with their word and are told in a line.",
+  "Length of the page: at most about 900 words on the face. The first draft had 58 statements and 1,222 words. Before any round, once more after the first, and once at the end, statements were moved to candidates; the page now has 48 statements and 896 words, of which the map’s legend and its two lines take about a quarter."
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "bird": "Tragopan satyra",
+ "slug": "satyr-tragopan",
+ "name": "Satyr Tragopan",
+ "sources": {
+  "wikipedia": "Satyr_tragopan",
+  "wikidata": "Q685399"
+ },
+ "why": [
+  "The lead is the male’s blue horns: Wikipedia has him grow them for the mating season, an 1831 book gives their colours, and both words of the bird’s scientific name go back to horned creatures. What he does with the horns, his display, has a part of its own, titled for it.",
+  "The article is short and the book’s account is thin: neither says anything of nest or eggs, so Nesting is left out. The one pair of figures, how high the bird ranges in summer and in winter, is drawn on a ruler. The map is filled for Wikipedia’s first sentence, in Nepal and Bhutan only."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue horns",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male grows blue horns, and a wattle as well, when the mating season comes.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1831 book calls the horns and wattles fleshy, and gives their colour as a mix of blue, purple and red.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The bare ring round the eye has the same mix of colours, the book says.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "The male’s length",
+       "stat": {
+        "id": "len",
+        "fig": "70",
+        "unit": "cm",
+        "as": "about 70 cm",
+        "on": [
+         "wp:lead/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "colour1",
+      "say": "The male is usually red, spotted and freckled with white, black and blue.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "colour2",
+      "say": "The female is brown.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest",
+      "say": "An 1831 book describes a crest of long, narrow feathers on the head: black in front and on top, a rich scarlet maroon at the back.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "under",
+      "say": "The underside, says the 1831 book, is blood-colour or scarlet maroon, with many white spots that each have a black rim.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "back",
+      "say": "The 1831 book gives the back as olive brown, marked with black bars, zigzag lines and uneven white spots.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in damp forests of oak and rhododendron, where the undergrowth is thick and bamboo grows in clumps.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high it ranges in summer",
+        "stat": {
+         "id": "high-summer",
+         "fig": "2,400–4,200",
+         "unit": "m",
+         "as": "2400 to 4200 meters",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "How high it ranges in winter",
+        "other": true,
+        "stat": {
+         "id": "high-winter",
+         "fig": "1,800",
+         "unit": "m",
+         "as": "1800 meters",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1831 book says it lives only in the colder regions of the mountains.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grains",
+        "to": "grains"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "larvæ",
+        "to": "larvæ"
+       }
+      }
+     ],
+     "tiles_note": "Both words are an 1831 book’s."
+    },
+    {
+     "line": {
+      "id": "feeds",
+      "say": "An 1831 book says it feeds on grains and roots, and on the larvæ of ants and other insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "The display",
+   "tiles": [
+    {
+     "line": {
+      "id": "disp1",
+      "say": "A male who is ready to display blows up his horns and hides behind a rock. There he waits for females to pass.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp2",
+      "say": "When a female comes by, he puts on an elaborate display before her.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp3",
+      "say": "He ends the display stretched up as tall as he can, showing off every one of his ornaments.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "BTN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Bhutan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Nepal and Bhutan are filled whole, though the sentence names only the Himalayan reaches of each.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which names the Himalayan reaches of four lands. Nepal and Bhutan are filled whole. India and Tibet, which the line below names too, are left plain. Bengal, which a fun fact names as a mistake, is not drawn either.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This pheasant lives in the Himalaya: in the Himalayan parts of Nepal, Bhutan, India and Tibet.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among the tragopans it is the least threatened. Even so, it still faces many threats.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its numbers are thought to be moderately small.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Across most of its range it is hunted and is losing its habitat.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1750 George Edwards, an English naturalist, put a hand-coloured picture of this bird in a book. He made it from a drawing that showed the bird whole and from a bird’s head kept in alcohol.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Both had been sent to a doctor in London, Richard Mead.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Edwards thought his bird was from Bengal. That was a mistake: it probably came from Nepal.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Carl Linnaeus, in 1758, set this bird and the wild turkey in one genus.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1831 book says its genus, Tragopan, seems to stand between Meleagris, the wild turkey’s genus, and the more typical pheasants.",
+      "on": [
+       "name2",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the crimson horned pheasant.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In 1750 George Edwards called it “The Horned Indian Pheasant”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Linnaeus gave it the scientific name Meleagris satyra, in 1758.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Today its genus is Tragopan, which Georges Cuvier, a French naturalist, set up in 1829.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A satyr was a Roman god, often shown with horns. The Latin word for one, satyrus, gave the bird the “satyra” in its name.",
+      "on": [
+       "wp:Taxonomy/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Tragopan comes from Latin. Two Roman writers, Pliny and Pomponius Mela, mention a tragopan: a bird of myth with horns and a purple head.",
+      "on": [
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1831 book heads its account “Tragopan satyrus”. It says the bird was long classed among the pheasants and in the end given a genus of its own.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The bird has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "needs the word “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1831 book says it shares the colder regions of the mountains with the Lophophorus, which the book calls its nearest relative.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page cannot say from its sources what bird a Lophophorus is"
+  },
+  {
+   "say": "An 1831 book says this was the only species known before the book itself came out.",
+   "on": [
+    "name1"
+   ],
+   "why": "the passage does not say the only species of what; it can be read of the genus, but the page cannot show that from the passage"
+  },
+  {
+   "say": "An 1831 book: throat, sides of the head and back of the neck black; the rest of the neck a rich scarlet maroon.",
+   "on": [
+    "look1"
+   ],
+   "why": "Size and look has its four tiles; of the book’s plumage the crest, the underside and the back are shown"
+  },
+  {
+   "say": "An 1831 book: the shoulders nearly blood-colour, the quills and the tail blackish brown, the beak brown, the tarsi light brown.",
+   "on": [
+    "look1"
+   ],
+   "why": "a list of colours, and “quills” and “tarsi” would need explaining; Size and look is full"
+  },
+  {
+   "say": "Edwards’s picture and description are in volume three of his work on uncommon birds.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the name of a book of 1750; the fun fact keeps to how the picture was made"
+  },
+  {
+   "say": "Linnaeus described the bird only briefly and pointed to what Edwards had published.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "a detail of how the name was made; Its names has four tiles"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives a number of eggs, and nothing else in the article does; one picture of its gallery has the single word “Egg” under it. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: nothing on eggs or on a nest. Wikidata, item Q685399, as it stood on 3 November 2026: no clutch; one “litter size”, 2.4, which is no whole number and by its look a mean, so this page does not show it as a count."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q685399, as it stood on 3 November 2026: no mass. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: its passages give no measure of the bird."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q685399, as it stood on 3 November 2026: no wingspan. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: its passages give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The status: Wikidata’s item holds two statements. The one of preferred rank, Least Concern, names the Red List’s edition 2025.2 and is shown; the other, Near Threatened, names the edition 2021.3. The article’s box says Least Concern; no sentence of the article names a status or a year. Its two sentences on threats (a population thought moderately small, hunting, loss of habitat) are told as lines of Conservation.",
+  "The book’s plumage: the passage describes the bird without saying which sex. The article says males are usually red and females brown, so the book’s red bird fits the male; the page says only “the bird”, as the passage does.",
+  "The horns: the article calls them blue, the 1831 book gives horns and wattles a mingled blue, purple and red. The title of the lead follows the article; the book’s colours stand right under it.",
+  "The wattle: the article’s word for it is “gular”, which means of the throat. The page says “a wattle” and no more, since the sentence does not explain the word.",
+  "The heights: the sentence gives a span for summer and a single figure for winter, and does not say whether the winter figure is a lower limit. The ruler shows both as written; “how high” is this page’s reading of metres that a bird of the Himalaya ranges at.",
+  "The food: the book’s words on larvæ can be read as the larvæ of ants and of other insects, or as ants’ larvæ and, apart from them, other insects. The line keeps the book’s own order of words; the pictures show grains and larvæ only. The article says nothing of food. The card’s food tokens (seed, fruit) are the game’s and are not shown.",
+  "Nesting is left out: no sentence, no passage and no usable statement of Wikidata’s tells of the nest or the eggs. The card’s nest type (platform) is therefore not shown either; it stands only in a Nesting part.",
+  "Not used from Wikidata: “litter size” 2.4 (a number with a fraction); seven statements “endemic to”, each naming one park or sanctuary, whose only source is an address of an eBird hotspot, a site this page links and never copies, and which cannot all be true at once.",
+  "The map, what is filled: the article’s first sentence names the Himalayan reaches of four lands. Nepal and Bhutan are filled whole by the clause “part”. India and Tibet are left unfilled: the Himalayan edge is a small part of each, and a fill of the whole of India and of the set’s area Xizang would show the bird over lands far from the mountains. The line under the map says so.",
+  "The map, the set: Tibet would be the area Xizang; Arunachal Pradesh is an area of its own in the set, outside India’s. Bengal is named by the article only as the place Edwards wrongly gave for his specimen, and is not drawn. The 1831 book names no land at all, only the colder regions of the mountains, so the map has no fill of the book’s.",
+  "The names: the 1831 book spells the species word satyrus; today’s name keeps Linnaeus’s satyra.",
+  "The lead: the horns are taken as what the bird is known for; the card’s own line speaks of them too. The display that goes with them stands under Behaviour, so that the lead stays short.",
+  "Length: the page is short because its sources are. Nothing was added to fill it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "it ranks the bird among the tragopans by how threatened it is; it names no Red List category and no year"
+  }
+ ]
+}

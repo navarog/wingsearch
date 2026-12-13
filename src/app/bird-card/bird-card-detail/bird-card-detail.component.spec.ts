@@ -17,6 +17,7 @@ import { TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
+import { CREDIT_WITHIN, PagePlates } from '../../page-plate/page-plates.service'
 import { BIRD_SIDES, PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
 import { ANSWER_WITHIN as MAP_WITHIN, BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
@@ -73,6 +74,9 @@ describe('BirdCardDetailComponent', () => {
   let seenAsked: string[] = []
   // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
   const NO_PICTURES: CommunityArt = { pictures: {} }
+  // What a page that is about to show itself is told of the credit of its card's plate: that it is settled,
+  // unless a spec says otherwise (`creditWait.and.callThrough()`). The files of the plates are not answered here.
+  let creditWait: jasmine.Spy
 
   // `drawn` are parts of the page that a test wants drawn for real; every other one stays unrendered.
   // `players` is what the file answers a page with; with `null` the file is fetched, by the service itself.
@@ -111,6 +115,7 @@ describe('BirdCardDetailComponent', () => {
     })
     store = TestBed.inject(MockStore)
     http = TestBed.inject(HttpTestingController)
+    creditWait = spyOn(TestBed.inject(PagePlates), 'settled').and.returnValue(of(true))
   }
 
   beforeEach(() => {
@@ -1392,6 +1397,141 @@ describe('BirdCardDetailComponent', () => {
       http.expectOne(COMMUNITY_ART).flush(NO_PICTURES)
       expect(await whole(el)).toBe(true)
       expect(el.querySelector('app-fan-art .none').textContent).toBe('No fan art for this bird yet.')
+    })
+
+    // The credit of a card's plate is in a file that is asked for with the first plate of a visit. A page that is
+    // shown with its credit holds no room for it; one that had to be shown without it says so, and the stylesheet
+    // holds the credit's room on it (e2e/credits-gap.spec.ts measures both).
+    describe('the credit of the card\'s plate', () => {
+      // A stand-in pack of two plates, a bird's and a hummingbird card's, whose pictures are drawn whole.
+      const STAND_IN: PlatePack = {
+        cards: { 2: true, 2000: true },
+        picture: id => `assets/cards/birds/${id}.webp`,
+        credits: 'stand-in/plates.json',
+      }
+      const CREDITS = { plates: {
+        2: {
+          artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850',
+          source: 'Wikimedia Commons', page: 'https://commons.wikimedia.org/wiki/File:Stand-in.jpg', ground: 'artist',
+        },
+        2000: {
+          artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons',
+          page: 'https://commons.wikimedia.org/wiki/File:Stand-in_2.jpg', ground: 'before-1870',
+        },
+      } }
+      const woodpecker = birds.find(card => card.id === 2)
+      const hummingbird = birds.find(card => card.id === 2000)
+      const late = (el: HTMLElement) => el.querySelector('.card-page').classList.contains('credit-late')
+      const arrive = (el: HTMLElement) => pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+
+      beforeEach(() => {
+        TestBed.resetTestingModule()
+        configure(STAND_IN)
+        creditWait.and.callThrough()
+      })
+
+      it('is waited for: the page is held back until the credit is here, and does not say that the credit was late', async () => {
+        const el = open(woodpecker)
+        arrive(el)
+        await frames(4)
+        expect(held(el)).toBe(true)
+        expect(late(el)).toBe(false)
+
+        http.expectOne('stand-in/plates.json').flush(CREDITS)
+        expect(await whole(el)).toBe(true)
+        expect(el.querySelector('.card-page').classList).toContain('with-plate')
+        expect(late(el)).toBe(false)
+      })
+
+      it('counts as settled when its file cannot be fetched: the page is shown without the plate\'s place', async () => {
+        const el = open(woodpecker)
+        arrive(el)
+        http.expectOne('stand-in/plates.json').flush('', { status: 503, statusText: 'Service Unavailable' })
+        expect(await whole(el)).toBe(true)
+        expect(el.querySelector('app-page-plate')).toBeNull()
+        expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
+        expect(late(el)).toBe(false)
+      })
+
+      it('is given up at the page\'s limit: the page is shown without it, says that the credit was late, and goes on saying so '
+        + 'when the credit is there', async () => {
+        const el = open(woodpecker)
+        arrive(el)
+        await frames(4)
+        expect(held(el)).toBe(true)
+        jasmine.clock().tick(WHOLE_WITHIN - 1)
+        expect(held(el)).toBe(true)
+        expect(late(el)).toBe(false)
+        jasmine.clock().tick(1)
+        expect(held(el)).toBe(false)
+        expect(late(el)).toBe(true)
+        expect(el.querySelector('app-page-plate')).not.toBeNull()
+
+        http.expectOne('stand-in/plates.json').flush(CREDITS)
+        fixture.detectChanges()
+        expect(held(el)).toBe(false)
+        expect(late(el)).toBe(true)
+      })
+
+      // One request for the file serves the whole visit. Without a limit of its own, a request that
+      // does not answer would hold every card of the visit for the page's three seconds.
+      it('does not hold a later card of the visit for a file that has had its time, and says of each card anew whether its credit '
+        + 'was late', async () => {
+        // One length, so that the first page of a visit is not shown sooner for the file.
+        expect(CREDIT_WITHIN).toBe(WHOLE_WITHIN)
+        jasmine.clock().mockDate()
+        const el = open(woodpecker)
+        const request = http.expectOne('stand-in/plates.json')
+        arrive(el)
+        await frames(4)
+        expect(held(el)).toBe(true)
+        jasmine.clock().tick(WHOLE_WITHIN)
+        expect(held(el)).toBe(false)
+        expect(late(el)).toBe(true)
+
+        // The next card, whose credit is in the same file: held back anew, with nothing said of its credit yet.
+        fixture.componentInstance.showCard(hummingbird)
+        expect(held(el)).toBe(true)
+        expect(late(el)).toBe(false)
+        arrive(el)
+        // No more time than a timer of no length takes.
+        jasmine.clock().tick(1)
+        expect(await whole(el)).toBe(true)
+        expect(late(el)).toBe(true)
+        http.expectNone('stand-in/plates.json')
+
+        // The request went on. The page that is open stays as it is, and the card after it has its credit when it is shown.
+        expect(request.cancelled).toBe(false)
+        request.flush(CREDITS)
+        fixture.detectChanges()
+        expect(late(el)).toBe(true)
+        fixture.componentInstance.showCard(woodpecker)
+        expect(held(el)).toBe(true)
+        arrive(el)
+        expect(await whole(el)).toBe(true)
+        expect(late(el)).toBe(false)
+      })
+
+      it('is not waited for on the page of a card the site has no plate for', async () => {
+        const booby = byName('Abbott\'s Booby')
+        const el = open(booby)
+        arrive(el)
+        expect(await whole(el)).toBe(true)
+        expect(late(el)).toBe(false)
+        http.expectNone(request => /plates/.test(request.url))
+      })
+
+      it('is not waited for again when the card comes again in the visitor\'s language once the page is shown', async () => {
+        const el = open(woodpecker)
+        arrive(el)
+        jasmine.clock().tick(WHOLE_WITHIN)
+        expect(held(el)).toBe(false)
+        expect(late(el)).toBe(true)
+        // The same card, as the language's file has it: the page is not taken away, and what it says of its credit stays.
+        fixture.componentInstance.showCard({ ...woodpecker })
+        expect(held(el)).toBe(false)
+        expect(late(el)).toBe(true)
+      })
     })
   })
 

@@ -12,6 +12,8 @@ the map: each is tied to what it rests on, and a visitor finds that behind the s
   the sentence it rests on, and the record keeps the SHA-256 of that sentence, not the sentence.
   Wikipedia's own words stand only in a block marked "Wikipedia · CC BY-SA 4.0", with the link.
 - **Wikidata** gives the conservation status and a few figures, each with the item it was read from.
+  Where its item gives a bird no status with a reference, the page says so in the build's fixed words,
+  in a tile of its own, and states none; `check.py` takes such a page in the build's form alone.
 - **Old books** in the public domain give passages, figures and pictures: the words given as a book's
   are the book's own, proved letter for letter against the scan.
 - **The card** gives what the game prints.
@@ -91,7 +93,7 @@ where neither list speaks, and requires each refusal.
 | `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
 | `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
 | `record/texts/<bird>.tsv` | every other text of the page that is not a fixed word, with what it is made from |
-| `record/pages/<bird>.html` | the page's skeleton: the handed-over page with a name in the place of each piece |
+| `record/pages/<bird>.html` | the page's skeleton: the handed-over page with a name in the place of each piece. After the names of its style sheets it keeps, as written, the one rule the build's generator gives a page whose title has a long word (`TITLE_RULE` in `build/page/sections.py`); the rule is for the title in the handed-over page's own frame, and no file the site serves has it |
 | `record/map/<name>.json` | the bird's list for the map: the places, each with what it rests on |
 | `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
 | `borders.json` | how the base fills each place where maps of the world differ |

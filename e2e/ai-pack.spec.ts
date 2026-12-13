@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { puzzleNumber } from '../src/app/daily/daily-schedule'
-import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
+import { ZONE, answerOf, birdNamed, cardsDoor, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, openFilters, tiles, firstPage } from './fixtures'
 
 // The "Bird display" select, at the foot of the filter panel.
@@ -181,7 +181,7 @@ test.describe('the public site', () => {
         expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
         expect((await storedChoice(page)).map(cookie => cookie.value)).toEqual(['diffusion'])
 
-        await page.getByRole('link', { name: 'All cards' }).click()
+        await cardsDoor(page).click()
         await expect(tiles(page)).toHaveCount(firstPage(page))
         await page.waitForLoadState('networkidle')
         expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])

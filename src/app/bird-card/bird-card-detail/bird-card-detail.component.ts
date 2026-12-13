@@ -1,24 +1,27 @@
 import {
   AfterViewChecked, ChangeDetectorRef, Component, ElementRef, Injector, NgZone, OnDestroy, OnInit, ViewChild,
-  afterNextRender, inject, signal
+  afterNextRender, computed, inject, signal
 } from '@angular/core'
-import { MAT_DIALOG_DATA } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA, MatDialog, MatDialogRef } from '@angular/material/dialog'
+import { NavigationEnd, Router } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, forkJoin, Observable, Subscription } from 'rxjs'
-import { map, take, tap } from 'rxjs/operators'
+import { filter, map, take, tap } from 'rxjs/operators'
 import { mapsOf } from '../../count-part'
 import { CountService } from '../../count.service'
 import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
 import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { artWanted } from '../../art-wanted/art-wanted'
+import { DrawAskComponent, openDrawAsk } from '../../art-wanted/draw-ask.component'
+import { PLACE_FRAGMENT } from '../../art-wanted/draw-ask-words'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { communityRecords } from '../../fan-art/fan-art'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { PagePart } from '../card-page-parts'
-import { CardPageData, headingWatcher, scrollKeysTo } from '../card-page-dialog'
+import { CardPageData, headingWatcher, scrollKeysTo, wishesToLeave } from '../card-page-dialog'
 import { RulingTexts } from '../../ruling-texts.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe, phrase } from '../../translate.pipe'
@@ -67,6 +70,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
+  private router = inject(Router)
+  private dialog = inject(MatDialog)
+  private host = inject<ElementRef<HTMLElement>>(ElementRef)
 
   // The whole page: it is what scrolls, at every width.
   @ViewChild('content', { read: ElementRef })
@@ -122,12 +128,27 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   readonly arriving = signal(true)
 
+  /**
+   * Whether the page was shown before the credit of its plate had come. A page waits for the
+   * credit as it waits for its symbols and its fonts (`holdUntilWhole()`), so most pages are shown
+   * with it, and hold no room for it: what follows the plate stands right under the credit's last
+   * line. A page that had to be shown without it holds the room of the longest credit under the
+   * plate from the frame it is shown in (the class `credit-late`, which the stylesheet reads), and
+   * goes on holding it once the credit is there: nothing under the plate moves when the credit comes.
+   */
+  readonly creditLate = signal(false)
+
+  // The plate as the page last had it: with its credit, without it yet, or none.
+  private plate: Plate | null = null
+
   private readonly media = window.matchMedia(PHONE)
   private readonly onMedia = () => {
     this.phone = this.media.matches
     this.changeDetector.markForCheck()
   }
   private linksAnswer: Subscription | null = null
+  // The wait for the credit of the card's plate (`holdUntilWhole()`).
+  private creditAnswer: Subscription | null = null
   // Which card the sheet is being held back for, so that the files of one card do not show the next.
   private held = 0
   private givingUp: ReturnType<typeof setTimeout> | null = null
@@ -144,16 +165,34 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // Whether the press and the release that a click is made of were on the page's own background.
   private pressedOnBackground = false
   private releasedOnBackground = false
+  /** The page's card, for what lies over the page and goes on with it to the next card. */
+  private readonly shownCard = signal<BirdCard>(this.data.card)
+  /** The place that says what a hand-made picture is asked to be, while it lies over the page. */
+  private place: MatDialogRef<DrawAskComponent> | null = null
+  private placeAsked: Subscription | null = null
+  /** Whether the page itself has gone: what closes after it hands the keyboard to nothing of it. */
+  private gone = false
 
   ngOnInit(): void {
     this.phone = this.media.matches
     this.media.addEventListener('change', this.onMedia)
     this.show()
+    // A page of the list's is open by its card's address, and so is the place over it: the page
+    // follows the address. A page over the daily puzzle has no address of its card: its sign leads
+    // to the card's own address, where the list's page opens the place.
+    if (!this.data.leave) {
+      this.placeAsked = this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe(() => this.followPlace())
+      this.followPlace()
+    }
   }
 
   ngOnDestroy(): void {
+    this.gone = true
+    this.placeAsked?.unsubscribe()
+    this.place?.close()
     this.media.removeEventListener('change', this.onMedia)
     this.linksAnswer?.unsubscribe()
+    this.creditAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
     this.scrolled?.removeEventListener('scroll', this.onScroll)
@@ -182,8 +221,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   private show(again = false) {
     this.cards = [this.data.card]
+    this.shownCard.set(this.data.card)
     this.initBonuses()
-    this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.plate$ = this.plates.plateOf(this.data.card.id).pipe(tap(plate => this.plate = plate))
     const bird = this.data.card['Scientific name']
     const id = this.data.card.id
     this.side$ = forkJoin([this.birdSides.sideOf(bird), this.birdSightings.seenOf(bird)])
@@ -222,6 +262,15 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // brings when it comes. The pictures of that part are not waited for: each has its place, at its
   // own shape, before it arrives.
   //
+  // The credit of the card's plate is waited for as well, where the card has a plate. It is in a
+  // file that is asked for with the first plate of a visit, so on a card's own address it comes
+  // after the page is drawn, and every card after that has it at once. A page that is shown with
+  // its credit holds no room for it. A file that cannot be fetched answers too: the plate's place
+  // is then given up before the page is shown. Files that do not answer are waited for by the
+  // first page that waits, for that page's own limit, and by no page after it (`CREDIT_WITHIN` of
+  // `PagePlates`): such a page is shown with the room of the longest credit held under its plate
+  // (`creditLate`), as every page was before pages waited for the credit.
+  //
   // `again` is the card the page already has, come in the visitor's language. A page that is shown is
   // not taken away for it: its words change where they stand, as they did before pages were held back.
   // A page that is still held goes on waiting, now for the symbols and the faces its new words ask
@@ -239,6 +288,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
       if (!again) {
         this.keepFocus()
         this.arriving.set(true)
+        // Another card: whether its credit is late is known when its page is shown.
+        this.creditLate.set(false)
         clearTimeout(this.givingUp)
         this.givingUp = setTimeout(() => this.showNow(), WHOLE_WITHIN)
       }
@@ -258,7 +309,10 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
           picture.addEventListener('error', () => done(), { once: true })
         })
         const playersPictures = firstValueFrom(this.communityArt.art())
-        Promise.all([document.fonts?.ready, playersPictures, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+        // Given up with the card: the wait has a clock of its own, which must not run on behind a page that is gone.
+        this.creditAnswer?.unsubscribe()
+        const credit = new Promise<void>(done => this.creditAnswer = this.plates.settled(this.data.card.id).subscribe(() => done()))
+        Promise.all([document.fonts?.ready, playersPictures, credit, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
       }, { injector: this.injector })
     })
   }
@@ -269,6 +323,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     clearTimeout(this.givingUp)
     this.givingUp = null
     this.arriving.set(false)
+    // A plate whose credit is still to come: the page holds the credit's room from this frame on.
+    this.creditLate.set(!!this.plate && !this.plate.credit)
     const wished = this.wished
     this.wished = null
     const kept = this.focusKept
@@ -438,6 +494,60 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   sentByPlayer(card: BirdCard): boolean {
     return communityRecords(this.communityArt.answer(), card.id).length > 0
+  }
+
+  /**
+   * The place that says what a hand-made picture of the page's bird is asked to be is open exactly
+   * while the address names it: the card's own address with `PLACE_FRAGMENT` after it. The sign
+   * under the card leads there, and so does a copied address, for any bird or hummingbird, with a
+   * sign or without. Back, or the address of the card alone, closes it. Asked when the page opens
+   * and whenever the router has arrived somewhere.
+   */
+  private followPlace() {
+    const url = this.router.url
+    const asked = url.startsWith('/card/') && this.router.parseUrl(url).fragment === PLACE_FRAGMENT
+    if (asked && !this.place)
+      this.showPlace()
+    else if (!asked)
+      this.place?.close()
+  }
+
+  // The place lies over the page, and the page stays as it is under it: its scroll, its card, the
+  // sign. It does not close itself. "Close", Escape and a click beside it ask to leave it, which is
+  // a step back to the card's entry of the history, or, where the visit started on the place, the
+  // card's address in the place's stead (WayBackService); the address that step ends at closes it.
+  private showPlace() {
+    const leave = (by?: Event) => this.wayBack.leaveOver(`/card/${this.data.card.id}`, by)
+    const place = openDrawAsk(this.dialog, {
+      card: this.shownCard,
+      sent: computed(() => this.sentByPlayer(this.shownCard())),
+      leave,
+    })
+    this.place = place
+    wishesToLeave(place).subscribe(leave)
+    place.afterClosed().subscribe(() => {
+      if (this.place === place)
+        this.place = null
+      if (this.gone)
+        return
+      // The keyboard comes back to the sign. The dialog has handed it back to what had it by now,
+      // which is the sign after a press on it; a place that was opened by its address had no sign
+      // before it, and the page's own sign is where its way back begins.
+      const sign = this.host.nativeElement.querySelector<HTMLElement>('app-art-wanted a')
+      if (sign) {
+        if (document.activeElement !== sign)
+          sign.focus()
+        return
+      }
+      // A page without a sign (a bird with a plate, a visitor with another display) whose place was
+      // opened by its address: the place opened while the page was opening, so nothing of the page
+      // had the keyboard before it, and the dialog hands it to the document, behind the page, where
+      // the keys that scroll do nothing and Tab goes on to the list's band. The page's own dialog
+      // takes it, as when a page opens. A control of the page that had it keeps it.
+      const dialog = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
+      if (dialog && !dialog.contains(document.activeElement))
+        dialog.focus({ preventScroll: true })
+    })
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.

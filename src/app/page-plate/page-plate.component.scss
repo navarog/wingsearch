@@ -43,10 +43,12 @@
     }
 }
 
-// The credit. Its box is there before the credit is, and where something stands under the plate
-// (in its own column from 1200px, and below that on a page that goes on with the bird side) the page
-// gives it the room of the longest credit (`--caption-room`), so that the plate is as tall before
-// the file of credits has arrived as after, and nothing under it moves.
+// The credit. Its box is there before the credit is, and the page says how much room it holds
+// (`--caption-room`). A page waits for the credit before it shows itself and then holds none where
+// something stands under the plate. Where the page had to be shown without the credit, and in the
+// plate's own column from 860px on a page that ends with its plate, the box has the room of the
+// longest credit, so that the plate is as tall before the file of credits has arrived as after,
+// and nothing under it moves.
 figcaption {
     display: flex;
     flex-wrap: wrap;

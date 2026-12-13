@@ -14280,10 +14280,6 @@
       "Translated": "A k\u00e1rtya szavakban",
       "m": true
     },
-    "All cards": {
-      "Translated": "\u00d6sszes k\u00e1rtya",
-      "m": true
-    },
     "Historical plates": {
       "Translated": "T\u00f6rt\u00e9neti t\u00e1bl\u00e1k",
       "m": true
@@ -15432,10 +15428,6 @@
       "Translated": "Wingsearch sz\u00e1m\u00e1ra szerkesztve: festett jelenet elt\u00e1vol\u00edtva.",
       "m": true
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": "A k\u00e9pet visszatartjuk, \u00e9s madara megtartja sziluettj\u00e9t, ha a f\u00e1jlt a szkennel\u00e9s ut\u00e1n m\u00f3dos\u00edtott\u00e1k, ha a f\u00e1jlon friss szerz\u0151i jogi jel\u00f6l\u00e9s \u00e1ll, ha oldal\u00e1n olyan licenc szerepel, amelyet ez az oldal m\u00e9g nem tud felt\u00fcntetni, ha oldal\u00e1n az \u00e1ll, hogy a k\u00e9p m\u00e1s madarat mutat, ha a k\u00e9pnek a k\u00e1rty\u00e1ra v\u00e1g\u00e1sa elvesz\u00edten\u00e9 a halv\u00e1ny madarat a pap\u00edrral egy\u00fctt, ha a madarat nem lehet eg\u00e9szben kivenni festett jelenet\u00e9b\u0151l, vagy ha a festett jelenetet m\u00e9g nem t\u00e1vol\u00edtott\u00e1k el.",
-      "m": true
-    },
     "About this text": {
       "Translated": "A sz\u00f6vegr\u0151l",
       "m": true
@@ -16545,9 +16537,6 @@
     "Your results and streak are kept in this browser.": {
       "Translated": null
     },
-    "Draw this bird for Wingsearch?": {
-      "Translated": null
-    },
     "Unofficial fan site": {
       "Translated": null
     },
@@ -16876,6 +16865,60 @@
       "Translated": null
     },
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate files it under this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and its own book also gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card's bird.": {
+      "Translated": null
+    },
+    "Draw this bird?": {
+      "Translated": null
+    },
+    "Wingsearch has no painted picture of this bird.": {
+      "Translated": null
+    },
+    "Your hand-made picture of this bird can be shown on its page, under \"Fan art\", with the name you give, which is public.": {
+      "Translated": null
+    },
+    "Drawn or painted, on paper or on a screen, with no watermark of another site.": {
+      "Translated": null
+    },
+    "One PNG or JPEG, at most 10 MB, 2 wide by 3 tall, at least 900 by 1350 pixels; plain or transparent background; top fifth and bottom quarter clear.": {
+      "Translated": null
+    },
+    "It stays yours under either licence.": {
+      "Translated": null
+    },
+    "CC BY 4.0: anyone may use it, with credit to you.": {
+      "Translated": null
+    },
+    "Wingsearch only: permission to show it on Wingsearch, with credit to you.": {
+      "Translated": null
+    },
+    "You state: \"I made this myself\", \"It is not AI-generated\", \"I'm 13 or over\".": {
+      "Translated": null
+    },
+    "The maintainer reviews it and answers in the public issue. It is shown only after it has passed.": {
+      "Translated": null
+    },
+    "Continue on GitHub": {
+      "Translated": null
+    },
+    "You need a GitHub account.": {
       "Translated": null
     }
   },

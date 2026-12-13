@@ -409,6 +409,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
       + (chose ? 'for a visitor who chose the silhouettes' : 'on a first visit'),
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      // Each page here is shown at its limit, three seconds after it is opened: it waits for the
+      // credit that the test holds back.
+      test.setTimeout(90_000)
       await page.setViewportSize({ width, height })
       if (chose) await returning(context, baseURL, { assetPack: 'silhouette' })
       await page.addInitScript(watchThePage)

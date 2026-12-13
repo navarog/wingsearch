@@ -1,0 +1,1175 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds do not only call to each other. Research found that moving the tail is another way they pass signals between them.",
+   "key_sha256": "0a5034543dd881162bddad2a3fc4d9650a81f2ae923b3717eb3e94169249b062",
+   "note": "The line matches \"other than producing […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lifting the tail might be a way to show rank, by signalling dominance or aggression. It might also be tied to mating.",
+   "key_sha256": "003e0c5c9c47d61b5add9924730550e7a8ada287dbb9819278201c112c632eeb",
+   "note": "The ground's hedge \"could be a […]\" is kept as \"might\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A lifted tail is used as an alarm too: it lets a predator know the bird has spotted it.",
+   "key_sha256": "41c7effa061765d34ddea8a370d0b80c13be9cee487f9857de23cbdd9e672c05",
+   "note": "The line rests on \"used as an […]\". Leaving out \"deterrent\" is an allowed omission.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1838 book says its tail is longer than that of any other of the smaller species of its genus.",
+   "key_sha256": "16ab9b58b1b064d840101aa962198770a2fbb784f3a930116c511ad26afb23df",
+   "note": "Gould's 1838 monograph says \"a more lengthened tail than any other of the smaller species of this genus\", and the line keeps the \"smaller species\" limit.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail feathers are long, with square tips. The upper side is usually brown; underneath, the tail is white with black stripes across it.",
+   "key_sha256": "0e30d53ad2a81c1d0f4d45ecdc911eb6b8b9a0de441507c4358341174c0c3975",
+   "note": "The line rests on \"long square tipped […]\". The \"usually\" is kept and attached to the upper side.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1838 book gives the male six tail feathers that are black at the base, white at the tip and barred with black and white between.",
+   "key_sha256": "37d9707a989c495810066a38d49ba5a2d80bb068d6df03051f5da5763418a6b1",
+   "note": "Gould 1838 says \"the remaining six black at the base and white at the tip, the middle portions of these latter feathers barred with black and white\". The line names six feathers of that kind, not six in all.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 28–30 cm",
+   "key_sha256": "6ebc9e7f513ecb77247fc26ecbe56f524886f1d2133d9bcd09841b4c6fdaca63",
+   "note": "The sentence gives \"measuring 28–30 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 60–78 g",
+   "key_sha256": "08004ee14e294d650c2155088faaf398072e2cdf8bb5ebc487e991b036d93714",
+   "note": "The sentence gives \"weighing 60–78 grams\", and this figure is the range, not the average of 68 g.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is often brightly coloured: his back is a metallic deep green, his lower chest and belly red-orange. The face and throat are black, with a white band across the chest.",
+   "key_sha256": "2c5f957f7873c16625a04d9180dcf641d94c24acb4afe90699d3a349b19bae3b",
+   "note": "\"Often\" is kept from \"Males are often […]\". The colours match \"red-orange lower […]\", \"metallic deep green back\", \"face and throat […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1838 book gives the male a white crescent between green chest and scarlet breast, and a yellow bill.",
+   "key_sha256": "823b57dd4f5aa802f0a8224c75ae6ab4f75a6a373ce35d2d79ee162b6bd0ea9f",
+   "note": "Gould 1838 says \"a white crescent separates the green of the chest from the breast, which ... is scarlet\" and \"bill fine gamboge yellow\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young males look similar. They wear the grown male’s pattern in duller colours (brownish grey, usually), with a white ring round each eye.",
+   "key_sha256": "61360c44647281f24708dd58157f141d6263412fabc2b4c3567a3abb0a230068",
+   "note": "Matches 'Females and immature […]' and 'duller, usually a […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodlands and forests that are semi-arid are its home; there it lives in the lower levels.",
+   "key_sha256": "2359bb6be2c26d67fafc64750db9ca123782198a571078edfd80bea05f434f82",
+   "note": "Restates 'a resident of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry, arid woods are to its liking; humid regions are not.",
+   "key_sha256": "69c9f217a529f42e7afe6d8562e37ef6fb718ab6a0d74cdbd19a6709e643c060",
+   "note": "Matches 'fond of dry […]' and 'not fond of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be met in pine forest, deciduous forest, second-growth forest and around scrub.",
+   "key_sha256": "920f9a35902214aa14238a07b5b1fbe1a3e55934b0d3c87ac2e4ef6fa6a78f2d",
+   "note": "Restates 'pine forests, deciduous […]'; 'can be met' keeps 'can be found'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a home it chooses hillsides close to the edges of cliffs.",
+   "key_sha256": "f37fff17b6b19f1610f28323377b2e05e25b43a517aae6003b93f4ecdf5268dc",
+   "note": "Restates 'chooses to live […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canyons with a cover of waterside (riparian) and edge vegetation are where it is found in Arizona.",
+   "key_sha256": "35747977926c7a512bdca7a9b75e7a9beeff73bc937b8dac821d6aeca1c885ad",
+   "note": "Restates 'In Arizona, they […]'. 'Waterside' is a plain gloss of riparian.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet: figs, grapes, cherries, chokecherry and buckthorn, and also beetles, moths, caterpillars, mantids and grasshoppers.",
+   "key_sha256": "651e6f466e5955885390a9340925140e069e13b65075e7088bcebfa4b6f7fda2",
+   "note": "Lists the same fruits and insects as 'grapes, cherries, figs […]', only in another order.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very occasionally it also preys on small animals with backbones; usually these are lizards.",
+   "key_sha256": "890d020f545d0456b7f424dbfa11637342766cb74bdb8407fb9e4c6f01970dc7",
+   "note": "Keeps both hedges of 'Very occasionally… small vertebrates, usually lizards'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To hunt, it stays on a perch without moving, then jumps into flight.",
+   "key_sha256": "caf7bddba7bc3a9ee0fa3fa390355a46859b052733cad9c5986dc456cb06cfe0",
+   "note": "Restates 'remain motionless on […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get fruit, it hovers over the berries and plucks them.",
+   "key_sha256": "5808378a403449be46789333da79d4ab217b87fadf2384c1dd2cb44b7689aefc",
+   "note": "Restates 'To grab fruits […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "12c60001e647e16f1521f58da436e36f057496ebaa32b54737400df4d048232c",
+   "note": "\"with a typical […]\": the line's \"usually\" keeps the hedge of \"typical\", and the span 2–3 is the sentence's.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it nests: 2–6 m",
+   "key_sha256": "d4d93fb04e91b873b2f1910eaf09cd60b4c87d86727a1355ed0d47c254a055c5",
+   "note": "\"It nests 2 […]\": the number, unit and span match, and the name is what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 17 days",
+   "key_sha256": "01a5aa8136c187dc916a9c9236db248ba057b72c974481353d237db5367e524f",
+   "note": "\"Incubation periods last […]\": the figure and the hedge \"on average\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow hole (a cavity) with no lining; usually the bird chooses an old hole of a flicker.",
+   "key_sha256": "0c55dad55dd3bd03cbfd8fe0789fb74401ad7f31779df165454629bbaccf2399",
+   "note": "\"an unlined shallow […]\": the line keeps \"usually\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two parents take turns to sit on the eggs.",
+   "key_sha256": "eab3c0a5eeb7467a1b25d96458bdfd06e8ae9f22e7ce8a0a36bef84a8bd02297",
+   "note": "\"both parents taking […]\": the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents care for the young and bring them food, usually insects rather than fruit.",
+   "key_sha256": "1e354b105a1323a35ab7c711df6fc6998949d2b9ae83d299135261377057a9f2",
+   "note": "\"both the males […]\" and \"Usually, they would […]\": the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They keep feeding them until a month after the young have fledged.",
+   "key_sha256": "ae88e93f20c800f4d6ea6c1628d6926c006bfb3fff1c5bb71a193de292fbb452",
+   "note": "\"Both parents feed […]\": the line matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird will mix in some chattering notes as well.",
+   "key_sha256": "60238b5bfd392882cc89dc0aa16d7668f5020e33b73a88087f3f051c8ec00b20",
+   "note": "\"The trogon will […]\": the line keeps \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females tend to call less than males do.",
+   "key_sha256": "4bb3f5a3bd659e508d88bdaff461c77b42624bc85891414c08be4c8a85eca649",
+   "note": "\"Males tend to […]\" is restated from the other side, and the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast, yet it is reluctant to fly far.",
+   "key_sha256": "0eaf743d435edefb165217cefcb25f52705cd57f692f8361f615274fd5fed446",
+   "note": "\"Although their flight […]\": \"fly far\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "fly1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it perches upright and keeps still.",
+   "key_sha256": "d0be5b793c87b517ad8ec82304a734978b7a19147d1908c39a61de96903a25cb",
+   "note": "The line matches \"They typically perch […]\" and keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guatemala is filled whole for the book’s “Guatimala”, an older spelling of the name. “About this map” lists what else the book names: Paris, and a group it calls “the Mexican Trogons”. Neither is drawn.",
+   "key_sha256": "5b0812bada2c192088211c451fcd2a703aaf80898cde34a852986ecff951098e",
+   "note": "The book says \"a native of Guatimala\", an older spelling of Guatemala, so Lives is right. The book also names \"Paris\" (where the bird was received from) and \"the Mexican Trogons\", and the map ground lists both as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Central America is its native region. From Guatemala, at the southern end, the range reaches north as far as the mountains of south-east Arizona.",
+   "key_sha256": "68148debce0b5f77601d7bb8525064a3dfd6946ee7f3247b082a12201270e73e",
+   "note": "The grounds say \"native to Central America\" and \"ranging from Guatemala […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates over short distances. Usually it gets no farther north than Arizona, where it spends the breeding season.",
+   "key_sha256": "464b267119851ab259ad9b40c4601d0744e0d1f60160c502448cb0d7eb9f6ed0",
+   "note": "The grounds say \"short distance migrators […]\", and the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Occasionally a vagrant is found in Texas, in its far south-east or its west.",
+   "key_sha256": "96af6bd62e4d9c3358d7f4b075d50ac2ce6882c8d72b208726aac623bc895a1f",
+   "note": "The grounds say \"occasionally found as […]\", and the line keeps \"occasionally\" and both areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List counts the bird as of least concern, and the year given is 2020.",
+   "key_sha256": "b0f9e429472ec3ef271de0fc8f6fc0c1bb355d4c31ae0403062533ef02bb1145",
+   "note": "The grounds say \"according to the […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one state, New Mexico, it is listed as endangered.",
+   "key_sha256": "45e91aa4b143b0c2d65a6774d5cd0e18ed53827c7200ed0b33a48b6dfd3b1648",
+   "note": "The grounds say \"listed as endangered […]\". \"In one state\" names a particular state and does not claim it is the only one.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are falling, yet nothing shows that the bird is threatened or endangered across most of its habitat.",
+   "key_sha256": "8a6dcc85ec52cd78bdc0a15d73b2208ecc74c602114b74e8bae79d8119707504",
+   "note": "The grounds say \"population trends are […]\", and the line keeps \"most\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers to live where conditions favour pine-oak woodland and water nearby, which makes it particularly open to harm from disturbance.",
+   "key_sha256": "fc80a912e14e7435336d3599b77ae65a09d18df7fb401f2816af6118fd494c66",
+   "note": "The grounds say \"prefers to live […]\", and the line keeps \"prefers\" and \"conditions that would favor\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later the adults split their brood: the father takes the young males, the mother the young females.",
+   "key_sha256": "60d8dcef6a4bd10cd1ae3d73e939a4b7046c5e9a47b6f391f8d510071440304a",
+   "note": "The grounds say \"Once that happens […]\", which follows feeding \"until a month […]\", so \"Later\" is carried.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It and the eared quetzal are the two species of trogon found farthest north in the world.",
+   "key_sha256": "d1be145bdcba628c440583270ccb1ab7fe8151af15326feee3b8ce4a7e54037d",
+   "note": "The grounds say \"Along with the […]\". The line says only that, in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1838 book says its bird was received from Paris, the city it had been sent to from “Guatimala” along with several other species.",
+   "key_sha256": "2edebd6dc6cfcd23f027455d3d40ffcd2adc74c3b224fa56fb6032b787de8040",
+   "note": "The book (Gould, 1838) says \"was received from Paris, to which city it was sent from Guatimala in company with several other species\". The line matches the source, its year and its words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, an ornithologist from England, formally described the bird in 1834 from specimens collected in Guatemala. The name he made for it is still in use: Trogon elegans.",
+   "key_sha256": "761d3950ca7720a8ba9b47c9854773ef0eae446e3b66bf0133e8f19e98eba959",
+   "note": "The grounds say \"formally described in […]\" and \"He coined the […]\". The line says nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gould’s book of 1838 heads its account of the bird “Graceful Trogon”.",
+   "key_sha256": "3382bf3b09ff1e41b6f28a1fb1b373a734d36f38fa0c388feff45e31a7bd71cc",
+   "note": "The 1838 book's heading reads \"TROGON ELEGANS. Graceful Trogon.\" The line names the English part of that heading.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A copper shade on the birds’ hind parts gave them their old name.",
+   "key_sha256": "586a78672259c8708ea60e115be9ca20cc520993aa06775b83b0c53f2893d050",
+   "note": "The grounds say \"They get their […]\". \"Hind parts\" is a plain word for \"backsides\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The coppery-tailed trogon and this bird used to be counted as one species.",
+   "key_sha256": "936b950ac43daa36289837cb8deeacc1d2105cdd595bace7c23e4406fb9f036c",
+   "note": "The grounds say \"formerly considered as […]\". That carries \"used to be counted as one species\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1838 book says its nearest relation is a bird which that book calls ambiguus.",
+   "key_sha256": "9a3b9c415bf8385b71b0a0ccd28a86737609b2539186a222cae7f2491e493ef7",
+   "note": "The 1838 book says \"most nearly allied to the bird we have called ambiguus\". The line keeps the book's own name for that bird.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Elegant trogon”, the revision of 28 April 2026: no sentence gives one, and neither does its box. Wikidata, item Q632823, as it stood on 14 November 2026: no wingspan. Gould, 1838, the account of the bird on an unnumbered page: its passages give the total length and no wingspan.",
+   "key_sha256": "51163c49377e3de7cb1d58e7f58f5763e791084207cb4a5250932986f7ea71de",
+   "note": "No sentence, list or box row of the article gives a wingspan. The Wikidata statements hold no P2050, and the book's passages give only \"Total length about 12 inches\"."
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s own figure is about 12 inches.",
+   "key_sha256": "9bf4e2ccd06d16913391f1e9330674e82169ca4171195d5e56dde20f5a885366",
+   "note": "The book says \"Total length about 12 inches\". The note keeps the figure, the unit and the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. Cherries stand for “fruits”, a beetle for “insects”.",
+   "key_sha256": "96c63a9ae0665b0aabaa3baab51d3973bbc286d1e37af944b5b46e81929e9919",
+   "note": "The words \"fruits\" and \"insects\" are Wikipedia's (\"they consume fruits […]\"). The pictures are described as cherries and a scarab beetle, as the note says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Paris”, and the map does not draw it: a city that the bird was sent to, not a place where the book says the bird is found; and no area of the map’s set has that name.",
+   "key_sha256": "22f799b729c376fbec22c3c65a086e6378db78d1c7a0c3dd7a39e05320760780",
+   "note": "The book says the bird 'was received from Paris, to which city it was sent from Guatimala'. Paris is where specimens were sent, not where the bird is found.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Mexican Trogons”, and the map does not draw it: an adjective for a group of trogons whose tails the book compares; the book does not say here that this bird is found in Mexico.",
+   "key_sha256": "ec1e849c9748d86e90abaeaf2e2db3197d3f772b975840e1c1b12a6da0d95d46",
+   "note": "'The lengthened tails of many of the Mexican Trogons' only compares tails across a group. The sentence does not say this bird is found in Mexico.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guatemala is filled from a book of 1838; Arizona, whole, for a sentence of Wikipedia’s, though the first line below speaks of its south-eastern mountains. No land between the two is filled: the lines name none, and “Central America”, a whole region, is not drawn. Texas, where the bird is an occasional vagrant, stays plain; so does New Mexico, named below only for a listing.",
+   "key_sha256": "47c913b19286aba1930994935abe50b0b58fed9b6d25b6afb33c47aeece599be",
+   "note": "The map lists 'Lives: Guatemala, Arizona'. The lines name 'mountains of southeast Arizona', 'occasionally found as […]', and New Mexico only as 'listed as endangered'. No land between Guatemala and Arizona is named, and 'Central America' is not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a native of Guatimala”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bf26386317082f8752b1e35df1c60b2cdc0aadf216d26ba9870f2d3fee0014b5",
+   "note": "'a native of Guatimala' uses an older spelling of Guatemala and says the bird is found there, so 'Lives' fits. In 1838 the name may have stood for a wider land than today's country, but the book's words do name this area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Lives”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c4451bd73789f44076b924d1a2829f1c481ec734ace98475388dfe232d0ae72e",
+   "note": "'In Arizona, they […]…' names Arizona as a place where the bird is, with no hedge. The canyons are only part of the state, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3de372567b34a34385962b241ea14ca974d824cff638ed4158e1da10076df995",
+   "note": "'listed as endangered […]' is a state listing, not a Red List status. The sentence gives no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail",
+   "key_sha256": "207e88f9b543f8b8302674fcd16131a4e1f5b90f861a932a0f2fec6cf0a072ae",
+   "note": "Everything under the title is about the tail: tail movement as communication, tail raising, the 1838 tail-length comparison and the tail feather colours. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4",
+    "look2",
+    "wp:Description/p2/s5",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5f60d0b6943adabf4c322d0dff36f8b06937a25b7bae9fbcf7268b5a49d9f3d6",
+   "note": "'measuring 28–30 […]' is a length, so the row name fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole length in an 1838 book",
+   "key_sha256": "31d93f4aa58ced450254b673f296c90e7f81291c62e17b34ef3680c0ebe8737b",
+   "note": "'Total length about 12 inches' comes from Gould's 1838 monograph. 'Whole length' matches 'Total length', and the figure keeps 'about'.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "53bbcbaf5cb7c354f191a48eceb959e6a602f4d07d335a336c10f3df061819ca",
+   "note": "Under the title stand length, weight and plumage descriptions of males, females and immature males. The title 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "look1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\" and the page shows \"cavity\" under the words \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call, in Wikipedia’s words",
+   "key_sha256": "72199dbaf38e5a9e08b45ba859d7336f8ed5304affe5a1ac09da0d17c07f4eb3",
+   "note": "The source says \"The usual call […]'\". The block quotes those words, so \"usual call\" is the source's own term.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b7df3ddfe2c819802e9b3b0a9eeecebf3174e39b1234fc9a08259fa22d6de1c1",
+   "note": "What stands under the title is the call, the chattering notes and \"Males tend to […]\" (voice), and the fast flight and upright, motionless perching (behaviour). \"Behaviour and voice\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "The male’s tail feathers are long, with square tips. The upper side is usually brown; underneath, the tail is white with black stripes across it.",
+   "key_sha256": "1193251bf1fee1557af8e21130b8eea92c516cf34de4785a0186b94105eb3aab",
+   "note": "The sentence \"their long square […]\" directly follows \"Males are often […]\", so \"Their\" reads as the males. The line also keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "which",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "Guatemala is filled whole for the book’s “Guatimala”, an older spelling of the name. “About this map” lists what else the book names: Paris, and a group it calls “the Mexican Trogons”. Neither is drawn.",
+   "key_sha256": "569d5cb2e3d13adf6529b1107332e5a82a5be27c2636d50888417edea536a30e",
+   "note": "The map grounds give \"Lives: Guatemala\" for \"a native of Guatimala\" and \"Named in the book, not drawn: Paris; the Mexican Trogons\". The line reports exactly these, and the book does name Paris and \"the Mexican Trogons\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "Central America is its native region.",
+   "key_sha256": "7e1197b3c2c4d4f8f76cc41e44e065627ba2f572ba4ee616620a2e8e55ce5f68",
+   "note": "The article says the bird \"is native to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "650",
+   "verdict": "true",
+   "line": "An 1838 book calls the bird a native of “Guatimala”, a country it finds rich beyond measure in animals, a large share of them not yet described by science.",
+   "key_sha256": "6e5a5aabc4b85a3181493accb27ebed554afb47a7721e6ee3b0a822527e7408f",
+   "note": "Gould 1838 writes \"a native of Guatimala, a country rich beyond measure in zoological stores ... a large proportion are yet to be characterized by the scientific\". The line paraphrases this faithfully, and the book and year match the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "650",
+   "verdict": "true",
+   "line": "Guatemala is filled from a book of 1838. Central America, which Wikipedia’s article gives as the bird’s native region (the first line below), is not drawn as a whole.",
+   "key_sha256": "7100044e419d1a481ccba8c4cbc343579d5884033135d9132440797d28fad838",
+   "note": "The map grounds show only \"Lives: Guatemala\", drawn from Gould 1838 (\"a native of Guatimala\"). Central America, the article's \"native to Central America\", is not drawn as a whole.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "650",
+   "verdict": "true",
+   "line": "The tail",
+   "key_sha256": "bf654ae8eaa6a09ee55ae97ccd042b740367e2adb4cbee95dd359ca9847614a5",
+   "note": "Every statement under the title concerns the tail: tail movement as communication, tail raising, the 1838 book's \"more lengthened tail\", the tail feathers, and the six tail feathers. The title \"The tail\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4",
+    "look2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book says its tail is longer than that of any other of the smaller species of its genus.",
+   "key_sha256": "1134ad50ce1648cce9511a5954d0e0bee119f8d63503630ba10faf7f47f73da4",
+   "note": "Gould 1838: elegans possesses \"a more lengthened tail than any other of the smaller species of this genus\". The line keeps the limit to the smaller species.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book gives the male six tail feathers that are black at the base, white at the tip and barred with black and white between.",
+   "key_sha256": "a7ea740e983e6b979271cd884ae7c4d0964e642def71fb202f94fc2a59cf904b",
+   "note": "Under \"Male\": \"the remaining six black at the base and white at the tip, the middle portions of these latter feathers barred with black and white\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book gives the male a white crescent between green chest and scarlet breast, and a yellow bill.",
+   "key_sha256": "7f2d31289c48fc2985a72810211541288913d1de4ed0971345c53172ad7e32b8",
+   "note": "Under \"Male\": \"a white crescent separates the green of the chest from the breast, which ... is scarlet\" and \"bill fine gamboge yellow\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "which",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Guatemala is filled whole for the book’s “Guatimala”, an older spelling of the name. “About this map” lists what else the book names: Paris, and a group it calls “the Mexican Trogons”. Neither is drawn.",
+   "key_sha256": "6aff1f4f544ae89606e0b03a90bf77b160a8d562848aee86dee95d34c7451840",
+   "note": "The legend fills Guatemala for \"a native of Guatimala\", the whole land as T4 and T5 rule. The map's text reads \"Named in the book, not drawn: Paris; the Mexican Trogons\", and the book names both. The grounds do not show the heading \"About this map\" itself, but what the line says it lists matches.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book calls the bird a native of “Guatimala”, a country it finds rich beyond measure in animals, a large share of them not yet described by science.",
+   "key_sha256": "993398ce8794cb79dd7a1a51bd67d5877460d54518ce9980bd9ef2ba29e6f4ac",
+   "note": "\"a native of Guatimala, a country rich beyond measure in zoological stores ... a large proportion are yet to be characterized by the scientific\". The line only uses plainer words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book says its bird was received from Paris, the city it had been sent to from “Guatimala” along with several other species.",
+   "key_sha256": "ca16cc7ca5ddb10a6a2361b16c3b1f765209d57e09a09d48116dc9c6c38d06ee",
+   "note": "\"received from Paris, to which city it was sent from Guatimala in company with several other species\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Gould’s book of 1838 heads its account of the bird “Graceful Trogon”.",
+   "key_sha256": "8667f1746b7632adee14edf215e14a4bc93af9aec2143e0dfff5dcc6b0720051",
+   "note": "The heading reads \"TROGON ELEGANS. Graceful Trogon.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1838 book says its nearest relation is a bird which that book calls ambiguus.",
+   "key_sha256": "bee8e86e71b54bee746335e219f201d4e71dfd36d35961c79e25605022f09419",
+   "note": "\"most nearly allied to the bird we have called ambiguus\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book’s own figure is about 12 inches.",
+   "key_sha256": "1dbf7cd541fb0aa41e3aadc30b83e0a675be95655f44273260a9311f43bbc9e9",
+   "note": "The book gives \"Total length about 12 inches\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “Paris”, and the map does not draw it: a city that the bird was sent to, not a place where the book says the bird is found; and no area of the map’s set has that name.",
+   "key_sha256": "90d1dd25a7d5aa7555f6ea87f4159cd119d6725464c2f12fb76cdabb6ead9da0",
+   "note": "The book says the bird \"was received from Paris, to which city it was sent from Guatimala\", so Paris is a city the bird was sent to, not a place where it is found. The map's set of names is not among the grounds, but Paris is named only as a city. Per T1, leaving it undrawn goes against no ruling.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “the Mexican Trogons”, and the map does not draw it: an adjective for a group of trogons whose tails the book compares; the book does not say here that this bird is found in Mexico.",
+   "key_sha256": "3bc61268d9dd674e793bc54686498b4a1359d7745cf2a1828c5de570ebac3b7e",
+   "note": "The book uses \"the Mexican Trogons\" only as a group whose lengthened tails it compares with elegans's tail. It does not say there that this bird lives in Mexico, so leaving it undrawn is correctly described.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Guatemala is filled from a book of 1838. Central America, which Wikipedia’s article gives as the bird’s native region (the first line below), is not drawn as a whole.",
+   "key_sha256": "e789719116c48a080495046c7b0c46be3c788a6a6b4fd785f85083659d9b5eef",
+   "note": "The map fills only Guatemala, from Gould 1838's \"a native of Guatimala\", and the article does say \"native to Central America\". The line correctly states that Central America is not drawn as a whole; by T1 the line is not at fault because the map could have drawn T12's reading (not the owner's ruling) otherwise.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4003",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a native of Guatimala”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "947599f90a4e4d5ac768526852941324842a294c20b8484689187607c86bce0c",
+   "note": "\"a native of Guatimala\" names Guatemala by an older spelling and says the bird is found there, which carries \"Lives\". Filling it whole follows T4 and T5.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The tail",
+   "key_sha256": "7b9406b24e269081c69acc19834488f43a62fa7a8ca0ca1b15f03a398ae9ddec",
+   "note": "Every line under the title speaks of the tail: tail movement as communication, tail raising, its length in Gould 1838, and the tail feathers' colour and barring. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4",
+    "look2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s5",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Whole length in an 1838 book",
+   "key_sha256": "4935b119c82255c4699779af820141fb657c157611ae6c7d750581f6d7a4e5b5",
+   "note": "\"Total length about 12 inches\" in Gould's 1838 monograph is a whole length from an 1838 book, so the row name fits.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Trogon elegans",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "385687509fe137f1a3c1d0185c6a3c8f487f9079630c90542211572548434f0c",
+   "note": "The part holds the length, the weight and the plumage of males, females and immature males, which is size and look. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "look1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  }
+ ]
+}

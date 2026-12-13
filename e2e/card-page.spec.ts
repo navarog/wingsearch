@@ -21,8 +21,8 @@ const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
 const MOORHEN = { id: 88, name: 'Common Moorhen' }
 // A short column of text beside the card: its bonus cards stand right under the card and its links.
 const WOODCOCK = { id: 13, name: 'American Woodcock' }
-// One of the three birds the site has no species links for.
-const PIPIT = { id: 264, name: 'Australasian Pipit' }
+// The one bird the site has no species links for: its card does not say which species of a split it is.
+const WREN = { id: 672, name: 'Rufous-Naped Wren' }
 // The card the page was looked at on when its power stood on it twice.
 const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
 const BOOBY_POWER = 'Draw 3 bonus cards, then discard 2. You may discard bonus cards you did not draw this turn.'
@@ -653,7 +653,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
     const links = await holdBack(page, '**/assets/data/species/*.json')
     const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
 
-    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [PIPIT] : [])]) {
+    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [WREN] : [])]) {
       const held = { symbols: card !== WOODCOCK, fonts: card !== KINGFISHER }
       if (held.symbols) symbols.hold()
       if (held.fonts) fonts.hold()
@@ -705,7 +705,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
 
       links.letGo()
       await shown(page, card)
-      if (card === PIPIT) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
+      if (card === WREN) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
       else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
       await page.waitForLoadState('networkidle')
       await twoFrames(page)
@@ -717,7 +717,7 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       // The power in words is the last tile of the card in words, which stood open through all of
       // the above. Its symbols are symbols of the sheet and were waited for with the rest, so the
       // tile is whole on the page that is shown and stays where it is.
-      if (card === KINGFISHER || card === PIPIT) await expectPowerTileWhole(page, card.name)
+      if (card === KINGFISHER || card === WREN) await expectPowerTileWhole(page, card.name)
     }
   })
 }

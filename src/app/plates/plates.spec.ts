@@ -22,6 +22,7 @@ import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
+  NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
@@ -517,7 +518,8 @@ describe('historical plates', () => {
     // A credit says what is not known of its plate, or is so of it and has to be said: its notes,
     // each in one sentence, last and in the credit's order. A made-up credit of each kind: the
     // plate's page names another bird, the scan ends before the bird does, the female was told by
-    // her plumage, and the print's own line on its maker could not be read for certain.
+    // her plumage, the print's own line on its maker could not be read for certain, and the four
+    // ways a name is tied where the plate letters another name than the card's.
     describe('the notes of a credit', () => {
       const another: PlateNote = { kind: 'another-bird', bird: 'Kangaroo Island Emu (Dromaius baudinianus)' }
       const cut: PlateNote = { kind: 'scan-cuts-figure', part: 'the tip of the tail' }
@@ -561,6 +563,90 @@ describe('historical plates', () => {
 
         expect(creditLine(undated)).toBe('Ben Example · A Made-Up Book of Marsh Birds · year not known')
         expect(groundFacts(undated, english)).toEqual([])
+      })
+
+      // How a name is tied, where the plate letters another name than the card's: one sentence a
+      // kind, which says the lettered name and what ties it to the card's bird, and nothing more.
+      describe('how a name is tied', () => {
+        const listed: PlateNote = { kind: 'name-tie-list', name: 'Ardea minor' }
+        const paged: PlateNote = { kind: 'name-tie-page', name: 'Ardea minor' }
+        const filed: PlateNote = { kind: 'name-tie-category', name: 'Ardea minor' }
+        const booked: PlateNote = { kind: 'name-tie-book', name: 'Ardea minor' }
+        const unlettered: PlateNote = { kind: 'name-tie-unlettered', name: 'Ardea minor' }
+        const into = (text: string, translated: string, note: PlateNote) =>
+          groundFacts(noted(note), words => words === text ? translated : words)
+        const tied = {
+          list: 'The plate letters this bird Ardea minor, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
+          page: 'The plate letters this bird Ardea minor, and the page of this plate gives it this card\'s scientific name.',
+          category: 'The plate letters this bird Ardea minor, and the page of this plate files it under this card\'s bird.',
+          book: 'The plate letters this bird Ardea minor, and its own book also gives it this card\'s scientific name.',
+          unlettered: 'The plate bears no name. Its book names the bird Ardea minor, which Wikispecies, written by volunteers, '
+            + 'lists for this card\'s bird.',
+        }
+
+        it('says which name the plate letters and that a list of names that volunteers write ties it to the card\'s bird', () => {
+          expect(groundFacts(noted(listed), english)).toEqual([tied.list])
+        })
+
+        it('says which name the plate letters and that the plate\'s own page gives the card\'s scientific name', () => {
+          expect(groundFacts(noted(paged), english)).toEqual([tied.page])
+        })
+
+        it('says of a tie that rests on a category what the page does, and no more', () => {
+          expect(groundFacts(noted(filed), english)).toEqual([tied.category])
+          // The page files the plate under the card's bird: that is what the note quotes, and what the sentence says.
+          expect(groundFacts(noted(filed), english)[0]).toContain('files it under this card\'s bird')
+          // It does not say what the stronger kind says, that the page gives the card's scientific name.
+          expect(groundFacts(noted(filed), english)[0]).not.toContain('scientific name')
+          // No kind's sentence says "only": what else a page says of its plate is not a note's to speak of.
+          for (const sentence of [tied.list, tied.page, tied.category, tied.book]) expect(sentence).not.toContain('only')
+        })
+
+        it('says which name the plate letters and that the plate\'s own book gives the card\'s scientific name', () => {
+          expect(groundFacts(noted(booked), english)).toEqual([tied.book])
+        })
+
+        it('says of a plate that letters no name that it letters none, which name its book gives and what ties that name', () => {
+          expect(groundFacts(noted(unlettered), english)).toEqual([tied.unlettered])
+          expect(groundFacts(noted(unlettered), english)[0]).toMatch(/^The plate bears no name\. /)
+          // Every other kind says which name the plate letters.
+          for (const sentence of [tied.list, tied.page, tied.category, tied.book])
+            expect(sentence).toMatch(/^The plate letters this bird Ardea minor, /)
+          expect(into(NOTE_NAME_TIE_UNLETTERED, 'Die Tafel trägt keinen Namen; ihr Buch nennt den Vogel {name}.', unlettered))
+            .toEqual(['Die Tafel trägt keinen Namen; ihr Buch nennt den Vogel Ardea minor.'])
+          expect(into(NOTE_NAME_TIE_UNLETTERED, 'Die Tafel trägt keinen Namen.', unlettered)).toEqual([tied.unlettered])
+        })
+
+        it('prints the lettered name as the record has it, whatever is in it', () => {
+          expect(groundFacts(noted({ kind: 'name-tie-page', name: '$& $1' }), english))
+            .toEqual(['The plate letters this bird $& $1, and the page of this plate gives it this card\'s scientific name.'])
+        })
+
+        it('says it last, after the ground\'s own sentences, and beside the other notes in the credit\'s order', () => {
+          expect(groundFacts({ ...noted(cut, listed), rights: 'none' }, english))
+            .toEqual(['The source states no rights in its record of the book.', says.cut, tied.list])
+          expect(groundFacts(noted(booked, cut), english)).toEqual([tied.book, says.cut])
+        })
+
+        it('puts the name where a language wants it, uses no translation that lost the place, and says when it is English', () => {
+          expect(into(NOTE_NAME_TIE_LIST, 'Wikispecies führt {name}, den Namen auf der Tafel, als Namen dieses Vogels.', listed))
+            .toEqual(['Wikispecies führt Ardea minor, den Namen auf der Tafel, als Namen dieses Vogels.'])
+          expect(into(NOTE_NAME_TIE_LIST, 'Wikispecies führt den Namen der Tafel.', listed)).toEqual([tied.list])
+          expect(into(NOTE_NAME_TIE_PAGE, 'Die Seite der Tafel nennt für {name} den Namen der Karte.', paged))
+            .toEqual(['Die Seite der Tafel nennt für Ardea minor den Namen der Karte.'])
+          expect(into(NOTE_NAME_TIE_PAGE, 'Die Seite der Tafel nennt den Namen der Karte.', paged)).toEqual([tied.page])
+          expect(into(NOTE_NAME_TIE_CATEGORY, 'Nur eine Kategorie verbindet {name} mit dem Vogel der Karte.', filed))
+            .toEqual(['Nur eine Kategorie verbindet Ardea minor mit dem Vogel der Karte.'])
+          expect(into(NOTE_NAME_TIE_CATEGORY, 'Nur eine Kategorie verbindet die Tafel mit dem Vogel.', filed)).toEqual([tied.category])
+          expect(into(NOTE_NAME_TIE_BOOK, 'Das Buch der Tafel nennt {name} und den Namen der Karte.', booked))
+            .toEqual(['Das Buch der Tafel nennt Ardea minor und den Namen der Karte.'])
+          expect(into(NOTE_NAME_TIE_BOOK, '{name} und {name}.', booked)).toEqual([tied.book])
+          const german = (words: string) => words === NOTE_NAME_TIE_CATEGORY ? 'Nur eine Kategorie verbindet {name} mit dem Vogel.' : words
+          expect(shownGroundFacts(noted(filed, listed), german, true)).toEqual([
+            { words: 'Nur eine Kategorie verbindet Ardea minor mit dem Vogel.', english: false },
+            { words: tied.list, english: true },
+          ])
+        })
       })
 
       it('says every note, after everything else and in the credit\'s order', () => {
@@ -757,7 +843,8 @@ describe('historical plates', () => {
       // as many sentences more as it has notes with a sentence.
       for (const id of Object.keys(credits).filter(key => credits[key].notes)) {
         const kinds = credits[id].notes.map(note => note.kind)
-        const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'maker-unsure', 'year-not-known']
+        const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'maker-unsure', 'year-not-known',
+          'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

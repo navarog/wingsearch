@@ -1,0 +1,1310 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A vocal hawk, and a fairly small one for a bird of prey. Where it lives, it is often the commonest raptor.",
+   "key_sha256": "0218bdc3a2faed76a794457417adfc32043ce6fba5f675a8af6d44bb656ef348",
+   "note": "'relatively small bird […]' are carried, and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 31–41 cm",
+   "key_sha256": "8f26616af5a55f02e4ec9ae2d102e14942a677d3fef504780ab0e2da9621c5b6",
+   "note": "'is 31–41 […]': the number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 250–300 g",
+   "key_sha256": "c8875974297c57822eff3b22e26da1b3ced1dace2cd271a8b54fa0f828cf07ec",
+   "note": "'weighs 250–300 g': the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book tells of the Brazilian birds it calls Asturina nattereri. It reports Prince Max. of Neuweid: this hawk was one of the commonest birds of prey in every province of Brazil he visited.",
+   "key_sha256": "cb58219317fbeeb218c44cec7310563dff26009e0a48fb5ef4e54769226af960",
+   "note": "'one of the commonest birds of prey in all the provinces of Brazil which he visited' under the heading 'ASTURINA NATTERERI', in Exotic Ornithology, 1869. The kind of source and the year are right.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "sz1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are similar, except in size: he is about 20% smaller than she is.",
+   "key_sha256": "ef40c9cf7129b4c97ed91dfa8a17b9292c36bb120c3c61ca37ca82fa9914e9b6",
+   "note": "'Males are about […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most subspecies the tail is crossed by four or five bars of grey, and the underparts and the lower part of the breast have brown and white barring.",
+   "key_sha256": "366bdd77cc216386a7b62419f75d1d5db3e159ff33f78254335aa2b873575b68",
+   "note": "'In most subspecies […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly brown or mainly grey, depending on the subspecies. Twelve are usually recognised, and their plumage differs a good deal.",
+   "key_sha256": "922c157902111133a311c07c2569e8aa1fe43756390d0a425a89bcdafc8e229a",
+   "note": "'mainly brown or grey' depending on subspecies; 'Twelve subspecies are […]', with 'significant plumage variation'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has whitish or yellow eyes. A young one is browner, and often has a white stripe over the eye and dark streaks running down the upper breast.",
+   "key_sha256": "0dbc8323652c4adf2166973eae5577a944231b518d496c7672c58c627c4e5a87",
+   "note": "'eyes of adult […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1869 book counts the Brazilian birds as a species apart, Asturina nattereri. It says they may easily be told from the Guianan bird by the rich rufous colour underneath, above all on flanks and thighs.",
+   "key_sha256": "b49c150920e21deaf58fc38b60158b9173e57d0dede783947703d2fd7ba8e558",
+   "note": "The book names 'the present species' after Natterer, who collected it in 'Southern and Inner Brazil'. It also says the Barra do Rio Negro specimens from Brazil are 'more probably referable to the true A. magnirostris', so 'the Brazilian birds' as a whole says more than the book. The distinguishing words ('rich rufous colouring of the under-surface, particularly of the flanks and thighs') match.",
+   "rests_on": [
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is well suited to most kinds of country within its range. Dense rainforest may be the one exception.",
+   "key_sha256": "ab488bd309cb2d588ff2b8f8aca8368550dd286a2089a71f1a979555df454833",
+   "note": "'With the possible […].' The line keeps the hedge with 'may be'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book says the Brazilian birds it calls Asturina nattereri appear to frequent most parts of the country that are varied with bushes, woods and roads.",
+   "key_sha256": "be31cfeffa0e29e07c1c47ab0972ca54c7b0a4d7829dd41c73ea238093799a7e",
+   "note": "The 1869 book (Sclater and Salvin, Exotic Ornithology) says of Asturina nattereri that it 'appears to frequent most such parts of the country as are varied with bushes, woods and roads'. Its account of Prince Max.'s Brazilian provinces places the bird in Brazil.",
+   "rests_on": [
+    "food2",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It reports from Prince Max. of Neuweid that those Brazilian birds, its Asturina nattereri, were met with in open districts as well as in forests.",
+   "key_sha256": "5b8c2fcd2043dd618172c837b7e2b6d352011ebc7aecf239e1a542fdd3a7d12c",
+   "note": "The book says 'Prince Max. of Neuweid, tells us this Hawk ... was met with in the open districts as well as in the forests' of the provinces of Brazil.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats small mammals, squamates and insects. Among the mammals are young common marmosets and other small monkeys like them, and those it hunts quite often.",
+   "key_sha256": "55b2f71b598ce03db199b87d57ee6684d6a5e7befea707e268448b1c602daf77",
+   "note": "The source says the diet 'consists mainly […]'. The hedge 'mainly' is kept as 'Mostly'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes small birds as well, though the white-tailed hawk and the aplomado falcon take them far more often than it does.",
+   "key_sha256": "7b1cc971ae391b99edf9898166c4d8523074712e7da49dc416095d6a6c75de58",
+   "note": "The source says 'It will also […]' the white-tailed hawk or the aplomado falcon. The line keeps this comparison.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book, on the Brazilian birds it calls Asturina nattereri: in the crop Prince Max. usually found grasshoppers, and the remains of birds, mice and other small mammals.",
+   "key_sha256": "fa21271d7ece13d4c928d6b6435270c5a19295cafcbb4f9c0e0584e440ede694",
+   "note": "The book's words are 'In its crop Prince Max. usually found grasshoppers, and the remains of birds, mice, and other small mammals'. The 1869 date and the name Asturina nattereri match the grounds.",
+   "rests_on": [
+    "habitat1",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "a97e91f5af419b9413718854dd073cbab41ad4673ba73fad72c0cb30ffeb84ad",
+   "note": "The source says 'The clutch of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 37 days",
+   "key_sha256": "6c5b9f78bd1cc0700a19c65bce27347223c399870d4267fb95fb9f307282f6b2",
+   "note": "The source says 'incubated for around […]'. The hedge is kept as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is bulky, made of sticks and lined with leaves, and sits in a tree near its top.",
+   "key_sha256": "2066592f2f2984c671c03a609058653ba9313692ff16cd27db6879b68b155a27",
+   "note": "The source says 'The bulky stick […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs starts once the first egg has been laid.",
+   "key_sha256": "31a365ec373b87c399b8329ed8b0fa255f3df28de2b8d68c7fcb7cd3dddc87d1",
+   "note": "The source says incubation is 'beginning after the […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It regularly uses “still hunting”: it waits patiently for prey on a perch, then drops or glides down from its high place to catch it.",
+   "key_sha256": "42969ce75dceaccdf270bdafca1c641ad55b5b27d7602e026dc6402c5ae380f4",
+   "note": "The first ground speaks of 'still hunting' while 'patiently waiting […]'. Dropping or gliding 'from an elevated position' is said only of 'perch hunting', and the grounds do not say the two methods are the same, so the line's 'on a perch' and its joining of them is unsupported.",
+   "rests_on": [
+    "wp:Hunting/p1/s1",
+    "wp:Hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most tries made this way succeed, though how well its hunting goes depends on the habitat.",
+   "key_sha256": "a3cebcaae532deac3f8896c290df729254a4b00153ffcebdbef869f9911d0c23",
+   "note": "The grounds say \"most attempts are […]\" and that hunting \"varies in […]\". The line keeps both points.",
+   "rests_on": [
+    "wp:Hunting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book says the Brazilian birds, its Asturina nattereri, may often be seen perched on a branch of a moderately sized tree, watching for prey.",
+   "key_sha256": "0a193b915f41deddc082270130533557d3ac50138ae596446bccd530604d7aa4",
+   "note": "The book's \"may be often seen perched on the branch of a moderately sized tree, watching for its prey\" is kept with its hedge. The Brazilian setting rests on the same page's \"all the provinces of Brazil\", and the 1869 book and its Asturina nattereri match the grounds.",
+   "rests_on": [
+    "food2",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a squeak: piercing, and very high in pitch.",
+   "key_sha256": "b82af179218d017f99ba1b0dd8afe2d8a272858b7b60b692247ceb6394004bcd",
+   "note": "This rewords \"a very high […]\".",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1869 book reports that the flight and cry of the Brazilian birds, its Asturina nattereri, are stated to resemble the European Buzzard’s.",
+   "key_sha256": "162fcdb2b68e8c176acc034a3ccba3efa9a49e6f08186a118a46f29547f15328",
+   "note": "The book's \"are stated to resemble those of the European Buzzard\" is kept with its hedge. The Brazilian birds rest on Natterer's specimens from \"Southern and Inner Brazil\".",
+   "rests_on": [
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often soars, yet it does not hover. On the wing its rather long tail and its wings, short out of proportion, mark it out.",
+   "key_sha256": "dee77f8540c93ec30001fea54834e5deb43861bc4322fda2aff711d750903ace",
+   "note": "\"frequently soars, but […]\" and \"relatively long tail […] ... are distinctive\" are only put in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book speaks of its southern and inner parts. Barra do Rio Negro is not drawn: the book thinks the birds from there more probably the true magnirostris, not its Asturina nattereri.",
+   "key_sha256": "6771161ada9dbd4abd5ca314c688d913dd6c0f4f98f2cddb61121887d664c587",
+   "note": "The legend fills all of Brazil for \"various parts of Southern and Inner Brazil\". Barra do Rio Negro is not drawn because those specimens are \"more probably referable to the true A. magnirostris\", and the line keeps that hedge.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from Mexico and Central America over most of that part of South America which lies east of the Andes.",
+   "key_sha256": "1cfc0dda2a0069c282331dd6fe8ad9706a99413a4e9e784ecf0af97175f3c8c2",
+   "note": "This follows \"from Mexico through […]\", and keeps \"most\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South America it lives from the Caribbean coast in the north down to the north-east of Argentina.",
+   "key_sha256": "712b19f83520bb91e2ec10e60404b7e25a69af16e9cffcbb2637ecdfd8ba3e6b",
+   "note": "This follows \"from the northern […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Vagrants turn up in Texas now and then.",
+   "key_sha256": "83b0c283a1cc24374e5ab3684c95800337614905ab69138b65016700941108d3",
+   "note": "\"Vagrants are occasionally […]\": \"now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it common all through its range.",
+   "key_sha256": "81087c01102e385b05ca7961349b16f5f6fd53a60f5fda6229f72eaf6a6ccaa8",
+   "note": "The article says \"The roadside hawk […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has become a town bird too. In various cities of its range it is possibly the hawk seen most, or perhaps just the easiest to notice.",
+   "key_sha256": "ca409c1d4c47eae7dee23622cb74edea3ad0e8759b8030fdc46fd5ad8eb78543",
+   "note": "The source says \"is also become […]\". Both hedges, \"possibly\" and \"perhaps\", are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rupornis, the name of its genus, is put together from Ancient Greek words for “dirt” or “filth” and for “bird”.",
+   "key_sha256": "a4778218e6d6c42e2ddc0f570da69912646929a16b9aa2e12b2dcbfe37e721db",
+   "note": "The source says \"combines the Ancient […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At nesting time it gets aggressive: it has been recorded attacking people who passed near the nest.",
+   "key_sha256": "a86a80a1452b29c3d39cab45273902b314cfbf75b3c6185dbc9e4c6a27a607e2",
+   "note": "The source says \"it becomes aggressive […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mixed-species flocks that it meets while it hunts in open cerrado country are not especially wary of it. They keep an eye on it, but hold it hardly more of a danger than the tiny American kestrel.",
+   "key_sha256": "c098a9bf156b160ed01f51297e4bb994c900c7c1b752d4ab2a578eb950d1ca8e",
+   "note": "The source says \"not particularly wary […]\". The line keeps this with plainer words and leaves out only the \"lest\" clause.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788, under the name Falco magnirostris.",
+   "key_sha256": "e3c18de5997d2e7aaa2a34be87862655c038658a0a19304bb5c9808b5f762004",
+   "note": "The source says \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word magnirostris joins the Latin for “great” with a word for “billed”, and its beak is indeed rather large.",
+   "key_sha256": "f6890546bb6d9b5c02439ff6456f96685a3f7889fbfe9071607e920f4540a31d",
+   "note": "The source says \"Latin magnus meaning […]\\\"\" and \"its beak is […]\". The line's \"rather large\" keeps that hedge.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now it is usually put in Rupornis and not in Buteo. Johann Jakob Kaup introduced that genus in 1844, and this hawk is its only species.",
+   "key_sha256": "c8117889afc61ff7c46beaabd120a92299987e3a70da079092156cbcf5822b5e",
+   "note": "The source says \"now usually placed […]\" and \"the only species […] ... Johann Jakob Kaup\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1869 book by P. L. Sclater and Osbert Salvin heads its account “Asturina nattereri (Natterer’s Buzzard-Hawk)”: its name for the birds of Brazil. The two writers held them a species apart from the Guianan bird, for which they kept the name magnirostris.",
+   "key_sha256": "6df47fe58a6c5922f6c4800d6024e37cd3957322fa031c0cd404465dd021d0f7",
+   "note": "The heading, the 1869 date and \"must therefore be retained for the Guianan representative\" are carried. But \"its name for the birds of Brazil\" says more than the book: it puts the Barra do Rio Negro specimens, which are in Brazil, under \"the true A. magnirostris\", and places its own species only in \"Southern and Inner Brazil\".",
+   "rests_on": [
+    "H:s",
+    "size21",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The two writers say they called the Brazilian bird nattereri after the naturalist who first appreciated how the two species differ.",
+   "key_sha256": "5285abbda517f235579df7649dab54cdd79b54bed011fcf75256783a8fc49815",
+   "note": "\"call the present bird nattereri, after the illustrious Naturalist who first appreciated the differences between the two species\" carries the naming. But \"the Brazilian bird\" can be read as all birds of Brazil, while the book gives the Rio Negro (Brazil) birds to \"the true A. magnirostris\".",
+   "rests_on": [
+    "voice3",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Roadside hawk”, the revision of 29 November 2026: no sentence, list or caption gives one. Wikidata, item Q426708, as it stood on 14 November 2026: none. Sclater and Salvin, 1869, pp. 173–174: none in the passages held.",
+   "key_sha256": "3deb9b13bd9ec570feb47c84d8563c9dab8343899e72ab658699d1fe832bc10a",
+   "note": "The article gives only a length (\"31–41 cm\") and a weight, with no wingspan in its sentences, lists, captions or box. The Wikidata item has no P2050 statement, and the book passages give no figures."
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Roadside hawk”, the revision of 29 November 2026: no sentence speaks of either. Wikidata, item Q426708, as it stood on 14 November 2026: the status alone. Sclater and Salvin, 1869, pp. 173–174: nothing on either in the passages held.",
+   "key_sha256": "d3fd2d60b2f8cca582ddb7ebd4467d1893222aff463f24a21b6f4a42b32f2a44",
+   "note": "No sentence, list or box row speaks of a threat to the bird or of a trend in its numbers. \"Hardly more of […]\" is about the hawk as a threat to feeding flocks, and \"Least Concern\" is a status. Wikidata holds only the status on this, and the book passages say nothing of either."
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a rat for “small mammals”.",
+   "key_sha256": "ffdc34e93990271396fc80e85491e7b7734d087085fcd578734fccee40426fe8",
+   "note": "The pictures are a scarab beetle under \"insects\" and a small rodent under \"small mammals\", both marked as stand-ins. A beetle is an insect and a rat is a small mammal, so the line says no more than that.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the specimens referred to as obtained by him at Barra do Rio Negro are more probably referable to the true A. magnirostris”, and the map does not draw it: the book refers the birds from that place more probably to the true magnirostris, not to the species of its account, and no area of the map’s set has the place’s name.",
+   "key_sha256": "9f43de9086ac66ac9acf0af2b2f0311a75e5f83417707061fbff263d85919deb",
+   "note": "The book says the Barra do Rio Negro specimens \"are more probably referable to the true A. magnirostris\", not to the nattereri of its account. The line keeps the hedge \"more probably\", and the grounds show no map area by that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. The other lands are filled for sentences of Wikipedia’s, each whole, though the sentences mean less: of South America most of what lies east of the Andes, of Argentina the north-east. Texas is not filled: only vagrants are found there. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "d78d1c344a8853854ac404d43f6365d4b839b7278357c4d3808248e6a64c802c",
+   "note": "Brazil rests on \"Southern and Inner Brazil\" (1869), and the other fills match the map's list and the Wikipedia sentences. The line itself says those sentences mean less (\"most of ... east of the Andes\", \"northeastern parts of Argentina\"), Texas is only for \"Vagrants\", and Europe appears only in \"European Buzzard\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Natterer collected a large number of this species in various parts of Southern and Inner Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a70947b98d8298f329a67d6eb4516d590329ad8e4efd4ca33f38759a499501c5",
+   "note": "\"Natterer collected a large number of this species in various parts of Southern and Inner Brazil\" names Brazil as a place where the bird is found, which carries Lives. The book means only parts of Brazil, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f75679252600a68d966ee2cade6daf08f79a46ea412abaa4d65013c90938254b",
+   "note": "\"Common throughout its […]\" puts Mexico inside the range, so the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f9074983940b16ca314e6adc8e5bb8c0667035e3c6320900797929a1188b6a5",
+   "note": "The range runs \"through Central America\", and the bird is said to be common throughout it. No hedge is put on Central America, so all seven lands carry Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Colombia”, “Venezuela”, “Guyana”, “Suriname”, “French Guiana”, “Ecuador (main part)”, “Peru”, “Bolivia”, “Paraguay” and “Uruguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “most of South […]”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "089dc1c09e584a9608ce060a3501b8f3ad093bf651e5af09a451b2997ceeb399",
+   "note": "The sentence names only \"most of South […]\" and none of these countries. With \"most of\", it does not say that any one of them, such as Ecuador or Peru, holds the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “northeastern parts of Argentina”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3b538e8fc1b52b2515e3c94b95af6509f5f7bd605f2866a3a58f001d924f1c93",
+   "note": "\"It is found […]\" includes north-eastern Argentina in where it is found. The sentence means only the north-east of the country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Often the commonest bird of prey",
+   "key_sha256": "3c9b1539749c96fe2243d421074a15b6a6cfe2655720cc0347a85dd92f6e1736",
+   "note": "The source says \"often the most […]\", and the title drops \"in its range\". It can be read as a wider claim, though the line under it says \"Where it lives\"; the book says only \"one of the commonest\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "47487dfdadc676f3350261b0a530b39f0576b265835e4d58a7c1995480865c52",
+   "note": "Everything under the title is about size or look: 'Males are about […]', the brown or grey plumage, the grey tail bars, the whitish or yellow eyes, the browner juveniles, and the 1869 book's 'rich rufous colouring of the under-surface'. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints 'nest: platform', and the line only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1869 book counts the Brazilian birds it calls Asturina nattereri as a species apart. It says they may easily be told from the Guianan bird by the rich rufous colour underneath, above all on flanks and thighs.",
+   "key_sha256": "04e4ccab18e6ae8c4d60408153677dc602fdc169d74eec4c6177eae0bd93f785",
+   "note": "The book says 'the present species may be easily distinguished' from 'the Guianan representative' 'by the rich rufous colouring of the under-surface, particularly of the flanks and thighs'. It also speaks of 'the two species', which carries 'a species apart'.",
+   "rests_on": [
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It reports from Prince Max. of Neuweid that the Brazilian birds it calls Asturina nattereri were met with in open districts as well as in forests.",
+   "key_sha256": "1823d24e61efa9f8082fc90a25fa4f0ae40c337f2d4c93280284dbc1e0788b7a",
+   "note": "The grounds say Prince Max. of Neuweid tells that this Hawk 'was met with in the open districts as well as in the forests', under the heading ASTURINA NATTERERI.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It regularly uses “still hunting”, waiting patiently for prey. When it hunts from a perch, it drops or glides down from its high place to catch its prey.",
+   "key_sha256": "1594a4f7597da1afd761d800cb0bc158df8e831f00d93c8a473b5c9ca828e7d1",
+   "note": "The grounds say they 'regularly hunt using […]'. They also say that while perch hunting […]'.",
+   "rests_on": [
+    "wp:Hunting/p1/s1",
+    "wp:Hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1869 book says the Brazilian birds it calls Asturina nattereri may often be seen perched on a branch of a moderately sized tree, watching for prey.",
+   "key_sha256": "ed5e4c4b9b0d6f1374b9ba213c200500e2bcfe45f4bf65502c14c8ec81f99b25",
+   "note": "The book says it 'may be often seen perched on the branch of a moderately sized tree, watching for its prey'. The hedge 'may be often' is kept.",
+   "rests_on": [
+    "food2",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1869 book reports that the flight and cry of the Brazilian birds it calls Asturina nattereri are stated to resemble the European Buzzard’s.",
+   "key_sha256": "7039ad127b478ad55fd19409e193b0f6a9ca36c26950162867e69ce26f88c68a",
+   "note": "The book says 'The flight and cry of this bird are stated to resemble those of the European Buzzard'. The line keeps 'stated to'.",
+   "rests_on": [
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book speaks of its southern and inner parts. Barra do Rio Negro is not drawn: the book thinks the birds from there more probably the true magnirostris, not its Asturina nattereri.",
+   "key_sha256": "0d866d6f68a5fa45a3a0e8b46bc72c3d00e2035a51e1c8f5d3bb0cc69f51652c",
+   "note": "The book's words are 'various parts of Southern and Inner Brazil', and the map's legend fills Brazil. The book says the Barra do Rio Negro specimens 'are more probably referable to the true A. magnirostris', and the map lists them as not drawn.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1869 book by P. L. Sclater and Osbert Salvin heads its account “Asturina nattereri (Natterer’s Buzzard-Hawk)”. The two writers gave that name to birds from southern and inner Brazil, which they held a species apart from the Guianan bird; for that one they kept the name magnirostris.",
+   "key_sha256": "bb0f5ffcf18cb4eb7d34c8e08b95a8685ed86d19734162595c04af542fd72c98",
+   "note": "The book's heading is 'ASTURINA NATTERERI. (NATTERER'S BUZZARD-HAWK)'. It says the name magnirostris 'must therefore be retained for the Guianan representative', speaks of 'the two species', and says Natterer collected 'in various parts of Southern and Inner Brazil'.",
+   "rests_on": [
+    "H:s",
+    "size21",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The two writers say they called the Brazilian birds of their account nattereri after the naturalist who first appreciated how the two species differ.",
+   "key_sha256": "ca51cdfe291fa72b589ae8672229c15b0685616d302209e7c5783dd4181a0dec",
+   "note": "The book says they chose 'to call the present bird nattereri, after the illustrious Naturalist who first appreciated the differences between the two species'.",
+   "rests_on": [
+    "voice3",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Texas is not filled: only vagrants are found there. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "00150b46f4e0cdec6df01d3b13e5b7b58ba8f649fcbb64a25abb587b57876518",
+   "note": "Each claim matches its grounds: 'Southern and Inner Brazil' from the 1869 book; 'from Mexico through […]', which names no single South American land; 'northeastern parts of Argentina'; 'Vagrants are occasionally […]'; Barra do Rio Negro birds 'more probably referable to the true A. magnirostris'; and Europe named only in 'European Buzzard'.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often the commonest raptor where it lives",
+   "key_sha256": "91ccc769126210ca5b17628800f7c8472cf428c216f766916f08a015252b3f24",
+   "note": "Wikipedia says 'This vocal species […]'. The label keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "adc4f70d8544df80548ee7596301934f4397d6c1ae7e087494ea3dcba56abd12",
+   "note": "The title fits what stands under it. 'Size' is carried by 'Males are about […]', and it gives no measurements that the grounds lack. 'Look' is carried by the plumage, eye-colour and juvenile lines and by the 1869 book's 'rich rufous colouring of the under-surface'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book speaks of its southern and inner parts. Barra do Rio Negro, which it also names, is not drawn.",
+   "key_sha256": "9e1c99da6d006dcc22269d1095bf1ae24e6dcc6919d3509071c7a74c79f9e8e4",
+   "note": "The legend fills all of Brazil for the book's words \"various parts of Southern and Inner Brazil\". The map's rule lists Barra do Rio Negro as \"Named in the book, not drawn\", so the line describes both correctly.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its range starts in Mexico and runs on through Central America into South America.",
+   "key_sha256": "1e3d490c7fcc177dcd5897207346067cb9c90f39a47855df9e7516abe6c3187b",
+   "note": "The sentence says \"from Mexico through […]\". The line drops \"most\" and \"east of the Andes\" but claims no more than the sentence, so it only leaves things out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Texas is not filled: only vagrants are found there. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "f1beea5f99c8afc6ce4e8ae9ad8746bcf294dd054c6e39b53553c955738781f6",
+   "note": "Each claim matches its grounds. The book's \"this species\" under ASTURINA NATTERERI gives Southern and Inner Brazil, and the map lists seven Central American lands. Argentina's sentence says \"northeastern parts\", Texas has only \"Vagrants ... occasionally\", and the Barra do Rio Negro birds are \"more probably referable to the true A. magnirostris\". \"European Buzzard\" is another bird's name.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ea6d2e71cca0c22a0a4cc245eacc2aa975ad4b1db2a68b5a2a551b4631e96767",
+   "note": "The row stands over \"31–41 cm\", which the sentence gives as the hawk's length: \"31–41 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "How much of South America, in Wikipedia’s words",
+   "key_sha256": "f7904cb26808e9aa932c49316517413bbca0267105636d5c4067ea61d729ebfa",
+   "note": "The label stands over \"most of South […]\", which is Wikipedia's own wording of how much of South America the range covers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Guiana is not filled: the book names it as the home of the other bird, from which it tells its Brazilian one apart. Texas is not filled: only vagrants are found there. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "decc181b3cd6852ada9cedda236cc21c2427cb0237107a79d6e91ddd9aea6e1f",
+   "note": "Most of the note matches its grounds: the book's \"Southern and Inner Brazil\" for Asturina nattereri, the \"Guianan representative\" it tells its bird apart from, Barra do Rio Negro as \"more probably referable to the true A. magnirostris\", and \"European Buzzard\" as Europe standing only in a name. The Wikipedia sentences give Mexico, Central America (seven lands on the map) and \"northeastern parts of Argentina\". But \"only vagrants are found there\" adds an \"only\" and drops the hedge of \"Vagrants are occasionally […]\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Guiana is not filled: the book names it as the home of the other bird, from which it tells its Brazilian one apart. Texas is not filled: vagrants turn up there now and then. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "b4f079abbe30a01f55eb408263908eeafb695fd64106eb61b36cc0d0f28f2b1c",
+   "note": "Each claim matches the grounds and the map. The book says “Natterer collected a large number of this species in various parts of Southern and Inner Brazil”, it sets apart “the Guianan representative”, it thinks the Barra do Rio Negro specimens “more probably referable to the true A. magnirostris”, and “European” stands only in “the European Buzzard”. The map fills Brazil, Mexico, seven Central American lands and Argentina, whose sentence says only “northeastern parts”; Texas has only “Vagrants are occasionally found”.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Guiana is not filled: the book names it as the home of the other bird, which it tells apart from the one of its account. Texas is not filled: vagrants turn up there now and then. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "e1df9b0bf97c76166057a47c29fbc438197c74aef547a834903277d76cfc7f01",
+   "note": "Each claim matches its grounds: the 1869 book's \"Southern and Inner Brazil\" for Asturina nattereri; Mexico and the seven Central American lands on the map's list; and \"the northeastern parts […]\". The rest also holds: \"most of South […]\" names no single land, the \"Guianan representative\" is the bird told apart, \"Vagrants are occasionally […]\", Barra do Rio Negro is \"more probably referable to the true A. magnirostris\", and Europe stands only in \"European Buzzard\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book tells of the Brazilian birds it calls Asturina nattereri. It reports Prince Max. of Neuweid: this hawk was one of the commonest birds of prey in every province of Brazil he visited.",
+   "key_sha256": "32b9826fb8ff801265291e07161a57826104c6779a534bae227281b83b863029",
+   "note": "The book says \"one of the commonest birds of prey in all the provinces of Brazil which he visited\", under the heading ASTURINA NATTERERI; the line keeps \"which he visited\".",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "look3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book counts the Brazilian birds it calls Asturina nattereri as a species apart. It says they may easily be told from the Guianan bird by the rich rufous colour underneath, above all on flanks and thighs.",
+   "key_sha256": "92b8cd4c0fde986d53551d8ff9317d5e9d5e97dc4efd2e4583b69c74914435ba",
+   "note": "Grounds: \"may be easily distinguished by the rich rufous colouring of the under-surface, particularly of the flanks and thighs\" from \"the Guianan representative\". \"The differences between the two species\" carries \"a species apart\".",
+   "rests_on": [
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book says the Brazilian birds it calls Asturina nattereri appear to frequent most parts of the country that are varied with bushes, woods and roads.",
+   "key_sha256": "144297536487da571bac0e3300f1e857494652d3cfd237d60f48fd4aa4376420",
+   "note": "The line keeps the hedge of \"It appears to frequent most such parts of the country as are varied with bushes, woods and roads\". Brazil rests on Prince Max.'s provinces of Brazil.",
+   "rests_on": [
+    "food2",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "It reports from Prince Max. of Neuweid that the Brazilian birds it calls Asturina nattereri were met with in open districts as well as in forests.",
+   "key_sha256": "83b783f537c0d8638ebf52a28c9e863bbc7f7bda54f0dbcb21aaae6621cf2337",
+   "note": "Grounds: \"was met with in the open districts as well as in the forests\", reported from Prince Max. of Neuweid.",
+   "rests_on": [
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book, on the Brazilian birds it calls Asturina nattereri: in the crop Prince Max. usually found grasshoppers, and the remains of birds, mice and other small mammals.",
+   "key_sha256": "a7a4e0b82fbfbf30992b9e666f3c6b4377820e277cc275aaf4abe5bcd015f2f9",
+   "note": "Grounds: \"In its crop Prince Max. usually found grasshoppers, and the remains of birds, mice, and other small mammals\". \"Usually\" is kept.",
+   "rests_on": [
+    "habitat1",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book says the Brazilian birds it calls Asturina nattereri may often be seen perched on a branch of a moderately sized tree, watching for prey.",
+   "key_sha256": "0866c57f5f5b88567e64e8724b2fa18e3dbc455250afabf940481b5077a7300e",
+   "note": "Grounds: \"may be often seen perched on the branch of a moderately sized tree, watching for its prey\". The hedge is kept.",
+   "rests_on": [
+    "food2",
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book reports that the flight and cry of the Brazilian birds it calls Asturina nattereri are stated to resemble the European Buzzard’s.",
+   "key_sha256": "55e901ec3069d589620f06d5e0c91679927919f9e79974ea8c33be8e4b304098",
+   "note": "Grounds: \"The flight and cry of this bird are stated to resemble those of the European Buzzard\". The line keeps \"stated\".",
+   "rests_on": [
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "which",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book speaks of its southern and inner parts. Barra do Rio Negro, which it also names, is not drawn.",
+   "key_sha256": "2676769665b71373464e6ce66e9769f063f55a76f71d73bdad333d0004283455",
+   "note": "The map fills Brazil whole for \"various parts of Southern and Inner Brazil\", as T5, T6 and T12 allow, and the line says so. Barra do Rio Negro stands under \"Named in the book, not drawn\", which the line reports correctly.",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1869 book by P. L. Sclater and Osbert Salvin heads its account “Asturina nattereri (Natterer’s Buzzard-Hawk)”. The two writers gave that name to birds from southern and inner Brazil, which they held a species apart from the Guianan bird; for that one they kept the name magnirostris.",
+   "key_sha256": "3965548a219e1bc51b89e240c23ca522a661c3a64298247acf2d143f3b8a2255",
+   "note": "The heading, \"The name magnirostris must therefore be retained for the Guianan representative\", \"the differences between the two species\" and Natterer's specimens from \"Southern and Inner Brazil\" carry the line. It reads as birds named from there, not as a limit of the range.",
+   "rests_on": [
+    "H:s",
+    "size21",
+    "range1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The two writers say they called the Brazilian birds of their account nattereri after the naturalist who first appreciated how the two species differ.",
+   "key_sha256": "7199fda151eb6c1cbb88c2ec7f77fb81b6b7dfd5475b01954aae1af75ca7aef7",
+   "note": "Grounds: \"call the present bird nattereri, after the illustrious Naturalist who first appreciated the differences between the two species\".",
+   "rests_on": [
+    "voice3",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “the specimens referred to as obtained by him at Barra do Rio Negro are more probably referable to the true A. magnirostris”, and the map does not draw it: the book refers the birds from that place more probably to the true magnirostris, not to the species of its account, and no area of the map’s set has the place’s name.",
+   "key_sha256": "ad136f96932284018414e3e048111982c5099b4d0b003ccf1369609df29fe4da",
+   "note": "The book says the Barra do Rio Negro specimens are \"more probably referable to the true A. magnirostris\", not to its nattereri, and the line keeps the hedge. No area of the map's set is named Barra do Rio Negro.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Brazil is filled whole from a book of 1869, whose words are “Southern and Inner Brazil”, said of the Brazilian birds it calls Asturina nattereri. Mexico, seven lands of Central America and Argentina are filled for sentences of Wikipedia’s, each whole, though Argentina’s sentence names only its north-east. The rest of South America is not filled: the sentence that gives the bird most of the continent east of the Andes names no single land of it. Guiana is not filled: the book names it as the home of the other bird, which it tells apart from the one of its account. Texas is not filled: vagrants turn up there now and then. Barra do Rio Negro is not drawn: the book thinks its birds more probably of another species. Europe, which stands only in another bird’s name, is not filled.",
+   "key_sha256": "791cf60576029ac43349e1155425ee018e467b957cc82d22060be578ff88256a",
+   "note": "Each claim matches its grounds: Brazil from the 1869 book's \"Southern and Inner Brazil\"; Mexico from the range sentence; the seven Central American lands by T12, a writers' reading the owner has not ruled, which I judged by all the same; Argentina filled whole while its sentence names only \"northeastern parts\", as T11 allows when the line says which. The Guianan bird is told apart as the other species, Texas has only vagrants (\"occasionally\"), Barra do Rio Negro is \"more probably\" another species, and Europe appears only in \"European Buzzard\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3",
+    "voice2",
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4003",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Natterer collected a large number of this species in various parts of Southern and Inner Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ee480f232cc038426c1380d49869435100e1b98caade98b6fb92b2148e353a8",
+   "note": "The book says Natterer \"collected a large number of this species in various parts of Southern and Inner Brazil\", so it names Brazil as a place where the bird is found. The book means only parts of Brazil, which is no fault under the rule (T11), and T9 does not apply because the article does not count a Brazilian bird apart.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Often the commonest raptor where it lives",
+   "key_sha256": "0b595bf6dc683230f82f880536080f554157d27e97b0a4b519c9c3a7b33f1c07",
+   "note": "\"This vocal species […]\" carries the title, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Rupornis magnirostris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "15c5a644fbae481af5321b0d451592396a6f1e2fc4fdec968ce500da97117ac1",
+   "note": "The section's grounds cover both size (\"Males are about […]\") and plumage and eye colour, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s4",
+    "size21",
+    "H:s",
+    "range1",
+    "voice3"
+   ]
+  }
+ ]
+}

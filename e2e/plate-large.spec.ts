@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, searchBox, tiles, firstPage } from './fixtures'
+import { asShownBeforeItsCredit, roomForALateCredit } from './credit-room'
 import { LISTED } from './languages-today'
 import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo, shows } from './open-page'
@@ -290,7 +291,10 @@ for (const dpr of [1, 1.25, 1.5, 2, 3]) {
 // where a browser puts a symbol of the card on its pixels, which is nothing of the plate's. The one
 // thing that differs is the line "Upscaled for Wingsearch" under an upscaled picture, with what
 // stands after it in the credit; where the plate has a column of its own the room held for the
-// credit takes the line, and what is under the column does not move.
+// credit takes the line, and what is under the column does not move. A page holds that room where
+// it had to be shown before its credit came, and these pages are laid out so (credit-room.ts): a
+// page that is shown with its credit holds none under a plate that something follows
+// (credits-gap.spec.ts), and what follows such a plate stands lower by the line.
 for (const [width, height, dpr] of [[1280, 800, 2], [1000, 800, 1.5], [1440, 900, 3], [390, 844, 3]]) {
   test.describe(`a window ${width}x${height} with ${dpr} device pixels to a CSS pixel`, () => {
     test.use({ deviceScaleFactor: dpr })
@@ -303,6 +307,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [1000, 800, 1.5], [1440, 900
       for (const id of SHOWN) {
         const kind = kindOf(id)
         await openPlate(page, id)
+        await asShownBeforeItsCredit(page)
         // Read from the top of the page, both times: the bar stays at the window's top, so its place in the
         // sheet goes with how far the page is scrolled, and a credit that is a line shorter ends the page sooner.
         const fromTheTop = () => page.locator('.card-page').evaluate(scroller => {
@@ -422,6 +427,8 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
           return route.abort('internetdisconnected')
         })
         await openCard(page, id)
+        // With the credit's room held, as on a page that was shown before its credit came: the room takes the line of an upscaled picture.
+        await asShownBeforeItsCredit(page)
         await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
         await expect.poll(() => drawnFrom(page), `card ${id}: the file the plate is drawn from`)
           .toMatch(new RegExp(`/assets/cards/birds-plates/${id}\\.webp$`))
@@ -437,6 +444,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
         // The same page once the larger picture can be had: the bird is where it was, and so is everything around the plate.
         await page.unroute(LARGER)
         await openPlate(page, id)
+        await asShownBeforeItsCredit(page)
         expect(await drawnFrom(page)).toMatch(LARGER)
         await fromTheTop()
         const withIt = await everything(page, BOXES[id])
@@ -685,9 +693,11 @@ for (const id of ON_PAPER) {
         expect(requests.filter(url => LARGER.test(url)).length, `card ${id}: requests for a larger picture from ${dpr} device pixel(s)`)
           .toBe(dense ? 1 : 0)
         // What says it: the plate with its credit is one thing that no sheet ends in, and on paper
-        // the room that a screen holds under the credit is not held.
+        // the room that a screen holds under the credit is not held. A screen holds it on a page that
+        // had to be shown before its credit came, which the page is told to be for this look.
         const figure = pagePlate(page).locator('figure')
         expect(await figure.evaluate(whole => getComputedStyle(whole).breakInside), `card ${id}: the plate with its credit`).toBe('avoid')
+        await asShownBeforeItsCredit(page)
         const room = () => figure.locator('figcaption').evaluate(caption => getComputedStyle(caption).minHeight)
         expect(await room(), `card ${id}: the room held under the credit on a screen where the plate has a column`).not.toBe('0px')
         await page.emulateMedia({ media: 'print' })
@@ -1098,12 +1108,14 @@ test.describe('a window with two device pixels to a CSS pixel', () => {
       let window = 0
       const look = async (id: number, language: string) => {
         const column = COLUMNS[window][2]
-        const at = await credit(page).evaluate(caption => ({
-          held: parseFloat(getComputedStyle(caption).minHeight),
+        // The room as a page holds it that had to be shown before its credit came (credit-room.ts).
+        const lateRoom = await roomForALateCredit(page)
+        const at = await credit(page).evaluate((caption, held) => ({
+          held,
           taken: caption.getBoundingClientRect().height,
           lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - caption.getBoundingClientRect().top,
           column: caption.getBoundingClientRect().width,
-        }))
+        }), lateRoom)
         expect(at.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
         expect(at.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
         if (at.taken > at.held + 0.5 || at.lines > at.held + 0.5)

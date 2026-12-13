@@ -1,30 +1,41 @@
-@if (onDaily()) {
-  <!-- Birdle, the daily puzzle (src/app/daily). Its code is fetched when the page is opened, so until it
-  arrives there is nothing to draw but the room for it. -->
-  @if (dailyPage(); as page) {
-    <ng-container *ngComponentOutlet="page" />
-  } @else {
-    <div class="daily-wait" role="status">
-      @if (dailyFailed()) {
-        <!-- The space after the sentence is written here: between two elements a line break is no space. -->
-        <span [appWords]="dailyWords.failed" after=" "></span>
-        <button type="button" (click)="loadDaily()" [appWords]="dailyWords.retry"></button>
-      }
-    </div>
-  }
-} @else {
-  <!-- The band at the page's head: the site's name, the logo's bird and the doors to the parts of
-  the site. The door "Cards" is the band's own; the other doors are made here and handed to it. The
-  rules door is first: it opens and closes the rules question page's dialog and has to hear of an
-  address before the list does (see RulingFinderLinkComponent). -->
-  <app-site-band>
+<!-- The page's first screen: the band, and under it on Birdle the puzzle. On the list this box
+holds the band alone and lays nothing out; on Birdle it is at least as tall as the window, so the
+footer begins at the window's foot or under it (app.component.scss). -->
+<div class="first-screen" [class.of-puzzle]="onDaily()">
+  <!-- The band at the page's head, once, above the list and above the puzzle alike: the site's
+  name, the logo's bird and the doors to the parts of the site. The door "Cards" is the band's own;
+  the other doors are made here and handed to it. The rules door is first: it opens and closes the
+  rules question page's dialog and has to hear of an address before the list does (see
+  RulingFinderLinkComponent). The band and Birdle's door are told whether the page is the puzzle's,
+  which says which door is the page a visitor is on. -->
+  <app-site-band [puzzle]="onDaily()">
     <!-- Drawn only while the site has that page (store/rules-page.ts): without it there is no door and no gap. -->
     @if (hasRulesPage) {
       <app-ruling-finder-link></app-ruling-finder-link>
     }
-    <app-daily-link></app-daily-link>
+    <app-daily-link [current]="onDaily()"></app-daily-link>
   </app-site-band>
 
+  @if (onDaily()) {
+    <!-- Birdle, the daily puzzle (src/app/daily). Its code is fetched when the page is opened, so until
+    it arrives there is nothing to draw but the room for it, which is the room the puzzle then has. -->
+    <div class="puzzle-room">
+      @if (dailyPage(); as page) {
+        <ng-container *ngComponentOutlet="page" />
+      } @else {
+        <div class="daily-wait" role="status">
+          @if (dailyFailed()) {
+            <!-- The space after the sentence is written here: between two elements a line break is no space. -->
+            <span [appWords]="dailyWords.failed" after=" "></span>
+            <button type="button" (click)="loadDaily()" [appWords]="dailyWords.retry"></button>
+          }
+        </div>
+      }
+    </div>
+  }
+</div>
+
+@if (!onDaily()) {
   <!-- The search form draws the search row, the row under it and the filters, and lays out what is
   handed to it here: the list, beside the filters or under the row. -->
   <app-search #form>

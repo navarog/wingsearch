@@ -13246,10 +13246,6 @@
       "Translated": "K\u0101rts v\u0101rdos",
       "m": true
     },
-    "All cards": {
-      "Translated": "Visas k\u0101rtis",
-      "m": true
-    },
     "Historical plates": {
       "Translated": "V\u0113sturiskie att\u0113li",
       "m": true
@@ -14398,10 +14394,6 @@
       "Translated": "Redi\u0123\u0113ts vietnei Wingsearch: gleznot\u0101 aina no\u0146emta.",
       "m": true
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": "Att\u0113ls netiek r\u0101d\u012bts, un putns paliek ar savu siluetu, ja: fails p\u0113c sken\u0113\u0161anas ir main\u012bts; failam ir jauns autorties\u012bbu pazi\u0146ojums; lap\u0101 nor\u0101d\u012bta licence, ko \u0161\u012b vietne v\u0113l nevar atz\u012bm\u0113t; lap\u0101 teikts, ka att\u0113l\u0101 redzams cits putns; grie\u017eot att\u0113lu kartei, z\u016bd b\u0101ls putns kop\u0101 ar pap\u012bru; putnu nevar iz\u0146emt no gleznot\u0101s ainas veselu; vai gleznot\u0101 aina v\u0113l nav no\u0146emta.",
-      "m": true
-    },
     "About this text": {
       "Translated": "Par \u0161o tekstu",
       "m": true
@@ -15511,9 +15503,6 @@
     "Your results and streak are kept in this browser.": {
       "Translated": null
     },
-    "Draw this bird for Wingsearch?": {
-      "Translated": null
-    },
     "Unofficial fan site": {
       "Translated": null
     },
@@ -15842,6 +15831,60 @@
       "Translated": null
     },
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and the page of this plate files it under this card's bird.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and its own book also gives it this card's scientific name.": {
+      "Translated": null
+    },
+    "The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card's bird.": {
+      "Translated": null
+    },
+    "Draw this bird?": {
+      "Translated": null
+    },
+    "Wingsearch has no painted picture of this bird.": {
+      "Translated": null
+    },
+    "Your hand-made picture of this bird can be shown on its page, under \"Fan art\", with the name you give, which is public.": {
+      "Translated": null
+    },
+    "Drawn or painted, on paper or on a screen, with no watermark of another site.": {
+      "Translated": null
+    },
+    "One PNG or JPEG, at most 10 MB, 2 wide by 3 tall, at least 900 by 1350 pixels; plain or transparent background; top fifth and bottom quarter clear.": {
+      "Translated": null
+    },
+    "It stays yours under either licence.": {
+      "Translated": null
+    },
+    "CC BY 4.0: anyone may use it, with credit to you.": {
+      "Translated": null
+    },
+    "Wingsearch only: permission to show it on Wingsearch, with credit to you.": {
+      "Translated": null
+    },
+    "You state: \"I made this myself\", \"It is not AI-generated\", \"I'm 13 or over\".": {
+      "Translated": null
+    },
+    "The maintainer reviews it and answers in the public issue. It is shown only after it has passed.": {
+      "Translated": null
+    },
+    "Continue on GitHub": {
+      "Translated": null
+    },
+    "You need a GitHub account.": {
       "Translated": null
     }
   },

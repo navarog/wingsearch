@@ -87,6 +87,19 @@ and the import holds the box to touching the edge the note names. The import rea
 this script reads the size of the fetched scan from the file's own header: the edge the box
 touches is then an edge of the scan as it was fetched, and not of a size somebody typed.
 
+A note can say how a name is tied, where the plate letters another name than the card's (answered
+on 12 December 2026). Its quotes are looked up like every note's: on the page Wikispecies has for the
+card's bird, on the file's own page, or in a text of the plate's own book. One kind says that only
+a category of the file's page ties the plate to the card's bird ("name-tie-category"), and for that
+kind words that stand somewhere on the page are not enough: each quoted category has to be one of
+the categories the fetched page is filed under, whole, as the list at the page's foot names them.
+The other kind of a file's own page says that the page's own words give the plate the card's
+scientific name ("name-tie-page"), and for that kind the words the note quotes from a field of the
+page have to stand on the fetched page outside its categories and outside its two lists of the
+pages that use the file: a name that the page has only as a category it is filed under, or as the
+title of a page that shows the file, is no word of the page's own, whatever field the record
+types for it.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -125,6 +138,31 @@ def page_words(raw):
     page = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page)
     tooltips = re.findall(r'(?is)\stitle="([^"]*)"', page)
     return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', page) + ' ' + ' '.join(tooltips))
+
+
+def categories(raw):
+    """The categories a file page of Wikimedia Commons is filed under, as the list at the page's foot names them.
+    The hidden ones, which are the site's own housekeeping, are in another list and are left out."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    block = re.search(r'(?s)<div id="mw-normal-catlinks"[^>]*>(.*?)</div>', raw.decode('utf-8', 'replace'))
+    if not block:
+        return []
+    # A category is named by the words of its link: the link's title says the same for a category that has a page,
+    # and adds "(page does not exist)" for one that has none, which is no part of the category's name.
+    links = re.findall(r'(?s)<a\b[^>]*\btitle="Category:[^"]*"[^>]*>(.*?)</a>', block.group(1))
+    return [html.unescape(re.sub(r'<[^>]+>', '', shown)).strip() for shown in links]
+
+
+def own_words(raw):
+    """A file page of Wikimedia Commons without what the site lists about the file: the links to categories (the lists
+    at the page's foot and every other link to a category, each with its words and its tooltip) and the two lists of
+    the pages that use the file, on Wikimedia Commons and on other wikis. What is left are the page's own words."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    page = re.sub(r'(?is)<a\b[^>]*\btitle="Category:[^"]*"[^>]*>.*?</a>', ' ', raw.decode('utf-8', 'replace'))
+    page = re.sub(r'(?is)<div id=[\'"]mw-imagepage-section-(?:linkstoimage|globalusage)[\'"].*?</div>', ' ', page)
+    return page.encode('utf-8')
 
 
 def versions(raw):
@@ -343,6 +381,48 @@ def main():
                                 f'{said}: the edge the figure\'s box touches is an edge of the scan as it was fetched '
                                 f'({record["fetched"]["rendition"]["address"]})')
 
+    # A note that says that only a category of the file's page ties the plate to the card's bird quotes the category,
+    # and each quoted category is one the fetched page is filed under, whole: not words that stand somewhere on it.
+    filed = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-category':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            if path is None:
+                continue    # the missing file is named above
+            under = categories(path.read_bytes())
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict):
+                    continue
+                filed += 1
+                if entry.get('words') not in under:
+                    problems.append(f'{key} notes (name-tie-category): {entry.get("words")!r} is no category the fetched page is filed under '
+                                    f'({"; ".join(under) or "it names none"}): the note says that a category ties the plate to the card\'s bird, '
+                                    f'and quotes the category as the page names it ({record["fetched"]["page"]["address"]})')
+
+    # A note that says that the file's own page gives the plate the card's scientific name quotes words of a field of
+    # that page, and those words stand on the fetched page outside its categories and its lists of the pages that use
+    # the file: a name that the page has only as a category is what the other kind of note is for, and the title of a
+    # page that shows the file is no word of this page, whatever field the record types beside the words.
+    own_quotes = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-page':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            if path is None:
+                continue    # the missing file is named above
+            outside = squash(page_words(own_words(path.read_bytes())))
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or 'in' in entry or 'on' in entry or entry.get('field') == 'category':
+                    continue
+                own_quotes += 1
+                if squash(str(entry.get('words', ''))) not in outside:
+                    problems.append(f'{key} notes (name-tie-page): {entry.get("words")!r} stands on the fetched page only among its categories and the '
+                                    f'titles of the pages that use the file, or not at all: the note says that the page\'s own words give the card\'s scientific name; where only a '
+                                    f'category of the page gives it, the note is "name-tie-category" ({record["fetched"]["page"]["address"]})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -505,7 +585,9 @@ def main():
           f'{embedded_quoted} rows of embedded data that records quote are rows of the tables on their pages; {copyright_rows} rows of those '
           f'tables speak of a copyright, and each is quoted by its record or is of a plate that is held back. '
           f'{histories} file histories list the number of versions their records say.'
-          + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else ''))
+          + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
+          + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
+          + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else ''))
 
 
 if __name__ == '__main__':
