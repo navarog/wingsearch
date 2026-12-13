@@ -159,7 +159,7 @@ describe('DailyPageComponent in another language', () => {
 
   it('marks what the language lacks on the board, and nothing it has', () => {
     open()
-    for (const selector of ['.back', '.what', '.number', '.open-help', '.open-stats', 'label[for=daily-guess]', '.count', '.start',
+    for (const selector of ['.what', '.number', '.open-help', '.open-stats', 'label[for=daily-guess]', '.count', '.start',
       '#daily-legend-title'])
       expect(english(one(selector))).withContext(selector).toBe(true)
     expect(all('.side app-daily-legend li').map(english)).toEqual([true, true, true, true, true])

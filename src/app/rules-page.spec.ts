@@ -126,8 +126,9 @@ describe('the rules question page behind its flag', () => {
             expect(box.left).withContext(`door ${at}`).toBeCloseTo(boxes[at - 1].right, 0)
           }
         }
-        // The band is the first thing of the page, above the search form, and the form holds the list.
-        expect(Array.from(el.children, child => child.tagName.toLowerCase()).slice(0, 2)).toEqual(['app-site-band', 'app-search'])
+        // The band is the first thing of the page, in the box of the page's first screen, above the search form, and the form holds the list.
+        expect(Array.from(el.children, child => child.tagName.toLowerCase()).slice(0, 2)).toEqual(['div', 'app-search'])
+        expect(Array.from(el.firstElementChild.children, child => child.tagName.toLowerCase())).toEqual(['app-site-band'])
         expect(el.querySelector('app-search > app-display')).not.toBeNull()
       })
 

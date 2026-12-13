@@ -21,6 +21,12 @@
     color: var(--ws-on-band);
 }
 
+// On Birdle nothing of the band's colour follows the band, as the search row does on the list: the
+// band ends under its doors, with as much room under them as it has over them.
+.band.ends {
+    padding-bottom: 6px;
+}
+
 .band-in {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -132,6 +138,10 @@
 @media (min-width: 700px) {
     .band {
         padding: 14px 20px 0;
+    }
+
+    .band.ends {
+        padding-bottom: var(--ws-s2);
     }
 }
 

@@ -1,0 +1,208 @@
+@use 'daily';
+
+// The guess box of the puzzle's page: a part of the page's stylesheet in a file of its own, so that
+// neither is past the size at which the build warns about a component's stylesheet.
+
+// The guess box stays at the top of the screen while the rows scroll under it, so on a phone it is
+// in reach with the keyboard open. A new row is added right under it; where the page was scrolled
+// past that place, the page brings the row back into sight (`showNewestRow`). It stands on the
+// page's ground, as the list's search field stands on the band, and is as opaque: the rows go
+// under it, and the line at its foot is where they go.
+.guess {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: var(--ws-s2) 0 var(--ws-s3);
+    border-bottom: 2px solid var(--ws-line);
+    background: var(--ws-ground);
+
+    label {
+        display: block;
+        padding: 0 var(--ws-s4) 2px;
+        font-size: var(--ws-t-fine);
+        font-weight: 600;
+        line-height: 1.4;
+        color: var(--ws-ink-2);
+    }
+}
+
+// The field's pill, as the list's search field has it: the look's edge round the look's surface,
+// with the button that guesses at its end.
+.field {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--ws-s1);
+    box-sizing: border-box;
+    height: 54px;
+    padding: 0 2px 0 14px;
+    border: 3px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-surface);
+
+    // With the keyboard in the field the bar itself says so, and no second line is drawn inside
+    // it. The bar's edge takes the ring's colour and is 2px heavier, grown inward as a shadow
+    // without a blur, so no box of the row moves: 5px where it is 3px. That is the room between
+    // the edge and the button at the field's end, so the heavier edge ends at the button.
+    &:focus-within {
+        border-color: var(--ws-focus);
+        box-shadow: inset 0 0 0 2px var(--ws-focus);
+    }
+
+    // The button at the field's end shows the keyboard by a ring of its own, and the bar is then
+    // as it is without the keyboard. (A browser that does not know `:has()` draws both.)
+    &:has(.go:focus-visible) {
+        border-color: var(--ws-edge);
+        box-shadow: none;
+    }
+
+    // A forced-colours mode (a high-contrast theme) draws no shadow and gives the edge the theme's
+    // own colour with the keyboard and without, so the heavier edge would not be seen there. In
+    // such a mode alone the 2px more are an outline in the colour of the text, which lies where
+    // the shadow lies, inside the edge. No other mode has it: there the bar is drawn as above.
+    @media (forced-colors: active) {
+        &:focus-within {
+            outline: 2px solid;
+            outline-offset: -5px;
+        }
+
+        &:has(.go:focus-visible) {
+            outline: none;
+        }
+    }
+
+    input {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        height: 44px;
+        padding: 0 6px;
+        border: 0;
+        border-radius: var(--ws-r-pill);
+        background: none;
+        color: var(--ws-accent);
+        // 16px and no less: a smaller field makes a phone zoom the page when it takes the focus.
+        font: 600 var(--ws-t-body)/1 var(--ws-f-text);
+        text-overflow: ellipsis;
+
+        // The bar shows where the keyboard is (above): the field draws no line of its own inside it.
+        outline: none;
+
+        &::placeholder {
+            color: var(--ws-ink-3);
+            font-weight: 400;
+            opacity: 1;
+        }
+    }
+
+    .go {
+        @include daily.button-main;
+        flex: none;
+    }
+}
+
+// The birds the box lists: a panel that hangs under the field.
+.options {
+    @include daily.panel;
+    position: absolute;
+    top: calc(100% + var(--ws-s2));
+    left: 0;
+    right: 0;
+    z-index: 6;
+    max-height: min(352px, 60vh);
+    margin: 0;
+    padding: var(--ws-s1) 0;
+    overflow-y: auto;
+    box-shadow: var(--ws-shadow-drop);
+    list-style: none;
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0 var(--ws-s3);
+        min-height: 44px;
+        padding: var(--ws-s2) var(--ws-s4);
+        box-sizing: border-box;
+        cursor: pointer;
+
+        // The bird the keyboard is on: the look's soft accent, and a bar of the accent at its start.
+        &.active {
+            background: var(--ws-accent-soft);
+            box-shadow: inset 4px 0 0 var(--ws-accent);
+        }
+
+        &.none {
+            color: var(--ws-ink-3);
+            cursor: default;
+        }
+    }
+}
+
+.option-also {
+    font-size: var(--ws-t-fine);
+    color: var(--ws-ink-3);
+}
+
+.moves {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ws-s2) var(--ws-s3);
+    margin-top: var(--ws-s2);
+    font-size: var(--ws-t-small);
+    line-height: 1.35;
+
+    .count {
+        font-weight: 700;
+    }
+
+    .hint-later {
+        color: var(--ws-ink-3);
+    }
+
+    .give-up {
+        margin-left: auto;
+    }
+}
+
+.sure {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--ws-s2) var(--ws-s3);
+    margin-top: var(--ws-s2);
+    font-size: var(--ws-t-small);
+    font-weight: 600;
+}
+
+.hints {
+    margin: var(--ws-s2) 0 0;
+    padding: var(--ws-s2) var(--ws-s4);
+    border-radius: var(--ws-r-panel);
+    background: var(--ws-accent-soft);
+    color: var(--ws-ink);
+    list-style: none;
+    font-size: var(--ws-t-small);
+    line-height: 1.45;
+}
+
+// The buttons under the field are the site's quiet pills.
+.moves button, .sure button {
+    @include daily.button;
+}
+
+// On a phone narrower than 380px the count, the hint's button and "Give up" stay in one row: the
+// box stays at the window's top, and a second row of buttons there is a tenth of a small screen.
+// The buttons keep their height and give up some of the room at their sides, and the words
+// beside them are the look's fine type.
+@media (max-width: 379px) {
+    .moves {
+        column-gap: 6px;
+        font-size: var(--ws-t-fine);
+
+        button {
+            padding: 0 var(--ws-s3);
+        }
+    }
+}

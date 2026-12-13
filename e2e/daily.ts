@@ -48,6 +48,14 @@ export const birdNamed = (name: string) => birds.find(bird => bird['Common name'
 /** A moment of the day of puzzle No. `number`, in the tests' zone (UTC+1 in December). */
 export const at = (number = TODAY, time = '10:00:00') => new Date(`${dateOf(number)}T${time}+01:00`)
 
+/**
+ * The band's door "Cards": the one way from the puzzle to the list. The band stands above the
+ * puzzle as above the list, and the puzzle's page has no link to the list of its own.
+ */
+export const cardsDoor = (page: Page) => page.locator('app-site-band nav.doors > a.door')
+/** Birdle's door of the band: the way from the list to the puzzle, and on the puzzle the door of the page a visitor is on. */
+export const birdleDoor = (page: Page) => page.locator('app-site-band nav.doors > app-daily-link > a')
+
 export const guessBox = (page: Page) => page.locator('#daily-guess')
 export const rows = (page: Page) => page.locator('app-daily-row')
 export const reveal = (page: Page) => page.locator('app-daily-reveal')
@@ -136,8 +144,9 @@ export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('
  * Presses Tab until `selector` has the focus.
  *
  * From the closed how-to-play sheet the keyboard goes through the footer first, whose links and
- * buttons each take a press, and then round to the page's top: sixteen presses to the guess box
- * with the footer's eleven links and buttons of today. The limit only ends a walk that never arrives.
+ * buttons each take a press, and then round to the page's top, through the band's doors and the
+ * two buttons of the puzzle's head: seventeen presses to the guess box on a phone, with the
+ * footer's eleven links and buttons of today. The limit only ends a walk that never arrives.
  */
 export async function tabTo(page: Page, selector: string, most = 24) {
   for (let presses = 0; presses < most; presses++) {
