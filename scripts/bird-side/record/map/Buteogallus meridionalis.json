@@ -1,0 +1,23 @@
+{
+ "bird": "Buteogallus meridionalis",
+ "fills": [
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "the northern portion of the Argentine Republic",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "along the Plata basin",
+   "why": "the basin of a river, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "ranging south to Buenos Ayres",
+   "why": "the southern end of the range, a limit; and no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

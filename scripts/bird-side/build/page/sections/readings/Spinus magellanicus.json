@@ -1,0 +1,1029 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The hood is the male’s. In the subspecies that carries the species’ own name, magellanicus, a grown male’s head and throat are black all over, and so is the top of his breast.",
+   "key_sha256": "0bc6a61564c8e9ed566d62b8d18b48f1d200c6a8fc6e562251fa51b4d9415cd7",
+   "note": "The ground supports 'an entirely black […]' for adult males of […]. The opening 'The hood is the male's' says the females lack it, which this ground does not say, and it can be read as covering males of every subspecies.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hood1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89, which calls the bird the Black-headed Siskin, describes it so too: the head all round and the throat are “velvety black”.",
+   "key_sha256": "87b2ca6ac0f9b87a11d0143530a138c77d44467e4bd2e42f97f569d32509de90",
+   "note": "The book (1888–89) heads the entry 'BLACK-HEADED SISKIN' and gives 'head all round and throat velvety black'.",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hood2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female has no black on her head at all. Like her back, it is a dull olive or an olive green, tinged with grey.",
+   "key_sha256": "f8a867c4ec8fe4c303ea437ce6ac6c9d23f51d2e7babd24992dfc69a1700c694",
+   "note": "This matches 'Adult females have […].'",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hood2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book tells the two apart in the same way: the male has “a brighter yellow colour and a black head”.",
+   "key_sha256": "46257e11de37c05a79d63071f2e59526e658f697da34d9cfa8f1f83af3fc7dcb",
+   "note": "The book says 'the male distinguished from his consort by a brighter yellow colour and a black head', as quoted.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10–12 cm",
+   "key_sha256": "d52974e4e4b5a2b406ec7fab321b79768fe11aac973a1e4e3a3647939c57fa44",
+   "note": "The ground gives '10 to 12 cm ... long', which is the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 11 g",
+   "key_sha256": "3738e8480293468cb4b011842dba80f1f9b6207ee719766a79158b21922374e2",
+   "note": "The ground gives 'weighs about 11 g', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On such a male a band runs across the wing: the flight feathers, mostly black, are bright yellow at the base and make it.",
+   "key_sha256": "fd81ebcf9af710fdcabdb161d2dbaedaad61e0e557e54328b2dfc5dd49d3f11a",
+   "note": "The ground says 'flight feathers are […]', and 'Their wings' refers to the nominate adult males.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below the black, from the lower breast down, he is bright yellow, and his rump is bright yellow too. His back is olive green, faintly streaked with dark.",
+   "key_sha256": "55e1cc8c949950889e2a880915b0c186f5f5a5715693e317f20da667c4051855",
+   "note": "The ground has 'underparts from the […] 'back ... olive green with […]'. Leaving out the tinges is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s11",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of country: forest from the lowlands up to the lower mountain zone, forest that has grown back, savanna with single trees and clumps of them, and plantations of cocoa and of palms.",
+   "key_sha256": "71c3fec495242721eae8554609e159517150b64a0378556c7d6578474b1324f7",
+   "note": "This follows 'wide variety of landscapes ... forests from the […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parks and gardens at the edge of towns suit it too, as do the borders of farmed land and open ground with scrub and brush.",
+   "key_sha256": "344c256f65ef6dc3b931b5193bab0189852f6520ec0f5140e0b2d33b122527b5",
+   "note": "This follows 'open areas with […]'; 'at the edge of towns' is a plain rendering of 'suburban'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "high-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Top height anywhere: about 5,000 m",
+   "key_sha256": "78c12dae8816915123c1d2f768a3a489cd4eba8791bcb62060ea94f1fa26e9af",
+   "note": "The grounds say \"ranges from sea […]\". The line keeps the figure, the unit and the hedge \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "high-peru",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Top height in Peru: 4,200 m",
+   "key_sha256": "a052fe6874212f6a56a9b1544b27f86e4d9d97a1333c5bae56862546a53a4bad",
+   "note": "The grounds say \"It reaches ... 4,200 m (13,800 […]\". The figure, the unit and the place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "high-venezuela",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Top height in Venezuela: up to 1,300 m",
+   "key_sha256": "042f051b82917ca0f0b30df49058e81df9b18b8f88625a6ce89e2a9cb9f1263b",
+   "note": "The grounds say \"It reaches 1,300 […]\". \"Up to 1,300 m\" says the same thing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 found the birds always more plentiful in settled districts than in the woods, and specially fond of poplar groves.",
+   "key_sha256": "4ed936e59e48e91fd1d98a1b777320b041ccf580cd174d37107960e09560230e",
+   "note": "The grounds say \"In settled districts they are always more abundant than in the woods\" and \"a special predilection for poplar groves\". The source is cited as Argentine Ornithology, 1888–89, so the line names the right kind of source and year.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is seeds, of many kinds. Fruits, nectar and flowers, leaves, buds and the small animals the article calls arthropods are on its menu too.",
+   "key_sha256": "847ed23f0d56b55e57f8407e09eaffa9bf82a190c778e7ded808fc54bb4cc063",
+   "note": "The grounds say \"feeds primarily on […]\". \"Most ... seeds, of many kinds\" keeps the sense of \"primarily\", and the other foods are all listed.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says they feed chiefly on the ground, like most finches.",
+   "key_sha256": "231f91779a0ba9abec333cad794928db0150b27a3b263905e89ba8a54f2dfa05",
+   "note": "The book says they \"feed chiefly on the ground like most Finches\". The line keeps \"chiefly\", and the 1888–89 date matches the citation.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In seeding time, it says, they often cling to the stems of plants like the lettuce and deftly pick off the seed, “scattering the down about them in a little cloud”.",
+   "key_sha256": "fb40c7e2fbd534b116ea558dad35548ea6a664d1de4b5f2c20efb3598e2a0ed3",
+   "note": "The book says they \"frequently alight in the seeding-time on plants like the lettuce ... clinging to the stem, dexterously pick off the seed, scattering the down about them in a little cloud\". \"Often\" keeps \"frequently\", and the quotation is exact.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "7627d61257e3febf957cdb354cf6cbd6cae93cc77da0a9b44f5ad336c1061093",
+   "note": "The grounds say \"The clutch is […]\", which matches 3–4 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, as it appears: about 13 days",
+   "key_sha256": "be091603d2707a5d10d7548d250eb3da7a5097a86ed9d469a9dfb57e9f5c7843",
+   "note": "The grounds say \"The incubation period […]\". The line keeps both hedges, \"appears\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are pale, and only sparsely marked: a few small spots, dark brown in colour.",
+   "key_sha256": "0da061d035d19c7f472a7ff4b2d8d8cb318d38209c11ad143925bc6ec431b5df",
+   "note": "The grounds say the eggs \"are pale with […]\". \"Only sparsely marked\" is a plain rewording of \"a few\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 has them pure white, very small for the bird, and so frail that it is not easy to take them from the nest unbroken.",
+   "key_sha256": "2cff263fb659e420204deebb840ef2a35f7360f4dfb01253371802cf1f409c80",
+   "note": "The book says \"very small for the bird, pure white, and so frail that it is not easy to take them from the nest without breaking them\", and its 1888–89 date matches the citation.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thin twigs and plant fibres, held together with spider web, make the nest: an open cup lined with hair, rootlets and softer fibres.",
+   "key_sha256": "a1bbb66a91192a88826c6472987ff1816d8b759118bd1a0a9f12f63bc944a302",
+   "note": "The ground says \"open cup made […]\"; the line keeps every part.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book’s nest: usually in the angle between a small branch and the trunk, deep and well made, lined with horsehair, down or feathers.",
+   "key_sha256": "178eb159848b3da0e2ab76652a36dc7ade7482fd983fb2336afb8b5ea31710ce",
+   "note": "The ground says \"usually placed between the angle formed by a small branch and the bole\", \"deep, well-made\", \"lined with horsehair, down, or feathers\". The hedge \"usually\" is kept, and leaving out \"many materials\" is allowed.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. Both parents bring food to the chicks, which leave the nest about 16 days after they hatch.",
+   "key_sha256": "86ecc6b343d12583c8ee48d50c7ebceaf3265f240dfa1bd06ac71e933b5ca970",
+   "note": "The grounds say \"The female alone […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual singing place is a perch in the open, though it sings in flight too; and it goes on singing for a long while.",
+   "key_sha256": "9a9cace3a45213b485a71019d93ba840ac6a39cd839843019c25e5db2959b9d7",
+   "note": "The ground says \"typically sings from […]\". \"Usual\" matches \"typically\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 put it first among the finches for cheerfulness and constancy in singing, though it found little expression in the song.",
+   "key_sha256": "4331431171a0c6bb158671825aeb2106581ad45a983e0d24ec47d49dfd962eb1",
+   "note": "The book says \"for cheerfulness and constancy in singing, they take the foremost place amongst the Finches; but there is little expression in the song\", and its 1888–89 date matches.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often several males sing together. The song is made of quick, short twitters, varied, with phrases that come again and again.",
+   "key_sha256": "9b3c6102b0640b2732b6c565932e38678574043dfe3cfc2419b3d998e82509ad",
+   "note": "The ground says \"a varied series […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it often feeds in flocks. A flock has up to about 13 birds, and may be a mix of up to seven species.",
+   "key_sha256": "5b5cbaaa15296a1dbc61de766af6622f845994e27f52f7cec1c6b31a54a3be52",
+   "note": "The ground says \"In the non […]\". \"Often\", \"up to about\" and \"may\" are all kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 has them go in small flocks, “seldom more than about a dozen birds together”.",
+   "key_sha256": "f944710e13aad32b186eeaf105fdf8f9170641f253faabcd801c9fe0873026a1",
+   "note": "The book says \"They go in small flocks, seldom more than about a dozen birds together\", which is quoted exactly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Brazil and Argentina are each filled whole. The book’s Patagonia and its district of Buenos Aires are not drawn: the map has no areas of those names.",
+   "key_sha256": "d16ec6bd887e0ad11e9748e1cb3f6f035f74858a113cc51b3ecf8462cac7b6e4",
+   "note": "The map's words support Brazil and Argentina filled (\"Lives: Brazil, Argentina\", with no \"main part\") and the two places as \"Named in the book, not drawn\". The reason given, that \"the map has no areas of those names\", is not stated in the grounds, which do not list the map's set of areas.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the countries on the mainland of South America, only two are without it: Suriname and French Guiana. No other member of its genus, Spinus, is spread so widely.",
+   "key_sha256": "2137d13250261f3b90fd7c020fe58b87de0a634d9ba2d37f26a707d4de3a168a",
+   "note": "The grounds say \"found in every […]\" and \"the most widespread […]\"; the line restates both.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its populations do not migrate, yet they roam a great deal inside their ranges.",
+   "key_sha256": "45c0015818188581df5f62510a869afac8a479692ea8f14d5da395b6fc9171ea",
+   "note": "The grounds say \"Most populations ... are non-migratory […]\"; the line keeps the hedge \"most\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, tucumanus, does travel: it breeds high up in north-western Argentina, comes down lower in winter, and then mostly moves north into Bolivia.",
+   "key_sha256": "a9a43785b73337c6fd5ba9456b31b87ad38d24132e9a281973ed01cc70a35cd5",
+   "note": "The grounds say it \"breeds at […]\". The line keeps \"mostly\" and only leaves out the few that remain.",
+   "rests_on": [
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it extremely common along the whole length of Argentina, from Brazil to Patagonia.",
+   "key_sha256": "a552e1c28a46432c488e1861ee665505fc93eaedc289f19fc81ec221550d1efe",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, say \"extremely common throughout the entire length of the Argentine country from Brazil to Patagonia\". The kind of source and the year match.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large. Nobody knows how many there are, but their number is believed to be going down.",
+   "key_sha256": "a02ff1d8cee6daf6ba2094e7343f27b5aa69314b1dc989197d46a3e2aa8f94be",
+   "note": "The grounds say \"extremely large range […]\"; the line keeps \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often caught, against the law, to be sold as a pet, above all in Argentina.",
+   "key_sha256": "09596d5b9cd5b9b01ad8c2817e3655f2c29257048390887f8daaf4afe3844ed9",
+   "note": "The grounds say \"often trapped illegally […]\"; the line keeps \"often\" and \"especially\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 already says the birds were much admired for their song and often kept in cages.",
+   "key_sha256": "c8646cbd042e61f8628c4fded6d47dda2f83c73f7dffd6c13f7cd96a7e8dd325",
+   "note": "The 1888–89 book says \"Being much admired for their song, they are often kept in cages\"; the line keeps \"often\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells that while the female sits on the nest, the male sometimes perches near her among the leaves and sings so softly that ten yards away he can scarcely be heard: apparently, it says, for her pleasure only.",
+   "key_sha256": "f22fe9d5415ddc1c85f54625a575de87bdbcc2b87cc08c120c21b64db0e9dc46",
+   "note": "The book says \"the male sometimes perches near her amongst the leaves and sings sotto voce, apparently for her pleasure only ... at a distance of ten yards, they can scarcely be heard\". The line keeps \"sometimes\" and \"apparently\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen swallowing sand: apparently the grit helps to break its food down.",
+   "key_sha256": "19a41d26d40ab32b0ca9bfd16ec2d0b1fd036aa27d03a3a49f7f19acf70ee3dc",
+   "note": "The grounds say \"observed ingesting sand […]\"; the line keeps \"apparently\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people keep it, it has been bred with the domestic canary, and with other finches as well.",
+   "key_sha256": "a4f9fb4624eb382ab632c90ac7822db9db9afa3613d41bcdc626356ddfca4f6e",
+   "note": "The grounds say \"In captivity the […] ... and other finches\"; \"where people keep it\" is a plain rendering of \"in captivity\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p5/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Science first described it in 1805, under the name Fringilla magellanica.",
+   "key_sha256": "29bdbb3cc48f60d42335446c699d94c0ad07bd145e478051e9ce3276349dfcf6",
+   "note": "The ground says \"originally described in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the book of 1888–89 its scientific name is Chrysomitris icterica.",
+   "key_sha256": "5e69f8540298f125a912674fb43436fdbaff0418ea4eed85d9c4b0a243dedb3f",
+   "note": "The book's heading reads \"87. CHRYSOMITRIS ICTERICA (Licht.)\", and the book is Sclater and Hudson, 1888–89, p. 64.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it should be classified was still not fully settled in early 2026. In 2020 a publication put forward the idea that this bird is really at least two species, not one.",
+   "key_sha256": "0272a1bd02d7279d1956d9ad1f533e9fe696ac08139b39ff174b2c38e71ad32e",
+   "note": "\"As of early […]\" carries the first sentence. \"Put forward the idea\" keeps the hedge of \"suggested … consisting of at […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Hooded siskin”, the revision of 12 July 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q27075872, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, pp. 64–65: the folded wing only (“wing 3·0”).",
+   "key_sha256": "4ce867379e0bc2b08321a79fb98891059db2e60dc6cce866073e46534e8f5a77",
+   "note": "No sentence, list, caption or box entry of the article gives a wingspan, and Wikidata has no P2050. The book gives only \"wing 3·0\" in [size1], p. 64, inside the stated pp. 64–65."
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taken all together, it lives from sea level up to the highest of these.",
+   "key_sha256": "4758df2d49a6e1f50da65cb6b41c9c927c601151249c62df664a2bde717319fd",
+   "note": "\"From sea level […]\" matches the line, and the highest figure shown keeps its \"about\" (\"Top height anywhere: about 5,000 m\").",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "c8d7271b58d73e89dd81fa2de6db928ca7025405b7d0d749d6cc262572bf27db",
+   "note": "The picture under \"fruits\" is cherries, judged a stand-in, and \"fruits\" stands in the feeding sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Brazil to Patagonia”, and the map does not draw it: the two ends of a stretch (“from … to …”), not places of their own; Brazil is filled for the book’s other line, and no area of the map’s set is called Patagonia.",
+   "key_sha256": "ea2a69771635cfe2635d496e833c19258a5815e04914cdc2334d5d27b6570848",
+   "note": "\"From Brazil to Patagonia\" gives the two ends of a stretch. Brazil is filled from the book's line \"Brazil and Argentina\", and Patagonia is not a country of the map's set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Buenos-Ayrean district”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "6b93cc7daf3f1846791efb07023537259640bafa36cf8c5e90e356de71e03e3d",
+   "note": "\"In the Buenos-Ayrean district\" names a district, not an area of the map's country set, so it is rightly not drawn.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Brazil and Argentina are filled from a book of 1888–89; Venezuela, Colombia, the mainland of Ecuador, Peru and, as a winter land, Bolivia for sentences of Wikipedia’s. The first line below takes in more countries than the map fills: only lands that a source names one by one are filled. Suriname and French Guiana are plain as the two countries without the bird.",
+   "key_sha256": "d1d501b50e20be418fa8077977afd8c572de23b913b66cd474ab71e36a32fe21",
+   "note": "Bolivia is filled as a winter land of the bird from a sentence about subspecies tucumanus alone, which \"mostly then moves […]\". The lead, \"found in every […]…\", includes Bolivia, so \"winter land\" may say more than the grounds. The rest matches the map description and the lead.",
+   "rests_on": [
+    "range1",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s7",
+    "wp:Movement/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Brazil and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7dfff95219914f3f27cdef9b56f678b9861992926106efe4812c105155c138e5",
+   "note": "The book's range line \"Brazil and Argentina.\" names Brazil as a land where the bird is found, which fits \"Lives\". Under the rule the whole area is filled even if the book means only part of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Brazil and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "686178efcda1a8abf380b6639199bd8d699518b83ee76b6ecd036be5560f3704",
+   "note": "The ground is only the fragment \"Brazil and Argentina.\" from the 1888–89 book. It names Argentina, but the quoted words do not themselves say the bird is found there; they read like a range line whose lead word is not shown.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7cbff5c29a022f2eb424830a5cc5a0cdd1763cdfe28872c81940ba05585a2ac7",
+   "note": "\"It is 'uncommon […]\" states that the bird is present there. That carries a Lives fill.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f35f2c87c2c44fefcc4ba1d881d8e0a003706221c3de6def780e1b89539ee39",
+   "note": "\"'locally fairly common […]\" states that the bird lives there.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7b0d1294104762bdcaeeeff6253882d8194b50967e30dbb24107713eeeb6364d",
+   "note": "\"'easily the most […]\" states that the bird lives there. Filling the main part only claims no more than the sentence says.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c928bd986b351bc5e80522c4a98391eb5c3afdd353e7513a3f76978ffea9c76c",
+   "note": "\"In Peru it […]\" states that the bird lives in Peru.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "15cff5916b705f880d3df3ba3c7632d8ffd4c19e57caf21b54270a7b56cb7abb",
+   "note": "\"in winter ... mostly then moves […]\" says that birds winter in Bolivia. \"Mostly\" hedges how many of the Argentine breeders go, not whether any winter there.",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5781329f298e4c8a074ca82618b41d2fc13c6dceed80e411b1b2476b55923949",
+   "note": "\"The IUCN has […]\" states the same status and gives no year, so it shows no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black hood",
+   "key_sha256": "6ef95ecb57d434b8b46e2ec2165117b3e4849758363239dfe612b18ad289b4ae",
+   "note": "The grounds carry the title: \"entirely black head […]\" in males, and the book's \"head all round and throat velvety black\". The part itself says the hood is the male's.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "H:s",
+    "size1",
+    "wp:Description/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a81964311fb9a23111e2baa477d6580ce01bd473968e79fb94ee5214b368c0a1",
+   "note": "\"10 to 12 cm ... long\" is a length, so the row's name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3ece8bfe31f244c251a9fbcac7c1570632d067e8ec046d8b3e472abf60b0ebcd",
+   "note": "The part gives the length, the weight \"about 11 g\" and the plumage, all from the cited sentences. The title claims no more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s11",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "40ba9eb1cb839f253f6fab4754e30d6e6d00d27ed3a6380642b0a88263fb4eaf",
+   "note": "The ground is a book, Sclater and Hudson's Argentine Ornithology, vol. 1, 1888–89, p. 65. The line \"The eggs are five\" quotes it, so \"A book of 1888–89\" names the right kind of source and the right years.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under the label. The label claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9d18a1c07f853221c76e2fafe75cb6b1a1c17bb490d10b3da6ae9ec33434f4f0",
+   "note": "The lines under the title speak of singing (\"sings from an […]\", the 1888–89 book on its song) and of flocking (\"forages in flocks\", \"go in small flocks\"). Both are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "voice1",
+    "wp:Vocalization/p1/s2",
+    "wp:Feeding/p1/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hood1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A grown male of the subspecies that carries the species’ own name, magellanicus, looks hooded: his head and throat are black all over, and so is the top of his breast.",
+   "key_sha256": "5513fb0deeba2c900b81578cfc2e097c78aa26901d8c678f660f35f89c73a335",
+   "note": "The line matches \"Adult males of […]\". \"Looks hooded\" is only a plain gloss of that.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil is filled whole for the book’s short line of lands, and Argentina whole for its “Argentine country”. Patagonia and the district of Buenos Aires, which the book also names, are not drawn.",
+   "key_sha256": "73a440005b0236c3b9987f7fb7e54ac8769b7d12d9bb19034eeb048508a004c8",
+   "note": "The legend fills Brazil for \"Brazil and Argentina\" and Argentina for \"the entire length of the Argentine country\". It also lists \"from Brazil to Patagonia\" and \"In the Buenos-Ayrean district\" as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brazil and Argentina are filled from a book of 1888–89; Venezuela, Colombia, the mainland of Ecuador and Peru for sentences of Wikipedia’s. Bolivia is marked “Winters” only because the one sentence that names it tells of a subspecies that mostly moves there in winter. The first line below takes in more countries than the map fills: only lands that a source names one by one are filled. Suriname and French Guiana are plain as the two countries without the bird.",
+   "key_sha256": "0d1aee4e3714347e965b8920eecfd5ca161da189f55fd135adf789436654be5b",
+   "note": "The fills and sources match the legend. The Bolivia sentence speaks of tucumanus, which \"in winter descends ... and mostly then […]\" takes in more lands than the seven filled.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s7",
+    "wp:Movement/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extremely common throughout the entire length of the Argentine country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2682cfeb086e0ca591f04916d89dbf0ec553e7fbaff1dc1bd0a6e233f36537d3",
+   "note": "\"Extremely common throughout the entire length of the Argentine country\" names Argentina and says the bird is found there, which is what \"Lives\" means. \"From Brazil to Patagonia\" only spans that same land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The black hood",
+   "key_sha256": "bcb669a5b2f43de762ef5ddafccf6f163cf93cf49793ed1c620e783a27b9ef6a",
+   "note": "The title is carried by \"an entirely black […]\" and the book's \"head all round and throat velvety black\". The female lines under it are set against this, not claimed by it.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "H:s",
+    "size1",
+    "wp:Description/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It lives in many kinds of country: forest from the lowlands up to the lower mountain zone, savanna with scattered trees, plantations of cocoa and of palms, and the parks and gardens at the edge of towns.",
+   "key_sha256": "0b6e6a0f5048c4e70a1213f420a147e2c6a0d8c7ccf18ff3844cfa116bd64dee",
+   "note": "Each part is carried by the grounds: \"wide variety of landscapes\", \"forests from the […]\", \"cocoa and palm plantations\" and \"suburban parks […]\". \"Parks and gardens at the edge of towns\" is a fair plainer way to say \"suburban\", and the items the line leaves out (secondary forest, scrub, field edges) are allowed omissions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "mapw6w",
+   "kind": "say",
+   "round": "811",
+   "verdict": "true",
+   "line": "Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.",
+   "key_sha256": "f5e858c171ade515daf639896aa52ced26b84156316205fbf9ed0a1693d99ff9",
+   "note": "The book's words \"Brazil and Argentina\" and \"the Argentine country\" name those two lands. The other sentences name Venezuela, Colombia, Ecuador and Peru one by one, and the tucumanus sentence says the subspecies \"in winter … mostly then moves […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "range1",
+    "range2",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s7",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "811",
+   "verdict": "true",
+   "line": "Brazil is filled whole for the book’s short line of lands, and Argentina whole for its “Argentine country”. Patagonia and the district of Buenos Aires, which the book also names, are not drawn.",
+   "key_sha256": "ec8b4b2fa5cc7a23cb9d897340c5cb60d60db67dd0f9e17d8227fb7246cd1385",
+   "note": "The legend fills Brazil for \"Brazil and Argentina\" and Argentina for \"the entire length of the Argentine country\". The map's rule lists \"from Brazil to Patagonia\" and \"In the Buenos-Ayrean district\" as named in the book and not drawn, as the line says; per T1 the line is not at fault for what the map could have drawn.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "811",
+   "verdict": "true",
+   "line": "Brazil and Argentina are filled from a book of 1888–89; Venezuela, Colombia, the mainland of Ecuador and Peru for sentences of Wikipedia’s that name them one by one. Guyana, Paraguay, Uruguay and the main part of Chile are filled for the sentence that the first line below retells: it gives the bird every mainland country but two and names none of these four. It takes in Bolivia too, which stays under “Winters” because the one sentence that names it tells of a subspecies that mostly moves there in winter. Suriname and French Guiana, the two it excepts, are left plain.",
+   "key_sha256": "dc87bbff8f8f3fdfabeffdbedf8fce7be5a47d4c80bcf09a5db08a228e617aee",
+   "note": "The map's rule and the legend show these fills: Brazil and Argentina from the book, the four lands from the sentences naming them, and Guyana, Paraguay, Chile (main part) and Uruguay for \"every mainland South […]\". Bolivia is under Winters for the tucumanus sentence, and the two excepted lands are unfilled. Venezuela's \"uncommon\" is filled per T3; of the sentences given, only the tucumanus one names Bolivia.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s7",
+    "wp:Movement/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus magellanicus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "811",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Paraguay”, “Chile (main part)” and “Uruguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “every mainland South American country”. The page’s ground for filling fewer areas than the entry’s: Not filled a second time here: Brazil and Argentina, which a book of 1888–89 names; Venezuela, Colombia, the mainland of Ecuador and Peru, each named in another sentence; and Bolivia, which stands under “Winters” for the sentence on a subspecies that mostly moves there in winter.. This place rests on an entry of the map’s list of ruled words, “Mainland South America”, and not on the rule of names. The source’s words give the bird the mainland of a continent, often less the lands that the same sentence excepts. By the rule of names the continent would be filled as the map’s set has it, with the Galápagos and the Falkland Islands. By a reading of those who wrote the pages, which the owner has not ruled, for these words the thirteen lands of the mainland are filled, each whole, less every land that the sentence itself excepts by name: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador (main part), French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela. The entry’s standing: not the owner’s ruling: a reading by those who wrote the pages; the owner has not ruled it. Judge the place by the entry. Of the entry’s areas the page leaves out Argentina, Bolivia, Brazil, Colombia, Ecuador (main part), French Guiana, Peru, Suriname, Venezuela, and names this ruling for it: “Fill a named land whole, as the maps already do, and give the writers that rule.” (the owner of the pages, 6 Dec 2026).",
+   "key_sha256": "77d2e5cab144b5a445e45ea1b43dd55cde51c4b530cae84b53450c3f3bb2a644",
+   "note": "\"It is found […]\" gives the bird these four lands as a place. Entry T2 fills them, Chile as its main part. I judged by T2, which is a writers' reading that the owner has not ruled. Leaving out the lands filled for other words and the two excepted lands goes against no ruling.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

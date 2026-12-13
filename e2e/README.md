@@ -3978,7 +3978,7 @@ On every bird's page,
 at both sizes,
 every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
-the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven),
+the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven, two four),
 in their order,
 with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
@@ -4006,6 +4006,7 @@ It holds the address that Wikidata names as its source, a word with no place to 
 The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that source,
 which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
 they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+So is the Crested Tit's box, which holds such an address as well (323 and 131px), and the Marsh Warbler's is of the first kind (2px).
 One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
 The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind, 49 and 51px wider.
 A third kind is the box of a passage of a book that runs over two pages of its scan:
@@ -4100,7 +4101,11 @@ the page shows a note in the map's place and the record has no list for the map,
 so the tests go by the birds of the index that have a list (`WITH_A_MAP`),
 the per-bird test asks for one map or for none by the same list,
 and the two helpers that wait for a map's lands (`allArrives`, `picturesLost`) wait only where the part draws a map.
-No page was such a page on 12 Dec 2026.
+Two pages are such pages since the batch of 12 Dec 2026,
+and the per-bird test asks each for no map:
+one has a map of recorded sightings,
+which stands alone at the end of its part,
+and the other has no map at all.
 The rule was tried on a made-up entry, in a copy of the repository and of a build: one bird's file with the note in its map's place, its record following it and its list taken away.
 The maps' tests as they were failed there,
 waiting for a map that is not on the page,
@@ -4989,6 +4994,7 @@ and 159 min 41 s everything before and after the tests,
 which is 1 min 52 s and 1 min 8 s a job on average.
 On the push that merged it, which still ran the shards, the slowest shard's job took 7 min 28 s.
 The last shard ended 21 min 38 s after the first job of the pull request's run began, and 21 min 12 s after the push's.
+The list of 12 Dec 2026, with 630 birds, is about a twentieth longer again, by the tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

@@ -1,0 +1,383 @@
+{
+ "bird": "Cyanoloxia brissonii",
+ "slug": "ultramarine-grosbeak",
+ "name": "Ultramarine Grosbeak",
+ "sources": {
+  "wikipedia": "Ultramarine_grosbeak",
+  "wikidata": "Q28837198"
+ },
+ "why": [
+  "The lead is the colour: the article’s fullest sentence on the bird’s look gives the male’s two blues, and the next one the brown of the female and the young.",
+  "The article is short (17 sentences), so the page is thin: no fun fact, food told in lines without pictures, and the few words of Wikipedia’s that the page may show are spent on the one name of the map and on three figures."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Blue male, brown female",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The grown male is dark blue. His head and the upper side of his wings carry touches of bright blue.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "His face, tail and wings are marked with black.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The female is brown, and so are the young birds.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female alike have a big, thick bill and black legs.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15",
+        "unit": "cm",
+        "as": "15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open or half-open places along edges, where scrub grows thick, as in thickets.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers the edges of farm fields or plantations, of swamps and of secondary forests.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The birds of south-western Colombia prefer semi-arid desert and the borders of dry forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruits, flowers and seeds are its main food.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "When it gets the chance, it also looks for insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2 to 3 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "between 13 and 15 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The days are counted from the laying of the eggs until the chicks hatch.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is shaped like a cup and is built among thick plants.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It may be near the ground or as much as 5 m above it.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It generally breeds in the months from September to February, all over its range.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a bird that stays put: the only moves noted are short, local ones.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Each bird lives alone, and it is often territorial.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It rarely keeps company with others of its own kind, or gathers loosely in flocks of mixed species.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The subspecies of different regions differ somewhat in body form and in behaviour.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the sentence names only its north-east and its centre. Argentina, Paraguay and Bolivia are not filled: the sentence names them only as the lands the range reaches.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the east and the middle of South America. A group cut off from these lives in the north of the continent.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The range is broken into pieces. It runs from Brazil’s north-east and centre to Argentina, Paraguay and Bolivia, and all through the Gran Chaco.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "One group lives apart from the rest in south-western Colombia: in the Dagua region and all through the Cauca valley, between the Central and Western cordilleras.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Northern Venezuela has another group, in the mountains from Falcón to the regions of Sucre, Monagas and Lara.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s. That sentence has the range run from Brazil’s north-east and centre to Argentina, Paraguay and Bolivia. Brazil is filled whole, though only parts of it are named. The other three lands are named only as the far end of the range, and they are left plain. The Gran Chaco, which the sentence names too, is no area of the map and is not drawn. Colombia and Venezuela are left plain as well: the lines below name only a part of each, Colombia’s south-west and Venezuela’s northern mountains, and the map cannot draw those parts by themselves.",
+    "of": [
+     "mapw1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Brazil"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Science calls it Cyanoloxia brissonii. Its family is Cardinalidae, and it is one of the grosbeaks.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The grown male is blue; the female and the young are brown.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "weighed as a fun fact and not shown as one: it is the lead, and a fun fact may not say again what the page says elsewhere. No other sentence of the article gives a thing done, counted or dated that would surprise, so Fun facts is not written."
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Ultramarine grosbeak”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q28837198, revision 2567903605: no mass among the statements read."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Ultramarine grosbeak”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q28837198, revision 2567903605: no wingspan among the statements read."
+  }
+ ],
+ "doubts": [
+  "The map: the one sentence on the main range has it run from Brazil’s north-east and centre to Argentina, Paraguay and Bolivia. Brazil is filled whole as “Lives” with the clause “part” (its north-east and its centre are regions, and no states that the map’s set has by name). The other three lands were drawn at first as ends of the range that join Brazil on the map; a second reader doubted twice that words which give a land as the far end of a range place the bird in that land, so the three are left plain and the line under the map says so. Whether such ends should be filled stays open.",
+  "Colombia and Venezuela are left plain. The article names only a part of each that the map’s set does not have (the south-west of Colombia; mountains in the north of Venezuela). It calls the Colombian birds an isolated population and the Venezuelan birds another population, and its opening calls the northern birds disjunct. The sentence on Venezuela does not itself use the word isolated: whether its birds count as cut off in the map’s sense is not certain.",
+  "The Gran Chaco is named as part of the range. No area of the map’s set has that name, so it is not drawn, and the line under the map says so.",
+  "Who prefers the edges: the habitat sentence may mean the edge of swamps alone, or the edges of swamps, forests and fields alike. The page’s line takes the second reading.",
+  "The hatching time stands under the name “Days until hatching”: the article counts the days from laying to hatching and does not use the word incubation.",
+  "The nest: the article says cup nests, the game card “bowl”. Both stand on the page, each with its source.",
+  "The game card also prints a wingspan of 25 cm, forest and grassland as habitats and seed as food. Only the card’s nest type is shown on a page; the article gives no wingspan and no weight.",
+  "Rarely with others: the sentence on company can be read so that “rarely” holds for flocks of mixed species too, or so that such loose flocks are what the bird does instead. The page’s line keeps both under “rarely”, as the sentence’s order has it.",
+  "No sentence of the article’s running text speaks of a status; the status on the page is Wikidata’s alone."
+ ]
+}

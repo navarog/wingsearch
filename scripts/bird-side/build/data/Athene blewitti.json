@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Athene blewitti",
+ "common": "Forest Owlet",
+ "card": {
+  "id": 388,
+  "common": "Forest Owlet",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "In 1997, a team saw this species in India – 113 years after the last reported sighting.",
+  "power": "Choose any 2 [die]. Roll them up to 3 times. Each time, if you roll at least 1 [invertebrate] or [rodent], cache 1 here. If not, stop and return all food cached here this turn.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Athene blewitti.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 16,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading is this bird’s: “1181. Athene blewitti. The Forest Owlet.” in Blanford’s Fauna of British India, Birds, vol. 3 (1895), leaf 314, printed page 303. What stands under it is a short entry in a book that gives other birds a part on their habits: where the name was printed before, the plumage set against the Spotted Owlet’s, the measures and one weight, and six lines on where the five specimens then known were taken. It has no part on how the bird lives, feeds or nests, and it is not cited. The leaves 315 and 316, which the bird’s row of the list gives to the account, are other birds’ (Hutton’s Owlet, the Large Barred Owlet). The other headings the look names are other birds’ (Microperdix blewitti, in the British Museum’s Catalogue and in Hume and Marshall’s Game Birds of India; the Spotted Owlet and Hutton’s Owlet in Blanford; Brodie’s Owlet in Gould’s Birds of Asia; two owls of Legge’s Birds of Ceylon under older names; lines of Gray’s Genera of Birds) or the heading of the genus. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

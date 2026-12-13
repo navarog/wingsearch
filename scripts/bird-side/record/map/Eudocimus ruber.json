@@ -1,0 +1,55 @@
+{
+ "bird": "Eudocimus ruber",
+ "fills": [
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil; Colombia; French Guiana; Guyana; Suriname; and Venezuela",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

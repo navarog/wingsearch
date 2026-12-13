@@ -35,171 +35,145 @@
  "headings": [
   {
    "id": "s",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
+   "volume": "audubon1840-3",
+   "leaf": 373,
+   "page": "157",
    "lines": [
     [
-     495,
-     7
+     373,
+     0
     ],
     [
-     495,
-     8
+     373,
+     2
     ]
    ],
    "parts": [
     {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Z. leuco'phrys. (Gr. Xeu/cos, leucos, white; 6(i>pvs, ophrus, eyebrow. Fig. 294.) AVhite- BUOWED Crown Sparrow.",
-     "text": "Z. leuco'phrys. (Gr. λευκός, leucos, white; ὀφρύς, ophrus, eyebrow. Fig. 294.) White-browed Crown Sparrow.",
+     "leaf": 373,
+     "page": "157",
+     "text_layer": "THE WHITE-CROWNED FINCH. ~+FRINGILLA LEUCOPHRYS, Gmel. PLATE CXCII.—Mate anp Femate.",
+     "text": "THE WHITE-CROWNED FINCH. Fringilla leucophrys, Gmel. PLATE CXCII.—Male and Female.",
      "differences": [
       {
-       "text_layer": "Xeu/cos",
-       "scan": "λευκός"
+       "text_layer": "~+FRINGILLA LEUCOPHRYS",
+       "scan": "Fringilla leucophrys"
       },
       {
-       "text_layer": "6(i>pvs",
-       "scan": "ὀφρύς"
-      },
-      {
-       "text_layer": "AVhite- BUOWED",
-       "scan": "White-browed"
+       "text_layer": "Mate anp Femate",
+       "scan": "Male and Female"
       }
      ]
     }
    ],
    "level": "species",
-   "speaks_of": "Z. leucophrys, “White-browed Crown Sparrow”",
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "speaks_of": "“The White-crowned Finch”, Fringilla leucophrys, Gmel.: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n268/mode/1up",
+   "page_from": "read on the picture",
    "checks": {
     "words_script": "proved",
-    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the L of “LEUCOPHRYS” is a small capital of the height of the letters after it, where the F of “FRINGILLA” is a full capital, so the reader was right and the pick’s fix now reads “Fringilla leucophrys”; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Fringilla Leucophrys, Gmel.",
+        "picture_has": "Fringilla leucophrys, Gmel.",
+        "class": "capital"
+       }
+      ],
+      "note": "The second line is set in capitals and small capitals: FRINGILLA has a full capital F, but the L of LEUCOPHRYS is a small capital of the same height as the letters after it, so the print has a small l. The rest agrees: THE WHITE-CROWNED FINCH. / PLATE CXCII.—MALE AND FEMALE. with full capitals M and F. A speck stands above the first T of THE.",
+      "words": "THE WHITE-CROWNED FINCH. Fringilla Leucophrys, Gmel. PLATE CXCII.—Male and Female.",
+      "then": "corrected: looked at on the cut-out of the heading’s lines at the scan’s full size; the L of “LEUCOPHRYS” is a small capital of the height of the letters after it, where the F of “FRINGILLA” is a full capital, so the reader was right and the pick’s fix now reads “Fringilla leucophrys”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Three printed lines: 'THE WHITE-CROWNED FINCH.' in capitals, 'FRINGILLA LEUCOPHRYS, Gmel.' in small capitals with a larger F and italic 'Gmel.', 'PLATE CXCII.—MALE AND FEMALE.' with small capitals after M and F; letters, hyphen, comma, full stops and the long dash agree with the words. Places not fully certain: the full stop after 'FINCH' stands at the very right edge of the cut-out and is only partly seen; the two last letters of 'CXCII' stand so close that their serifs touch, and they read as 'II' (no middle bar as an 'H' would have). Before 'FRINGILLA' stands a cross '+' with a slanting, uneven stroke; it looks like a reader's pencil mark, not print, and is not in the words. A tiny speck stands between 'T' and 'H' of 'THE' near the top; it looks like a spot on the paper.",
+       "words": "THE WHITE-CROWNED FINCH. Fringilla leucophrys, Gmel. PLATE CXCII.—Male and Female."
+      }
+     }
+    ]
    }
   }
  ],
  "items": [
   {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 373,
+   "page": "157",
+   "lines": [
+    [
+     373,
+     25
+    ],
+    [
+     373,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 373,
+     "page": "157",
+     "text_layer": "Thus it was with me, when, some time after I had been landed on the dreary coast of Labrador, I for the first time heard the song of the Whitecrowned Sparrow.",
+     "text": "Thus it was with me, when, some time after I had been landed on the dreary coast of Labrador, I for the first time heard the song of the White-crowned Sparrow.",
+     "differences": [
+      {
+       "text_layer": "Whitecrowned",
+       "scan": "White-crowned"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n268/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n268/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
    "id": "range1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
+   "volume": "audubon1840-3",
+   "leaf": 374,
+   "page": "158",
    "lines": [
     [
-     495,
-     34
+     374,
+     1
     ],
     [
-     495,
-     36
+     374,
+     3
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "N. Am., esj)ecially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico.",
-     "text": "N. Am., especially eastern and rather northerly; W. in the Rocky Mts., where mixed with intermedia; California; Greenland; Cape St. Lucas; S. in winter in Mexico.",
-     "differences": [
-      {
-       "text_layer": "esj)ecially",
-       "scan": "especially"
-      }
-     ]
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
-   ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "range2",
-   "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
-   "lines": [
-    [
-     495,
-     36
-    ],
-    [
-     495,
-     37
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Not nearly so abundant in the U. S. as albicoUis, but common in many sections in winter and during migrations.",
-     "text": "Not nearly so abundant in the U. S. as albicollis, but common in many sections in winter and during migrations.",
-     "differences": [
-      {
-       "text_layer": "albicoUis",
-       "scan": "albicollis"
-      }
-     ]
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
-   ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "habitat1",
-   "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
-   "lines": [
-    [
-     495,
-     37
-    ],
-    [
-     495,
-     39
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas.",
-     "text": "Breeds occasionally in northern New England, and plentifully in Labrador, where it is one of the commonest Sparrows; also, in the Rocky Mountains, and the Sierras Nevadas.",
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "I then thought it the handsomest bird of its kind, and my opinion still is that none other known to me as a visiter or inhabitant of the United States, exceeds it in beauty.",
+     "text": "I then thought it the handsomest bird of its kind, and my opinion still is that none other known to me as a visiter or inhabitant of the United States, exceeds it in beauty.",
      "differences": []
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+    "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up"
    ],
    "cut": {
     "start": false,
@@ -212,210 +186,994 @@
    }
   },
   {
-   "id": "nest1",
+   "id": "size1",
    "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
+   "volume": "audubon1840-3",
+   "leaf": 374,
+   "page": "158",
    "lines": [
     [
-     495,
+     374,
+     28
+    ],
+    [
+     374,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "The nest was placed in the moss, near the foot of a low fir, and was formed externally of beautiful dry green moss, matted in bunches like the coarse hair of some quadruped, internally of very fine dry grass, arranged with great neatness, to the thickness of nearly half an inch, with a full lining of delicate fibrous roots of a rich transparent yellow.",
+     "text": "The nest was placed in the moss, near the foot of a low fir, and was formed externally of beautiful dry green moss, matted in bunches like the coarse hair of some quadruped, internally of very fine dry grass, arranged with great neatness, to the thickness of nearly half an inch, with a full lining of delicate fibrous roots of a rich transparent yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestsize1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 374,
+   "page": "158",
+   "lines": [
+    [
+     374,
+     32
+    ],
+    [
+     374,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "It was 5 inches in diameter externally, 2 in depth, 24 in diameter within, although rather oblong, and 13 deep.",
+     "text": "It was 5 inches in diameter externally, 2 in depth, 2¼ in diameter within, although rather oblong, and 1¾ deep.",
+     "differences": [
+      {
+       "text_layer": "24 in diameter",
+       "scan": "2¼ in diameter"
+      },
+      {
+       "text_layer": "13 deep",
+       "scan": "1¾ deep"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 374,
+   "page": "158",
+   "lines": [
+    [
+     374,
+     35
+    ],
+    [
+     374,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "The eggs, five.in number,",
+     "text": "The eggs, five in number,",
+     "differences": [
+      {
+       "text_layer": "five.in",
+       "scan": "five in"
+      }
+     ]
+    },
+    {
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "are proportionally broad, of a light sea-green colour, mottled toward the larger end with brownish spots and blotches, a few spots of a lighter tint being dispersed over the whole.",
+     "text": "are proportionally broad, of a light sea-green colour, mottled toward the larger end with brownish spots and blotches, a few spots of a lighter tint being dispersed over the whole.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 374,
+   "page": "158",
+   "lines": [
+    [
+     374,
+     41
+    ],
+    [
+     375,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 374,
+     "page": "158",
+     "text_layer": "We found many nests, which were all placed on the ground, or among the",
+     "text": "We found many nests, which were all placed on the ground, or among the",
+     "differences": []
+    },
+    {
+     "leaf": 375,
+     "page": "158",
+     "text_layer": "moss, and were all constructed alike.",
+     "text": "moss, and were all constructed alike.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n269/mode/1up",
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     1
+    ],
+    [
+     375,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "They deposit their eggs from the beginning to the end of June.",
+     "text": "They deposit their eggs from the beginning to the end of June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     2
+    ],
+    [
+     375,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "In the beginning of August, I saw many young that were able to fly, and by the 12th of that month the birds had already commenced their southward migration.",
+     "text": "In the beginning of August, I saw many young that were able to fly, and by the 12th of that month the birds had already commenced their southward migration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     6
+    ],
+    [
+     375,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "The food of this species, while in Labrador, consists of small coleopterous insects, grass-seeds, and a variety of berries, as well as some minute shellfish, for which they frequently search the margins of ponds or the sea-shore.",
+     "text": "The food of this species, while in Labrador, consists of small coleopterous insects, grass-seeds, and a variety of berries, as well as some minute shell-fish, for which they frequently search the margins of ponds or the sea-shore.",
+     "differences": [
+      {
+       "text_layer": "shellfish",
+       "scan": "shell-fish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     9
+    ],
+    [
+     375,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "At the approach of autumn, they pursue insects on the wing, to. a short distance, and doubtless secure some in that manner.",
+     "text": "At the approach of autumn, they pursue insects on the wing, to a short distance, and doubtless secure some in that manner.",
+     "differences": [
+      {
+       "text_layer": "to. a",
+       "scan": "to a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     11
+    ],
+    [
+     375,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "The song of the White-crowned Finch consists of six or seven notes, the first of which is loud, clear, and musical, although of a plaintive nature; the next broader, less firm, and seeming merely a second to the first; the rest form a cadence diminishing in power to the last note, which sounds as if the final effort of the musician.",
+     "text": "The song of the White-crowned Finch consists of six or seven notes, the first of which is loud, clear, and musical, although of a plaintive nature; the next broader, less firm, and seeming merely a second to the first; the rest form a cadence diminishing in power to the last note, which sounds as if the final effort of the musician.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     15
+    ],
+    [
+     375,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "These notes are repeated at short intervals during the whole day, even on those dismal days produced by the thick fogs of the country where it breeds, and where this species is of all the most abundant.",
+     "text": "These notes are repeated at short intervals during the whole day, even on those dismal days produced by the thick fogs of the country where it breeds, and where this species is of all the most abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     20
+    ],
+    [
+     375,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "The flight of this interesting bird is usually low, swift, and greatly protracted.",
+     "text": "The flight of this interesting bird is usually low, swift, and greatly protracted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "migrate1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     21
+    ],
+    [
+     375,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "They migrate mostly by day—I say mostly, because while crossing a great arm of the sea, like the Gulf of St. Lawrence, they perhaps may not always be able to accomplish their transit in one day.",
+     "text": "They migrate mostly by day—I say mostly, because while crossing a great arm of the sea, like the Gulf of St. Lawrence, they perhaps may not always be able to accomplish their transit in one day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     25
+    ],
+    [
+     375,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "I have met with this bird in almost every portion of the United States during early spring and autumn, but always either single or in very small groups.",
+     "text": "I have met with this bird in almost every portion of the United States during early spring and autumn, but always either single or in very small groups.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     28
+    ],
+    [
+     375,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "They reach the Magdeleine Islands, Newfoundland, and the coast of Labrador, about the first of June.",
+     "text": "They reach the Magdeleine Islands, Newfoundland, and the coast of Labrador, about the first of June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 375,
+   "page": "159",
+   "lines": [
+    [
+     375,
+     29
+    ],
+    [
+     375,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 375,
+     "page": "159",
+     "text_layer": "Those which I have seen on their passage through the United States were perfectly silent, and usually frequented low bushes and grape-vines, the fruit of which they eagerly eat, but never entering the woods.",
+     "text": "Those which I have seen on their passage through the United States were perfectly silent, and usually frequented low bushes and grape-vines, the fruit of which they eagerly eat, but never entering the woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     1
+    ],
+    [
+     376,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Breeds from Newfoundland and Labrador northward.",
+     "text": "Breeds from Newfoundland and Labrador northward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     2
+    ],
+    [
+     376,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Passes southward in autumn beyond the Texas.",
+     "text": "Passes southward in autumn beyond the Texas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     23
+    ],
+    [
+     376,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Bill reddish-orange, tipped with brown. Iris reddish-brown. Feet pale brown. The head is marked with three stripes of white, and four of deep black.",
+     "text": "Bill reddish-orange, tipped with brown. Iris reddish-brown. Feet pale brown. The head is marked with three stripes of white, and four of deep black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     32
+    ],
+    [
+     376,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Length 7} inches",
+     "text": "Length 7½ inches",
+     "differences": [
+      {
+       "text_layer": "7}",
+       "scan": "7½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "label": "Length, adult male",
+   "value": "7½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     32
+    ],
+    [
+     376,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Length 7} inches",
+     "text": "Length 7½ inches",
+     "differences": [
+      {
+       "text_layer": "7}",
+       "scan": "7½"
+      }
+     ]
+    },
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "extent of wings 103",
+     "text": "extent of wings 10½",
+     "differences": [
+      {
+       "text_layer": "wings 103",
+       "scan": "wings 10½"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "10½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
+     34
+    ],
+    [
+     376,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Adult Female. In its summer dress, the female resembles the male at that season; but in winter the white lines on the head are less pure, the dark lines are reddishbrown, but the tints of the other parts are nearly similar, these circumstances being the same in the male.",
+     "text": "Adult Female. In its summer dress, the female resembles the male at that season; but in winter the white lines on the head are less pure, the dark lines are reddish-brown, but the tints of the other parts are nearly similar, these circumstances being the same in the male.",
+     "differences": [
+      {
+       "text_layer": "reddishbrown",
+       "scan": "reddish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "audubon1840-3",
+   "leaf": 376,
+   "page": "160",
+   "lines": [
+    [
+     376,
      39
     ],
     [
-     495,
-     40
+     376,
+     39
     ]
    ],
    "heading": "s",
    "parts": [
     {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Nesting same as tliat of alhicollis, and eggs indistinguishable.",
-     "text": "Nesting same as that of albicollis, and eggs indistinguishable.",
+     "leaf": 376,
+     "page": "160",
+     "text_layer": "Length 73 inches",
+     "text": "Length 7¼ inches",
      "differences": [
       {
-       "text_layer": "tliat",
-       "scan": "that"
-      },
-      {
-       "text_layer": "alhicollis",
-       "scan": "albicollis"
+       "text_layer": "73",
+       "scan": "7¼"
       }
      ]
     }
    ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
+   "scan": "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up",
+   "page_from": "read on the picture",
    "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
+    "https://archive.org/details/birdsofamericafr03audu/page/n271/mode/1up"
    ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "crown",
-   "kind": "quotation",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
-   "lines": [
-    [
-     495,
-     8
-    ],
-    [
-     495,
-     16
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Adult $ 9: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level tif evos, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head.",
-     "text": "Adult ♂ ♀: Crown pure white, enclosing on either side a broad black stripe that meets its fellow on forehead and descends lores to level of eyes, and bounded by another narrow black stripe that starts behind eye and curves around side of hind head, nearly meeting its fellow on nape; edge of under eyelid white. Or, we may say, crown black, enclosing a median white stripe and two lateral white stripes, all confluent on hind head.",
-     "differences": [
-      {
-       "text_layer": "$ 9:",
-       "scan": "♂ ♀:"
-      },
-      {
-       "text_layer": "tif evos",
-       "scan": "of eyes"
-      }
-     ]
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
-   ],
-   "cut": {
-    "start": false,
-    "end": false
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "len",
-   "kind": "number",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
-   "lines": [
-    [
-     495,
-     28
-    ],
-    [
-     495,
-     28
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "Length G.25-7.00",
-     "text": "Length 6.25–7.00",
-     "differences": [
-      {
-       "text_layer": "G.25",
-       "scan": "6.25"
-      },
-      {
-       "text_layer": "6.25-7.00",
-       "scan": "6.25–7.00"
-      }
-     ]
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
-   ],
-   "label": "Length",
-   "value": "6.25–7.00",
+   "label": "Length, adult female",
+   "value": "7¼",
    "unit": "inches",
    "conversion": {
     "unit": "cm",
     "factor": 2.54,
     "decimals": 1,
-    "value": "15.9–17.8",
+    "value": "18.4",
     "how": "1 inch = 2.54 cm"
    },
    "checks": {
     "words_script": "proved",
-    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
-    "words_second_reading": "read against the picture a second time; the same"
-   }
-  },
-  {
-   "id": "ext",
-   "kind": "number",
-   "volume": "coues1903-1",
-   "leaf": 495,
-   "page": "439",
-   "lines": [
-    [
-     495,
-     28
-    ],
-    [
-     495,
-     28
-    ]
-   ],
-   "heading": "s",
-   "parts": [
-    {
-     "leaf": 495,
-     "page": "439",
-     "text_layer": "extent 9.20-J0.20",
-     "text": "extent 9.20–10.20",
-     "differences": [
-      {
-       "text_layer": "J0.20",
-       "scan": "10.20"
-      },
-      {
-       "text_layer": "9.20-10.20",
-       "scan": "9.20–10.20"
-      }
-     ]
-    }
-   ],
-   "scan": "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up",
-   "scans": [
-    "https://archive.org/details/keytonorthameric01coue/page/n492/mode/1up"
-   ],
-   "label": "Extent",
-   "value": "9.20–10.20",
-   "unit": "inches",
-   "conversion": {
-    "unit": "cm",
-    "factor": 2.54,
-    "decimals": 1,
-    "value": "23.4–25.9",
-    "how": "1 inch = 2.54 cm"
-   },
-   "checks": {
-    "words_script": "proved",
-    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
     "words_second_reading": "read against the picture a second time; the same"
    }
   }
@@ -424,13 +1182,30 @@
   "new_layout": {
    "all": {
     "items": [
+     "voice2",
      "range1",
-     "range2",
-     "habitat1",
-     "nest1",
-     "crown",
-     "len",
-     "ext"
+     "size1",
+     "nestsize1",
+     "size3",
+     "nest7",
+     "nest8",
+     "range4",
+     "food2",
+     "food3",
+     "voice4",
+     "voice5",
+     "habits1",
+     "migrate1",
+     "voice6",
+     "range5",
+     "food4",
+     "range9",
+     "range10",
+     "look1",
+     "number1",
+     "number2",
+     "female1",
+     "number3"
     ]
    }
   }
@@ -438,70 +1213,310 @@
  "left_out": [],
  "dropped": [
   {
-   "item": "name1",
-   "leaf": 495,
+   "item": "habitat1",
+   "leaf": 373,
    "parts": [
-    "(Lat. intermedia, intermediate, in the middle.)"
+    [
+     "Your body is",
+     "a passage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 373,
+   "parts": [
+    [
+     "In such a place,",
+     "it down!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 373,
+   "parts": [
+    [
+     "I could not refrain",
+     "highly favoured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 374,
+   "parts": [
+    [
+     "The sex of the",
+     "difierent species."
+    ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
    "item": "range3",
-   "leaf": 495,
+   "leaf": 374,
    "parts": [
     [
-     "Rocky Mts. to",
-     "nee NuTT.)"
+     "In the winter",
+     "brown livery."
     ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
-   "item": "range4",
-   "leaf": 495,
+   "item": "nest1",
+   "leaf": 374,
    "parts": [
     [
-     "Pacific coast Fio.",
-     "pard del."
+     "One day, while",
+     "had a nest."
     ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
-   "item": "range5",
-   "leaf": 495,
+   "item": "nest2",
+   "leaf": 374,
    "parts": [
-    "(Shep-",
-    {
-     "leaf": 496,
-     "p": [
-      "SYSTEMA TIC S",
-      "CouES, 1872."
-     ],
-     "joins": "continues"
-    }
+    [
+     "Determined, however, to",
+     "we find."
+    ]
    ],
    "why": "proposed by the chooser and not kept"
   },
   {
-   "item": "size1",
-   "leaf": 495,
+   "item": "food1",
+   "leaf": 374,
    "parts": [
     [
-     "Length G.25-7.00; extent",
-     "— 9.50—3.10."
+     "Our disappoint- _",
+     "fts mate."
     ]
    ],
    "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 374,
+   "parts": [
+    [
+     "In the female",
+     "and thin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 374,
+   "parts": [
+    [
+     "On the 6th of",
+     "her nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 374,
+   "parts": [
+    [
+     "It was 5 inches",
+     "13 deep."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 374,
+   "parts": [
+    "In one nest we found a single feather of the Willow Grouse."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 374,
+   "parts": [
+    [
+     "This description differs",
+     "2nthus Spinoletta."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 375,
+   "parts": [
+    [
+     "The White-throated Finch",
+     "same localities."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 375,
+   "parts": [
+    [
+     "In the plate",
+     "winter dress."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 375,
+   "parts": [
+    [
+     "I have no doubt",
+     "the winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 375,
+   "parts": [
+    [
+     "It is nearly",
+     "friend Nurratu."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 376,
+   "parts": [
+    "Biog., vol. ii. p. 88; vol. v. p. 515."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 377,
+   "parts": [
+    [
+     "Tongue 4 twelfths",
+     "5 twelfths."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 377,
+   "parts": [
+    [
+     "Stomach, d e,",
+     "longitudinal ruge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 377,
+   "parts": [
+    [
+     "Intestine, e/g hz,",
+     "extremity, 7."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 377,
+   "parts": [
+    [
+     "Trachea 1 inch",
+     "little flattened."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 377,
+   "parts": [
+    [
+     "Sept., vol. i.",
+     "marginal teeth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 377,
+   "parts": [
+    [
+     "Although it seldom",
+     "beautiful festoons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 377,
+   "parts": [
+    [
+     "When wild pigeons",
+     "the fruit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 376,
+   "parts": [
+    [
+     "Length 7} inches;",
+     "tarsus +$."
+    ]
+   ],
+   "why": "the line of measures holds twelfths the text layer garbles; its length and its extent of wings are kept as number1 and number2"
   }
  ],
  "uses": [
+  "voice2",
   "range1",
-  "range2",
-  "habitat1",
-  "nest1",
-  "crown",
-  "len",
-  "ext"
+  "size1",
+  "nestsize1",
+  "size3",
+  "nest7",
+  "nest8",
+  "range4",
+  "food2",
+  "food3",
+  "voice4",
+  "voice5",
+  "habits1",
+  "migrate1",
+  "voice6",
+  "range5",
+  "food4",
+  "range9",
+  "range10",
+  "look1",
+  "number1",
+  "number2",
+  "female1",
+  "number3"
  ]
 }

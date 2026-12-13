@@ -1182,7 +1182,7 @@ once,
 and a key of every language file;
 and none is also the English name of a row of another sheet.
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
+and six birds to a value that was read on no printed card (the points of one, a habitat, a food cost or a facing of four others, and the facing of a sixth),
 and the appendix entry about caching food to Mountain Chickadee,
 for which the publisher's appendix was not read,
 and the appendix entries of 44 birds to the words of the printed appendix,
@@ -1224,6 +1224,11 @@ the Purple Martin (card 192) faces left,
 and Gould's Finch (card 289) faces right.
 The data said the other value of each from October 2025 to December 2026.
 No printed card was read for any of the four, and the test's comments say so.
+The sixth is the Inca Tern (card 638, Americas expansion), which the test holds to facing neither way.
+It was reported on 12 December 2026 by a visitor, asked how the printed card shows the bird, that the bird faces straight ahead (issue 114).
+By the printed rules of the Oceania expansion (p. 11) a beak that points straight ahead counts for neither side.
+The data said right from January 2026, when the card came, to December 2026.
+The printed card itself was not read, and the test's comment says so.
 The appendix entry about caching food stands on Mountain Chickadee (card 171),
 which caches a seed,
 and not on Mourning Dove (card 172),
@@ -1793,12 +1798,16 @@ a page that draws no map with a list for the map beside it,
 one that does not say so,
 and a page with its map that says no land was found for one,
 the map's mark and a stroke on the map,
+the box of a map that no book fills that speaks of a book beside its list of what the bird's book names and the map does not draw,
+and such a box without that list,
 a script,
 a handler,
 a link that runs a script and a rule in a map's style for the page around the part.
 Where the build has its module of an open data set (`build/dataset/`) the test also names the faults of a line that rests on a row of one,
 and where it has none the script says that it planted none of them.
-A part that is not written, a page without a map and a line of an open data set are each made in memory where no page of the repository has one.
+A part that is not written,
+a page without a map,
+a line of an open data set and a map that no book fills whose box lists what the bird's book names are each made in memory where no page of the repository has one.
 A fault that changes one statement,
 one text or one file is found only by a finding that names that place,
 and the script tries that measure on itself:
@@ -1856,6 +1865,7 @@ and its own town and years in the bracket that follows its title,
 so that in an item of the list that names two books the years of one do not pass for the other's,
 a later edition is named after its title by its words and its years,
 the list names no book that no page quotes,
+a line of a page's Sources that is the open data set's is no book's,
 every such book has its record in the build,
 in `build/tools/works.json` or as a file of `build/tools/in/works/`,
 and the guide of `scripts/bird-side` names both places;
@@ -1863,6 +1873,14 @@ it tries its reading on the list without each of its titles,
 with a book more,
 with the years of two books of one item exchanged,
 on a made-up item of two books and on a line of Sources that it cannot read.
+It also holds the open data set whose figures some pages give to the texts that go through the pages' sources one by one,
+while a served page has a line of it in its Sources:
+the page of credits and the guide's list of licences name it in a sentence with its licence,
+the front README's paragraph on what of the pages is under another licence names it in a sentence with its licence,
+and the front README's sentence on what the page of credits names has its name;
+it tries that reading on each text without the name,
+on a sentence that names the data set beside another sentence with the licence,
+on a README whose paragraph begins another way and on pages without such a line.
 `test/part-proposals.test.mjs` holds a part that is not written to the files beside the app:
 every section that a served page marks as not written names the form this site has,
 which is a file of the repository,
@@ -3817,6 +3835,7 @@ takes 6.7 minutes of tests on that machine and 8.7 by that most,
 with two more shards over 8 and sixty-six under 3,
 which no run of the workflow had timed when it was reckoned.
 The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
+With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -3854,6 +3873,10 @@ which runs no shard,
 it is the job the deploy waits for.
 The check has not been cut.
 The workflow's own runs have timed the job since: on the two runs of 11 Dec 2026 that were read it took 11 min 50 s and 10 min 21 s with 568 birds, where the build job took 7 min 18 s and 6 min 47 s.
+With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
+less than the 20 and a half with 568:
+the two were not measured under the same load,
+and no run of the workflow has timed the job with 630.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -6589,7 +6612,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   With none inside the page that was the dialog around the page:
   the word stood as far down the dialog as the tile stands down the page,
   and in a window lower than that the dialog held more than it showed and scrolled beside the page.
-  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 29 birds that face neither way it is.
+  Under the closed fold the word was not laid out at all; the tiles stand open, so on the 30 birds that face neither way it is.
   **Whatever else of a card's page is taken out of the flow needs a positioned box of the page above it**: `e2e/look-card-page.spec.ts` fails on a box around the page that holds more than it shows.
   The label of the last of the eight says how many continents the card's map colours in.
   [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
@@ -7045,7 +7068,7 @@ and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says wh
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have fewer that stand, because their sources say nothing for a part: most of those have nine, and a few have eight or seven.
+Some have fewer that stand, because their sources say nothing for a part: most of those have nine, a few have eight or seven, and two have four.
 Such a page says so in the part's place,
 with the part's heading and one fixed line,
 or tells the part as one with another under a title of the two,
@@ -7053,7 +7076,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 556 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 615 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7069,8 +7092,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a book's words are the book's own,
   proved letter for letter against its scan;
   a figure of an open data set (AnAge, CC BY 3.0) is the number of one cell of its row,
-  set into a fixed pattern of this site's words that names the data set,
-  and no page has such a line yet.
+  set into a fixed pattern of this site's words that names the data set ("AnAge lists 1 clutch a year.").
   What comes into the repository is a hand-over: the build, the pages, each bird's list for the map, the map base and the record.
   **`python3 -I scripts/bird-side/take-in.py <hand-over>` is the one way in**,
   and no file it writes is changed by hand:
@@ -7112,6 +7134,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a line that no second reader has read true on the words it has today,
   a mark of a source that is not what the record says,
   a map that is not what the rule draws from the bird's list,
+  a box "About this map" of a map that no book's words fill that speaks of a book anywhere but in its sentence on the mark "Wikipedia" and in its list of what the bird's book names and the map does not draw,
+  or that has not that list once with as many places as the bird's list for the map names,
   a page without a map that does not say so in its Range,
   a row of names at the top that is not the parts that stand,
   a part that is marked as not written and has a statement on the page or a line of the record,
@@ -7133,7 +7157,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   wherever that line stands among the statement's lines,
   and names a line of another kind of source beside it.
   The pinned archive of the data set is in no repository and the check reads none.
-  No page has such a line yet.
+  Pages have such lines since the batch of 12 December 2026,
+  which brought 51 of them on 23 pages:
+  an adult weight in the part about the size,
+  a clutch,
+  an incubation,
+  the clutches of a year and the age of maturity in the part about nesting,
+  and the longest life on record in the part about conservation.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
@@ -7176,11 +7206,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 568 birds it is 24.9 kB,
-  and the first load is 7.0 kB more than it was at 392 birds (2.6 kB gzipped),
+  at 630 birds it is 27.6 kB,
+  and the first load is 2.5 kB more than it was at 568 birds (0.9 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
+  A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (35 kB, 6 kB gzipped),
   as a `<link>`.
@@ -7254,7 +7284,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
   a word that is longer than a box is wide on any screen:
   it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
-  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px.
+  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px, and so does the Crested Tit's, by 323px and by 131px.
   One box that scrolls is behind another statement:
   on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
   and its box scrolls sideways by 47px at 390px.
@@ -7376,25 +7406,32 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `take-in.py` takes such a page, and refuses a list beside it, a page that draws a map without its list, and the lands of a map on a page that draws none.
   `check.py` holds such a page to saying so once, in its Range and in its record, and to holding nothing of a map, the map's credit in its sources included; a page with a map must not say it.
   The frame draws such a part as it is: it finds no map and asks for no lands.
-  A map of recorded sightings of such a bird would stand in a section of its own at the part's end (`framed()`), which was read in the code and not tried.
+  A map of recorded sightings of such a bird stands in a section of its own at the part's end, after the sources, under the heading "Sightings", with no chip and no arrow (`framed()`).
   The browser tests of the maps go by the birds that have a list for the map (`WITH_A_MAP` in `e2e/bird-side.spec.ts`).
-  **No page of the repository is such a page yet**: the rule was tried on a page that the tests make of one that has a map.
+  **Two pages of the repository are such pages**, since the batch of 12 December 2026.
+  The article of one names a land of the map's set and does not say that the bird lives there:
+  its note begins "Not shown:",
+  and the box behind it says where the name stands and why the map does not show it.
+  That bird has a map of recorded sightings, which stands at the part's end as said.
+  The article of the other names no land of the set: its note begins "Looked for, and not found:", and the page has no map of either kind.
+  The count without cookies is told `view-bird-maps-sightings` by the first and `view-bird-maps-none` by the second, each beside `view-bird-part`.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 568 birds of 10 December 2026,
+  For all 630 birds of 12 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
-  13 to 26 kB;
+  9 to 26 kB;
   read to the end,
-  258 to 404 kB,
-  with a book's picture of up to 134 kB.
+  254 to 403 kB where the page has a map,
+  with a book's picture of up to 134 kB,
+  and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 568 birds as with 392: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 630 birds as with 568: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -7690,10 +7727,15 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **724 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-556 of them are birds that have the part "The bird": their page has the frame in the Range section, with the sightings first and the range map one press away.
-The other 168 have no part, and their page ends with the map alone.
+615 of them are birds that have the part "The bird":
+the page of 614 has the frame in the Range section,
+with the sightings first and the range map one press away,
+and one,
+whose Range draws no map,
+ends its part with the map alone.
+The other 109 have no part, and their page ends with the map alone.
 23 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, 3 have lines only under a name that waits for a person's yes, and 2 are a race of a species.
-12 of the 23 have the part and show their range map alone, as before, and the pages of the other 11 are what they were.
+15 of the 23 have the part: 14 show their range map alone, as before, and one shows no map; the pages of the other 8 are what they were.
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
 the check,
@@ -7889,7 +7931,7 @@ The look was made by a language model from the run's pictures and tables; no per
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 568 birds is 9.1 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 630 birds is 9.9 kB gzipped.
   With the 724 birds it names it is 31.7 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -7956,6 +7998,7 @@ The look was made by a language model from the run's pictures and tables; no per
   They are put into the map of the view that is on when it comes near, and at a switch the component moves them from the map that had them into the map that is shown, between that map's two marks.
   So no id stands twice in a page, whichever view is on, and a land that a range map fills keeps its colour there and back.
 - **A bird with sightings and no part gets the frame alone**: `app-bird-side` is then drawn for the map only, last on the sheet, under a small heading "Sightings", with no chip and no arrow.
+  So does a bird that has the part and whose Range draws no map: the frame is then the last section of the part, after its sources (see "A page can be without a map").
   A piece is set by the rules of the part's style sheet, `assets/bird-side/part.css`, which such a page would not have.
   So the service hands a map out only with that sheet, fetched as it is for a part, and the frame's own rules are in the component's stylesheet.
 - **A piece goes through the same lists as a part** (`readPart()`): anything out of them and the piece is not drawn, the page is the page without it, and the console says why.
@@ -12178,7 +12221,7 @@ It is shown to a visitor whose display is the historical plates, in the list and
   and 1039px or more at 1280x800.
   At 1920x1080 and at 768x1024 they stand in one window on none of those pages either.
   In a taller window they can.
-  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on five of the 38 pages, and they are both in sight as the page opens on none.
+  At 2560x1440 a scroll brings the sign and the link into sight together, under the page's bar, on six of the 38 pages, and they are both in sight as the page opens on none.
   At 1920x1200 a scroll brings both into sight on one page.
   Those counts go up as birds of the list get the part "The bird": a page that has the part has no block above its fan art that offers to propose one, and its link is that much nearer to the sign.
 - **Its words are one row of the `Other` sheet**, `Draw this bird for Wingsearch?`, which `scripts/art-wanted/add-strings.py` adds to the template and to every workbook.
@@ -14443,6 +14486,11 @@ and the fonts.
   and `Some were then edited for the site` (which `test/plate-style.test.mjs` reads after the full stop of the sentence before it, in the same line) are in `docs/plates.md`.
   The share of the cards that have a plate is in the README's "Bird pictures", in the words that test holds for the README and for this file.
   The list of the old books is in `docs/credits.md`, in one line, and `test/bird-side-books.test.mjs` reads it there.
+  The open data set of the birds' pages is named in the README twice,
+  in its sentence on what `docs/credits.md` names and,
+  with its licence,
+  in the paragraph of "License" on the pages about the birds,
+  and the same test holds both while a page has a line of it.
   "What is counted" and "License" are in the README, every word as the tests of the count, of the plates, of the players' pictures and of the flags hold them.
   **So a change that brings plates changes three files**: the numbers in `docs/plates.md`, the share in `README.md`, and this file.
 - **A count on one of the two pages is counted from the repository's data, and never copied from an older text.**

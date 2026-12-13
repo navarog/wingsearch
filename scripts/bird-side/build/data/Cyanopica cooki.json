@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanopica cooki",
+ "common": "Iberian Magpie",
+ "card": {
+  "id": 514,
+  "common": "Iberian Magpie",
+  "set": "promoEurope",
+  "points": 6.0,
+  "wingspan_cm": 39,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "Although Iberian magpies nest in colonies, they always nest in separate trees.",
+  "power": "Lay 2 [egg] on each adjacent bird with a [platform] nest.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Cyanopica cooki.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 9,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, the lines the look names. The headings “The Magpie” and “Magpie” in Saunders’s Manual and in Gould’s two books of the birds of Europe and of Great Britain are the Common Magpie’s, another bird. The bird’s own name stands as “77. Cyanopica cooki, Bonaparte. The Spanish Azure-winged Magpie.” on leaf 99 of a held item that is no volume of the build (ornithologyofstr00irbyrich); a volume the build does not hold is not taken in this half, so nothing of it is used and the bird is written without a book. The other lines stand in the British Museum’s Catalogue, which the list of held books marks as a catalogue."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

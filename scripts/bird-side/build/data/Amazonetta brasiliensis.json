@@ -1,0 +1,422 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Amazonetta brasiliensis",
+ "common": "Brazilian Teal",
+ "card": {
+  "id": 617,
+  "common": "Brazilian Teal",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 62,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "At rest, this duck looks all brown, but in flight it reveals blue wings.",
+  "power": "If the player to your right has at least 2 [card] in their hand, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     13
+    ],
+    [
+     175,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "349. QUERQUEDULA BRASILIENSIS (Om.). (BRAZILIAN TEAL.)",
+     "text": "349. QUERQUEDULA BRASILIENSIS (Gm.). (BRAZILIAN TEAL.)",
+     "differences": [
+      {
+       "text_layer": "(Om.)",
+       "scan": "(Gm.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Querquedula brasiliensis (Gm.)”, “Brazilian Teal”: the card’s bird under an older genus name; the English name is the card’s",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     20
+    ],
+    [
+     175,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "Description. — Above brown; head more rufous; lower back, tail, and lesser wing-coverts black; wings brownish black; outer webs of the inner primaries and the secondaries shining bronzy green; broad tips of the outer secondaries white, divided from the green colour by a black band: beneath paler, washed on the breast with rusty red; throat whitish; belly slightly banded with brown; bill blackish; feet red: whole length 15-5 inches, wing 7'0, tail 3*3.",
+     "text": "Description. — Above brown; head more rufous; lower back, tail, and lesser wing-coverts black; wings brownish black; outer webs of the inner primaries and the secondaries shining bronzy green; broad tips of the outer secondaries white, divided from the green colour by a black band: beneath paler, washed on the breast with rusty red; throat whitish; belly slightly banded with brown; bill blackish; feet red: whole length 15·5 inches, wing 7·0, tail 3·3.",
+     "differences": [
+      {
+       "text_layer": "15-5 inches",
+       "scan": "15·5 inches"
+      },
+      {
+       "text_layer": "wing 7'0",
+       "scan": "wing 7·0"
+      },
+      {
+       "text_layer": "tail 3*3",
+       "scan": "tail 3·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     25
+    ],
+    [
+     175,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "length 15-5 inches",
+     "text": "length 15·5 inches",
+     "differences": [
+      {
+       "text_layer": "15-5",
+       "scan": "15·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     27
+    ],
+    [
+     175,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "This richly coloured Teal, which is widely extended in South America from Guiana down to the Straits of Magellan, is usually met with in pairs near Buenos Ayres, although as many as five or six are sometimes seen together.",
+     "text": "This richly coloured Teal, which is widely extended in South America from Guiana down to the Straits of Magellan, is usually met with in pairs near Buenos Ayres, although as many as five or six are sometimes seen together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     30
+    ],
+    [
+     175,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "In habits it is a tree- duck, preferring water-courses in the neighbourhood of woods, and is frequently seen perched on horizontal branches.",
+     "text": "In habits it is a tree-duck, preferring water-courses in the neighbourhood of woods, and is frequently seen perched on horizontal branches.",
+     "differences": [
+      {
+       "text_layer": "tree- duck",
+       "scan": "tree-duck"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     32
+    ],
+    [
+     175,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "The flight is slow and with the wings very much depressed, as in a duck about to alight on the water; and the beautiful blue, green, and white speculum is thus rendered very conspicuous.",
+     "text": "The flight is slow and with the wings very much depressed, as in a duck about to alight on the water; and the beautiful blue, green, and white speculum is thus rendered very conspicuous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     35
+    ],
+    [
+     175,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "The note of the male in the love-season is a long plaintive whistle, singularly pure and sweet in sound, and heard usually in the evening.",
+     "text": "The note of the male in the love-season is a long plaintive whistle, singularly pure and sweet in sound, and heard usually in the evening.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 175,
+   "page": "133",
+   "lines": [
+    [
+     175,
+     37
+    ],
+    [
+     175,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 175,
+     "page": "133",
+     "text_layer": "It is a rather curious coincidence that the vernacular name of this Teal in La Plata should be Pato Portugues, which means, as things are understood in that region, Brazilian Duck.",
+     "text": "It is a rather curious coincidence that the vernacular name of this Teal in La Plata should be Pato Portugues, which means, as things are understood in that region, Brazilian Duck.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n174/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "habits1",
+     "habitat1",
+     "habits2",
+     "voice1",
+     "name2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 175,
+   "parts": [
+    [
+     "P. Z. S. 1869,",
+     "(Entrerios); Burm."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "habits1",
+  "habitat1",
+  "habits2",
+  "voice1",
+  "name2"
+ ]
+}

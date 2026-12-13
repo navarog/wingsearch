@@ -1,0 +1,23 @@
+{
+ "bird": "Megapodius reinwardt",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the whole of the Cobourg Peninsula on the north coast of the Australian continent",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "New Guinea and the adjacent islands",
+   "why": "the book names them as the nursery of the whole tribe of birds, not as a place of this bird",
+   "fact": "nd1"
+  },
+  {
+   "words": "many of the islands lying off the east coast",
+   "why": "a guess of the book’s about what later research would find (“probably”), and islands told only by the coast they lie off: no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

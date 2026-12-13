@@ -1,0 +1,489 @@
+{
+ "bird": "Conopophila albogularis",
+ "slug": "rufous-banded-honeyeater",
+ "name": "Rufous-Banded Honeyeater",
+ "sources": {
+  "wikipedia": "Rufous-banded_honeyeater",
+  "wikidata": "Q915993"
+ },
+ "why": [
+  "The lead is the mangroves: the article gives mangrove forest as the bird’s natural home, and John Gilbert, whose words the 1848 book prints, never saw it away from swamps and mangroves. Nearly all the page knows of its life, nest, eggs and voice is Gilbert’s, and is told as his.",
+  "The article is six sentences long, so the page shows one word of Wikipedia’s (a land in the map’s legend) and says the rest in its own words. Habitat has no part of its own (the lead holds it); the two weights are Wikidata’s and stand on one ruler; the map is filled for the one sentence that names a land of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bird of the mangroves",
+   "with": [
+    "habitat"
+   ],
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its natural home is mangrove forest, in the tropics or the subtropics.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "John Gilbert, whose words a book of 1848 prints, never saw it anywhere but in swampy places, or among the mangroves that border the deep bays and creeks of the harbours.",
+      "on": [
+       "habitat1",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead3",
+      "say": "To rear its young, Gilbert writes, it chooses small breaks in the mangroves: little coves or bays with a narrow entrance, shut off from every wind.",
+      "on": [
+       "habitat1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, for an adult."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A grown bird"
+       },
+       {
+        "label": "At birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both are Wikidata’s figures: it marks the one as an adult weight, the other as a birth weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A book of 1848 describes it: the head dark grey, all the upper side brown, the wings and tail a darker brown. Further on in that description:",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "look1q",
+      "quote": "size2",
+      "from": "throat pure white",
+      "to": "reddish buff"
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In the same description the wing feathers called primaries and secondaries, and the base half of the tail feathers, are edged with wax-yellow.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "It gives the irises of the eyes as bright reddish brown, the bill as blackish grey and the feet as bluish grey.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is a word of the 1848 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "John Gilbert, in the 1848 book, writes that its stomach “was very small, but tolerably muscular”, and that its food was insects generally.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest1",
+        "from": "two to three",
+        "to": "two to three"
+       },
+       "whose": "From a book of 1848, where the eggs “appear to vary” so in number.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Gilbert, in the 1848 book: the small nest hangs from the very end of a weak branch that juts out, so that it is over the water and about two feet from it.",
+      "on": [
+       "habitat1",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The bird, he adds, always picks a branch with leaves enough to protect the entrance, which is invariably at the top.",
+      "on": [
+       "habitat1",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "By Gilbert’s account the nest is a deep cup of narrow strips of soft, paper-like Melaleuca bark, matted together with small plant fibres, which also bind it firmly to the branch. Inside is a slight lining of soft grass.",
+      "on": [
+       "habitat1",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nest-fig",
+      "say": "The 1848 book says of its figures that they are of the two sexes, and the nest of the natural size.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, Gilbert writes, are rather long in shape and white, thinly freckled all over with bright chestnut-red, most of all at the larger end. He gives them as “nine lines long and six lines broad”.",
+      "on": [
+       "habitat1",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "season",
+      "say": "He found three eggs each in a nest of late November and in another of early December, and only two in a third, got towards the end of January.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Gilbert, in the 1848 book, calls it an extremely active little bird, constantly flitting from branch to branch and taking irregular flights.",
+      "on": [
+       "habitat1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "He writes that it also pours out its “agreeable melody” for a length of time without a break, while sitting on the topmost branches of the trees.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the breeding season, Gilbert writes, it shows “considerable pugnacity”: a readiness to fight.",
+      "on": [
+       "habitat1",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "beh3",
+      "say": "At other times, he says, it is rather familiar and may be easily approached.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Queensland"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Queensland is filled whole, for a sentence of Wikipedia’s that names it. Nothing else is filled: not the north of Australia as a whole, which the article and the 1848 book name, nor New Guinea, nor the Aru Islands.",
+    "on": [
+     "wp:lead/p1/s5",
+     "wp:lead/p1/s2",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s, which names Queensland; nothing is filled from the 1848 book. Northern Australia as a whole, New Guinea and the Aru Islands, named in the first line below, are not filled. Darwin, Mayday Island and Point Smith, named in the lines after it, have no fill of their own.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in northern Australia, in New Guinea and on the Aru Islands.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Queensland, in Australia, is another of its native lands.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the suburbs of Darwin, in Australia, it is counted among the commonest small birds.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "John Gilbert first met it on Mayday Island in Van Diemen’s Gulf, a book of 1848 tells; afterwards he found it in a large inland mangrove swamp near Point Smith.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "John Gould, in his book of 1848, calls the bird a native of the northern portion of Australia.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A book of 1848 gives John Gilbert’s words: where he first met the bird it “appeared to be tolerably abundant”, and in a mangrove swamp he came to afterwards he found it “equally numerous”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its song made John Gilbert think of a goldfinch: on its flights, a book of 1848 quotes him, it utters a “pretty Goldfinch-like song”.",
+      "on": [
+       "habitat1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the breeding season its voice changes. Instead of its usual pretty note, a book of 1848 says, it utters “a chattering and vociferous squeaking”.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a book of 1848 the bird is “This new species”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1848 by John Gould calls it the White-throated Honey-eater. Its heading gives the scientific name as Entomophila albogularis, followed by “Gould”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article calls it the rufous-banded honeyeater. Its scientific name there is Conopophila albogularis, and its family the Meliphagidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The ornithologist F. Salomonsen recognised two subspecies of it, named albogularis and mimikae. J. Ford did not agree with that division.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Gilbert found the eggs not very unlike those of Malurus cyaneus in the colour and the placing of their marks.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a likeness to another bird that the page can name only in Latin; the eggs’ colour is told in plain words"
+  },
+  {
+   "say": "The book’s description has the middle of the belly and the feathers under the tail white.",
+   "on": [
+    "size2"
+   ],
+   "why": "the look has its lines; the throat and the chest are quoted"
+  },
+  {
+   "say": "The article calls the bird’s place among Darwin’s small birds notable, and gives a lack of introduced birds as the reason.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the sentence does not say plainly whose lack it means; the page keeps to its first half"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rufous-banded honeyeater”, the revision of 5 October 2025: no sentence, list, table, caption or box gives one. Wikidata, item Q915993, as it stood on 15 November 2026: none. Gould, 1848, vol. 4, the passages of the bird’s account on its unnumbered page: none."
+  }
+ ],
+ "doubts": [
+  "The map, Australia: the 1848 book and the article both name the north of Australia, a part for which the map’s set has no area; one sentence of the article names Queensland, a state of the set, as a land the bird is native to. Drawn: Queensland alone, from that sentence (clause “named”): a land of which a sentence names a part that the set has is filled in that part and not whole. The other way is the whole of Australia from the book’s words, as a part fills a land. A case for a decision.",
+  "The map, New Guinea and the Aru Islands: the article names both as places of the bird. New Guinea is an island that two lands share, and such an island is left unfilled; the Aru Islands are no area of the set. Neither is drawn, and the lines beside the map say so. A case for a decision.",
+  "The map, the book’s places: Mayday Island, Van Diemen’s Gulf and Point Smith are no areas of the set. They are named in a line of the Range and in the line under the map; the map’s box does not list them. Van Diemen’s Gulf is not Van Diemen’s Land: nothing of Tasmania is meant. Darwin, which the article names, is a town and no area of the set; no source in hand says in which state it lies.",
+  "The clutch: Gilbert, in the 1848 book, has the eggs vary from two to three, with the nests he found; Wikidata’s “litter size” is 2, from a paper on clutch sizes. The book’s words stand as the figure, since they tell more, and Wikidata’s number right under them.",
+  "Days on the eggs: Wikidata gives 15 days and names the Handbook of the Birds of the World as its source, a work this site links and never copies. Not shown.",
+  "The weights are Wikidata’s alone (11.5 g marked adult weight, 1.59 g marked birth weight, both from one paper on body sizes); the article and the book give no weight, no length and no wingspan. The card prints a wingspan of 22 cm, which is the game’s.",
+  "The English name: the 1848 book calls the bird the White-throated Honey-eater, the card and the article the rufous-banded honeyeater. The page’s head is the card’s; Its names tells the book’s name as the book’s, and does not say why the name changed: no source in hand does.",
+  "Who named it: the book’s heading sets “Gould” after the scientific name, and the article’s box gives Gould and 1843 as the authority, but no sentence of the article and no passage says in words that Gould named the bird. The page says what the heading shows.",
+  "Food: Gilbert found insects; the card gives invertebrates and nectar; the article says nothing of food beyond the family’s name. The page says insects, as Gilbert’s finding.",
+  "The egg’s size is given in lines, a measure the book does not explain; it stands in the book’s own words and is not turned into millimetres.",
+  "The two subspecies in the article’s last sentence are written there like names of species; the page gives only their second words.",
+  "The article’s sentences: none of them stands in quotation marks, and none is a quotation of a work of the Cornell Lab; all six could be used. The second half of the sentence on Darwin is not used (its meaning is unclear).",
+  "The lead: mangroves are taken as what the bird is known for, since the article and the book agree on them; that it is among the commonest small birds of Darwin’s suburbs stands under Range.",
+  "Conservation has the status and one line of 1848 on how common Gilbert found the bird; the article gives no number, no threat and no trend.",
+  "Whose words: five passages of the 1848 book are John Gilbert’s, quoted by Gould, and the page’s boxes say so. Each line that names Gilbert by name cites, before its own passage, the passage in which the book says “says Mr. Gilbert” and opens his words. The fun fact on the voice in the breeding season, whose sentence is not in the first person, is told as the book’s; its box still names Gilbert.",
+  "Habitat: what the sources have of it is the page’s lead, which carries the part (mangrove forest in the article; swampy places and mangroves in Gilbert’s words). The mangrove swamp near Point Smith and the suburbs of Darwin stand under Range, as places. No source in hand has more of the habitat."
+ ],
+ "status_read": []
+}

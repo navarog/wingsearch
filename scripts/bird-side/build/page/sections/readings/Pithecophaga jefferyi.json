@@ -1,0 +1,1037 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "By length and by wing area, this is counted as the biggest eagle alive. Only two eagles are heavier: Steller’s sea eagle is one, the harpy eagle the other.",
+   "key_sha256": "a7493b56f70e6f65ba5c5115864059ddf1321b70e595248f4a22abd91e32aa95",
+   "note": "The grounds say it is 'considered the […]', and that only Steller's sea […] are 'larger in terms […]'. 'Heavier' is a plain rendering of that.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "len-male",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Males, on average: 95 cm",
+   "key_sha256": "9ea90da436caf04bd472bbf1c062e8210fc81ea7b57d05f24e8c0c06df404523",
+   "note": "A survey of specimens 'found the average […]... for males'. Figure, unit and the word average match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "len-female",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Females, on average: 105 cm",
+   "key_sha256": "43ed9dfa6256efd698b66db7fb7293ad2780b10e6fd822831b8e9f5d5fed7a5c",
+   "note": "The same survey gives '105 cm... for females' as the average. Figure, unit and the word average match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "len-longest",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "The longest one measured: 112 cm",
+   "key_sha256": "903d33c4f4eaf67225ca644c295bef586b8f15699281d7947983f113d1d03f1e",
+   "note": "The grounds say 'The longest Philippine […]'. The line leaves out that the bird was captive, which is an omission and not an added claim.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its length: usually 86–102 cm",
+   "key_sha256": "c1b998189d63b5d63963c5af8bb1e72bbc55bcc12da2fe63ce95142ed8cd5d99",
+   "note": "The grounds say it 'generally measures 86 […]... in length'. 'Usually' keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "span",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its wings, tip to tip: 184–220 cm",
+   "key_sha256": "7fdd005e55527e5c53a2335544a3f217976dd925010d9165f9376972f3767427",
+   "note": "The grounds say 'has a wingspan […]'. The line names it as the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "weight-male",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Males, on average: 4.5 kg",
+   "key_sha256": "2611f179a04b37176a697502614b73a86ad00952c5a5673dd545a96825f1ef77",
+   "note": "The grounds say 'others have found […]... 4.5 kg... for males'. This matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "weight-female",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Females, on average: 6.0 kg",
+   "key_sha256": "dfe0bc18c4952e5fa24a5f07f62e4ce0f433c56461d95acbc79e7f2944ab50c2",
+   "note": "The grounds give an average of '6.0 kg... for females'. This matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Weights usually given: 4.04–8.0 kg",
+   "key_sha256": "3be1e6a2795a8da4fab51bfcada7f00867283633a5fb2c8ad232ab537d13754f",
+   "note": "The grounds say it 'weighs 4.04 to […]', hedged by 'generally'. 'Usually given' keeps the hedge and the span.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Dark brown above and white below, with a shaggy crest of long brown feathers on the back of its neck, like a mane.",
+   "key_sha256": "78f65855d0e38f8016f887027e34b364a2f49d3377c05cf62ea38d0a8a42ce8f",
+   "note": "The grounds say 'The back... is dark brown […]' and the 'nape is adorned […]'. 'Above', 'below' and 'back of its neck' are plain renderings of back, underside and nape.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eyes blue-grey, legs yellow, the big high-arched beak bluish-grey.",
+   "key_sha256": "fd94f3fad4cbe43d660ea8bf315094559b218647196e54b8babe59b618cf470a",
+   "note": "The grounds say \"eyes are blue-gray\", \"heavy legs are yellow\" and \"large, high-arched […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A forest bird, found above all on steep ground, from the lowlands up into mountains more than 1,800 m high.",
+   "key_sha256": "4ec646581adb82ff301a60b8a62a8f224c62babeb73365269116c2528100cbc5",
+   "note": "The grounds say \"dipterocarp and mid […]\" and \"from the lowlands […]\"; the line matches, and \"above all\" fairly renders \"particularly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "A pair needs a very big stretch of forest to bring up its chick, so the felling of forest hits this bird hard.",
+   "key_sha256": "482f769a6955329cce219093b08dae126fa5243fdcfea1329187110c0218876f",
+   "note": "The source says \"a large home range\" and \"extremely vulnerable to deforestation\". \"A very big stretch of forest\" adds degree and makes the home range all forest, which the source does not state.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In the forests of the Philippines it evolved with no other predators around, and became the top hunter there.",
+   "key_sha256": "3336f66cd39241be80f8dff4233aaf183f1a58500492d0e7266b1b6db9718a0f",
+   "note": "The ground says \"Evolution in the […]\"; the line matches.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its chief prey is usually the Philippine flying lemur, about as big as a tree squirrel. In some places it may make up about 90% of the eagle’s food.",
+   "key_sha256": "bc89e858d68cacd3cba2e22bec43629dd66543d0820260b5cdf5d1129427fe90",
+   "note": "The ground says \"primary prey is […]% ... in some locations\". The line keeps \"usually\", \"may\", \"about\" and \"some places\".",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "On Luzon, where no flying lemurs live, it hunts mainly macaques, reptiles and a giant cloud rat.",
+   "key_sha256": "9939a7724ab2250d893d058d04d09ff75332041eacd908435a9bc920a325b97a",
+   "note": "The grounds say flying lemurs \"are absent in Luzon\" and \"The primary prey […]\"; \"mainly\" fairly renders \"primary\".",
+   "rests_on": [
+    "wp:Diet/p2/s4",
+    "wp:Diet/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "prey-small",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Smallest prey: a bat: 10 g",
+   "key_sha256": "277624329334ab5032e7cfabc8a624c9ebd25a8eb4a6c2085be92572496831b9",
+   "note": "The ground says prey specimens \"ranged in size […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "prey-large",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Largest: a Philippine deer: 14 kg",
+   "key_sha256": "97f88a9d7e0f2932e1096a84fafb6887dd99425a70c52444bb6a3b1dbb7f4a39",
+   "note": "The ground says prey ranged \"to a Philippine […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "food3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It does catch monkeys, but it takes whatever prey is plentiful and easy to get.",
+   "key_sha256": "fe37ae5b59a4db580b8966e3cd4c4eddeea5c394cb00a7723cb307997298b201",
+   "note": "The ground says \"do prey on […]\" and \"opportunist apex predator […]\"; the line is a fair plain rendering.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1 eggs",
+   "key_sha256": "1834f632704142ea2e6b3e7b9ea351d6341701f0ebf18ea8c2abd47641979a44",
+   "note": "The ground says \"typically lays one egg ... occasionally two\"; \"usually 1\" keeps the hedge (the plural \"eggs\" is only a slip of grammar).",
+   "rests_on": [
+    "wp:Reproduction/p3/s10"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days on the egg: 58–68 days",
+   "key_sha256": "22818f2f8c839d58b7e0e1656519f0aac94d3f52339a2e9f41ba3fec74df52ce",
+   "note": "\"incubated for 58 […]\": the number, unit and span match, and the name fits.",
+   "rests_on": [
+    "wp:Reproduction/p3/s13"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The egg is usually laid late in the afternoon or at dusk. Now and then two eggs have been reported.",
+   "key_sha256": "1653db5eefe7120e74ec9b17ed36d4ff45be60d3f1dfc2f651e1e0b5c8cc66f1",
+   "note": "\"typically lays one […]\": \"usually\" and \"now and then\" keep both hedges.",
+   "rests_on": [
+    "wp:Reproduction/p3/s10"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mother and father both keep the egg warm; she takes most of the daytime and the whole night.",
+   "key_sha256": "d34f153f93da52d9858ea21bbad1b309e39ab4930c11cc7377be95bd7a183fba",
+   "note": "\"Both sexes participate… the female does […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Reproduction/p3/s14"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest looks like a huge platform of sticks. It can measure about 1.5 m across and has a lining of green leaves.",
+   "key_sha256": "198731091628a8b353a4cac45ab1f2f9f5b0d2f34f3edf07b4c94f4bee46d290",
+   "note": "\"resembles a huge […] across\": the hedges \"can\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s4",
+    "wp:Reproduction/p3/s6"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Normally it sits in a tall forest tree whose crown is open, around 30 m up or even higher.",
+   "key_sha256": "e864828417edee8544cbd91694cf0cccc886da568f74940066e174c2ec694c90",
+   "note": "\"normally built on […]\" and \"around 30 m or even more\": \"normally\" and \"around\" are kept, and leaving out the dipterocarp is only an omission.",
+   "rests_on": [
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "young1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The young eagle first flies at four or five months old, but both parents go on caring for it: 20 months in all.",
+   "key_sha256": "8b7ba84343ef40cb2c6fb15f6df82c6ce199a9e70fb024608206cf9bd79381a6",
+   "note": "\"fledges after four […]\" and \"Both parents take […]\" match the line.",
+   "rests_on": [
+    "wp:Reproduction/p4/s3",
+    "wp:Reproduction/p4/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "young2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "So a pair can nest only every other year, unless its last nesting failed.",
+   "key_sha256": "21205c5900085e0cba9762e34ed72965de7da79badff699803e364e7ae9e1294",
+   "note": "\"unless the previous […]\" matches the line.",
+   "rests_on": [
+    "wp:Reproduction/p4/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It hunts in two main ways: perched near the top of the forest, hardly moving, watching for prey; or gliding from perch to perch.",
+   "key_sha256": "5255fbb9f3e1e84c6383dd1848b8b37971b20da6512c38bcc4da9f0bb6720012",
+   "note": "\"primarily use two […]\" and \"periodically gliding from […]\" are rendered fairly.",
+   "rests_on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A pair sometimes hunts monkeys as a team: one eagle perches close by to hold the troop’s attention while its mate swoops in from behind.",
+   "key_sha256": "e4ce0ac04a8947f16da8bed2b08652f6cb4a733ca1aec5ba473125a9ee13d566",
+   "note": "\"sometimes hunt troops […]\" matches, and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Diet/p3/s6"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "A macaque is often as big as the eagle, or bigger; one eagle is reported to have broken a leg in a fall with a big male.",
+   "key_sha256": "e11b0615744430a4a61817a2a43c5d7f14f6915ca77ebbdc5586365056782afa",
+   "note": "The source says the macaque is \"often around the […]\"; the line's \"as big as\" drops the hedge \"around\". The broken-leg report is carried by \"an eagle has […]\".",
+   "rests_on": [
+    "wp:Diet/p3/s7"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A female is ready to breed at five years old, a male at seven. Once two have paired, they stay together for life.",
+   "key_sha256": "84afadcaa944914ec2d53c8b11a75b936f827ee3bb260d99cfd5e853d7789b42",
+   "note": "\"Matures sexually at […]\" supports \"ready to breed\", and \"remains together for […]\" supports \"stay together for life\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In courtship the two soar together, the male dives after the female, and she turns over in mid-air so that each shows the other its claws.",
+   "key_sha256": "bf9d2d37e89d525a400eefdf70f55657a64dac3b4227a4afd4067477acbe26d2",
+   "note": "The line follows \"paired soaring\", \"the male chasing […]\". It leaves out the nesting territory, which is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Young eagles have been seen at play: clutching knotholes with their claws, attacking lifeless things for practice, trying to hang head down.",
+   "key_sha256": "a6bb459fd7aac6ed18c9fe3a80e7fe7d64096475153ec790378463622cf6820f",
+   "note": "\"Gripping knotholes in […]\" and \"attempt to hang […]\" carry all three parts of the line.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p3/s1",
+    "wp:Ecology_and_behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "The Philippines are filled whole, though the sentence puts the eagle on four islands only; the map’s set has no area for an island of the country.",
+   "key_sha256": "6707e57e787b866abc8a6c9cc3326a6760597f51ea7aca87d71d659cb5c76bc3",
+   "note": "The sentence says \"can be found […]\", not that the eagle is on those islands \"only\", so the line adds an \"only\". The claim that the map's set has no area for an island is not shown in the grounds. Filling the whole land for parts it cannot draw agrees with T5, T10 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It lives nowhere but the Philippines, and there on four big islands: Mindanao, Leyte, Samar and the east of Luzon.",
+   "key_sha256": "4408a2de158e770c983110ec2c767bf8ff72415906d4087c1d8c39d67efe7592",
+   "note": "\"Endemic to the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "pairs-mindanao",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mindanao: 82–233 pairs",
+   "key_sha256": "4423bb4ff4cbd8e10b5cc3b98b1f04ae141b6e4cf73dccaa66c36c8f8fc2379a",
+   "note": "\"Between 82 and […]\" on Mindanao; the number, span and unit all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "pairs-samar",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Samar: 6 pairs",
+   "key_sha256": "7fbcf8af159a6ed754abb8ea41cce2abca830b2c2dfe90ea122be87d7c36b802",
+   "note": "\"Only six pairs […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Leyte’s eagles may be gone: none has been seen since a typhoon wrecked the forests in 2013. Two rescued eagles from Mindanao were set free there in 2024.",
+   "key_sha256": "de6e8d8cb3b04a265b98a833c3b9bb369eb6644d68b4f34e11aeaa87b40f7d1f",
+   "note": "The hedge is kept: \"may have been […] … no sightings since\". \"In June 2024 […] … eagles … from Mindanao were released\" stands in the context of the Leyte project.",
+   "rests_on": [
+    "wp:Reintroduction_to_Leyte/p1/s1",
+    "wp:Reintroduction_to_Leyte/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "the same status, given in 1994 by BirdLife International together with the IUCN.",
+   "key_sha256": "210a63edcf88bd9566a49a09c1d0d4c28b23b653d54acc31639319ffc4d9b188",
+   "note": "\"In 1994, the […].\" The grounds do not show which status \"the same status\" refers to.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eagles left: 180–600 birds",
+   "key_sha256": "1ec652e91e186f30926a1cfb47068eda38f0dc3ff639d84562613a3e2d0a4d78",
+   "note": "\"The current population […]\"; the figure and its name match.",
+   "rests_on": [
+    "wp:Conservation/p2/s15"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its greatest danger is the loss of its forest, which is logged for timber and cleared for farms.",
+   "key_sha256": "593e8cb2aad400ea1874aa0c69fcd4f964620517faafead5807ac7c55079937e",
+   "note": "The grounds say \"most significant threat ... is loss of habitat\" through \"deforestation through logging […]\". \"Logged for timber\" and \"cleared for farms\" are plainer words for logging and agriculture.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Mining, pollution, pesticides and poaching harm it too, and now and then one is caught in a trap set for deer.",
+   "key_sha256": "8a4dd3ae04ec5cedb5ceea22f0eec9b61ae3fc9efbc0911d121af7445c64ef21",
+   "note": "The grounds name \"Mining, pollution, exposure […] ... and poaching\" as threats and say they are \"occasionally […]\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Conservation/p2/s3",
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Killing one is a crime, punished with as much as 12 years in prison and heavy fines. Yet since 2019 over 20 eagles have needed rescue, most of them with gunshot wounds.",
+   "key_sha256": "f46463d1ae2950b22524f5d361579103d76fae3ef5ecf9a2cbd1beb85fd25061",
+   "note": "\"Up to 12 […]\" matches \"as much as 12 years\". \"More than 20 […]\" since 2019 matches the line, and the hedge \"mostly\" is kept as \"most of them\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A foundation in Davao City breeds the eagle in captivity: first in 1992, and 31 times by 2025.",
+   "key_sha256": "0b618fdc786258bff00fc065a4760a9663a6a7214a6b55fa17c42dac3be7967e",
+   "note": "The grounds say the first captive […]\".",
+   "rests_on": [
+    "wp:Conservation_2/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "In 2019 a pair of these eagles went on loan to a bird park in Singapore. Before they travelled, two passports were printed specially for them.",
+   "key_sha256": "d56ee169b6f3f75fb0540dcbbf5be2c08d3bbae9707c1a5b1c6faf2abd0fac1a",
+   "note": "The grounds give a June 2019 loan of a pair to \"Jurong Bird Park Singapore\" and \"2 specially printed […]\" before shipping.",
+   "rests_on": [
+    "wp:Philippine_Eagle_Diplomacy/p1/s1",
+    "wp:Philippine_Eagle_Diplomacy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eight to ten days before her egg is due, the female stops eating, drinks a lot of water and lets her wings droop. It is called egg lethargy.",
+   "key_sha256": "6161966dc879c368c99c735733eed642e986545bab0ede931b84970a2c6340e7",
+   "note": "The grounds give \"Eight to 10 […]\", \"egg lethargy\", and that the female \"does […]\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s8",
+    "wp:Reproduction/p3/s9"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A captive eagle at a centre in Davao City lived 46 years.",
+   "key_sha256": "c32cef7dcb75b1843fb8d05900b5a670d8c8a3d2ddddaf9c040ab755dcf8496d",
+   "note": "The grounds say a captive eagle \"lived for […]\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its first name was the monkey-eating eagle: people of Samar, where it was first found, said it ate monkeys and nothing else.",
+   "key_sha256": "2a412393dac2c318f9ed533f0a040f42c2e8d95b5595f7016ea330e1e14b81b8",
+   "note": "The grounds say it was \"first called […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The first word of its scientific name, Pithecophaga, is made of Greek words for monkey and eater.",
+   "key_sha256": "42fa535de048c610180529102e14ed36071e1679427244a8bff318eea6f37a90",
+   "note": "The grounds say the generic name comes from Greek \"pithecus\" (ape […]). The generic name is the first word of the scientific name.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It proved to eat many other animals, and two other eagles shared the name. So in 1978 a proclamation by President Ferdinand Marcos renamed it the Philippine eagle.",
+   "key_sha256": "e9b6c45b3fdb8b5333eae8e9a9c228f7b6fcd1d3d93f2425bab649a3fce0bf19",
+   "note": "The grounds say it \"also ate other animals\" and list four kinds, so \"many\" is a mild gloss. They also say the name was shared with the African crowned […], and give the 1978 proclamation by Ferdinand Marcos.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Filipino speakers today mostly call it háribon, a name joined from two words that mean bird king.",
+   "key_sha256": "5d6895b7509330ef0d4d218ad9ff851a1fd6aefafacee63ab0a36fc730cd93b1",
+   "note": "\"Usually referred to […]')\" carries 'mostly call it' and the two words meaning bird king.",
+   "rests_on": [
+    "wp:Names/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Since 1995 it has been the Philippines’ official national bird, and the country’s 1,000-peso banknote shows it.",
+   "key_sha256": "98a15a6c1e5c8384c3237dcc16aad9aa6bffb7b622b327730b37d298e2bef433",
+   "note": "The grounds say it was \"officially declared […] ... on July 4, 1995\" and that it \"is also […]\".",
+   "rests_on": [
+    "wp:National_symbol_of_the_Philippines/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:National_symbol_of_the_Philippines/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "Averages from museum specimens. The longest was a captive bird; wild ones may not grow so long.",
+   "key_sha256": "76eadef9aec5668ef63ce3122473d38b905d619f41daab23c9eff8c77e582a30",
+   "note": "The averages come from \"a survey of […] ... natural history collections\". The 112 cm specimen \"had been kept […]\", and the line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Filled from a sentence of Wikipedia’s that names the Philippines: the whole country is coloured. The eagle lives on only four of its islands, named below, which the map cannot draw one by one.",
+   "key_sha256": "c8d1287ef1ad1d75e0d5f4a3409c8899926b08d662e69f3b610a2baed9c1f39b",
+   "note": "The sentence says the eagle \"is endemic […]\", and the fourth is only \"eastern Luzon\". It does not say 'only four'; the added 'only' claims more than the grounds. The whole-country fill itself follows T4, T5 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Leyte is given two pairs and Luzon a few; the line below says more of Leyte.",
+   "key_sha256": "7e4346292a4f999a652809038194f6c6ec7e28022bfb13c6e1aa79f984190aa7",
+   "note": "\"Two on Leyte […]\" carries the counts. Nothing in the grounds shows that 'the line below says more of Leyte'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9c443ac53345150e55206bcbbb307775c13320fb2ed13bd9363a6386606d2fb5",
+   "note": "\"Endemic to the Philippines\" names the land as the bird's place without a hedge. The islands it names are parts the map cannot draw, so filling the land whole follows T4, T5 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8ac7d243ed3bc22721a8d68da22f7388a69922dc5abfcb341495270cdd23072a",
+   "note": "\"A critically endangered species\" matches Wikidata's status and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6015e732cd75c568bdf4dcb89a92751bef72a04eaee448b445499bd48b32f31a",
+   "note": "\"Classified by the […]\" is the same status, with no newer year.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "94c3d6f7889ef12e006c9089bf0ddd42600d82a8736a354eba0d95c5bd28ebdf",
+   "note": "\"The IUCN believed […] ... survive\" gives a population estimate, not a Red List status or year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5405841b478bb911bd70640934a48478e313206f3ef5ce2911397f8109a0a118",
+   "note": "\"This critically endangered […] the same status; the penalty under Philippine law is not a Red List status.",
+   "rests_on": [
+    "wp:Conservation/p2/s14"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3c964e6eed4c56fd090af6870d7b3f4d76394a67af72481be11c3a668417b210",
+   "note": "The sentence speaks of a transplantation project in Leyte and of possible local extirpation after Typhoon Haiyan. It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Reintroduction_to_Leyte/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "The longest eagle",
+   "key_sha256": "f8accd2176874c36e1df6b2c98c469cabe5d77b7a294afdd50342eff405125a2",
+   "note": "The grounds say the bird is \"considered the […]\" by length and wing area. They also say Haast's eagle is excepted (\"outside of the […]\"), so the bare title \"The longest eagle\" drops both the hedge \"considered\" and the limit to living eagles.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8b9ccc3b1a6b906eaf104c03b4aa43b14470206327c9c277e8c0c520b291de64",
+   "note": "The title \"Size and look\" plainly covers what stands under it: length, wingspan, weights and plumage, eye, leg and beak colours, all as the sentences give them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "found at a nest",
+   "key_sha256": "55ce77e58ad44fc74bdd043aa933b5f6be973c0192759445b97eb9d9c11f24ef",
+   "note": "The ground says \"Prey specimens found […]\" ranged from a small […], so \"found at a nest\" is carried.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "found at a nest",
+   "key_sha256": "18a7c71d1e8ddd2819ac9e226777554316147e64243020475c1e93ab1c424fcb",
+   "note": "The same sentence says prey found at the […] ranged up to \"a Philippine […]\", so \"found at a nest\" is carried.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "To bring up one chick a pair needs a large range of its own, so the loss of forest hits this bird very hard.",
+   "key_sha256": "ed461714426739a316322232acb27680253556db7039641a75701d3acd32e178",
+   "note": "\"Each breeding pair […] … extremely vulnerable to deforestation\" is carried in plainer words.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "A macaque is often about as big as the eagle, or bigger; one eagle is reported to have broken a leg in a fall with a big male.",
+   "key_sha256": "fff59c49dfed791722001ead739d7d69c323273ce512b33b7a91ec40eeaf332a",
+   "note": "The line keeps the hedge of \"often around the […]\". The broken leg after […]\" is kept as \"reported\".",
+   "rests_on": [
+    "wp:Diet/p3/s7"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "The Philippines are filled whole, though the sentence goes on to name four islands, and of Luzon the east alone, as where the eagle can be found.",
+   "key_sha256": "ef63cf49cacc65006557e1acf05a3001f4e1c6176c4ab14376b2b02be6ecad83",
+   "note": "The sentence names \"endemic to the […] then \"four major islands […]\". The map fills the Philippines whole under Lives, as the line says. This is in keeping with T4, T5 and T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "Filled from a sentence of Wikipedia’s that names the Philippines: the whole country is coloured. That sentence, like the line below, names four islands where the eagle can be found; the map does not show them one by one.",
+   "key_sha256": "88f37c5068701ecdd992c88170acd8509f9e813763817811f6163dee7a25e3ac",
+   "note": "The map shows \"Lives: Philippines\" whole. The sentence and the page's line both name the four islands, which the map does not draw separately; this is per T1 and T8, which let a map show less with the line saying so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "Leyte is given two pairs and Luzon a few.",
+   "key_sha256": "15f7e00fa4662ca58cf10bdecd7a32c4fedd42b56f7df440d4d511acffee7620",
+   "note": "\"two on Leyte […]\" is matched exactly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "An eagle about a metre long",
+   "key_sha256": "a26693958981523b49d6b39c5bade73ac89d0e4f8428e8bd9ae4d29d12e57249",
+   "note": "The grounds give \"typically … 86–102 cm\" and averages of 95 cm (males) and 105 cm (females). \"About a metre long\" is a fair hedged summary and claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "food4",
+   "kind": "say",
+   "round": "703",
+   "verdict": "true",
+   "line": "Civets, squirrels, rats, snakes, monitor lizards and big birds such as owls and hornbills are taken too.",
+   "key_sha256": "7ea23f2022402a17ba6fbe7477027862ddffdafc3f9e10f3d287b6d59339755a",
+   "note": "Each prey in the line is in the grounds: 'civets are taken […]', 'flying squirrels, tree squirrels … rats', 'snakes such as […] … are mainly taken', 'Monitor lizards … have been taken', and 'large species such […]'. The line only says these are taken and makes no claim of how often, so dropping 'in many regions' and 'occasionally' adds nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Diet/p2/s6",
+    "wp:Diet/p2/s7",
+    "wp:Diet/p2/s8",
+    "wp:Diet/p2/s9",
+    "wp:Diet/p2/s11"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "704",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1 egg",
+   "key_sha256": "b9b9165d46f89b1c43616ad38092acff334c26fcb5b22e1d87a7c5710e2ebe02",
+   "note": "The source says \"typically lays one egg … although occasionally two […]\". \"Usually 1 egg\" keeps both the number and the hedge, and the eggs laid are the clutch.",
+   "rests_on": [
+    "wp:Reproduction/p3/s10"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "705",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5c2e9e5cc295359205fea2343daf6a2b4861de9f3a01cf66c73d4800ab416c4d",
+   "note": "The sentence gives a ZSL EDGE listing (\"top 15 EDGE species\", \"evolutionary distinct and […]\"), which is not an IUCN Red List status, and it names no Red List status or year.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pithecophaga jefferyi",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "705",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a0a85dc6589332ab2e5d546381e7d43fb3c6c8961b9e6c8c8a241f07c52eb4b5",
+   "note": "\"threatened primarily by […]\" names threats only; it states no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  }
+ ]
+}

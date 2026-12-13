@@ -1,0 +1,41 @@
+{
+ "bird": "Athene blewitti",
+ "fills": [
+  {
+   "area": "IN-GJ",
+   "kind": "lives",
+   "words": "Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MH",
+   "kind": "lives",
+   "words": "Maharashtra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MP",
+   "kind": "lives",
+   "words": "Madhya Pradesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-CT",
+   "kind": "lives",
+   "words": "Chhattisgarh",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-OR",
+   "kind": "lives",
+   "words": "Odisha",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
