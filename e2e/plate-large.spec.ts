@@ -514,6 +514,8 @@ for (const id of ON_PAPER) {
     type Place = { from: string, sheet: number, box: number[] }
     /** Where the bird lies on its sheet in each print: the sheet, then left, top, right and bottom in points. */
     const birds: Place[] = []
+    /** How far under the top of its sheet the plate's frame begins in each print, in points. */
+    const frameTops: number[] = []
     /** Where the card at the top of the page is painted with the card's picture, which every print has. */
     const cards: Place[] = []
     for (const dpr of [2, 1]) {
@@ -571,6 +573,7 @@ for (const id of ON_PAPER) {
           expect(frameTall / frameWide, `${from}: the frame's shape, worked out from its picture`).toBeCloseTo(tall / STEPS, 1)
           const frame = { top: plate.box[1] - placed.top / 100 * frameTall, left: plate.box[0] - placed.left / 100 * frameWide }
           expect(frame.top, `${from}: the frame's upper edge on its sheet, in points`).toBeGreaterThan(-POINT)
+          frameTops.push(frame.top)
           expect(frame.top + frameTall, `${from}: the frame's lower edge on its sheet, in points`).toBeLessThan(plate.paper[1] + POINT)
           // The credit, by its link to the scan's page: on the plate's sheet, under the frame and no wider than it.
           const under = (link: { box: number[] }) => link.box[1] > frame.top + frameTall - POINT
@@ -598,8 +601,19 @@ for (const id of ON_PAPER) {
     }
     // The bird is on the same place of the same sheet in every print, to a point (a browser lays a picture
     // on whole pixels of the sheet, three quarters of a point each), and has the shape of its box.
+    //
+    // One kind of plate can lie on another sheet from the two screens, and is held to that: a plate that is
+    // served here as upscaled has a line more in its credit on the screen that is given the larger picture
+    // ("Upscaled for Wingsearch"), and the plate with its credit is one thing that no sheet ends in. Where that
+    // line is what no longer fits into what is left of a sheet, the two begin the next sheet. The three prints
+    // from one screen are then on one place of one sheet, as always; from the screen with the line the plate
+    // begins the sheet after the other screen's, and the bird is as far from the sheet's sides and as large there.
+    // (Card 591's page is such a page: its plate is the 401 by 531 pixels of a small scan, which these tests
+    // serve as upscaled, and from two device pixels its plate began the fourth sheet where from one it stands
+    // on the third.)
     const [first, ...others] = birds
     expect(birds.length).toBe(6)
+    expect(frameTops.length).toBe(6)
     const bird = first.box
     expect((bird[2] - bird[0]) / (bird[3] - bird[1]) / (width / height), `${first.from}: the bird's shape`).toBeCloseTo(1, 1)
     expect(bird[2] - bird[0], `${first.from}: the bird's width on the sheet, in points`).toBeGreaterThan(100)
@@ -611,8 +625,32 @@ for (const id of ON_PAPER) {
           .toBeLessThan(POINT)
       }
     }
-    for (const other of others)
-      same(other, first, 'the bird')
+    /** The first print from the screen with one device pixel: the three before it are from the screen with two. */
+    const plain = birds[3]
+    const aLineMore = kindOf(id) === 'upscaled' && first.sheet !== plain.sheet
+    if (!aLineMore) {
+      for (const other of others)
+        same(other, first, 'the bird')
+    } else {
+      for (const other of birds.slice(1, 3))
+        same(other, first, 'the bird')
+      for (const other of birds.slice(4))
+        same(other, plain, 'the bird')
+      expect(first.sheet, `${first.from}: with a line more in its credit the plate begins the sheet after the other screen's`)
+        .toBe(plain.sheet + 1)
+      // It begins that sheet: its frame stands at the sheet's top, under no more than the sheet's own margin.
+      expect(frameTops[0], `${first.from}: how far under the top of its sheet the frame begins, in points`).toBeLessThan(72)
+      expect(frameTops[3], `${plain.from}: the frame is further down its sheet than a frame that begins one`)
+        .toBeGreaterThan(frameTops[0])
+      for (const side of [0, 2]) {
+        const which = side ? 'right' : 'left'
+        expect(Math.abs(first.box[side] - plain.box[side]), `${first.from}: the bird's ${which} on the sheet, against ${plain.from}`)
+          .toBeLessThan(POINT)
+      }
+      const high = (place: Place) => place.box[3] - place.box[1]
+      expect(Math.abs(high(first) - high(plain)), `${first.from}: the bird's height on the sheet, against ${plain.from}`)
+        .toBeLessThan(POINT)
+    }
     // And so is the card at the top of the page.
     for (const other of cards.slice(1))
       same(other, cards[0], 'the card')

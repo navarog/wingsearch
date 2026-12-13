@@ -2906,6 +2906,15 @@ from two it has to be the larger picture,
 where the plate has one;
 and the bird has to be on the same place of the same sheet in all six prints,
 to a point.
+One kind of plate may lie on another sheet from the two screens.
+A plate that these tests serve as upscaled has a line more in its credit on the screen with two device pixels,
+"Upscaled for Wingsearch",
+and the plate with its credit is one thing that no sheet ends in.
+Where that line no longer fits into what is left of a sheet, the two begin the next sheet.
+Such a plate is held to one place of one sheet in the three prints from each screen,
+to beginning the sheet after the other screen's with its frame at that sheet's top,
+and to being as far from the sheet's sides and as tall from both.
+The Purple Finch's page (card 591) is such a page, and came among the printed pages on 13 Dec 2026, when more birds had a plate.
 The plate has to be whole on one sheet with its credit under it:
 its picture drawn once (a picture across the end of a sheet is drawn on both sheets),
 its frame,

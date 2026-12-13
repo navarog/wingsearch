@@ -6750,6 +6750,13 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
+    One kind of plate is held to less across the two screens: a plate that the spec serves as upscaled has the line "Upscaled for Wingsearch" in its credit on the screen that is given the larger picture.
+    Its plate with its credit is a line taller from that screen, and where that line no longer fits into what is left of a sheet the two begin the next sheet.
+    The test holds such a plate to one place of one sheet in the three prints from each screen,
+    to beginning the sheet after the other screen's,
+    with its frame at that sheet's top,
+    and to being as far from the sheet's sides and as tall from both.
+    The Purple Finch's page (card 591) is such a page: from two device pixels its plate begins the fourth sheet, and from one it stands on the third.
     Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
     **On paper the plate stays whole on one sheet, with its credit under it** (`break-inside: avoid` on the plate's `figure`).
     A page that is printed whole, which is one with the bird side, was cut where a sheet ended: through the plate, which was then drawn on two sheets, or between the plate and its credit.
