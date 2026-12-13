@@ -203,6 +203,10 @@ OVAL = "oval"             # a ground's "kind": a scene, or the water a swimming 
 OVAL_RIM_MAX = 3          # levels of opacity: on the oval's rim, and just outside it, the picture is clear
 OVAL_SHOWS = 0.05         # the oval's own opacity above which it shows: a straight step of what it shows counts from here
 OVAL_TILT_MAX = 15        # degrees from level or from upright: a straight step of what an oval shows is followed along its line up to this tilt
+OVAL_LINE_RUN_MAX = 80    # card px: along such a line the step counts as a side of the scene from a longer run than this (a level or upright one from HARD_RUN_MAX)
+OVAL_LINE_SOFT = 3        # card px: along such a line the picture goes from opaque to nothing within this (a slanted edge is a pixel softer than a level one)
+OVAL_LINE_BAND = 1.5      # card px: an edge keeps to a line while it lies within this of it
+OVAL_LINE_HOLE = 2        # card px: a hole of up to this length in an edge along a line is bridged
 OVAL_BIRD_STEP = 3        # levels of opacity: a bird's pixel that the edit made clearer by more than this is lowered
 OPACITY_STEP = 3        # levels of opacity: the picture's and the record's differ where they are further apart than this
 OPACITY_OFF_MAX = 0.002   # share of the picture's pixels whose opacity is not the record's
@@ -598,28 +602,54 @@ def hard_runs(alpha, bird=None):
     return {side: longest_run(step) for side, step in hard_steps(alpha, bird).items()}
 
 
-def straight_runs(alpha, bird=None):
-    """As hard_runs, for a side that need not lie level or upright: per side, the longest run (card
-    px, counted along the row or column) of the same hard step along one straight line that is
-    tilted by up to OVAL_TILT_MAX degrees. A line that is not level crosses from one row to the
-    next, so the step counts where it lies in a band three pixels deep along the line, and the
-    lines tried lie so close that between two of them a step drifts by under a pixel over a run of
-    the limit's length. Never less than hard_runs says."""
-    reach = HARD_RUN_MAX + 1
-    most = int(np.ceil(np.tan(np.radians(OVAL_TILT_MAX)) * reach))
+def edge_traces(alpha, bird=None):
+    """Per side, the edge where the picture goes from opaque to nothing within OVAL_LINE_SOFT pixels
+    going out to that side, one pixel deep: the last opaque pixel of each such crossing. Laid as
+    hard_steps lays its steps, with the rows along the side. The bird's own outline does not count."""
+    opaque = alpha >= 200
+    if bird is not None:
+        opaque = opaque & ~(bird >= 0.5)
+    clear = alpha <= 40
     out = {}
-    for side, step in hard_steps(alpha, bird).items():
-        best = longest_run(step)
-        rows, cols = step.shape
-        band = step.copy()
-        band[1:] |= step[:-1]
-        band[2:] |= step[:-2]
-        y, x = np.arange(rows)[:, None], np.arange(cols)[None, :]
+    for side, (o, c) in {"bottom": (opaque, clear), "top": (opaque[::-1], clear[::-1]),
+                         "right": (opaque.T, clear.T), "left": (opaque.T[::-1], clear.T[::-1])}.items():
+        trace = np.zeros_like(o)
+        trace[:-1] = o[:-1] & ~o[1:]
+        near = np.zeros_like(o)
+        for k in range(1, OVAL_LINE_SOFT + 1):
+            near[:-k] |= c[k:]
+        out[side] = trace & near
+    return out
+
+
+def straight_runs(alpha, bird=None):
+    """As hard_runs, for a side that need not lie level or upright: per side, the longest stretch
+    (card px, counted along the row or column) over which the picture's edge keeps to one straight
+    line, a line that is tilted by up to OVAL_TILT_MAX degrees. The edge is edge_traces' (a slanted
+    edge crosses from one row to the next, and is a pixel softer there than a level one). It keeps
+    to a line while it lies within OVAL_LINE_BAND px of it, and a hole of up to OVAL_LINE_HOLE px in
+    it is bridged. The lines tried lie so close (a pixel of rise more in 140, a quarter of a pixel
+    apart) that a straight side is followed whole for 140 px and more. Never less than hard_runs
+    says."""
+    spacing, per_px = 1.0 / 140, 4
+    most = int(np.floor(np.tan(np.radians(OVAL_TILT_MAX)) / spacing))
+    deep = int(round(OVAL_LINE_BAND * per_px))
+    out = hard_runs(alpha, bird)
+    for side, trace in edge_traces(alpha, bird).items():
+        rows, cols = np.nonzero(trace)
+        if not len(rows):
+            continue
+        wide = trace.shape[1] + OVAL_LINE_HOLE + 2
         for rise in range(-most, most + 1):
-            if rise:
-                source = y + np.rint(rise / reach * (x - cols // 2)).astype(int)
-                best = max(best, longest_run(band[np.clip(source, 0, rows - 1), x] & (source >= 0) & (source < rows)))
-        out[side] = best
+            # how far each pixel of the edge lies from the line through the picture's middle, in quarter pixels
+            off = np.floor((rows - rise * spacing * (cols - trace.shape[1] / 2.0)) * per_px).astype(np.int64)
+            off -= off.min()
+            # one number for every (line, column) in which the edge lies: a run is a stretch of numbers that follow each other
+            held = np.unique(((off[:, None] + np.arange(deep)[None, :]) * wide + cols[:, None]).ravel())
+            breaks = np.flatnonzero(np.diff(held) > 1 + OVAL_LINE_HOLE)
+            first = np.concatenate(([0], breaks + 1))
+            last = np.concatenate((breaks, [len(held) - 1]))
+            out[side] = max(out[side], int((held[last] - held[first]).max()) + 1)
     return out
 
 
@@ -872,7 +902,10 @@ def ground_oval(record, state, alpha, bird, placed, core):
       - under it the picture goes nowhere from showing to clear along a straight run: where a side of
         what the cut shows crosses the oval, the oval's own opacity is next to nothing there (a
         twentieth at the most). Measured as a hard run is, on the picture's opacity over the oval's
-        own, and along the side's own line where the side is tilted (straight_runs);
+        own: in one row or column against HARD_RUN_MAX, as a level or upright side lies, and along
+        one straight line of any tilt up to OVAL_TILT_MAX degrees (straight_runs) against
+        OVAL_LINE_RUN_MAX, which is longer, because what a scene draws against bare paper (a
+        mound's outline, a branch, a leaf) runs nearly straight for a stretch too;
       - it lowers no pixel of a bird: a bird lies in its solid middle or is kept by its own mask.
     `alpha` is the picture's opacity, `bird` the bird's mask on the card, `placed` the cut's opacity
     on the card and `core` the bird's core there (as the whole-bird check takes them)."""
@@ -896,7 +929,7 @@ def ground_oval(record, state, alpha, bird, placed, core):
     # what the cut shows under the oval: the picture's opacity over the oval's own. Where the oval
     # shows nothing it is neither opaque nor clear, so no run is counted there.
     under = np.where(shows > OVAL_SHOWS, np.clip(alpha.astype(np.float32) / np.maximum(shows, 1e-6), 0, 255), 128.0)
-    runs = straight_runs(under, bird)
+    runs, lines = hard_runs(under, bird), straight_runs(under, bird)
     lowered = int(((alpha.astype(np.float32) < placed - OVAL_BIRD_STEP) & core).sum())
     ys, xs = np.nonzero(state["bird_as_made"])
     out = {"kind": OVAL, "grounds": len(ovals) + len(grounds_of(record, oval=False)), "box": list(ovals[0]["box"]),
@@ -905,8 +938,9 @@ def ground_oval(record, state, alpha, bird, placed, core):
         bw, bh = xs.max() + 1 - xs.min(), ys.max() + 1 - ys.min()
         out.update({"width_to_birds": round(float(max((g["box"][2] - g["box"][0]) / bw for g in ovals)), 2),
                     "height_to_birds": round(float(max((g["box"][3] - g["box"][1]) / bh for g in ovals)), 2)})
-    out.update({"rim": rim, "cut_by_a_side": runs, "birds_lowered": lowered,
-                "ok": bool(out["grounds"] == 1 and inside and rim <= OVAL_RIM_MAX and max(runs.values()) <= HARD_RUN_MAX and lowered == 0)})
+    out.update({"rim": rim, "cut_by_a_side": runs, "cut_along_a_line": lines, "birds_lowered": lowered,
+                "ok": bool(out["grounds"] == 1 and inside and rim <= OVAL_RIM_MAX and max(runs.values()) <= HARD_RUN_MAX
+                           and max(lines.values()) <= OVAL_LINE_RUN_MAX and lowered == 0)})
     return out
 
 

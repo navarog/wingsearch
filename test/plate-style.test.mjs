@@ -875,6 +875,43 @@ def draw(folder, lower=BLOCK[3], tilt=0):
     (work / "7.json").write_text(json.dumps(record, indent=2) + "\\n")
 
 
+def vignette(folder, cut=0):
+    """A second plate, as old plates mostly are: no painted block, but a bird on a mound with a twig
+    beside it, on bare paper. The mound's upper outline runs straight for a stretch, tilted by 6
+    degrees, and so do the twig's two edges, 10 degrees from upright: drawn things, and no side of a
+    scene. cut: if not 0, the mound does not end below in a round outline but in a straight side that
+    is tilted by this many degrees, as the side of a painted scene does on a page that lay askew."""
+    folder = Path(folder)
+    rng = np.random.default_rng(12)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    img = np.ones((H, W, 3), np.float32) * np.array([236, 228, 205], np.float32) + rng.normal(0, 1.5, (H, W, 3))
+    # the upper outline is straight from under the bird to 385, and falls away in a round shoulder at either end
+    upper = 558 + np.tan(np.radians(6.0)) * (xx - 330) + 0.02 * (np.clip(xx - 385, 0, None) ** 2 + np.clip(250 - xx, 0, None) ** 2)
+    lower = 640 + np.tan(np.radians(float(cut))) * (xx - 320) if float(cut) else 730 - 0.004 * (xx - 330) ** 2
+    mound = (yy >= upper) & (yy < lower)
+    img[mound] = np.array([125, 100, 70]) + 10 * np.sin(xx[mound] / 7)[:, None] + rng.normal(0, 5, (int(mound.sum()), 3))
+    twig = (np.abs(xx - 205 + np.tan(np.radians(10.0)) * (592 - yy)) < 5) & (yy >= 525) & (yy < 592)
+    img[twig] = np.array([90, 75, 50]) + rng.normal(0, 5, (int(twig.sum()), 3))
+    bird = ((xx - 290) / 95) ** 2 + ((yy - 420) / 150) ** 2 < 1
+    img[bird] = np.array([70, 50, 40]) + 25 * np.sin(xx[bird] / 9)[:, None] + rng.normal(0, 6, (int(bird.sum()), 3))
+    scan = folder / "scan.png"
+    Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).save(scan)
+    work, pack = folder / "work", folder / "pack"
+    work.mkdir()
+    pack.mkdir()
+    Image.fromarray(bird).convert("1").save(work / "7.bird.png")
+    cut_ = ps.cutter.cut(scan, {"threshold": 38})
+    (pack / "7.webp").write_bytes(cut_)
+    pin = {"bytes": len(cut_), "sha256": ps.sha256(cut_)}
+    theirs = {"bird": "Made-up Bird", "fetched": {"rendition": {"sha256": ps.sha256(scan)}}, "picture": pin, "cut": {"threshold": 38}}
+    (folder / "records.json").write_text('{\\n"plates": {\\n "7": ' + json.dumps(theirs) + '\\n}\\n}\\n')
+    record = {"id": 7, "bird": "Made-up Bird", "scan": {"sha256": ps.sha256(scan), "bytes": scan.stat().st_size}, "base": pin,
+              "outcome": "remove-background", "why": "the bird stands on a mound with a twig beside it, on bare paper", "cut": {"threshold": 38},
+              "ops": [], "picture": dict(pin), "prompts": {},
+              "masks": {"bird": {"file": "7.bird.png", "sha256": ps.sha256(work / "7.bird.png")}}}
+    (work / "7.json").write_text(json.dumps(record, indent=2) + "\\n")
+
+
 def sliver(folder, level):
     """The record's picture with a fault painted into its opacity before the scaling: along the right
     half of the oval's rim the scene keeps a sliver of opacity. The rim is worked out here, from the
@@ -892,25 +929,25 @@ def sliver(folder, level):
     (Path(folder) / "sliver.webp").write_bytes(ps.webp(ps.to_card(state["rgb"], alpha, state["box"])))
 
 
-{"draw": draw, "sliver": sliver}[sys.argv[1]](*sys.argv[2:])
+{"draw": draw, "vignette": vignette, "sliver": sliver}[sys.argv[1]](*sys.argv[2:])
 `
 const withTheTool = { skip: !canEdit && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`, timeout: 600000 }
 const quiet = { cwd: root, encoding: 'utf8', env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' } }
 const tool = (...args) => spawnSync(python, ['-B', `${styleDir}/plate_style.py`, ...args], quiet)
 
 // The limits the oval is held to, as the tool has them and as the rules state them.
-const OVAL_LIMITS = { rim: 3, run: 34, shows: 0.05, step: 3, tilt: 15 }
+const OVAL_LIMITS = { rim: 3, run: 34, line: 80, shows: 0.05, step: 3, tilt: 15 }
 // The scene's block is 60 to 560 by 60 to 760 px of the made-up scan, the bird 195 to 405 by 250 to 550, and
 // the cutter's window 13 to 607 by 16 to 804. This oval lies 10 px inside the block all round.
 const BOX = [70, 70, 550, 750]
 const oval = (box = BOX, more = {}) => ({ op: 'remove-background', keep: ['bird'], ground: { box, kind: 'oval' }, ...more })
 
-/** The made-up plate in a folder of its own. `lower`: where the scene's lower side lies, if not at 760, and by how many degrees it is tilted. */
-const madeUpPlate = (...lower) => {
+/** A made-up plate in a folder of its own, drawn by `how` of MADE_UP with what follows. */
+const drawnPlate = (how, ...more) => {
     const folder = mkdtempSync(join(tmpdir(), 'plate-style-oval-'))
     const record = join(folder, 'work', '7.json'), scan = join(folder, 'scan.png')
     const python_ = (...args) => spawnSync(python, ['-B', '-c', MADE_UP, ...args], quiet)
-    const drawn = python_('draw', folder, ...lower)
+    const drawn = python_(how, folder, ...more)
     assert.equal(drawn.status, 0, drawn.stderr)
     const where = ['--pack-records', join(folder, 'records.json'), '--pack', join(folder, 'pack'), '--masks', join(folder, 'masks')]
     const withOps = ops => writeFileSync(record, JSON.stringify({ ...JSON.parse(readFileSync(record, 'utf8')), ops }, null, 2))
@@ -934,6 +971,12 @@ const madeUpPlate = (...lower) => {
     return { folder, record, scan, where, python_, withOps, measure, apply, pin, close: () => rmSync(folder, { recursive: true, force: true }) }
 }
 
+/** The made-up plate. `lower`: where the scene's lower side lies, if not at 760, and by how many degrees it is tilted. */
+const madeUpPlate = (...lower) => drawnPlate('draw', ...lower)
+/** The second made-up plate: a bird on a mound with a twig, on bare paper. `cut`: by how many degrees the mound's lower side is a tilted cut. */
+const vignettePlate = (...cut) => drawnPlate('vignette', ...cut)
+const NO_RUN = { bottom: 0, top: 0, right: 0, left: 0 }
+
 test('the oval\'s limits are the tool\'s, and the rules state them', () => {
     const style = read(`${styleDir}/plate_style.py`)
     assert.match(style, /^OVAL = "oval" /m)
@@ -942,6 +985,7 @@ test('the oval\'s limits are the tool\'s, and the rules state them', () => {
     assert.match(style, new RegExp(`^OVAL_TILT_MAX = ${OVAL_LIMITS.tilt} `, 'm'))
     assert.match(style, new RegExp(`^OVAL_BIRD_STEP = ${OVAL_LIMITS.step} `, 'm'))
     assert.match(style, new RegExp(`^HARD_RUN_MAX = ${OVAL_LIMITS.run} `, 'm'))
+    assert.match(style, new RegExp(`^OVAL_LINE_RUN_MAX = ${OVAL_LIMITS.line} `, 'm'))
     // The limits of a patch are what they were, and so is the limit on what shows beside a bird.
     assert.match(style, /^GROUND_HEIGHT_MAX = 0\.25 /m)
     assert.match(style, /^GROUND_WIDTH_MAX = 1\.0 /m)
@@ -949,9 +993,9 @@ test('the oval\'s limits are the tool\'s, and the rules state them', () => {
     const rules = read(`${styleDir}/RULES.md`)
     const row = /^\| ground \|([^|\n]*)\|([^|\n]*)\|$/m.exec(rules)
     assert.ok(row, 'RULES.md, the table of checks: the row "ground"')
-    assert.match(row[2], /^ 1\.0; 0\.25\. For an oval: 1; inside; 3 levels of 255; 34 card px; 0 $/)
+    assert.match(row[2], /^ 1\.0; 0\.25\. For an oval: 1; inside; 3 levels of 255; 34 card px in one row or column, 80 along a line; 0 $/)
     assert.match(row[1], /where the oval's own opacity is above a twentieth/)
-    assert.match(row[1], /followed along its own line up to a tilt of 15 degrees/)
+    assert.match(row[1], /and along one straight line that is tilted by up to 15 degrees/)
     assert.match(row[1], /made clearer by more than 3 levels/)
 })
 
@@ -961,7 +1005,7 @@ test('an oval keeps a painted scene behind a bird: green where a patch of its si
         const kept = plate.measure([oval()])
         assert.deepEqual(kept.red, [], 'an oval inside its scene, round a bird its mask keeps')
         assert.deepEqual(kept.ground, { kind: 'oval', grounds: 1, box: BOX, window: [13, 16, 607, 804], inside_the_window: true,
-            width_to_birds: 2.3, height_to_birds: 2.27, rim: 0, cut_by_a_side: { bottom: 0, top: 0, right: 0, left: 0 }, birds_lowered: 0, ok: true })
+            width_to_birds: 2.3, height_to_birds: 2.27, rim: 0, cut_by_a_side: NO_RUN, cut_along_a_line: NO_RUN, birds_lowered: 0, ok: true })
         // Every other check ran on it as on any edit, the limit on what shows beside the bird among them.
         for (const check of ['whole_bird', 'size', 'colours', 'paint', 'halo', 'edges', 'frame']) assert.equal(kept.numbers[check].ok, true, check)
         assert.equal(kept.numbers.size.rest_max, 7)
@@ -1020,7 +1064,7 @@ test('an oval whose box reaches past the cut\'s window is red', withTheTool, () 
         const past = toTheSide.measure([oval([70, 70, 550, 820])])
         assert.deepEqual(past.red, ['ground'])
         assert.deepEqual(past.ground, { kind: 'oval', grounds: 1, box: [70, 70, 550, 820], window: [13, 16, 607, 804], inside_the_window: false,
-            width_to_birds: 2.3, height_to_birds: 2.51, rim: 0, cut_by_a_side: { bottom: 0, top: 0, right: 0, left: 0 }, birds_lowered: 0, ok: false })
+            width_to_birds: 2.3, height_to_birds: 2.51, rim: 0, cut_by_a_side: NO_RUN, cut_along_a_line: NO_RUN, birds_lowered: 0, ok: false })
     } finally {
         toTheSide.close()
     }
@@ -1074,6 +1118,13 @@ test('an oval that a side of the picture cuts is red: the scene\'s lower side, a
         assert.ok(below.ground.cut_by_a_side.bottom > OVAL_LIMITS.run, `the run at the bottom reads ${below.ground.cut_by_a_side.bottom}`)
         assert.equal(below.numbers.edges.ok, true)
         assert.deepEqual(below.numbers.edges.hard_run, { bottom: 0, top: 0, right: 0, left: 0 })
+        // An oval that reaches less far below the scene, to 790: the side under it is shorter, 56 card px. That is
+        // over the limit of a run in one row and under the length from which a run along a line counts: a level
+        // side is held to the shorter limit.
+        const less = plate.measure([oval([70, 200, 550, 790])])
+        assert.deepEqual(less.red, ['ground'])
+        const { cut_by_a_side: level, cut_along_a_line: line } = less.ground
+        assert.ok(level.bottom > OVAL_LIMITS.run && line.bottom <= OVAL_LIMITS.line, `in one row the run reads ${level.bottom}, along a line ${line.bottom}`)
         // The same at the right: the scene ends at 560, the oval at 600.
         const beside = plate.measure([oval([70, 70, 600, 750])])
         assert.deepEqual(beside.red, ['ground'])
@@ -1088,14 +1139,17 @@ test('an oval that a side of the scene cuts is red also where that side is not l
     // A page does not have to lie square on the scanner. Here the scene's lower side is turned about its middle,
     // by 3 degrees and by 10, and the same oval reaches below it. In one row of the picture such a side is a
     // stair of short runs, each well under the limit (24 card px at 3 degrees, 7 at 10): read that way the oval
-    // was green and ended in a plain slanted line. Along the side's own line it is as long as the level one.
+    // is green and ends in a plain slanted line. Along the side's own line it is as long as the level one (86 and
+    // 91 card px), which is over the length from which a run along a line counts as a side of the scene.
     for (const tilt of ['3', '10']) {
         const plate = madeUpPlate('760', tilt)
         try {
             const below = plate.measure([oval([70, 200, 550, 800])])
             assert.deepEqual(below.red, ['ground'], `a lower side tilted by ${tilt} degrees`)
-            assert.ok(below.ground.cut_by_a_side.bottom > 2 * OVAL_LIMITS.run, `tilted by ${tilt} degrees, the run at the bottom reads ${below.ground.cut_by_a_side.bottom}`)
-            assert.deepEqual({ ...below.ground.cut_by_a_side, bottom: 0 }, { bottom: 0, top: 0, right: 0, left: 0 })
+            const { cut_by_a_side: level, cut_along_a_line: line } = below.ground
+            assert.ok(level.bottom <= OVAL_LIMITS.run, `tilted by ${tilt} degrees, the run in one row reads ${level.bottom}: the row alone does not see it`)
+            assert.ok(line.bottom > OVAL_LIMITS.line, `tilted by ${tilt} degrees, the run along the line reads ${line.bottom}`)
+            assert.deepEqual([{ ...level, bottom: 0 }, { ...line, bottom: 0 }], [NO_RUN, NO_RUN])
             assert.deepEqual([below.ground.inside_the_window, below.ground.rim, below.ground.birds_lowered], [true, 0, 0])
             if (tilt !== '3') continue
             // pin writes no such edit.
@@ -1105,7 +1159,58 @@ test('an oval that a side of the scene cuts is red also where that side is not l
             // An oval that ends above the tilted side is green: it is the side under the oval that counts, not the tilt.
             const above = plate.measure([oval([70, 200, 550, 740])])
             assert.deepEqual(above.red, [])
-            assert.deepEqual(above.ground.cut_by_a_side, { bottom: 0, top: 0, right: 0, left: 0 })
+            assert.deepEqual([above.ground.cut_by_a_side, above.ground.cut_along_a_line], [NO_RUN, NO_RUN])
+        } finally {
+            plate.close()
+        }
+    }
+})
+
+test('what a scene draws against bare paper is no side of the scene: an oval round a bird on a mound is green, and red once a tilted side cuts the mound', withTheTool, () => {
+    // Most old plates have no painted block. The bird stands on a mound, a twig beside it, and the rest is bare
+    // paper. The mound's upper outline and the twig's edges run straight for a stretch (53, 44 and 59 card px
+    // here) and are tilted, so along a line they read as a tilted side reads. They are shorter than a side that
+    // crosses an oval, and the length from which a run along a line counts is set between the two.
+    const box = [100, 220, 560, 690]
+    const honest = vignettePlate()
+    try {
+        const { red, ground } = honest.measure([oval(box)])
+        assert.deepEqual(red, [], 'the honest oval is green')
+        const { cut_by_a_side: level, cut_along_a_line: line } = ground
+        assert.ok(Math.max(...Object.values(level)) <= OVAL_LIMITS.run, `in one row or column: ${JSON.stringify(level)}`)
+        // The drawn outlines are longer than a level side may be, and shorter than a tilted one has to be.
+        for (const side of ['top', 'left', 'right']) {
+            assert.ok(line[side] > OVAL_LIMITS.run && line[side] <= OVAL_LIMITS.line, `the drawn outline at the ${side} reads ${line[side]} along a line`)
+        }
+        assert.equal(line.bottom, 0, 'the mound ends below in a round outline that fades with the oval')
+        assert.deepEqual([ground.inside_the_window, ground.rim, ground.birds_lowered, ground.ok], [true, 0, 0, true])
+        // pin takes it.
+        const pinned = honest.pin(honest.apply([oval(box)], 'honest').picture)
+        assert.equal(pinned.status, 0, pinned.stderr)
+    } finally {
+        honest.close()
+    }
+    // The same plate, but the mound ends below in a straight side that is tilted, by 5 degrees and by 10: red,
+    // by the run along that side alone. In one row it reads 11 and 6 card px. The edge of such a side is a pixel
+    // softer than a level one, which is why a run along a line takes an edge that falls within three pixels.
+    for (const cut of ['5', '10']) {
+        const plate = vignettePlate(cut)
+        try {
+            const { red, ground } = plate.measure([oval(box)])
+            assert.deepEqual(red, ['ground'], `the mound cut by a side tilted by ${cut} degrees`)
+            const { cut_by_a_side: level, cut_along_a_line: line } = ground
+            assert.ok(Math.max(...Object.values(level)) <= OVAL_LIMITS.run, `in one row or column: ${JSON.stringify(level)}`)
+            assert.ok(line.bottom > 2 * OVAL_LIMITS.line, `the run along the cut reads ${line.bottom}`)
+            for (const side of ['top', 'left', 'right']) assert.ok(line[side] <= OVAL_LIMITS.line, `the drawn outline at the ${side} reads ${line[side]}`)
+            assert.deepEqual([ground.inside_the_window, ground.rim, ground.birds_lowered], [true, 0, 0])
+            if (cut !== '5') continue
+            const refused = plate.pin(plate.apply([oval(box)], 'cut').picture)
+            assert.notEqual(refused.status, 0)
+            assert.match(refused.stderr, /^7 Made-up Bird: red: ground\nnothing pinned\.$/m)
+            // An oval that ends above the cut is green again.
+            const above = plate.measure([oval([100, 220, 560, 600])])
+            assert.deepEqual(above.red, [])
+            assert.equal(above.ground.cut_along_a_line.bottom, 0)
         } finally {
             plate.close()
         }

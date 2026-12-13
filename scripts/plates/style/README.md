@@ -20,7 +20,7 @@ and `npm run test:data` holds the pack to that where the scans are at hand (`PLA
 | `plate_view.py` | the pictures a person or an agent looks at: the scan with a grid, the plate as the site draws it, before and after, the closer look, the larger picture as a phone draws it. Changes nothing. |
 | `make_masks.py` | the one step that runs a model: boxes and points in, 1-bit masks out, saved with their SHA-256. Run by hand, on a machine that has the weights; nothing else needs it. |
 | `masks/` | the masks of the pack's edited plates, `<card id>.<name>.png`: 1-bit PNGs the size of the scan after its quarter turn. The pack's record pins each by SHA-256. |
-| `test_plate_style.py` | tests on plates the test draws itself; each check has a planted fault that must turn it red. The five ways an oval is held are tried in `test/plate-style.test.mjs`, at the repository's root, on a plate that test draws itself, through this tool's own commands. |
+| `test_plate_style.py` | tests on plates the test draws itself; each check has a planted fault that must turn it red. The five ways an oval is held are tried in `test/plate-style.test.mjs`, at the repository's root, on two plates that test draws itself, through this tool's own commands. |
 | `requirements-mask.txt` | what `make_masks.py` needs on top of `../requirements.txt`. |
 | `RULES.md` | the rules, the outcomes, the checks with their limits, and where each number comes from. |
 
@@ -256,8 +256,13 @@ oval, kept by its mask.
 A perch does not cross the oval's rim: it ends inside the oval, or it is left out of `keep` and
 fades with the scene.
 Under the oval a straight step from showing to clear counts as a side of the scene does, whatever
-draws it. Where the water ends behind a swimming bird in a level line against bare paper, begin the
+draws it, once it is long enough: longer than 34 card px in one row or column (`cut_by_a_side`), or
+longer than 80 along one line that is tilted by up to 15 degrees (`cut_along_a_line`).
+Where the water ends behind a swimming bird in a level line against bare paper, begin the
 oval at that line, or keep it so narrow that the line under it is no longer than 34 card px.
+Where `ground` is red for a line that the scene itself draws against bare paper (a long straight
+leaf, a ruled horizon), make the oval smaller until that line lies where the oval shows next to
+nothing, or hold the plate and name the line in its `why`.
 A ground's box is written `[x0, y0, x1, y1]` with `x0 < x1` and `y0 < y1`: one written backwards is refused.
 No operation paints: each changes opacity, or is the one `levels` factor (one number for all
 pixels and all three channels), which the pack does not take.
@@ -271,7 +276,7 @@ An unknown operation is refused.
 |---|---|
 | `whole_bird` | no mask pixel at the scan's edge; the edit took nothing of the bird; the picture shows the bird its mask outlines; nothing shows outside the card's picture box; the bird's mask was not cut at its prompt box |
 | `size` | the bird's longer side in its range; not too much beside the bird |
-| `ground` | a ground patch no wider than the birds together and no taller than a quarter of their height (only when the record has one). An oval (`"kind": "oval"`) is held in another way, in their place: it is the record's one ground; its box lies inside the cutter's window; the picture is clear on its rim and just outside it, away from the bird's mask; no straight side of what the cut shows crosses it where it shows at more than a twentieth of its strength (a side tilted by up to 15 degrees is followed along its own line); it lowers no pixel of the bird. A ground of any other kind is refused, and so is a ground whose box is written backwards. |
+| `ground` | a ground patch no wider than the birds together and no taller than a quarter of their height (only when the record has one). An oval (`"kind": "oval"`) is held in another way, in their place: it is the record's one ground; its box lies inside the cutter's window; the picture is clear on its rim and just outside it, away from the bird's mask; no straight side of what the cut shows crosses it where it shows at more than a twentieth of its strength (for more than 34 card px in one row or column, or for more than 80 along one line that is tilted by up to 15 degrees); it lowers no pixel of the bird. A ground of any other kind is refused, and so is a ground whose box is written backwards. |
 | `colours` | inside the bird's opaque core: the picture's colours are the scan file's own pixels (times the `levels` factor the record states, if any), scaled the picture's own way under the record's opacity |
 | `paint` | every pixel that shows at all, half-clear ones too: its opacity is the one the record's operations give, and its colour times its opacity is the scan file's own under that opacity. A paper tone mixed into a fade turns it red, whether the fault sits in the scaling or inside the operation (a test plants each). |
 | `halo` | no rim of removed paint |
@@ -408,8 +413,9 @@ torch brings its own dependencies (among them CUDA libraries that are not used h
   eye; so is a straight line that the scene itself draws inside the oval (a horizon, a frame line
   of the print), which is colour and not a cut. Under an oval these are for the eye as well: a
   straight end that the oval shows at a twentieth of its strength or less; the faint straight
-  step where the picture's own box ends the oval's fall; a side that is tilted by more than 15
-  degrees; a mask kept with straight sides inside the oval; and lettering or the page's paper
+  step where the picture's own box ends the oval's fall; a tilted side that the oval shows for
+  80 card px or less, or one that is tilted by more than 15 degrees; a mask kept with straight
+  sides inside the oval; and lettering or the page's paper
   beyond the scene, where the cut keeps it and the oval reaches it.
 - It does not take a swimming bird out of its water: the bird keeps the water it sits on, inside
   an oval (rule 7 of the rules). Until 12 December 2026 such a plate was held.
