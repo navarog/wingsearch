@@ -37,7 +37,7 @@ export const PICTURE = [
 export const STAYS_YOURS = 'It stays yours under either licence.'
 export const LICENCES = [
   'CC BY 4.0: anyone may use it, with credit to you.',
-  'Wingsearch only: Wingsearch may show it, with credit to you.',
+  'Wingsearch only: permission to show it on Wingsearch, with credit to you.',
 ] as const
 
 /** The three statements the form asks for, in the form's own words. */

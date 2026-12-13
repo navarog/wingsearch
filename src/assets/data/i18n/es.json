@@ -6258,9 +6258,6 @@
     "Your results and streak are kept in this browser.": {
       "Translated": null
     },
-    "Draw this bird for Wingsearch?": {
-      "Translated": null
-    },
     "Unofficial fan site": {
       "Translated": null
     },
@@ -6589,6 +6586,42 @@
       "Translated": null
     },
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
+      "Translated": null
+    },
+    "Draw this bird?": {
+      "Translated": null
+    },
+    "Wingsearch has no painted picture of this bird.": {
+      "Translated": null
+    },
+    "Your hand-made picture of this bird can be shown on its page, under \"Fan art\", with the name you give, which is public.": {
+      "Translated": null
+    },
+    "Drawn or painted, on paper or on a screen, with no watermark of another site.": {
+      "Translated": null
+    },
+    "One PNG or JPEG, at most 10 MB, 2 wide by 3 tall, at least 900 by 1350 pixels; plain or transparent background; top fifth and bottom quarter clear.": {
+      "Translated": null
+    },
+    "It stays yours under either licence.": {
+      "Translated": null
+    },
+    "CC BY 4.0: anyone may use it, with credit to you.": {
+      "Translated": null
+    },
+    "Wingsearch only: permission to show it on Wingsearch, with credit to you.": {
+      "Translated": null
+    },
+    "You state: \"I made this myself\", \"It is not AI-generated\", \"I'm 13 or over\".": {
+      "Translated": null
+    },
+    "The maintainer reviews it and answers in the public issue. It is shown only after it has passed.": {
+      "Translated": null
+    },
+    "Continue on GitHub": {
+      "Translated": null
+    },
+    "You need a GitHub account.": {
       "Translated": null
     }
   },
