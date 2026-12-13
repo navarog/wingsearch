@@ -11484,7 +11484,7 @@ It is one list, so that each change that draws a part of the new look brings rul
 `scripts/look/add-strings.py` adds the ones a workbook lacks to the `Other` sheet of the template and of every language's workbook and makes the language files again.
 It is the plates' script with the strings of its own folder, as the count's is, and can be run again.
 On a newer `master`, take the workbooks, the memories and the language files as `master` has them and run it once more.
-The list of cards and a card's page show the texts they say, no page shows the others yet, and none is translated.
+The list of cards, a card's page and the controls of the filters show the texts they say, and none is translated.
 So the note of a text that no page shows begins by saying so, and the change that first shows a text takes that sentence off its note.
 
 - **A part of the new look says its texts by these keys, letter for letter, and adds no row where the list has one.**
