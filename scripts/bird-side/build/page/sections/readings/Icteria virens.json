@@ -787,6 +787,19 @@
     "wp:Food_and_feeding/p1/s2",
     "wp:Food_and_feeding/p1/s2"
    ]
+  },
+  {
+   "bird": "Icteria virens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Its calls are a harsh sound.",
+   "key_sha256": "4551d4dc1eb5d1c0f21965f135b3ead6cf25490742184cb2104b8f315956a8cb",
+   "note": "Grounds: \"Their calls are […].\" The line keeps \"harsh\" and only leaves out the form \"chak\", which is allowed.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
   }
  ]
 }
