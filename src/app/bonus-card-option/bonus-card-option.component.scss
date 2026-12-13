@@ -123,11 +123,4 @@
     .bonus-card-option + .bonus-card-option {
         border-top: 1px solid var(--ws-line);
     }
-
-    // The open list is as tall as the window has room on either side of the field, so that more
-    // than one row is in view and the tallest row is whole in it: never lower than Material's own
-    // list, and never taller than half the window less the field.
-    div.mat-mdc-autocomplete-panel:has(> .bonus-card-option) {
-        max-height: clamp(256px, 50vh - 40px, 440px);
-    }
 }

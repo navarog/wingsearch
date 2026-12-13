@@ -28,6 +28,7 @@ import { environment } from '../environments/environment'
 import { appReducer } from './store/app.reducer'
 import { DisplayComponent } from './display/display.component'
 import { BonusCardOptionComponent } from './bonus-card-option/bonus-card-option.component'
+import { OptionListRoomDirective } from './bonus-card-option/option-list-room.directive'
 import { BirdCardComponent } from './bird-card/bird-card.component'
 import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.component'
 import { BonusCardComponent } from './bonus-card/bonus-card.component'
@@ -91,6 +92,7 @@ import { SitePlatformLocation } from './browser-history'
     UnderstoodComponent,
     DisplayComponent,
     BonusCardOptionComponent,
+    OptionListRoomDirective,
     BirdCardComponent,
     HummingbirdCardComponent,
     BonusCardComponent,
