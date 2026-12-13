@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { ZONE, TODAY, answerOf, at, guess, openDaily, reveal } from './daily'
 import { test, expect, closeFilters, drawsCard, expectPath, filtersOpen, firstPage, openFilters, searchBox, showList } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The beak mark of a bird's and a hummingbird's card: the printed card's direction, which is what
 // the beak filter reads, whatever picture the card is painted with.
@@ -509,6 +510,52 @@ for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
       for (const edge of ['left', 'right', 'top', 'bottom'] as const)
         expect(Math.abs(plate[edge] - silhouette[edge]), `the mark's ${edge} edge with a plate and with a silhouette, with the list ${list}`).toBeLessThan(0.5)
     }
+  })
+}
+
+// The tallest cards of a list with more than one column. Under three rows of eggs the mark would
+// have its room there, to half a pixel: with two columns in a window 473 to 494px wide, and beside
+// the open filters in one of 1323 to 1399px. It stands beside the eggs all the same, as on every
+// card of such a list, so that its place does not change inside one step of the grid. The test
+// holds both: where the mark stands, and that it would have ended at the band's top or above it
+// under the eggs, which it reads with the mark's class for the place beside the eggs taken off.
+for (const [width, height, list] of [[494, 800, 'two cards across'], [1399, 800, 'four cards across, beside the open filters']] as const) {
+  test(`on the tallest cards of a list with more than one column (${list}, in a window ${width}px wide) the mark of a bird with six eggs `
+    + 'stands beside the eggs, though it would have its room under them', async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== (width < 600), 'the narrow window in the phone project, the wide one in the desktop project')
+    await returning(context, baseURL)
+    await page.setViewportSize({ width, height })
+    const bird = withEggs(6)
+    await page.goto(`./?find=${encodeURIComponent(bird['Scientific name'])}&beak=${facesLeft(bird) ? 'left' : 'right'}`)
+    const card = listCard(page, bird)
+    await expect(card.locator('.beak img')).toHaveCount(1)
+    await page.evaluate(() => document.fonts.ready)
+    // The list is the one the test is about: its cards across, and the filters beside it or not.
+    expect(await filtersOpen(page), 'the filters stand open beside the list').toBe(width >= FILTERS_BESIDE)
+    expect(await page.locator('.card-grid').evaluate(grid => getComputedStyle(grid).gridTemplateColumns.split(' ').length), 'cards across the list')
+      .toBe(width >= FILTERS_BESIDE ? 4 : 2)
+    const at = await places(card)
+    const [icons, row, high] = [around(at.icons), around(at.eggs.slice(-2)), at.card.bottom - at.card.top]
+    expect(high, 'the card\'s height: one of the tallest of a list with more than one column').toBeGreaterThan(360)
+    expect(high, 'the card\'s height: no higher than the cards the list\'s rule is for').toBeLessThanOrEqual(400)
+
+    // As built: beside the last row of eggs, on that row's line, above the power band.
+    expect(at.beside, 'the mark is marked as standing beside the eggs').toBe(true)
+    expect(icons.left, 'the mark stands right of the left column').toBeGreaterThanOrEqual(at.column.right)
+    expect(icons.bottom, 'the mark stands on the line of the last row of eggs').toBeCloseTo(row.bottom, 0)
+    expect(icons.top, 'the mark stands level with the last row of eggs').toBeGreaterThanOrEqual(row.top - 0.5)
+    expect(icons.bottom, 'the mark ends above the power band').toBeLessThanOrEqual(at.power.top)
+
+    // Under the eggs it would have ended at the band's top, to half a pixel, or above it: by little.
+    const room = await card.evaluate(root => {
+      const mark = root.querySelector('.beak')
+      mark.classList.remove('beside')
+      const left = root.querySelector('.power-row').getBoundingClientRect().top - root.querySelector('.beak img').getBoundingClientRect().bottom
+      mark.classList.add('beside')
+      return left
+    })
+    expect(room, 'the room the mark would have above the power band under the eggs, in px').toBeGreaterThanOrEqual(-0.5)
+    expect(room, 'that room is small: these cards are where the rule is at its edge').toBeLessThan(2)
   })
 }
 

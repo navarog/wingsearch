@@ -2945,6 +2945,9 @@ there beside the open filters and across the page with the filters hidden,
 under the eggs up to four eggs and beside the last row of eggs for five and six,
 in the same box on a card with a plate and on one with a silhouette,
 at the share of the card's height that the page's mark has;
+the mark of a bird with six eggs beside the eggs on the tallest cards of a list with more than one column as well,
+in a window 494px wide and beside the open filters in one of 1399px,
+where it would have its room under the eggs;
 on a bird's page the mark where the page's card of a silhouette had it and as large,
 by numbers that were measured on the build before and are in the test's comment,
 with a plate and with a silhouette,

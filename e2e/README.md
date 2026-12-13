@@ -2942,6 +2942,17 @@ a window 320 to 329px wide,
 the mark of a bird without an egg and the box of the line its points stand on share 0.2 to 0.7px,
 where nothing drawn touches:
 the test's two sizes have no such list.)
+On the tallest cards of a list with more than one column the mark of a bird with six eggs must stand beside the eggs as well:
+with two cards across in a window 494px wide,
+on the phone,
+and with four across beside the open filters in a window 1399px wide,
+on the desktop.
+There the test also reads where the mark would end under the eggs,
+with the class of its place beside the eggs taken off for the measure:
+at the power band's top,
+to half a pixel,
+or above it by less than 2px (it was 0.4px and 1.1px above when the test was written).
+The mark has its one place in every list with more than one column, so a rule for a card of the list that goes by a lower height than 400px turns the test red.
 On a bird's page the mark must stand where the page's card of a silhouette had it before a card of the list had such a mark,
 and be as large:
 16px high,
