@@ -846,13 +846,13 @@ const SMALLER: { [code: string]: { [width: number]: number } } = {
   // "Wikipedia (Englisch)"
   de: { 320: 10.75 },
   // "Wikipedia (po angielsku)"
-  pl: { 320: 10, 761: 10.25 },
+  pl: { 320: 10 },
   // "Вікіпедія (англійською)"
-  uk: { 320: 10, 761: 10.5 },
+  uk: { 320: 10 },
   // "Wikipedie (anglicky)"
   cs: { 320: 10.75 },
   // "Уикипедия (английски)"
-  bg: { 320: 10.25, 761: 10.5 },
+  bg: { 320: 10.25 },
 }
 const lettersOf = (code: string, width: number, letters: number, what: string) => {
   const smaller = SMALLER[code]?.[width]

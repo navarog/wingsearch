@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, firstPage, tiles } from './fixtures'
 
 // Greek letters. None of Jost, Pangolin and Cardenio Modern has one, so a Greek text set in one of
 // them was drawn by whatever font the visitor's device has: other letters on every device, in
@@ -68,7 +68,7 @@ test('the Greek file has Greek letters, and this test reads them', () => {
 
 test('every Greek letter of the site\'s texts is drawn from a file the site served, in each family a card sets its texts in', async ({ page, baseURL }) => {
   await inGreek(page, baseURL, './')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const probes = FAMILIES.flatMap(({ family, uses }) => uses.flatMap(([weight, style]) => LETTERS.map(letter => ({ family, weight, style, letter }))))
   await page.evaluate(probes => {
     const box = document.createElement('div')
