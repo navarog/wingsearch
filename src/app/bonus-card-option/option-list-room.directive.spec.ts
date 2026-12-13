@@ -65,6 +65,33 @@ describe('the room of an open list under a field that has something at the windo
     expect(listRoom(100, 130, 150)).toBe(LIST_LEAST)
   })
 
+  it('is no more than the room under the field where Material puts the list there and the room above is the least or more', () => {
+    // 180px above the field fit into the 190px down to the window's foot, so the list goes under
+    // the field, where it has 120px: it has those, and ends above what stays under the field.
+    expect(listRoom(120, 180, 190)).toBe(120)
+    expect(listRoom(60, 200, 260)).toBe(60)
+    expect(listRoom(159.6, 160, 229.6)).toBe(160)
+    // Less than the least on both sides: the least, as ever.
+    expect(listRoom(120, 150, 190)).toBe(LIST_LEAST)
+    expect(listRoom(120, 100, 190)).toBe(LIST_LEAST)
+    // And never less than nothing.
+    expect(listRoom(-30, 200, 400)).toBe(0)
+  })
+
+  it('goes by what the list holds where that is less than the room above the field', () => {
+    // A row of 162px fits into the 178px down to the window's foot, where the 327px of a whole
+    // list did not: Material puts such a list under the field, and it has the room there.
+    expect(listRoom(110, 327, 178)).toBe(327)
+    expect(listRoom(110, 327, 178, 5000)).toBe(327)
+    expect(listRoom(110, 327, 178, 162)).toBe(110)
+    expect(listRoom(169, 440, 239, 122)).toBe(169)
+    // It does not fit into 147px: above the field, with the room there.
+    expect(listRoom(110, 327, 147, 162)).toBe(327)
+    // Where the list has its room under the field anyway, what it holds changes nothing.
+    expect(listRoom(300, 100, 370, 162)).toBe(300)
+    expect(listRoom(200, 180, 270, 100)).toBe(200)
+  })
+
   it('is, without the third number, what it is where nothing stays at the window\'s foot', () => {
     for (let under = 0; under <= 500; under += 23) for (let above = 0; above <= 500; above += 29) {
       expect(listRoom(under, above, under)).withContext(`${under}px under, ${above}px above`).toBe(listRoom(under, above))
@@ -107,11 +134,12 @@ describe('what a row lacks to be whole in its list', () => {
   })
 })
 
-/** What the directive is told by Material's list: when it opens and closes, and which row the keyboard came to. */
+/** What the directive is told by Material's list: when it opens and closes, when its rows change, and which row the keyboard came to. */
 const standIn = () => ({
   id: 'the-open-list',
   opened: new Subject<void>(),
   closed: new Subject<void>(),
+  options: { changes: new Subject<void>() },
   optionActivated: new Subject<{ option: { id: string } | null }>(),
 })
 
@@ -172,6 +200,14 @@ describe('OptionListRoomDirective', () => {
     const [box, view] = [row.getBoundingClientRect(), panel.getBoundingClientRect()]
     return { above: Math.max(0, view.top - box.top), under: Math.max(0, box.bottom - view.bottom) }
   }
+  /** The list's rows change: Material tells of it while the page is drawn, and the directive goes by the page as it is drawn. */
+  const rowsChange = async () => {
+    fixture.detectChanges()
+    list.options.changes.next()
+    const told = panel.style.maxHeight
+    await new Promise(done => setTimeout(done))
+    return told
+  }
   /** The keyboard comes to a row: Material tells of it, then scrolls to it, and the directive moves the list once that is done. */
   const keyboardComesTo = async (row: HTMLElement) => {
     list.optionActivated.next({ option: { id: row.id } })
@@ -192,6 +228,8 @@ describe('OptionListRoomDirective', () => {
     panel.id = list.id
     panel.style.cssText = 'position: fixed; left: 300px; top: 0; width: 200px; overflow: auto; max-height: 256px'
     document.body.appendChild(panel)
+    // A list that holds more than any room has, as the whole list of the bonus cards does.
+    rows(3000)
     fixture = TestBed.createComponent(FieldComponent)
   })
   afterEach(() => panel.remove())
@@ -278,8 +316,8 @@ describe('OptionListRoomDirective', () => {
     // A field a little above the window's middle, and 60px under it something that stays to the
     // window's foot. Above the field is more room than those 60px, but a list as tall as that room
     // fits under the field by Material's rule, which goes down to the window's foot: Material
-    // would put it there, across the thing. So the list has the room under the field, which is
-    // the least a list keeps.
+    // would put it there, across the thing. So the list has the room under the field, and no
+    // more: the room above is more than the least, and the list ends above the thing.
     // As much room above the field as Material sees under it: (the window - the field's 40px + the gap) / 2.
     const middle = Math.floor((window.innerHeight - 40 + LIST_GAP) / 2)
     const under = (fieldTop: number) => {
@@ -292,13 +330,64 @@ describe('OptionListRoomDirective', () => {
     expect(high.above).withContext('the spec\'s window is tall enough for these sums').toBeGreaterThan(LIST_LEAST)
     expect(high.above).toBeLessThan(LIST_UNDER_FROM)
     expect(high.above).withContext('a list as tall as the room above fits under the field').toBeLessThanOrEqual(high.toFoot)
-    expect(opened()).toBe(`${LIST_LEAST}px`)
+    expect(opened()).toBe('60px')
     list.closed.next()
     // The field a little under the window's middle: a list as tall as the room above it does not
     // fit under it, Material puts it above the field, and the list has that room.
     const low = under(middle + 10)
     expect(low.above).withContext('a list as tall as the room above does not fit under the field').toBeGreaterThan(low.toFoot)
     expect(opened()).toBe(`${low.above}px`)
+    list.closed.next()
+    // The same field with a list of one row, which fits under it: Material puts that list there,
+    // and it has the room under the field.
+    rows(100)
+    expect(low.toFoot).withContext('a row of 100px fits under the field').toBeGreaterThan(100)
+    expect(opened()).toBe('60px')
+    list.closed.next()
+    // And with a row that does not fit there: above the field.
+    rows(low.toFoot + 20)
+    expect(opened()).toBe(`${low.above}px`)
+  })
+
+  it('gives the list its room again when its rows change, once the page is drawn with them', async () => {
+    const field = fixture.componentInstance
+    expect(opened()).toBe('192px')
+    // A typed letter: the page is drawn anew, and what is around the list is somewhere else.
+    field.gap.set(190)
+    expect(await rowsChange()).withContext('while the page is being drawn').toBe('192px')
+    expect(panel.style.maxHeight).withContext('once the page is drawn').toBe('182px')
+    // A list that a text has emptied is not open, and is still in the page: it has its room when
+    // a text brings rows back, before Material places it and says that it is open.
+    list.closed.next()
+    field.gap.set(180)
+    await rowsChange()
+    expect(panel.style.maxHeight).withContext('a list that is not open and is in the page').toBe('172px')
+    // The rows of a list that is not in the page change nothing, and nothing fails.
+    panel.remove()
+    field.gap.set(170)
+    await rowsChange()
+    expect(panel.style.maxHeight).withContext('a list that is not in the page').toBe('172px')
+  })
+
+  it('goes by what the list holds when its rows change', async () => {
+    const field = fixture.componentInstance
+    field.clearOf.set('.foot')
+    // A field a little under the window's middle, with something 60px under it that stays to the
+    // window's foot: the whole list does not fit under the field and has the room above it.
+    const middle = Math.floor((window.innerHeight - 40 + LIST_GAP) / 2)
+    field.fieldTop.set(middle + 10)
+    field.footTop.set(middle + 10 + 40 + LIST_GAP + 60)
+    field.footHeight.set(window.innerHeight - field.footTop())
+    const above = `${middle + 10 - LIST_GAP}px`
+    expect(opened()).toBe(above)
+    // A text leaves one row, which fits under the field: Material puts the list there.
+    rows(100)
+    await rowsChange()
+    expect(panel.style.maxHeight).withContext('one row').toBe('60px')
+    // And the whole list again.
+    rows(3000)
+    await rowsChange()
+    expect(panel.style.maxHeight).withContext('the whole list again').toBe(above)
   })
 
   it('gives the open list its room again at a resize and at a scroll of anything but the list, and not after it has closed', () => {
@@ -328,12 +417,14 @@ describe('OptionListRoomDirective', () => {
     expect(opened()).toBe('162px')
   })
 
-  it('listens for nothing once it is gone', () => {
+  it('listens for nothing once it is gone', async () => {
     expect(opened()).toBe('192px')
     fixture.componentInstance.gap.set(180)
     fixture.detectChanges()
     fixture.destroy()
     window.dispatchEvent(new Event('resize'))
+    list.options.changes.next()
+    await new Promise(done => setTimeout(done))
     expect(panel.style.maxHeight).toBe('192px')
   })
 

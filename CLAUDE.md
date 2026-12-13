@@ -100,6 +100,8 @@ and each text saying whether it is English.
 as plain sums,
 how tall the list may be by the room under its field and above it,
 with something that stays at the window's foot and without,
+no more than the room under the field where Material puts the list there and the room above is the least or more,
+by what the list holds where that is less than the room above,
 and what a row lacks to be whole in the list;
 and the directive on a stand-in for Material's list,
 with a field at the window's foot:
@@ -111,7 +113,12 @@ the room under a field that has it,
 down to the highest thing it is told of under the field,
 nothing for such a thing without a height or one that begins under the window,
 the room above the field only where a list that tall does not fit under it,
+and the room under it for a list of one row that fits there,
 the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
+the room given again when the list's rows change,
+once the page is drawn with them,
+by what the list then holds,
+for a list that a text has emptied too and not for one that is not in the page,
 and the list moved by what the row the keyboard came to lacks after Material's own scroll,
 down and up,
 with a row taller than the list shown from its top.
@@ -2706,6 +2713,10 @@ the name of a row for a screen reader;
 and the open list keeping to its room,
 under the row with the count of cards and under the search row where it opens upward,
 and above the filters' foot where it opens under the field,
+as it opens,
+after a typed letter and with the field emptied again,
+a text that leaves one row leaving a list that ends above the filters' foot,
+whether the list opens with that row or the text is typed into the open list,
 with a list that is made taller than its room named.
 `e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
 for each number of eggs from three to six,
@@ -10223,7 +10234,9 @@ and the words of a step were broken on 37 cards.
   A browser puts no cell of a table into the name of the option the table stands in, so the two Automa cards whose condition is a table are named without it, as they were.
 - **The list is as tall as the window has room beside the field** (`appListRoom`, `OptionListRoomDirective` in `option-list-room.directive.ts`, on the field's `mat-autocomplete`).
   Material's list is 256px tall wherever its field stands, which showed one row of the old height and part of the next.
-  The directive gives the open list its height when it opens and again when the page or the window is scrolled or resized:
+  The directive gives the open list its height when it opens,
+  again when the page or the window is scrolled or resized,
+  and again when the list's rows change:
   the room under the field,
   or,
   where that is less than Material's 256px,
@@ -10248,8 +10261,35 @@ and the words of a step were broken on 37 cards.
   under the field,
   and ends 8px above the filters' foot.
   On the site before, a list of 256px lay 20px across that row in a window 1280x600, and 19px across the filters' foot on a phone of 320x640.
+  **A typed letter changes the room, and the list has its room again.**
+  The first letter brings the field's cross, on a line of its own, so the field ends 31px lower.
+  Material places the list again a task after its rows have changed, under the field's new foot.
+  With the height it had opened with,
+  the list then lay 23px across the filters' foot and 13px across the button that shows the cards,
+  wherever it stood under the field (measured on 13 Dec 2026 on phones from 320x640 to 430x932, at 768x1024 and at 1000x800).
+  The directive hears that the rows have changed (`options.changes` of Material's list) and gives the list its room once the page is drawn with the new rows,
+  which is before Material's task,
+  so Material places a list of the height that fits where it goes.
+  It hears of the rows of a list that is not open as well: a text that finds no card leaves the list in the page, hidden, and Material places it again before it says that it is open.
+  With the field emptied again the list is as tall as it opened.
+  **A list of one row fits where the whole list did not.**
+  Material asks whether what a list shows fits under its field, and a row of 162px fits where a list of 327px does not.
+  So a text that leaves one row can bring the list from above the field to under it, where the room down to the filters' foot can be less than the row.
+  `listRoom()` is told what the list holds (the fourth of its numbers):
+  where that fits under the field by Material's rule,
+  the list has the room under the field and no more,
+  and the row is cut:
+  on a phone of 390x844,
+  with the field's foot 77px above the filters' foot,
+  a row of 122px is shown in a list of 69px,
+  from its top.
+  On the site before, such a list lay across the filters' foot, by up to 67px where it was tried.
   **Where a window has less than the least on both sides of the field, the list lies on what it is told of.**
   In a window 1024px wide and 400px tall the list is 160px tall and lies 43px across the filters' foot, where the list of 256px before it ended 77px under the window's lower edge.
+  Where the room above the field is the least or more and Material still puts the list under the field,
+  the list has the room under the field,
+  which can be less than the least,
+  and ends above the filters' foot.
   On a phone that is held on its side Material lays the list out by a rule of its own,
   from 8px under the window's top to the field's top,
   across the search row,

@@ -541,7 +541,10 @@ test('the name of a row for a screen reader is the card: its name, its condition
 // The open list is as tall as the window has room beside the field. Where it opens upward it ends
 // under the row with the count of cards and under the search row, which stays at the window's top;
 // where it opens under the field it ends above the filters' foot, which stays at the lower edge of
-// the window or of the sidebar; it never lies on its field and never leaves the window.
+// the window or of the sidebar; it never lies on its field and never leaves the window. And it
+// keeps to that room when something is typed: the first letter brings the field's cross, on a line
+// of its own, so the field ends lower and the list under it begins lower, and a text that leaves
+// one row leaves a list that Material puts under a field where the whole list stood above it.
 test.describe('the open list keeps to its room', () => {
   /** Where the open list stands, and what it lies on that it must not. */
   const room = (page: Page) => page.evaluate(() => {
@@ -568,6 +571,50 @@ test.describe('the open list keeps to its room', () => {
     await expect(page.locator(OPTION).first()).toBeVisible()
     await page.evaluate(listAtRest)
   }
+  /** The open list put away, with the keyboard off the field, so that the keyboard can open it again. */
+  const putAway = async (page: Page) => {
+    await page.keyboard.press('Escape')
+    await page.evaluate(() => (document.activeElement as HTMLElement)?.blur())
+    await expect(page.locator(PANEL)).toHaveCount(0)
+  }
+  const cross = (page: Page) => page.locator(FIELD).getByRole('button', { name: 'Clear' })
+  /**
+   * A text typed into the field, with the list open; answers how many rows the list had. Material
+   * places the list again a task after its rows have changed, so the wait is for the cross, for
+   * other rows than before and for a list that stands still.
+   */
+  const type = async (page: Page, text: string) => {
+    const rows = await page.locator(OPTION).count()
+    await field(page).pressSequentially(text)
+    await expect(cross(page)).toBeVisible()
+    await expect(page.locator(OPTION)).not.toHaveCount(rows)
+    await page.evaluate(listAtRest)
+    return rows
+  }
+  /** The field emptied again, letter by letter, until the list has the rows it had. */
+  const emptyAgain = async (page: Page, letters: number, rows: number) => {
+    for (let letter = 0; letter < letters; letter++) await field(page).press('Backspace')
+    await expect(cross(page)).toHaveCount(0)
+    await expect(page.locator(OPTION)).toHaveCount(rows)
+    await page.evaluate(listAtRest)
+  }
+  /**
+   * Moves what scrolls the field until the field's foot stands `over` px and the list's gap above
+   * the filters' foot, which has to be in the window; answers how far from there the field ends up.
+   */
+  const fieldOverFoot = (page: Page, over: number) => page.locator(FIELD).evaluate(async (own, room) => {
+    const wrapper = own.querySelector('.mat-mdc-text-field-wrapper')
+    const foot = () => document.querySelector('app-search .dock').getBoundingClientRect().top
+    const lacks = () => foot() - 8 - room - wrapper.getBoundingClientRect().bottom
+    let scrolls = own.parentElement
+    while (scrolls && !(/auto|scroll/.test(getComputedStyle(scrolls).overflowY) && scrolls.scrollHeight > scrolls.clientHeight + 1)) {
+      scrolls = scrolls.parentElement
+    }
+    if (scrolls) scrolls.scrollTop -= lacks()
+    if (Math.abs(lacks()) > 0.5) scrollBy({ top: -lacks(), behavior: 'instant' })
+    await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+    return lacks()
+  }, over)
 
   test('as a visitor first meets the field, with the field at the window\'s foot, and with the field high in the window', async ({ page }) => {
     for (const size of [...windows(), ...(test.info().project.name === 'desktop' ? [[1280, 600], [1080, 800], [1920, 1080]] as [number, number][] : [])]) {
@@ -579,10 +626,16 @@ test.describe('the open list keeps to its room', () => {
       expect(first.height, `${size.join('x')}: the list is at least as tall as the least it keeps`).toBeGreaterThanOrEqual(160)
       // Where the filters stand in the list's place their foot stays at the window's lower edge.
       if (size[0] < 1080) expect(first.footInSight, `${size.join('x')}: the filters' foot is in the window under the field`).toBe(true)
+      // A letter typed: the field ends lower, and the list keeps to its room.
+      const all = await type(page, 'b')
+      expect((await room(page)).faults, `${size.join('x')}, the page as a press on the field leaves it, a letter typed`).toEqual([])
+      await emptyAgain(page, 1, all)
+      const again = await room(page)
+      expect(again.faults, `${size.join('x')}, the page as a press on the field leaves it, the field emptied again`).toEqual([])
+      expect(Math.abs(again.height - first.height), `${size.join('x')}: with the field emptied again the list is as tall as it opened`).toBeLessThanOrEqual(1)
 
       // The field at the window's foot: the list has to open upward.
-      await page.keyboard.press('Escape')
-      await page.evaluate(() => (document.activeElement as HTMLElement)?.blur())
+      await putAway(page)
       await page.locator(FIELD).evaluate(async own => {
         own.scrollIntoView({ block: 'end', behavior: 'instant' })
         await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
@@ -591,12 +644,14 @@ test.describe('the open list keeps to its room', () => {
       const low = await room(page)
       expect(low.upward, `${size.join('x')}, the field at the window's foot: the list opens upward`).toBe(true)
       expect(low.faults, `${size.join('x')}, the field at the window's foot`).toEqual([])
+      await type(page, 'b')
+      expect((await room(page)).faults, `${size.join('x')}, the field at the window's foot, a letter typed`).toEqual([])
+      await emptyAgain(page, 1, all)
 
       // The field high in the window, under the search row: the list opens under it, and the
       // filters' foot is in the window under it, beside the list too, where the page has gone
       // far enough for the search row to hold the filters.
-      await page.keyboard.press('Escape')
-      await page.evaluate(() => (document.activeElement as HTMLElement)?.blur())
+      await putAway(page)
       await page.locator(FIELD).evaluate(async own => {
         scrollTo({ top: 600, behavior: 'instant' })
         own.scrollIntoView({ block: 'start', behavior: 'instant' })
@@ -607,6 +662,59 @@ test.describe('the open list keeps to its room', () => {
       expect(high.upward, `${size.join('x')}, the field high in the window: the list opens under it`).toBe(false)
       expect(high.footInSight, `${size.join('x')}, the field high in the window: the filters' foot is in the window under it`).toBe(true)
       expect(high.faults, `${size.join('x')}, the field high in the window`).toEqual([])
+      await type(page, 'b')
+      const typed = await room(page)
+      expect(typed.upward, `${size.join('x')}, the field high in the window, a letter typed: the list is under the field`).toBe(false)
+      expect(typed.faults, `${size.join('x')}, the field high in the window, a letter typed`).toEqual([])
+      await emptyAgain(page, 1, all)
+    }
+  })
+
+  // One card has "anat" in its texts. Its row fits under a field that has less room than the row
+  // above the filters' foot and that much room and more down to the window's foot, which is all
+  // Material asks for: so Material puts such a list under the field, where the whole list stood
+  // above it. The list then has the room under the field and no more, and the row is cut.
+  // Not in a window of 772x1024: there the field stands 425px above the filters' foot with the
+  // page at its top, and no scroll brings it nearer.
+  test('a text that leaves one row leaves a list that ends above the filters\' foot', async ({ page }) => {
+    for (const size of test.info().project.name === 'desktop' ? [[1280, 800], [1280, 600]] as [number, number][] : windows()) {
+      await visit(page, size)
+      await openBonusList(page)
+      await putAway(page)
+      await page.locator(FIELD).evaluate(async own => {
+        scrollTo({ top: 600, behavior: 'instant' })
+        own.scrollIntoView({ block: 'start', behavior: 'instant' })
+        await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+      })
+      await openWhereItIs(page)
+      const all = await type(page, 'anat')
+      await expect(page.locator(OPTION), `${size.join('x')}: one card has "anat" in its texts`).toHaveCount(1)
+      const whole = await room(page)
+      expect(whole.upward, `${size.join('x')}, the field high in the window: the one row is under it`).toBe(false)
+      expect(whole.faults, `${size.join('x')}, the field high in the window, one row`).toEqual([])
+
+      // The field, with its text, so far above the filters' foot that the row lacks 40px there.
+      await putAway(page)
+      expect(Math.abs(await fieldOverFoot(page, whole.height - 40)), `${size.join('x')}: the field is brought to its place above the filters' foot`).toBeLessThanOrEqual(1)
+      await openWhereItIs(page)
+      await expect(page.locator(OPTION), `${size.join('x')}: the list opens with the row the field's text leaves`).toHaveCount(1)
+      const opened = await room(page)
+      expect(opened.footInSight, `${size.join('x')}: the filters' foot is in the window under the field`).toBe(true)
+      expect(opened.upward, `${size.join('x')}, the list opened with one row: under the field`).toBe(false)
+      expect(opened.height, `${size.join('x')}, the list opened with one row: cut to the room under the field`).toBeLessThan(whole.height - 30)
+      expect(opened.faults, `${size.join('x')}, the list opened with one row`).toEqual([])
+
+      // The field emptied: the whole list, above the field where Material puts it there (in a
+      // window 600px tall a list as tall as the room above the field fits under it, and stays).
+      await emptyAgain(page, 4, all)
+      expect((await room(page)).faults, `${size.join('x')}, the field emptied`).toEqual([])
+
+      // And the text typed with the list open: under the field again, and above the foot.
+      await type(page, 'anat')
+      await expect(page.locator(OPTION)).toHaveCount(1)
+      const typed = await room(page)
+      expect(typed.upward, `${size.join('x')}, the text typed with the list open: under the field`).toBe(false)
+      expect(typed.faults, `${size.join('x')}, the text typed with the list open`).toEqual([])
     }
   })
 

@@ -1,4 +1,4 @@
-import { Directive, ElementRef, Input, NgZone, OnDestroy, inject } from '@angular/core'
+import { AfterContentInit, DestroyRef, Directive, ElementRef, Input, NgZone, OnDestroy, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { MatAutocomplete } from '@angular/material/autocomplete'
 
@@ -18,13 +18,18 @@ export const LIST_GAP = 8
  *
  * Material puts a list above its field only where the list does not fit under it, and to Material
  * the room under a field goes down to the window's foot (`toFoot`), whatever stands there. So
- * the list has the room above the field only where a list that tall does not fit under the field
- * by that rule: where it would, it has the room under the field.
+ * the list has the room above the field only where what it would show at that height does not fit
+ * under the field by that rule: the room above, or all the list `holds` where that is less, as
+ * it is once a typed text has left a row or two. Where it would fit there, Material puts the list
+ * under the field, and the list has the room under the field: no more than that room, so that it
+ * ends above what stays under the field, and the least a list keeps only where the room above
+ * the field is less than the least as well.
  */
-export function listRoom(under: number, above: number, toFoot = under): number {
+export function listRoom(under: number, above: number, toFoot = under, holds = Infinity): number {
   const tall = (room: number) => Math.round(Math.max(LIST_LEAST, Math.min(LIST_TALLEST, room)))
   if (under >= LIST_UNDER_FROM || above <= under) return tall(under)
-  return tall(above) > toFoot ? tall(above) : tall(under)
+  if (Math.min(tall(above), holds) > toFoot) return tall(above)
+  return above < LIST_LEAST ? tall(under) : Math.max(0, Math.round(Math.min(LIST_TALLEST, under)))
 }
 
 /**
@@ -52,9 +57,16 @@ export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom:
  * the page: one that opens upward grows upward, over whatever stands above the field, and one that
  * opens under the field reaches down to whatever stays at the window's foot. So the list is given
  * its height when it opens, and again when the window or what the field stands in is scrolled or
- * resized: the room under the field, or the room above it, each up to the nearest thing that
- * `appListRoom` names (a selector: what stays in sight above the field and under it, and what the
- * list does not lie on).
+ * resized, and when its rows change: the room under the field, or the room above it, each up to
+ * the nearest thing that `appListRoom` names (a selector: what stays in sight above the field and
+ * under it, and what the list does not lie on).
+ *
+ * Its rows change at a typed letter, and so does the room. The first letter brings the field's
+ * cross, on a line of its own, so the field ends lower, and Material places the list again under
+ * the field's new foot: with the height it had, the list reached that much further down, across
+ * what stays under the field. And a text that leaves one row leaves a list that fits where the
+ * whole list did not. Material places the list again a task after its rows have changed, so the
+ * list has its room once the page is drawn with the new rows and before that task.
  *
  * Where the list goes, under the field or above it, stays Material's to decide: under where it
  * fits there, else above. The height is chosen so that it fits where it goes.
@@ -69,13 +81,14 @@ export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom:
   standalone: false,
   selector: 'mat-autocomplete[appListRoom]',
 })
-export class OptionListRoomDirective implements OnDestroy {
+export class OptionListRoomDirective implements AfterContentInit, OnDestroy {
   /** What stays in sight above the field and under it and the open list does not lie on, as a selector. */
   @Input('appListRoom') clearOf = ''
 
   private readonly list = inject(MatAutocomplete)
   private readonly host: ElementRef<HTMLElement> = inject(ElementRef)
   private readonly zone = inject(NgZone)
+  private readonly destroyed = inject(DestroyRef)
   private listening = false
 
   constructor() {
@@ -87,6 +100,15 @@ export class OptionListRoomDirective implements OnDestroy {
     // Material tells of the row before it scrolls to it, in one handler of the key: so once that handler is done.
     this.list.optionActivated.pipe(takeUntilDestroyed()).subscribe(({ option }) => {
       if (option) this.zone.runOutsideAngular(() => queueMicrotask(() => this.whole(option.id)))
+    })
+  }
+
+  ngAfterContentInit() {
+    // The rows are told of while the page is being drawn: so once it is drawn. The list is in the
+    // page then or it is not: one that a text has emptied is not open and is still there, hidden,
+    // and is placed again when a text brings rows back.
+    this.list.options?.changes.pipe(takeUntilDestroyed(this.destroyed)).subscribe(() => {
+      this.zone.runOutsideAngular(() => queueMicrotask(() => this.fit()))
     })
   }
 
@@ -145,7 +167,9 @@ export class OptionListRoomDirective implements OnDestroy {
       if (bottom <= box.top) ceiling = Math.max(ceiling, bottom)
       else if (top >= box.bottom) floor = Math.min(floor, top)
     }
-    const height = `${listRoom(floor - box.bottom - LIST_GAP, box.top - ceiling - LIST_GAP, window.innerHeight - box.bottom)}px`
+    // All the list holds, less what a whole number of pixels can hide of it.
+    const holds = panel.scrollHeight - 1
+    const height = `${listRoom(floor - box.bottom - LIST_GAP, box.top - ceiling - LIST_GAP, window.innerHeight - box.bottom, holds)}px`
     if (panel.style.maxHeight !== height) panel.style.maxHeight = height
   }
 }

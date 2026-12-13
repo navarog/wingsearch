@@ -2486,7 +2486,21 @@ with the field at the window's foot it opens upward,
 and with the field high in the window it opens under the field,
 with the filters' foot in the window under it,
 beside the list too.
+In each of the three places a letter is typed into the field and taken out again:
+the first letter brings the field's cross on a line of its own,
+so the field ends lower and Material places the list again,
+and the list has to keep to its room with the letter and without it,
+as tall with the field emptied as it opened.
+The test waits for the cross, for other rows than before and for a list that stands still: Material places the list a task after its rows have changed.
 The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
+A second test types a text that leaves one row (`anat`, which one card has).
+It brings the field so far above the filters' foot that the row lacks 40px there and fits under the field down to the window's foot,
+which is where Material then puts the list:
+the list has to stand under the field,
+cut to its room,
+and end above the foot,
+when it opens with that row and when the text is typed into the open list.
+It runs at 1280x800 and 1280x600 and at the phone's three sizes: at 772x1024 the field stands 425px above the foot with the page at its top and comes no nearer.
 A last test makes the list 440px tall whatever room it has.
 At 1280x800, where the list opens upward 335px under the row with the count of cards, the look has to name that row.
 On the phone, at 390x844, where the list opens under the field 339px above the filters' foot, it has to name that foot.
