@@ -1,0 +1,888 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This woodpecker gets its name from a pale reddish tint low on its underside. In the field that tinge on the belly is hard to see.",
+   "key_sha256": "c54d484e8ff4708dab04995dbebad1e9c8056a857ded47306fe00141c946fcea",
+   "note": "Grounds: 'earns its name […]' and 'reddish tinge on […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its crown and its nape, though, are a vivid orange-red.",
+   "key_sha256": "1826cfe79801fb24b9d6cb9c8a252382815d068b514f3589367a7fdb0a2c33fd",
+   "note": "Grounds: 'it has a […]'. The 'though' links it to the line before, as the source does.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Do not take it for the red-headed woodpecker, another species of the same genus, whose head and neck are red all over.",
+   "key_sha256": "7b5692bdccf680baedac7b2c8e06ae7a3a5fb45a2be39e27c553e0ee2252f9d8",
+   "note": "Grounds: 'not to be […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s red cap runs from bill to nape. A female has two red patches: one above the bill, one on the nape.",
+   "key_sha256": "550b09622eb8cc52b3c639f5decd316094e9948dd33097fe835919276ae900fb",
+   "note": "Grounds: 'Adult males have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22.85–26.7 cm",
+   "key_sha256": "3cd9516ef9671f67ec194cd42c6debef7e15ad25ad518249b3e66dad8a6921de",
+   "note": "Grounds: '22.85 to 26.7 cm ... long'. The number, unit and span match, and the figure is the body length.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 38–46 cm",
+   "key_sha256": "78c79d61c26e8750d2e3446707ec4fef5d7dd28ed8ef22671cee9f818366175f",
+   "note": "Grounds: 'have a wingspan […]'. 'Wings spread' names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 57–91 g",
+   "key_sha256": "7bf049aea030837c9d821f0e09621d10f1759b0959390bbee3830b4048ae06a2",
+   "note": "Grounds: 'weigh 2.0–3.2 […])'. The metric figures are the source's own.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s back, tail and wings are barred black and white; its face and underparts are mainly light grey.",
+   "key_sha256": "8424c6225deb2e4023d2cac9522350e80f86e9d85cefb0b3b2e4b7199119ee05",
+   "note": "Grounds: 'Adults are mainly […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually breeds in forests of deciduous trees.",
+   "key_sha256": "3da30ffa0aaef489b5e6aef5192320092048a47e8cb73b95487370b493965cb1",
+   "note": "Grounds: 'Their breeding habitat […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1911 book calls it rather more of a forest bird than some of the other woodpeckers, though it is often seen in open or thinly timbered country.",
+   "key_sha256": "b9f50d9ff33cbe2d3776d222c77b0a884265f2fedb7176b9a65fa22e86e45255",
+   "note": "Grounds: Beal, Food of the Woodpeckers of the United States, 1911: 'rather more of a forest bird than some of the other woodpeckers, but is seen frequently in open or thinly timbered country'. 'Often' is a fair plainer word for 'frequently', and the kind of source and year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1911 book on the food of woodpeckers had 271 stomachs of this bird to examine, from 17 States and Ontario and from every month of the year.",
+   "key_sha256": "f9a8c1af56f78bcae9838b30b8c2258ae26681618ad6a1b5a8a80b61fb41b4a5",
+   "note": "Beal 1911, p. 50: '271 stomachs were available... collected in 17 States and Ontario, and represent every month in the year'. The line leaves out that few were taken in June and July, which is an omission and not a fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By its first analysis the food in them was 69.06 per cent vegetable matter and 30.94 per cent animal matter.",
+   "key_sha256": "931db3f69ee768410930a65f099b5d54be3c5f841f924480b930df379f317176",
+   "note": "'In the first analysis the food was found to consist of 30.94 per cent animal matter to 69.06 of vegetable', which matches the line's figures.",
+   "rests_on": [
+    "food18",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mast was the largest item of that food, 30.70 per cent: mostly acorns, beechnuts, hazelnuts and pecans. Fruit came to 27.28 per cent.",
+   "key_sha256": "4db15b455b0ddea9af3095c65c8373fda6073aa4689f179e5db91b19ade3ebb4",
+   "note": "'Mast amounts to 30.70 per cent and is the largest item of food. Acorns, beechnuts, hazelnuts, and pecans make up most of this item'; 'Fruit amounts to 27.28 per cent'.",
+   "rests_on": [
+    "food43",
+    "food41"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "August was the month of most fruit, with 64.10 per cent; April had the least, 7.50 per cent.",
+   "key_sha256": "6e967ceb57177bb7ec9f1a1d211ed4e9260c2dae54dee4a7b8194cf9a5c5599f",
+   "note": "'The month of greatest consumption is August, with 64.10 per cent, while April shows the least, 7.50 per cent.'",
+   "rests_on": [
+    "food41"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals: seeds, nuts, fruits and insects.",
+   "key_sha256": "8f6184f7ad529ff8100023426b44dff36c5c55341b3b20398b5c62a144e0636e",
+   "note": "'They are omnivores […]'. The line's 'plants and animals' is a plain rendering of 'omnivores'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs of wood ducks that nest in boxes are eaten by it too, in some parts of its range.",
+   "key_sha256": "d75772531d520ddf743267a61af0229534c73a821ba7371ca5da3b6cce746d15",
+   "note": "'In some parts […]'. The hedge 'in some parts' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days old when ready to fledge: 24–26 days",
+   "key_sha256": "318fd56ff3429f4ab69512d2714f80a7ab8e471e270b794e3c5a5c2caaf3a7e3",
+   "note": "'ready to fledge […]'. The figure, the unit and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole in a dead tree, in an old stump, or in a living tree of softer wood such as an elm, a maple or a willow.",
+   "key_sha256": "7e1fd441f57fad0eb08fb0d425a76bfc14120052799ff3184afcf5c5e9c86342",
+   "note": "'nest in the […]'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both help to dig it.",
+   "key_sha256": "4c2e26dd64ab3fd491ffe0a22c48f34ccb99de96309ce27b6913bc323e3b04c4",
+   "note": "'both sexes assist […]'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male takes the lead in finding a place for the nest hole. Then he seeks his mate’s approval: the two tap together.",
+   "key_sha256": "b302e428dc715a9755cd9b8f7d5f12b8dbb856440d08debeff3b20f0e38a8108",
+   "note": "'The male... takes the initiative […]' and 'He will then […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a pair, nesting starts in April or May. The birds breed once a year.",
+   "key_sha256": "9ecd16ecedce744fba6bcd21f7b87853d3dc4ede45d72a77ab766586afd8180e",
+   "note": "Both parts are in the grounds: \"A pair begins […]\" and \"breed once per year\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird with many different calls.",
+   "key_sha256": "4d6eab9cf049d425e9c798ba5fc4709e1d0acfa1fe14e8270ac8f14c205c0195",
+   "note": "The line restates \"noisy birds, and […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill works as a chisel: the bird probes cracks in a trunk or drills into the bark.",
+   "key_sha256": "af27b90ee95be05eefaf7de62280d61e49252f706f061fd08b1031fff0c8fade",
+   "note": "The line restates \"uses its bill […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its long tongue it can then pull beetles and other insects out of the tree.",
+   "key_sha256": "f7d9b21867cf4cec99456ee3fac7b8b61bc7ad6f736f96d0586dd8dcbe787655",
+   "note": "The line restates \"able to pull […]\"; \"then\" stands for \"In this manner\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "deadwood",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time it spent feeding on dead or rotting trees: 20–69%",
+   "key_sha256": "3995f6d996e39807c13c52c9f2dbc86a8143b6e74c313710d429ff596acfda9c",
+   "note": "The span and the name match \"spent 20% to […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "borer",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Borer larvae it takes from one infested ash tree: up to 85%",
+   "key_sha256": "3f74eae4dce72d32b3b28ac4810d771707a4eba2a60110ed6b42792a783ffcc7",
+   "note": "The hedge, number and name match \"removing up to […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “eastern”. Iowa is filled whole for “central Iowa”. Of Canada only Ontario is filled.",
+   "key_sha256": "5bdb2223e4138c4aa30d61de0487b28edc446c6c7734cb53296293b525f3b545",
+   "note": "The line matches the legend: Breeds fills \"United States (main part)\" for \"the eastern United States\", Winters fills Iowa for \"central Iowa\", and Lives fills only Ontario. It states openly that these fills go beyond the book's words and claims nothing more.",
+   "rests_on": [
+    "habitat1",
+    "food1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main breeding land is the eastern United States. Southward its range reaches Florida, northward Canada.",
+   "key_sha256": "a40f4718ae63381a4b295fdb092b709cada60490d3dbf52b6965829a55a2cda3",
+   "note": "\"breeds mainly in […]\" carries \"main breeding land\", and \"as far south […]\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1911 book has its range reach west as far as central Texas and eastern Colorado, and north as far as New York, southern Ontario, southern Michigan and southern Minnesota.",
+   "key_sha256": "723413834e4269911bd05c8d034b62dc86fbfd730bccd43d8fb5c61b5da3d520",
+   "note": "The ground is Beal's 1911 book, p. 47, and it gives these western and northern limits word for word.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Worldwide the species is not threatened. Still, it cannot do without large trees to nest in.",
+   "key_sha256": "7af3ee9cae61217306747c7c25d3239a0708b5fd067a356a583ab04fd1ff657b",
+   "note": "The line restates \"not globally threatened\" and \"depends on large […]\"; \"cannot do without\" is a plain rewording of \"depends on\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where forest has been widely cleared it will at times use gardens; mostly, though, it is just not there in any numbers.",
+   "key_sha256": "f35c56d78896d3f613f7297e614cf1140357bd8243b5e9f89b557b8ea32d46d9",
+   "note": "Matches 'In areas that […]'. The hedges 'sometimes' and 'for the most part' are kept as 'at times' and 'mostly'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs dead trees to nest in. Recent studies showed poor breeding where dead trees had been cut; predators, though, are still the main concern.",
+   "key_sha256": "6582201fc30d24104555230d45d0b34eede0102b2fc56025d930c88e3d1001f5",
+   "note": "Matches 'depend on dead […]' and 'Recent studies have […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it drums to attract a mate. It taps on hollow trees and, in towns, even on aluminium roofs, metal gutters and transformer boxes.",
+   "key_sha256": "80a84f84842ca78edd0f975dcbbf722962a41fd0c896e5da178f3b5c8c8ac9eb",
+   "note": "Matches 'Often, these woodpeckers […]' and 'They tap on […]'. 'Often' is kept, and 'in towns' is tied to the roofs, gutters and boxes as the source has it.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Very strangely”, a 1911 book says, it often goes north of its breeding range to spend the winter.",
+   "key_sha256": "167391bb1365ac133d6845a8d75fa7471e25e834d39081cb907690be7637857f",
+   "note": "The quote 'Very strangely, it often goes north of its breeding range to spend the winter' is given exactly. The source is Beal, Food of the Woodpeckers of the United States, 1911, a book, so 'a 1911 book' is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eight years in central Iowa the book’s writer found the bird abundant every winter, yet never saw one in the breeding season.",
+   "key_sha256": "ce5616b7386d6787e01280378e55233671e3fe3d05b19c826b86bb2f12570115",
+   "note": "Matches 'in eight years of residence in central Iowa the writer found the species abundant every year during the winter, but never saw one in the breeding season'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1911 book found small tree frogs in 9 of the stomachs it examined, and the remains of a lizard in 2.",
+   "key_sha256": "3bb6e4147d989aab4b341945ac59ea13f21d3f13434362b9ab502fc59a61d3ec",
+   "note": "Matches 'Small tree frogs were found in 9 stomachs and remains of a lizard (Anolis carolinensis) in 2'. The book also says '271 stomachs were available' for its study, which carries 'the stomachs it examined'.",
+   "rests_on": [
+    "food38",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mark Catesby, an English naturalist, described and drew it in a book that came out between 1729 and 1732. His English name for it was “Red-bellied Wood-pecker”.",
+   "key_sha256": "fd48938956bbd55bdf909469608398b69d753cc774e0add9b7ad266232c99692",
+   "note": "Matches 'The English naturalist […]' and 'Catesby used the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, named it Picus carolinus in 1758 and cited Catesby’s book.",
+   "key_sha256": "ef235971cc4466a06f91a7b30815e90701adedc68d00690175dda35a4c0c2bf2",
+   "note": "Matches 'in 1758 the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Melanerpes, which William Swainson introduced in 1832.",
+   "key_sha256": "fd2506f27117ac958dd58b8c07292b02e57171bbf37ca5fb23f3b95de5eda855",
+   "note": "Matches 'now placed in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1911 book heads its account “Red-bellied Woodpecker” and gives the scientific name as Centurus carolinus.",
+   "key_sha256": "c24a829cfb694279bda8da956893a395860282aaf7add430a0d0ef859844ff33",
+   "note": "The heading reads 'RED-BELLIED WOODPECKER. (Centurus carolinus.)' in Beal, Food of the Woodpeckers of the United States, 1911, a book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “Red-bellied woodpecker”, the revision of 18 November 2026: no sentence gives a number of eggs, and nothing else in the article does. Beal, 1911, pp. 47–52, the passages kept from the bird’s account: a report on its food, with nothing on its eggs. Wikidata, item Q569535, as it stood on 4 December 2026: no clutch; one “litter size”, 4.9, which is no whole number and by its look a mean, so this page does not show it as a count.",
+   "key_sha256": "001242aca61a0a5303446a94b7a805e7d817b95bef787518452ad10c1bdae246",
+   "note": "No part of the article gives a number of eggs; it names eggs only as prey (\"nestlings and eggs\", \"eggs of box […]\"). Beal's passages name only eggs of cockroaches and grasshoppers as food. Wikidata gives only \"litter size: 4.9\", as the line says. The page span 47–52 matches the passages kept but cannot be checked further."
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata marks both as adult weights. Both lie inside Wikipedia’s range.",
+   "key_sha256": "e4f58a7e28f47e52c29c77b7dfe13c73c2f82b8cbd24dac9b88261755ac3e1b8",
+   "note": "Wikidata marks both masses \"adult weight\" (77.3 g male, 63.6 g female). Both lie within Wikipedia's \"57–91 g\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cherries stand for “Fruit”. All three words are a 1911 book’s.",
+   "key_sha256": "4ea52c33a5025ca6df795cd73d06e236e6ef45edbd6165e3618a3717268b853c",
+   "note": "The cherry picture is held \"stand-in\" for \"Fruit\". \"Acorns\", \"Fruit\" and \"Ants\" all stand in Beal's 1911 passages.",
+   "rests_on": [
+    "food43",
+    "food41",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far west as central Texas and eastern Colorado”, and the map does not draw it: a limit (“as far west as”): the book says where the range ends in the west; the two states get no fill of their own.",
+   "key_sha256": "d285a80f83abff3a9f2bd42022939f42371e005ce6a99068703afbeed7b4600b",
+   "note": "\"as far west as central Texas and eastern Colorado\" is a limit of the range. The map lists it as named but not drawn, and gives the two states no fill of their own.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as New York, southern Ontario, southern Michigan, and southern Minnesota”, and the map does not draw it: a limit (“as far north as”): the book says where the range ends in the north; these lands get no fill of their own for it.",
+   "key_sha256": "a553f9621f7c9db1e8b9bd337cbbbcb4b9d66f5ead1f0324ef838af9869f0ab6",
+   "note": "\"as far north as New York, southern Ontario...\" is a northern limit. Ontario is filled, but from \"17 States and Ontario\", not from this passage, so \"for it\" holds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “received from Canada”, and the map does not draw it: of Canada the book names one province by itself, Ontario; that province is filled, and not the whole land.",
+   "key_sha256": "072b9499b5dcacdbf2f94d7769950c81b2747b4130b2eb3b8fe38945def2fd42",
+   "note": "Of Canada the book names Ontario alone (\"southern Ontario\", \"17 States and Ontario\"). The map fills \"Lives: Ontario\" and lists \"received from Canada\" as not drawn.",
+   "rests_on": [
+    "food1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1911. Its words “the eastern United States” fill the main part of the United States whole: more land than the book means. Canada, the northern end in the first line below, is filled in Ontario alone.",
+   "key_sha256": "b2b061b3d588ee63e9df31a3a1389228eaab2968b74b8ac3d28fc128cc55bd9c",
+   "note": "The map fills \"Breeds: United States (main part)\" from \"the eastern United States\", which is more land than the book means. The line above it says \"northward Canada\", and the map fills Ontario only.",
+   "rests_on": [
+    "habitat1",
+    "food1",
+    "range2",
+    "wp:lead/p1/s2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the eastern United States”. The legend’s word rests on: “It breeds throughout this range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "136ce3097060a12ea5682977cf228ae9be7ad8cf1786aae6de98f8fe21f06797",
+   "note": "\"ranges over the eastern United States ... It breeds throughout this range\" supports Breeds. That the book means only the eastern part of the area is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iowa” (a state of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “central Iowa”. The legend’s word rests on: “abundant every year during the winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b344c5fa1b425068502cb0fb5d9950696fa76081a0a1f917e40cae668c7a15b3",
+   "note": "\"in central Iowa ... found the species abundant every year during the winter, but never saw one in the breeding season\" says it winters there. The book means only central Iowa, which the rule allows.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “collected in 17 States and Ontario”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2dbcd9a5e04248f2111ba8813d4b429c0cf7d61a0b8fc1bb2565385e6d4f10e",
+   "note": "Stomachs \"collected in 17 States and Ontario\" show the bird is found in Ontario, which carries Lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eae800bf86af544887e45197bb4938f941d3e722ff21e1b7d238ecb5a719535c",
+   "note": "The sentence says only \"the species is […] names no other Red List status and no year, and nothing in it goes against least concern.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A reddish belly, hard to see",
+   "key_sha256": "efc83dcc40049246d767849351df44ddf2dd05b5eb237f1d5aaa8f42f3ebfe66",
+   "note": "The grounds say the bird \"earns its name […]\" and that the tinge \"is difficult to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "2a4a8a7f962bde0bcb5c92c44f6a7d544836be83ada1a64accd7bf191f0194c2",
+   "note": "The grounds say \"22.85 to 26.7 cm ... long\", so the row name \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "00e8cf4a14034393ac7f404fdc4aaf386b1931cabd274692d0efca071c429c16",
+   "note": "The grounds say \"have a wingspan […]\", and \"Its wings, spread\" is a plain name for the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, by Wikipedia",
+   "key_sha256": "e71c991aa4da914d062ae5d01990cd103c3f4726cf3d8ffc4f16bd2fa4d289a2",
+   "note": "The grounds say \"weigh 2.0–3.2 […])\", a Wikipedia sentence, so \"How heavy, by Wikipedia\" is right.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, by Wikidata",
+   "key_sha256": "701b26d414aa4af1f1eddab087baef03c98ab3799f46b4bda23d0d825358fb18",
+   "note": "Wikidata gives \"mass: 77.3 gram; sex or gender: male organism; role: adult weight\", which is a grown male.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, by Wikidata",
+   "key_sha256": "c0ea467f69e4137cb5b2eb16cca284600986d84f658265d771e2bc57c668be9e",
+   "note": "Wikidata gives \"mass: 63.6 gram; sex or gender: female organism; role: adult weight\", which is a grown female.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9189da5de871e5f6f07032c71eee4ace7c619b7d854c22458752b01ecda56f23",
+   "note": "The part holds length, wingspan and weights (size) and the plumage line \"mainly light gray […]... barred\" (look).",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "7f7c568451d49f3112bed55ab8fe788cb43d493db00e93c7365b196ad81008d0",
+   "note": "The block is Wikipedia's own words about calls: \"Calls have been […]...\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the emerald ash borer, an invasive kind, in the Midwest of the United States.",
+   "key_sha256": "83c8ded01f0c6437e708c35497fd9495c9252c5133961678cfd018cc53fca32e",
+   "note": "The sentence speaks of \"the invasive […]\". The small line says only that, under a figure of larvae taken \"in a single […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6e7c94afbd789c51cb031e17ac0346600cf325d5743ed9a771bc78edc8365c0b",
+   "note": "The part holds calls (\"noisy birds\", \"many varied calls\", churr-churr-churr) and foraging (\"uses its bill […]\", time spent \"foraging on dead […]\", taking borer larvae). \"Behaviour and voice\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Cherries stand for “Fruit”. All three words are a 1911 book’s.",
+   "key_sha256": "1457b83f29f4f92f9260713ae07a5442939dc17bcb45946a721eacbfd67d5942",
+   "note": "The cherry picture is marked a stand-in for \"Fruit\". \"Acorns\", \"Fruit\" and \"Ants\" each appear in the quoted passages of F. E. L. Beal, Food of the Woodpeckers of the United States, 1911 (\"Acorns, beechnuts...\", \"Fruit amounts to 27.28 per cent\", \"Ants are eaten\"), so the source is rightly named a 1911 book.",
+   "rests_on": [
+    "food43",
+    "food41",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Both sexes call. Males tend to do so more often than females, and to drum more often too.",
+   "key_sha256": "1f403db41efd0331db86e22041a5a001d9223ad53ea949dd9269d72aa45032b4",
+   "note": "The line matches \"Males tend to […]\" and keeps the hedge \"tend to\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes carolinus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "73e64acd0b3c9ea6109e45596a618ba2089ecebe731ea916084c9ef2b65383d0",
+   "note": "Everything under the title is behaviour or voice: the calls and drumming, chisel-like foraging with the bill and tongue, the share of foraging time spent on dead trees, and the taking of borer larvae. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  }
+ ]
+}

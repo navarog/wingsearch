@@ -162,7 +162,11 @@ export const PACK_TILES: readonly Tile[] = [
   },
 ]
 
-/** The pictures at the head of a group and on its chip, for the groups that are no tiles. */
+/**
+ * The pictures at the head of a group and on its chip, for the groups that are no tiles. The food
+ * cost's is on its chip alone: it is the words "food cost" as a card letters them, and the head of
+ * the group says those words itself.
+ */
 export const GROUP_PICTURES = {
   eggs: 'assets/icons/png/egg.webp',
   points: 'assets/icons/png/point.webp',

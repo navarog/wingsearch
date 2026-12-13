@@ -1,0 +1,875 @@
+{
+ "bird": "Melanerpes carolinus",
+ "slug": "red-bellied-woodpecker",
+ "name": "Red-Bellied Woodpecker",
+ "sources": {
+  "wikipedia": "Red-bellied_woodpecker",
+  "wikidata": "Q569535"
+ },
+ "why": [
+  "The lead is the name. Wikipedia says the reddish belly behind it is hard to see, while crown and nape are vivid; a child who meets the bird will ask at once where the red belly is.",
+  "The bird’s book is a report of 1911 on its food, made from 271 stomachs, so Food is the fullest part. The book’s shares are told in lines, as shares of the food in those stomachs: they are no measures of the bird, and the build draws none of them. Size, nest and young are Wikipedia’s; the weights of a male and a female are Wikidata’s. The book’s account has no figure, so the page has no picture."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A reddish belly, hard to see",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This woodpecker gets its name from a pale reddish tint low on its underside. In the field that tinge on the belly is hard to see.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its crown and its nape, though, are a vivid orange-red.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Do not take it for the red-headed woodpecker, another species of the same genus, whose head and neck are red all over.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A grown male’s red cap runs from bill to nape. A female has two red patches: one above the bill, one on the nape.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "22.85–26.7",
+        "unit": "cm",
+        "as": "22.85 to 26.7 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "38–46",
+        "unit": "cm",
+        "as": "38 to 46 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "57–91",
+        "unit": "g",
+        "as": "57–91 g",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy, by Wikipedia"
+       },
+       {
+        "label": "A grown male, by Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        },
+        "other": true
+       },
+       {
+        "label": "A grown female, by Wikidata",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "Wikidata marks both as adult weights. Both lie inside Wikipedia’s range."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird’s back, tail and wings are barred black and white; its face and underparts are mainly light grey.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It usually breeds in forests of deciduous trees.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1911 book calls it rather more of a forest bird than some of the other woodpeckers, though it is often seen in open or thinly timbered country.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "word": "food43",
+        "from": "Acorns",
+        "to": "Acorns"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "word": "food41",
+        "from": "Fruit",
+        "to": "Fruit"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "word": "size1",
+        "from": "Ants",
+        "to": "Ants"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “Fruit”. All three words are a 1911 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A 1911 book on the food of woodpeckers had 271 stomachs of this bird to examine, from 17 States and Ontario and from every month of the year.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "By its first analysis the food in them was 69.06 per cent vegetable matter and 30.94 per cent animal matter.",
+      "on": [
+       "food18",
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mast was the largest item of that food, 30.70 per cent: mostly acorns, beechnuts, hazelnuts and pecans. Fruit came to 27.28 per cent.",
+      "on": [
+       "food43",
+       "food41"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "August was the month of most fruit, with 64.10 per cent; April had the least, 7.50 per cent.",
+      "on": [
+       "food41"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It eats both plants and animals: seeds, nuts, fruits and insects.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The eggs of wood ducks that nest in boxes are eaten by it too, in some parts of its range.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days old when ready to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "24–26",
+        "unit": "days",
+        "as": "24 to 26 days",
+        "on": [
+         "wp:Breeding/p4/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole in a dead tree, in an old stump, or in a living tree of softer wood such as an elm, a maple or a willow.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Male and female both help to dig it.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The male takes the lead in finding a place for the nest hole. Then he seeks his mate’s approval: the two tap together.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "For a pair, nesting starts in April or May. The birds breed once a year.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is a noisy bird with many different calls.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Both sexes call. Males tend to do so more often than females, and to drum more often too.",
+      "on": [
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its bill works as a chisel: the bird probes cracks in a trunk or drills into the bark.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "With its long tongue it can then pull beetles and other insects out of the tree.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Time it spent feeding on dead or rotting trees",
+       "stat": {
+        "id": "deadwood",
+        "fig": "20–69",
+        "unit": "%",
+        "as": "20% to 69%",
+        "on": [
+         "wp:Food_and_feeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Borer larvae it takes from one infested ash tree",
+       "stat": {
+        "id": "borer",
+        "fig": "85",
+        "unit": "%",
+        "as": "up to 85 percent",
+        "on": [
+         "wp:Food_and_feeding/p1/s7"
+        ],
+        "q": "up to"
+       },
+       "whose": "Of the emerald ash borer, an invasive kind, in the Midwest of the United States."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the eastern United States",
+       "to": "the eastern United States"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "habitat1",
+       "from": "It breeds throughout this range",
+       "to": "It breeds throughout this range"
+      }
+     },
+     {
+      "area": "US-IA",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "central Iowa",
+       "to": "central Iowa"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "food1",
+       "from": "abundant every year during the winter",
+       "to": "abundant every year during the winter"
+      }
+     },
+     {
+      "area": "CA-ON",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "collected in 17 States and Ontario",
+       "to": "collected in 17 States and Ontario"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "as far west as central Texas and eastern Colorado",
+       "to": "as far west as central Texas and eastern Colorado"
+      },
+      "why": "a limit (“as far west as”): the book says where the range ends in the west; the two states get no fill of their own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "as far north as New York",
+       "to": "southern Minnesota"
+      },
+      "why": "a limit (“as far north as”): the book says where the range ends in the north; these lands get no fill of their own for it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food1",
+       "from": "received from Canada",
+       "to": "received from Canada",
+       "also": [
+        "range2"
+       ]
+      },
+      "why": "of Canada the book names one province by itself, Ontario; that province is filled, and not the whole land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “eastern”. Iowa is filled whole for “central Iowa”. Of Canada only Ontario is filled.",
+    "on": [
+     "habitat1",
+     "food1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1911. Its words “the eastern United States” fill the main part of the United States whole: more land than the book means. Canada, the northern end in the first line below, is filled in Ontario alone.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its main breeding land is the eastern United States. Southward its range reaches Florida, northward Canada.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1911 book has its range reach west as far as central Texas and eastern Colorado, and north as far as New York, southern Ontario, southern Michigan and southern Minnesota.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Worldwide the species is not threatened. Still, it cannot do without large trees to nest in.",
+      "on": [
+       "wp:Behavior_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Where forest has been widely cleared it will at times use gardens; mostly, though, it is just not there in any numbers.",
+      "on": [
+       "wp:Behavior_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It needs dead trees to nest in. Recent studies showed poor breeding where dead trees had been cut; predators, though, are still the main concern.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Often it drums to attract a mate. It taps on hollow trees and, in towns, even on aluminium roofs, metal gutters and transformer boxes.",
+      "on": [
+       "wp:Vocalizations/p1/s5",
+       "wp:Vocalizations/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“Very strangely”, a 1911 book says, it often goes north of its breeding range to spend the winter.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In eight years in central Iowa the book’s writer found the bird abundant every winter, yet never saw one in the breeding season.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The 1911 book found small tree frogs in 9 of the stomachs it examined, and the remains of a lizard in 2.",
+      "on": [
+       "food38",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Mark Catesby, an English naturalist, described and drew it in a book that came out between 1729 and 1732. His English name for it was “Red-bellied Wood-pecker”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, named it Picus carolinus in 1758 and cited Catesby’s book.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Today its genus is Melanerpes, which William Swainson introduced in 1832.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1911 book heads its account “Red-bellied Woodpecker” and gives the scientific name as Centurus carolinus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the north of its range it seems to prefer deciduous growth, the 1911 book says; in the south it is quite common in pine forests.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s main word, a forest bird"
+  },
+  {
+   "say": "She accepts the place for the nest by finishing the digging and going into the hole.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "the page ran long; the line before it tells how the two choose the place"
+  },
+  {
+   "say": "The share of its time on dead or rotting trees comes from studies of 1975, 1977 and 1979.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "the page ran long; the years stand behind the figure’s “i”, in the article"
+  },
+  {
+   "say": "The 1911 book says the bird breeds throughout its range and appears to migrate irregularly.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; the map’s legend quotes the book on breeding, and the second fun fact tells the winter journey"
+  },
+  {
+   "say": "Catesby’s Latin name for it was Picus ventre rubro. Linnaeus named it in the tenth edition of his Systema Naturae; Melanerpes holds 24 species today.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps who named it, when, and the genus"
+  },
+  {
+   "say": "Researchers have recorded that for nesting it tends towards clear areas where trees are few.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "it reads against the line on forests beside it, and the article itself adds that more study is under way"
+  },
+  {
+   "say": "Dying trees, or snags, are what it relies on, both to forage and to nest.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the page ran long; the figure on dead and rotting trees and the line on dead trees under Conservation carry it"
+  },
+  {
+   "say": "When it flies, white patches show on its wings.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the look has one line"
+  },
+  {
+   "say": "The 1911 book counts ants at 6.45 per cent of the food and Orthoptera (grasshoppers, crickets and the like) at 5.83 per cent.",
+   "on": [
+    "size1",
+    "food27"
+   ],
+   "why": "small shares; Food keeps the two large ones, and ants stand under a picture"
+  },
+  {
+   "say": "The 1911 book gives 9.32 per cent for what it calls “other beetles”, found 14 weevils in one stomach, and quite a number of wood-boring larvae that the birds must have dug out of the wood.",
+   "on": [
+    "food21"
+   ],
+   "why": "the share is of “other” beetles, and the passage that says which beetles came first is not among the kept ones; without it the figure cannot be named rightly"
+  },
+  {
+   "say": "Two stomachs held the eggs of grasshoppers, which the 1911 book takes as a sign that the bird now and then forages on the ground; the article too has it seen on the ground at times, among northern flickers.",
+   "on": [
+    "food27",
+    "wp:Food_and_feeding/p1/s8"
+   ],
+   "why": "the page ran long; Behaviour keeps to the bill and the tongue"
+  },
+  {
+   "say": "The 1911 book made out 23 species of wild fruit; mulberries, woodbine, fox grapes and sour gum were in the most stomachs.",
+   "on": [
+    "food41",
+    "food42"
+   ],
+   "why": "a list of plants a child may not know; the line under the fruit says that most of it was wild"
+  },
+  {
+   "say": "Of all its family, the 1911 book found only the California woodpecker to eat more mast.",
+   "on": [
+    "food44"
+   ],
+   "why": "weighed as a fun fact; the frogs and the winter journey north are the more surprising"
+  },
+  {
+   "say": "Woodpeckers, by what was seen in the field, store much food, hiding berries, acorns and the like deep in natural crevices; the 1911 book could find only one mention of such a habit in this bird.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "food44"
+   ],
+   "why": "the article’s sentence says “woodpeckers”, not plainly this one, and the two sources differ; told in the doubts"
+  },
+  {
+   "say": "The 1911 book says the bird sometimes injures orchards, as in Florida orange groves, but that wild fruits are its favourites and no orange pulp was positively identified in any stomach.",
+   "on": [
+    "food45"
+   ],
+   "why": "a farmer’s question of 1911, not a fact a child would look for"
+  },
+  {
+   "say": "A nestling begs with a high-pitched call, and goes on begging for a while after it has fledged, whenever it sees its parents.",
+   "on": [
+    "wp:Vocalizations/p1/s7",
+    "wp:Vocalizations/p1/s8"
+   ],
+   "why": "the article writes the begging call out in letters, and the page shows no written-out call; the voice has two lines"
+  },
+  {
+   "say": "Its drum is like 6 taps; breeding begins early in May with slow taps and then a short fast drumming.",
+   "on": [
+    "wp:Vocalizations/p1/s4",
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; the first fun fact tells what it drums on"
+  },
+  {
+   "say": "A pair keeps its territory the year round and is very faithful to its site; in the nesting season the birds are territorial.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Round a nest site it drills holes, as a warning to others.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The holes it digs matter to other animals of the forest: squirrels and bats shelter in them.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "weighed as a fun fact; the article’s two sentences speak of cavities in general and name no kind of squirrel or bat"
+  },
+  {
+   "say": "Hawks hunt the grown birds, the sharp-shinned and Cooper’s hawk among them; so do house cats and the black rat snake. Eggs and nestlings fall to owls, squirrels, rat snakes and two other woodpeckers.",
+   "on": [
+    "wp:Predation/p1/s1",
+    "wp:Predation/p1/s2"
+   ],
+   "why": "the page ran long; Conservation says that predators are the main concern"
+  },
+  {
+   "say": "Faced with a predator it hides or harries it with alarm calls; near the nest it defends its young hard and may attack.",
+   "on": [
+    "wp:Predation/p1/s3",
+    "wp:Predation/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The young bird stays about 27 weeks near where it hatched and may come back there to breed, depending on predators and food.",
+   "on": [
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "the page ran long; the weeks are an “approximately” and the return is hedged twice"
+  },
+  {
+   "say": "Linnaeus gave North America as the place the species was described from; today that place is held to be South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter of naming, hard for a child; and the land is named for a specimen, not as a place of the bird, so the map draws nothing for it"
+  },
+  {
+   "say": "No subspecies of it are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "Its names has three tiles; a child does not miss it"
+  },
+  {
+   "say": "It searches tree trunks, mainly, for arthropods, and rarely takes an insect in flight.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the page ran long; the line on the bill and the tongue shows how it feeds"
+  },
+  {
+   "say": "A pair is monogamous; through the breeding season the two keep up a low call.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the article writes that call out in letters, and the page shows no written-out call"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “Red-bellied woodpecker”, the revision of 18 November 2026: no sentence gives a number of eggs, and nothing else in the article does. Beal, 1911, pp. 47–52, the passages kept from the bird’s account: a report on its food, with nothing on its eggs. Wikidata, item Q569535, as it stood on 4 December 2026: no clutch; one “litter size”, 4.9, which is no whole number and by its look a mean, so this page does not show it as a count."
+  }
+ ],
+ "doubts": [
+  "The weight: Wikipedia gives 57–91 g. Wikidata has two adult weights, 77.3 g for a male and 63.6 g for a female, from a paper on avian body sizes; both lie inside Wikipedia’s range and stand on one ruler with it.",
+  "The wingspan: Wikipedia’s 38 to 46 cm stands alone. The card prints 41 cm, inside that span; a page shows only the card’s nest.",
+  "The card’s fact line says that seeds are half of the bird’s diet and that its tongue reaches out 5 centimetres. No source in hand gives the tongue’s length (the article says only that the tongue is long). For the food the 1911 book has 69.06 per cent vegetable matter in 271 stomachs, of which mast is 30.70 and fruit 27.28. The page tells the book’s figures as the book’s and does not show the card’s line.",
+  "The book’s per cent figures are shares of the food found in the stomachs it examined (271, from 17 States and Ontario, all months). They stand in lines and say so; they are not drawn as figures, since the proved data holds them inside quotations and not as measures.",
+  "“Other beetles”, 9.32 per cent: the passage that names the beetles counted before these is not among the kept ones. The share is not shown; a beetle picture was weighed for Food and left out with it.",
+  "Storing food: the article has field observations of woodpeckers storing much food (its sentence does not name this species); the 1911 book found only one mention of the habit in this bird. Neither is on the face; both are among the candidates. For that reason the picture of an acorn stands under the book’s word “Acorns” (the mast it found in the stomachs) and not under the article’s word in the sentence on storing; the pair of that picture with the word in a capital letter is new and waits for its reader.",
+  "The clutch: no sentence of the article gives one and the book says nothing of eggs. Wikidata’s “litter size” is 4.9, a number with a fraction, which a page does not show. Nesting has a note in the sources and no line on the eggs.",
+  "Winter in Iowa: the 1911 book’s writer found the bird in central Iowa in winter only, though the same book has it breeding throughout a range that reaches southern Minnesota. The article has a pair holding its territory the year round. The page tells the Iowa winter as the book’s, and the map marks Iowa “Winters” for the book’s words.",
+  "The map, the United States: the book’s words “the eastern United States” fill the main part of the United States whole (a region of North America named as a whole; a part of a land fills the land). The book also names Iowa and Florida by themselves, parts that the map’s set has; by the rule that a land with such parts is filled in its parts only, the map would show Iowa, Florida and Ontario and no more. The whole land was filled, as an earlier page of the build does for a 1903 book’s “Eastern U. S.”, and the lines under the map say that it is more than the book means. The second reader read the fill true in round 601. This is the case the writer was least sure of.",
+  "The map, the book’s limits: Texas, Colorado, New York, Michigan and Minnesota are named only as the ends of the range (“as far west as”, “as far north as”) and get no fill of their own; all five lie inside the filled United States. Ontario is filled for the stomachs collected there, not for the limit.",
+  "The map, Canada: the book received four stomachs from Canada in November and December, and names one province, Ontario. Ontario is filled as “Lives”; Canada is not filled whole, also not for the article’s sentence that gives Canada as the northern end.",
+  "The map, Florida: the article gives Florida as the southern end and the book speaks of its orange groves. It lies inside the filled United States and has no fill of its own.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. One sentence of the article says the species is not threatened worldwide and names no category and no year; the article’s box names the same status.",
+  "Habitat: the article has the bird breeding usually in deciduous forests and, in another place, nesting by preference where the land is clear and trees are few. The page shows the first and keeps the second among the candidates.",
+  "The name: the 1911 book uses Centurus carolinus, the article Melanerpes carolinus; the page gives each as its source’s.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Behavior_and_ecology/p3/s1",
+   "why": "it says the species is not threatened worldwide: no Red List category is named, and no year"
+  }
+ ]
+}

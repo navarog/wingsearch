@@ -1,0 +1,570 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "A grown male wears raspberry red: on his rump, his back, his breast and his head.",
+   "key_sha256": "c8658fdd7e72b4357154389712bbe534731bebbe8d740788f107537acf0577ae",
+   "note": "The grounds say \"Adult males are […]\", the same four parts the line names.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "His back is streaked, and so is the part under his tail.",
+   "key_sha256": "1e18bdce077f4b67befefd54fe7e30d43950739771c8c244b1b9eb58ab55431d",
+   "note": "The grounds say \"their back and […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "It is a finch of conifer forests high in the west of North America, where it breeds in the mountains.",
+   "key_sha256": "4812a3274c12dc493f8270f6d6f9910ab3bffeb724d7b05d065e041892060891",
+   "note": "The grounds give only \"breeding habitat is […]\". \"A finch of conifer forests\" can be read as its home all year, but in winter it moves to lower ground.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Grown birds have brown wings and a brown tail that is short and forked.",
+   "key_sha256": "36c182bfe1bb8475f3def4fa7059862f8f529f409736cd4e8aa2cce5064edd12",
+   "note": "The grounds say \"Adults have a […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its bill is longer than a purple finch’s.",
+   "key_sha256": "1d3929a8b37ce9de01c9ac1aa8d95ea4193dc185ae9bcf9aa7026dbfce525055",
+   "note": "The grounds say \"They have a […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "look3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "The grown female is light brown above and pale below, with brown streaks all over.",
+   "key_sha256": "69ff316a307f51847d4b1e4c5041ad173867baca24b005bf564d840916267e48",
+   "note": "In the grounds, \"light underparts with […]\" puts the streaks throughout the underparts only. \"With brown streaks all over\" can be read as streaks over the upper-parts too.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The markings on her face are fainter than a female purple finch’s.",
+   "key_sha256": "cbedbb6d8ed70c501788e0db7c3d6f575ea67c3c728a2de7e0ced0c97f3da28a",
+   "note": "The grounds say \"their facial markings […]\", which \"fainter\" renders plainly.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its breeding home is conifer forest in the mountains.",
+   "key_sha256": "d174fbf334253d51dd46038de46cc8b2f8a71f8ff07420f12df573a92bdd4a83",
+   "note": "The grounds say \"Their breeding habitat […]\"; the line leaves out the places named but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "When winter comes it goes down to lower ground.",
+   "key_sha256": "0748585e2c276e9f8c71e6964c827cba844d17df471aec86f1dfd88766d741b6",
+   "note": "The grounds say \"They move to […]\", which \"lower ground\" says in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It can also nest in places that people have changed, such as farmland.",
+   "key_sha256": "86d3c7943f0f714fff455f6194132d43e4c7e893d53d2dabecdd177a09ab6cdf",
+   "note": "The grounds say \"Nesting can also […]\", and the line keeps the hedge \"can\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Together with buds, these are its main food. Some insects are eaten too, mostly in summer.",
+   "key_sha256": "2629f9599bf4c9b93381f4f67cb3af61ec0c096f1bdc0fc57336a8ecc59a318f",
+   "note": "Grounds: \"mainly eat seeds […].\" \"These\" presumably points to the seeds and berries shown beside the line, so \"main food\" and \"mostly in summer\" keep the source's hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It looks for food in trees and, at times, among the plants on the ground.",
+   "key_sha256": "5caa5218671d12a45947f476400ebba39dc94ea38e2d33001a5c2df929d2fb23",
+   "note": "\"forage in trees […]\" carries \"in trees and, at times, among the plants on the ground.\"",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "0a541224ab76f219968cbf872f8048e46eb6697de32273057e391f9d09d3d58e",
+   "note": "\"usually lives [lays] 4-5 eggs […]\": the number, the span and \"usually\" match, and the name fits.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "701",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12–14 days",
+   "key_sha256": "fabea386807be059b370dd89cc9fc4ba4685e9658a499b9d5ff87a99da7a33ac",
+   "note": "\"Incubation ... over a period […]\": \"about\", the span and the unit are kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The nest is an open cup. Lichens, animal hair, plant fibres, grass, bark, roots, weeds and sticks can all go into it.",
+   "key_sha256": "29795b5bba904a3857ff30978f23c485d3cb3346302efbaf5ed60b12fc25c5c7",
+   "note": "\"open cup and […]\": the same materials, with \"can\" kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Most often it sits in a big conifer, and only now and then in a tree that sheds its leaves.",
+   "key_sha256": "076b0304c4c23ced176387d1f861e592ba9a69806f94a10a3a849f316f83b54b",
+   "note": "\"usually built in […]\" matches \"Most often\" and \"only now and then\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Brown and black spots mark the eggs, which are bluish green. Sometimes there are only 3 of them, sometimes as many as 6.",
+   "key_sha256": "ba0a9a9c7ae190599be81eb85e211b51a30f719a738a3b2988e7efe66cdc3218",
+   "note": "\"bluish green with […]\" and \"sometimes 3-6\" carry the colour, the spots and the range of 3 to 6.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "young1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Mother and father both feed the young, which are out of the nest about two weeks after hatching.",
+   "key_sha256": "c9ede23400c91ee4284eef886170f10b1c6f66b7a77e1626e516bff14e5dfba6",
+   "note": "\"Incubation is performed […]\": all three points and \"about\" match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Outside the nesting time, small flocks often feed together.",
+   "key_sha256": "7afaa95976b658f1a0908b2cab85d703d53a0e6e0fcf55cde8522d1120bc16bc",
+   "note": "\"When not nesting […]\": \"often\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "which",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Canada and the United States without Alaska and Hawaii are filled whole, though the sentence speaks only of mountain forest in the west of North America.",
+   "key_sha256": "3554d9641d36006eb2e451207705f73f0f545aeba2ebd5896237bd38614abc0b",
+   "note": "The legend and map show Canada and the United States (main part) filled whole under Breeds, with Alaska and Hawaii unfilled (T13), as T2 says. T2 is not the owner's ruling, but I judged by it as told. The sentence speaks of \"coniferous forest in […]\", and the places it names (New Mexico, Arizona, Southern California) lie within that region, so the line describes the map and the source correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "It breeds in the mountains in the west of North America, south as far as Arizona and northern New Mexico.",
+   "key_sha256": "ceeb270f774475a36428006b856b21af0c922aebf8f7a9f399be8878fd76a295",
+   "note": "Grounds: breeding habitat is […]'. The line only leaves out the forest type.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Southern California has breeding birds too, close to Baja California.",
+   "key_sha256": "82c9d87ae1cf014bffa913ab84c3527cd64a78c9003f491f783a27f86aacf497",
+   "note": "Grounds: 'also Southern California […]', said of the breeding habitat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The birds that breed farthest north fly south, and so do some others all over the range. Many, though, stay all year.",
+   "key_sha256": "ceb20b056cf4a1e5221b25c7b553faa5eaccabd8073a888ff69555e36fcccda3",
+   "note": "Grounds: 'Northernmost breeding birds […].' The line keeps 'some' and 'many'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Some birds that are not breeding go south for the winter, the farthest of them to the central inland part of Mexico.",
+   "key_sha256": "288a973d1dbe54bb704c6fb05ff328e8f3cb199b7f6510bb78b4e54eb4ac70f5",
+   "note": "Grounds: 'Some non-breeding […].' The line keeps 'some' and the limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "701",
+   "verdict": "doubt",
+   "line": "Until 2019 the bird stood one step higher, as Near Threatened. It was moved down because the fall in its numbers seems to have slowed.",
+   "key_sha256": "06b33a2e36216aeeb652d6c59f0ede35096b195a6b4dbf896533b4eec1898827",
+   "note": "Grounds: 'downlisted from Near […].' 'One step higher' implies a present status, which this sentence does not name. The hedge 'seems' is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Even so, the number of these birds is still going down.",
+   "key_sha256": "20f7254fa9ab733056e0abb407967b90d591a6da8a8ef9ae6bb230f2fbb4e086",
+   "note": "Grounds: 'though the population […]'. 'Even so' matches 'though'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Droughts, disease, invasive species, logging, fire and also the stopping of fires are named among the dangers it faces now or may face later.",
+   "key_sha256": "3869314ca2481fba8f788932250ba69d031694fd84a2851c1a01f947cc4dbd3c",
+   "note": "Grounds: 'Some present and […].' 'Named among' keeps 'some ... include'.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its eyes can be brown, red or white.",
+   "key_sha256": "df5926cb230b26c6be046edee9d9462d279696eac065f49bf7913741790db388",
+   "note": "Grounds: 'They can have […].'",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "The name honours John Cassin. He worked as a curator at an academy of natural sciences in Philadelphia.",
+   "key_sha256": "73dc9bf47256b0cd61d5c8502e76f3c450a17f96c31259f28c9e6c945b718e88",
+   "note": "Grounds: 'named after John […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "701",
+   "verdict": "true",
+   "line": "Its family is the finches, Fringillidae, and its genus is Haemorhous.",
+   "key_sha256": "d7dab6eef8796513277f67878a3c0041a63d1addfd034451ac49d30522e9e462",
+   "note": "Grounds: 'a bird in […]' and 'placed in the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "701",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Read for it: Wikipedia, “Cassin's finch”, the revision of 19 May 2026, gives it only in a list of measurements under “Description”, which this page does not cite; no sentence gives one. Wikidata, item Q27075783: no wingspan.",
+   "key_sha256": "fb9151454fc3051e0534fd2b565ffdf30c49ec1649cad7804754905d154696a8",
+   "note": "The wingspan appears only in the list under Description (\"Wingspan: 9.8–10.6 in (25–27 cm)\"), and no sentence gives one. The Wikidata item has no P2050 statement."
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, for its words on the west of North America: Canada and the United States without Alaska and Hawaii, each whole. The first line below says how far south the bird breeds. Mexico, where some birds only spend the winter, is not filled; nor is Baja California, which the sentence names only as a neighbour.",
+   "key_sha256": "7301dc5ae4a6f65e8a7fa37a7258d07e089e96815623ce3206e6a613081a9f79",
+   "note": "The map fills Canada and United States (main part) under Breeds for \"western North America\", by the entry of T2, with Alaska and Hawaii left out (T13). The sentence gives Mexico only for non-breeding birds that \"winter as far […]\", and names Baja California only as near Southern California, so the line says nothing that is not so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “United States (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “western North America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does. This place rests on an entry of the map’s list of ruled words, “Western N. Am.”, and not on the rule of names. The source’s words name the western part of a continent, and the map’s set has no area of that name. The map’s owner has ruled (7 Dec 2026) that “Eastern N. Am.” is drawn as “Canada and the United States”. These words are the mirror of that row and are drawn as it is, by a reading of that ruling which the owner has not ruled himself: Canada and the United States (main part, without Alaska and Hawaii) are filled, each whole, and no other land. The entry’s standing: not the owner’s ruling: the mirror of the row “Eastern N. Am.”. That words of the same kind follow their row is a reading of the ruling of 7 Dec 2026 by those who wrote the pages, and the owner has not ruled it. Judge the place by the entry.",
+   "key_sha256": "43abec88964fc72ad149340148aca5394bd313455abb880543cb725365e5ee53",
+   "note": "\"Breeding habitat is […]\" gives the words as a breeding place, not as a limit. The entry \"Western N. Am.\" (T2) fills Canada and United States (main part). I judged by that entry, which is not the owner's ruling but a reading of the ruling of 7 Dec 2026.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "701",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7288638fde4da0d8ddff5bd711445d60589d600a09449cb4e326e863143fae77",
+   "note": "The ground sentence states only \"listed as Least […]\" with a decreasing trend. It gives no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "The raspberry-red male",
+   "key_sha256": "b083825774801ef50e3858385301b41730b59dac3597d441f9c48e2e11ad9169",
+   "note": "The lines under the title include \"Adult males are […]\", which carries \"raspberry-red male\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7c36167f51a1bcea4bb0896ff7f56834d3adc4944f66718d8efce51ccfb7d9ce",
+   "note": "The part gives the bird's look (brown forked tail and wings, longer bill, female streaks) and AnAge's adult weight of 27.5 g, which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "ds:anage:15:00894:Adult weight (g)"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "\"The game card: nest: bowl.\" stands under the label, which only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "It is a finch, and it breeds in mountain forests of conifers in the west of North America.",
+   "key_sha256": "ec956e13aabdbd180be8a3b89cdf8249c7d6fb4dd9a25bd357acb2806ec17b71",
+   "note": "The line rests on \"a bird in […]\" and \"breeding habitat is […]\". Leaving out the southern limits is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "look3",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "The grown female is light brown above. Her pale underside is streaked with brown all over.",
+   "key_sha256": "9fe4797381ca8dd0a77fddf0cda0be0dcb5b4c26c5460f89ef90c881cd228daf",
+   "note": "This matches \"Adult females have […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "In 2019 it was moved down from Near Threatened, because the fall in its numbers seems to have slowed.",
+   "key_sha256": "c1c526550e66758d4c779e4cbdd04612bc86d979360c14bbf5d143f3a93a061d",
+   "note": "This matches \"downlisted from Near […]\", and the hedge \"seem\" is kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "The raspberry-red male",
+   "key_sha256": "d624c1eddb238d834802d0603467897852d7ec5ae2b9e47e7268e742dc112b24",
+   "note": "The title rests on \"Adult males are […]\". It claims nothing beyond the lines it stands over.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haemorhous cassinii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "702",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c9cd540832e82ea67426bdb1bbb953c3150fca3980d708a3c1b97475c9d2eccc",
+   "note": "The part holds the colours of tail, wings and female, the bill length, and a weight (\"Adult weight (g): 27.5\"). \"Size and look\" fairly covers these.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s4",
+    "ds:anage:15:00894:Adult weight (g)"
+   ]
+  }
+ ]
+}
