@@ -629,49 +629,58 @@ test.describe('on the list\'s page', () => {
     })
   }
 
-  // Beside the list the eight foods have 33.75px each, which is less than a food's picture and the 8px
-  // beside it ask for. A picture that kept both reached out of its button at the right, by 4px, to where
-  // the keyboard's ring is drawn round the button, 2px away from it and 2px wide, and the ring lay on
-  // the picture. So a picture stands inside its button there, with the ring's reach free on either side.
-  test('beside the list a food\'s picture stands inside its button, with the reach of the keyboard\'s ring free on either side, and the strike of a food that must not be there lies across the picture', async ({ page, isMobile }) => {
+  // Beside the list a food is a tile. Its picture stands in a box of its own inside the tile, and the
+  // keyboard's ring is drawn round the tile, 2px away from it and 3px wide (look-filter-controls.spec.ts
+  // holds the ring). So the ring lies on no picture: the tile's own is inside the tile, and a
+  // neighbour's is further from the tile than the ring reaches. While a food was a button of a row
+  // its picture reached out of the button there, by 4px, to where the ring was drawn.
+  test('beside the list a food\'s picture stands inside its tile, with the reach of the keyboard\'s ring free of every picture, and a food that must not be there says so on its picture and in its word', async ({ page, isMobile }) => {
     test.skip(isMobile, 'the filters stand beside the list in a wide window')
-    const REACH = 4
+    const REACH = 5
     await open(page)
     await openFilters(page)
     expect((await box(filtersFrame(page).locator('.filters-form'))).width, 'how wide the form is inside the sidebar').toBeCloseTo(288, 0)
-    const foods = filtersFrame(page).getByRole('group', { name: 'Toggle birds with a specific food cost' }).getByRole('button')
-    const places = await foods.evaluateAll(buttons => buttons.map(button => {
-      const [own, picture] = [button.getBoundingClientRect(), button.querySelector('img').getBoundingClientRect()]
-      return {
-        food: button.getAttribute('aria-label'), wide: picture.width,
-        left: picture.left - own.left, right: own.right - picture.right, above: picture.top - own.top, below: own.bottom - picture.bottom,
-      }
-    }))
-    expect(places.length, 'the foods of the row').toBeGreaterThanOrEqual(7)
-    expect(places.filter(at => at.wide < 24).map(at => `${at.food}: ${at.wide}px wide`), 'pictures that are too small to tell').toEqual([])
-    expect(places.filter(at => Math.min(at.left, at.right) < REACH - 0.1 || Math.min(at.above, at.below) < -0.1)
-      .map(at => `${at.food}: ${at.left.toFixed(2)}px from its button's left, ${at.right.toFixed(2)}px from its right, ${at.above.toFixed(2)}px under its top, ${at.below.toFixed(2)}px over its foot`),
-    'pictures that do not leave a ring\'s reach free inside their button').toEqual([])
+    const foods = filtersFrame(page).locator('section[aria-labelledby="fg-food"] button.tile')
+    const places = await foods.evaluateAll(all => {
+      const boxes = all.map(each => ({ own: each.getBoundingClientRect(), picture: each.querySelector('img').getBoundingClientRect() }))
+      return all.map((each, at) => {
+        const { own, picture } = boxes[at]
+        // How far another tile's picture is from this tile's box, at the least: 0 where it reaches into it.
+        const others = boxes.filter((_, other) => other !== at).map(({ picture: theirs }) => Math.hypot(
+          Math.max(own.left - theirs.right, theirs.left - own.right, 0), Math.max(own.top - theirs.bottom, theirs.top - own.bottom, 0)))
+        return {
+          food: each.getAttribute('aria-label'), wide: picture.width, tall: picture.height,
+          inside: Math.min(picture.left - own.left, own.right - picture.right, picture.top - own.top, own.bottom - picture.bottom),
+          nearest: Math.min(...others),
+        }
+      })
+    })
+    expect(places.length, 'the foods of the group').toBeGreaterThanOrEqual(7)
+    expect(places.filter(at => Math.max(at.wide, at.tall) < 24).map(at => `${at.food}: ${at.wide}px by ${at.tall}px`), 'pictures that are too small to tell').toEqual([])
+    expect(places.filter(at => at.inside < -0.1).map(at => `${at.food}: ${(-at.inside).toFixed(2)}px out of its tile`), 'pictures that reach out of their tile').toEqual([])
+    expect(places.filter(at => at.nearest < REACH - 0.1).map(at => `${at.food}: a neighbour's picture is ${at.nearest.toFixed(2)}px from the tile`),
+      'tiles whose ring would lie on a neighbour\'s picture').toEqual([])
 
-    // Two presses make a food one that must not be there: its strike is as long as the picture is
-    // across, and lies across the picture's middle.
+    // Two presses make a food one that must not be there: "not" on its picture, whose edge is
+    // dashed, and its word struck through. The picture is the one it was, where it was.
     const fish = foods.filter({ has: page.locator('img[src$="/fish.webp"]') })
+    /** Where the picture stands in its tile, and how large it is: a press scrolls the filters, and the tile with them. */
+    const inItsTile = () => fish.evaluate(each => {
+      const [own, picture] = [each.getBoundingClientRect(), each.querySelector('img').getBoundingClientRect()]
+      return [picture.left - own.left, picture.top - own.top, picture.width, picture.height].map(Math.round)
+    })
+    const before = await inItsTile()
     await fish.click()
-    await expect(fish).toHaveAttribute('aria-label', 'fish')
+    await expect(fish).toHaveAttribute('aria-label', 'fish, on')
     await expect(fish).toHaveAttribute('aria-pressed', 'true')
+    await expect(fish.locator('.tile-badge')).toHaveText('on')
     await fish.click()
     await expect(fish).toHaveAttribute('aria-label', 'fish excluded')
-    const strike = await fish.evaluate(button => {
-      const [own, picture, line] = [button.getBoundingClientRect(), button.querySelector('img').getBoundingClientRect(), getComputedStyle(button, '::before')]
-      return {
-        middle: [parseFloat(line.left), parseFloat(line.top)], long: parseFloat(line.width),
-        of: [picture.left + picture.width / 2 - own.left, picture.top + picture.height / 2 - own.top], across: Math.hypot(picture.width, picture.height),
-      }
-    })
-    expect(Math.abs(strike.middle[0] - strike.of[0]), `the strike's middle, sideways (${JSON.stringify(strike)})`).toBeLessThanOrEqual(1)
-    expect(Math.abs(strike.middle[1] - strike.of[1]), `the strike's middle, up and down (${JSON.stringify(strike)})`).toBeLessThanOrEqual(2)
-    expect(strike.long, `the strike is no longer than the picture is across (${JSON.stringify(strike)})`).toBeLessThanOrEqual(strike.across + 1)
-    expect(strike.long, `and reaches across it (${JSON.stringify(strike)})`).toBeGreaterThanOrEqual(strike.across - 4)
+    await expect(fish.locator('.tile-badge')).toHaveText('not')
+    await expect.poll(() => fish.evaluate(each => [
+      getComputedStyle(each.querySelector('.tile-pic')).borderTopStyle, getComputedStyle(each.querySelector('.tile-name')).textDecorationLine,
+    ]), 'the edge of the picture and the line through the word').toEqual(['dashed', 'line-through'])
+    expect(await inItsTile(), 'where the picture stands in its tile, and how large').toEqual(before)
   })
 
   test('Tab goes from the band to the search field, the button that clears it, the row\'s two buttons, the filters while they are open, and the list', async ({ page }) => {
