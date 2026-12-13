@@ -4699,7 +4699,7 @@ A bird without the part must end with the map alone, under the heading "Sighting
 A bird whose sightings give no map must have the part of the page without sightings, to the letter, and ask for the list alone.
 A card with neither must have the sheet it had, read down to its end, and ask for the same files (each counted once: a browser can ask for a font twice when two texts want it at one moment).
 The legend's line of a name that is joined for a region ("records filed under T. guttata, Australia only") must stand on that card's map, whole inside the window, and on no other bird's.
-On one machine the file took 26 s with four workers, both screens.
+On one machine the file took 35 s with four workers, both screens, with four cards whose name is joined for a region.
 
 [bird-texts.spec.ts](bird-texts.spec.ts) is about the part "The bird" in a language that has its texts (see "The part's texts in a language" in [CLAUDE.md](../CLAUDE.md)).
 No language of the build has such texts: a language gets them with a pages memory, and the repository has none.
