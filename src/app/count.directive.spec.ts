@@ -7,7 +7,6 @@ import { MatExpansionModule, MatExpansionPanel } from '@angular/material/expansi
 import { MatFormFieldModule } from '@angular/material/form-field'
 import { MatInputModule } from '@angular/material/input'
 import { MatSelectModule } from '@angular/material/select'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { CountDirective } from './count.directive'
 import { CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, CountService, LIVE_HOST } from './count.service'
 
@@ -51,7 +50,6 @@ const WORD = 'zzyzxq'
         }
       </mat-autocomplete>
     </mat-form-field>
-    <ngx-slider id="slider" [(value)]="low" [(highValue)]="high" [options]="{ floor: 0, ceil: 6 }" appCount="filter-eggs"></ngx-slider>
   `,
 })
 class ControlsComponent {
@@ -61,8 +59,6 @@ class ControlsComponent {
   typed = ''
   sets = ['core']
   bonus = new FormControl('')
-  low = 1
-  high = 5
   @ViewChild(MatExpansionPanel) panel: MatExpansionPanel
   @ViewChild(MatAutocompleteTrigger) trigger: MatAutocompleteTrigger
 
@@ -107,7 +103,7 @@ describe('CountDirective', () => {
     TestBed.configureTestingModule({
       imports: [
         NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatExpansionModule, MatFormFieldModule,
-        MatInputModule, MatSelectModule, NgxSliderModule, CountDirective,
+        MatInputModule, MatSelectModule, CountDirective,
       ],
       declarations: [ControlsComponent],
       providers: [{ provide: CountService, useValue: { used } }],
@@ -130,8 +126,6 @@ describe('CountDirective', () => {
     component.typed = `${WORD} heron`
     component.sets = ['core', 'asia']
     component.bonus.setValue('Anatomist')
-    component.low = 2
-    component.high = 4
     await settle()
 
     expect(element<HTMLInputElement>('#field').value).toBe(`${WORD} heron`)
@@ -256,23 +250,6 @@ describe('CountDirective', () => {
     await settle()
     expect(fixture.componentInstance.bonus.value).toBe('Cartographer')
     expect(handed()).toEqual([['bonus-filter']])
-  })
-
-  it('counts a slider when the visitor moves a handle to another value, and not for a key that moves nothing', async () => {
-    const handle = element('#slider .ngx-slider-pointer-min')
-    handle.dispatchEvent(new FocusEvent('focus'))
-    // A key that is no arrow, and Tab let go on the handle: the slider's "end of a change", which is no change.
-    handle.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', keyCode: 9, bubbles: true } as KeyboardEventInit))
-    handle.dispatchEvent(new KeyboardEvent('keyup', { key: 'Tab', keyCode: 9, bubbles: true } as KeyboardEventInit))
-    await settle()
-    expect(handed()).toEqual([])
-
-    handle.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', keyCode: 39, bubbles: true } as KeyboardEventInit))
-    handle.dispatchEvent(new KeyboardEvent('keyup', { key: 'ArrowRight', keyCode: 39, bubbles: true } as KeyboardEventInit))
-    await settle()
-    expect(fixture.componentInstance.low).toBe(2)
-    // The name, and not the value the handle was moved to.
-    expect(handed()).toEqual([['filter-eggs']])
   })
 
   it('hands over a name of the service\'s list and nothing else, whatever the control holds', async () => {
@@ -502,7 +479,7 @@ describe('CountDirective, with the service and a member', () => {
       <span id="seed" role="button" appCount="filter-food" countOf="seed">seed</span>
       <span id="word" role="button" appCount="filter-food" countOf="${WORD}">no food</span>
       <span id="nest" role="button" appCount="filter-food" countOf="platform">a nest, with the foods</span>
-      <span id="slider" role="button" appCount="filter-eggs" countOf="3">a value</span>
+      <span id="step" role="button" appCount="filter-eggs" countOf="3">a number</span>
       <span id="card" role="button" appCount="card-opened-bird" [countOf]="182">a card's number</span>
     `,
   })
@@ -536,7 +513,7 @@ describe('CountDirective, with the service and a member', () => {
     TestBed.inject(CountService).visit('list')
     const press = (id: string) => (fixture.nativeElement as HTMLElement).querySelector<HTMLElement>(id).click()
 
-    for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#slider', '#card', '#card'])
+    for (const id of ['#word', '#nest', '#fish', '#fish', '#seed', '#fish', '#word', '#step', '#card', '#card'])
       press(id)
 
     // A control's name leaves at its press, and which one it was in a task after it.

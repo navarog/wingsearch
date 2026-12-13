@@ -56,7 +56,7 @@ const sent = (name: string, mark = '&b=153') => name.startsWith('/') ? `${VISITS
 const named = (told: Counted, name: string) => told.counts.filter(({ fields }) => fields.p === name)
 /** What the address of the rules question page is counted as: the page while the site has it (src/app/store/rules-page.ts), the list otherwise. */
 const RULES = RULES_PAGE ? 'rulings' : 'list'
-/** The links under the search panel: the puzzle's, and the rules question page's while the site has that page. */
+/** The doors of the band: "Cards", the puzzle's, and the rules question page's while the site has that page. */
 const DOORS = RULES_PAGE ? 3 : 2
 
 /** The page has loaded and nothing more is on its way: what was counted by now is what the visit counts. */
@@ -1121,10 +1121,10 @@ test.describe('the words', () => {
   })
 })
 
-// A first visit: the links under the search panel each take a press of their own, and the page
+// A first visit: the doors of the band each take a press of their own, and the page
 // does not scroll sideways. As the build ships and with a views address, in English and in
 // German, whose words are longer.
-test.describe('the links under the search panel on a first visit', () => {
+test.describe('the doors of the band on a first visit', () => {
   const SIZES = [[1280, 800], [1000, 800], [390, 844]] as const
 
   for (const [width, height] of SIZES)

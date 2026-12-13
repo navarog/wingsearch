@@ -1,454 +1,70 @@
-// The rulings switch and the Fan Art Pack's are a symbol of the icon font and words, in one colour,
-// so the colour alone says whether they are on. Text needs 4.5 to 1 and a symbol 3 to 1, on the
-// panel's #f5f6f1 (it is white under 850px, where each has more): these are the lightest greys that
-// reach that, and switched on is as far from switched off as it was, 2.5 to 1 between the two.
-$switched-on: #333333;
-$switched-off: #707070;
-$switched-off-symbol: #8e8e8e;
-
-// The form's box: what tells the steps of this stylesheet how wide the form is. The form stands in
-// a sidebar beside the list or across the page in the list's place (filters-frame.scss), so its
-// layout goes by its own width and not by the window's. The type is what Material's panel gave
-// the form while the form stood in one: the form's fields and labels take their sizes from it.
+// The form's box: what tells the steps of the form's stylesheets how wide the form is. The form
+// stands in a sidebar beside the list or across the page in the list's place (filters-frame.scss),
+// so its layout goes by its own width and not by the window's. Every colour, face, type size and
+// corner is a token of the new look (src/_tokens.scss).
 .filters-form {
     container: filters / inline-size;
     max-width: 700px;
     margin: 0 auto;
-    font: 400 14px/20px Roboto, "Helvetica Neue", var(--script-face, sans-serif), sans-serif;
+    color: var(--ws-ink);
+    font: 400 var(--ws-t-small)/1.35 var(--ws-f-text);
     letter-spacing: normal;
+
+    // The two fields of Material's that the form keeps (the bonus cards and the display of the
+    // birds) read their colours and their face from these: the token a field reads wins over the
+    // theme's.
+    --mat-form-field-filled-label-text-color: var(--ws-ink-2);
+    --mat-form-field-filled-hover-label-text-color: var(--ws-ink-2);
+    --mat-form-field-filled-focus-label-text-color: var(--ws-ink);
+    --mat-form-field-filled-input-text-color: var(--ws-ink);
+    --mat-form-field-filled-active-indicator-color: var(--ws-edge);
+    --mat-form-field-filled-hover-active-indicator-color: var(--ws-edge);
+    --mat-form-field-filled-focus-active-indicator-color: var(--ws-ink);
+    --mat-form-field-filled-caret-color: var(--ws-ink);
+    --mat-form-field-filled-label-text-font: var(--ws-f-text);
+    --mat-form-field-container-text-font: var(--ws-f-text);
+    --mat-form-field-enabled-select-arrow-color: var(--ws-ink-2);
+    --mat-form-field-focus-select-arrow-color: var(--ws-ink);
+    --mat-select-enabled-trigger-text-color: var(--ws-ink);
+    --mat-select-enabled-arrow-color: var(--ws-ink-2);
+    --mat-select-focused-arrow-color: var(--ws-ink);
+    --mat-select-trigger-text-font: var(--ws-f-text);
 }
 
-// The six counts of the list, in one row at the head of the form: the three kinds of card side by
-// side and the three habitats one under the other, as wide as the form and no wider.
-.counts-row {
-    height: 75px;
-    margin-bottom: var(--ws-s2);
-}
-
-// The row of chips, in a box of its own above the list and across its width.
+// The row of chips of a search read as a sentence, in a box of its own above the list and across
+// its width.
 .below-panel {
     display: flow-root;
 }
 
 .long-field {
     width: 100%;
+
+    ::ng-deep .mat-mdc-form-field-hint {
+        color: var(--ws-ink-2);
+    }
 }
 
 .input-image {
     height: 15.5px;
 }
 
-.row {
-    display: flex;
-    justify-content: space-between;
-    width: 100%;
-}
-
-.flex-column {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.flex-column.justify-end {
-    justify-content: flex-end;
-}
-
-.flex-column:last-child {
-    align-items: flex-end;
-}
-
-.rulings-wrapper {
-    display: flex;
-    justify-content: flex-end;
-    margin-bottom: 8px;
-}
-
-// Smaller than the 32px it was in the stats bar: here it sits with the beak and flag toggles
-// rather than with the big card counts. No artwork icon exists for a ruling, so it borrows the
-// Material Icons font the site already ships (src/_fonts.scss).
-.rulings-toggle {
-    display: flex;
-    align-items: center;
-    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
-    font-size: 20px;
-    color: $switched-on;
-
-    mat-icon {
-        font-size: 24px;
-        width: 24px;
-        height: 24px;
-        margin-left: 2px;
-    }
-}
-
-.fan-art-wrapper {
-    display: flex;
-    justify-content: flex-end;
-    // 2px and not 10px: the other 8px are under the promo packs, for their marks (`.packs` in filter-rows.scss).
-    margin: 2px 0 8px;
-}
-
-// The rulings toggle's look, for the same reason: no artwork exists for the pack. A label rather than
-// an icon alone, because a palette says "colours" before it says "Fan Art Pack".
-.fan-art-toggle {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
-    font-size: 18px;
-    color: $switched-on;
-
-    mat-icon {
-        font-size: 24px;
-        width: 24px;
-        height: 24px;
-    }
-
-    .fan-art-count {
-        font-size: 16px;
-        min-width: 2.2em;
-        text-align: right;
-    }
-}
-
-// Material 22 wraps option content in `.mdc-list-item__primary-text`, which is `display: block`
-// -- the `.mat-option-text` these rules used to flex was deleted in v15, so the icon and the
-// label stacked and were clipped to the option's height. Flexing our own wrapper keeps the
-// layout out of the framework's class names. The select also needs `panelWidth: null`: the
-// default matches the panel to the trigger, which is far narrower than an expansion's name.
-.option-content {
-    display: flex;
-    align-items: center;
-    white-space: nowrap;
-}
-
-
-mat-select-trigger {
-    display: flex;
-    align-items: center;
-
-    img {
-        max-height: 1em;
-    }
-}
-
-// Wide enough for all five expansion icons at once, which is the default selection: they measure
-// 127px together and MDC's arrow another 10px. Still narrower than the six-flag promo row below,
-// so the column does not grow.
-.expansion-wrapper {
-    max-width: 144px;
-
-    mat-form-field {
-        max-width: 100%;
-    }
-
-    mat-select-trigger {
-        gap: 2px;
-
-        img {
-            max-height: 1.5em;
-        }
-    }
-}
-
-// `.mat-selected` is another v15 casualty. While it never matched, every option was dimmed --
-// including the selected ones this is meant to distinguish. Only the picture is dimmed: the name
-// with it was 2 to 1. #666666 is the lightest grey that is 4.5 to 1 on the option the keyboard is
-// on, which is #e4e4e4. A selected name is $switched-on, 2.2 to 1 from that: the list has no
-// checkbox, and a picture that is pale by itself (the European owl) hardly shows that it is faded.
-.expansion-option:not(.mdc-list-item--selected) {
-    .option-icon {
-        opacity: 0.5;
-    }
-
-    .option-content {
-        color: #666666;
-    }
-}
-
-.expansion-option {
-    // The left inset is `.option-icon`'s own 3.5em, so MDC's 16px would double it -- but the
-    // right one is all that keeps the name off the panel's edge, and `panelWidth: null` sizes the
-    // panel to the widest option, so without it every name touched the wall.
-    padding: 0 16px 0 0;
-
-    ::ng-deep .mat-pseudo-checkbox {
-        display: none;
-    }
-
-    .option-content {
-        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        font-size: 16px;
-        color: $switched-on;
-    }
-
-    .option-icon {
-        width: 3.5em;
-        display: flex;
-        justify-content: center;
-
-        picture {
-            display: flex;
-            align-items: center;
-        }
-
-        img {
-            max-height: 2em;
-        }
-    }
-}
-
-// A narrow form: up to 412px, which is the form of a window 460px wide while the form stood in the
-// panel (the panel kept 24px at either side of it).
-@container filters (max-width: 412px) {
-    // No fixed widths here: the row wraps, so both fields can take the same width they have on
-    // desktop instead of being squeezed to 80px/48px and clipping their contents.
-    .expansion-wrapper {
-        top: 4px;
-        position: relative;
-        flex: 0 0 auto;
-    }
-
-    .row {
-        flex-direction: column;
-    }
-
-    .flex-column:last-child {
-        flex-direction: row;
-        align-items: center;
-        margin-top: 20px;
-
-        button {
-            margin-top: 4px;
-        }
-    }
-
-    .flex-column.justify-end {
-        justify-content: space-between;
-        flex-wrap: wrap;
-        & > * {
-            margin: 0 4px;
-        }
-    }
-}
-
-.flex-mgt20 {
-    display: flex;
-    margin-top: 20px;
-}
-
-.flex-mgt10 {
-    display: flex;
-    margin-top: 10px;
-}
-
-.inactive {
-  opacity: 0.5;
-}
-
-// Not for the two switches above: half strength is right for a picture and made their words 2 to 1.
-.rulings-toggle.inactive,
-.fan-art-toggle.inactive {
-    opacity: 1;
-    color: $switched-off;
-
-    mat-icon {
-        color: $switched-off-symbol;
-    }
-}
-
-::ng-deep {
-    .custom-slider .ngx-slider {
-        margin: 10px 0 18px;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-bar {
-        background: #cecece;
-        height: 2px;
-        width: calc(100% - 8px);
-        margin-left: 8px;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-selection {
-        background: #666666;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-pointer {
-        width: 12px;
-        height: 12px;
-        top: auto;
-        bottom: -3px;
-        background-color: #666666;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-pointer:after {
-        display: none;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-bubble {
-        bottom: 14px;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-limit {
-        font-weight: bold;
-        color: #666666;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-tick {
-        width: 8px;
-        height: 8px;
-        margin-left: 4px;
-        background: #cecece;
-    }
-
-    // No `text-transform: uppercase`: the ticks are numbers, and the two words among them are
-    // handed over in capitals (search.component.ts), made by the rules of the language each is in.
-    .custom-slider .ngx-slider .ngx-slider-tick-value {
-        top: unset;
-        color: #666666;
-        font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
-    }
-
-    .custom-slider .ngx-slider .ngx-slider-tick.ngx-slider-selected {
-       background: #666666;
-    }
-}
-
-.custom-slider {
-    width: 100%;
-    width: -webkit-fill-available;
-}
-
-.slider-wrapper {
-    display: flex;
-    flex: 1 1 auto;
-    height: 34px;
-    padding-top: 6px;
-    margin-right: 14px;
-}
-
+// A chosen bonus card in its field.
 mat-chip-row.custom-chip {
-    color: #555555;
-    font-family: Pangolin;
-    background-color: #e8e8e8;
-}
-
-.pointer {
-    cursor: pointer;
-}
-
-.pack-image {
-    width: 100%;
-    max-height: 30px;
-    max-width: 30px;
-    margin: 0 4px;
-    border-radius: 50%;
-}
-
-.power-image {
-    width: 100%;
-    max-width: 80px;
-    margin: 0 4px;
-}
-
-.justify-content-unset {
-    justify-content: unset;
-}
-
-.shrink {
-    flex-shrink: 1;
-}
-
-.food-image {
-    width: 100%;
-    max-width: 30px;
-    margin: 0 8px;
-}
-
-.flex-center {
-    display: flex;
-    align-items: center;
-
-    .food-image {
-        max-width: 50px;
-    }
-}
-
-button {
-    max-height: 40px;
-}
-
-.beak-wrapper {
-    max-width: 85px;
-}
-
-.flex-row {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-}
-
-.beak-image {
-    width: 100%;
-    max-width: 30px;
-    margin: 0 6px;
+    --mat-chip-label-text-color: var(--ws-ink);
+    --mat-chip-label-text-font: var(--ws-f-text);
+    --mat-chip-elevated-container-color: var(--ws-accent-soft);
+    --mat-chip-with-trailing-icon-trailing-icon-color: var(--ws-ink);
 }
 
 // The closed field shows the chosen pack's name whole. The longest name in the site's languages
-// is "Historische Bildtafeln", 131px at this size, and the arrow takes 10px. 144px is also the
-// width of the expansions' field above it.
+// is "Historische Bildtafeln", and the arrow takes 10px.
 .assetPack-wrapper {
-    width: 144px;
-    max-width: 144px;
-    // The two-line rule below asks how wide this box came out.
-    container: asset-pack / inline-size;
+    width: 176px;
+    max-width: 100%;
 
     mat-form-field {
         width: 100%;
         max-width: 100%;
-    }
-
-    .mat-select-value {
-      color: rgba(0, 0, 0, 0.65);
-    }
-}
-
-// On a phone the field shares a line with the Fan Art toggle, and on a 320px screen that line has
-// 0.8px to spare beside the 94px the field always had. So there the field asks for those 94px
-// and takes what the line has left, up to its 144px: the line does not break, and nothing else in
-// the panel moves. On a 390px screen that is the whole 144px.
-// While the toggle is not drawn (store/fan-art-filter.ts) the field keeps its 144px, and Reset stays
-// at the right end of whichever line it is on. Reset goes beside the promo packs where it fits there
-// and otherwise has a line of its own, or one the field starts; a lone item of this row stands at
-// the left, which is where Reset stood at some widths while the toggle was drawn.
-@container filters (max-width: 412px) {
-    .fan-art-wrapper + .assetPack-wrapper {
-        flex: 1 1 94px;
-        width: auto;
-    }
-
-    .flex-column.justify-end > .flex-mgt10 + button,
-    .flex-column.justify-end > .flex-mgt10 + .assetPack-wrapper + button {
-        margin-left: auto;
-    }
-}
-
-// Where that leaves the field narrower than 144px, a long name goes on two lines instead of being
-// cut. The field keeps room for two lines whatever the name, and gives the second the room of its
-// own empty hint line (16px under the underline; a line of the name is 1.125em, 15.75px), so its
-// box in the row is exactly as tall as before.
-@container asset-pack (max-width: 143.9px) {
-    .assetPack-select {
-        margin-bottom: -1.125em;
-
-        ::ng-deep .mat-mdc-select-value,
-        ::ng-deep .mat-mdc-select-value-text {
-            white-space: normal;
-        }
-
-        ::ng-deep .mat-mdc-select-value {
-            min-height: 2.25em;
-        }
     }
 }
