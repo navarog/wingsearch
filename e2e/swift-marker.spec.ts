@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, pressesMissed, tiles } from './fixtures'
+import { ZONE, answerOf, at, guess, openDaily, reveal } from './daily'
 import { CARRYING, PLATES, data, frames, sign, wrapper } from './draw-ask'
 import { goOnTo, shows } from './open-page'
 
@@ -53,6 +54,8 @@ const PLAIN = BIRDS.find(card => !card[FIELD])
 const leadsTo = (card: Ruled) => (card.rulings ?? []).flatMap(ruling => [...ruling.text.matchAll(/applink=["']\/card\/(\d+)/g)])
   .map(found => Number(found[1])).filter(id => id !== card.id && MARKED.some(marked => marked.id === id))
 const RULED = BIRDS.find(card => leadsTo(card).length)
+/** The first day of the daily puzzle, of its first 120, whose bird has the marker: the puzzle's reveal draws that bird's card. */
+const DAY = Array.from({ length: 120 }, (_, index) => index + 1).find(number => (answerOf(number) as Row | undefined)?.[FIELD])
 
 /** The narrowest phone, which the phone project opens besides its own size. */
 const NARROW = { width: 320, height: 568 }
@@ -285,4 +288,33 @@ test('every part of a bird\'s card that is taken out of the flow is laid out aga
   await shows(page, card.id)
   await atRest(page, onPage(page))
   expect((await look(onPage(page))).leaning, 'parts of the card on its page that are laid out against a box outside the card').toEqual([])
+})
+
+// The third place that draws a bird's card is the daily puzzle's reveal. Its box is of the card's size
+// and a positioned one, so the marker stood in the card's corner there before as well; what was not so
+// before is that the card's parts are laid out against the card's own box there too.
+test.describe('in the daily puzzle', () => {
+  test.use(ZONE)
+
+  if (DAY) {
+    const bird = answerOf(DAY) as unknown as Row
+    test(`card ${bird.id}, as the card the daily puzzle reveals on day No. ${DAY}: the marker stands in the card's corner, and every part that is taken out of the flow is laid out against a box of the card`, async ({ page }) => {
+      await openDaily(page, at(DAY))
+      await guess(page, bird['Common name'])
+      const drawn = reveal(page).locator('.card app-bird-card')
+      await expect(drawn, 'the card in the reveal').toHaveCount(1)
+      await expect.poll(() => page.evaluate(() => document.getAnimations().length), { message: 'movements still running on the page' }).toBe(0)
+      await atRest(page, drawn)
+      const seen = await look(drawn)
+      const where = `in the reveal, ${page.viewportSize().width}px wide`
+      inItsCorner(seen, where)
+      expect(Math.abs(seen.marker.h - seen.card.h / 20), `the marker's height from a twentieth of the card's ${where}, px`).toBeLessThanOrEqual(HALF)
+      expect(seen.wingspan.w, `the wingspan's symbol is drawn ${where}`).toBeGreaterThan(2)
+      expect(seen.leaning, 'parts of the card in the reveal that are laid out against a box outside the card').toEqual([])
+    })
+  } else {
+    test('no bird of the daily puzzle\'s first 120 days has the Swift Start marker in this build, so no reveal draws a card with it', () => {
+      expect(DAY).toBeUndefined()
+    })
+  }
 })

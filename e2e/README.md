@@ -2303,7 +2303,11 @@ to a pixel at the page's size:
 the symbol leaned on the same box outside the card,
 one that was as wide as the card,
 so those tests were green before as well.
-The last test holds every part of a bird's card that is taken out of the flow to being laid out against a box of the card, in the list and on a page.
+One test holds every part of a bird's card that is taken out of the flow to being laid out against a box of the card, in the list and on a page.
+The last test plays the daily puzzle of the first day whose bird has the marker, which it finds by the puzzle's own schedule and the field, and reads the card that the reveal draws.
+The marker stands in that card's corner, a twentieth of the card high, and no part of the card is laid out against a box outside it.
+The reveal's box is of the card's size and a positioned one, so the marker stood in the corner there before; the card's parts were laid out against that box then, and that half of the test was red.
+Its title says so where no bird of the puzzle's first 120 days has the marker.
 
 [room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
 A card's texts are its title,
