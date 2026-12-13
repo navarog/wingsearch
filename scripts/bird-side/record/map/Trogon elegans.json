@@ -1,0 +1,23 @@
+{
+ "bird": "Trogon elegans",
+ "fills": [
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "a native of Guatimala",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Paris",
+   "why": "a city that the bird was sent to, not a place where the book says the bird is found; and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Mexican Trogons",
+   "why": "an adjective for a group of trogons whose tails the book compares; the book does not say here that this bird is found in Mexico",
+   "fact": "nd2"
+  }
+ ]
+}

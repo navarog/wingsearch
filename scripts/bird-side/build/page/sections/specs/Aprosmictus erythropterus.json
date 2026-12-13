@@ -1,0 +1,694 @@
+{
+ "bird": "Aprosmictus erythropterus",
+ "slug": "red-winged-parrot",
+ "name": "Red-Winged Parrot",
+ "sources": {
+  "wikipedia": "Red-winged_parrot",
+  "wikidata": "Q934646"
+ },
+ "why": [
+  "The lead is the red wings: the article gives male and female alike red wings on a green body, two older names in it tell of the wings, and the 1848 book is at its fullest on the scarlet shoulders seen among silvery acacia branches.",
+  "The article is short, so the page has few figures. The length stands on a ruler of one row: no two figures of the page share a unit, and a page that shows figures draws at least one bar. The clutch stands in the book’s own words, because the article counts its eggs by the season. Of conservation the article says nothing, so that part is titled for the numbers the 1848 book tells of. The map is the book’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its body is bright green and its wings are bright red.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of an 1848 book says his pen cannot describe the extreme beauty of this bird, seen among the silvery branches of the Acacia.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Above all, he says, when a flock holds many grown males, whose scarlet shoulders stand out strikingly from all around them.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Two other common names for it are blood-winged parrot and crimson-winged parrot.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, typically",
+        "stat": {
+         "id": "len",
+         "fig": "30–33",
+         "unit": "cm",
+         "as": "typically about 30 to 33 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A male’s bill is orange and his feet are grey. His nape is black, his lower back and rump are blue, and the tip of his tail is yellow.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look-mb",
+      "say": "An 1848 book gives the male a black back, a rump of lazuline blue and wing-coverts of a deep, rich crimson-red.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "A female has a yellowish-green body, with red and pink trimmings on her wings. Her irises are dark and her lower back is light blue.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look-fb",
+      "say": "In an 1848 book a few of her wing-coverts are crimson-red and form a stripe down the wing.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "A young bird is coloured like a female, but its beak is orange or yellow and its irises are pale brown.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "young-b",
+      "say": "A male gets his adult feathers when he is about two years old, a female at about one and a half.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of country: grassland, savanna and woodland, forest along rivers, the edges of forest, acacia scrub, mangroves and farmland.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "People often see it near water, as a pair or in a flock.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book places it on dry plains, in great belts of Acacia pendula, roaming in small companies of six or eight or in much larger flocks.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Berries” is an 1848 book’s word; “seeds” and “insects” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Typically it eats seeds of eucalyptus and acacia, and berries, flowers and insects as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1848 book lists berries, the fruits of a kind of Loranthus, and the pollen of flowers.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It adds a scaly, bug-like insect that infests the branches of the bird’s favourite trees, and guesses that small caterpillars are eaten too.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size1",
+        "from": "four or five in number",
+        "to": "four or five in number"
+       },
+       "whose": "The words of an 1848 book."
+      },
+      {
+       "kicker": "Eggs laid in a season",
+       "stat": {
+        "id": "season",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "Generally, three to six white eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Length of an egg",
+       "stat": {
+        "id": "egg-len",
+        "fig": "31",
+        "unit": "mm",
+        "as": "31 mm",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "egg-book",
+         "word": "size1",
+         "from": "about an inch and an eighth long by seven-eighths broad",
+         "to": "about an inch and an eighth long by seven-eighths broad"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is usually a hollow in a tree, 11 metres above the ground.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book: it breeds in holes of large Eucalypti on the banks of rivers.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female sits on them while the male goes looking for food.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "It typically breeds in spring and summer, though the time depends on where the birds live.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "breed1b",
+      "say": "The young stay with father and mother for about five weeks.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1848 book calls it shy and wary by nature, much harder to get near than most parrots, and seldom tame in captivity.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls are written as “ching-ching” or “chink-chink”; it also gives a thin screech.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1848 book: a loud, piercing, screeching cry, which it often gives while flying.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the greater portion of the continent of Australia",
+       "to": "the greater portion of the continent of Australia"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "received it from South Australia",
+       "to": "received it from South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the rivers which intersect the Liverpool Plains",
+       "to": "the rivers which intersect the Liverpool Plains"
+      },
+      "why": "rivers and plains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "at Port Essington on the north coast",
+       "to": "at Port Essington on the north coast"
+      },
+      "why": "a place on a coast; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "but not as yet from Swan River",
+       "to": "but not as yet from Swan River"
+      },
+      "why": "the book’s writer had not yet received the bird from there, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book says “the greater portion”. South Australia is listed too. New Guinea and Timor are not drawn, nor are the Liverpool Plains, Port Essington and Swan River.",
+    "on": [
+     "range1",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1848: the whole mainland of Australia. It does not mark the ends of the range that a line below names, and New Guinea and Timor are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native lands are Australia and New Guinea. In the south of New Guinea it is spotted now and then.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range runs from Western Australia’s Pilbara to Queensland’s Cape York Peninsula, and south as far as the north-east of South Australia. It can be seen almost everywhere in Queensland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1848 book takes its range to New Guinea and Timor too, and finds the birds from there and from Port Essington smaller than those of southern and eastern Australia.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and numbers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1848 book says thousands of these birds lived in the belts of Acacia pendula on the dry plains.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Along the rivers of the Liverpool Plains it was rather thinly spread, the book says; towards the interior its numbers grew.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Hybrids of this bird and the Australian king parrot exist. Some arose in the wild: Bell, in south-eastern Queensland, has records of them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Such a hybrid is fertile: it can have young of its own.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1848 book says its wings move in flight totally unlike those of any other bird of its family the writer had seen: a heavy flapping like the Pewit’s, only slower and more laboured, like the Terns.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Aprosmictus, the name of its genus, comes from an Ancient Greek word for “unsociable” or “solitary”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1848 book calls the bird “morose and indocile” in its ways.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. He named it Psittacus erythropterus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His description rested on a “crimson-winged parrot” which John Latham, an English ornithologist, had described in 1781.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Erythropterus is put together from Ancient Greek words for “red” and “-winged”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it shares the genus Aprosmictus with the jonquil parrot. John Gould, an English ornithologist, introduced that genus in 1842.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1848 book heads its account Aprosmictus erythropterus and calls the bird the Red-winged Lory.",
+      "on": [
+       "H:s",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1848 book: the female’s tail feathers are more largely tipped with pink than the male’s.",
+   "on": [
+    "size3"
+   ],
+   "why": "a fine point of plumage; Size and look has four tiles"
+  },
+  {
+   "say": "An 1848 book describes the male feather by feather: verditer green head, yellowish-green under surface, a tail that passes into yellow and ends in a pink fringe, an orange-scarlet bill, olive-brown feet.",
+   "on": [
+    "size2"
+   ],
+   "why": "too long for a child; the line under the male keeps the back, the rump and the red of the wing"
+  },
+  {
+   "say": "An 1848 book says the bird is much like the King Lory in its actions and its temper.",
+   "on": [
+    "habits2"
+   ],
+   "why": "says little without the other bird; the page ran past 60 statements"
+  },
+  {
+   "say": "Scientists recognise two subspecies of it.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the sentence only heads a list; “subspecies” would need explaining, and the page ran long"
+  },
+  {
+   "say": "Gmelin put it in the genus Psittacus, where he put every other parrot.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of the history of names; Its names keeps the first name and the genus of today"
+  },
+  {
+   "say": "An 1848 book thinks the bird probably extends over the whole interior of Australia.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a guess of the book’s about the range; Range keeps to what the sources state"
+  },
+  {
+   "say": "An 1848 book found it as abundant at Port Essington on the north coast as on the southern.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "Conservation and numbers has its two lines from the book; a third place name adds little"
+  },
+  {
+   "say": "An 1848 book’s writer had also received the bird from the north-west coast, but not yet from Swan River.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "Swan River stands in “About this map”; the north-west coast is a coast told by a direction, and no area of the map"
+  },
+  {
+   "say": "An 1848 book says its powers of flight suit the wide plains: it passes readily from one part of a plain to another, often at a great height in the air.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "the page ran past a thousand words; the fun fact on its flapping is the better line on flight"
+  },
+  {
+   "say": "The 1848 book’s writer took the smaller birds of New Guinea, Timor and Port Essington for races of one bird, not separate species: their markings and colours were the same.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran past a thousand words; the line under the map keeps that those birds are smaller"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Red-winged parrot”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q934646 (revision 2569438557): no mass. Gould, 1848, the bird’s account, one unnumbered page: no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-winged parrot”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q934646 (revision 2569438557): no wingspan. Gould, 1848, the bird’s account, one unnumbered page: no measure of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The map, Australia: the 1848 book says the bird is very widely spread over the greater portion of the continent. By the rule of names, and by the answer on a part that the set does not have, the mainland (the area “Australia (main part)”) is filled whole; “the continent” is taken for the mainland, without Tasmania. A sentence of the article gives a narrower range and names three states in it (Western Australia for the Pilbara, Queensland, the north-east of South Australia); they lie inside the book’s fill, so no place rests on a sentence, and the line under the map says that the ends of that range are not marked. A map from sentences alone would fill those three states and not the whole land.",
+  "The map, South Australia: the book’s writer had received the bird from there; it is listed as a place of its own, inside the filled mainland. A second reader took “received it from” as saying that the bird is found there.",
+  "The map, New Guinea: the opening of the article calls the bird native there, and another sentence says it is spotted occasionally in the island’s south. Not drawn: no area of the map’s set has the island’s name (the set has Papua New Guinea, and Papua and Papua Barat of Indonesia), the island is shared by two lands, and the one sentence that says where on the island speaks with a hedge. The two lines by the map say that it is not drawn.",
+  "The map, Timor: only the 1848 book names it. Timor lies next to Australia, so by the ruling on a land that only an old book names it is drawn as the guide says; and by the guide it is not filled: the name is an island’s, shared by two lands, and no area of the set has it (the set has East Timor, the island’s eastern half). The article does not name Timor, and says nothing of whether the bird there is counted apart today.",
+  "The map, the places not drawn: the Liverpool Plains, Port Essington and Swan River stand in “About this map”, each with its reason; the book’s writer had not yet received the bird from Swan River. The north-west coast, a coast told by a direction, is not listed. The book’s words on New Guinea and Timor stood there too at first; three second readers in a row would not pass the reason (that no area of the set is either island), because a reader of such a reason is not given the set. The entry was taken out, and the line beside the legend and the line under the map say that the two are not drawn.",
+  "The clutch: the article’s sentence gives three to six eggs for a season, with “generally”, and does not speak of a clutch; the 1848 book gives four or five as the number of the eggs. The book’s words stand under “Eggs in a clutch”, the article’s figure beside them under a name of its own. Wikidata’s “litter size” is 3.9, a number with a fraction, and is not shown.",
+  "The egg: the article gives 31 mm for its length, the 1848 book about an inch and an eighth (a little less). Both are shown; the book’s measure stays in inches.",
+  "The male: the article gives him a black nape and grey feet; the 1848 book makes the back of the neck verditer green, the back black and the feet olive-brown. The article’s stands on the face, the book’s back and rump under it.",
+  "The female’s eye: dark irises in the article, olive-brown in the 1848 book; only the article’s is shown.",
+  "The length: the article’s 30 to 33 cm stands alone; the book gives no length of the bird. The game card prints a wingspan of 49 cm, which no source in hand states; a note says that no wingspan was found.",
+  "The food sentence of the article lists eucalyptus and acacia after the word for seeds, then berries, flowers and insects; the page reads the seeds as those of eucalyptus and acacia.",
+  "The young bird’s beak: the article writes the two colours with a slash between them; the page says orange or yellow.",
+  "The flight: the 1848 book compares the bird with every other member of the family Psittacidæ its writer had seen; the page says “any other bird of its family”.",
+  "The calls are said in a line, with the two written-out calls in quotation marks; no block of the article’s words is shown.",
+  "Conservation: no sentence of the article speaks of a status, a threat or a trend. The part shows Wikidata’s status and what the 1848 book says of the bird’s numbers, and is titled for both.",
+  "The article’s sentence that the hybrid breeds true to form is told only as far as “fertile”.",
+  "Length: 57 statements and 1020 words on the face (995 before the ruler came: its numbers and the fixed line under it are counted). Two lines were cut for length and stand among the candidates (the powers of flight; the smaller birds taken for races of one bird).",
+  "The ruler: the build’s checker asks for a bar on every page that shows a figure. The length is the one figure that says how big the bird is; it now stands as the single row of a ruler, under the name it had as a large figure, and is shown once. The egg’s length is in another unit and stays a figure; the book gives no measure of the bird to set beside it."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,23 @@
+{
+ "bird": "Malurus melanocephalus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "New South Wales",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat",
+   "why": "a belief the writer was led to, not a place he had seen the bird from",
+   "fact": "nd1"
+  },
+  {
+   "words": "the valleys under the Liverpool range",
+   "why": "valleys told by a range of mountains, not a land",
+   "fact": "nd2"
+  }
+ ]
+}

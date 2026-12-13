@@ -1,0 +1,55 @@
+{
+ "bird": "Ardeotis nigriceps",
+ "fills": [
+  {
+   "area": "IN-GJ",
+   "kind": "lives",
+   "words": "Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-KA",
+   "kind": "lives",
+   "words": "Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MP",
+   "kind": "lives",
+   "words": "Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MH",
+   "kind": "lives",
+   "words": "Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-RJ",
+   "kind": "lives",
+   "words": "Rajasthan, Karnataka, Maharashtra, Madhya Pradesh and Gujarat",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-AP",
+   "kind": "lives",
+   "words": "Andhra Pradesh",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "eastern Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

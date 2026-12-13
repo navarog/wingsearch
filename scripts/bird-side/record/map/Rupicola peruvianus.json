@@ -1,0 +1,63 @@
+{
+ "bird": "Rupicola peruvianus",
+ "fills": [
+  {
+   "area": "su-ECD",
+   "kind": "lives",
+   "words": "strictly confined to the Transandean forests of Ecuador",
+   "fact": "map1",
+   "why": "the book says this of its blood-red bird, R. sanguinolenta; Wikipedia has a form sanguinolentus of this species in north-western Ecuador",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela, Colombia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Venezuela, Colombia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru, and Bolivia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Peru, and Bolivia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Nanegal, a village on the western slope of Pichincha",
+   "why": "a village on a slope; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the western slope of the main range, representing in this district the Rupicola peruviana of the eastern face of the Andes",
+   "why": "two sides of a range of mountains, not lands of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "the eastern slope of the Andes of Yungas and in the mountains east of Cochabamba",
+   "why": "a slope and mountains, told by a direction; no area of the map’s set has these names",
+   "fact": "nd3"
+  },
+  {
+   "words": "collections from Bogota",
+   "why": "the place the collections came from; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

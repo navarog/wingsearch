@@ -1,0 +1,752 @@
+{
+ "bird": "Trogon elegans",
+ "slug": "elegant-trogon",
+ "name": "Elegant Trogon",
+ "sources": {
+  "wikipedia": "Elegant_trogon",
+  "wikidata": "Q632823"
+ },
+ "why": [
+  "The lead is the tail: Wikipedia’s article gives its whole part on behaviour to the signals these birds make with it, and the 1838 book singles out the tail’s length and the bars of its outer feathers. The book’s account has no figure among its text, so the page has no picture, and no source in hand measures the tail, so the lead has no ruler.",
+  "The book’s account is seven passages on looks and origin; food, nesting, voice and habitat rest on the article alone. The length is drawn twice on one ruler, the article’s against the book’s. The map is the book’s Guatemala alone: since the review the page rests nothing on the article’s sentences that reach north of Guatemala."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "These birds do not only call to each other. Research found that moving the tail is another way they pass signals between them.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Lifting the tail might be a way to show rank, by signalling dominance or aggression. It might also be tied to mating.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A lifted tail is used as an alarm too: it lets a predator know the bird has spotted it.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1838 book says its tail is longer than that of any other of the smaller species of its genus.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The male’s tail feathers are long, with square tips. The upper side is usually brown; underneath, the tail is white with black stripes across it.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "An 1838 book gives the male six tail feathers that are black at the base, white at the tip and barred with black and white between.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–30",
+        "unit": "cm",
+        "as": "28–30 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "60–78",
+        "unit": "g",
+        "as": "60–78 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Whole length in an 1838 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The book’s own figure is about 12 inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A male is often brightly coloured: his back is a metallic deep green, his lower chest and belly red-orange. The face and throat are black, with a white band across the chest.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look-mb",
+      "say": "An 1838 book gives the male a white crescent between green chest and scarlet breast, and a yellow bill.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "Females and young males look similar. They wear the grown male’s pattern in duller colours (brownish grey, usually), with a white ring round each eye.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open woodlands and forests that are semi-arid are its home; there it lives in the lower levels.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Dry, arid woods are to its liking; humid regions are not.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It can be met in pine forest, deciduous forest, second-growth forest and around scrub.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For a home it chooses hillsides close to the edges of cliffs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. Cherries stand for “fruits”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet: figs, grapes, cherries, chokecherry and buckthorn, and also beetles, moths, caterpillars, mantids and grasshoppers.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Very occasionally it also preys on small animals with backbones; usually these are lizards.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "To hunt, it stays on a perch without moving, then jumps into flight.",
+      "on": [
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "To get fruit, it hovers over the berries and plucks them.",
+      "on": [
+       "wp:Food_and_feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "typical clutch of two to three eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "How high it nests",
+       "stat": {
+        "id": "height",
+        "fig": "2–6",
+        "unit": "m",
+        "as": "2–6 metres",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "17",
+        "unit": "days",
+        "as": "average of 17 days",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow hole (a cavity) with no lining; usually the bird chooses an old hole of a flicker.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The two parents take turns to sit on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents care for the young and bring them food, usually insects rather than fruit.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "They keep feeding them until a month after the young have fledged.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s1",
+      "from": "a croaking",
+      "to": "co-ah\""
+     },
+     "lead_in": "Its usual call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The bird will mix in some chattering notes as well.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Females tend to call less than males do.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It flies fast, yet it is reluctant to fly far.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "Typically it perches upright and keeps still.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "GTM",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "a native of Guatimala",
+       "to": "a native of Guatimala"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Paris",
+       "to": "Paris"
+      },
+      "why": "a city that the bird was sent to, not a place where the book says the bird is found; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "look2",
+       "from": "the Mexican Trogons",
+       "to": "the Mexican Trogons"
+      },
+      "why": "an adjective for a group of trogons whose tails the book compares; the book does not say here that this bird is found in Mexico"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Guatemala is filled whole for the book’s “Guatimala”, an older spelling of the name. “About this map” lists what else the book names: Paris, and a group it calls “the Mexican Trogons”. Neither is drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "look2"
+    ]
+   },
+   "map_note": {
+    "text": "Guatemala is filled from a book of 1838. Central America, which Wikipedia’s article gives as the bird’s native region (the first line below), is not drawn as a whole.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Central America is its native region.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng-book",
+      "say": "An 1838 book calls the bird a native of “Guatimala”, a country it finds rich beyond measure in animals, a large share of them not yet described by science.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The Red List counts the bird as of least concern, and the year given is 2020.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1b",
+      "say": "Its numbers are falling, yet nothing shows that the bird is threatened or endangered across most of its habitat.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It prefers to live where conditions favour pine-oak woodland and water nearby, which makes it particularly open to harm from disturbance.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Later the adults split their brood: the father takes the young males, the mother the young females.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1838 book says its bird was received from Paris, the city it had been sent to from “Guatimala” along with several other species.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Gould, an ornithologist from England, formally described the bird in 1834 from specimens collected in Guatemala. The name he made for it is still in use: Trogon elegans.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Gould’s book of 1838 heads its account of the bird “Graceful Trogon”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The coppery-tailed trogon and this bird used to be counted as one species.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A copper shade on the birds’ hind parts gave them their old name.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1838 book says its nearest relation is a bird which that book calls ambiguus.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On average it weighs 68 grams.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the average lies inside the span that is shown; one figure fewer on a full page"
+  },
+  {
+   "say": "Where sycamores, oaks, junipers and Pinus edulis grow, the place may well suit the trogon.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "How often a male calls does not change with the seasons; a female calls more while the eggs are sat on than in the feeding season.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "the page ran long; the voice keeps its call, the chatter and who calls more"
+  },
+  {
+   "say": "Its broad bill and weak legs go with what it eats and with a life in trees.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "the page ran long; the sentence does not say how bill and legs serve the diet"
+  },
+  {
+   "say": "An 1838 book says the female is easy to tell from the male by her duller, less gaudy colouring.",
+   "on": [
+    "look3"
+   ],
+   "why": "the article’s line on females says as much and adds the eye ring"
+  },
+  {
+   "say": "An 1838 book: the male’s wings are brownish black, the long flight feathers edged with white, the middle of the wing grey with zigzag lines of black.",
+   "on": [
+    "look1"
+   ],
+   "why": "the page ran long; the book’s crescent and bill are shown"
+  },
+  {
+   "say": "The upper wings are grey.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the line on the tail rests on the same sentence; the look has two lines already"
+  },
+  {
+   "say": "The colour of the tail’s upper side may differ from one subspecies to another.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "needs “subspecies” explained, and the article is at odds with itself on the subspecies (see the doubts)"
+  },
+  {
+   "say": "Two subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the list that follows names elegans and lubricus, while a sentence on the range names a third, ambiguus; not shown, told in the doubts"
+  },
+  {
+   "say": "The populations of the subspecies ambiguus that live farthest north migrate in part.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "Meetings between these birds are not rare.",
+   "on": [
+    "wp:Behavior/p1/s1"
+   ],
+   "why": "says little by itself; the lead tells what the birds do when they meet"
+  },
+  {
+   "say": "Research on descent groups it with five other trogons; where trogons first arose is still unknown.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "about the family’s history, in hard words; not a fact a child would repeat of this bird"
+  },
+  {
+   "say": "An 1838 book: among the species sent to Paris with it was one it calls Trog. resplendens.",
+   "on": [
+    "range2"
+   ],
+   "why": "a name the page cannot explain from its sources"
+  },
+  {
+   "say": "Male and female wear different plumage, as in other trogons.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the two lines on the look show it"
+  },
+  {
+   "say": "Canyons with a cover of waterside (riparian) and edge vegetation are where it is found in Arizona.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "From Guatemala, at the southern end, the range reaches north as far as the mountains of south-east Arizona.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "It migrates over short distances. Usually it gets no farther north than Arizona, where it spends the breeding season.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "Occasionally a vagrant is found in Texas, in its far south-east or its west.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "In one state, New Mexico, it is listed as endangered.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  },
+  {
+   "say": "It and the eared quetzal are the two species of trogon found farthest north in the world.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "taken out after the review: the sentence reads as written of the wider species of before the split, and the page rests nothing on it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Elegant trogon”, the revision of 28 April 2026: no sentence gives one, and neither does its box. Wikidata, item Q632823, as it stood on 14 November 2026: no wingspan. Gould, 1838, the account of the bird on an unnumbered page: its passages give the total length and no wingspan."
+  }
+ ],
+ "doubts": [
+  "This bird and the coppery-tailed trogon were once counted as one species, and the article’s sentences that reach north of Guatemala (the range up to Arizona, the short migration, the vagrants of Texas, Arizona’s canyons and their plants, the listing in New Mexico, the place among the trogons farthest north) read as written of that wider species. Nothing on the page rests on them any more. The article’s opening, its list of subspecies, the game card and the 1838 book all give this bird Central America, and the book has ambiguus as another bird.",
+  "The subspecies: one sentence says two are recognised, the list names elegans and lubricus, and another sentence names ambiguus. The page shows none of this on its face; the 1838 book’s own words on a bird it calls ambiguus stand under Its names as the book’s.",
+  "The length: Wikipedia gives 28–30 cm (and 11–12 inches beside it); the 1838 book about 12 inches, which the build shows as about 30.5 cm, just over the top of the article’s span. Both stand on one ruler.",
+  "The weight: Wikipedia’s span is shown; its average of 68 grams is among the candidates. Wikidata holds two masses, 67.3 gram marked adult weight and 8.3 gram marked birth weight (its source: a paper on avian body sizes); the adult one agrees with the article’s average and is not shown.",
+  "The clutch: Wikipedia’s typical two to three eggs. Wikidata’s “litter size” is 2.4, a number with a fraction, by its look a mean: not shown.",
+  "Not used from Wikidata: “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The year: the article has Gould describe the bird in 1834; the book in hand is his monograph of 1838. The page gives each year to its source.",
+  "The map, Guatemala: filled as “Lives” for the book’s “a native of Guatimala”. The ruling on birds counted apart today was weighed and does not take the fill away: the article does not say that the birds of Guatemala are counted apart, and it names Guatemala for the bird twice.",
+  "The map, Arizona: no longer filled (the decision above). The map has no place from Wikipedia now; it is the book’s Guatemala alone.",
+  "The map, Mexico: the book only speaks of “the Mexican Trogons” as a group; it is not filled.",
+  "The map, Central America: the article’s word for the bird’s native region (its opening). The map’s set has an area of that name, which holds eight lands from Mexico to Panama. It is not drawn: the generator refuses a sentence’s fill that would cover the whole of the book’s fill of Guatemala (tried once, in the second pass). The line under the map says that it is not drawn as a whole.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says least concern and names the year 2020, shown beside it as the article’s. The listing in New Mexico, a state’s, is no longer shown (the decision above); its sentence stays named in status_read. The last sentence of the article’s part on conservation (falling numbers, no sign of threat over most of the habitat) is not among those the generator finds by its words; a line rests on it.",
+  "The old name: the article says the birds’ old name comes from a copper shade and does not say which name; the page does not name it either. The opening names the coppery-tailed trogon as a bird it was once counted with.",
+  "The flicker: the article speaks of an old flicker hole and does not say what a flicker is; the page adds nothing.",
+  "The lead has no figure and no ruler: no source in hand measures the tail (the book’s own measure of it is not among the proved passages).",
+  "The male’s tail: the article’s sentence on the tail stands in its paragraph on males and says only “their”. The line says that it is the male’s tail and also cites the first sentence of that paragraph, which names the males."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "a listing in one state, not the Red List; not shown: since the review the page rests nothing on this sentence"
+  }
+ ]
+}

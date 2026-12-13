@@ -1,0 +1,799 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tragopan satyra",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male grows blue horns, and a wattle as well, when the mating season comes.",
+   "key_sha256": "ba2ae03ef4aad182b6d91a8ebd04ce38ef2dd93c038140cf12609e88581eebe0",
+   "note": "Grounds: \"When it is […].\" Calling the gular wattle \"a wattle\" is only plainer wording.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book calls the horns and wattles fleshy, and gives their colour as a mix of blue, purple and red.",
+   "key_sha256": "61c9543dccaa1675622dc4f54c85475d9d79321ad11981901d3e0ce2b2ca3d86",
+   "note": "The 1831 Gould/Vigors book says \"the fleshy horns and wattles are of a mingled blue, purple and red colour\", so the kind of source and the year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bare ring round the eye has the same mix of colours, the book says.",
+   "key_sha256": "8fa80ac1779a522669043e8991f8792d05ca764fcc1a57ac7628fc43690dc0b9",
+   "note": "The book says \"the naked circle around the eye as well as the fleshy horns and wattles are of a mingled blue, purple and red colour\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s length: about 70 cm",
+   "key_sha256": "a8832937974e944429da420c86a8c6ef83c5bb86152745dc882a6203dbd1a4f5",
+   "note": "The sentence says \"The male is […].\" The number, the unit, the hedge \"about\" and the name of the figure all match.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "colour1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is usually red, spotted and freckled with white, black and blue.",
+   "key_sha256": "9854a20e6c31015e0bd0c065b0723c4c71e03f11eb5e251623c11ac538b56d71",
+   "note": "\"Males are usually […].\" The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "colour2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown.",
+   "key_sha256": "77e4b4dabbcfb7aeb9f1d416a2ea2bc49e55aed2020fadd632576eee40c74bd2",
+   "note": "The line repeats \"Females are brown.\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "crest",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book describes a crest of long, narrow feathers on the head: black in front and on top, a rich scarlet maroon at the back.",
+   "key_sha256": "c31d908178a9e942ea2d34804e8cc34e9c2cd8d1e320b4d443e27bbc32e49e19",
+   "note": "The book has \"a crest of elongated narrow feathers\": those \"from the forehead and the top of the head are black, those from the occiput rich scarlet maroon\". Front and top for forehead and crown, and back for occiput, are fair plain words.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "under",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The underside, says the 1831 book, is blood-colour or scarlet maroon, with many white spots that each have a black rim.",
+   "key_sha256": "e5bf55077efaa0016b271a6a4cf6b9a952d6f57ea485e7d3a712818d81cf2c2d",
+   "note": "The book says \"the under surface blood-colour or scarlet maroon, with numerous white spots encircled with a margin of black\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "back",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1831 book gives the back as olive brown, marked with black bars, zigzag lines and uneven white spots.",
+   "key_sha256": "09c8a8eefd1ed5202cc4b73d45f49047ef68c213fbbca7efd0bc620cf7ddffbf",
+   "note": "The book says \"the back and upper surface are olive brown marked with black bars, zigzag lines, and irregular spots of white\". \"Uneven\" is a plain word for \"irregular\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in damp forests of oak and rhododendron, where the undergrowth is thick and bamboo grows in clumps.",
+   "key_sha256": "5e6118427e58b3cc87033518f8177a464bc0a169c9ca6ef7b77fcdfc3fc1104e",
+   "note": "Grounds: \"They reside in […].\" \"Damp\" and \"thick\" are only plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "high-summer",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it ranges in summer: 2,400–4,200 m",
+   "key_sha256": "d563fcd8303991cdab674fedd7ddbc9b504c7b18f0f84dd75bd8555a2489f627",
+   "note": "The sentence says \"They range from […]\". The number, unit, span and season all match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "high-winter",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it ranges in winter: 1,800 m",
+   "key_sha256": "a674eb3fb4b33e8a4b9621845af41354c922e22ed96dd46c738474007974c6d5",
+   "note": "The sentence says \"1800 meters in winter\". The line gives the same single figure and season and adds no span or hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book says it lives only in the colder regions of the mountains.",
+   "key_sha256": "9f21d54a7043cbf5affb72024a0e6c9416623c9fd739b6f5b5e103a6a29a75c1",
+   "note": "\"An exclusive inhabitant of the colder regions of the mountains\" carries \"lives only in the colder regions\". The ground is Gould's 1831 book, which matches the source and year named.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "feeds",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book says it feeds on grains and roots, and on the larvæ of ants and other insects.",
+   "key_sha256": "825d84449230243f111c6728063a76d5a287b6a62ef24bc13b32acec2358a58b",
+   "note": "The 1831 book says \"feeding on grains and roots, the larvæ of ants and other insects\". The line repeats this without adding anything.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male who is ready to display blows up his horns and hides behind a rock. There he waits for females to pass.",
+   "key_sha256": "01cd44fadea8ea747615cea8bd570b7b39f10dad006b8a04acd2d4799b46203a",
+   "note": "The grounds say male satyr tragopans, \"when ready to […].\" \"Blows up\" is a plain word for \"inflate\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "disp2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a female comes by, he puts on an elaborate display before her.",
+   "key_sha256": "b85e4308ec31766aea95d876bf4f11ec540cf873ca0952b0370ebfe1a7989d13",
+   "note": "The grounds say \"When one does […]\". The line says the same.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "disp3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He ends the display stretched up as tall as he can, showing off every one of his ornaments.",
+   "key_sha256": "032e050c7540d9583821a146c6bcfaa73fd6839035369f8f55e37c9c84b09c8c",
+   "note": "The grounds say \"At the end […].\" The line matches this.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal and Bhutan are filled whole, though the sentence names only the Himalayan reaches of each.",
+   "key_sha256": "02310feed44d8ed39b2cfc98fde1882a441c43da735c6d9c8f8343e54d4e0796",
+   "note": "The legend fills Nepal and Bhutan under Lives, and the sentence says \"found in the […]\". The note truly describes the whole fill against the narrower wording.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This pheasant lives in the Himalaya: in the Himalayan parts of Nepal, Bhutan, India and Tibet.",
+   "key_sha256": "189e8ac51bc5941a5c45af30ed00576a056c4da28202121e4ae53185816d16c0",
+   "note": "The sentence says \"found in the […]\". The line only reorders these lands.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the tragopans it is the least threatened. Even so, it still faces many threats.",
+   "key_sha256": "4e578af9a904431393a375f1620e2acb545838f8233280d2ad637609a7a0f7ea",
+   "note": "The sentence says \"Although the least […]\". The line keeps both parts.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are thought to be moderately small.",
+   "key_sha256": "cfba703821b937356d83bd0d51354c4b68b33e0d42ae65c85e865f118b9b6d83",
+   "note": "Ground: \"thought to have […]\". The line keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across most of its range it is hunted and is losing its habitat.",
+   "key_sha256": "900f094dde221dbda010a3bd35c8d6c17ca31058af6c54017682f4fcc2373425",
+   "note": "Ground: \"subject to hunting […]\". The line keeps \"most of its range\".",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1750 George Edwards, an English naturalist, put a hand-coloured picture of this bird in a book. He made it from a drawing that showed the bird whole and from a bird’s head kept in alcohol.",
+   "key_sha256": "b3fd2fda66fd88f6333c1a22d8f84ab18962f06a5f5709ce3186b026c0c259bb",
+   "note": "Grounds: \"In 1750 ... George Edwards included […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both had been sent to a doctor in London, Richard Mead.",
+   "key_sha256": "8c47b62a6864921a0f2c642ee12f25963b26d3c54ce60e95cd26672dcb347b84",
+   "note": "Ground: \"had both been […]\". \"Doctor\" is a plainer word for physician.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Edwards thought his bird was from Bengal. That was a mistake: it probably came from Nepal.",
+   "key_sha256": "38c991573b723f1d67613192bec1682bd3bbc0fccb31479f88ccc66ade359bac",
+   "note": "Ground: \"believed that the […]\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, in 1758, set this bird and the wild turkey in one genus.",
+   "key_sha256": "a81a315b8cb0c8d5e5165542427db8cc81886d0f73ad6e2994563419000d70a9",
+   "note": "Ground: \"in 1758 ... Linnaeus ... placed the satyr […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book says its genus, Tragopan, seems to stand between Meleagris, the wild turkey’s genus, and the more typical pheasants.",
+   "key_sha256": "4ad47debae88eddc89d66da3a46a1053f4e70d4de2a07e3e7864e720da117a01",
+   "note": "Ground: the 1831 book by Gould says Tragopan \"appears to take an intermediate station between that of Meleagris and the more typical Phasianidæ\". The Wikipedia ground ties Meleagris to the wild turkey, and \"pheasants\" is a plainer word for Phasianidæ.",
+   "rests_on": [
+    "name2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the crimson horned pheasant.",
+   "key_sha256": "b7af78e5627f058abb87c9b6f9f04fbcc62c26427dfb748c33581297f38d4a08",
+   "note": "Ground: \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1750 George Edwards called it “The Horned Indian Pheasant”.",
+   "key_sha256": "2dd45bf068ead83161a3208411724dc1203910028d3fb339761609f7f88951ca",
+   "note": "Grounds: \"In 1750 ... George Edwards\" and \"He used the […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus gave it the scientific name Meleagris satyra, in 1758.",
+   "key_sha256": "522564a17181814538425cd055f6e7cafce2bdf035a53184744ba728b493021c",
+   "note": "Grounds: \"in 1758 ... Linnaeus\" and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Tragopan, which Georges Cuvier, a French naturalist, set up in 1829.",
+   "key_sha256": "fbf80c997b79faf934dc681c2a7318601850a2f3ff47e22f4f905eae23d7a4bd",
+   "note": "The ground says the bird is \"now placed […]\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A satyr was a Roman god, often shown with horns. The Latin word for one, satyrus, gave the bird the “satyra” in its name.",
+   "key_sha256": "381e21a9d7ded40496dbbf17fe4671a9d5b0921f6d9bb403d3be8f5f1b6bf83b",
+   "note": "The ground says satyra is \"from […]\". The line keeps the \"often\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s6"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tragopan comes from Latin. Two Roman writers, Pliny and Pomponius Mela, mention a tragopan: a bird of myth with horns and a purple head.",
+   "key_sha256": "c596181ed7476b99253d28d335257f9ef9a47c0af4e959b5d03bfb723695ce74",
+   "note": "The ground says the name is \"from […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1831 book heads its account “Tragopan satyrus”. It says the bird was long classed among the pheasants and in the end given a genus of its own.",
+   "key_sha256": "745723d7bcfbbc25c0aa30fc12a561dcc624de314fc175d42ee9b2974ebd6459",
+   "note": "Gould 1831 gives \"TRAGOPAN SATYRUS.\" as its heading and says the bird was \"so long classed among the Pheasants, but ultimately raised to the rank of a separate genus\". Book and year are right.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays in a clutch. Read for it: Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives a number of eggs, and nothing else in the article does; one picture of its gallery has the single word “Egg” under it. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: nothing on eggs or on a nest. Wikidata, item Q685399, as it stood on 3 November 2026: no clutch; one “litter size”, 2.4, which is no whole number and by its look a mean, so this page does not show it as a count.",
+   "key_sha256": "b0d4e1ae846f5e78850cf7842ff2559ad4ab5c485d19d5fd70bded5840d98126",
+   "note": "No sentence, list or table of the article gives an egg count; the gallery caption is only \"Egg\". The book passages say nothing of eggs. Wikidata's \"litter size: 2.4\" is reported correctly and explained."
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q685399, as it stood on 3 November 2026: no mass. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: its passages give no measure of the bird.",
+   "key_sha256": "fa73f72ae57c1929e4f57bf8ce7ee64ea56d8fbe74bdd272d53a1b909321d660",
+   "note": "The article gives only \"The male is […]\" and no weight. Wikidata has no P2067 mass statement, and the book passages give no measure."
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Satyr tragopan”, the revision of 23 November 2026: no sentence gives one, and nothing else in the article does. Wikidata, item Q685399, as it stood on 3 November 2026: no wingspan. Gould (the descriptions by N. A. Vigors), A Century of Birds from the Himalaya Mountains, 1831, the unnumbered page of the bird’s account: its passages give no measure of the bird.",
+   "key_sha256": "94124d3eb3e076a031d913b33c772dbc06acd6ab3b95426ceb530c1f320bf129",
+   "note": "No wingspan appears in the article's sentences or box. Wikidata has no P2050 statement, and the book passages give no measure."
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both words are an 1831 book’s.",
+   "key_sha256": "3d83cee890889f4500d494b7abab56e88d84222e036b29021d51c4b334b75aab",
+   "note": "Both \"grains\" and \"larvæ\" stand in Gould 1831's passage \"feeding on grains and roots, the larvæ of ants and other insects\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s. It names India and Tibet in the same breath, for their Himalayan reaches; these two are left plain rather than filled whole. Bengal, which a fun fact names as a mistake, is not drawn either.",
+   "key_sha256": "bbce9030e974d7949764ab793ec0e2a47594a883bc66f8b08ffeef0087f07fc0",
+   "note": "The map does fill only Nepal and Bhutan, and Bengal is undrawn. But the sentence's \"Himalayan reaches of […]\" qualifies all four lands, not only India and Tibet, so the note's reason for leaving those two plain reads as more than the sentence says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c7a7702e3629b3742501b28a86a00b6fd7164365255b5e0c9fc64ea2be54c1c0",
+   "note": "The sentence says the bird is \"found in the […] ... Nepal\", so it lives there. It names only a part of Nepal, which the page's part clause allows to fill the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bhutan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bhutan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "48b5440cdc31d6ad6697c1fe3d5238d80819787acbe342c6f78721de06ab7597",
+   "note": "The sentence says the pheasant is \"found in the […] ... Bhutan\", so the bird lives there. It names only the Himalayan part of Bhutan, which the rule's part clause allows.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "11a67c2b5541c1c7ce72898b9c651b42b14eb28591b2a64fd78464d97663d476",
+   "note": "\"Although the least […]\" compares it with other tragopans. It states no Red List status and no year, so nothing stands against Wikidata's \"least concern\" (2025).",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue horns",
+   "key_sha256": "977d59995ca84462b1eaa49b2aa26bd1a94ebdd4dc939c34cd5277b35dbc47cc",
+   "note": "\"male satyr tragopans […]\" carries the title. The 1831 book's \"mingled blue, purple and red\" horns and wattles, and the eye ring, are of the same ornaments.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "39361e1f9272581bc418129604d5ec4ad52c747153add3e615d56e4617a102d9",
+   "note": "What stands under it is the male's length (\"about 70 cm long\") and the plumage of both sexes (\"usually red\", \"Females are brown\", and the 1831 book's crest, underside and back), all size and look.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s1",
+    "look1",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The display",
+   "key_sha256": "4a17fde9e2ad6abf33273e9daf488ca6ce78054b00594e70ece399f36299c140",
+   "note": "All lines under it rest on \"When ready to display ... perform an elaborate display ... At the end […]\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names the Himalayan reaches of four lands. Nepal and Bhutan are filled whole. India and Tibet, which the line below names too, are left plain. Bengal, which a fun fact names as a mistake, is not drawn either.",
+   "key_sha256": "5ee7fcbadec72cff45ede97ad115594e13849e2a8db1cff7ca5037b7de9bad22",
+   "note": "The map gives 'Lives: Nepal, Bhutan' only, and the sentence names 'the Himalayan reaches […]'. The note says plainly that Nepal and Bhutan are filled whole and India and Tibet are left plain. Bengal is not on the map, and the fun fact says Edwards' belief that the bird came from Bengal 'is an error'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Both words are an 1831 book’s.",
+   "key_sha256": "11beac9923681da7371317e81259b1c4005dd83e62a7bc9099fef5ced6f45292",
+   "note": "Both \"grains\" and \"larvæ\" stand in the 1831 book's words \"feeding on grains and roots, the larvæ of ants and other insects\", from Gould's A Century of Birds from the Himalaya Mountains, 1831.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book calls the horns and wattles fleshy, and gives their colour as a mix of blue, purple and red.",
+   "key_sha256": "6a45554c90c494bdab9fa6a4609e3f89f10cf5c6a563059c20e30f97e9c1837d",
+   "note": "The book says \"the fleshy horns and wattles are of a mingled blue, purple and red colour\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The bare ring round the eye has the same mix of colours, the book says.",
+   "key_sha256": "29ec5070d6d14466786399125f17c918d38a4a88b8be27d1b8708430b0b0938f",
+   "note": "\"the naked circle around the eye as well as the fleshy horns and wattles are of a mingled blue, purple and red colour\": the eye ring shares the same colours.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "crest",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book describes a crest of long, narrow feathers on the head: black in front and on top, a rich scarlet maroon at the back.",
+   "key_sha256": "b272afef013900988532218205dfe789d29c8d0a5a7796d056073bee8d6430af",
+   "note": "\"crest of elongated narrow feathers, of which those arising from the forehead and the top of the head are black, those from the occiput rich scarlet maroon\". The occiput is the back of the head.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "under",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The underside, says the 1831 book, is blood-colour or scarlet maroon, with many white spots that each have a black rim.",
+   "key_sha256": "a33c5da7a0b6f5000ec9baf0fde164a9620279a203344350c54d12c59b5b6c95",
+   "note": "\"the under surface blood-colour or scarlet maroon, with numerous white spots encircled with a margin of black\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "back",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The 1831 book gives the back as olive brown, marked with black bars, zigzag lines and uneven white spots.",
+   "key_sha256": "8f7e9bbb052846dd063f163b464bdb396ca181af6d2ddf99bd06376d4147dd45",
+   "note": "\"the back and upper surface are olive brown marked with black bars, zigzag lines, and irregular spots of white\".",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book says it lives only in the colder regions of the mountains.",
+   "key_sha256": "203c72412958b63285d05433d894c8ed59819e0bdf79897bb839867102617d44",
+   "note": "\"it is an exclusive inhabitant of the colder regions of the mountains\" carries \"lives only in\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "feeds",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book says it feeds on grains and roots, and on the larvæ of ants and other insects.",
+   "key_sha256": "2609f121f9eefda0351d0a37f573d1fe9de7fc3eb876515fd962cb1b54c1b72f",
+   "note": "\"feeding on grains and roots, the larvæ of ants and other insects\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book says its genus, Tragopan, seems to stand between Meleagris, the wild turkey’s genus, and the more typical pheasants.",
+   "key_sha256": "4b6b451b89dcfcaa6cd94935e00469f7d37bebbba96df2eb7768ff9aa60ce386",
+   "note": "The book says Tragopan \"appears to take an intermediate station between that of Meleagris and the more typical Phasianidæ\". The Wikipedia sentence names Meleagris as the genus of the wild turkey.",
+   "rests_on": [
+    "name2",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1831 book heads its account “Tragopan satyrus”. It says the bird was long classed among the pheasants and in the end given a genus of its own.",
+   "key_sha256": "fc8dddea6ab26eac10cd17680eca0fa9894322c30a4052cb04edd1d50d8611dc",
+   "note": "The heading is \"TRAGOPAN SATYRUS\", and the book says \"so long classed among the Pheasants, but ultimately raised to the rank of a separate genus\".",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Both words are an 1831 book’s.",
+   "key_sha256": "7e0cd545f2c9c0bdfb8ac12de981f9dba796bb4c13ff1a403d7d99f541777ead",
+   "note": "Both \"grains\" and \"larvæ\" stand in the 1831 book's sentence \"feeding on grains and roots, the larvæ of ants and other insects\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The blue horns",
+   "key_sha256": "1b5c97f062331517be7d5f11d1820498446fe341b779bf843963f7c3401438cd",
+   "note": "The title rests on 'male satyr tragopans […]'. The 1831 book's 'mingled blue, purple and red' sits beside it as a fuller account and does not go against the title.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Tragopan satyra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1386af2d028a004d09fd78d0860b0fa7d5011361cc05717bd8b07dc28df440d8",
+   "note": "What stands under the title is the length ('about 70 cm long') and the colours of the male, the female, the crest, the underside and the back. 'Size and look' claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s1",
+    "look1",
+    "look1",
+    "look1"
+   ]
+  }
+ ]
+}
