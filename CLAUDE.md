@@ -14167,10 +14167,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  Four of them are edited after the cut,
+  Six of them are edited after the cut,
   the White-Tipped Dove's (card 706),
   the Andean Cock-of-the-Rock's (card 603),
-  the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312),
+  the Blue-Grey Tanager's (card 612),
+  the Many-Colored Fruit-Dove's (card 312),
+  the Plumbeous Redstart's (card 414) and the Sarus Crane's (card 427),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
   No plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
@@ -14287,7 +14289,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and seventeen on the 11th (the leaves of twelve plates,
   and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from,
   and the leaves of the Inca Dove's and the Ruddy Duck's plates and the record of the book that the Inca Dove's plate is from),
-  and the last on the 12th (the leaves of five plates, the records of two books and the text of one scan),
+  and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate,
+  and the leaf of the Tropical Kingbird's plate and the record of the book that the Great Indian Bustard's plate is from,
+  and the leaf of the Qupanuaq's plate,
+  and the leaf of the Greater Prairie-Chicken's plate,
+  the record of the book that the Greater Prairie-Chicken's plate is from and the text of the scan of the book that the Greater Prairie-Chicken's plate is from,
+  and the leaf of the Vaux's Swift's plate),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -14702,10 +14709,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    Four licensed plates of the pack are edited,
+    Six licensed plates of the pack are edited,
     the White-Tipped Dove's (card 706),
     the Andean Cock-of-the-Rock's (card 603),
-    the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312).
+    the Blue-Grey Tanager's (card 612),
+    the Many-Colored Fruit-Dove's (card 312),
+    the Plumbeous Redstart's (card 414) and the Sarus Crane's (card 427).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
