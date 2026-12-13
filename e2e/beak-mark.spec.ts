@@ -968,7 +968,7 @@ for (const [width, height] of [[320, 568], [390, 844], [1280, 800]]) {
       await page.evaluate(() => document.fonts.ready)
       const withMarks = await sizes()
       const cut = await listCards(page).evaluateAll(cards => cards.slice(0, 18).flatMap(card => {
-        // The card itself: under 660px its tile also holds the card's name, under the card.
+        // The card itself, by its own element: a mark is held to its card, whatever a tile holds.
         const tile = card.querySelector('app-bird-card, app-hummingbird-card').getBoundingClientRect()
         return [...card.querySelectorAll('.beak img')].filter(icon => {
           const box = icon.getBoundingClientRect()
