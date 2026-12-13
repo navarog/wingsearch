@@ -9,7 +9,7 @@ import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { CONTROL_NAMES, Counted, VIEWS, VISITS, counted, kept, leave as leaveCounted } from './count-stand-in'
 import { membersOf } from './count-names'
 import {
-  CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
+  CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, cardsDoor, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles, firstPage } from './fixtures'
@@ -324,8 +324,9 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await page.goForward()
   await expectPath(page, 'birdle')
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
-  // "All cards" leads to the list.
-  await page.locator('.daily a.back').click()
+  // The band's door "Cards" leads to the list: the puzzle's page has no link to the list of its own.
+  await expect(page.locator('app-daily-page a[href]')).toHaveCount(0)
+  await cardsDoor(page).click()
   await expectPath(page, '')
   await expect(tiles(page).first()).toBeVisible()
 })
@@ -968,8 +969,12 @@ test.describe('on a first visit', () => {
     test(`at ${width}x${height} every control of the puzzle's page takes its own taps`, async ({ page, isMobile }) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
-      const ON_THE_PAGE = `app-daily-page :is(${CONTROLS})`
-      const HEAD = ['a.back', 'button.open-help', 'button.open-stats']
+      // The band stands above the puzzle as above the list, and its link and doors are controls of
+      // this page like the puzzle's own: the link with the site's name from 1024px of window, the
+      // door "Cards", the rules question page's while the site has that page, and Birdle's.
+      const ON_THE_PAGE = `:is(app-site-band, app-daily-page) :is(${CONTROLS})`
+      const BAND = [...(width >= 1024 ? ['a.home'] : []), 'a.door', ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link']
+      const HEAD = [...BAND, 'button.open-help', 'button.open-stats']
       // A guess's row is a stop of its own and holds one button, which opens the bird's card.
       const ROW = ['div.row', 'button.open']
       /** In this state of the page, the controls `selector` finds are exactly `wanted`, and each takes a tap at its middle. */

@@ -1,3 +1,3 @@
-<a class="daily-link" appCount="birdle-link" [routerLink]="path">
+<a class="daily-link" appCount="birdle-link" [routerLink]="path" [attr.aria-current]="current() ? 'page' : null" (click)="pressed()">
   <span class="name">{{ name }}</span><span class="about"><span [appWords]="words.heading" before=" " after=" "></span><span class="action" [appWords]="words.play"></span></span>
 </a>

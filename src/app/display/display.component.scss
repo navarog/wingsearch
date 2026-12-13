@@ -1,9 +1,11 @@
 // The room between the top of the list's box and its first row: the grid's margin, and where the
-// list's fill begins.
-$above-first-row: 20px;
+// list's fill begins. Whatever lays the list out can say another room (`--above-first-row`): the
+// search form says none from the width at which the filters can stand beside the list, so that
+// the first row begins on the line the filters' box begins on (filters-frame.scss).
+$above-first-row: var(--above-first-row, 20px);
 
-// What a press opens: the card and, on a narrow screen, its name under it. The element is a
-// `mat-card` and takes nothing of Material's look: no fill, no shadow and no padding of its own.
+// What a press opens: the card, and nothing under it. The element is a `mat-card` and takes
+// nothing of Material's look: no fill, no shadow and no padding of its own.
 // The card stands on the page's ground.
 .opens {
     --mat-card-elevated-container-color: transparent;
@@ -46,17 +48,6 @@ $above-first-row: 20px;
     }
 }
 
-// The card's name under the card, in the page's type: on a narrow screen the card's own print is
-// too small to read. It is the name the tile already says to a screen reader.
-.card-name {
-    display: block;
-    padding: var(--ws-s1) 2px 2px;
-    color: var(--ws-ink);
-    font: 600 var(--ws-t-small) / 1.2 var(--ws-f-text);
-    text-align: center;
-    overflow-wrap: anywhere;
-}
-
 // This was a `mat-grid-list`, which positions every tile from JavaScript: `ngAfterContentChecked`
 // runs `_layoutTiles()` over the whole tile list and writes inline `top`/`left`/`width`/`padding-top`
 // on each one, so scrolling the full 707-card result in meant re-measuring 707 tiles on every change
@@ -67,7 +58,10 @@ $above-first-row: 20px;
     // `minmax(0, 1fr)` rather than `1fr`: an equal share of the row, and never wider because a card's
     // contents want more room.
     grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: var(--ws-s3) 10px;
+    // Between two rows more than between two cards of a row, so that a row reads as a row: nothing
+    // stands under a card, and its foot would otherwise be as near to the card below as to the card
+    // beside it.
+    gap: var(--ws-s4) 10px;
     margin: $above-first-row auto 20px;
     max-width: 1400px;
 }
@@ -85,14 +79,12 @@ $above-first-row: 20px;
     .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-// From here a card is wide enough for its own print: no name stands under it, and the gaps are wider.
+// From here the cards of a row stand further apart.
 @media (min-width: 660px) {
     .card-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: var(--ws-s4) 14px;
     }
-
-    .card-name { display: none; }
 }
 
 @media (min-width: 825px) {
@@ -193,30 +185,6 @@ $above-first-row: 20px;
     font-size: var(--ws-t-fine);
     line-height: 1.1;
     pointer-events: none;
-}
-
-// The tile of a card that hand-made art is asked for is the box its sign is laid out in
-// (`app-art-wanted`), over the card. Only such a tile is a positioned box: a browser paints what is
-// in a positioned box in a later pass, and every other tile is laid out and painted as it was
-// before there was a sign.
-.card-tile.asks-for-art {
-    position: relative;
-}
-
-// The sign's room is a share of the card (art-wanted.component.scss): it begins 26% of the card's
-// height down and ends 49% of it down. Where a card's name stands under the card the tile is taller
-// than the card by the name, and shares of the tile would put the sign lower on the card with every
-// line of the name, onto the card's middle under a name of three lines. So there the room is
-// measured from the tile's top by the tile's width, which is the card's: a card is 43 tall for
-// every 28 wide. A margin's share is a share of that width, and the room's shape is its own 70% of
-// the width by 23% of the height.
-@media not all and (min-width: 660px) {
-    .card-tile.asks-for-art > app-art-wanted {
-        top: 0;
-        bottom: auto;
-        margin-top: calc(26% * 43 / 28);
-        aspect-ratio: 1960 / 989;
-    }
 }
 
 :host {

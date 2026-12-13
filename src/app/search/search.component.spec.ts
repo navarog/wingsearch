@@ -842,7 +842,7 @@ describe('SearchComponent template', () => {
     })
 
     it('has a chip while it is on, which switches it off, and is counted on the button that shows the filters', () => {
-      const chips = () => Array.from(fixture.nativeElement.querySelectorAll('.results app-filter-chips button.tag')) as HTMLElement[]
+      const chips = () => Array.from(fixture.nativeElement.querySelectorAll('.found app-filter-chips button.tag')) as HTMLElement[]
       expect(chips()).toEqual([])
 
       toggle.click()
@@ -2118,14 +2118,16 @@ describe('SearchComponent template', () => {
     }
   })
 
-  // A chip over the list for each filter that is set, the same in words at the head of its group,
-  // and their number on the two buttons that show the filters.
+  // A chip in the row with the count for each filter that is set, the same in words at the head of
+  // its group, and their number on the two buttons that show the filters.
   describe('what is set', () => {
     const component = () => fixture.componentInstance
     const row = () => fixture.nativeElement.querySelector('.found') as HTMLElement
-    /** The list's own column, which begins with the chips. */
+    /** The list's own column, which begins with the box of what stands above the list. */
     const results = () => fixture.nativeElement.querySelector('section.results') as HTMLElement
-    const chips = () => Array.from(results().querySelectorAll('app-filter-chips button.tag')) as HTMLButtonElement[]
+    /** The chips' own element, in the row after Reset: a rail, one line of chips, while it holds one. */
+    const rail = () => row().querySelector(':scope > app-filter-chips') as HTMLElement
+    const chips = () => Array.from(rail().querySelectorAll('button.tag')) as HTMLButtonElement[]
     /** What each chip says: its symbol where it has no picture, "not" where its birds are left out, and its words. Not its cross. */
     const words = () => chips().map(chip => Array.from(chip.children).filter(part => !part.matches('img, .tag-off'))
       .map(part => part.textContent.trim()).join(' '))
@@ -2143,6 +2145,9 @@ describe('SearchComponent template', () => {
 
     it('is nothing at first: no chip, no number, and "any" at the head of every group', () => {
       expect(chips()).toEqual([])
+      // The chips' element draws no box while it holds none: it is a rail only with a chip in it.
+      expect(rail().classList.contains('rail')).toBe(false)
+      expect(rail().getClientRects().length).toBe(0)
       expect(number('.filters-toggle')).toBeNull()
       expect(number('.dockbtn')).toBeNull()
       const groups = [
@@ -2156,19 +2161,26 @@ describe('SearchComponent template', () => {
       expect(head('language')).toBeNull()
     })
 
-    it('is a chip for each filter that is set, in a group named "What is set", under the row with the count '
-      + 'at the head of the list\'s column', () => {
+    it('is a chip for each filter that is set, in a group named "What is set", in the row with the count '
+      + 'after Reset', () => {
       press('fish', 'ground nest', 'yellow power')
 
       expect(words()).toEqual(['fish', 'ground nest', 'yellow power'])
       const group = chips()[0].parentElement
       expect(group.getAttribute('role')).toBe('group')
       expect(group.getAttribute('aria-label')).toBe('What is set')
-      // Under the row, and no part of it: the row is as tall with chips as without, and so the
-      // filters beside the list stand where they stood when a filter is set.
-      expect(group.closest('.found')).toBeNull()
-      expect(row().compareDocumentPosition(group) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-      expect(results().firstElementChild.tagName.toLowerCase()).toBe('app-filter-chips')
+      // In the row, after its three things, as one line that moves sideways and never takes a second
+      // (e2e/filters-row.spec.ts holds that in a browser): the row is as tall with chips as without,
+      // and so the filters beside the list and the list itself stand where they stood when a filter is set.
+      expect(group.parentElement).toBe(rail())
+      expect(rail().classList.contains('rail')).toBe(true)
+      expect(Array.from(row().children).map(child => child.tagName.toLowerCase()))
+        .toEqual(['button', 'h1', 'button', 'app-filter-chips'])
+      expect(getComputedStyle(group).flexWrap).toBe('nowrap')
+      expect(['auto', 'scroll']).toContain(getComputedStyle(rail()).overflowX)
+      // The list's column holds no chip of what is set: it begins with the box of what stands above the list.
+      expect(results().querySelector('app-filter-chips')).toBeNull()
+      expect(results().firstElementChild.classList.contains('below-panel')).toBe(true)
       expect(group.closest('aside.filters')).toBeNull()
       // They are not the chips of a search read as a sentence, which stand elsewhere under another name.
       expect(group.closest('app-understood')).toBeNull()
@@ -2376,7 +2388,7 @@ describe('SearchComponent template', () => {
       expect(chips().map(chip => chip.getAttribute('appCount'))).toEqual(['filter-chip', 'filter-chip'])
     })
 
-    it('is not drawn while the filters stand in the list\'s place, with the list it stands above', () => {
+    it('is not drawn while the filters stand in the list\'s place, as the list is not', () => {
       const width = windowWidth()
       width.is(false)
       fixture.destroy()
@@ -3082,9 +3094,9 @@ describe('SearchComponent template', () => {
     it('stands under the box of the row of chips, which holds the row and nothing else', () => {
       expect(below).toBeTruthy()
       expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
-      // The list follows the box, as the last thing of the results, which begin with the chips of what is set.
+      // The list follows the box, as the last thing of the results, which begin with the box.
       expect(Array.from(below.parentElement.children).map(el => el.tagName.toLowerCase()))
-        .toEqual(['app-filter-chips', 'div', 'app-display'])
+        .toEqual(['div', 'app-display'])
       expect(page.nativeElement.querySelectorAll('app-display').length).toBe(1)
     })
 
@@ -3923,8 +3935,10 @@ describe('SearchComponent, the filters\' frame', () => {
     it('stands between the button that shows the filters and Reset, in the row under the search row', () => {
       made(false)
 
-      // Three things and no box between them: the chips of what is set stand under the row, above the list.
-      expect(Array.from(one('.found').children).map(child => child.className)).toEqual(['btn filters-toggle', 'count', 'textbtn row-reset'])
+      // Three things and no box between them, and after them the chips of what is set, whose element draws no box while nothing is set.
+      const things = Array.from(one('.found').children)
+        .map(child => child.matches('app-filter-chips') ? 'the chips of what is set' : child.className)
+      expect(things).toEqual(['btn filters-toggle', 'count', 'textbtn row-reset', 'the chips of what is set'])
       expect(one('.fieldrow').compareDocumentPosition(one('.found')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     })
 

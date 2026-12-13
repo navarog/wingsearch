@@ -1,6 +1,8 @@
 <main class="daily">
+  <!-- The page's head, on the page's ground: the puzzle's name, what the puzzle is and the number of
+  the day's, and the two buttons that open a sheet. The way to the list is the band's door "Cards",
+  above the page. -->
   <header class="head">
-    <a class="back" routerLink="/" appCount="birdle-to-list" [appEnglish]="w.english(words.allCards)"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
     <div class="title">
       <h1>{{ name }}</h1>
       <div class="under">
@@ -86,22 +88,25 @@
 
       @if (rows().length) {
         <h2 class="visually-hidden" [appEnglish]="w.english(words.yourGuesses)">{{ w(words.yourGuesses) }}</h2>
-        <div class="labels" #rowLabels aria-hidden="true">
-          <span class="labels-tiles">
-            @for (clue of clues; track clue) {
-              <span [appEnglish]="w.english(words.clue[clue])">{{ w(words.clue[clue]) }}</span>
+        <!-- The guesses are one panel: the names of the seven clues at its head, and a row a guess. -->
+        <div class="guesses">
+          <div class="labels" #rowLabels aria-hidden="true">
+            <span class="labels-tiles">
+              @for (clue of clues; track clue) {
+                <span [appEnglish]="w.english(words.clue[clue])">{{ w(words.clue[clue]) }}</span>
+              }
+            </span>
+          </div>
+          <ol class="rows" #rowList reversed>
+            @for (row of rows(); track row.id) {
+              <li>
+                <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
+                  [spoken]="row.spoken" [note]="row.note" [english]="row.english" [fresh]="row.id === freshRow()"
+                  [bird]="row.id" [opens]="row.opens" (open)="showCard(row.id)" />
+              </li>
             }
-          </span>
+          </ol>
         </div>
-        <ol class="rows" #rowList reversed>
-          @for (row of rows(); track row.id) {
-            <li>
-              <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
-                [spoken]="row.spoken" [note]="row.note" [english]="row.english" [fresh]="row.id === freshRow()"
-                [bird]="row.id" [opens]="row.opens" (open)="showCard(row.id)" />
-            </li>
-          }
-        </ol>
       } @else if (!game().result) {
         <p class="start" [appEnglish]="w.english(words.start)">{{ w(words.start) }}</p>
       }

@@ -1,5 +1,5 @@
-// The sign that asks for hand-made art (src/app/art-wanted) stands on the silhouette of a bird for
-// which no free painted plate was found. Which birds those are is a list in the repository,
+// The sign that asks for hand-made art (src/app/art-wanted) stands under the card on the page of a
+// bird for which no free painted plate was found. Which birds those are is a list in the repository,
 // src/app/art-wanted/art-wanted.json, and a card carries the sign where it is on the list and the
 // historical plates have no picture of it. The specs in the browser hold what a visitor sees. This
 // holds what is about the files:
@@ -12,8 +12,10 @@
 //   prints the number of cards that carry the sign.
 // - The list travels in the bundle: the app imports it, nothing fetches it, and no build copies it
 //   as a file. Only a spec can try another list.
-// - The sign is a link of its own, in two templates and no other, never inside a card's control,
-//   and nothing of it is counted.
+// - The sign is a link of its own, drawn by a bird's page and by nothing else: not by the list,
+//   whose tiles hold a card's control alone, and never in the card's place on a page. It stands
+//   inside no element that counts a press. What the sign and the place it opens are, word for
+//   word, is test/draw-ask.test.mjs.
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -360,41 +362,52 @@ test('nothing but a spec can try another list', () => {
 const SIGN = 'src/app/art-wanted/art-wanted.component.html'
 const sign = markup(read(SIGN))
 
-test('the sign is a link of its own to the form, in a tab of its own, told nothing of the page', () => {
+test('the sign is a link of its own that stays on the site: the form is one press further, in the place it opens', () => {
   const links = sign.match(/<a\b[^>]*>/g) ?? []
 
   assert.equal(links.length, 1, 'the sign is one link')
-  assert.match(links[0], /\[href\]="formUrl"/)
-  assert.match(links[0], /target="_blank"/)
-  assert.match(links[0], /rel="noopener noreferrer"/)
+  assert.match(links[0], /\[routerLink\]="\['\/card', card\.id\]"/, 'it leads to the card\'s own address')
+  assert.match(links[0], /\[fragment\]="place"/, 'with the place\'s name after it')
   assert.match(links[0], /\[attr\.aria-label\]="label"/)
-  assert.doesNotMatch(sign, /<(button|mat-card|input)\b|routerLink|\(click\)/, 'nothing but the link takes a press')
-  // The address is the one function the site has for the form, with the card's English name.
-  const component = code(read('src/app/art-wanted/art-wanted.component.ts'))
-  assert.match(component, /return submitArtUrl\(englishName\(this\.card\.id\) \?\? this\.card\['Common name'\], this\.card\.id\)/)
+  assert.doesNotMatch(links[0], /\bhref\b|target=|\brel=/, 'it does not leave the site')
+  assert.doesNotMatch(sign, /<(button|mat-card|input)\b|\(click\)/, 'nothing but the link takes a press')
+  // The form's address is the place's to know, by the one function the site has for it, with the card's English name.
+  assert.doesNotMatch(code(read('src/app/art-wanted/art-wanted.component.ts')), /submitArtUrl|formUrl/)
+  const place = code(read('src/app/art-wanted/draw-ask.component.ts'))
+  assert.match(place, /return submitArtUrl\(englishName\(this\.card\.id\) \?\? this\.card\['Common name'\], this\.card\.id\)/)
 })
 
-test('the sign is drawn by the list and by a bird\'s page, beside the card and never inside its control', () => {
+test('the sign is drawn by a bird\'s page and by nothing else: under the card, never in the card\'s place, and not in the list', () => {
   const templates = filesUnder('src/app').filter(file => /\.html$/.test(file) && /<app-art-wanted\b/.test(markup(read(file))))
-  assert.deepEqual(templates.sort(), ['src/app/bird-card/bird-card-detail/bird-card-detail.component.html', 'src/app/display/display.component.html'],
-    'two templates draw the sign: not a card itself, so not the daily puzzle\'s rows or its reveal, and not a link\'s preview picture')
+  assert.deepEqual(templates, ['src/app/bird-card/bird-card-detail/bird-card-detail.component.html'],
+    'one template draws the sign: not the list, not a card itself, so not the daily puzzle\'s rows or its reveal, and not a link\'s preview picture')
   const made = filesUnder('src/app').filter(file => /\.ts$/.test(file) && !/\.spec\.ts$/.test(file) && !file.startsWith('src/app/art-wanted/'))
     .filter(file => /\bArtWantedComponent\b/.test(code(read(file))))
   assert.deepEqual(made, ['src/app/app.module.ts'], 'nothing makes the sign by its class')
 
+  // The list: a tile holds a card's control and nothing else, and no tile is told apart for a sign.
   const tiles = markup(read('src/app/display/display.component.html'))
   const controls = tiles.match(/<mat-card\b[\s\S]*?<\/mat-card>/g) ?? []
   assert.ok(controls.length >= 3, 'the list\'s cards are controls')
-  for (const control of controls) assert.doesNotMatch(control, /app-art-wanted/, 'the sign stands inside a card\'s control')
-  // After the bird's and the hummingbird's card in the tile, so that Tab comes to the card first.
-  assert.ok(tiles.indexOf('<app-art-wanted') > tiles.indexOf('<app-hummingbird-card'), 'the sign follows the cards it stands on')
+  assert.doesNotMatch(tiles, /art-wanted|asks-for-art|asksForArt/, 'the list\'s template knows nothing of the sign')
+  assert.match(tiles, /<div class="card-tile">/, 'a tile is a tile like every other')
+  for (const file of ['src/app/display/display.component.ts', 'src/app/display/display.component.scss'])
+    assert.doesNotMatch(read(file), /art-wanted|asks-for-art|asksForArt|artWanted/, `${file} knows nothing of the sign`)
 
-  // On a bird's page it follows the card in the card's place: the card stays the first thing there,
-  // which is what the pictures of the link previews are copied from (tools/card-pages/card-previews.mjs).
+  // On a bird's page the card alone is in the card's place: the card is the first and only thing
+  // there, which is what the pictures of the link previews are copied from
+  // (tools/card-pages/card-previews.mjs). The sign follows that place and comes before the links to the species.
   const page = markup(read('src/app/bird-card/bird-card-detail/bird-card-detail.component.html'))
-  const place = page.slice(page.indexOf('<div class="card-content"'), page.indexOf('<app-species-links'))
-  assert.ok(place.indexOf('<app-art-wanted') > place.indexOf('<app-bird-card') && place.indexOf('<app-bird-card') > 0)
-  assert.ok(place.indexOf('<app-art-wanted') > place.indexOf('<app-hummingbird-card') && place.indexOf('<app-hummingbird-card') > 0)
+  const from = page.indexOf('<div class="card-content">')
+  assert.ok(from > 0, 'the card\'s place is a plain box: no class tells the page of a card with a sign apart')
+  const place = page.slice(from, page.indexOf('</div>', from))
+  assert.match(place, /<app-bird-card\b/)
+  assert.match(place, /<app-hummingbird-card\b/)
+  assert.doesNotMatch(place, /app-art-wanted/, 'the sign stands in the card\'s place')
+  const [at, links] = [page.indexOf('<app-art-wanted'), page.indexOf('<app-species-links')]
+  assert.ok(at > from + place.length && at < links, 'the sign stands after the card\'s place and before the links to the species')
+  assert.match(page.slice(at, links), /^<app-art-wanted \[card\]="data\.card" \[sent\]="sentByPlayer\(data\.card\)"><\/app-art-wanted>/)
+  assert.doesNotMatch(read('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss'), /asks-for-art/)
 })
 
 // The elements of a template that hold a sign and say something to the count without cookies: an
@@ -417,32 +430,33 @@ const countingHolders = template => {
   return found
 }
 
-test('nothing of the sign is counted', () => {
-  for (const file of filesUnder('src/app/art-wanted').filter(file => /\.(ts|html)$/.test(file) && !/\.spec\.ts$/.test(file))) {
-    const text = file.endsWith('.html') ? markup(read(file)) : code(read(file))
-    assert.doesNotMatch(text, /appCount|countOf|CountService/, `${file} tells the count something`)
-  }
-  // Where the sign is drawn, no element that counts a press holds it and it carries no name for a counter.
-  for (const file of ['src/app/display/display.component.html', 'src/app/bird-card/bird-card-detail/bird-card-detail.component.html']) {
-    const template = markup(read(file))
-    assert.match(template, /<app-art-wanted\b/, `${file} draws the sign`)
-    assert.deepEqual(countingHolders(template), [], `${file}: a press on the sign is counted by what holds it`)
-  }
-  // The reading, tried: a sign inside a control that counts, a sign that counts itself, and a sign beside such a control.
+test('the sign tells the count its own name, and stands inside no other element that counts a press', () => {
+  // The sign's one link says its name. The link to the form in the place it opens says another (test/draw-ask.test.mjs).
+  assert.deepEqual(sign.match(/\bappCount="[^"]*"/g), ['appCount="art-wanted-sign"'])
+  assert.doesNotMatch(sign, /countOf/, 'the sign says nothing of which card it was')
+  assert.doesNotMatch(code(read('src/app/art-wanted/art-wanted.component.ts')), /CountService|\.used\(/, 'the sign tells the count by its element alone')
+  // Where the sign is drawn, no element that counts a press holds it, and its own element carries no second name.
+  const file = 'src/app/bird-card/bird-card-detail/bird-card-detail.component.html'
+  const template = markup(read(file))
+  assert.match(template, /<app-art-wanted\b/, `${file} draws the sign`)
+  assert.deepEqual(countingHolders(template), [], `${file}: a press on the sign is counted by what holds it as well`)
+  // The reading, tried: a sign inside a control that counts, a sign whose element counts beside its link, and a sign beside such a control.
   assert.deepEqual(countingHolders('<div appCount="card-opened-bird" class="a > b"><img src="x"><app-art-wanted [card]="card"></app-art-wanted></div>'),
     ['<div appCount="card-opened-bird" class="a > b">'])
   assert.deepEqual(countingHolders('<p><app-art-wanted appCount="card-link"></app-art-wanted></p>'), ['<app-art-wanted appCount="card-link">'])
   assert.deepEqual(countingHolders('<div><mat-card appCount="card-opened-bird"><b>x</b></mat-card><app-art-wanted></app-art-wanted></div>'), [])
 })
 
-test('the sign\'s words are one row of every language file, read by the script that adds it', () => {
-  const lines = app.match(/^export const SIGN_WORDS = '((?:[^'\\]|\\.)*)'$/gm) ?? []
-  assert.equal(lines.length, 1, 'one line holds the sign\'s words, as scripts/art-wanted/add-strings.py reads it')
-  const words = lines[0].replace(/^export const SIGN_WORDS = '/, '').replace(/'$/, '').replace(/\\'/g, '\'')
+test('the sign\'s words are one row of every language file, listed for the script that adds it', () => {
+  const words = read('src/app/art-wanted/draw-ask-words.ts')
+  const lines = words.match(/^export const SIGN_WORDS = '((?:[^'\\]|\\.)*)'$/gm) ?? []
+  assert.equal(lines.length, 1, 'one line holds the sign\'s words')
+  const said = lines[0].replace(/^export const SIGN_WORDS = '/, '').replace(/'$/, '').replace(/\\'/g, '\'')
+  assert.match(app, /^export \{ SIGN_WORDS \} from '\.\/draw-ask-words'$/m, 'the sign\'s words are the ones of the place\'s file')
 
   for (const file of filesUnder('src/assets/data/i18n').filter(file => file.endsWith('.json')))
-    assert.ok(Object.hasOwn(JSON.parse(read(file)).other, words), `${file} has no row "${words}": scripts/art-wanted/add-strings.py adds it`)
-  assert.match(read('scripts/art-wanted/add-strings.py'), /SIGN_WORDS/)
+    assert.ok(Object.hasOwn(JSON.parse(read(file)).other, said), `${file} has no row "${said}": scripts/art-wanted/add-strings.py adds it`)
+  assert.ok(Object.hasOwn(JSON.parse(read('scripts/art-wanted/strings.json')).strings, said), 'scripts/art-wanted/strings.json lists the sign\'s words')
 })
 
 test('the guide names the list, its command and the number\'s command', () => {

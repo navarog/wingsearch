@@ -153,6 +153,9 @@ export const CONTROL_NAMES = [
   'link-species',
   'link-source',
   'fan-art-submit',
+  // The sign under a card that asks for a hand-made picture, and the link to the form in the place it opens.
+  'art-wanted-sign',
+  'art-wanted-form',
   // The band at the page's head: its link to the list and its doors. Then Birdle's own controls.
   'home-link',
   'cards-link',

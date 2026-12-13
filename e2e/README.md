@@ -119,7 +119,10 @@ and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address,
 and there the names of the controls the walk presses (a bird's tile,
-the link to Birdle and Birdle's link back to the list,
+Birdle's door of the band and,
+above Birdle,
+the band's door "Cards",
+which is the way back to the list,
 and while the site has the rules question page the link to it and the link to a card under one of its results),
 of the screens it draws and of the cards whose pages it draws (three with that page, two without),
 and nothing of them at the views address;
@@ -493,6 +496,10 @@ and a pick by the language's code;
 a bird's page by what it meets (a plate or none, a picture of fan art, its maps),
 its links by the site or the kind of source,
 and its two forms by which form;
+the sign that asks for hand-made art under a card and the link to the form in the place it opens,
+each by its own name and once,
+where the place is no screen and no second view of its card,
+and nothing of the bird or of the form is in any request;
 Birdle played to its end with a guessed bird's card and the reveal's card opened,
 the result shared,
 the results cleared and the link back pressed,
@@ -513,6 +520,11 @@ while the same bird's card from the list says each;
 the links under a guessed bird's plate and "Plate credits" pressed over Birdle,
 which say a link's fixed name and no second name,
 and each from the list;
+the sign of a guessed bird's card over Birdle,
+which leaves Birdle for the place at the card's address,
+and the link to the form there,
+which say nothing,
+while from the list each says its name;
 the limit of four names of what a page met before a control is used,
 on a page where five files fail;
 a first visit's line by its kind and its buttons by a word each,
@@ -988,29 +1000,34 @@ The first card and the count are read by their boxes after a wait of the page's 
 [look-list.spec.ts](look-list.spec.ts) is about the list's look (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
 It reads each colour from the page: a rule of the list names a token of `src/_tokens.scss`, and a test asks the browser what that token comes to, so no colour is written in the tests a second time.
 The page must stand on that ground and on no picture;
-a card's name and the line after the last card must stand on the ground itself:
+the line after the last card must stand on the ground itself:
 until the list's page had its band it drew a bird's picture behind its head,
 as large as the window let it,
 which reached down behind the list,
 so the test makes the letters clear,
 takes the pixels a browser paints inside the boxes of their lines,
 and fails on a pixel that the text's colour is under 4.5 to 1 on,
-under the first rows at 640x900 and 560x900 and in a list of one card at 600x960,
-560x900 and 1024x1366;
+in a list of one card at 600x960,
+560x900 and 1024x1366 (the names that stood under the cards of the first rows were read in the same way at 640x900 and 560x900, until that line left the list);
 a card must have its edge and its tile no fill and no shadow;
 the cards in a row must be what the window's width says,
 at sixteen widths,
 with the filters hidden where a window opens them beside the list,
 and four or five beside the filters,
 where the list carries the class `beside-filters`;
-under 660px every tile must have its name under its card,
-the name its button says,
-hidden from a screen reader and inside what a press opens,
-and from 660px none;
-the sign that asks for hand-made art must keep to its card where a name stands under the card and where none does:
-at eight widths its room is 26% to 49% of the card's height down and never of the tile's,
-the sign ends above the card's middle and a press at the middle is the card's,
-on the bird and on the hummingbird with the longest names of those that carry the sign;
+every tile must be named by the name its card prints,
+which a screen reader is told once,
+with the card's place as the one thing its control holds and nothing under its card,
+for a bird,
+a hummingbird and a bonus card,
+in English,
+German and Japanese;
+the tile of a card that hand-made art is asked for must hold its card and nothing else,
+with nothing under the card:
+at eight widths it has no sign,
+no link and no box of its own for something laid over the card,
+and a press at the card's middle is the card's,
+on the bird and on the hummingbird with the longest names of those that carry the sign on their pages;
 the line over the window's foot must say how many of the cards are shown,
 and the line after the last card that every card is;
 and while cards are still to come the last row must be whole,
@@ -1031,6 +1048,24 @@ the line over the window's foot must lie apart from every control above the list
 a press at that line must find the list's own,
 each card of the first row must take a press at its middle and just inside its four corners wherever the window shows them,
 and no cookie may be written.
+
+[tile-is-the-card.spec.ts](tile-is-the-card.spec.ts) holds a tile of the list to being its card (see "The list on the page's ground" in [CLAUDE.md](../CLAUDE.md)).
+A card prints its name, and until December 2026 a line under the card said the name a second time in a window narrower than 660px.
+At 390x844,
+520x900 and 1280x800,
+a test a size for the birds,
+the hummingbirds and the bonus cards,
+what a press opens must be a button named after the card that holds the card's place and nothing else,
+with no word beside it;
+the tile and the control must end where the card ends,
+to a twentieth of a pixel,
+and no element of the tile may end under the card's foot;
+each name must be one button among what a screen reader is told;
+and each row must begin 16px under the foot of the row before it,
+which is the list's own room between two rows and wider than the 10px between two cards of a row,
+or 18px at the desk,
+where the filters stand beside the list.
+The file is red on a build whose tile has the line under its card: there the control holds two things at every size, and under 660px a tile ends 24px under its card, or 42px under a name of two lines.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -1920,12 +1955,14 @@ the three tiles of the beaks,
 the bonus cards field,
 the language's button,
 the tiles of the expansions and of the promo packs.
-**The chips of what is set are stops after the filters, at the head of the list.**
+**The chips of what is set are stops after the Reset of the row under the search row, before the filters.**
 One test sets a food and a step by the keyboard and holds Tab to reaching a chip for each,
 whole and in sight,
 with the ring of the form's own controls,
-after the Reset at the foot of the filters beside the list,
-and after the Reset of the row under the search row once the list is shown again where the filters stood in its place;
+after the Reset of the row under the search row:
+back up from the filters beside the list,
+and once the list is shown again where the filters stood in its place;
+after the chips Tab goes on into the filters where they stand beside the list;
 Enter on the first chip takes its filter off and leaves the keyboard on the chip that stands in its place,
 and Space on the last hands the keyboard to the button that shows the filters.
 **The counts between a phone's width and a desk's** are walked at six widths from 600 to 720px,
@@ -2003,7 +2040,7 @@ The bonus cards field's suggestions hang from that box and lie over one side of 
 so the test puts them away with Escape,
 which leaves the keyboard in the field,
 before it measures.
-The search field is no field of Material's: it has a ring, inside its edge.
+The search field is no field of Material's: it shows the keyboard on its bar, whose edge is heavier by 2px all round, inside, while the caret is in the field, and is measured round the bar.
 The sides are read on the row and the column through the control's middle.
 Where a step has a neighbour, two of the ring's three pixels show at 3 to 1 on that side: the third lies on the neighbour's edge, which is nearly the ring's colour.
 The measure is three tests, from the search field to the power colours, from the eggs to the beaks and from the bonus cards field to Reset, so that none is long.
@@ -3091,128 +3128,229 @@ and a page's card its mark whatever filter the list behind it has:
 a test for each of the two visitors.
 The card the daily puzzle reveals must draw no mark, after a visit to the list with a beak filter on and on a visit that begins at the puzzle, and the page that card opens must draw one.
 On a first visit, at 1280x800, 1000x800 and 390x844, a press at the middle of a mark must land on its card and open the card's page, and Tab through the list must stop on no mark.
-After a card Tab must come to the next card, or first to the card's own sign that asks for hand-made art, which is a link after the card in its tile.
-A card that carries that sign is tried by itself: the bird with the most eggs of those that carry it and face left or right, by the list of those birds and the card data.
-Its sign,
+After a card Tab must come to the next card: a card of the list is its control and nothing else.
+A card that hand-made art is asked for is tried by itself: the bird with the most eggs of those that carry the sign on their pages and face left or right, by the list of those birds and the card data.
+In the list with a beak filter on its tile must hold its card alone, with no sign and no link, and a press at the mark's middle must be the card's.
+On the bird's page its sign,
 with the ring the keyboard draws round it,
-must lie clear of its beak mark,
-and a press at the mark's middle must be the card's:
-in the list with a beak filter on,
-on the bird's page,
-and on that page in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
-where a mark that stands beside the eggs must stand under the sign.
+must begin under the card and lie clear of the beak mark,
+and a press at the mark's middle must be the card's,
+also in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
+where a mark of a bird with three rows of eggs stands beside them.
 And with a beak filter on, at 320x568, 390x844 and 1280x800, every card of the list must be the size it is without the filter, every mark whole inside its card, and the page no wider than its window.
 
 [art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
-a link on the silhouette of a bird for which no free painted plate was found,
+a link in a line under the card on the page of a bird for which no free painted plate was found,
 for a visitor whose display is the historical plates.
+The list has no sign.
 No test names a bird for being on the list or for having no plate:
-each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build,
+each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build ([draw-ask.ts](draw-ask.ts)),
 and the tests that go over every card that carries the sign read the list when the tests are listed.
-A bird and a hummingbird of the list that have no plate must carry the sign in the list:
-one link to the bird-art form with the card's English name and its id,
-which opens a tab of its own and is named by its words,
-the bird's name and "(opens GitHub in a new tab)".
-It must stand in the tile after the card's control, and no card's control may hold a link.
-A bird without a plate that is not on the list and a bird with a plate must carry none, in the list and on their pages.
-The tile of each and the card's place on its page must be no positioned box:
-only the box of a card that carries the sign is one,
-and a browser paints such a box in a later pass,
-which on a bird's page put the card's shadow over the line under the card.
+**In the list** a bird and a hummingbird of the list that have no plate must have no sign:
+the tile of each must hold its card's control and nothing else,
+no link,
+no word of the sign,
+and be no positioned box.
+Every card that carries the sign on its page is held to that,
+by typing its name into the search box,
+at 1280x800 and 990x800 in the desktop project and at 390x844,
+330x640,
+990x800 and 320x568 in the phone project,
+the sizes at which the sign was held to its card while it lay in the list and the narrowest phone.
+At each of those sizes the list is also scrolled to its end twice,
+so that it takes its next cards twice:
+no tile may hold a sign or a link then,
+and some of the cards on the page must be cards that carry the sign on their own pages.
+**The phone project's 990x800 is a finger in a wide window**, as on a tablet, and a test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
+A bird without a plate that is not on the list and a bird with a plate must have no sign on their pages:
+what holds the card there must hold the card's place and the links to the species and nothing else,
+and the card's place must be no positioned box.
 **For a bird of the list that has a plate the test brings a list of its own.**
 The build holds the list in its script and has no door for another,
 so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
 which it finds by its ids as the build wrote them,
 and it fails where it does not find the list exactly once.
-The list it writes has one bird more that has a plate, which must carry no sign, and one bird more that has none, which must carry it: that the second does shows that the page went by the test's list.
-On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.
-With a made-up player's picture of the bird the page's card must have no sign, the next bird of the list on the same open page must have its own, and the bird's tile in the list must keep its sign.
-With the silhouettes or Robbie's birds stored as the visitor's choice no card may carry a sign, in the list or on a page, and a choice made in the panel must take the sign away and bring it back.
-**The test that presses the sign for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
-A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
-with the list left at its address and no card opened;
-a press on the card as a whole,
-which lands at the card's middle,
-must open the bird's page,
-and so must a press on the card inside the sign's room,
-beside the sign;
-and a press on the sign of that page must open the form and leave the page open.
-The requests that left the site must be those three, to the form's address, and nothing else.
-Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
-**Where the sign lies is read on every card that carries it**,
-in the list at 1280x800 and 990x800 in the desktop project and at 390x844,
-330x640 and 990x800 in the phone project (990 and 330px have the smallest cards the list draws),
-and on the card's page at 1280x800,
-1000x800,
-390x844 and 320x568.
-The sign's box,
+The list it writes has one bird more that has a plate,
+whose page must have no sign,
+and one bird more that has none,
+whose page must have it:
+that the second does shows that the page went by the test's list.
+**On a bird's page** the sign must follow the card's place and stand before the links to the species,
+the card's place must hold the card alone,
+and the sign must be a link to the card's own address with the place's name after it,
+in the same tab,
+named by its words and the bird's name,
+with no word of GitHub or of a new tab.
+The one link to the form on the page must be the "Fan art" part's, as it was.
+With a made-up player's picture of the bird the page must have no sign and no line for one, and the next bird of the list on the same open page must have its own.
+With the silhouettes or Robbie's birds stored as the visitor's choice no page may have a sign, and a choice made in the panel must take the sign off the page and bring it back.
+A press on the sign and Enter on it must each open the place over the page,
+at the card's address with the place's name after it,
+with no tab opened;
+the keyboard must show on the sign as a ring of 3px,
+2px away,
+round what is painted;
+and after the place is closed Tab must go on from the sign to the first link to the species.
+The first press must ask no server for anything:
+the sign is brought into the window before it is pressed,
+and the requests are counted from when the page has rested there,
+because a page that is scrolled can ask for a picture whose place has come near.
+**Where the sign lies is read on every card that carries it**, on the card's page at 1280x800 and 1000x800 in the desktop project and at 390x844 and 320x568 in the phone project.
+The sign's painted box,
 made 5px larger on every side for the ring the keyboard draws round it,
-must lie on none of the card's marks (each of its pictures, each run of its letters, and the boxes of its name, its habitats, its power and its foot);
-the sign must not lie on the card's middle or within a pixel of it,
-where a press on the card as a whole lands;
-the sign must be inside the card,
-44px wide or more,
+must lie clear of the card's place,
+in which every printed mark of the card and every pixel of the silhouette's bird lies,
+and on no letter and no picture of the links to the species under it;
+the link,
+which is what takes a press,
+must lie on neither the card nor a link to the species;
+the painted box must be inside the card's column and,
+with its English words,
+no more than 3,841 px²,
+half of the least the sign took while it lay on the card (7,683 px² at 1280x800, measured on the build before);
+the link must be 44px wide or more,
 44px high or more in the phone project and 24px in the desktop project,
 with letters of 11px or more and none of its words cut off.
-**The phone project's 990x800 is a finger in a wide window**,
-as on a tablet:
-the list draws six cards in a row there,
-151.7px wide,
-and the sign is a finger's 44px tall all the same,
-so that is the size at which a sign comes nearest to its card's middle (2.6px above it on a hummingbird card, measured on 12 Dec 2026).
-A test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
+**The look is tried first**:
+on a sign that the test lays over the card again,
+which it must name as lying on the card,
+and on a sign whose link is made no taller than what is painted,
+which it must name as too low for a finger.
 The cards are gone through in halves,
-a test a half:
-in the list by typing each card's name into the search box,
-and on the page by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`).
-That road was measured for what these tests read (11 Dec 2026):
-the sign's box,
-the room it stands in,
-the size of its letters,
-their lines and the distance to the nearest mark were read on a page loaded from the card's address and on a page that had gone on to the card,
-for every card that carried the sign,
-at the four sizes,
-and no number differed.
+a test a half,
+by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`):
+the card and the sign are laid out by the card's column,
+which is the same on either road.
 Those tests say a limit of 60 s: on a busy machine a load took 2 s and a look half a second at the most, which is 12 s for the longest of them.
 The sign's words must stand out from their ground by 4.5 to 1 (`contrast.ts`), on a ground of their own and on no picture.
-In German,
-which has no words for the sign,
-the words must be the English ones and say that they are English on their own element,
-and the link's name must hold the bird's German name;
-the address must still hold the English name.
-With a long made-up translation the sign must stay on its card and off the card's marks and its middle,
+In German, which has no words for the sign, the words must be the English ones and say that they are English on their own element, and the link's name must hold the bird's German name.
+With a long made-up translation the sign must stay under its card,
+inside the card's column and clear of the card and of the links under it,
 of a size for a mouse or a finger,
-in the list and on the page,
-at the sizes of the list's tests but for 320x568 in the place of 330x640;
-its words may then be cut off.
+at the four sizes of the page's tests;
+its words take more lines then,
+and the bound on what is painted is not held.
 On a first visit,
 at 1280x800,
 1000x800 and 390x844,
-every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
+the list must have no sign,
+the sign of a bird's page must take a press at its middle and 4px inside either end,
+a press on it must open the place,
 and no cookie may be written.
-A first visit must ask for the same files with signs on its first screen as with an empty list in the site's script, and for none with `art-wanted` in its name.
+A first visit to the list must ask for the same files as the build has them and with an empty list in the site's script, and for none with `art-wanted`, `draw-ask` or `draw-this-bird` in its name.
 The build must hold no file of the list,
+of the sign or of the place,
 hold the list's ids once in its scripts,
 and neither the names the file has for them nor what the file says of itself,
-and the page written at build time for the bird must not hold the sign.
-Under the published name,
-with the counter answered by the tests' stand-in,
-a press and Enter on the sign,
-kept from going anywhere,
-must tell the count without cookies nothing:
-the card beside the sign is pressed after it,
-and the card's name must be the one name of a control that was sent,
-with nothing of the form's address in any request.
-And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
-**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign on its card.
+hold the place's name in one script,
+and the page written at build time for the bird must hold neither the sign nor the place.
+In the daily puzzle, on the first day whose bird carries the sign on its page, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
+**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign under its card.
 A second test plays the first day whose bird carries no sign,
 guesses a bird that carries the sign and one that has a plate,
 and opens each from its row:
-the first page must have the sign after the card in the card's place,
-with that bird's own address of the form,
+the first page must have the sign after the card's place,
+as a link to that bird's own address with the place's name after it,
 and the second none,
 with no sign in any row before,
 under or after either page and the address the puzzle's throughout.
+What the count is told of the sign is count-met.spec.ts's.
+
+[draw-ask.spec.ts](draw-ask.spec.ts) is about the place that the sign opens (`src/app/art-wanted/draw-ask.component`):
+a panel over the card's page that says what a hand-made picture of the bird is asked to be,
+and then has the one link that leaves the site,
+to the form a picture is sent with.
+Its address is the card's own with `draw-this-bird` after a `#`.
+It takes its cards as art-wanted.spec.ts does,
+and reads the place's words from the app's own file (`src/app/art-wanted/draw-ask-words.ts`),
+so a text that is reworded there is reworded in the tests by itself.
+What the words say is held to the form by `test/draw-ask.test.mjs`, not here.
+**What the place holds** is read as it is drawn,
+for a bird and for a hummingbird that carry the sign:
+one heading,
+an `h2` with the sign's words and the bird's name;
+the texts above the link,
+in their order,
+the first of them only where the site has no painted picture of the bird;
+one link,
+to the form's address with the card's English name and its id,
+in a tab of its own with `rel="noopener noreferrer"`,
+named by its words and "(opens GitHub in a new tab)";
+one button,
+"Close";
+under them the line about a GitHub account;
+and no picture,
+field or frame.
+The place must be a dialog named by its heading, with the card's page under it, and the words above the link must be 136 at the most.
+Every text of it must stand out from its ground as the page's own text has to.
+**The ways out.**
+"Close",
+Escape and a press on the veil beside the place must each lead back to the card's page,
+at the card's address,
+with the page as it was and its sign in sight,
+and add no entry to the history;
+Back from the place must be the card's page,
+and Forward the place again,
+with all it holds.
+A card that was opened from the list, whose place was opened and closed, must be left by "Back" in its bar for the list as it was, with the search in the address and the keyboard on the card's tile.
+An open page that goes on to another card must take its place with it:
+the place opened on the second card,
+two steps back and two steps forward,
+with no place over a card's page whose address does not name one.
+**The address.**
+On a fresh visit the place's address must be answered with status 200,
+show the card's page with the place over it and have the card's own title;
+"Close" there must leave the card's page at the card's own address with no entry added,
+and "Back" in the page's bar must then put the list in its place.
+The address with a view after the card's number must open the place too, and Escape must leave the card's page with that view.
+For a bird that has a plate the address must open the place without its first sentence;
+for a visitor who chose the silhouettes,
+whose pages have no sign,
+it must open the place as for any other;
+on either page,
+which has no sign to hand the keyboard to,
+the keyboard must be on the page's own dialog once the place has closed,
+by "Close" and by Escape:
+Page Down must scroll the page and Tab must come to a control of the page's bar,
+and not to the band of the list behind the page;
+for a bonus card it must show the card's page and nothing over it,
+which "Back" leaves for the list;
+and for a number that is no card it must show the list,
+with no dialog.
+**The keyboard.**
+When Enter on the sign opens the place the keyboard must be with the place,
+Tab must come to the link and then to "Close" and stay inside the place,
+and Enter on "Close" must close it and hand the keyboard back to the sign.
+An Enter that is held on "Close" must close the place and nothing after it: the card's page stays, and the place does not open again.
+**The test that follows the link for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
+Until the link is pressed nothing may have asked another host for anything;
+a press and Enter on the link must each open the form's address in a new tab that cannot reach the page it came from,
+with the place left open at its address;
+and the requests that left the site must be those two.
+Between the press on the sign and the place at rest the page must ask no server for anything.
+In German every text of the place must be the English one and say so on its own element,
+the heading must hold the bird's German name,
+which says no language of its own,
+"Close" must say that it is English exactly where the language has no word for it,
+and the form's address must hold the English name.
+**A first visit**,
+at 1280x800,
+1000x800,
+390x844 and 320x568:
+the place must lie inside the window with 8px or more at each side,
+nothing may reach sideways out of it and the page may be no wider for it,
+the link must end within two of the window's heights of the place's top,
+the place must fit a window 800px tall or more whole,
+its link and its button must each take a press at the middle and 4px inside either end,
+once they are brought into view,
+and a press on "Close" must close it,
+with no cookie written.
+The size of 320x568 is where the place is taller than its window and has to scroll by itself:
+its link and its button lay under the window's edge there until the place's height was limited by a length of the window.
+**Over the daily puzzle** the sign of a guessed bird's card must leave the puzzle for the place at the card's address,
+with one card's page under it and no puzzle on the screen;
+"Close" must lead back to the puzzle with the card open over it,
+and "Back" in that card's bar to the puzzle with the guess in its row.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
@@ -3425,7 +3563,8 @@ Two tests are about where the row stands:
 it is in the flow at every width,
 begins the list's column and is as wide as it,
 and the first card goes down by the row's height when the chips appear,
-on the wide screen as on the phone;
+on the wide screen as on the phone,
+and from 1080px of window by the 20px more that the list keeps above its first row only while something stands above it;
 and twelve chips,
 typed with the filters shown,
 take more than one line and end above the cards instead of on them:
@@ -3434,7 +3573,8 @@ and once the filters are hidden where they stand in the list's place,
 where neither the row nor the cards are drawn while they are shown.
 Two more are the row and the list under it,
 at the project's size and at 900px wide:
-with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear;
+with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear,
+and from 1080px by those 20px more;
 with the filters shown twelve chips stand over the list beside the filters at 1280px,
 and where the filters stand in the list's place neither the row nor the list is drawn until they are hidden;
 in both,
@@ -3501,7 +3641,9 @@ with each of those sentences and one of sixteen chips,
 and then with the filters open,
 it has to end above the row,
 and take a press at its middle and just inside each end.
-A fourth (from 850px) holds the doors to where they were before the first chip appeared, and the first card to being lower by the row of chips and no further.
+A fourth (from 850px) holds the doors to where they were before the first chip appeared,
+and the first card to being lower by the row of chips and no further,
+which from 1080px is the row and the 20px the list keeps under it.
 
 [chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips and the doors of the band: "Cards", the daily puzzle's, and before it the rules question page's while the site has it.
 The chips and the list follow one another in the flow, and the doors are in another part of the page, at its head.
@@ -3543,6 +3685,7 @@ nothing slides on the filters or above the list,
 and the list ends where it began,
 by its place on the page,
 because the page is brought to the row with the count when the filters open in the list's place.
+The list's box starts 12px under the row with the count, and its first row 20px under that, or from 1080px of window at the box's own top, which is the line the filters' box begins on.
 Until the filters had a frame of their own they were a panel that kept a room under itself from 850px,
 which slid with the panel,
 and the tests held the list to going with the panel both ways;
@@ -3726,7 +3869,7 @@ and the search row may have no scrollbar of its own.
 A pixel narrower the filters are closed, and opened they stand in the list's place with the counts at their head.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[look-band.spec.ts](look-band.spec.ts) is about the band at the head of the list's page (`src/app/band`), on both screens.
+[look-band.spec.ts](look-band.spec.ts) is about the band at the head of the list's page (`src/app/band`), on both screens; [look-birdle.spec.ts](look-birdle.spec.ts) holds the same band above Birdle.
 The band is the first thing of the page,
 a `banner`,
 and its doors are a navigation named "Parts of the site":
@@ -3749,21 +3892,25 @@ At 419px Birdle's door is the puzzle's name alone and at 420px it says what the 
 inside the door,
 with the whole line told to a screen reader at both,
 and the page no wider than its window.
-The door leads to the puzzle, whose page has no band, and Back to the list, which has.
+The door leads to the puzzle, whose page has the same band with Birdle's door as the page a visitor is on, and Back to the list, where "Cards" is.
 The page that Birdle's address is served with is watched from its first frame,
 by a script the test puts into the page before anything else runs:
-in every frame from the summary to the puzzle the large name ends at one place,
-and from 850px the page begins at one place under it;
-in a narrower window the name is drawn in no frame.
+in every frame from the summary to the puzzle the band,
+or the block that the served page has in its place,
+ends at one place,
+to half a pixel,
+and the summary begins where the puzzle's head begins;
+no frame holds the site's large name,
+which no page has any more.
 The page that a card's address is served with is looked at with its stylesheet and the app's scripts held back ([page-watch.ts](page-watch.ts)),
 as a slow connection holds them:
 with the summary in the page and no stylesheet yet,
-the box above it has no room and no painting and the large name is not drawn;
+the box above it has no room and no painting and the page holds no large name;
 the stylesheet is let go,
 and once it is there the same holds and the summary has moved by 4px at the most;
 then the scripts are let go and the app takes the summary away.
-The rule that takes the room and the painting away has to be among the rules the build writes into the page's head,
-and on a build where it is not the test fails at its first look,
+No rule of the rules that the build writes into the page's head may give the page a room or a painting that the stylesheet then takes away:
+on a build that did so the test failed at its first look,
 on the room at the desk and on the painting on both screens.
 The link with the site's name and the door "Cards" are pressed from down a filtered list:
 the address is what it was,
@@ -3773,8 +3920,164 @@ and the page is at its top;
 a search text is kept the same way.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
+The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
+
+[look-birdle.spec.ts](look-birdle.spec.ts) is about Birdle in the site's look (`src/app/daily`, and the shell that draws the band above it),
+on both screens,
+with the page's clock held at the day [daily.ts](daily.ts) fixes.
+At 1280x800,
+850x900,
+390x844 and 320x568 the band above the puzzle is held against the band above the list:
+the list is opened,
+the band is read (each door's words, box, fill and ink, the doors' pill, the logo's bird and the link with the site's name) and its element is marked;
+Birdle's door is pressed,
+and the band above the puzzle has to be that element,
+with the same doors in the same boxes,
+each 44px tall or more and as wide as the next.
+One door says `aria-current="page"` on either page, "Cards" above the list and Birdle's above the puzzle, drawn the same way, and under the band above the puzzle nothing of the list is drawn.
+"Cards" is pressed from a game with two guesses that was opened from a searched list:
+the list is shown at the site's own address,
+with no search,
+at its top,
+one entry further;
+Back shows the game with its two guesses and what the browser keeps of it unchanged,
+Back again the list as it was searched,
+and Forward goes the same way.
+The puzzle's page has no link of its own, and Birdle's door pressed above the puzzle leaves the address, the game and the history alone and brings the page to its top.
+No page (the list, the puzzle, a card's page) holds the large name's element,
+gives the box around the app a room or a painting,
+or asks for the painted flycatcher,
+at 320 and 390px on the phone and at 850,
+1280 and 1920px at the desk.
+At 390x844,
+1280x800 and 1440x1200 the footer begins at the window's foot,
+with the page at its top,
+in three states:
+while the puzzle's code is on its way,
+which the test holds back (the one script the served page does not name),
+on a first visit with the sheet that says how to play,
+and with that sheet closed over an empty game;
+and again in a window that is made 160px lower and 120px taller under the open page.
+The page that Birdle's address is served with is opened with the stylesheet and the app's scripts held back,
+at the two usual sizes and at 699,
+700,
+1023 and 1024px,
+the widths on either side of the band's two steps:
+before the stylesheet is there and with it,
+the block in the band's place begins at the window's corner,
+is as wide as the page,
+has the band's colour,
+is kept from a screen reader and ends where the band ends once the app has started,
+and the summary begins where the puzzle's head then begins,
+each to half a pixel.
+(With a mouse the guess field takes the keyboard when the sheet closes,
+and in a window narrower than 700px the page then brings the field up,
+so the puzzle is measured from the page's top and not from the window's.)
+On a phone 390 and 320px wide no part of the page reaches past the window's sides,
+with an empty game,
+with three guesses and solved,
+the page does not scroll sideways,
+the guess field's type is 16px or more,
+and its button and the head's two are 44px or more on their shorter side.
+The count is told under the site's published name,
+with the counter's stand-in:
+nothing of a control while the band is drawn above the puzzle,
+a guess by its name as before,
+and then `birdle-link` for Birdle's door,
+`birdle-to-list` for "Cards" above the puzzle,
+`cards-link` for "Cards" above the list and,
+at the desk,
+`home-link` for the site's name,
+each once however often it is pressed again,
+with no name that says which one.
+Tab is walked from the page's start on a page that was loaded with a game begun,
+so that no sheet opens;
+the test first holds a newcomer's sheet to having the keyboard on its one button and,
+with a mouse,
+to handing it to the guess field.
+The start of the walk is a press on the band's own corner,
+which is no control:
+with a mouse the page hands the keyboard to the guess field when it opens,
+and Tab goes on from where the last press was.
+The stops are the band's link at the desk,
+"Cards",
+Birdle's door,
+"How to play",
+"Results" and the guess field,
+each link and button showing the look's ring,
+3px of the focus colour 2px off,
+the field with no outline of its own,
+and each 44px tall or more;
+the page has one `banner`,
+one navigation,
+one `main` and one heading of the first rank,
+"Birdle".
+The guess field shows the keyboard by its bar.
+With the caret in the field the field has no outline of its own,
+and the bar's edge is the ring's colour and 2px heavier,
+inward:
+the test takes a picture with the caret in the field and one without,
+as [filters-keyboard.spec.ts](filters-keyboard.spec.ts) does for a ring,
+and holds the pixels that differ by 3 to 1 or more to standing two deep on every side of the bar,
+to going round it,
+and to lying nowhere else:
+none further inside the bar than its edge,
+which a line round the field or words that moved would be,
+and none outside it,
+which a glow would be.
+The bar is a pill, so how far in a pixel lies is reckoned from a straight line above and below and from half a circle at each end.
+Every box of the guess box is where it is without the keyboard, to a hundredth of a pixel.
+A press with a pointer in the field shows the same.
+"Guess" has the look's ring when Tab comes to it, the bar is then as it is without the keyboard, and the ring before the button, on the field's surface, is 3 to 1 against what was there.
+A test of its own puts the browser into a forced-colours mode,
+which draws no shadow and gives the bar's edge one colour with the keyboard and without:
+there,
+and in no other mode,
+the bar has an outline of 2px inside its edge with the caret in the field,
+in the edge's colour,
+and the same measure holds the pixels that differ to standing two deep on every side of the bar.
+Further in, one thing more differs there, the caret itself, in one column of pixels: such a mode gives the caret a colour of its own, so the picture cannot be taken without it.
+Every text of the sheet that says how to play,
+of the band,
+of an empty game,
+of the list of birds,
+of three guesses with a hint and the give-up question,
+of the solved page and of the results sheet with its question is held to its line with [contrast.ts](contrast.ts).
+A mark of a tile that is close or has a part in common is written on a band with stripes,
+which is a picture to that measure,
+so such a text is held by the pixels under it,
+the weakest twentieth of them.
+The marks are also read by themselves:
+three kinds of band are drawn,
+at least five different marks,
+and each mark is 4.5 to 1 or more on its band's colour and on that colour a tenth darker,
+which is a stripe.
+And in German and in Japanese at 360x640, 390x844 and 1280x800 no door of the band above the puzzle is cut or lies over another.
+
+[search-field-outline.spec.ts](search-field-outline.spec.ts) is about the one outline of the search field, on both screens.
+The field stands in a bar, a pill with an edge of 3px, and with the caret in the field the bar is what shows it: its edge in the ring's colour and 2px more of that colour inside the edge.
+The field itself draws no outline and no shadow.
+The tests read the pixels as the keyboard's walk does: a picture of the bar with the caret in the field and one without, and the pixels that differ between the two by 3 to 1 or more.
+Each pixel is taken by how deep inside the bar's rounded outline it lies.
+The pixels that differ by 3 to 1 are the 2px inside the edge,
+two deep on every side of the bar's middle and enough of them to go round the bar,
+and none lies anywhere else;
+no pixel differs at all deeper inside the bar,
+which is where a second line round the field would be,
+and none outside the bar,
+where a glow or a shadow would spread.
+Every box of the page's head, and the first card, is where it was and as large with the caret in the field.
+One test comes to the field with Tab,
+one presses it with a pointer and types,
+so that the bar holds the button that clears the field,
+one puts the keyboard on that button,
+which shows the look's ring of its own while the bar is at its plain edge,
+and one goes down the list,
+where the bar holds its button to the filters,
+which keeps its ring as well.
+The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.
 The field is a text field in a `search` landmark,
@@ -3791,7 +4094,9 @@ A card that Tab comes to after a scroll, through two rows of cards and back by S
 The row under the search row holds exactly the button that shows and hides the filters,
 the count of cards as the page's one `h1`,
 which is the sum of the three counts of kinds and is told politely when it changes,
-and Reset.
+Reset,
+and after it the element of the chips of what is set,
+which draws no box while nothing is set.
 From 1080px the filters are a sidebar 320px wide at the list's left,
 open when the page opens,
 with Reset alone in its foot;
@@ -3896,8 +4201,8 @@ one end may stay open,
 and the line under the fields says what is wrong with what was typed,
 with a button that swaps two numbers.
 Reset takes everything off but the expansions and the promo packs, and the line under "Expansions" says so.
-What is set is a chip for each set filter under the row with the count,
-at the head of the list's column,
+What is set is a chip for each set filter in the row with the count,
+after Reset,
 with their number on the button that shows the filters,
 which a screen reader is told as "3 set",
 through ten states;
@@ -3909,9 +4214,11 @@ and no chip is drawn while the filters stand in the list's place,
 where the number stays on the button.
 **A filter that is set moves no control**:
 beside the list,
-with seven chips in the list's column,
+with seven chips in the row,
 every tile,
-step and pill stands where it stood and the row with the count is as tall;
+step and pill stands where it stood,
+the row with the count is as tall,
+the chips are one line and the first card begins where it began;
 on a phone 320px wide the number stands on the button's corner,
 inside the window,
 and the row is as tall as without it;
@@ -3941,6 +4248,114 @@ a typed range of wingspan that drops the flightless birds,
 a Reset that switches an expansion off,
 a typed number in what the count is told,
 and a range of steps of an address of before read without its last number.
+
+[filters-row.spec.ts](filters-row.spec.ts) is about the chips of what is set as one line of the row with the count, and about the line the list's first row begins on.
+Every test opens the page by an address that sets the filters,
+with a language kept,
+so that no first visit's line stands above the list:
+no filter,
+one chip (no promo pack),
+eight and twelve chips that leave cards in the list,
+and twelve chips of tiles,
+which Reset takes off.
+At 1080,
+1280,
+1440 and 1920px of window,
+in the desktop project,
+the row is as tall and the first card begins at one place with each of them,
+with the filters shown and with them hidden,
+and with the filters shown the first card begins on the line the filters' box begins on,
+to half a pixel.
+At 1280px the chips stand in one line after Reset,
+Reset is whole in the window,
+nothing lies over it and a press takes every chip of the tiles off;
+no tile,
+step,
+pill or field of the filters stands at another place with twelve chips than with none;
+Tab from Reset goes through the chips in their order,
+each whole in what the rail shows with the keyboard on it,
+and Enter and Space take a filter off and hand the keyboard on;
+a chip that the keyboard comes to from 1200px down the list is brought into the window under the search row;
+the wheel over the rail moves the rail,
+with the page where it was,
+until the rail is at its end,
+and then the page;
+and an end of the rail says that it fades,
+by its class and by its mask,
+exactly while more chips stand beyond it,
+which the test reads from the pixels of that end as well,
+holds two pixels from the rail's beginning and two pixels before its end,
+where both ends fade,
+and holds chip by chip as chips are removed.
+A test for each language of `i18n/languages.json` sets the bonus card whose name is the longest in that language,
+by the build's own files,
+among eight chips,
+and holds the row to one line,
+Reset to its press and the widest chip to being whole in view under the keyboard.
+At 900px the chips stand in the row and the first card where it stands with none.
+On phones 390,
+360 and 320px wide,
+in the phone project,
+the rail draws no box with nothing set,
+is one line right under the row's three things with one chip and with eight,
+with the first card at one place for both,
+lower than with none by that line;
+every chip takes a tap at its middle and just inside each end once it is brought into view;
+with the open filters in the list's place no chip is drawn;
+and a finger that goes sideways over the chips moves the rail and one that goes up moves the page (touches sent through the browser's debugging interface).
+On paper (print media, in the desktop project) the chips are no rail.
+At 559,
+794 and 1123px,
+the widths of an A5 sheet upright and of an A4 sheet upright and on its side at 96px an inch,
+with twelve chips and the rail moved to its end on the screen first:
+a chip for each filter,
+nothing that cuts the chips off or fades them,
+no chip's words cut short,
+every chip inside the sheet,
+more than one line of them,
+no chip over another,
+all of them under the row's three things,
+which are one line,
+and above the first card;
+and back on the screen they are the one line they were.
+With nothing set the chips draw no box on paper and the row is as tall as on the screen.
+On a sheet narrower than A5,
+483 and 420px wide,
+the chip of the bonus card with the longest name must stand with its words whole,
+in English and in Ukrainian:
+the words wrap inside the chip,
+their box cuts nothing off,
+every line of them lies inside the chip,
+every chip lies inside the sheet and none over another.
+The tests read the page under print media in a window as wide as the sheet; no PDF is made.
+The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
+Its tests of the paper are red on a build whose rail is a rail on paper too.
+Its tests of the narrower sheets are red on a build whose chip keeps its words on one line on paper.
+Its test of the fade is red on a build whose end stops fading some pixels before the rail's end.
+
+[filter-heads.spec.ts](filter-heads.spec.ts) is about the heads of the filters' groups, on both screens.
+A head is the group's name in words, and three heads have a symbol of the game before the word: an egg before "Eggs", a feather before "Points" and a pair of wings before "Wingspan".
+The head of "Food cost" had a picture of its own words before those words,
+and has none now:
+one test holds it to no picture,
+to its words once,
+to words that begin at the head's left edge,
+as the words of "Nest" do and as those of "Wingspan" after its symbol do not,
+to a heading as tall as that of "Nest",
+to no picture of those words anywhere in a head,
+and to being the name of its group,
+whose steps are in it.
+A second test reads every head of the open filters:
+the groups in their order,
+each heading's words and the pictures in it,
+which are the three symbols and nothing else,
+each drawn,
+before its word on the word's line,
+with an empty `alt`;
+each group a `section` named by its heading;
+and the headings without a picture all as tall,
+with their words at the head's left edge.
+The file is red on a build whose head of "Food cost" has its picture.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
@@ -4032,6 +4447,7 @@ a day of 23 hours:
 the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
 The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
+The way from the puzzle to the list is the band's door "Cards": the puzzle's page has no link of its own.
 The first day whose bird has a historical plate is played three times.
 By a visitor who chose the silhouettes:
 the reveal and the guesses are silhouettes,
@@ -4111,7 +4527,9 @@ and the cards start where a later visit finds them.
 On the puzzle's page every link,
 button,
 field,
-row of clues and listed bird is hit at its middle in each state of a game (the how-to-play sheet,
+row of clues and listed bird,
+and above it the band's link and doors,
+is hit at its middle in each state of a game (the how-to-play sheet,
 the empty board,
 the list of birds,
 three guesses,
@@ -5798,21 +6216,22 @@ npm run build-pages
 npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
 ```
 
-[visual-diff.mjs](visual-diff.mjs) shoots the same twelve views in both builds,
+[visual-diff.mjs](visual-diff.mjs) shoots the same fourteen views in both builds,
 one after the other in one browser,
 and writes `visual-diff/index.html` (base, head and the changed pixels side by side),
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
 Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
-"0 of 12 views changed" means those twelve screens are identical, not that nothing changed.
+"0 of 14 views changed" means those fourteen screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
 A view that still differs is shot again, up to three times, and the closest pair is kept, because the fitted text in a card occasionally settles one size smaller.
-Comparing a build with itself reports 0 of 12 views changed.
+Comparing a build with itself reports 0 of 14 views changed.
+Two of the views are the daily puzzle with an empty game, at both sizes: the puzzle is the one of the day the pictures are taken on, in both builds, and the sheet a newcomer is shown is closed first.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
+None of the fourteen views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:
