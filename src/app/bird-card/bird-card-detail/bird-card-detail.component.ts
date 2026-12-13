@@ -141,6 +141,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.changeDetector.markForCheck()
   }
   private linksAnswer: Subscription | null = null
+  // The wait for the credit of the card's plate (`holdUntilWhole()`).
+  private creditAnswer: Subscription | null = null
   // Which card the sheet is being held back for, so that the files of one card do not show the next.
   private held = 0
   private givingUp: ReturnType<typeof setTimeout> | null = null
@@ -167,6 +169,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   ngOnDestroy(): void {
     this.media.removeEventListener('change', this.onMedia)
     this.linksAnswer?.unsubscribe()
+    this.creditAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
     this.scrolled?.removeEventListener('scroll', this.onScroll)
@@ -282,7 +285,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
           picture.addEventListener('error', () => done(), { once: true })
         })
         const playersPictures = firstValueFrom(this.communityArt.art())
-        const credit = firstValueFrom(this.plates.settled(this.data.card.id))
+        // Given up with the card: the wait has a clock of its own, which must not run on behind a page that is gone.
+        this.creditAnswer?.unsubscribe()
+        const credit = new Promise<void>(done => this.creditAnswer = this.plates.settled(this.data.card.id).subscribe(() => done()))
         Promise.all([document.fonts?.ready, playersPictures, credit, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
       }, { injector: this.injector })
     })

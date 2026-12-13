@@ -1701,15 +1701,20 @@ test('on paper a page with the part runs over as many sheets as it needs, with e
 // visitor has chosen there, a bird's plate is on its page, in the container "Bird": from 860px in a column of its
 // own beside the fan art, and below that after the fan art, where the part then stands under it. The plate's credit
 // is in a file that is fetched with the first plate a visitor is shown, so on a card's own address it
-// arrives after the page is drawn. Where something stands under the plate, the room of the credit
-// has to be there before the credit is, or everything under it moves down as far as the credit is
-// tall. The page holds that room from 860px for every plate. Below 860px it holds it on a page that
+// arrives after the page is drawn. A page waits for it before it shows itself, for as long as it waits for
+// anything, and a page that is shown with its credit holds no room for it (e2e/credits-gap.spec.ts). These tests
+// hold the page that had to be shown without its credit: where something stands under the plate, the room of
+// the credit has to be there before the credit is, or everything under it moves down as far as the credit is
+// tall. Such a page holds that room from 860px in the plate's column. Below 860px it holds it where it
 // goes on with the part: the room of a bird's plate in its column,
 // which is enough for a credit that is nowhere narrower than on a screen 320px wide. Some of a credit's
 // words follow the language and take more lines in one than in another, so the narrowest credit
 // there is, on a screen 320px wide, is also held to its room in every language of the site.
 
-/** A visitor who has chosen the plates, and the file of credits held back until `arrive()` lets it go. */
+/**
+ * A visitor who has chosen the plates, and the file of credits held back until `arrive()` lets it go: past the
+ * three seconds a page waits for it, so that the page is shown without its credit.
+ */
 async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL: string) {
   const { hostname } = new URL(baseURL)
   const cookie = (name: string, value: string) => context.addCookies([{ name, value, domain: hostname, path: '/wingsearch' }])
@@ -1758,6 +1763,11 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
     await expect(plate.locator('figcaption')).toBeEmpty()
     await expect(plate.locator('img')).toHaveCount(0)
     await expect.poll(() => file.held, 'the page has asked for the file of credits').toBe(true)
+    // A page waits for its credit as long as it waits for anything, and then shows what it has: from there on it
+    // holds the credit's room, and what the test reads is what a visitor sees before the credit comes.
+    await expect(page.locator('.card-page.arriving'), 'the page shows itself without its credit once its limit has run out')
+      .toHaveCount(0, { timeout: 15_000 })
+    await expect(page.locator('.card-page.credit-late'), 'and says that its credit was late').toHaveCount(1)
     await page.evaluate(() => document.fonts.ready)
     await twoFrames(page)
   }
@@ -1799,7 +1809,8 @@ for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
     // 20 s for the one load and the credit's arrival, and a second a look, of which each width has two. On
     // 7 Dec 2026 a bird took 3 to 5 s on a busy machine; a load took 1.5 s there and a window made another size
     // 0.1 s. In the workflow the test of all the birds took 0.9 to 1.6 times what it took on that machine.
-    test.setTimeout(20_000 + looks.length * 2 * 1_000)
+    // Since 13 Dec 2026 a bird takes three seconds more: the page waits that long for its credit before it shows itself.
+    test.setTimeout(25_000 + looks.length * 2 * 1_000)
     expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
     const { sheet, without, arrives } = await plateWithLateCredit(page, context, baseURL)
     type Sheet = Awaited<ReturnType<typeof sheet>>
@@ -1855,10 +1866,11 @@ for (const [n, { id, name, hummingbird }] of WITH_PLATE.entries()) {
 // The file of credits is fetched once a visit, so a visit has one credit that arrives late: that of
 // the bird whose page it loads. A test loads one of its birds, another from language to language,
 // and looks at its page before the credit and after it. The page then goes on to every other bird of
-// the test (e2e/open-page.ts), where the credit is there with the page. Of those the test holds what
-// decides whether anything would have moved: the room is the room the loaded page held while its
-// credit was still to come, the credit's lines end inside it, and the credit's box is exactly as
-// tall as it, so that what stands under the credit stands where it stood under the empty room.
+// the test (e2e/open-page.ts), where the credit is there with the page, so that the page holds no room
+// for it. Of those the test holds what decides whether anything would move on a page that is shown
+// without its credit: the credit's lines are no taller than the room the loaded page held while its
+// credit was still to come. And it holds what such a page is: no room held, and the credit's box as
+// tall as its lines.
 const PLATES_A_TEST = 20
 for (const [n, language] of OTHER_LANGUAGES.entries()) {
   for (let first = 0; first < WITH_PLATE.length; first += PLATES_A_TEST) {
@@ -1870,8 +1882,9 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
       // 20 s for the one load and the credit's arrival, and 2 s a bird. On 7 and 8 Dec 2026 a test of twenty birds
       // took 7 to 12 s on a busy machine; a load took 1.5 s there and a page that goes on to the next bird half a second
       // with what is waited for. In the workflow the test of every language took 0.9 to 1.4 times what it took on
-      // that machine, while it was one test.
-      test.setTimeout(20_000 + birds.length * 2_000)
+      // that machine, while it was one test. Since 13 Dec 2026 the loaded page takes three seconds more: it waits
+      // that long for its credit before it shows itself.
+      test.setTimeout(25_000 + birds.length * 2_000)
       // The tests of the widths are a test a bird, and would be none without a bird.
       expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
       const { sheet, withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
@@ -1884,14 +1897,16 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
       // Every bird of the test is looked at before the test says what it found, so that it names them all.
       expect.soft(after.parts, `${late}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       const found: string[] = []
-      const inRoom = (at: string, credit: typeof after) => {
-        if (credit.room !== before.room)
-          found.push(`${at}: a room of ${credit.room}px, where a page holds ${before.room}px before its credit comes`)
-        else if (credit.lines > credit.room + 0.5 || credit.tall !== credit.room)
-          found.push(`${at}: a credit ${credit.lines}px tall, in a box ${credit.tall}px tall, in a room of ${credit.room}px`)
+      const inRoom = (at: string, credit: typeof after, shownWithout = false) => {
+        // The page that was shown without its credit holds the room; a page that is shown with it holds none.
+        const room = shownWithout ? before.room : 0
+        if (credit.room !== room)
+          found.push(`${at}: a room of ${credit.room}px, where a page holds ${before.room}px before its credit comes and none under a credit it is shown with`)
+        else if (credit.lines > before.room + 0.5 || Math.abs(credit.tall - Math.max(credit.lines, room)) > 0.5)
+          found.push(`${at}: a credit ${credit.lines}px tall, in a box ${credit.tall}px tall, in a room of ${credit.room}px, where a page holds ${before.room}px before its credit comes`)
         if (!credit.apart) found.push(`${at}: the plate, its credit and the part do not stand clear of each other`)
       }
-      inRoom(late, after)
+      inRoom(late, after, true)
       for (const { id, name, slug } of birds.filter(bird => bird !== loaded)) {
         await goOnTo(page, id, { plate: true })
         await expect(side(page).locator(`[id^="p-${slug}-"]`).first(), `${name}: the part is this bird’s`).toBeAttached()
@@ -1900,7 +1915,7 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
         await twoFrames(page)
         inRoom(`${name} at 320px in ${language}`, await sheet())
       }
-      expect(found, 'credits that are not inside the room held for them, so that what is under them stands lower').toEqual([])
+      expect(found, 'credits that are taller than the room a page holds for them before they come, or pages that hold another room').toEqual([])
     })
   }
 }
@@ -1920,9 +1935,11 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
 //   links is: how tall the part is, is in the file. It is the last part of the sheet, so nothing
 //   has to move for it. Every element that was drawn before the part came is compared with itself
 //   after: none may be at another place or of another width, and none shorter. What may be taller
-//   is the sheet with its container "Bird", which end later, and under 860px the plate with its credit, whose room the page
-//   holds once the part is under it (the last rules of bird-card-detail.component.scss): empty
-//   paper under the credit's lines. And the browser may report no layout shift inside the page.
+//   is the sheet with its container "Bird", which end later, and under 860px the plate with its credit on a page that
+//   had to be shown before the credit came, whose room the page holds once the part is under it (the last rules of
+//   bird-card-detail.component.scss). What may be shorter is the plate with its credit from 860px, on a page
+//   that was shown with its credit: the plate's column held the credit's room while nothing stood under the
+//   plate, and gives it up once the part does. And the browser may report no layout shift inside the page.
 //
 // The third moment, a plate's credit that arrives after the page is shown with the part, is the
 // test above this section.
@@ -2077,10 +2094,14 @@ test('when the part arrives after its page is shown, nothing that was drawn is a
     const now = new Map(after.map(place => [place.element, place]))
     const say = (was: Place, is: Place) => `${was.what}: ${was.x},${was.y} ${was.width}x${was.height} -> ${is.x},${is.y} ${is.width}x${is.height}`
     const changed = before.filter(was => now.has(was.element)).map(was => ({ was, is: now.get(was.element) }))
-    const elsewhere = changed.filter(({ was, is }) => was.x !== is.x || was.y !== is.y || was.width !== is.width || is.height < was.height)
+    // From 860px the plate with its credit may end sooner: its column held the room of the longest credit while nothing
+    // stood under the plate, and a page that was shown with its credit gives that room up once the part stands there.
+    const givesRoomUp = (kind: Place['kind']) => kind === 'plate' && plate && width >= 860
+    const elsewhere = changed.filter(({ was, is }) => was.x !== is.x || was.y !== is.y || was.width !== is.width
+      || (is.height < was.height && !givesRoomUp(was.kind)))
     expect(elsewhere.map(({ was, is }) => say(was, is)), `${at}: what is at another place, or smaller, since the part came`).toEqual([])
     // What ends later: the sheet and its container "Bird", which the part is the last thing of, and under 860px the
-    // plate with its credit, for the room held under it.
+    // plate with its credit on a page that had to be shown before its credit came, for the room held under it.
     const taller = changed.filter(({ was, is }) => is.height > was.height)
     const may = (kind: Place['kind']) => kind === 'sheet' || kind === 'box' || (kind === 'plate' && plate && width < 860)
     expect(taller.filter(({ was }) => !may(was.kind)).map(({ was, is }) => say(was, is)), `${at}: what is taller since the part came`).toEqual([])
