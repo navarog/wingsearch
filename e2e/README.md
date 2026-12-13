@@ -1918,12 +1918,14 @@ the three tiles of the beaks,
 the bonus cards field,
 the language's button,
 the tiles of the expansions and of the promo packs.
-**The chips of what is set are stops after the filters, at the head of the list.**
+**The chips of what is set are stops after the Reset of the row under the search row, before the filters.**
 One test sets a food and a step by the keyboard and holds Tab to reaching a chip for each,
 whole and in sight,
 with the ring of the form's own controls,
-after the Reset at the foot of the filters beside the list,
-and after the Reset of the row under the search row once the list is shown again where the filters stood in its place;
+after the Reset of the row under the search row:
+back up from the filters beside the list,
+and once the list is shown again where the filters stood in its place;
+after the chips Tab goes on into the filters where they stand beside the list;
 Enter on the first chip takes its filter off and leaves the keyboard on the chip that stands in its place,
 and Space on the last hands the keyboard to the button that shows the filters.
 **The counts between a phone's width and a desk's** are walked at six widths from 600 to 720px,
@@ -3361,7 +3363,8 @@ Two tests are about where the row stands:
 it is in the flow at every width,
 begins the list's column and is as wide as it,
 and the first card goes down by the row's height when the chips appear,
-on the wide screen as on the phone;
+on the wide screen as on the phone,
+and from 1080px of window by the 20px more that the list keeps above its first row only while something stands above it;
 and twelve chips,
 typed with the filters shown,
 take more than one line and end above the cards instead of on them:
@@ -3370,7 +3373,8 @@ and once the filters are hidden where they stand in the list's place,
 where neither the row nor the cards are drawn while they are shown.
 Two more are the row and the list under it,
 at the project's size and at 900px wide:
-with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear;
+with the filters hidden the row begins the list's column and the first card goes down by the row's height when chips appear,
+and from 1080px by those 20px more;
 with the filters shown twelve chips stand over the list beside the filters at 1280px,
 and where the filters stand in the list's place neither the row nor the list is drawn until they are hidden;
 in both,
@@ -3437,7 +3441,9 @@ with each of those sentences and one of sixteen chips,
 and then with the filters open,
 it has to end above the row,
 and take a press at its middle and just inside each end.
-A fourth (from 850px) holds the doors to where they were before the first chip appeared, and the first card to being lower by the row of chips and no further.
+A fourth (from 850px) holds the doors to where they were before the first chip appeared,
+and the first card to being lower by the row of chips and no further,
+which from 1080px is the row and the 20px the list keeps under it.
 
 [chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips and the doors of the band: "Cards", the daily puzzle's, and before it the rules question page's while the site has it.
 The chips and the list follow one another in the flow, and the doors are in another part of the page, at its head.
@@ -3479,6 +3485,7 @@ nothing slides on the filters or above the list,
 and the list ends where it began,
 by its place on the page,
 because the page is brought to the row with the count when the filters open in the list's place.
+The list's box starts 12px under the row with the count, and its first row 20px under that, or from 1080px of window at the box's own top, which is the line the filters' box begins on.
 Until the filters had a frame of their own they were a panel that kept a room under itself from 850px,
 which slid with the panel,
 and the tests held the list to going with the panel both ways;
@@ -3727,7 +3734,9 @@ A card that Tab comes to after a scroll, through two rows of cards and back by S
 The row under the search row holds exactly the button that shows and hides the filters,
 the count of cards as the page's one `h1`,
 which is the sum of the three counts of kinds and is told politely when it changes,
-and Reset.
+Reset,
+and after it the element of the chips of what is set,
+which draws no box while nothing is set.
 From 1080px the filters are a sidebar 320px wide at the list's left,
 open when the page opens,
 with Reset alone in its foot;
@@ -3832,8 +3841,8 @@ one end may stay open,
 and the line under the fields says what is wrong with what was typed,
 with a button that swaps two numbers.
 Reset takes everything off but the expansions and the promo packs, and the line under "Expansions" says so.
-What is set is a chip for each set filter under the row with the count,
-at the head of the list's column,
+What is set is a chip for each set filter in the row with the count,
+after Reset,
 with their number on the button that shows the filters,
 which a screen reader is told as "3 set",
 through ten states;
@@ -3845,9 +3854,11 @@ and no chip is drawn while the filters stand in the list's place,
 where the number stays on the button.
 **A filter that is set moves no control**:
 beside the list,
-with seven chips in the list's column,
+with seven chips in the row,
 every tile,
-step and pill stands where it stood and the row with the count is as tall;
+step and pill stands where it stood,
+the row with the count is as tall,
+the chips are one line and the first card begins where it began;
 on a phone 320px wide the number stands on the button's corner,
 inside the window,
 and the row is as tall as without it;
@@ -3877,6 +3888,59 @@ a typed range of wingspan that drops the flightless birds,
 a Reset that switches an expansion off,
 a typed number in what the count is told,
 and a range of steps of an address of before read without its last number.
+
+[filters-row.spec.ts](filters-row.spec.ts) is about the chips of what is set as one line of the row with the count, and about the line the list's first row begins on.
+Every test opens the page by an address that sets the filters,
+with a language kept,
+so that no first visit's line stands above the list:
+no filter,
+one chip (no promo pack),
+eight and twelve chips that leave cards in the list,
+and twelve chips of tiles,
+which Reset takes off.
+At 1080,
+1280,
+1440 and 1920px of window,
+in the desktop project,
+the row is as tall and the first card begins at one place with each of them,
+with the filters shown and with them hidden,
+and with the filters shown the first card begins on the line the filters' box begins on,
+to half a pixel.
+At 1280px the chips stand in one line after Reset,
+Reset is whole in the window,
+nothing lies over it and a press takes every chip of the tiles off;
+no tile,
+step,
+pill or field of the filters stands at another place with twelve chips than with none;
+Tab from Reset goes through the chips in their order,
+each whole in what the rail shows with the keyboard on it,
+and Enter and Space take a filter off and hand the keyboard on;
+a chip that the keyboard comes to from 1200px down the list is brought into the window under the search row;
+the wheel over the rail moves the rail,
+with the page where it was,
+until the rail is at its end,
+and then the page;
+and an end of the rail says that it fades,
+by its class and by its mask,
+exactly while more chips stand beyond it,
+which the test reads from the pixels of that end as well and holds chip by chip as chips are removed.
+A test for each language of `i18n/languages.json` sets the bonus card whose name is the longest in that language,
+by the build's own files,
+among eight chips,
+and holds the row to one line,
+Reset to its press and the widest chip to being whole in view under the keyboard.
+At 900px the chips stand in the row and the first card where it stands with none.
+On phones 390,
+360 and 320px wide,
+in the phone project,
+the rail draws no box with nothing set,
+is one line right under the row's three things with one chip and with eight,
+with the first card at one place for both,
+lower than with none by that line;
+every chip takes a tap at its middle and just inside each end once it is brought into view;
+with the open filters in the list's place no chip is drawn;
+and a finger that goes sideways over the chips moves the rail and one that goes up moves the page (touches sent through the browser's debugging interface).
+The file is red on a build from before the chips stood in the row, and on a build whose rail may wrap, or whose list keeps its 20px above the first row beside the filters.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,

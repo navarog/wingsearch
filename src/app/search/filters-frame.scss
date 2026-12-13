@@ -185,6 +185,18 @@
     margin-bottom: var(--ws-s3);
 }
 
+// The chips of what is set stand in the row, after Reset: one line of them, a rail that moves
+// sideways where they are wider than it (filter-chips.component.scss), so the row is as tall and
+// the list begins as far down with one filter set as with many. In a window narrower than 700px
+// no whole chip is sure of room beside the row's three things: there the rail is a line of its
+// own right under them, as wide as the row. It takes no room while nothing is set: the element
+// draws no box then. (The rail is larger than its chips by their ring, 6px, on every side, and
+// takes that much less room: the line is as wide as the row and those 6px at either end.)
+.found app-filter-chips {
+    flex: none;
+    width: calc(100% + 12px);
+}
+
 .count {
     margin: 0;
     color: var(--ws-ink);
@@ -359,6 +371,11 @@
     .lay.is-open .results {
         display: none;
     }
+
+    // Nor are the chips of what is set, in the row above: each group's head says what is set.
+    .found.filters-open app-filter-chips {
+        display: none;
+    }
 }
 
 // On the narrowest phones the page keeps less room at its sides, so that the form inside the
@@ -389,6 +406,23 @@
     .wrap {
         --frame-side: 20px;
         padding-top: var(--ws-s4);
+    }
+
+    // From here the rail of chips stands in the row itself, right of Reset, and takes what the
+    // row's three things leave: they keep their size, and Reset never leaves the row.
+    .found {
+        flex-wrap: nowrap;
+
+        > .btn,
+        > .count,
+        > .textbtn {
+            flex: none;
+        }
+
+        app-filter-chips {
+            flex: 1 1 0;
+            width: auto;
+        }
     }
 }
 
@@ -440,6 +474,16 @@
         &.is-held {
             overscroll-behavior: contain;
         }
+    }
+
+    // From here the first row of cards begins on the line the filters' box begins on, with the
+    // filters shown and with them hidden: the list keeps no room above its first row, which
+    // display.component.scss reads from here. Not while something stands above the list in its
+    // column (the chips of a search read as a sentence, a first visit's line): under that the
+    // list keeps its room, as in a narrower window. Those two are drawn by parts of their own,
+    // which this component's styles do not reach, so the rule begins at the form.
+    ::ng-deep app-search .results > .below-panel:not(:has(.understood, .first-visit)) + app-display {
+        --above-first-row: 0px;
     }
 
     // The list is beside the filters and needs no button to be shown.

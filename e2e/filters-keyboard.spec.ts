@@ -121,11 +121,10 @@ const OPEN: State = ['aria-expanded', /^(true|false)$/]
 /** A field of a range says whether what it holds is a number. */
 const A_NUMBER: State = ['aria-invalid', /^(true|false)$/]
 
-/** The search row, the row under it, the filters, and the list's column: where a control can be held to standing. */
+/** The search row, the row under it and the filters: where a control can be held to standing. */
 const ROW = 'app-search .fieldrow'
 const UNDER = 'app-search .found'
 const FILTERS = 'app-search aside.filters'
-const LIST = 'app-search section.results'
 
 /** Whether the filters stand beside the list in this window, where they are open when the page opens, or in the list's place. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
@@ -138,9 +137,9 @@ type Control = { name: string, at: Locator, state: State, field?: boolean, withi
  * them while the site has that filter (src/app/store/fan-art-filter.ts), and no test here names how
  * many controls there are: a build with the flag set is held to its own form by the same tests.
  *
- * `set` is what the chips of the filters that are set say, in their order: the chips stand at the
- * head of the list's column, which follows the filters, and are stops while they are drawn, which
- * they are not while the open filters stand in the list's place.
+ * `set` is what the chips of the filters that are set say, in their order: the chips stand in the
+ * row under the search row, after its Reset and before the filters, and are stops while they are
+ * drawn, which they are not while the open filters stand in the list's place.
  *
  * The button that clears the search field and the cross of a range are not in the list: each is
  * there only while its field holds something, and the tests that type hold each to being the stop
@@ -159,6 +158,7 @@ function controls(page: Page, set: string[] = []): Control[] {
     { name: 'the search field', at: searchField(page), state: null, within: ROW },
     { name: 'the button that shows and hides the filters', at: filtersButton(page), state: OPEN, within: UNDER },
     { name: 'Reset, in the row under the search row', at: rowReset(page), state: null, within: UNDER },
+    ...set.map(says => ({ name: `the chip of ${says}`, at: chip(page, says), state: null, within: UNDER })),
     ...inFilters([
       ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: counting(page, of), state: PRESSED })),
       ...tilesOf([...FOODS, ...NESTS, ...POWERS]),
@@ -178,7 +178,6 @@ function controls(page: Page, set: string[] = []): Control[] {
       ...(beside(page) ? [] : [{ name: 'the button that shows the list again', at: showCards(page), state: null }]),
       { name: 'Reset', at: reset(page), state: null },
     ]),
-    ...set.map(says => ({ name: `the chip of ${says}`, at: chip(page, says), state: null, within: LIST })),
   ]
 }
 
@@ -322,15 +321,14 @@ for (const { name } of VISITS) {
         expect(hidden, 'controls that were not whole and in sight with the keyboard on them, and what hid each').toEqual([])
       })
 
-    // A filter that is set has a chip at the head of the list's column, under the row with the
-    // count of cards. The list follows the filters in the order of the screen: where the filters
-    // stand open beside the list the chips are the stops after the Reset at the filters' foot, and
-    // where the filters are closed they are the stops after the Reset of the row. They are not
-    // drawn, as the list is not, while the open filters stand in the list's place, where the head
-    // of each group says what it has set. A chip that is pressed is gone with its filter, and the
-    // keyboard goes to the chip that stands in its place, or with none left to the button that
-    // shows the filters.
-    test('Tab reaches a chip for each filter that is set, at the head of the list, and a chip that is pressed hands the keyboard on',
+    // A filter that is set has a chip in the row with the count of cards, after the row's Reset (in
+    // a window narrower than 700px in a line right under the row's three things). In the order of
+    // the screen the chips are the stops after that Reset, with the filters open beside the list
+    // and with them closed, and the filters or the list follow them. They are not drawn while the
+    // open filters stand in the list's place, where the head of each group says what it has set. A
+    // chip that is pressed is gone with its filter, and the keyboard goes to the chip that stands
+    // in its place, or with none left to the button that shows the filters.
+    test('Tab reaches a chip for each filter that is set, in the row after its Reset, and a chip that is pressed hands the keyboard on',
       async ({ page }) => {
         await visit(page)
         await openWithKeys(page)
@@ -354,23 +352,28 @@ for (const { name } of VISITS) {
           await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
           await expect(filtersButton(page)).toBeFocused()
         }
-        // The stop before the first chip: the last control of the filters where they are open, and
-        // the Reset of the row under the search row where they are closed.
+        // The stop before the first chip is the Reset of the row under the search row, with the
+        // filters open beside the list and with them closed.
         const all = controls(page, set)
-        const chips = all.slice(-set.length)
-        const before = all.find(({ name: what }) => what === (beside(page) ? 'Reset' : 'Reset, in the row under the search row'))
-        await tabTo(page, before.at)
+        const chips = all.filter(({ name: what }) => what.startsWith('the chip of '))
+        expect(chips.length, 'a stop for each chip').toBe(set.length)
+        const before = all.find(({ name: what }) => what === 'Reset, in the row under the search row')
+        expect(all.indexOf(chips[0]), 'the first chip is the stop after that Reset').toBe(all.indexOf(before) + 1)
+        // Beside the list the keyboard is in the filters, which follow the row: back up to its Reset.
+        await tabTo(page, before.at, beside(page) ? 'Shift+Tab' : 'Tab')
         expect(await walk(page, [before, ...chips]), 'stops that were not whole and in sight with the keyboard on them, and what hid each').toEqual([])
         // The keyboard is on the last chip. Each shows it by the ring of the form's own controls.
         await showsTheKeyboard(page, chips[1])
         await page.keyboard.press('Shift+Tab')
         await expect(chips[0].at).toBeFocused()
         await showsTheKeyboard(page, chips[0])
-        // After the chips comes what stands under them.
+        // After the chips comes what stands under the row: the filters where they are open beside
+        // the list, and the list otherwise.
         await page.keyboard.press('Tab')
         await page.keyboard.press('Tab')
-        expect(await page.evaluate(() => !document.activeElement.closest('app-search .found, app-search aside.filters, app-search app-filter-chips')),
-          'the stop after the chips is outside the row under the search row, the filters and the chips').toBe(true)
+        expect(await page.evaluate(() => [!!document.activeElement.closest('app-search .found'), !!document.activeElement.closest('app-search aside.filters')]),
+          'the stop after the chips is outside the row under the search row: in the filters where they stand beside the list, and under both otherwise')
+          .toEqual([false, beside(page)])
 
         await tabTo(page, chips[0].at, 'Shift+Tab')
         await page.keyboard.press('Enter')
@@ -975,11 +978,10 @@ for (const { name } of VISITS) {
       })
     }
 
-    // A filter that a group has set has a chip at the head of the list, and a press on the chip
-    // takes the filter off, whichever group it is of. The list follows the filters, so beside the
-    // list the chip is the stop after the Reset at the filters' foot. The chip is not drawn while
-    // the filters stand in the list's place: there the button at the foot of the filters shows the
-    // list first, and the chip is the stop after the Reset of the row under the search row.
+    // A filter that a group has set has a chip in the row with the count of cards, and a press on
+    // the chip takes the filter off, whichever group it is of. The chip is the stop after the Reset
+    // of that row, which stands before the filters. The chip is not drawn while the filters stand
+    // in the list's place: there the button at the foot of the filters shows the list first.
     // One test a group, and one for Reset: Tab goes through the whole form on its way from a tile to its chip.
     // The first tile of a group, what the head of the group says with that tile on, and what its chip says.
     const SET: [first: string, of: Group, head: string, says: string][] = [
@@ -1005,9 +1007,10 @@ for (const { name } of VISITS) {
           await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
           await expect(filtersButton(page)).toBeFocused()
         }
-        await tabTo(page, beside(page) ? reset(page) : rowReset(page))
+        // The chip stands in the row, after its Reset: beside the list that is back up from the filters.
+        await tabTo(page, rowReset(page), beside(page) ? 'Shift+Tab' : 'Tab')
         await page.keyboard.press('Tab')
-        await expect(chip(page, says), `the chip of ${first} is the stop after Reset`).toBeFocused()
+        await expect(chip(page, says), `the chip of ${first} is the stop after the row's Reset`).toBeFocused()
         await page.keyboard.press(index % 2 ? 'Space' : 'Enter')
         await expect.poll(() => counts(page), `the chip of ${first}: the whole list again`).toEqual(everything)
         // The chip is gone with the filter, and with no chip left the keyboard is on the button that shows the filters.

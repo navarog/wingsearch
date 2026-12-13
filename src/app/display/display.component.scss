@@ -1,6 +1,8 @@
 // The room between the top of the list's box and its first row: the grid's margin, and where the
-// list's fill begins.
-$above-first-row: 20px;
+// list's fill begins. Whatever lays the list out can say another room (`--above-first-row`): the
+// search form says none from the width at which the filters can stand beside the list, so that
+// the first row begins on the line the filters' box begins on (filters-frame.scss).
+$above-first-row: var(--above-first-row, 20px);
 
 // What a press opens: the card and, on a narrow screen, its name under it. The element is a
 // `mat-card` and takes nothing of Material's look: no fill, no shadow and no padding of its own.

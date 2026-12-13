@@ -5,15 +5,55 @@
     display: contents;
 }
 
-// The chips stand under the row with the count of cards, at the head of the list's column: as many
-// lines of them as there are, with the list after them.
+// The chips stand in the row with the count of cards, in one line whatever their number: a rail,
+// which is this element while it holds a chip. Where the chips are wider than the rail it moves
+// sideways, under a finger and by the wheel, and draws no scroll bar. The row says how wide the
+// rail is (filters-frame.scss).
+$ring: 6px;   // What a chip's ring takes round the chip: 3px of line, 2px off, and one to spare.
+$fade: 24px;  // How far in from an end of the rail the chips fade while more stand beyond it.
+
+:host(.rail) {
+    display: block;
+    box-sizing: border-box;
+    min-width: 0;
+    // A box that scrolls cuts what is drawn outside it. So the rail is larger than its chips by
+    // their ring on every side, and takes that much less of the row: a chip stands where it would
+    // stand without the rail, and the row is as tall with chips as without.
+    margin: -$ring;
+    padding: $ring;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    // A chip that takes the keyboard is brought into view clear of a faded end, with its ring.
+    scroll-padding-inline: $fade + $ring;
+    // A chip is never wider than the rail shows whole (below).
+    container-type: inline-size;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+// An end of the rail fades to nothing exactly while more chips stand beyond it: the component says
+// at which end (filter-chips.component.ts).
+:host(.rail.more-before) {
+    mask-image: linear-gradient(to right, transparent, #000 $fade);
+}
+
+:host(.rail.more-after) {
+    mask-image: linear-gradient(to left, transparent, #000 $fade);
+}
+
+:host(.rail.more-before.more-after) {
+    mask-image: linear-gradient(to right, transparent, #000 $fade, #000 calc(100% - #{$fade}), transparent);
+}
+
 .set {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 6px var(--ws-s2);
-    min-width: 0;
-    margin-bottom: var(--ws-s3);
+    gap: var(--ws-s2);
+    width: max-content;
 }
 
 .tag {
@@ -21,7 +61,10 @@
     align-items: center;
     gap: 6px;
     box-sizing: border-box;
-    max-width: 100%;
+    flex: none;
+    // No wider than the rail shows whole between its two faded ends: longer words end in an
+    // ellipsis, and the chip's name for a screen reader has them whole.
+    max-width: calc(100cqw - #{2 * $fade});
     min-height: 44px;
     margin: 0;
     padding: 0 var(--ws-s2) 0 var(--ws-s3);
@@ -32,6 +75,7 @@
     font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
     letter-spacing: normal;
     text-align: left;
+    white-space: nowrap;
     cursor: pointer;
 
     img {
@@ -61,7 +105,8 @@
 
 .tag-words {
     min-width: 0;
-    overflow-wrap: anywhere;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 // The sheet has a word in small letters or as a card prints it. A chip begins with a capital:
