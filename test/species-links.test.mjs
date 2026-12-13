@@ -148,6 +148,56 @@ test('a hand decision may stand for the Wikipedia link alone', () => {
     assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
 })
 
+// A language's file is made by one rule from what is committed beside the script: the matches of
+// ebird-match.json, the titles of wikidata.json and the guide's pages. So a language that joins the
+// site gets its file without the taxonomy and without a request (`--from-record`), and until
+// wikidata.json is refreshed with its Wikipedia it links the English article, labelled as English.
+// The rule is written here a second time, so that every file is held to it where there is no Python.
+const wikidata = json('scripts/species/wikidata.json').items
+const appLanguages = (() => {
+  const table = /^APP_LANGUAGES = \{([^}]*)\}/m.exec(read('scripts/species/species-links.py'))
+  assert.ok(table, 'APP_LANGUAGES was not found in the script')
+  return Object.fromEntries([...table[1].matchAll(/'([^']+)':\s*'([^']+)'/g)].map(([, language, wiki]) => [language, wiki]))
+})()
+const slug = name => name.replace(/[’'.]/g, '').replaceAll(' ', '_')
+const byTheRule = wiki => {
+  const file = {}
+  for (const sci of Object.keys(matched).sort()) {
+    const card = matched[sci]
+    const entry = {}
+    if (card.code) entry.e = card.code
+    if (card.code && guidePages.has(slug(card.ebirdName).toLowerCase())) entry.a = slug(card.ebirdName)
+    const titles = card.wikidata ? wikidata[card.wikidata].wiki : {}
+    if (wiki in titles) entry.w = titles[wiki]
+    else if ('en' in titles) entry.en = titles.en
+    if (Object.keys(entry).length) file[sci] = entry
+  }
+  return `${JSON.stringify(file)}\n`
+}
+
+test('the script knows every language of the site, each with its Wikipedia', () => {
+  assert.deepEqual(Object.keys(appLanguages).sort(), json('i18n/languages.json').map(language => language.code).sort(),
+    'APP_LANGUAGES of scripts/species/species-links.py and i18n/languages.json')
+  for (const [language, wiki] of Object.entries(appLanguages))
+    assert.match(wiki, /^[a-z]{2,3}$/, `${language}: a Wikipedia is named by its code`)
+})
+
+test('every language\'s file is what the committed record gives, byte for byte', () => {
+  for (const [language, wiki] of Object.entries(appLanguages))
+    assert.equal(read('src/assets/data/species', `${language}.json`), byTheRule(wiki),
+      `src/assets/data/species/${language}.json: run scripts/species/species-links.py --from-record ${language}`)
+})
+
+test('a language whose Wikipedia the committed titles lack links the English article, and says so', () => {
+  const has = wiki => Object.values(wikidata).some(item => wiki in item.wiki)
+  for (const [language, wiki] of Object.entries(appLanguages)) {
+    const entries = Object.values(files[language])
+    if (has(wiki)) assert.ok(entries.some(entry => entry.w), `${language}: no article of its own Wikipedia`)
+    else assert.ok(entries.every(entry => entry.w === undefined) && entries.some(entry => entry.en),
+      `${language}: wikidata.json has no title of ${wiki}.wikipedia.org, so every article is the English one, under "en"`)
+  }
+})
+
 const taxonomyPath = process.env.EBIRD_TAXONOMY
 test('every code is a species in the taxonomy the mapping was built from', { skip: !taxonomyPath && 'EBIRD_TAXONOMY not set' }, () => {
   assert.ok(existsSync(taxonomyPath), taxonomyPath)
@@ -227,4 +277,32 @@ test('--user-agent lets the script past that check', { skip: !hasPython && `need
   assert.notEqual(run.code, 0)
   assert.match(run.stderr, /not an eBird taxonomy CSV/)
   assert.deepEqual(run.connections, [])
+})
+
+test('--from-record makes the files from what is committed: no taxonomy is read, no request is made, nothing is written', { skip: !hasPython && `needs ${python}` }, async () => {
+  const before = Object.keys(appLanguages).map(language => read('src/assets/data/species', `${language}.json`))
+  const record = read('scripts/species/ebird-match.json')
+  const run = await runOffline(['--from-record', '--check'])
+  assert.equal(run.code, 0, run.stdout + run.stderr)
+  assert.deepEqual(run.connections, [], 'the script made a request')
+  for (const language of Object.keys(appLanguages))
+    assert.ok(run.stdout.includes(`species/${language}.json: as the record gives it`), `${language}: ${run.stdout}`)
+  assert.deepEqual(Object.keys(appLanguages).map(language => read('src/assets/data/species', `${language}.json`)), before)
+  assert.equal(read('scripts/species/ebird-match.json'), record, 'the record was written')
+})
+
+test('--from-record goes with no taxonomy and no fetch, and names a language the script does not know', { skip: !hasPython && `needs ${python}` }, async () => {
+  for (const extra of [['--taxonomy', 'package.json'], ['--fetch-wikidata', '--user-agent', 'test/1.0 (contact: me@example.org)']]) {
+    const run = await runOffline(['--from-record', ...extra])
+    assert.notEqual(run.code, 0, run.stdout)
+    assert.match(run.stderr, /--from-record reads no taxonomy and makes no request/)
+    assert.deepEqual(run.connections, [])
+  }
+  const unknown = await runOffline(['--from-record', 'xx', '--check'])
+  assert.equal(unknown.code, 2, unknown.stdout + unknown.stderr)
+  assert.match(unknown.stderr, /not in APP_LANGUAGES: xx/)
+  // Without either way of making the files the script says what it needs.
+  const neither = await runOffline([])
+  assert.notEqual(neither.code, 0)
+  assert.match(neither.stderr, /--taxonomy <eBird taxonomy CSV> is needed, or --from-record/)
 })

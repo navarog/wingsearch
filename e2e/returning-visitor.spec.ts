@@ -3,6 +3,7 @@ import { Cookie } from '@playwright/test'
 import { LIVE, counted, kept, leave } from './count-stand-in'
 import { ZONE, guess, openDaily, rows, stored, wrongGuesses } from './daily'
 import { birdCount, expect, test, tiles } from './fixtures'
+import { workbooksAlone } from './workbook-only'
 
 // A visitor who comes back with what the site left in their browser while it asked a cookie
 // question and used Google Analytics (until December 2026): the answer to the question, in the
@@ -43,6 +44,9 @@ for (const answer of ['granted', 'denied', '1'])
   test(`a visitor who comes back with the answer "${answer}" and Google's cookies: one load removes both, and what they chose stands and is shown`, async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { more: ZONE })
     const { page, context } = told
+    // The language they chose is German, for its code: the count of birds is read from the tile that
+    // says "birds", which the workbook's German leaves in English.
+    await workbooksAlone(context, 'de')
     // A game of Birdle from an earlier visit: one guess made.
     await openDaily(page)
     await guess(page, wrongGuesses(1)[0])

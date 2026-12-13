@@ -107,6 +107,9 @@ each with Google's `unicode-range`, so a browser downloads only the subsets whos
 page sets. Jost has three subsets (latin, latin-ext, cyrillic), Pangolin five (those and
 vietnamese, cyrillic-ext), Open Sans ten (those five and greek, greek-ext, hebrew, math, symbols).
 Jost has a fourth here, `ukrainian`, which is the site's own and not Google's.
+Jost and Pangolin have no Greek letter, and neither has Cardenio Modern: each of the three has a face
+more, for Google's `greek` range, which is Open Sans' Greek file of that style (no file is added;
+the head of `src/_fonts.scss` says how the face is declared).
 The ranges are Google's, read from the production build of the site as it was. For three subsets
 (latin-ext, math, symbols) Google's range is a few code points wider than the range in the
 package's own stylesheet, which is why the packages' stylesheets are not used.
@@ -326,7 +329,10 @@ says whether the file in the repository is the one it makes. Neither makes a req
 language and fails on a character that no font the site serves for that language holds. It names
 the character, the file the text is in and the command to run. A text that loses a character
 leaves the character in the file until the file is next made; the test says so in a remark and
-does not fail.
+does not fail. One kind of character passes without a glyph: one that a row of the interface
+keeps from its English text and that stands nowhere else in the language's file (the heart of
+the footer's line). The English page shows it from a font of the device, and so does the page of
+the language; the test says in a remark which characters those are.
 
 **How a page comes by the font** is the second part of `src/_fonts.scss`:
 

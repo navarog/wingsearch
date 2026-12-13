@@ -4,7 +4,9 @@ import { BrowserContext, Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { at, birdNamed, cardsDoor, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
 import { test, expect, tiles, languageButton, languageName, openFilters, pressesMissed } from './fixtures'
+import { firstWith } from './languages-today'
 import { manyLanguages, withLanguages } from './made-up-languages'
+import { workbookFile } from './workbook-only'
 
 // A first visit that does not start on the list. The site shows a browser's language by itself
 // where the language has shipped with a printed edition behind it, and says so in one line with
@@ -16,10 +18,13 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // list is seen in that page view. A choice that is kept and a language the address names are
 // followed on every page.
 //
-// Of the site's own languages none but English has shipped, so these tests show the build with a
-// list of their own (made-up-languages.ts): German shipped, which has an edition behind it, and
-// Arabic shipped as a machine translation, which is offered and never shown by itself. The list's
-// own first visit is first-visit.spec.ts.
+// Which of the site's own languages has shipped changes a language at a time, so these tests show
+// the build with a list of their own (made-up-languages.ts): German shipped, which has an edition
+// behind it, and Arabic shipped as a machine translation, which is offered and never shown by
+// itself. That list answers German's file as German's workbook alone has it (workbook-only.ts), so
+// the German names these tests expect are read the same way. The build as it is has tests of its
+// own, made from what test/languages-today.json says of its languages. The list's own first visit
+// is first-visit.spec.ts.
 //
 // The rules question page is one of those pages only while the site has it
 // (src/app/store/rules-page.ts). Without it its address is the list's: a first visit there is a
@@ -30,9 +35,9 @@ test.use(ZONE)
 const OFFER = 'هذا الموقع متاح أيضًا بالعربية، بترجمة آلية.'
 const LIST = manyLanguages({ de: { state: 'shipped' }, ar: { state: 'shipped', offer: OFFER } })
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
-const GERMAN = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', 'de.json'), 'utf8'))
+const GERMAN = workbookFile('de')
 /** A bird's name on a German page, by its English name. */
-const inGermanFile = (english: string): string => GERMAN.birds[String(birdNamed(english).id)]?.['Common name'] || english
+const inGermanFile = (english: string): string => (GERMAN.birds[String(birdNamed(english).id)]?.['Common name'] as string) || english
 
 const GERMAN_BROWSER = ['de-DE', 'de', 'en']
 // The first card of the list, by its name: the lists are sorted by the names of their language.
@@ -473,10 +478,14 @@ test.describe('a browser whose language is offered and not shown by itself', () 
   })
 })
 
+// What a browser that asks for one of the site's languages gets off the list today. Which language
+// is shown by itself, offered or only listed is said by name in test/languages-today.json, so a
+// language that changes its state changes its line there and no line here: a test is made for the
+// first language of the list of each kind that the list has a language of.
 test.describe('the build as it is', () => {
-  test('is English on every page for a German browser: its languages are all listed', async ({ page, context }) => {
-    const asked = await arrive(page, PAGES[0], { list: null })
-
+  /** Each page that is off the list, in a browser that asks for `code`: English. Answers the language files asked for. */
+  async function offTheList(page: Page, code: string) {
+    const asked = await arrive(page, PAGES[0], { wanted: [code, 'en'], list: null })
     for (const [index, path] of PAGES.entries()) {
       if (index) {
         await page.goto(path)
@@ -485,15 +494,64 @@ test.describe('the build as it is', () => {
       await expect(html(page), path).toHaveAttribute('lang', 'en')
       expect(await shown(page, path), path).toBe(IN_ENGLISH[index])
     }
-    // The list, when it is seen: English, and no line.
-    await cross(page).click()
-    await inEnglish(page)
-    await settled(page)
-    await expect(html(page)).toHaveAttribute('lang', 'en')
-    await expect(line(page)).toHaveCount(0)
-    expect(asked).toEqual([])
-    expect(await kept(context)).toEqual({})
-  })
+    return asked
+  }
+  /** A sentence of the line as the build's file of the language has it, or in English where it has none. */
+  const said = (code: string, text: string, language: { name: string, english: string }) => {
+    const translated = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8')).other[text]?.Translated?.trim()
+    return (translated || text).replace('{language}', translated ? language.name : language.english)
+  }
+
+  const onlyListed = firstWith('english')
+  if (onlyListed) {
+    test(`is English on every page for a browser that asks for ${onlyListed.english} (${onlyListed.code}), which is only listed`, async ({ page, context }) => {
+      const asked = await offTheList(page, onlyListed.code)
+      // The list, when it is seen: English, and no line.
+      await cross(page).click()
+      await inEnglish(page)
+      await settled(page)
+      await expect(html(page)).toHaveAttribute('lang', 'en')
+      await expect(line(page)).toHaveCount(0)
+      expect(asked).toEqual([])
+      expect(await kept(context)).toEqual({})
+    })
+  }
+
+  const offered = firstWith('offered')
+  if (offered) {
+    test(`is English on every page for a browser that asks for ${offered.english} (${offered.code}), and the list that is seen offers the language`, async ({ page, context }) => {
+      const asked = await offTheList(page, offered.code)
+      // The list, when it is seen: English, with the line that offers the language in its own sentence.
+      await cross(page).click()
+      await inEnglish(page)
+      await settled(page)
+      await expect(line(page)).toHaveAttribute('lang', offered.code)
+      await expect(line(page).locator('p')).toHaveText(offered.offer)
+      expect(asked).toEqual([])
+      expect(await kept(context)).toEqual({})
+    })
+  }
+
+  const byItself = firstWith('shown')
+  if (byItself) {
+    test(`is English off the list for a browser that asks for ${byItself.english} (${byItself.code}), and the list that is seen is shown in it with its line`, async ({ page, context }) => {
+      const asked = await offTheList(page, byItself.code)
+      expect(asked).toEqual([])
+
+      // The list, when it is seen: the language, with the line that says so, and its file asked for then.
+      await cross(page).click()
+      await expect(open(page)).toHaveCount(0)
+      await expect(html(page)).toHaveAttribute('lang', byItself.code)
+      await settled(page)
+      await expect(line(page).locator('p')).toHaveText(said(byItself.code, 'Shown in {language}, the language of your browser.', byItself))
+      await expect(line(page).getByRole('button')).toHaveText(['English', said(byItself.code, 'Keep {language}', byItself)])
+      await expect(languageName(page)).toHaveText(byItself.name)
+      expect(asked).toEqual([`${byItself.code}.json`])
+      // Seeing the list is no choice: nothing is kept and the address says nothing.
+      expect(await kept(context)).toEqual({})
+      expect(address(page)).toBe('')
+    })
+  }
 })
 
 // The line arrives on a list that was English a moment ago: it, and everything beside it, has to

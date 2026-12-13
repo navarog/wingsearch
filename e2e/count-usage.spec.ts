@@ -560,18 +560,18 @@ test.describe('the language', () => {
   const codes: string[] = json('i18n/languages.json').map((language: { code: string }) => language.code)
 
   test('a link that names a language is told by that language, once its words are on the page, and never by English first: every language of the list', async ({ browser, baseURL }) => {
-    // Twelve loads of the list, one for each language: about twenty seconds, and more on a machine that is busy.
-    test.setTimeout(60_000)
+    // A load of the list for each language: about twenty seconds for twelve of them, and more on a machine that is busy.
+    test.setTimeout(20_000 + codes.length * 4_000)
     const told = await counted(browser, baseURL)
     const { page } = told
     expect(codes.map(code => member('language-shown', code))).toEqual(membersOf('language-shown'))
     for (const code of codes) {
       await page.goto(`./?lang=${code}`)
       await expect(page.locator('html')).toHaveAttribute('lang', code)
-      await expect.poll(() => sinceVisit(told), { message: code, ...soon }).toEqual(sorted([`language-shown-${code}`, 'view-list']))
+      await expect.poll(() => sinceVisit(told), { message: code, ...soon }).toEqual(sorted([member('language-shown', code), 'view-list']))
     }
     await page.waitForTimeout(1500)
-    expect(told.languages()).toEqual(codes.map(code => `language-shown-${code}`))
+    expect(told.languages()).toEqual(codes.map(code => member('language-shown', code)))
     await expectOnlyNames(told)
     await leave(told)
   })

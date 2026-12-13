@@ -99,7 +99,7 @@ const KNOWN = {
   nl: { 'birds 693 Flavor text': halfOfAPair('o[') },
   // Common Moorhen, Goldcrest and Short-Toed Treecreeper: one sentence for the three,
   // "Descarte 1 [[egg]/[card]/[wild]].", where each English card names one of the three symbols.
-  pt: {
+  'pt-BR': {
     'birds 88 Power text': asLetters('[[egg]/[card]/[wild]]', 0),
     'birds 128 Power text': asLetters('[[egg]/[card]/[wild]]', 0),
     'birds 221 Power text': asLetters('[[egg]/[card]/[wild]]', 0),

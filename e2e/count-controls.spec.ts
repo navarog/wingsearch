@@ -15,6 +15,7 @@ import { pill, rangeField, star, step, tile } from './filter-controls'
 import { SITE_LANGUAGES } from './made-up-languages'
 import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
 import { serveMadeUp } from './made-up-sightings'
+import { workbooksAlone } from './workbook-only'
 
 // The controls a visitor uses, as the count without cookies is told of them (src/app/count.service.ts,
 // `CONTROL_NAMES`): one name for a control, sent to the address the visit goes to the first time the
@@ -665,6 +666,9 @@ test.describe('what is never in a name', () => {
     const told = await counted(browser, baseURL, { views: VIEWS })
     const { page } = told
     await staysHere(told.context)
+    // German is picked for its code, and the pick is kept: Birdle, further down, is then shown in
+    // German and is pressed by its English words, which the workbook's German leaves as they are.
+    await workbooksAlone(told.context, 'de')
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(firstPage(page))
 

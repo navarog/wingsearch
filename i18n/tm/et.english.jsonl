@@ -1,0 +1,7 @@
+{"kind":"bonus.condition","en":"Consecutive birds in [forest] with ascending or descending scores","why":"with it, one text of its card stands on another (Forest Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [forest] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Forest Data Analyst, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [grassland] with ascending or descending scores","why":"with it, one text of its card stands on another (Grassland Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [grassland] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Grassland Data Analyst, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [wetland] with ascending or descending scores","why":"with it, one text of its card stands on another (Wetland Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [wetland] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Wetland Data Analyst, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.vp","en":"3 consecutive birds: 3[point]; 4 consecutive birds: 5[point]; 5 consecutive birds: 8[point]","why":"with it, a text the site draws itself does not fit its card (Forest Ranger, desktop)","run":"fit","glossary":1}

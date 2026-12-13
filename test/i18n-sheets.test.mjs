@@ -103,13 +103,26 @@ const SHEET = { birds: 'Birds', bonuses: 'Bonuses', goals: 'Goals' }
 const NO_TEXT = ['English name', 'm', 'c', 'o']
 
 /**
+ * Whether a flag of a bird's entry is the English card's, and so no text of the language. The
+ * builder gives a bird that the translators' workbook says nothing of the flags of its English
+ * card, so that it goes on counting for the four bonus cards that go by a bird's name; nobody wrote
+ * such a flag in the language, and `memory` has no line for it. A flag of the workbook has a line.
+ */
+const fromEnglishCard = (memory, part, entry, field) => {
+  if (part !== 'birds' || !FLAGS.includes(field)) return false
+  const line = memory.get('flag', field, entry['English name'])
+  return !line || Boolean(line.orphan)
+}
+
+/**
  * Every text of a built language file and of a built rulings file, each with the sheet and the row
  * it is expected in and with what the file says of who wrote it (`machine`, `community` with the
- * credit, or nothing, which on a card's text is the printed text).
+ * credit, or nothing, which on a card's text is the printed text). `memory` is the language's: a
+ * flag that it has no line for is the English card's and is left out.
  */
-const textsOfFile = (file, rulings = undefined) => [
+const textsOfFile = (file, memory, rulings = undefined) => [
   ...Object.keys(SHEET).flatMap(part => Object.entries(file[part]).flatMap(([id, entry]) => Object.entries(entry)
-    .filter(([field, value]) => !NO_TEXT.includes(field) && value !== null)
+    .filter(([field, value]) => !NO_TEXT.includes(field) && value !== null && !fromEnglishCard(memory, part, entry, field))
     .map(([field, value]) => ({ sheet: SHEET[part], id: Number(id), card: entry['English name'], text: field, translation: value,
       mark: (entry.m ?? []).includes(field) ? 'machine' : field in (entry.c ?? {}) ? 'community' : undefined, credit: entry.c?.[field] })))),
   ...Object.entries(file.other).filter(([, entry]) => entry.Translated !== null)
@@ -134,7 +147,10 @@ const KIND = Object.fromEntries([...BIRD_FIELDS.map(([mine, kind]) => [`Birds\u0
  * The line of `memory` that a row's text is built from. A card's text can have two lines, the
  * card's own and the plain one (which counts where it was typed in for the card, or for all): the
  * printed one is taken before a person's and a person's before a machine's, and of two of one kind
- * the card's own. A machine's line of a text that stays English is not built.
+ * the card's own. A machine's line of a text that stays English is not built. A memory that a
+ * translation run made names the English it was made against in its first line: there a printed
+ * text that was typed in for another card with the same English counts too, after a person's line
+ * and before a machine's.
  */
 const lineOf = (memory, row, stays = new Set()) => {
   const kind = KIND[`${row.sheet}\u0000${row.Text}`]
@@ -144,9 +160,12 @@ const lineOf = (memory, row, stays = new Set()) => {
   const english = row.English ?? ''
   const own = memory.get(kind, english, row.Card)
   const plain = english ? memory.get(kind, english) : undefined
-  return [own, plain && (!plain.on || plain.on.includes(row.Card)) ? plain : undefined]
+  const typedFor = plain && (!plain.on || plain.on.includes(row.Card))
+  const shared = typeof memory.header.english === 'string'
+  const rank = line => line === plain && !typedFor ? (RANK.community + RANK.machine) / 2 : RANK[line.from]
+  return [own, plain && (typedFor || shared) ? plain : undefined]
     .filter(line => line && !line.orphan && !(line.from === 'machine' && stays.has(`${kind}\u0000${english}`)))
-    .sort((one, other) => RANK[one.from] - RANK[other.from])[0]
+    .sort((one, other) => rank(one) - rank(other))[0]
 }
 
 const SAYS = { machine: [WRITTEN.machine], community: [WRITTEN.people], official: [WRITTEN.typed, WRITTEN.printed] }
@@ -182,9 +201,16 @@ const rulingsFile = code => fs.existsSync(path.join(at.rulingsFiles, `${code}.js
 
 test('every text of a built language file is a row of the language\'s workbook, once, and the workbook has no row more', () => {
   for (const { code } of languages) {
-    const texts = textsOfFile(json(`src/assets/data/i18n/${code}.json`), rulingsFile(code))
+    const file = json(`src/assets/data/i18n/${code}.json`)
+    const memory = Memory.load(path.join(at.memories, `${code}.jsonl`))
+    const texts = textsOfFile(file, memory, rulingsFile(code))
     const rows = rowsOf(made.get(code).bytes)
     assert.ok(texts.length > 0, `${code}: the language file has texts`)
+    // A flag that is left out of the count is the English card's own, letter for letter.
+    for (const [id, entry] of Object.entries(file.birds))
+      for (const flag of FLAGS)
+        if (entry[flag] !== null && entry[flag] !== undefined && fromEnglishCard(memory, 'birds', entry, flag))
+          assert.equal(entry[flag], site.birds.get(id)[flag], `${code}: ${flag} of ${entry['English name']} has no line and is the English card's`)
     assert.equal(rows.length, texts.length, `${code}: as many rows as the built files have texts`)
     assert.equal(made.get(code).rows, texts.length, `${code}: the maker's own count`)
     const byPlace = new Map(rows.map(row => [placeOfRow(row), row]))
@@ -220,7 +246,7 @@ test('what a row says of who wrote its text is the built file\'s mark, and the l
     const stays = fs.existsSync(english) ? staysEnglish(fs.readFileSync(english, 'utf8')) : new Set()
     const rows = new Map(rowsOf(made.get(code).bytes).map(row => [placeOfRow(row), row]))
     const counted = Object.fromEntries(Object.values(WRITTEN).map(written => [written, 0]))
-    for (const text of textsOfFile(json(`src/assets/data/i18n/${code}.json`), rulingsFile(code))) {
+    for (const text of textsOfFile(json(`src/assets/data/i18n/${code}.json`), memory, rulingsFile(code))) {
       const row = rows.get(placeOf(text)), where = `${code}: ${placeOf(text)}`
       counted[row['Written by']]++
       // The built file: a machine's text and a person's are marked, and a card's text without a mark is printed.
@@ -347,9 +373,14 @@ test('the address in a row is the address the site\'s own button opens for that 
       assert.equal(row.Correction, SUGGEST)
       const current = row.Translation
       // What the note on a card's texts hands the form: the language, the card's English name, its id, the field and the text shown.
+      // A ruling's row is told what the note beside a translated ruling hands it (the site's own `rulingCorrection`), by the id its
+      // row names; a heading has no button on the site, and its row says that it is one, with its words as that function reads them.
+      const ruling = row.sheet === 'Rulings' ? site_.rulingCorrection(code, String(row.Card).replace(/^Ruling /, ''), row.English, row.Translation) : undefined
+      if (ruling && row.Text === 'Ruling') assert.match(String(row.Card), /^Ruling \S+$/, `${code}: ${placeOfRow(row)}: the row names one ruling`)
       const told = row.sheet === 'Birds' || row.sheet === 'Bonuses' ? { language: code, title: row.Card, card: row.Id, field: row.Text, current }
         : row.sheet === 'Goals' ? { language: code, title: row.Card, card: `goal ${row.Id}`, field: row.Text, current }
-          : { language: code, title: site_.beginning(row.English), field: 'A word of the site', current }
+          : ruling ? row.Text === 'Heading' ? { language: code, title: `Ruling heading: ${site_.beginning(row.English)}`, field: 'Heading of a ruling', current: ruling.current } : ruling
+            : { language: code, title: site_.beginning(row.English), field: 'A word of the site', current }
       assert.equal(row.address, site_.correctionAddress(told), `${code}: ${placeOfRow(row)}`)
       assert.ok(row.address.length < site_.ADDRESS_LIMIT)
     }
@@ -558,10 +589,10 @@ test('a made-up language: the rows are the texts of the file the builder makes, 
   const { buildRulings } = await import('../scripts/i18n/rulings.mjs')
   const file = JSON.parse(dump(build(site, memoryOf(LINES), { stays: STAYS }).file))
   const rulings = JSON.parse(dump(buildRulings(rulingsOf(RULINGS), STAYS).file))
-  const texts = textsOfFile(file, rulings)
+  const memory = memoryOf(LINES)
+  const texts = textsOfFile(file, memory, rulings)
   const rows = rowsOf(madeUp().bytes)
   assert.deepEqual(rows.map(placeOfRow).sort(), texts.map(placeOf).sort())
-  const memory = memoryOf(LINES)
   for (const text of texts) {
     const row = rows.find(one => placeOfRow(one) === placeOf(text))
     assert.equal(row.Translation, text.translation)
@@ -575,6 +606,60 @@ test('a made-up language: the rows are the texts of the file the builder makes, 
     const row = rows.find(one => one.sheet === 'Rulings' && one.English === line.en)
     assert.equal(row.address, site_.correctionAddress(site_.rulingCorrection(ZZ.code, line.id, line.en, line.t)))
   }
+})
+
+test('a made-up language: a flag that a bird has from the English card is in the built file and is no row', async () => {
+  const { build, dump } = await import('../scripts/i18n/build.mjs')
+  // A bird that counts for one of the four bonus cards in English, and that the made-up workbook says nothing of.
+  const outside = [...site.birds.values()].find(card => FLAGS.some(flag => typeof card[flag] === 'string' && card[flag].trim())
+    && !sharing.includes(card['Common name']) && !LINES.some(line => line.en === card['Common name'] || line.ctx === card['Common name']))
+  assert.ok(outside, 'a bird with a flag on its English card')
+  const name = outside['Common name']
+  const flags = FLAGS.filter(flag => typeof outside[flag] === 'string' && outside[flag].trim())
+  const lines = [...LINES, { kind: 'name', en: name, t: 'Maschinenvogel', ...machine }]
+  // The built file: the bird has an entry for its name, and with it the English card's flags.
+  const entry = JSON.parse(dump(build(site, memoryOf(lines), { stays: STAYS }).file)).birds[outside.id]
+  assert.equal(entry['Common name'], 'Maschinenvogel')
+  for (const flag of FLAGS) assert.equal(entry[flag], flags.includes(flag) ? outside[flag] : null, flag)
+  // The workbook: the name is a row, by a machine, and none of those flags is.
+  const rows = rowsOf(madeUp(lines).bytes).filter(row => row.sheet === 'Birds' && row.Card === name)
+  assert.deepEqual(rows.map(row => [row.Text, row['Written by']]), [['Common name', WRITTEN.machine]])
+  // A flag of the workbook is still a row, and with one of its own the bird has no flag of the English card's.
+  const own = [...lines, { kind: 'flag', en: flags[0], ctx: name, t: 'X', ...typed('Birds') }]
+  const typedIn = JSON.parse(dump(build(site, memoryOf(own), { stays: STAYS }).file)).birds[outside.id]
+  for (const flag of FLAGS) assert.equal(typedIn[flag], flag === flags[0] ? 'X' : null, flag)
+  assert.deepEqual(rowsOf(madeUp(own).bytes).filter(row => row.sheet === 'Birds' && row.Card === name).map(row => [row.Text, row['Written by']]).sort(),
+    [['Common name', WRITTEN.machine], [flags[0], WRITTEN.typed]].sort())
+  // Without the bird's line nothing of it is in the file, as before.
+  assert.equal(JSON.parse(dump(build(site, memoryOf(LINES), { stays: STAYS }).file)).birds[outside.id], undefined)
+})
+
+test('a made-up language that a translation run has gone through: a printed text typed in for one card is a row of every card that prints its English, and says so', () => {
+  // The printed power, typed in for the first of the cards that print it, and no line of anybody else for it.
+  const lines = [...LINES.filter(line => line.kind !== 'power'), { kind: 'power', en: sharedPower, t: 'Gedruckter Text', ...typed('Birds'), on: [first] }]
+  const powers = memory => rowsOf(workbookBytes(sheetsOf(ZZ, textsOf(site, memory, { stays: STAYS, rulings: rulingsOf(RULINGS), aligned: ALIGNED }))))
+    .filter(row => row.sheet === 'Birds' && row.Text === 'Power text')
+  // A memory that is its workbook's: the card the text was typed in for, and no other.
+  assert.deepEqual(powers(memoryOf(lines)).map(row => [row.Card, row.Translation, row.Note]), [[first, 'Gedruckter Text', null]])
+  // A run's memory names the English it was made against, and the builder then gives the text to every card that prints it.
+  const run = { english: 'the commit of the English the run was made against', parameters: { 'Show bonus cards match symbols': { Value: false } } }
+  const memory = memoryOf(lines, run)
+  assert.equal(memory.header.english, run.english)
+  const rows = powers(memory)
+  assert.deepEqual(rows.map(row => row.Card).sort(), [...sharing].sort())
+  for (const row of rows) {
+    assert.equal(row.Translation, 'Gedruckter Text', row.Card)
+    assert.equal(row['Written by'], WRITTEN.typed, row.Card)
+    assert.equal(row.Note, row.Card === first ? null : 'Typed in for another card that prints the same English text.', row.Card)
+    holdsTo(row, lineOf(memory, row, STAYS), ZZ.code, row.Card)
+  }
+  // A person's line for one of those cards stands before the shared text, and a machine's after it.
+  const more = memoryOf([...lines, { kind: 'power', en: sharedPower, ctx: second, t: 'Von Leuten', ...people('a reader') },
+    { kind: 'power', en: sharedPower, ctx: third, t: 'Maschinentext', ...machine }], run)
+  const by = Object.fromEntries(powers(more).map(row => [row.Card, row]))
+  assert.deepEqual([by[second].Translation, by[second]['Written by']], ['Von Leuten', WRITTEN.people])
+  assert.deepEqual([by[third].Translation, by[third]['Written by'], by[third].Note], ['Gedruckter Text', WRITTEN.typed, 'Typed in for another card that prints the same English text.'])
+  for (const row of Object.values(by)) holdsTo(row, lineOf(more, row, STAYS), ZZ.code, row.Card)
 })
 
 test('a mark that is not its line\'s is refused: the maker stops where the file and the memory say two things', () => {
@@ -656,7 +741,9 @@ test('a workbook is made of the list as it is: a language more is a workbook mor
   fs.mkdirSync(path.join(folder, 'tm'))
   for (const name of ['template.xlsx', `${code}.xlsx`, 'aligned-with-english.json'].filter(name => fs.existsSync(path.join(at.workbooks, name))))
     fs.copyFileSync(path.join(at.workbooks, name), path.join(folder, name))
-  fs.copyFileSync(path.join(at.memories, `${code}.jsonl`), path.join(folder, 'tm', `${code}.jsonl`))
+  // The language's memory as the repository has it: its texts, and where it has them its rulings and the texts that stay English.
+  for (const name of [`${code}.jsonl`, `${code}.rulings.jsonl`, `${code}.english.jsonl`].filter(name => fs.existsSync(path.join(at.memories, name))))
+    fs.copyFileSync(path.join(at.memories, name), path.join(folder, 'tm', name))
   fs.writeFileSync(path.join(folder, 'tm', `${ZZ.code}.jsonl`), memoryOf(LINES).text())
   fs.writeFileSync(path.join(folder, 'tm', `${ZZ.code}.rulings.jsonl`), rulingsOf(RULINGS).text())
   fs.writeFileSync(path.join(folder, 'tm', `${ZZ.code}.english.jsonl`), `${JSON.stringify({ kind: 'flavor', en: english(second)['Flavor text'] })}\n`)
