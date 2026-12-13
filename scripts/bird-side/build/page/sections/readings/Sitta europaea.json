@@ -1,0 +1,864 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sitta europaea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can hunt for food while coming down a tree head first, not only on the way up.",
+   "key_sha256": "45186c9b76e791a2ddf7c6565da598ac417e4141b28a58635f6094c1b0adeeb7",
+   "note": "The ground says it \"can forage when […]\", and the line says exactly this.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book calls it remarkable: the Nuthatch can run up a trunk and down again, head downwards, “with equal facility”, which the woodpecker cannot do.",
+   "key_sha256": "0a18524d7ccc0d5cafeb2f906e001c73ab44e2836825657fb025ace3fc32cf97",
+   "note": "Gould's 1837 Birds of Europe calls the difference from the woodpecker a \"remarkable circumstance\": the Nuthatch runs up the trunk and descends \"head downwards, with equal facility\", which the Woodpecker \"is incapable of performing\". The line's \"it\" is best read as that circumstance, and the year and kind of source match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "tail-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its short, very soft tail feathers are no help in climbing, the book adds.",
+   "key_sha256": "0bf89f049c9215f73cf6bddabbe61700660d6cb6055225481249208ff5e661d6",
+   "note": "The same book says \"the feathers of the tail are short and very soft, this instrument is of no use as an agent in climbing\", which the line repeats.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Length of a grown male: 14 cm",
+   "key_sha256": "03bcf6ede84a7a5974e830ac1a2324fb756d3409e32c118141cbf5ce17e35529",
+   "note": "The ground gives 14 cm for \"the adult male […]\". The line's name \"a grown male\" drops the subspecies and so can be read as covering males of every subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "His wings, spread: 22.5–27 cm",
+   "key_sha256": "14970dc54801486f29b9cb11e7ca92baece37328ac90348426a57246c38731bd",
+   "note": "The 22.5–27 cm wingspan is given for the adult male […] only. \"His wings, spread\" drops that qualifier, though it rightly keeps the figure to the male and to the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 17–28 g",
+   "key_sha256": "1c83d1474e9819ba7cb8cf7f713395a7ecae98b6d14de32725ef7b0d4127da03",
+   "note": "\"It weighs 17 […]\": the number, unit and span match the ground.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies: over 20 subspecies",
+   "key_sha256": "982d449496c7006d4005143d4dbb5d3c4af4b245fbf46ab7452e7f3b57fa15a4",
+   "note": "The ground says \"more than 20 […]\". \"Over 20\" keeps the lower bound and claims no precise number, so leaving out the dispute is an omission, not a fault.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue-grey above, with a black stripe through the eye, a long bill and a short tail, like other nuthatches.",
+   "key_sha256": "f12eccbc8bc344cba0e0f515c2df37892d483ee8b859d0a9c2828d6293dd936b",
+   "note": "The ground has \"Like other nuthatches […] the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book paints it “a fine blueish grey” above and “rufous brown, becoming of a chestnut on the flanks” below.",
+   "key_sha256": "5d2039e6a4d1224babcbfd473d8d1872d87e9aeb21003feca7a1568a01e9151f",
+   "note": "Gould's 1837 book gives \"the whole of the upper surface of a fine blueish grey\" and \"the under surface rufous brown, becoming of a chestnut on the flanks\", both quoted correctly.",
+   "rests_on": [
+    "size21"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes old woods with big, aged trees best. In Europe it favours leafy or mixed forest, above all with oak.",
+   "key_sha256": "3029821a0d3fd840c0fccf2525275846b7b7bcf4991240e865f1d6afbce00d85",
+   "note": "The grounds say \"preferred habitat is […]\" and \"In Europe, deciduous […]\". The line is a plain rewording of both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "hab-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book names its favourite haunts: woods and plantations, “especially where aged oak and other forest-trees overshadow the underwood”.",
+   "key_sha256": "deea6ffc27da8a81a9d512b0baac3f4abeb48b94e1660c6924705651e74fb4ce",
+   "note": "Gould 1837 says 'Woods and plantations are its favourite haunts, especially where aged oak and other forest-trees overshadow the underwood'. The line quotes this rightly and names the right book and year.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, caterpillars and beetles above all. Autumn and winter add nuts and seeds, beech mast and hazel nuts for choice.",
+   "key_sha256": "84f62e3eeb02829ce4fff09de02be22a70c197d2324b06b44b480f3e144f27e7",
+   "note": "'eats mainly insects […]' and 'In autumn and […]'. The line keeps the hedge 'main' and renders 'preferred' as 'for choice'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nut or other big, hard food is wedged into a bark crack and hammered open with the bill.",
+   "key_sha256": "adea92d22b66731d3ae944101e7b2d93d8ba8a08085c870cef1834b642e88dea",
+   "note": "'Sizeable hard food […]'. 'Hammered open' is a fair plainer word for 'smashed'.",
+   "rests_on": [
+    "wp:Feeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says the strokes “may be heard for a considerable distance”, and that it works head downwards, apparently to strike harder.",
+   "key_sha256": "4a932d9dfd83a29044f966670c40a46decba5375bd470dce7c586ec42f1d8a65",
+   "note": "Gould 1837: 'may be heard for a considerable distance' and 'works at it with the head downwards; apparently to increase the mechanical effect of the blow'. The line keeps the hedge 'apparently'.",
+   "rests_on": [
+    "food21"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "store",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hoards food all year: seeds are hidden one at a time in bark cracks and usually covered with lichen, moss or bits of bark.",
+   "key_sha256": "80a417d658e8113f1034d86c53da2f1201c7b89632d79c30ccd6f6248a10c057",
+   "note": "'storing food year-round', 'Individual seeds are […]' and 'usually concealed with […]'. The hedge 'usually' is kept; leaving out walls and ground is only an omission.",
+   "rests_on": [
+    "wp:lead/p3/s5",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–9 eggs",
+   "key_sha256": "1ebb1f6aeb3d9a9b6c887709a7f69ee9c2b375726c1765281926c387b520e373",
+   "note": "'The clutch is […]'. The number, the span and the hedge 'usually' match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 13–18 days",
+   "key_sha256": "0a4d8ed1297d63344193e6e0f38fcf038131d8216a87ee3e3e2e6582334669eb",
+   "note": "'The female incubates […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a tree hole, most often an old woodpecker hole.",
+   "key_sha256": "b13bd5ad10d0a021d4010877c2f72a1a2f9c70460abc4a90e7e5bc6f3908f140",
+   "note": "'The nest is […]'. 'Most often' keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Too wide a doorway is narrowed with mud and clay, sometimes dung; the female does most of the work.",
+   "key_sha256": "d6ec34513eb9d25ba295adb5b1be9f67f9caec0e002323084a89a2540844bf81",
+   "note": "'If the entrance […]' and 'The female undertakes […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white eggs, speckled red, lie on a deep bed of pine bark or wood chips.",
+   "key_sha256": "23018ba34e015eae57eee491c82120cab71808e1b1d40761950194e9bd03dc79",
+   "note": "'red-speckled white eggs' and 'has a […]'. 'Wood chips' is a fair plainer wording, and leaving out the rare dry plant material is only an omission.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book has a bed of “a few dried leaves”, and eggs “from five to seven in number”.",
+   "key_sha256": "cfc8ee3dca3b7524705a663963d9c0b28aa3a686bcdfcc5604515a7da00dcb27",
+   "note": "Gould 1837 says \"The nest consists of a few dried leaves, which constitute a bed\" and the eggs \"are from five to seven in number\". Source kind and year match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "pair",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair holds a territory all year, breeding and wintering in it.",
+   "key_sha256": "cc88ba6358fb177ddd1a7a896f27896f7a55abe1a4a8b5f6bc7541cd181decb6",
+   "note": "The grounds say \"a pair occupies […]\" and \"Pairs hold permanent territories\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "terr-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A territory in Europe: 2–10 ha",
+   "key_sha256": "5905081067b9869cf3acd88b1887515659c01f1e2112f09fcb2738c69780dc4e",
+   "note": "The sentence says \"Territory sizes range […] … in Europe\". Number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "terr-sib",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Siberia, on average: 30.2 ha",
+   "key_sha256": "19f39719c51b6596ae4ed1128712d3ac1ae501b5dede7f226d40a53e95cab355",
+   "note": "The sentence gives \"an average of […]\". The label \"In Siberia\" drops the habitat qualifier and can be read as all of Siberia.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls often. The usual call is a sharp, loud “dwip”, mostly given twice.",
+   "key_sha256": "a37b4ae882fad19d1d44d8d30d1c1b36e77bf8c5dc0663e24d780dd9887226cc",
+   "note": "The grounds say \"calls frequently, usually […]\". \"Mostly given twice\" keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "voice-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book knew the spring call, “a clear shrill whistle”, and held that at other times the bird is silent.",
+   "key_sha256": "bdab678841d01226a6f73dbb8e93220ad794970dc9ca6f7477f9e2966d068c0e",
+   "note": "Gould 1837 says \"In the spring the call-note of the Nuthatch is a clear shrill whistle; at other times the bird is silent.\"",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Ireland, though the book says “the greater part of Europe”.",
+   "key_sha256": "5fc3b92e1945d4dff94327e97f61bff5210bd652de13d0108b1056730e9f373a",
+   "note": "The map lists Lives: Europe and Not here: Ireland, Northern Ireland, which together are the island of Ireland. The book's words are \"spread throughout the greater part of Europe\".",
+   "rests_on": [
+    "habitat2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across the temperate parts of Europe and Asia, from Great Britain to Japan, but not in Ireland, nor on the Mediterranean’s islands other than Sicily.",
+   "key_sha256": "25eeaf45b82fb3bb60a6d8e7c3071a4d64b1c8dd048b700667d2a3b5ca25bf42",
+   "note": "The grounds say \"across temperate Eurasia […]\" and, of the Mediterranean, \"absent from the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations stay put all year, and it is loth to cross even a short stretch of open water.",
+   "key_sha256": "23703f47fadf76aec02e2c31c75b33f81003ecbee12f7ca0cec564ce5285a2c9",
+   "note": "The grounds say \"Most populations are sedentary\" and \"a reluctance to […]\". Leaving out the dispersal of young birds is an omission, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says it “does not migrate” and, as far as its writer could recollect, belongs to Europe alone.",
+   "key_sha256": "1fb41c29e99aa370f361142b3c4aff28408745732255c0cc566a3c06124ab444",
+   "note": "Gould 1837 says \"does not migrate\" and \"As far as our recollection serves us, the continent of Europe is the only division of the globe to which this species belongs\".",
+   "rests_on": [
+    "food3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is thought to hold 22.5–57 million of them, which suggests 45.9–228 million worldwide; numbers appear stable.",
+   "key_sha256": "a531026aa8255569cbc831c3a0095f2b4245756ce760e521601fc49494648856",
+   "note": "The line keeps the hedges: \"has been estimated […]\" becomes \"is thought to hold\", and \"suggesting a global […]\" are both kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs big trees, so felling or breaking up old woods can bring local declines or losses.",
+   "key_sha256": "04832ea47334d594d57c7acc9e29b254933a8c08eabd884989f0d546056998e8",
+   "note": "This matches \"Because large trees […].\"",
+   "rests_on": [
+    "wp:Status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Still, its range is growing: in recent decades it has settled in the Netherlands and Scotland.",
+   "key_sha256": "38d59b70ea0b8e143f8c393054672df803e62e3fce42acc2f2d0159d19abc282",
+   "note": "This matches \"the species's range […]\" and \"In recent decades […]\".",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Siberian birds sometimes hide enough pine seeds to feed them for a whole year.",
+   "key_sha256": "c4910ef3c1a3d96c47427ce925c240fb9e47de68515f6bcffa33adb1b7b56b62",
+   "note": "This matches \"Siberian birds store […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the parents go out, the eggs and small chicks lie buried in deep wood chips, which may help against predators.",
+   "key_sha256": "291c115aa052c146c1d5a5fbe407d313315aac4728d28c0789643aae330432e4",
+   "note": "This matches \"a deep layer […]\". The hedge \"may\" is kept. The source names the chips together with the entrance and interior, and the line speaks only of the chips, which is a leaving-out.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book says the female defends her nest with bill and wings, hissing all the while.",
+   "key_sha256": "d9cc764bf37a9a1046f68c93f266ab4a3f4ade71c34d84429e52c2056687acbd",
+   "note": "Gould's The Birds of Europe, 1837, says \"defends her nest with her bill and wings, hissing at the same time\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758, under the scientific name it still bears. Its second word, europaea, means “European” in Latin.",
+   "key_sha256": "53b7ac200a0ec964b44e130aa4bbb5565dd63e36f6011289b68466b965fba4e7",
+   "note": "This matches \"described by Carl […]\" and \"europaea, is Latin […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Nuthatch”, on record since 1350, is “nut” plus, probably, a relative of “hack”: the bird hacks at nuts wedged into cracks.",
+   "key_sha256": "eb5bf9d39c4804058e8ce78cf0853dfdb589d96d412b1b4a3893106d7563633c",
+   "note": "This matches \"first recorded in 1350\" and \"a word […]\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1837 book heads its account “Common Nuthatch” and, after the scientific name, “La Sitelle torchepot”.",
+   "key_sha256": "bb124e13ac53fdac0964b62020df928584acf8c37aef4903c11d1d93627d6702",
+   "note": "The 1837 Gould heading reads \"COMMON NUTHATCH. Sitta Europea, Linn. La Sitelle torchepot.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are given for the subspecies S. e. europaea.",
+   "key_sha256": "78ccb7e787d99c319e15a2a70e7d79e56b0ce56c50bc8c95a958692ebb9d0d07",
+   "note": "Both the length and the wingspan are given in \"The adult male […] ... wingspan\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "0eac20f7efc89dd5f74400130cd883b9bbe50c2462ab87e9c4f1a827e366f02d",
+   "note": "The picture under “beetles” is delapouite/flying-beetle, which the reader marked as a “stand-in” and described as a beetle with spread wings. The line says only that a flying beetle stands for “beetles”.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In our own island”, and the map does not draw it: the book does not name the island.",
+   "key_sha256": "397091d4f4b72a470e27b9bb44c2185d80ed9fa220348d255542cc10488bc779",
+   "note": "Gould writes “In our own island it is abundant in some localities” and never names the island, so it is right that the map does not draw it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled from an 1837 book, the other lands for sentences of Wikipedia’s: Siberia as Russia in Asia, Turkey for its mountains. No island of the Mediterranean is taken out of Europe, though the line below has the bird only on Sicily. Ireland is left plain: the bird does not breed there. The rest of Asia is not filled: only its temperate part is the bird’s.",
+   "key_sha256": "cd09c1ee23c4f21d24d835dafe5fcfdec81b9bcc95e55f5d777915a77c9a2a01",
+   "note": "Most parts hold: Europe comes from Gould 1837, Ireland is “but not Ireland”, and the bird is “absent from […]”. But the reason given for leaving the rest of Asia unfilled (“only its temperate part is the bird’s”) is unclear, since Wikipedia also has it breeding “in the mountains […]”, and those lands are not filled.",
+   "rests_on": [
+    "habitat2",
+    "wp:Status/p1/s2",
+    "wp:Status/p2/s2",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Taxonomy/p4/s4",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “spread throughout the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c5abee112d501737c30739f450cec21c9022c448744fd14901b07219f3aad0b8",
+   "note": "Gould says “spread throughout the greater part of Europe”, which names Europe and says the bird is there, so “Lives” fits. The book means only “the greater part” of Europe, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “People's Republic of China”, “Taiwan”, “North Korea”, “South Korea” and “Japan” are filled and listed under “Lives”, for these words of Wikipedia’s: “China, Taiwan, Korea, Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cd56e15d63b4a215ee86320b42d96ba1bcadfebee23d25dd4e723c8e6f43b42e",
+   "note": "“China, Taiwan, Korea […]” places the bird in each land without a hedge. By the 6 Dec 2026 ruling, “Korea” fills both North Korea and South Korea.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e6d97f5c7d06698aa6a0cf499ec530046f340cf44cdd4ebbc9a8c2cd8d4ec1ca",
+   "note": "“Annual numbers in […]…” speaks of the bird as present in Siberia, which is shown as Russia in Asia.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b17821f8119a634687f5db36ae5ba683c11d2e03a3c7d2dd4b2c0b7dd27c56ed",
+   "note": "“Unusual habitats include […]” names Mongolia as a habitat of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5b507c74ff5c58374638f19bb07bbab2d90da5778391acbe0bd7ccbd69b1ed35",
+   "note": "The sentence names Kazakhstan only as one end of a span (“from Kazakhstan to […]”), within a passage about the bird being related to the “Asian Nuthatch” group. It is unclear whether this says the bird lives in Kazakhstan itself.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "600d219ac744a4c7c33e24c93685703e994b7afba7c25178732da6c06f60c578",
+   "note": "“It breeds … in the mountains […]” places the bird in part of Turkey, and the rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Moroccan birds”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "edb5895675c42743afaa84fcd228346d6ef781f133ad63a39eae88d90c03f225",
+   "note": "“Moroccan birds nest […]” says the bird lives and nests in Morocco.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Ireland” and “Northern Ireland” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Ireland”.",
+   "key_sha256": "0b45c4b99048df39e9cddec0f49a2fcb4c25179b24879315325c72bd0601eef0",
+   "note": "The sentence says only that the breeding range runs 'from Great Britain […])'. It shuts Ireland out of the breeding range but does not say the bird is missing there altogether, as 'Not here' claims. Under the 6 Dec 2026 ruling, the name 'Ireland' rightly covers both Ireland and Northern Ireland.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0b14c6597b32345421cc802b4c84311e138bc98ca5007b4ade59c6f0d0e42311",
+   "note": "The sentence states only 'classified by the IUCN as being […]', with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "010514e669ca275e74a93f50b1a9adda8fd0f7f16d305600ab07af8b72ad7f19",
+   "note": "The sentence states only 'classified by the […]', with no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head first down the trunk",
+   "key_sha256": "4f182fb6ce83fc1b686911c32ee780a15eee21526fc4c99862c8a011b88c73ce",
+   "note": "The grounds carry the title: 'can forage when […]' and the 1837 book's 'descending also, head downwards' a tree's trunk.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "voice1",
+    "habitat1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "74c8f094e09d5ef3edd751dd0f3931d5d62ff420ec7eeec5ea440ccba77bd000",
+   "note": "The title stands over the weight '17–28 g' and the description of its look ('blue-gray upperparts […]', the book's colours). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Subspecies/p1/s1",
+    "wp:lead/p1/s2",
+    "size21"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes up to 13.",
+   "key_sha256": "897e834672c89a0f9682adf5c1e0efb5ae9403d086c5d19c3c2394816ee71859",
+   "note": "This matches 'up to 13 […]', and the hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "It is a plain lead-in to what the game card prints: 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length (adult male, subspecies europaea): 14 cm",
+   "key_sha256": "2d51979ea797c21df628c2875be7b8ad9867b752205353c64ee46759dc3fcb60",
+   "note": "The sentence says \"The adult male […]\". The figure, its unit and what it is said of all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wingspan (adult male, subspecies europaea): 22.5–27 cm",
+   "key_sha256": "aeec92a5e379d234108c4669baed6dc0fba5fbb5c7abfad6e3cc877b32832392",
+   "note": "The same sentence gives the adult male of S. e. europaea \"a 22.5–27 […]\". The span and the name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "terr-sib",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Siberia’s conifer forests, on average: 30.2 ha",
+   "key_sha256": "d7eba9d70a6ffe3920ec7459b42ea0a1ea589fd59f267f7ff633243c4152aa8b",
+   "note": "The sentence gives \"an average of […]\" as a territory size. Leaving out \"sub-optimal\" is an omission, not an addition, and \"on average\" keeps the source's hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “the greater part of Europe”.",
+   "key_sha256": "7b2b32f8b0ba0ccefbe17abf219f164a8c0d092f1151d86ffaeb9a30d3b23244",
+   "note": "The legend fills \"Europe\" for the book's words \"spread throughout the greater part of Europe\". The line states that gap correctly and claims nothing more.",
+   "rests_on": [
+    "habitat2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole from an 1837 book, so Ireland and the Mediterranean’s islands stay filled, though by the line below the bird breeds on none of them but Sicily. The other lands are filled for sentences of Wikipedia’s: Siberia as Russia in Asia, Turkey for its mountains. Central Asia and the Middle East are not filled: that sentence gives only their mountains and no land of them. The rest of Asia is not filled: no other land of it is named.",
+   "key_sha256": "d079e49e7400f44f2a4861ee2c0b518de458ca8ee58fda40c6c016614de5c39e",
+   "note": "Europe is filled from Gould's 1837 \"greater part of Europe\", while Wikipedia says the bird breeds \"from Great Britain […])\" and is \"absent from […]\". Turkey is filled for \"the mountains of Turkey\", Siberia as Russia in Asia, and Central Asia and the Middle East are absent from the map's list, all as the grounds show.",
+   "rests_on": [
+    "habitat2",
+    "wp:Status/p1/s2",
+    "wp:Status/p2/s2",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sitta europaea",
+   "fact": "voice",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "It calls often. Its usual call is sharp and loud, and mostly given twice.",
+   "key_sha256": "1eddf57bc8cf97c29c915a47c3ecd371dddb982fd6b4021c3f4d4d986d35072b",
+   "note": "The line's words match the source: 'calls frequently' as 'calls often', 'usually with a […]' as 'usual call is sharp and loud', and 'normally repeated twice' as 'mostly given twice', which keeps the hedge. It leaves out the call's name and 'more often if excited', which is allowed.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  }
+ ]
+}

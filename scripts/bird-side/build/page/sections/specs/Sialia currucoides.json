@@ -1,0 +1,816 @@
+{
+ "bird": "Sialia currucoides",
+ "slug": "mountain-bluebird",
+ "name": "Mountain Bluebird",
+ "sources": {
+  "wikipedia": "Mountain_bluebird",
+  "wikidata": "Q819825"
+ },
+ "why": [
+  "The lead is the colours: the male’s blue, with which the article and the book of 1840–44 both begin their descriptions and for which the bird is named, and then the female’s grey and blue. The packet names no figure, so the page has no picture and the lead tells the colours in words. Its title names both sexes: a second reader found a title on the male alone narrower than the lines under it.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the bird’s weight against Wikidata’s birth weight, and under the map the shares of the breeding birds in three lands. The life span stands with Conservation, which is titled for it. The map rests on sentences alone: the book names no land that the map’s set has."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A blue male, a female in grey and blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Above, a grown male is a bright turquoise-blue. Underneath he is blue too, somewhat lighter, and white on the lower belly.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1840–44 calls it a beautiful species, and its upper parts light azure blue.",
+      "on": [
+       "voice1",
+       "looks1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A grown female is grey on the breast, crown, throat and back. Her wings and tail are blue, but duller.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The book of 1840–44 says the female differs greatly; her rump, wings and tail keep the same colour, but with blue edgings less pure and less wide.",
+      "on": [
+       "looks3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15.5–18",
+        "unit": "cm",
+        "as": "15.5–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1840–44 says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size4",
+         "from": "Length to end of tail 7¼ inches",
+         "to": "Length to end of tail 7¼ inches"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "28–36",
+        "unit": "cm",
+        "as": "28-36 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "24–37",
+        "unit": "g",
+        "as": "24–37 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "At birth, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "The two sexes wear different colours but are similar in size.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Depending on the season, it may be everywhere in mountain country such as grassland or sagebrush, with trees and bushes standing fairly far apart.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It looks for food on open land, and gained when logging and grazing spread west in the late 1800s and early 1900s and forest was cleared.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s9",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "lorc/elderberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer its food is mainly arthropods: grasshoppers, beetles, spiders, cicadas, insect larvae and the like.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In the winter months it eats mostly berries, such as juniper berries and elderberry. The article names fruit seeds too, and elsewhere says it eats no seeds.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To catch insects it hovers above the ground and flies down at them, or flies out from a perch.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "four or five eggs",
+        "on": [
+         "wp:Breeding/p2/s8"
+        ]
+       }
+      },
+      {
+       "kicker": "She sits on them for",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "about two weeks",
+        "on": [
+         "wp:Breeding/p2/s8"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "The young usually leave after",
+       "stat": {
+        "id": "fledge",
+        "fig": "21",
+        "unit": "days",
+        "as": "about 21 days",
+        "on": [
+         "wp:Breeding/p2/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a hole that is already there, or in a nest box.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The pair picks the place together. The female then typically builds alone, with thin, dry stuff from round about, while the male stands guard.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue with no marks, sometimes white. She lays one each day when the nest is finished.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Chicks hatch naked and helpless; some down may be on them. Raising them until they can fend for themselves can last as long as two months.",
+      "on": [
+       "wp:Breeding/p2/s9",
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Look for a singing male on a bare branch. His song comes at dawn, right as the sun rises.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It sings in a high warble, and its call is a thin sound.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Mountain Bluebirds are monogamous: a male and a female keep to each other. Both guard the nest fiercely.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States, Alaska and Mexico are filled whole, though the article places the bird in the west of North America. Of Canada only the area “Western Canada” is filled.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Conservation_status/p1/s2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Conservation_status/p1/s2",
+      "from": "the U.S."
+     }
+    },
+    {
+     "area": "CA-region-western-canada",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "western Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Conservation_status/p1/s2",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from sentences of Wikipedia’s alone; the Fur Countries of the 1840–44 book are not drawn. Of Canada only the west is filled, though a row below names Canada. Only Alaska is marked “Breeds”, yet the first line has the bird breed across the west of North America.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "sh-can"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in open country across the west of North America, mountain country too, north as far as Alaska.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Generally they migrate: for the winter south, to Mexico; for the summer north, into the west of Canada and even to Alaska. In some states they can be found all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A book of 1840–44 calls it merely a summer visitor to what it names the Fur Countries.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "U.S., some of the year (estimate)",
+        "stat": {
+         "id": "sh-us",
+         "fig": "80",
+         "unit": "%",
+         "as": "80%",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Breeding in Canada (estimate)",
+        "stat": {
+         "id": "sh-can",
+         "fig": "20",
+         "unit": "%",
+         "as": "20%",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Wintering in Mexico (estimate)",
+        "other": true,
+        "stat": {
+         "id": "sh-mex",
+         "fig": "31",
+         "unit": "%",
+         "as": "31%",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Shares of the world’s breeding population, as Partners in Flight estimates them."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fall in numbers, 1966 to 2014",
+       "stat": {
+        "id": "decline",
+        "fig": "26",
+        "unit": "%",
+        "as": "about 26%",
+        "on": [
+         "wp:Conservation_status/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A wild bird can live",
+       "stat": {
+        "id": "life",
+        "fig": "6–10",
+        "unit": "years",
+        "as": "6 to 10 years",
+        "on": [
+         "wp:lead/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is fairly common. Partners in Flight estimates that 4.6 million breed, the world over.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "When logging and grazing waned and wildfires were put out on purpose, open land in the West dwindled, and so did the birds. More recently their numbers have steadied.",
+      "on": [
+       "wp:Conservation_status/p1/s5",
+       "wp:Conservation_status/p1/s6",
+       "wp:Conservation_status/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nest boxes built where the land suits the bird have also lifted its numbers. It has rivals for a place to nest: other bluebirds where their ranges overlap, and House Wrens, House Sparrows and European Starlings.",
+      "on": [
+       "wp:Conservation_status/p1/s8",
+       "wp:Conservation_status/p1/s11",
+       "wp:Conservation_status/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The noise of natural gas wells can harm breeding birds: one study found fewer nest boxes in use at noisy sites.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Mountain Bluebird was the model for the bird in Twitter’s logo.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two states, Idaho and Nevada, have made it their state bird.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It does not give up its nest when people are busy at the nest or close to it. So it can easily be banded while still in the nest.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1840–44 calls it the Arctic Blue-bird, Sialia arctica.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its writer showed male and female in his plate, and believed that nobody had pictured the female before.",
+      "on": [
+       "plate1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its formal description dates from 1798. A German wrote it, the ornithologist Johann Matthäus Bechstein.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The book of 1840–44 has a Dr. Richardson first make it known to ornithologists, from a single specimen got in July 1825.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Eastern Bluebird and the Western are its relatives. All three are placed in the genus Sialia.",
+      "on": [
+       "wp:lead/p1/s10",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A female in fresh autumn feathers has a brownish throat and breast near the flank.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the opening of the article adds a red-orange tinge that its Description leaves out; told in the doubts, and the lead has two lines on the female already"
+  },
+  {
+   "say": "The book of 1840–44 took its descriptions from skins a Mr. Townsend got on the Columbia river, the male’s shot in June 1835.",
+   "on": [
+    "habitat3",
+    "habitat4"
+   ],
+   "why": "about the book’s specimens more than about the bird; the river is no land the map can fill"
+  },
+  {
+   "say": "The book of 1840–44 gives it a black bill, black feet and a brown iris.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page ran long; the article’s opening has the eyes black, which is told in the doubts"
+  },
+  {
+   "say": "The book of 1840–44 describes quills and larger coverts of dark greyish-brown, and a greenish blue on the sides of the head and the front of the breast.",
+   "on": [
+    "looks1",
+    "looks2"
+   ],
+   "why": "feather by feather, too fine for a child of ten; the lead keeps the book’s one colour word for the upper parts"
+  },
+  {
+   "say": "Where it is far from people it has less trouble than other bluebirds with rivals for natural nest holes.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "Conservation names the rivals; the page ran long"
+  },
+  {
+   "say": "Numbers fall where the trees are not big enough for nest holes, and where the management of forest and farmland has left fewer nest sites.",
+   "on": [
+    "wp:Conservation_status/p1/s9"
+   ],
+   "why": "the page ran long; Conservation has the fall in numbers, its causes and the nest boxes"
+  },
+  {
+   "say": "House cats, raccoons and a parasitic blowfly are the main dangers to birds in nest boxes.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "the page ran long; Conservation has four tiles"
+  },
+  {
+   "say": "In birds exposed to the noise of gas wells a stress hormone was changed, which may leave them open to disease.",
+   "on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:Conservation_status/p2/s3"
+   ],
+   "why": "needs a hormone explained; the small line on the noise says what a child can follow"
+  },
+  {
+   "say": "A female that leaves the nest more often lets the warmth of her eggs go up and down, and fewer hatch.",
+   "on": [
+    "wp:Conservation_status/p2/s6",
+    "wp:Conservation_status/p2/s7"
+   ],
+   "why": "said of female bluebirds in general, in a chain of reasons about noise; the page keeps to the study’s finding"
+  },
+  {
+   "say": "Currucoides, the second word of its scientific name, means “resembling curruca”, a word Linnaeus had used in his name for the lesser whitethroat.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs another bird and a Greek ending explained; the page ran long"
+  },
+  {
+   "say": "It can grow very fond of a nest box, above all one where it has raised a clutch, and may even use a nest again, though not always.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the page ran long; Nesting says that it takes to nest boxes"
+  },
+  {
+   "say": "A feeder that offers insects, fruit or other prepared food draws it.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; the small line under the summer food says what that sentence tells of seeds"
+  },
+  {
+   "say": "William Swainson introduced the genus Sialia in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps that the three bluebirds share the genus"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a plain fact that says little to a child; Its names has four tiles"
+  },
+  {
+   "say": "It scores 8 out of 20 for concern on a continental list, and is absent from a watch list of 2014.",
+   "on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "two listings that are not the Red List’s and that the article does not explain; named in status_read"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 0.309 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span, which stands on the face"
+  },
+  {
+   "say": "Writers and poets have long made the bluebird a bringer of joy.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s2"
+   ],
+   "why": "said of bluebirds in general, not of this species"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 15.5–18 cm. The book of 1840–44 has 7¼ inches to the end of the tail, which is 18.4 cm and a little above the article’s span. The article’s figure stands on the face; the book’s stands under it in the book’s own words and inches, since the packet holds it inside a quotation and not as a number.",
+  "The wingspan: the article’s 28–36 cm stands. Wikidata’s 0.309 metre lies inside it and is not shown; the card prints 36 cm, the top of the span.",
+  "The weight: the article’s 24–37 g stands as the bird’s weight (its sentence does not say “adult”). Wikidata’s only mass is 3.2 gram, marked “birth weight”; it stands on the second ruler, named as Wikidata’s and as the weight at birth.",
+  "The clutch: the article has four or five eggs. Wikidata’s “litter size” is 5.5, by its look a mean, and is not shown.",
+  "The eye: the opening of the article gives the bird black eyes, the book of 1840–44 a brown iris. Neither is shown; the book’s words are among the candidates.",
+  "Seeds: one sentence of the article (Feeding, the first) has the winter food include the seeds of fruits, another (Feeding, the third) has the bird eat no seeds. The small line under the summer food tells both, as what the article says in two places; the page does not say which is right. That the bird comes to a feeder for other food is among the candidates.",
+  "Who made it known: the book of 1840–44 has a Dr. Richardson bring it first to the notice of ornithologists, with a specimen of July 1825; the article dates its formal description to 1798 and names Bechstein. Both stand under Its names, each named for what it is.",
+  "The book’s account is headed Arctic Blue-bird, Sialia arctica; the packet says this is the card’s bird under an older name.",
+  "The female in autumn: the opening of the article gives her throat and breast a red-orange tinge, its Description only the brownish flank. Neither is shown.",
+  "The young bird’s days in the nest: the sentence has “usually” well before the figure; the name over the figure carries it, the figure carries “about”.",
+  "The three shares under the map are estimates of Partners in Flight; each row’s name says so. They are shares of the breeding population and need not add up to 100: a bird may be counted in more than one land.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a Red List status. Two sentences speak of other listings (a score of concern, a watch list of 2014) and are named in status_read, though the generator’s words do not find them.",
+  "The map, no fill of the book’s: the book of 1840–44 names the Fur Countries, Fort Franklin and the Columbia river. None is an area of the map’s set (a region under an old trade name, a fort, a river), so the page has no fill of a book’s and the map rests on sentences alone.",
+  "The map, the United States: filled as its main part (“Lives”) for the sentence on the shares of the breeding birds, which names the land outright. The main part and not the whole land, because the article names Alaska, a far part, by itself; Hawaii stays plain. Words of the kind of the ruled rows on a region of North America (“western North America”, in the opening and under Distribution) would fill Canada and the United States whole; the narrower fills hold.",
+  "The map, Canada: one sentence names “western Canada”, a part that the set has as an area (British Columbia, Alberta, Saskatchewan, Manitoba), and another names Canada alone as a breeding land. By the rule of 6 Dec 2026 the part is filled and not the whole land; the line under the map says so. Its kind is “Lives”: the sentence has the bird go there in summer and does not say that it nests there.",
+  "The map, Alaska: filled as “Breeds” by the clause “end”, for the sentence that has the breeding habitat reach Alaska in the north; it joins the fill of Western Canada. The other fills are “Lives”, so the map shows less breeding land than the lines say; the line under the map says so.",
+  "The map, Mexico: filled as “Winters” for the sentence on the shares, which names it outright as a winter land. Idaho and Nevada are named only as the states whose state bird this is (a land named in passing); they lie inside the filled United States.",
+  "Length: 55 statements and 995 words on the face, with the map and three rulers; the page was held at or under 1,000 words, and the cuts made for that are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "a score of concern on a continental list, not a Red List status; the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s4",
+   "why": "says the bird is absent from a watch list of 2014, which is not the Red List"
+  }
+ ]
+}

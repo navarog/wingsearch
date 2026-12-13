@@ -1,0 +1,799 @@
+{
+ "bird": "Chauna torquata",
+ "slug": "southern-screamer",
+ "name": "Southern Screamer",
+ "sources": {
+  "wikipedia": "Southern_screamer",
+  "wikidata": "Q602961"
+ },
+ "why": [
+  "The lead is the voice: the article gives the call as a loud trumpet of two notes that carries up to 3 km, and the book of 1888–89 (Sclater and Hudson) is at its best on the song of male and female and on the alarm cry. The packet names no figure of the book, so the page has no picture and opens with its lead.",
+  "The article is short (39 sentences), so the old book carries much of the page: the flocks of thousands, the nest that floats, the eggs like a goose’s, the soaring, the taming. The book’s length stands beside the article’s on one ruler, and the book’s guess that the bird was doomed stands beside today’s status. The map takes Brazil and Paraguay from the book’s words for the range, and Argentina, Bolivia and Uruguay from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The loud voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its cry is a strong blast of two notes, like a horn, with no tune to it. It has also been described as deep, husky and short, close to a bark.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far the call carries",
+       "stat": {
+        "id": "far",
+        "fig": "3",
+        "unit": "km",
+        "as": "up to 3 km",
+        "on": [
+         "wp:Vocalization/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "An 1880s book, which calls this bird the Crested Screamer, tells of its song. The male begins and the female takes up her part; then they pour out a torrent of sounds, some deep like a bassoon, some like drum-beats, others long, clear and ringing.",
+      "on": [
+       "H:s",
+       "voice8",
+       "voice11"
+      ]
+     },
+     "more": {
+      "id": "song1q",
+      "quote": "voice11",
+      "from": "It is the loudest animal-sound of the pampas",
+      "to": "It is the loudest animal-sound of the pampas"
+     }
+    },
+    {
+     "line": {
+      "id": "alarm",
+      "say": "When the birds are disturbed, or the nest is approached, both give a loud alarm cry at intervals. An 1880s book likens it to the angry cry of a peacock, but twice as loud.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "83–90",
+        "unit": "cm",
+        "as": "83 to 90 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight of one female",
+       "stat": {
+        "id": "weight",
+        "fig": "4.4",
+        "unit": "kg",
+        "as": "4.4 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "whose": "Only this one bird’s weight is known."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in an 1880s book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The book’s 32 inches make 81.3 cm: a little under the shortest length that Wikipedia’s article gives."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It has a stout body and a head that looks too small for it. The bill is greyish brown and has been likened to a chicken’s.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The head and the upper parts are grey, and a velvety black “collar” circles the bottom of the neck. The legs are rosy, and so are the feet. Male and female wear the same plumage.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in tropical and subtropical wetlands, among them marshes, lakes, and meadows that are flooded and have scattered trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It gets about mainly on foot, yet it can swim. An 1880s book calls it partly a water bird: in what it calls “desert places” it is usually found in marshes, wading in the shallow water and occasionally swimming.",
+      "on": [
+       "wp:Locomotion/p1/s1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The word under the picture is an 1880s book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats water plants: their seeds, stems and leaves. It also eats some crops.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually grazes, as geese do; people have also watched it dig for its food.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "When cattle had eaten up the old giant grasses of the pampas and sweet grasses from Europe had taken their place, an 1880s book says, the screamers took kindly to the new food, and liked the clovers best.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typical clutch size is three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1880s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "five",
+         "to": "five"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "43–46",
+        "unit": "days",
+        "as": "43 to 46 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is big, built of reeds and sticks close to shallow water. The birds often choose about the same place again, for several years.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880s book: the nest is a large one, set among low rushes and water-lilies, and is sometimes seen floating on the water, away from its moorings.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A nest may hold as many as seven eggs. October and November are the months of laying.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1880s book: the eggs are pure white, pointed at one end, and as big as a tame goose’s.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents sit on the eggs and look after the young. At eight to ten weeks from hatching the young are fledged, ready to fly; after about 12 weeks they are independent.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "An 1880s book: the young wear yellow down, like goslings, and follow their parents about from the day they hatch.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for a long time, in some cases for life. Male and female court by preening each other and calling in a duet.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1880s book says it pairs for life and is yet one of the most social of birds: look closely at a large flock, and the birds are always ranged in pairs.",
+      "on": [
+       "voice4",
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Outside the breeding season they feed in flocks, which can number up to about 100.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1880s book says that a few years earlier it was common, in the dry season, to see thousands gathered together. They feared people so little that its writer often rode through large scattered flocks without making the birds take wing.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The screamers sing all the year round and at all hours, an 1880s book says, on the ground and while soaring. The two birds of a pair always sing together, and a flock sings in concert.",
+      "on": [
+       "voice9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "They are often unfriendly towards dogs and cats, an 1880s book says. And it is dangerous for a stranger to go near the nest of breeding birds: they will sometimes attack with the greatest fury.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BRA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Southern Brazil",
+       "to": "Southern Brazil"
+      }
+     },
+     {
+      "area": "PRY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "Paraguay",
+       "to": "Paraguay"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "La Plata",
+       "to": "La Plata"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "throughout the Plata district",
+       "to": "throughout the Plata district"
+      },
+      "why": "a district; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "south to the neighbourhood of Bahia Blanca",
+       "to": "south to the neighbourhood of Bahia Blanca"
+      },
+      "why": "a limit (“south to”): the book says how far south the bird ranges; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "voice2",
+       "from": "the pampas south of Buenos Ayres city",
+       "to": "the pampas south of Buenos Ayres city"
+      },
+      "why": "plains told by a direction from a city; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the book says “Southern Brazil”. Four more places that the book names are not drawn, “La Plata” among them.",
+    "on": [
+     "range1",
+     "voice1",
+     "voice2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Argentina"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Uruguay"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Brazil and Paraguay are filled from a book of 1888–89; Argentina, Bolivia and Uruguay for sentences of Wikipedia’s. Each is filled whole, though the book says “Southern Brazil” and the first line below names only the south-west of Brazil, Bolivia’s eastern half, and Argentina as far south as Buenos Aires Province. Peru is not filled: the article lists it, but says the bird has been recorded there as a vagrant.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Bolivia’s eastern half, in Paraguay, in Uruguay and the south-west of Brazil, and in Argentina as far south as Buenos Aires Province.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In south-eastern Peru it has been recorded as a vagrant, a stray bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is generally thought not to migrate. Yet in Rio Grande do Sul, in Brazil, the numbers on the coast and inland change with the seasons, which suggests local moves between the two.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Movement/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880s book found it common throughout what it calls the Plata district, south to the neighbourhood of Bahia Blanca, and most abundant on the pampas south of the city of Buenos Ayres.",
+      "on": [
+       "voice1",
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. Estimates of its numbers differ widely, from 100,000 to 1.0 million birds, but the population is thought to be stable.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threats to it have been found. Two things could become threats: farmers who persecute it, and the draining of wetlands. Yet the bird seems able to make up for them fairly well.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1880s book thought the bird would probably not last long. Like most of the larger birds and mammals in every part of the world that draws settlers from Europe, it wrote, this one was:",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "con3q",
+      "quote": "voice3",
+      "from": "probably doomed to rapid extermination",
+      "to": "probably doomed to rapid extermination"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People sometimes tame it, and it can make a good guard animal: its loud call carries far.",
+      "on": [
+       "wp:Domestication/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An 1880s book found them very easily tamed, and so attached to their home that it was quite safe to let them fly about at will.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Each wing is armed with two sharp spurs.",
+      "on": [
+       "wp:Description/p1/s7",
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "For all these weapons, an 1880s book calls the birds extremely peaceful in temper.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is a very heavy bird and rises from the ground with effort, an 1880s book says. Yet it loves soaring: it climbs in an immense spiral until it is wholly lost to sight.",
+      "on": [
+       "voice5",
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and family",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In the local speech it is called Chajá, an 1880s book says.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The northern screamer belongs to the same genus as this bird, Chauna. The horned screamer is one more species in their family.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1880s book found it in marshes, and on open, level country with plenty of water and juicy grasses.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the second line of Habitat already has the book’s marshes; cut to keep the page at 60 statements or fewer"
+  },
+  {
+   "say": "The article also gives the wing laid flat at 50 to 57 cm, the tail at 22 to 26 cm and the ridge of the bill at 4.0 to 5.4 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page may show only 30 of Wikipedia’s own words and each figure costs four of them; the length, the weight, the clutch and the reach of the call matter more to a child"
+  },
+  {
+   "say": "Front of the neck, breast and sides are pale grey with faint white mottling and streaks; the belly is plain pale grey or white. The wings are dusky, and so is the tail.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "the look has two lines already; the page was near 60 statements"
+  },
+  {
+   "say": "A female’s calls are rather weaker and pitched higher than a male’s; the birds call perched and on the wing.",
+   "on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "cut for length; the lead already has the call, its reach and the song"
+  },
+  {
+   "say": "The article adds that the bird flies strongly.",
+   "on": [
+    "wp:Locomotion/p1/s2"
+   ],
+   "why": "the fun fact on soaring, from the book, tells it better"
+  },
+  {
+   "say": "The article calls the species monotypic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "a word that needs explaining, and the sentence does not explain it"
+  },
+  {
+   "say": "The screamers’ family, Anhimidae, is placed in the order of the waterfowl.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "cut for length; Its names and family keeps the two other screamers"
+  },
+  {
+   "say": "An 1880s book: “The voice is very powerful.”",
+   "on": [
+    "voice7"
+   ],
+   "why": "the lead quotes the book on the loudest sound of the pampas, which says more"
+  },
+  {
+   "say": "An 1880s book: on the level green pampas the bird is seen at its best, and its voice is doubly impressive there in the deep silence.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the writer’s feeling more than a fact about the bird; Range keeps where the passage has the bird most abundant"
+  },
+  {
+   "say": "An 1880s book: on sunny windless days, especially in winter and spring, they often spend hours floating slowly round in vast circles, singing at intervals.",
+   "on": [
+    "voice6"
+   ],
+   "why": "cut for length; the fun fact on soaring keeps the spiral"
+  },
+  {
+   "say": "An 1880s book: when rising, the wings make a loud noise, as a swan’s do.",
+   "on": [
+    "voice5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "An 1880s book: feeding on the new grasses, the screamers seemed as much birds of the land as Upland Geese.",
+   "on": [
+    "food2"
+   ],
+   "why": "needs another bird explained; the line keeps the clovers"
+  },
+  {
+   "say": "An 1880s book: when tamed they seem to show greater docility and intelligence than any domestic bird.",
+   "on": [
+    "habits3"
+   ],
+   "why": "a judgement of the writer’s; the fun fact keeps what he saw (easily tamed, safe to let fly)"
+  },
+  {
+   "say": "Wikidata has the bird as active by day (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its reference is given only as an item number, and no line of the page needs it"
+  },
+  {
+   "say": "The 1880s book heads its account with the scientific name Chauna chavaria; the article gives that name to the northern screamer.",
+   "on": [
+    "H:s",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the page tells the book’s English name once and keeps the old scientific name off its face, so that no reader takes it for this bird’s name today"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Southern screamer”, the revision of 26 October 2026: it gives the length of the flat wing, and no wingspan. Wikidata, item Q602961, revision 2569253092: no wingspan. Sclater and Hudson, 1888–89, vol. 2, pp. 119–122: the passages held of the bird’s account give a length, and no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s name for the bird: Sclater and Hudson head the account “Chauna chavaria (Linn.). (Crested Screamer.)”. By the packet this is the card’s bird under the name the book uses; today that scientific name is the northern screamer’s, as the article has it. The page says once, in the lead where it first quotes the book, that the book calls the bird the Crested Screamer, and never gives the book’s scientific name.",
+  "The book’s year: the citation gives 1888–89 for the two volumes. The page says “an 1880s book” in its lines and “a book of 1888–89” under the map.",
+  "The length: Wikipedia has 83 to 90 cm, the book 32·0 inches, which is 81.3 cm and lies a little under the article’s span. Both stand on one ruler, each named for its source, and the note under it says so.",
+  "The weight: the article’s first sentence of the description gives about 4.4 kg, and a later one says that only one bird has been weighed, a female of 4.4 kg. The figure is named for that one female. Wikidata’s mass of 92 gram is marked as a birth weight and cites a printed handbook that this site links and never copies: not shown.",
+  "The wingspan: no source in hand gives one (the article has the flat wing only; the book’s measures, beyond its length, are not among the passages held). The game card prints 170 cm; a page shows only the card’s nest. A note in the sources says it was looked for.",
+  "The clutch: Wikipedia has three to five as the typical clutch and up to seven; the book says the eggs are five. Wikipedia’s span is the figure, with its hedge; the book’s “five” stands under it; the seven stands in the line on the eggs. Wikidata’s “litter size” of 3.9 is no whole number (by its look a mean) and is not shown.",
+  "Pairs: the book says the bird pairs for life; the article says the bonds are long-term and last for life in some cases. Both are shown, each as its source has it.",
+  "Flocks: the article has flocks that can reach about 100 birds outside the breeding season; the book tells of thousands gathered in the dry season “a few years ago”, that is before 1888–89. Both are shown as what they are; they do not contradict each other, but a reader will see how far apart they lie.",
+  "Temper: the book calls the birds extremely pacific in spite of their spurs, and in another place says they are often unfriendly to dogs and cats and will sometimes attack a stranger near the nest. Both stand on the page (a fun fact and a line of Behaviour). The game card’s line about fights over mates rests on no source in hand and is not used.",
+  "Then and now: the book thought the bird probably doomed to rapid extermination; Wikidata’s status is Least Concern and the article has the population as believed stable. The book’s guess is told as the book’s, with its own words in quotation marks.",
+  "The book’s “desert places” (where it has the bird usually in marshes) is old English for empty, unsettled country. The page keeps the two words in quotation marks and does not explain them, since no source in hand does.",
+  "Fledging: the article has it eight to ten weeks from hatching. The page says “fledged, ready to fly”; the article does not say what the young can do at that age.",
+  "The map, the book’s fills: “Southern Brazil” fills Brazil whole by the rule of names (a part fills the land), and “Paraguay” fills Paraguay. The article has the bird only in the south-west of Brazil; the line under the map says that the land is filled whole and which part the sources name.",
+  "The map, “La Plata”: the book’s third name is not drawn. It is the old name of the lands on the river Plate, which in the 1880s could mean the Argentine Republic or a wider region; no area of the map’s set has that name, and the page does not decide which land the book meant. It could be read as an older name of Argentina, which the rule of names would fill for the book; Argentina is filled either way, here for a sentence of the article. The same holds for the book’s Plata district, Bahia Blanca and the pampas south of Buenos Ayres city: named in a line of Range, listed under “About this map”, not drawn.",
+  "The map, places from sentences: Argentina and Uruguay are filled for the opening’s list of lands (clause “named”); Bolivia for the sentence that gives its eastern half (clause “part”: the set has no area for that half, so the land is filled whole and the line under the map says which part is meant). The article has the bird in Argentina only as far south as Buenos Aires Province; the set has no area for that either.",
+  "The map, Peru: the opening lists Peru among the bird’s lands, but the sentence on its range says it has been documented there as a vagrant, in the south-east. A land named with such a hedge is not filled; the line under the map says so.",
+  "The map, Rio Grande do Sul: a state of Brazil that the map’s set has, named in the sentence on local movements. It lies inside the Brazil that the book’s words already fill with the same kind, so it is no place of its own (a sentence adds a fill, it does not name one again).",
+  "The map and the rulings of 7 Dec 2026: no land of Europe is named, and no far land rests on the old book alone (the article names Brazil and Paraguay too), so the first two rulings decide nothing here. The answer on a part that the set does not have decides Bolivia (filled whole, clause “part”, with the line under the map naming its eastern half). “La Plata” is none of the ruled words; it is left undrawn as a name that no area has, which is how the row for an old name of a region is ruled, and the hand-back puts it as a question.",
+  "Wikipedia’s own words: the article is short, so the page may show 30. It shows the figures (length, the one weight, the clutch with its hedge, the days on the eggs, the reach of the call) and three names in the map’s legend; the flock of about 100, the weeks to fledging and the count of birds are said in lines.",
+  "S3: one sentence of the article speaks of a status (the IUCN’s assessment, the same as Wikidata’s, no year). It is named in status_read; nothing stands beside Wikidata’s status.",
+  "Food pictures: one picture only, grain under the book’s word “seeds” (a pair read before). The build has no picture that plainly shows leaves, stems, clover or crops; they are said in lines.",
+  "Not used from Wikidata: the range map image (no source of its own, and nothing is read from a map of someone else’s), the “litter size” of 3.9, the birth weight, and “diel cycle: diurnality”.",
+  "Length: 59 statements, inside the aim, and 1275 words on the face, above it; the Range has 232 of them (a legend of five places, the two lines of the map, four lines). The cuts made for length are among the candidates."
+ ]
+}

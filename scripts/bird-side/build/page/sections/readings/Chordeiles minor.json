@@ -1,0 +1,1257 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chordeiles minor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To catch a female’s eye, a male nighthawk dives through the air, and a loud boom rings out.",
+   "key_sha256": "5c807ba9bb43515b888d51f2a5b46a1df537be6f256005c3087247ebd1a538c9",
+   "note": "Grounds: \"The male dives […] line keeps the purpose and the two acts.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p2/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Air makes the boom: it rushes through the primary wing feathers after the wings flex quickly downward in a dive by day. Only males are thought to boom.",
+   "key_sha256": "17540baeafe630841dcea16af37299a0f872f574b89205b7452ac75097a6f29d",
+   "note": "Grounds: \"thought to be […].\" The hedge \"thought\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 tells of its “curious evolutions” in the breeding season: falling through the air with a loud booming sound.",
+   "key_sha256": "70bb53fd20f555866de793b40ac891cadfd170e3833791e92b60962e45d5efc4",
+   "note": "The Coues ground is dated 1903 and says: \"in the breeding season it performs curious evolutions, falling through the air with a loud booming sound.\"",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 21–25 cm",
+   "key_sha256": "7c884a43c3c972243287ac438fbd07ed52af634aed1a7ea91a3fb9cf6239fade",
+   "note": "Grounds: \"21 to 25 cm ... in total length\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 51–61 cm",
+   "key_sha256": "1cf6d54c0cecdba4b9d251bd0d4ef2d7eece8a45c91fd35d72515d3f09b660ca",
+   "note": "Grounds: \"from 51 to […] ... in wingspan\". This is the wingspan, not the wing chord.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 55–98 g",
+   "key_sha256": "aecf93d8e247f6d0604be1f186c4b8ed20fa50f19d06b79795900e28e338cc7c",
+   "note": "Grounds: \"Body mass can […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 0.5–0.8 cm",
+   "key_sha256": "a3345ff8c03a6b73d448c895991dc68d956bc7b538b74e4500963ad361c92145",
+   "note": "Grounds: \"the bill is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "mouth1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak is small, yet its mouth is massive: the most remarkable thing about this bird.",
+   "key_sha256": "c69c91459e35c129bdabb1f080811cc0daa94575156a5a1e6909a2a73932f404",
+   "note": "Grounds: \"The most remarkable feature ... is its small […].\" The line restates this plainly.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is typically dark, in grey, black and brown, with fine patterns that hide it: hard to spot by day.",
+   "key_sha256": "0b8251a94019e6fb0ce1c4cb8ad45bad9e43958d22e38024f0df6a94dbebf314",
+   "note": "Grounds: \"Typically dark (gray […].\" The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, slender wings carry white patches and reach past its notched tail at rest.",
+   "key_sha256": "cbff58e568d0f59ceb6b56d7e0a31e4f67abe8b7896634f8edc71601a087bc08",
+   "note": "Grounds: \"long slender wings […]\" and \"also white wing-patches\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may turn up in forest, prairie, savannah, desert, scrub and city, from sea level or below it up to 3,000 m.",
+   "key_sha256": "b2fb9bb6b4ae22576c9243525a9ff0d4e98365700e966381b30f9f6e21faff65",
+   "note": "The grounds name forests, desert, savannahs […]'. 'May be found' is kept as 'may turn up'; leaving out beach is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of a handful of birds that will live and hunt where forest has burned or been cut clear. It prefers to nest at edges and on land at an early stage of regrowth.",
+   "key_sha256": "e987bf8f361eaf29ec6bfadb0d6863acf432221f97bb7666ab7e1d6d60b444e5",
+   "note": "The grounds say 'one of only […]' and 'prefer to nest […]'. The line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects draw it into built-up towns and cities.",
+   "key_sha256": "568e4c4aad52bc6ed300a043e2b3466df7ee363fedee334557719a1d1a14c77f",
+   "note": "The grounds say 'drawn into urban […] towns and cities' is a plain rendering of urban built-up areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts in flight for long spells, high up or over open ground, and likes best the flying insects of twilight.",
+   "key_sha256": "42d7e1f27f629a53f9049d6e9b58cc0f1e9ac68e9e6a96dab0a7e43fe8aac6c8",
+   "note": "The grounds say 'hunts on the […]' and 'Crepuscular, flying insects […]'. The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been shown to prefer beetles, wasps, bees and ants. Moths and butterflies are what it eats most; flies it actively avoids.",
+   "key_sha256": "f119fdda2b24703668f50929affba1b151373b8e444c2b0794115025a9339c2a",
+   "note": "The grounds say 'shown to prefer […]' and 'actively avoid eating […])'. The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stops hunting when dusk turns to night and starts again as night turns to dawn. It rarely feeds in full darkness, even under a full moon.",
+   "key_sha256": "3f0c832435dae959b908eee36482660c27cd68c24250502fe7468adfabf43831",
+   "note": "The grounds say 'The hunt ends […]' and 'Nighttime feeding (in […]'. The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 18 days",
+   "key_sha256": "618ef1c48291795aad89b2f7c7a2024e1da43f77256c19e6d2244f78bfbec704",
+   "note": "The grounds say 'Incubation time varies […]'. 'About 18 days' keeps the hedge, and the name means incubation.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p6/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes no nest. The eggs lie on gravel or bare rock, or sometimes on something alive, such as lichen.",
+   "key_sha256": "8c058ad99e1bf6f3e255359f20355af01ef3f2b50baa88100a3b2cacce6f9838",
+   "note": "The grounds say 'not laid in […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book agrees: no nest; the eggs lie on bare ground or rock in a field or pasture, or on a flat city roof.",
+   "key_sha256": "5aa07f803057be04cfc46584b152d7937956fd23b7cf583876d8b65df67b71f3",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: 'No nest... on bare ground or rock in field or pasture (often burnt over) or on a flat city roof'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are elliptical and strong. Their colour varies, and they are heavily speckled.",
+   "key_sha256": "be4cf1f7238f7a10c6555408bf6b8b9fe2a88cf4005021af6143cba9ae26c138",
+   "note": "The grounds say 'elliptical, strong, and […]'. The line matches.",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "young1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first flight: 18 days",
+   "key_sha256": "398d952063720838e44811bcbc6eef445c27a01eb88044112523659db8e4ebaf",
+   "note": "\"On their 18 […]\" gives the figure and the name.",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p4/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "young4",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It joins the flock: 52 days",
+   "key_sha256": "5f0ffa3ab431bf61fa54686c7d81f992067f820ad643b273e0f70afee82d6191",
+   "note": "\"At day 52 […]\". The line leaves out \"potentially migrating\", which is allowed.",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p4/s4"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sound that gives it away most is a nasal call in flight: “peent”, or “beernt”.",
+   "key_sha256": "ce22c0ee31fd1cf21f8da5c74a9b9de5ac20c71bade32c616bf0660cbe9303f9",
+   "note": "\"The most conspicuous […]\" carries the line.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Calling is reported to peak between 30 and 45 minutes after sunset.",
+   "key_sha256": "c79bb76bca0bbf520eb416bfb8d0e8f93603a9c8cd03e4aea28dca5365d82fed",
+   "note": "\"Peak vocalizations are […]\". The hedge \"reported\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not often move about on the ground. It prefers to perch lengthwise along a branch, or on a post, a roof or the ground.",
+   "key_sha256": "57b19b53266c222d73c734113613a10bc16657fb478896872b7791ea696dd9f3",
+   "note": "\"does not travel […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nighthawk does not easily leave its nest when a predator comes; it likely trusts its colours to hide it.",
+   "key_sha256": "3aca8bec0215542ba48cf29d6699fe5b7f839c166cbaa00572e0dd19f9fed859",
+   "note": "\"do not abandon […]\". The hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p6/s5"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting on the ground puts eggs and chicks within reach of ground hunters such as opossums, skunks and raccoons.",
+   "key_sha256": "366905e0fc8a9db616e7169c45361435a783dc087600252b9f9cad3a1aac88f4",
+   "note": "\"ground nesting habits […]\" carries the line.",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Canada, the United States (main part) and South America are filled whole, though the book means less. The map’s Central America takes in Mexico, which the book does not name.",
+   "key_sha256": "4f862eeb42a784b8d62808faef60321485f96463aa304bf94e78a853517f17f6",
+   "note": "\"Temperate N. Am.\" and \"much of South America\" do mean less than the whole areas filled. But nothing in the grounds shows that the map's Central America takes in Mexico, so that part is not carried.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far it may travel on migration: 2,500–6,800 km",
+   "key_sha256": "f074ba6ac28c053d17c80a74d365db8128146afd154316254497d179679b11a4",
+   "note": "\"may travel 2,500 […]\" matches the line in number, unit, span and the hedge \"may\".",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in North America and flies to southern South America for the winter, one of North America’s longer migrations.",
+   "key_sha256": "b7c24206029b4415914fb94c26476378b501de4799bcc301b775d0a29b2b4cab",
+   "note": "\"winters in southern […]\" and \"one of the […]\" carry the line, and the book has \"breeds throughout its N. Am. range\". The note that distribution there is \"poorly known\" is only left out, not contradicted.",
+   "rests_on": [
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just where it winters is poorly known. Records support Argentina, Uruguay, Paraguay, Brazil, Bolivia, Peru and Ecuador.",
+   "key_sha256": "3d164d392f05a8ef8e577f641aa31ccc676a1d43b1dc98ac7588eb8b5c544dbd",
+   "note": "The grounds say \"distribution in this […]\" and \"Records do support […]\". Leaving out \"southern South America\" is an allowed omission.",
+   "rests_on": [
+    "wp:Migration/p5/s1",
+    "wp:Migration/p5/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies north from the end of February, arriving as late as the middle of June, and south from mid-July to early October.",
+   "key_sha256": "3337c17ce68ed9a338dc325659538553e9862d95abf0a5828660a4e0eaffcabd",
+   "note": "The grounds say \"commences at the […]\" and \"commences mid-July […]\". The line matches both.",
+   "rests_on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives: 4–5 years",
+   "key_sha256": "219d0f78aa037eb0dd3f60c45b85adc5f201a899069e58eeabb45f751f5b2f46",
+   "note": "The grounds say \"has a life […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America its numbers have fallen in general, though they have risen in some other places.",
+   "key_sha256": "d13a6762aa44889189afa592e5e01713776979ca2e1777bd16dea9f0ef147215",
+   "note": "The grounds say \"a general decline […]\". The line keeps the \"some\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Noted causes of the decline are pesticides, a lack of flat roofs, more predation and lost habitat.",
+   "key_sha256": "b0bb17b3507919d12878a86d831f724310c24d45e920ec7b53328b0358c76978",
+   "note": "The grounds say \"Lack of flat […]\". The line names the same four causes.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds in towns, it is seen on flat gravel roofs. To help, people have laid pads of gravel in the corners of rubber roofs, and nesting has been seen there.",
+   "key_sha256": "038b59382a250f386c17b5ef1c82c902c90af6ea47cd4286dda8264a521b2b70",
+   "note": "The grounds say \"If urban breeding […]\" and \"gravel pads have […] … nesting has been observed\". \"Where it breeds in towns\" keeps the condition.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p4/s5",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nebraska once had the nickname “Bugeater State”, and this bird is likely the reason. Nighthawks are sometimes called “bugeaters” because they eat insects.",
+   "key_sha256": "0f460022a420e6ed1f82a80dc8e8cdcf117a42088e9470cbceee32e3efb47a2d",
+   "note": "The grounds say \"likely the reason […]\". The line keeps both \"likely\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Names_and_etymology/p3/s1",
+    "wp:Names_and_etymology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the late 1800s and early 1900s people hunted it for sport and food, and as a supposed predator. One reason: the word “hawk” in its name.",
+   "key_sha256": "88234c7387c52a172b5c499e4d0ef04e037e9c6a844a9d1b44af083ecef9898a",
+   "note": "The grounds say \"In the late […]\". The line gives one of the stated reasons, correctly.",
+   "rests_on": [
+    "wp:History/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick may be heard to peep in its egg, in the hours before it hatches.",
+   "key_sha256": "4f890b6e291b103c04c34ca3d3bae638e36e2fe4b7a2726a1decb80a88953c6b",
+   "note": "The grounds say \"The chicks may […]\". \"In its egg\" only restates \"before they hatch\", and the \"may\" is kept.",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Nighthawk” began as an English local name for another bird, the European nightjar. In the Americas the name is first recorded in 1778, for this bird’s genus and its near relatives.",
+   "key_sha256": "0db5ea0b88194ba7d82934ad7be0a0436937e5a1212aab483df94f659dd9b88e",
+   "note": "The grounds say \"originally a local […]\" and \"Its use in […]\". Leaving out the 1611 record is an allowed omission.",
+   "rests_on": [
+    "wp:Names_and_etymology/p1/s1",
+    "wp:Names_and_etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some call it the “bull-bat”: its flight seemed like a bat’s, and the boom its wings make when it pulls out of a dive like a bull’s.",
+   "key_sha256": "998a746d497dbcd7f038f569e023901a3d0b5bbbc7f17e4bb7d09fe264d57d76",
+   "note": "The source says \"sometimes called a […]\". \"Some call it\" and \"seemed like\" keep both hedges.",
+   "rests_on": [
+    "wp:Names_and_etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists five names: Night-hawk, Mosquito-hawk, Bull-bat, Piramidig and Pisk.",
+   "key_sha256": "c5f28d8d53fcde85905730aada1422484d5588e5c02941517d4a9f5ea8b99732",
+   "note": "Coues, Key to North American Birds, 1903, p. 568 lists \"Night-hawk. Mosquito-hawk. Bull-bat. Piramidig. Pisk.\" These are the five names, and the source is a 1903 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the early 1800s the whip-poor-will and this bird were taken for one species: people explained the whip-poor-will’s call as the nighthawk’s voice at night.",
+   "key_sha256": "9d6e1614fe8476b5f8fdb4be5dfc0e5509c81d9ed627c9a7ccc472788f4248e6",
+   "note": "The source says \"Up until the […]\" and \"The latter's call […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "bc790d2b9e34e77a7edcde390389a53b6f7ef77dd825d187acd676fa6f06a305",
+   "note": "\"beetles\" and \"ants\" come from the Wikipedia sentence \"Coleopterids (beetles) and […])\". The beetle picture is judged a stand-in: \"looks like an Egyptian scarab\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted in days of a young bird’s life.",
+   "key_sha256": "b636b92df08e3d4b4461949725a70ffe3f7b69172e33f47f853f5ecb7e46fe4b",
+   "note": "The source has \"On their 18 […]... first flight\" and \"At day 52 […]\". Both figures are counted in days of the young bird's life.",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p4/s1",
+    "wp:Incubation,_hatching_and_young/p4/s4"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The N. limit is reached in Labrador, the region immediately S. of Hudson’s Bay and N. of Lake Winnipeg, and farther N. W. to lat. 65°”, and the map does not draw it: limits: the book says how far north the bird goes; the map draws whole areas and no line of latitude.",
+   "key_sha256": "e42f2b1d1fa9d1c175f5a0d37506bdd8d316f94cff5cc63a25cc98dcc1f2c7fa",
+   "note": "\"The N. limit is reached in Labrador... and farther N. W. to lat. 65°\" is a northern limit. The note rightly says it is a limit and is not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “British Columbia, Washington, Oregon, and California”, and the map does not draw it: these four lie inside Canada and the main part of the United States, which are already filled, as “Breeds”.",
+   "key_sha256": "2ed369eac588fc45684e42327ea4517a2ace140fede16631483a541b2c1cf19d",
+   "note": "British Columbia lies in Canada, and Washington, Oregon and California lie in the main part of the United States. Both areas are filled as \"Breeds\" on the map as given. The note claims nothing about breeding in these four places.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Only that book has the Bahamas and Central America as winter lands: for the winter, the lines below name southern South America alone.",
+   "key_sha256": "dbe8f49e097faaa7874cc55b243f2f3ca9e284abbf61c1d9bf8555ae2e5831e4",
+   "note": "Only the 1903 book's \"winters beyond, in the Bahamas, Central, and much of South America\" names the Bahamas and Central America. The Wikipedia lines name \"southern South America\" and South American countries only. The records also list Ecuador and Peru, which are not strictly southern, but no line names the Bahamas or Central America.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p5/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “breeds throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "18bfd24c05c001edf7d933195042d3457ed9d28407c497a6f1421bd9735c3817",
+   "note": "The book's words \"Temperate N. Am.\" and \"breeds throughout its N. Am. range\" name a part of a continent. They give neither Canada's name nor an older or shorter name for Canada, so the area is not named as the rule requires.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: “breeds throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b1fd8bf33c7e070f50f08458f6e497589b85112ac0e540b8865ddb15fb9b606f",
+   "note": "\"Temperate N. Am.\" and \"breeds throughout its N. Am. range\" do not name the United States, by its name or by an older or shorter name of the same land. They name only a region of a continent.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “The Bahamas” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cee766a99844e7aced1343b022790ac7a04b9eaaa26a3f7c45c9e7aa8b18b9d2",
+   "note": "The book says it \"winters beyond, in the Bahamas\", which names the area and says the bird spends the winter there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fb1024d59352d5aeb9726f88508b2243a9d13c977a3d73e578b631bf2ce4a5fd",
+   "note": "\"winters beyond, in the Bahamas, Central … America\" names Central America, but the area as given also holds Mexico. The book's words do not cover Mexico or set it apart, so the whole area cannot be filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ab830dbd197846649c8a1a1cfe1a155f9b8fbd30176e2a8e517e76c22f95d125",
+   "note": "\"winters … in … much of South America\" says the bird winters there. The book means only a part (\"much of\"), which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0978bb5687010c34ccdb26c4bf6feed813b3e88a3fc2852ac529235c6f33caf6",
+   "note": "\"In Ontario … rated as a […]\" is a provincial rating, not a Red List status, so the sentence states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The booming dive",
+   "key_sha256": "4e178f1f5686e436f2646dac1339fb4c77a4972bfa2a0b7894049dd628c4ca86",
+   "note": "\"The male dives […] … to garner female attention\" and Coues's \"falling through the air with a loud booming sound\" carry the title.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p2/s2",
+    "food1",
+    "wp:Vocalization/p1/s5",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "2f2f66cf08a38ee9e3f690d0f6f7d6c39d60de5477d6d797409f727ff538f522",
+   "note": "\"21 to 25 cm … in total length\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c2aa944820bd373b88ee38754dc52ae2312b33e3f0beeca5835205307c7d70ab",
+   "note": "\"51 to 61 cm … in wingspan\" is the spread wings, so the name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fb2d3447e3d4fd707391f89c5ae306dfb546eeb02d4d80d00e9612f5bfad9047",
+   "note": "The section's lines give length, wingspan, mass, bill, mouth, colouring and wings, which are size and look; the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c00b20422fd055590cdc33b5e6ce583f1bb815dcae767501d1fc57c25d9d6b02",
+   "note": "\"lays two … eggs per clutch\" carries the name over the figure \"two\".",
+   "rests_on": [
+    "wp:Incubation,_hatching_and_young/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "4108e2b2262567c536d4276a6d8e56875cda0eb7d1eb471a5ef9e0721ec77c97",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book; its words \"2 eggs laid May–July\" match the quotation shown.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label introduces only that nest type, claiming nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "26abad242e95755278ee324eea37ea0bd9ea5a881302c4294055b2802e66767b",
+   "note": "Under the title stand the nasal peent call, the calling peak after sunset, how it perches, its staying on the nest when threatened and the predation that ground nesting invites: all behaviour or voice.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:lead/p1/s6",
+    "wp:Reproduction_and_nesting/p6/s5",
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "f140138150ea0d219d5a79a3f6eb2429c07c93b584ea85de6280eef62eea67a8",
+   "note": "Under the title stand the Red List status, the \"life span of […]\", the decline and its causes, and the gravel pads laid as \"managed breeding areas\" on roofs: all conservation or life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p3/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Reproduction_and_nesting/p4/s5",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is one of a handful of birds that will live and hunt where forest has burned or been cut clear.",
+   "key_sha256": "2cc99b3a8b56bdc2f992a58a19e8c368670e65ae6ae12378d4e07259edd5f49e",
+   "note": "The source says \"one of only […]\". The line keeps this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "bb29ad9a84f5b75c2391666907c3e20e065b5508ea747e21568968bc22a1ae0c",
+   "note": "The book says \"breeds throughout its N. Am. range\". The fill of Canada and the main part of the United States for \"Temperate N. Am.\" rests on the stated ruling of 7 Dec 2026.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book says “much of” it. Central America is drawn as seven countries, from Belize and Guatemala to Panama, without Mexico.",
+   "key_sha256": "8813771757b67c1a71ecb34cf37e4efebfc7373a050ba61e8da3d2946c23359f",
+   "note": "The legend fills \"South America\" whole while the book says \"much of South America\". Central America is drawn as Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama, which is seven countries and no Mexico.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it breeds in towns, it is seen on flat gravel roofs. People have laid gravel pads in the corners of rubber roofs to help, and nesting has been seen there.",
+   "key_sha256": "e4e2c62ed7fd986c3036677c1b80392047c18e407a34d4ffa999f00e05e77290",
+   "note": "The grounds say \"If urban breeding […]\" and \"gravel pads have […] ... nesting has been observed\". The line matches both.",
+   "rests_on": [
+    "wp:Reproduction_and_nesting/p4/s5",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Only that book has the Bahamas and Central America as winter lands: for the winter, the lines below name southern South America alone.",
+   "key_sha256": "adcf96bc142bec98676ab651d22855f38756603f8afd23dc93474287740aeeb2",
+   "note": "The map follows Coues 1903, and only the book has \"the Bahamas, Central\" for winter. The page lines say \"southern South America\" and list only South American countries, though Ecuador and Peru are not strictly southern.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p5/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eadf22433d71cfc4f95489635dafea0595441f883c4d46fe148ecdd6043fdecc",
+   "note": "The book says \"Temperate N. Am.\" and \"breeds throughout its N. Am. range\", and the stated ruling fills Canada whole for these words. The book's northern limit (Labrador, lat. 65°) means it covers only part of Canada, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am.”. The legend’s word rests on: the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e169eb916e3453446ab3f01f99a53baac1e4eb0be34383e041aa161ff81c30a",
+   "note": "The book says \"Temperate N. Am.\" and \"breeds throughout its N. Am. range\", and the stated ruling fills the main part of the United States whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8d90912a05e729f2cb16f434bb34f5f255cca1d44662008f81bd7ef2bf7fe6e",
+   "note": "The book says \"winters beyond, in ... Central [America]\". Central is a shorter name that holds Belize, so the winter fill is carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0aaceb16c18d1b874aacfc2e3194b56587a583f21591f96a2d49e5e5975c2082",
+   "note": "The book says \"winters beyond, in ... Central [America]\", which holds Guatemala, so the winter fill is carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "151645f8b866020dc5846082f59fa9637d1b972a11e6aec6f8bd5f0fcabbcde0",
+   "note": "The book says \"winters beyond, in ... Central [America]\", which holds Honduras, so the winter fill is carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fb63fad51aba156cdc34819a29222e76f94b94251a1dce58193fc7a4147cc908",
+   "note": "The book says \"winters beyond, in the Bahamas, Central, and much of South America\". \"Central [America]\" is a region of several lands, not a name, older name or shorter name of El Salvador, so the book's words do not name this area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "22413a21327c706c05010465e387989a0e2f7a791c3b8920215c41e07fbd8fca",
+   "note": "The book's words \"Central, and much of South America\" name only the region of Central America. They do not name Nicaragua, so they do not carry a fill of that country under \"Winters\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "503a06aa23cf2cdbdc2ba4b742fc1a47e490f221da07409ab86c599c8b592a4f",
+   "note": "\"winters beyond, in the Bahamas, Central, and much of South America\" names Central America as a whole, not Costa Rica. The rule asks that the book's words name this area itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters beyond, in the Bahamas, Central, and much of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "605d36f208dead8d592b88dc4750df1922bac993ba14ce90ff1fd6b992dceaae",
+   "note": "The book's \"Central [America]\" is not a name of Panama, nor an older or shorter name of the same land. The book does not name the area, so the fill under \"Winters\" is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e083e14a4bf0b8202a1f1bff9256f24838a537f3928bda71182d7e0c63aa588e",
+   "note": "The title stands over the IUCN status \"least concern\" (Wikidata, IUCN 2021.3), \"a life span […]\", and the decline and its causes. These are conservation and life span, and the title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p3/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Reproduction_and_nesting/p4/s5",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book says “much of” it. Central America, which the book also gives as a winter land, is not drawn.",
+   "key_sha256": "62d877e805726da75e9fac25eb4e8e213a6a7ecba2d80da47dc24b4dccc85f8c",
+   "note": "The book says \"winters beyond, in the Bahamas, Central, and much of South America\". The legend fills \"The Bahamas, South America\" and does not draw Central America, so both parts of the line match the grounds.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “Central, and much of South America”, and the map does not draw it: South America is drawn. “Central” stands for Central America, a region of several lands, and the book names none of them; the map’s own area of that name also holds Mexico.",
+   "key_sha256": "626270a3f0ba235430998fd76b9aa3c879a1180ae47b6fa1b1c409dd9c692cff",
+   "note": "The grounds carry that the book names \"Central, and much of South America\" and that South America is drawn, though \"does not draw it\" followed by \"South America is drawn\" reads unclearly. Nothing in the grounds says the map's area of that name \"also holds Mexico\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903. Only that book has the Bahamas as a winter land: for the winter, the lines below name southern South America alone. Central America, a winter land in the book too, is not filled.",
+   "key_sha256": "acfd547b07cf1746e87fa6f69c301d7792ef24fc9dfa1933c4b1a27f8d47824e",
+   "note": "The page's other lines do not name the Bahamas, and Central America is not filled, as the map summary shows. But \"name southern South America alone\" is too narrow: the lines also list records for Ecuador, Peru, Bolivia and Brazil, which are not all southern South America.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p5/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book says “much of” it. Central America, which the book also gives as a winter land, is not drawn.",
+   "key_sha256": "66644a83e6030b12b4255345bcef9317bbbb1e3a951cd5321b72e525dddd0df5",
+   "note": "The book says \"winters beyond, in the Bahamas, Central, and much of South America\". The map fills \"Winters: The Bahamas, South America\" and lists \"Central\" under \"Named in the book, not drawn\", so the line rightly says South America is filled whole against \"much of\" and Central is not drawn.",
+   "rests_on": [
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “Central”, and the map does not draw it: the book’s one word for Central America, a region of several lands; it names none of those lands here.",
+   "key_sha256": "30f2a5970b041ab769569dd2f96b54063f9570e43bfbfeccd7740da869e4c648",
+   "note": "The book's words \"in the Bahamas, Central, and much of South America\" use \"Central\" as its one word for Central America and name none of its lands. The map lists \"Central\" as named in the book but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Only that book has the Bahamas as a winter land: the lines below name no winter land outside South America. Central America, a winter land in the book too, is not filled.",
+   "key_sha256": "978cfcb683be5df1663342d95d2a2b0dbf084028a5b19456ff88680a24464379",
+   "note": "The grounds give the book as Coues, Key to North American Birds, 1903, which names the Bahamas as a winter land. The other lines name only \"southern South America\" and Ecuador, Peru, Bolivia […], all in South America, and the map does not draw \"Central\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p5/s3"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "South America is filled whole, though the book says “much of” it.",
+   "key_sha256": "6198d968af5de2d9d859dd3242e543dc310695d83095c04ffe64d32297c82ccb",
+   "note": "The book says \"winters beyond, in the Bahamas, Central, and much of South America\", and the map fills South America under Winters. The line rightly says the fill is whole although the book says \"much of\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Just where it winters there is poorly known.",
+   "key_sha256": "ea59766ad1bd86c9bf22aac470ac1792385599b30070ce9ceb856f157b74ad9b",
+   "note": "The ground says \"distribution in this […]\" of the wintering range in southern South America. The line keeps that and only leaves out the reason.",
+   "rests_on": [
+    "wp:Migration/p5/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Only that book has the Bahamas as a winter land: the lines below name no winter land outside South America. Central America, a winter land in the book too, is not filled.",
+   "key_sha256": "12f8f62480240c1084b613778a62310e54cb2f9ddc51b97ea3774da36bb0fd0f",
+   "note": "The book (Coues, Key to North American Birds, 1903) names \"the Bahamas, Central, and much of South America\" as winter lands. The page lines name only \"southern South America\" for the winter, and the map lists \"Central\" as named in the book but not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Migration/p5/s1",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p5/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e5e7c58f34a9f1a986cb53b5b433e82629909387b50bf507c98aaff8900f3800",
+   "note": "Under the title stand the flight call \"peent or beernt\" (voice), and perching, staying on the nest and ground-nesting exposure to predators (behaviour). The title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:lead/p1/s6",
+    "wp:Reproduction_and_nesting/p6/s5",
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "The sound that gives it away most is a nasal call, given in flight.",
+   "key_sha256": "ae82f74e779d64a3f6c58997b95a2a915e2f4354fa7583818bdc0324e0cd0137",
+   "note": "The line rests on \"The most conspicuous […].\" \"Gives it away most\" is a plain rendering of \"most conspicuous\", and \"nasal call, given in flight\" matches the source.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chordeiles minor",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b86a9d42c61eeb52e5b45328344f5fedfd1b5ab39ff1c21769b845c4afc556cb",
+   "note": "Under the title stand the flight call (voice), perching and ground movement, and nest-keeping in the face of predators (behaviour). The line on ground-nest predators follows from its nesting habits, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:lead/p1/s6",
+    "wp:Reproduction_and_nesting/p6/s5",
+    "wp:Predators/p1/s1"
+   ]
+  }
+ ]
+}

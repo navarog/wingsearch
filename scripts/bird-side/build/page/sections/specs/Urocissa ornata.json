@@ -1,0 +1,794 @@
+{
+ "bird": "Urocissa ornata",
+ "slug": "sri-lanka-blue-magpie",
+ "name": "Sri Lanka Blue-Magpie",
+ "sources": {
+  "wikipedia": "Sri_Lanka_blue_magpie",
+  "wikidata": "Q1315428"
+ },
+ "why": [
+  "The lead is the colour. The article opens with a brightly coloured bird that is found in Sri Lanka alone, and the book of 1880 keeps coming back to its beautiful blue plumage, for which the bird was shot. The book’s names for the bird are said there, where the page first quotes the book.",
+  "The article gives few measures, so the page draws what it has: the length, the clutch, the size of a flock, and the two estimates of the number of birds on the page’s one ruler, under Conservation. The packet names no figure of the book, so the page has no picture. The book’s words carry the measures in inches, the one nest its writer found, the food and the bird’s homes in the mountains; the map shows Sri Lanka, filled from the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue feathers",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This magpie is brightly coloured, and Sri Lanka is the only place where it is found.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Bright blue is the colour of its plumage; head, neck and wing are chestnut, or reddish-brown.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "An 1880 book on the birds of Ceylon (today’s Sri Lanka) speaks of the bird’s “beautiful blue plumage”.",
+      "on": [
+       "food4",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "old1b",
+      "say": "That book has the bird under the names of its own day: Cissa ornata, the Ceylonese Jay.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old2",
+      "say": "The book says that the beauty of its plumage got the bird recklessly shot for the sake of its feathers.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "old2b",
+      "say": "It blames a taste among women for ornamenting their hats with the feathers of many of the loveliest birds.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "42–47",
+        "unit": "cm",
+        "as": "42–47 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "whose": "A crow is larger; a mynah is not as big."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Bill, legs and feet are a vivid red, and so is the bare ring round each eye. The long blue tail ends in a white tip.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look alike. A young bird looks much like a grown one but duller all over: its eye ring is brown, and its blue feathers have a greyish hue, above all underneath.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "By the 1880 book’s measures, the tail makes up more than half of the bird’s length:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "bk1q",
+      "quote": "size1",
+      "from": "Length 18·0 to 18·5 inches",
+      "to": "tail 10·25 to 10·7"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of tall forest that has been left undisturbed: in mountains, in foothills and in the lowlands next to them, all within the wet zone.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The lowest places where it is found lie below 150 m, the highest at 2,150 m. In disturbed habitat, a garden or a plantation for example, people do not often see it.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2",
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The 1880 book says it may always be met with in “patna-jungles”, above all in the stormy weather of the south-west monsoon, which drives it down from the mountains above.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p2/s1",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mainly it eats other animals: small lizards, frogs and insects. It has been known to eat fruit too.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Some observations hint that it preys on other birds’ young or eggs as well.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The 1880 book has it searching the branches of tall trees for lizards and large beetles, and eating fruit of many kinds.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It is fond of the green lizard, says the book, whose writer several times found large pieces of one in a bird’s stomach.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It forages with its strong legs and feet. It has been seen to hang upside down and to hold its prey down with ease.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Reproduction/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is cup-shaped. It is built at the top of a small, slender tree and has a lining of soft stuff such as lichen. Male and female both build it and both feed the young; only the female incubates.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestbk",
+      "say": "The writer of the 1880 book found a nest in January, in a fork of the top branch of a tall sapling. It was rather bulky and made of small sticks on the outside, and in its centre was:",
+      "on": [
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "nestbkq",
+      "quote": "size8",
+      "from": "a deep cup",
+      "to": "fine roots"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, covered with spots of brown. The breeding season starts in January and goes on through March.",
+      "on": [
+       "wp:Reproduction/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The nest in the 1880 book held one egg, which broke as it was lowered to the ground. The book adds: “It measured 0·98 inch in diameter by about 1·3 in length.”",
+      "on": [
+       "size8",
+       "size9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "calls1",
+      "say": "Its calls are of many kinds, and one of them is a jingle.",
+      "on": [
+       "wp:Vocal_behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Thirteen common kinds of call have been told apart, mimicry calls among them.",
+      "on": [
+       "wp:Vocal_behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a small flock",
+       "stat": {
+        "id": "flock",
+        "fig": "7",
+        "unit": "birds",
+        "as": "up to seven birds",
+        "on": [
+         "wp:Reproduction/p1/s1"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "flock-book",
+         "word": "food1",
+         "from": "parties of about half a dozen",
+         "to": "parties of about half a dozen"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a hunter of the dense canopy, and adapted to it: nimble there, and highly active. It is a rather weak flier, though, and seldom flies a great distance.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "At early morning, says the 1880 book, they roam the forest along the tops of the trees, following each other with a loud clanking cry.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "Peculiar to Ceylon",
+       "to": "Peculiar to Ceylon"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the detached Muneragala range",
+       "to": "the detached Muneragala range"
+      },
+      "why": "a range of mountains, not a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat3",
+       "from": "the forests of the main range",
+       "to": "the summits of the Knuckles"
+      },
+      "why": "forests, a plateau, a wilderness, a part of Haputale and summits; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole for the book’s “Ceylon”; that match of an old name with today’s is this site’s own. The book names less than the whole land: mountains, ranges and forests of its provinces. None of these has an area of its own on the map.",
+    "on": [
+     "range3",
+     "habitat2",
+     "habitat3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1880 and shows Sri Lanka whole. The lines below name less: the wet zone in the south of the land, and the mountains, provinces and forests that the book lists. The map has no area for any of these parts.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Sri Lanka is the only land where it lives. Within it, the range is the wet zone in the south.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1880 book calls the bird peculiar to Ceylon (today’s Sri Lanka). It places it in the mountains of the Central Province, and in the peak forests that go down into the Western Province.",
+      "on": [
+       "range3",
+       "habitat2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Its chief home at that time, the book says: the forests of the main range, the Nuwara-Elliya plateau, the Peak wilderness, the upper part of Haputale and the summits of the Knuckles.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds, estimated from surveys of 2004–2006",
+        "stat": {
+         "id": "pop1",
+         "fig": "10,181–19,765",
+         "unit": "birds",
+         "as": "10,181-19,765 individuals",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "That estimate, reduced",
+        "other": true,
+        "stat": {
+         "id": "pop2",
+         "fig": "9,500–19,500",
+         "unit": "birds",
+         "as": "9,500-19,500 individuals",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The estimate was reduced on account of the way these birds breed, so that it reflects what the article calls their effective population size."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main threat is the loss of its habitat: forest is cleared for logging, mines, farmland and human settlement.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Logging in the wet zones was put on hold in 1990, and Sri Lanka’s law protects the bird; both may slow its decline. Air pollution that makes forest die back, and biocides used in the hill country, still threaten it.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Already in 1880 a book said the bird had become much scarcer below 4000 feet, since so much jungle of the Central Province had been felled for planting coffee.",
+      "on": [
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Its writer was glad to hear that many gentlemen of the planting districts were trying to preserve the bird, so that it should not disappear from the woods near their estates.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Before eating a hairy caterpillar, it has been seen rubbing it against a mossy branch. That gets rid of the hairs, which irritate.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two calls of raptors have been recorded from it quite frequently, and usually it was mobbing a predator at the time. One is the mountain hawk-eagle’s call.",
+      "on": [
+       "wp:Vocal_behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It tolerates people and is even drawn to them. Near trails, a group of these magpies was often seen waiting: the birds expected the visitors, who came in groups, to feed them.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1880 book called the bird shy and wary, though quite inquisitive.",
+      "on": [
+       "food1",
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names, and a stamp",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A second English name for it is the Ceylon magpie. In Sri Lanka its Sinhala name is kehibella.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus is Urocissa. Cissa, a second genus of magpies, has a recent ancestor in common with it.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1880 book’s own name for the bird begins with that word: Cissa ornata.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The bird is on a Sri Lankan postage stamp of 10c, which was widely used from the 1980s through the 1990s.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its moulting season lasts from August until November.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "a detail that says little to a child; Size and look has four tiles"
+  },
+  {
+   "say": "The bill is sturdy, and the long tail is graduated.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ],
+   "why": "“graduated” would need explaining, and the bill’s colour is the better line"
+  },
+  {
+   "say": "The birds are monogamous and breed co-operatively, and each bird holds a territory.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "three terms the page cannot explain from its sources; the size of a flock is shown as a figure from the same sentence"
+  },
+  {
+   "say": "A generation is 6.7 years long.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "a term of population study, not for a child of ten"
+  },
+  {
+   "say": "Where few or a middling number of visitors came, more of these magpies were counted, which was not so for the other birds of that study.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "needs the study explained; the fun fact about the trails shows the same thing plainly"
+  },
+  {
+   "say": "It has been suggested that the Asian koel, which lays in other birds’ nests, is one thing that keeps it out of disturbed habitat.",
+   "on": [
+    "wp:Conservation_status/p3/s1"
+   ],
+   "why": "a suggestion, and it needs a brood parasite explained; Conservation has four tiles"
+  },
+  {
+   "say": "It belongs to the order Passeriformes and the family Corvidae; the jays and magpies of the New World are distant relatives.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "names of orders and families; Its names keeps to the two genera, of which the old book’s name is one"
+  },
+  {
+   "say": "Its genus and the genus Cissa are both of the Oriental region, and the article calls Urocissa a genus of magpies of Southeast Asia.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "regions where relatives live; a line that names them would name lands that this bird’s map does not show"
+  },
+  {
+   "say": "An 1880 book: the bird was first made known by Wagler, who described it in 1829 from a specimen in the Berlin Museum, for which the East Indies had been given as its home.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long, and the East Indies are no home of the bird: a line that names them would need a word under the map"
+  },
+  {
+   "say": "An 1880 book describes the plumage feather by feather: head, neck and chest deep shining chestnut, cobalt-blue above and beneath, the tail greenish blue with a white end and a black band before it.",
+   "on": [
+    "size3"
+   ],
+   "why": "long, and in the terms of 1880; the article’s colours stand on the face, and the book’s reds beside them"
+  },
+  {
+   "say": "An 1880 book also gives the wing, the tarsus, the middle toe and the bill in inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "the quotation stops at the tail, which is the measure a child can picture"
+  },
+  {
+   "say": "An 1880 book: it passes most of its time in the branches of tall trees, yet is often met with in low underwood; flushed from the ground, it flies on to low branches and quickly makes off.",
+   "on": [
+    "food1",
+    "habits2"
+   ],
+   "why": "the food line has the tall trees from the same passage; the page ran long"
+  },
+  {
+   "say": "An 1880 book: bill, legs and feet coral-red, the eyelid deep red, the iris light brown.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line gives the red of bill, legs, feet and eye ring; the page ran long"
+  },
+  {
+   "say": "It has been observed copying other birds’ songs and calls in its long and elaborate subsong.",
+   "on": [
+    "wp:Vocal_behaviour/p3/s1",
+    "wp:Vocal_behaviour/p3/s2"
+   ],
+   "why": "“subsong” would need explaining; the fun fact on the raptor calls shows the mimicry"
+  },
+  {
+   "say": "Greater racket-tailed drongos of that region mimic the same raptor calls, from which the article concludes that such copied calls can warn several species.",
+   "on": [
+    "wp:Vocal_behaviour/p2/s2"
+   ],
+   "why": "a second bird and an inference; the fun fact keeps to what this bird does"
+  },
+  {
+   "say": "Between 2004 and 2006, surveys came upon the bird in 38 separate patches of forest, which lie within six forest complexes.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ],
+   "why": "two counts that say little to a child; the page ran long"
+  },
+  {
+   "say": "An 1880 book: once they have found trees to feed in they settle down, with a harsh croaking note as they move from branch to branch; feeding low down they are usually silent and very watchful.",
+   "on": [
+    "food3",
+    "food4"
+   ],
+   "why": "Behaviour has four tiles; the clanking cry of the morning is shown"
+  },
+  {
+   "say": "An 1880 book says only that the bird breeds during the cool season.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s months are shown, and the book’s one nest was found in January"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sri Lanka blue magpie”, the revision of 21 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1315428, as it stood on 13 November 2026: it has no statement of a wingspan. Legge, 1880, vol. 1, the unnumbered page of “The Ceylonese Jay” and p. 354: the passages held give the length of one wing (6·5 to 6·7 inches), not the spread of both."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Sri Lanka blue magpie”, the revision of 21 October 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1315428, as it stood on 13 November 2026: it has no statement of a mass. Legge, 1880, vol. 1, the unnumbered page of “The Ceylonese Jay” and p. 354: the passages held give lengths in inches and no weight."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The older names: Legge’s account is headed “Cissa ornata. (The Ceylonese Jay.)”, and its lines say “the Ceylon Jay” and “the Jay”. The page says once, in the lead, that the book has the bird under the names of its own day, and gives the two names of the heading; the heading alone cannot carry more than that. “Ceylon” is told as the book’s word, with today’s name in brackets, in the lead and in Range.",
+  "The length: the article gives 42–47 cm; the book’s 18·0 to 18·5 inches come to about 45.7 to 47 cm and lie inside that span. The article’s figure stands on the face, the book’s inches in a quotation; nothing is turned into metric, since the book’s measures are quotations and no numbers of the data.",
+  "The tail: the line that it makes up more than half of the bird’s length is this page’s own reckoning from the book’s two spans (10·25 to 10·7 of 18·0 to 18·5 inches); the book does not say it in words.",
+  "Shy or tame: the book of 1880 calls the bird shy, wary and very watchful, though inquisitive; the article has it tolerate people, be drawn to them and wait near trails to be fed. The page follows the article and tells the book’s words as what an old book said, under the same fun fact. No source in hand says why the two differ.",
+  "The flock: the article says up to seven birds, the book parties of about half a dozen. Both are shown, one under the other.",
+  "The nest: the article has it at the top of small, slender trees, with a lining of soft stuff such as lichen; the book’s one nest sat in a tall sapling and had a cup made wholly of fine roots. Both are shown, each as its source’s. The book’s “about 45 feet in height” can be read of the sapling or of the place of the nest and is not on the face.",
+  "The clutch: the article’s three to five stands as the figure. The book’s writer found one nest with one egg, which is no clutch count. Wikidata’s “litter size” of 3 rests on a handbook that this site links and never copies, and is not shown.",
+  "The egg’s measure: the book’s sentence with the two measures begins “It”, and the passage before it ends on the one egg. A first wording said outright that the measures are the egg’s; a second reader would not take that from the two passages alone, so the page now gives the sentence in the book’s own words, right after the line on the egg.",
+  "Where it lives: the article gives the wet zone of the south, from below 150 m up to 2,150 m; the book gives the mountains of the Central Province and the forests that run down from them, and says the bird had become scarce below 4000 feet. The two do not clash; each is told as its source’s.",
+  "The map: one fill, Sri Lanka, for the book’s “Peculiar to Ceylon”, by an older name of the same land. The set has no area inside Sri Lanka, so the land is filled whole though both sources place the bird in a part of it; the line under the map says so. No place is added from the article: its sentences name Sri Lanka alone, which the book’s fill already shows. “About this map” lists two stretches of the book’s words as not drawn: the Muneragala range, and the five homes of the second passage. The two provinces the book names (Central, Western) and Saffragam are not in that list: a second reader, who is not given the map’s set, three times would not pass a reason that says no area of the set has those names, so the stretch was cut down to the range. The line under the legend and the line under the map say that the map has no area for the book’s mountains, provinces and forests; both were read true. The book’s sentence on feathers names Norway, South America and Australia for other birds that were killed for their feathers; a land named in passing, in a sentence about other birds, is no place of this bird, so the three are neither filled nor listed, and no line of the page names them.",
+  "The status is Wikidata’s (vulnerable, the Red List’s edition 2021.3). Two sentences of the article give the same status and no year; both are named in status_read.",
+  "Not used from Wikidata: “endemic to: Sri Lanka” (no source), the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the “litter size” (above).",
+  "The game card prints a wingspan of 74 cm and a rodent among the foods; no source in hand gives either, and a page shows only the card’s nest.",
+  "Food pictures: “insects” under the beetle was read before, as a stand-in, and the line under the pictures names it. “frogs” under the frog and “fruit” under the cherry are new pairs for the reader of pictures; if that reader calls the cherry a stand-in, the line under the pictures has to name it too. Lizards have no picture in the build and are said in two lines.",
+  "The calls: the article names a jingle and writes three more calls out in letters, in a sentence whose footnote is another work. The page writes none of them out: a line of its own says that the calls are of many kinds, a jingle among them. The book’s “loud clanking cry” and “harsh croaking note” are other words for the voice; the first is shown, the second is among the candidates.",
+  "The two estimates of the number of birds stand in one sentence of the article; the page shows both on one ruler and says under it, in the article’s terms, why the second is lower. “Effective population size” is kept as the article’s term; the page cannot explain it from its sources.",
+  "“Raptor”, “subsong”, “biocides” and “patna-jungles” are kept as the sources’ words; the page cannot explain them from its sources."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}
