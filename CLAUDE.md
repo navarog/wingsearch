@@ -1925,12 +1925,20 @@ which goes by a number of the table of keys,
 the table of names (every card's own name, a name for one card and no second, a table that says otherwise, which is refused, and the one changed cell that joins a name that waits for a person's yes),
 a card's own name that waits where the repository's review of the species says it is another bird's today or a part of the card's bird,
 which gives its card no square until one cell says yes,
-a card's own name that waits where the look at its map found another card's bird under it,
+a card's own name under which the look at its map found another card's bird,
+which is joined for one region alone,
+a card's own name that holds two groups of the checklist,
+which is joined for the lands of the card's group alone,
+a card's own name that is joined for a region,
+whose row has to say why,
 a name of an old book,
 which names its leaf,
 the words read there and every step of its tie,
 a name with lines in two files,
 the region of a name that is a card's in one region alone (named places inside it and outside, its edges on whole and half degrees and on no border of a state, the squares outside it counted apart),
+the boxes of each later region against the lands the map base draws (the Americas, Australia with New Zealand, and South-East Asia to Australia),
+a region over the meridian of 180 degrees,
+which has a box on each side of it,
 the request the tool writes and the request that follows it,
 and the proposal from GBIF's own list of names,
 which joins nothing;
@@ -1955,8 +1963,10 @@ the frame's style sheet to the tool's own rules for its piece and to no rule for
 the frame's code to no `innerHTML`,
 the frame's words to the first lines of the sightings' approved list,
 every line of that list to being a row of every language file,
-but for the legend's line of a name that is joined for a region,
-which it holds to standing last in the list and to a row of the table of names,
+but for the legend's lines of the names that are joined for a region,
+four today,
+which it holds to standing last in the list,
+each to a row of the table of names,
 the service worker's lists to naming no file of the sightings,
 and what the site serves to saying nothing of made-up counts,
 with a record of a download saying in its one field for it that its counts are not made up and speaking of made-up counts nowhere else.
@@ -1977,6 +1987,13 @@ no map is drawn from the lines of a name that waits for a person's yes,
 or of a name the table of names does not join for the card,
 and no card that is a race of a species has a map;
 the legend's line of a name that is joined for a region stands on that card's map and on no other;
+a map of such a name says the region in its record as the table of names says it and has no hexagon outside the region,
+where a hexagon is held by the half-degree squares of the region's boxes that it can be made of,
+because a record keeps hexagons and no squares;
+the American Flamingo's map rests on its own name in the Americas alone,
+and the Greater Flamingo's on no line of that name;
+the page of credits says of as many maps as the records say a region that they hold the records of their name in one region alone;
+and it gives all of them no reason that only some of them have;
 and no element of a map has a stroke but the coast's.
 Each of those looks is tried first on copies it makes in memory with one fault each, and fails on a fault it does not name.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
@@ -7179,7 +7196,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 615 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 616 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7829,16 +7846,17 @@ On the English site nothing is different: the part's files are the same byte for
 ### The map of recorded sightings
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
-**724 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-615 of them are birds that have the part "The bird":
-the page of 614 has the frame in the Range section,
+**727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
+616 of them are birds that have the part "The bird":
+the page of 615 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and one,
 whose Range draws no map,
 ends its part with the map alone.
-The other 109 have no part, and their page ends with the map alone.
-23 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, 3 have lines only under a name that waits for a person's yes, and 2 are a race of a species.
-15 of the 23 have the part: 14 show their range map alone, as before, and one shows no map; the pages of the other 8 are what they were.
+The other 111 have no part, and their page ends with the map alone.
+20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
+14 of the 20 have the part: 13 show their range map alone, as before, and one shows no map; the pages of the other 6 are what they were.
+The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
 the check,
@@ -7849,8 +7867,11 @@ whose own tests are held on made-up counts.
 the run's pictures on sheets of 24,
 beginning with the maps whose records lie furthest from the lands of their range map,
 and each map of a name that the table of names joins by a person's yes or for a region by itself.
-One map drew another card's bird, and its name waits (the American Flamingo's, below).
-The look was made by a language model from the run's pictures and tables; no person has looked at the maps.
+One map drew another card's bird beside its own (the American Flamingo's, below), and its name waited until it was joined for the Americas alone.
+A map that was drawn anew after that look was looked at before it was taken in as well:
+the three that came on 12 December 2026 and the one that was narrowed then,
+each beside the map it had been where it had one.
+Each look was made by a language model from the run's pictures and tables; no person has looked at the maps.
 **The browser tests of other files that spoke of a bird's page as it was without a map say what is so with one**: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
@@ -7954,22 +7975,41 @@ The look was made by a language model from the run's pictures and tables; no per
   **A card's own name waits in the same way where the repository's review of the species (`scripts/species/overrides.json`) says that the name is another bird's today,
   or a part of the card's bird,
   and GBIF's list of names holds another name of the split**:
-  the Barn Owl's (card 22),
-  the Yellow Warbler's (707),
-  the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
+  the Barn Owl's (card 22) and the Yellow Warbler's (707),
   each row with the review's words.
   Such a card has a map only from another name of its bird that the table joins.
   For the Barn Owl and the Yellow Warbler that is the name the review gives for the card's bird of today (`Tyto furcata`, `Setophaga aestiva`),
   a row of the kind `ebird` with a yes of its own,
   answered on 10 December 2026.
   A request that follows the full one asks for that name, and the card's map is drawn from its lines alone, while the card's own name goes on waiting beside it.
-  For the Australasian Pipit and the Rufous-Naped Wren nothing was confirmed, and they have no map.
-  **A card's own name also waits where the look at its map found another card's bird under it**:
-  the American Flamingo's (601),
-  whose hexagons lay in Africa and Europe as well as in the Americas,
+  **Three own names that waited are joined since 12 December 2026,
+  each settled by the card's printed name against the checklist**,
+  as answered on that day:
+  the Australasian Pipit's (card 264),
+  the Rufous-Naped Wren's (672) and the American Flamingo's (601).
+  The checklist is eBird's taxonomy, the file that `scripts/species/ebird-match.json` names.
+  Each row's cell says `confirmed on 2026-12-12`,
+  and its source has a ground of its own after the ground it had:
+  what the card prints,
+  the checklist's code,
+  category and names for the birds it speaks of,
+  what was chosen,
+  and that the choice was made by a language model and no person held it.
+  The Pipit's and the Wren's cards print the name of a species as it was before the checklist parted it, so every part is the card's bird and the lines under the card's name are the card's.
+  The Pipit's name is joined for "Australia, Tasmania and New Zealand" alone, because the name also holds squares in other lands.
+  The Wren's is joined whole: its lines lie from Mexico to Costa Rica, but for stray squares.
+  **Both maps lack what GBIF files under the other names of the split**,
+  which no download holds:
+  `Anthus australis` for the Pipit,
+  and `Campylorhynchus humilis` and `Campylorhynchus capistratus` for the Wren.
+  The Wren's map is thin south of Mexico; whether the two other names hold what it lacks there was not checked, because no download holds them.
+  A request that follows the full one for those names would bring what GBIF files under them, as one did for the Barn Owl.
+  **The American Flamingo's own name had waited because the look at its map found another card's bird under it**:
+  its hexagons lay in Africa and Europe as well as in the Americas,
   where the flamingo of Africa and Europe is another card's bird (the Greater Flamingo, 138).
-  Its row says which look, where the hexagons lay and which card the other bird is, and the review says nothing of the name.
-  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way.
+  The checklist has the card's bird as a species of its own, so the name is the card's, and the doubt was only what GBIF files under it.
+  It is joined for "the Americas" alone, and its squares elsewhere are counted apart; the Greater Flamingo's map is drawn from its own name, `Phoenicopterus roseus`, and its files are what they were.
+  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way as a name of GBIF's list.
   The tool's README has, under "What the rule does not stop", what nothing here sees: a split the review does not speak of, or a name under which GBIF files a second bird.
   **The lines of a whole species are never the lines of a card that is one race of it**: the request asks for the species, because a download has no line under a race's name, and such a card has no map.
   **A name can be a card's in one region alone.**
@@ -7982,6 +8022,26 @@ The look was made by a language model from the run's pictures and tables; no per
   A square of the name outside the boxes is counted apart and is never drawn or added to the card's numbers.
   An island that lies in a square of the coast's own box is in, no edge lies on the border of a state, and nothing of a region is drawn on any map.
   The legend of such a map has one line more, "records filed under T. guttata, Australia only", and a piece carries it exactly when its record says the name and the region.
+  **Four names are joined for a region,
+  and three of them are a card's own name**:
+  the Zebra Finch's,
+  the American Flamingo's ("the Americas only"),
+  the Australasian Pipit's ("Australia and New Zealand only") and Horsfield's Bushlark's (card 297, "South-East Asia to Australia only").
+  A card's own name that is joined for a region says why in its row, in a ground of its own, and the tool refuses the table otherwise.
+  Horsfield's Bushlark was narrowed on 12 December 2026,
+  as answered on that day (narrow a card where it can be done honestly, the way the Zebra Finch's is, with the legend saying so):
+  the checklist has the card's scientific name as one species with two groups,
+  GBIF files both under it,
+  and the card's bird is the group of "South-East Asia, New Guinea and Australia".
+  Over land its western edge lies in a gap of the name's own squares, 12.5 degrees wide, and the edge's reason says so.
+  **Four cards that were looked at for the same were left as they are,
+  because no honest region parts the card's bird from what its name also holds**:
+  the Red Junglefowl's (417),
+  the Common Teal's (375),
+  the Sandwich Tern's (564) and the House Wren's (153).
+  A file of counts has no column for a subspecies or for whether a bird was kept, so nothing narrows a map by either.
+  **No box lies across the meridian of 180 degrees**: a region that reaches over it has a box on each side, as the Americas have for the Aleutian Islands and New Zealand for the Chatham Islands.
+  **A region says where a record lies and not which bird it was**: a kept or stray bird of another kind inside a region is drawn, and a bird of the card's kind outside it is counted apart.
 - **GBIF's own list of names gives a proposal and joins nothing.**
   `sightings_names.py`,
   with that list (a small download of its own: a line for every name GBIF files records of birds under) and a run's folder,
@@ -8035,7 +8095,7 @@ The look was made by a language model from the run's pictures and tables; no per
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
   In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 630 birds is 9.9 kB gzipped.
-  With the 724 birds it names it is 31.7 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
+  With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
   On a page that has the part,
@@ -8127,10 +8187,16 @@ The look was made by a language model from the run's pictures and tables; no per
   the component hands them to the translation as it does a part's `labels`.
   Each is a row of the `Other` sheet and of every language file, as a part's fixed words are: `scripts/bird-side/add-labels.py` reads the pages' list and then this one.
   None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
-  **One line of the list is a bird's name and a place's**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
-  `add-labels.py` makes a row of the sheets of it as of every line of the list, for a translator who wants the place's name in the language.
-  No language has translated it, and every language shows it as it is written.
-  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds them to being exactly the lines that the table's rows with a region make.
+  **Four lines of the list are a bird's name and a place's**:
+  the legend's lines of the names that are joined for a region,
+  the last lines of the list,
+  from "records filed under T. guttata, Australia only" on.
+  `add-labels.py` makes a row of the sheets of such a line as of every line of the list, for a translator who wants the place's name in the language.
+  The first of the four is a row of every language file; **the three that came after it are no rows yet**, and the script's next run makes them rows.
+  No language has translated one, and every language shows them as they are written.
+  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for,
+  holds them to being exactly the lines that the table's rows with a region make,
+  and says how many of them are no row yet.
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**
   No file of the sightings is in a list of the service worker:
@@ -14836,6 +14902,16 @@ and the fonts.
   with its sentence:
   a change that brings maps changes it there,
   and `test/readme.test.mjs` holds its numbers to the list of the maps that the site serves and to the number of the bird and hummingbird cards.
+  The same part of that page says how many maps hold the records of their name in one region alone,
+  in a line that begins with the number;
+  `test/bird-sightings.test.mjs` holds that number to the records that say a region,
+  so a change that joins a name for a region,
+  or frees one,
+  changes the line there.
+  The line gives one reason for all of them,
+  that the name also holds records elsewhere:
+  that a name holds another bird there is said by some rows of the table of names and not by all,
+  and the test fails on a line that says it of every map.
 - **The README shows two pictures of the site,
   files of `docs/readme`**:
   the top of the American Crow's page (its head, the card, painted with the bird's plate, and what the card says) and the map of recorded sightings further down that page.

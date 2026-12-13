@@ -40,7 +40,8 @@ const NEITHER = CARDS.filter(bird => !(bird.scientific in SEEN) && !(bird.scient
 const [HEAD, ...ROWS] = repo('scripts/bird-side/sightings/names.tsv').split('\n').filter(row => row).map(row => row.split('\t'))
 const REGIONS = ROWS.map(row => Object.fromEntries(HEAD.map((column, at) => [column, row[at] ?? '']))).filter(row => row.region)
 const lineOf = (row: Record<string, string>) => {
-  const [, short] = repo('scripts/bird-side/sightings/sightings_region.py').match(new RegExp(`^    '${row.region}': \\('([^']+)', \\($`, 'm')) ?? []
+  const [, short] = repo('scripts/bird-side/sightings/sightings_region.py').match(new RegExp(`^    '${row.region}': \\('([^']+)', `, 'm')) ?? []
+  if (!short) throw new Error(`sightings_region.py has no short word for the region "${row.region}"`)
   const [genus, ...others] = row.name.split(' ')
   return `records filed under ${genus[0]}. ${others.join(' ')}, ${short} only`
 }
