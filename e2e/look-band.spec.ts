@@ -385,17 +385,24 @@ test('Tab goes through the band in the order of the screen and on to the search 
         name: element.getAttribute('aria-label') || told.textContent.trim().replace(/\s+/g, ' '),
         inBand: !!element.closest('app-site-band'), shown: element.matches(':focus-visible'),
         ring: [style.outlineStyle, style.outlineWidth, style.outlineOffset], colour: style.outlineColor,
+        // The bar a field stands in, which shows the keyboard for the field: its edge, and the outline inside it.
+        bar: Array.from(element.closest('.perch') ? [getComputedStyle(element.closest('.perch'))] : [], pill =>
+          ({ edge: pill.borderTopColor, ring: [pill.outlineStyle, pill.outlineWidth, pill.outlineOffset], colour: pill.outlineColor }))[0],
       }
     })
     if (stop === 'rules') expect(on.name, 'the door of the rules question page').toMatch(/^Rules question\?/)
     else if (stop === 'Birdle') expect(on.name, 'Birdle\'s door').toMatch(/^Birdle/)
     else expect(on.name).toBe(stop)
     expect(on.shown, `the keyboard shows on "${stop}"`).toBe(true)
-    // The field's ring is drawn inside its pill, which has the row's edge around it.
+    // The field draws no ring of its own: its pill shows the keyboard, by an edge in the ring's
+    // colour and 2px more of it inside that edge (search-field-outline.spec.ts).
     const field = stop === 'Search birds and bonus cards'
     expect(on.inBand, `"${stop}" is ${field ? 'the first stop after' : 'a stop of'} the band`).toBe(!field)
-    expect(on.ring, `the ring on "${stop}"`).toEqual(['solid', '3px', field ? '-2px' : '2px'])
-    expect(rgbOf(on.colour), `the ring's colour on "${stop}"`).toEqual(ring)
+    const shown = field ? on.bar : on
+    expect(on.ring[0], `the ring on "${stop}" itself`).toBe(field ? 'none' : 'solid')
+    expect(shown.ring, `the ring ${field ? 'inside the edge of the pill of' : 'on'} "${stop}"`).toEqual(['solid', field ? '2px' : '3px', field ? '-5px' : '2px'])
+    expect(rgbOf(shown.colour), `the ring's colour on "${stop}"`).toEqual(ring)
+    if (field) expect(rgbOf(on.bar.edge), 'the edge of the field\'s pill, with the caret in the field').toEqual(ring)
   }
 })
 

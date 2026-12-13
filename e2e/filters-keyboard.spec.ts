@@ -129,7 +129,7 @@ const FILTERS = 'app-search aside.filters'
 /** Whether the filters stand beside the list in this window, where they are open when the page opens, or in the list's place. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 
-type Control = { name: string, at: Locator, state: State, field?: boolean, within: string }
+type Control = { name: string, at: Locator, state: State, field?: boolean, within: string, shownOn?: Locator }
 
 /**
  * Every control of the search row, of the row under it and of the open filters, in the order of the
@@ -155,7 +155,8 @@ function controls(page: Page, set: string[] = []): Control[] {
   const fieldsOf = (of: 'points' | 'wingspan') => (['From', 'To'] as const).map(label =>
     ({ name: `the field "${label}" of the ${of}`, at: rangeField(page, of, label), state: A_NUMBER }))
   return [
-    { name: 'the search field', at: searchField(page), state: null, within: ROW },
+    // The search field shows the keyboard on its bar, the pill it stands in (search-field-outline.spec.ts).
+    { name: 'the search field', at: searchField(page), state: null, within: ROW, shownOn: page.locator('app-search .perch') },
     { name: 'the button that shows and hides the filters', at: filtersButton(page), state: OPEN, within: UNDER },
     { name: 'Reset, in the row under the search row', at: rowReset(page), state: null, within: UNDER },
     ...set.map(says => ({ name: `the chip of ${says}`, at: chip(page, says), state: null, within: UNDER })),
@@ -1068,7 +1069,8 @@ for (const { name } of VISITS) {
     // bonus cards field and the "Bird display" list are fields of Material's: each keeps the line
     // Material draws under it and has the ring round the field's own box, which holds its label,
     // its value and that line. The search field and the fields of a range are no fields of
-    // Material's: each has a ring, the search field's inside its edge.
+    // Material's: a field of a range has a ring, and the search field shows the keyboard on its
+    // bar, whose edge is heavier by 2px all round, inside, while the caret is in the field.
     // Three tests, so that none is long: the search field to the power colours, the eggs to the
     // beaks, and the bonus cards field to Reset, which is the last control however many the form has.
     for (const [part, from, to] of [
@@ -1190,8 +1192,9 @@ const fieldBox = (at: Locator) => at.locator('xpath=ancestor::mat-form-field[1]'
  * Holds a control that has the keyboard to showing it: by a ring that is two pixels deep on every
  * side of the control's middle and goes round it. The ring of a field of Material's goes round the
  * field's own box, and the line Material draws under the field is as wide as the field beside it.
+ * The search field's is the heavier edge of its bar (`shownOn`), which goes round the bar.
  */
-async function showsTheKeyboard(page: Page, { name: what, at, field }: Pick<Control, 'name' | 'at' | 'field'>) {
+async function showsTheKeyboard(page: Page, { name: what, at, field, shownOn }: Pick<Control, 'name' | 'at' | 'field' | 'shownOn'>) {
   if (field) {
     // The ring is the look's, as a stylesheet says it, on the box it goes round.
     expect(await ringAround(fieldBox(at)), `${what}: the ring round the field's own box`).toEqual(RING)
@@ -1206,7 +1209,7 @@ async function showsTheKeyboard(page: Page, { name: what, at, field }: Pick<Cont
       expect(await ringAround(fieldBox(at)), `${what}: the ring round the field's own box, with the suggestions away`).toEqual(RING)
     }
   }
-  const { strong, sides, box } = await ringOf(page, at, field ? fieldBox(at) : at)
+  const { strong, sides, box } = await ringOf(page, at, field ? fieldBox(at) : shownOn ?? at)
   expect(Math.min(sides.left, sides.right, sides.above, sides.below),
     `${what}: the ring is two pixels deep on every side (${JSON.stringify(sides)})`).toBeGreaterThanOrEqual(2)
   // (A field's own line under it is among what differs as well: the ring alone is enough to go round the field.)

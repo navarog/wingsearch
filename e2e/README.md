@@ -2003,7 +2003,7 @@ The bonus cards field's suggestions hang from that box and lie over one side of 
 so the test puts them away with Escape,
 which leaves the keyboard in the field,
 before it measures.
-The search field is no field of Material's: it has a ring, inside its edge.
+The search field is no field of Material's: it shows the keyboard on its bar, whose edge is heavier by 2px all round, inside, while the caret is in the field, and is measured round the bar.
 The sides are read on the row and the column through the control's middle.
 Where a step has a neighbour, two of the ring's three pixels show at 3 to 1 on that side: the third lies on the neighbour's edge, which is nearly the ring's colour.
 The measure is three tests, from the search field to the power colours, from the eggs to the beaks and from the bonus cards field to Reset, so that none is long.
@@ -3716,8 +3716,32 @@ and the page is at its top;
 a search text is kept the same way.
 The count is told nothing while the band is drawn, and the name of the link and of each door at a press, once each.
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
+The search field is the stop after the band: it draws no ring of its own, and its pill shows the keyboard by an edge in the ring's colour with 2px more of it inside.
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
+
+[search-field-outline.spec.ts](search-field-outline.spec.ts) is about the one outline of the search field, on both screens.
+The field stands in a bar, a pill with an edge of 3px, and with the caret in the field the bar is what shows it: its edge in the ring's colour and 2px more of that colour inside the edge.
+The field itself draws no outline and no shadow.
+The tests read the pixels as the keyboard's walk does: a picture of the bar with the caret in the field and one without, and the pixels that differ between the two by 3 to 1 or more.
+Each pixel is taken by how deep inside the bar's rounded outline it lies.
+The pixels that differ by 3 to 1 are the 2px inside the edge,
+two deep on every side of the bar's middle and enough of them to go round the bar,
+and none lies anywhere else;
+no pixel differs at all deeper inside the bar,
+which is where a second line round the field would be,
+and none outside the bar,
+where a glow or a shadow would spread.
+Every box of the page's head, and the first card, is where it was and as large with the caret in the field.
+One test comes to the field with Tab,
+one presses it with a pointer and types,
+so that the bar holds the button that clears the field,
+one puts the keyboard on that button,
+which shows the look's ring of its own while the bar is at its plain edge,
+and one goes down the list,
+where the bar holds its button to the filters,
+which keeps its ring as well.
+The file is red on a build whose field draws its own ring inside the bar, which is what the site did before.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.
 The field is a text field in a `search` landmark,

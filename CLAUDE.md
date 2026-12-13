@@ -3216,6 +3216,27 @@ which is nothing while they are drawn;
 the order of Tab and the ring;
 every text of the band standing out from its ground;
 and the band in German and in Japanese at three sizes.
+`e2e/search-field-outline.spec.ts` holds the search field to one outline,
+its pill's (the same section):
+with the caret in the field,
+by the keyboard and by a pointer's press,
+no outline and no shadow on the field itself,
+the pill's edge in the ring's colour with 2px more of it inside the edge,
+and by the pixels of a picture with the caret in the field and one without,
+those 2px two deep on every side of the pill and enough to go round it,
+no pixel that differs by 3 to 1 anywhere else,
+none that differs at all deeper inside the pill,
+where a second line round the field would be,
+and none outside the pill,
+where a glow or a shadow would spread;
+every box of the page's head and the first card where it stood;
+the same with something typed,
+beside the button that clears the field,
+and down the list,
+beside the pill's button to the filters;
+and each of those two buttons with the look's ring of its own,
+and the pill at its plain edge,
+while the keyboard is on the button.
 `e2e/look-filters-frame.spec.ts` holds the search row,
 the row under it and the filters' frame on the build (the same section):
 the field with its name,
@@ -8953,6 +8974,25 @@ Birdle's page has no band and is as it was.
   Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
   (`aria-describedby`).
   While it holds text the pill has a button that clears it, named "Clear", after which the keyboard is in the field.
+  **The field has one outline, its pill's.**
+  The pill has an edge of 3px in the band's edge colour.
+  With the caret in the field the field draws no line of its own:
+  the pill's edge is drawn in the ring's colour,
+  and 2px more of that colour stand inside the edge,
+  as an outline that is drawn inside the pill (`.perch:has(.main-field:focus-visible)` in `filters-frame.scss`).
+  So the edge is 5px where it was 3px,
+  and darker:
+  6.09 to 1 on the band where it was 4.25 to 1,
+  and the 2px it gains are 11.9 to 1 against the pill's fill,
+  which they were (each by the tokens' two colours).
+  It is no glow and no shadow, and no box of the row is another size or stands elsewhere for it.
+  A text field shows the keyboard however the caret came to it, so a pointer's press draws the heavier edge as a key does.
+  Until 13 December 2026 the field drew the look's ring inside its own box, 3px of it, 2px inside, which stood inside the pill's edge as a second line round the words alone.
+  The button that clears the field and the row's button "Filters" keep the look's ring, 3px of it and 2px off.
+  **The two rules stand under `@supports selector(:has(*))`.**
+  A browser without `:has()` (Firefox before 121) cannot be told that the pill holds the caret,
+  so there the field keeps the ring inside its own box and the pill its plain edge,
+  as before (not tried in such a browser).
   **Enter in the field does nothing on a desktop, because the list already follows the typing.**
   Where the main pointer is a finger (`(pointer: coarse)`) the field gives up the focus, which puts an on-screen keyboard away so that the list shows.
   Only the plain Enter does this:
@@ -9524,9 +9564,8 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   the cross in the bonus cards field,
   inside the cross's circle,
   the cross of a chosen bonus card and the chip of such a card.
-  The search field,
-  the button that clears it and the buttons of the row under the search row are the frame's and show the same ring,
-  the field's inside its pill (see "The band, the search row and the filters' frame").
+  The button that clears the search field and the buttons of the row under the search row are the frame's and show the same ring.
+  The search field shows the keyboard on its pill, whose edge is heavier and darker while the caret is in the field, and draws no ring of its own (see "The band, the search row and the filters' frame").
   A field of a typed range shows the ring on its box.
   **The two fields of Material's,
   the bonus cards field and the "Bird display" list,

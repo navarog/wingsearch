@@ -114,9 +114,30 @@
         text-overflow: ellipsis;
     }
 
+    // Where a browser cannot be told that the pill holds the caret (below), the field keeps a ring
+    // of its own, the look's, inside its box.
     &:focus-visible {
         outline: 3px solid var(--ws-focus);
         outline-offset: -2px;
+    }
+}
+
+// The field has one outline, its pill's. While the field has the caret the pill is drawn with a
+// heavier and darker edge: the edge's 3px in the ring's colour and 2px more of it inside them.
+// The field draws no ring of its own then, which stood inside the pill as a second line round the
+// words alone. The 2px are an outline drawn inside the edge, so no box of the row is another size
+// or stands elsewhere, and nothing glows or spreads. A text field shows the keyboard after a
+// pointer's press as well. The button that clears the field and the row's button to the filters
+// keep rings of their own (below).
+@supports selector(:has(*)) {
+    .main-field:focus-visible {
+        outline: none;
+    }
+
+    .perch:has(.main-field:focus-visible) {
+        border-color: var(--ws-focus);
+        outline: 2px solid var(--ws-focus);
+        outline-offset: -5px;
     }
 }
 
