@@ -1,9 +1,9 @@
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { Locator, Page } from '@playwright/test'
-import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
-import { test as base, expect, filtersButton, firstPage, openFilters, searchBox, tiles } from './fixtures'
+import { Page } from '@playwright/test'
+import { ZONE, at, guess, helpSheet, rows, wrongGuesses } from './daily'
+import { test as base, expect, firstPage, searchBox, tiles } from './fixtures'
 import { VersionsHost, nextVersion, versionsHost } from './two-versions'
 
 // How a new version of the site reaches a visitor whose browser has the one before (src/app/new-version).
@@ -12,7 +12,8 @@ import { VersionsHost, nextVersion, versionsHost } from './two-versions'
 // it alone looked for a new version, five seconds after it last had something to do, and nothing in
 // the app listened: a refresh showed the old page again, and so did the next one where it came
 // within those seconds. Now the app asks by itself and, when the worker has a new version ready,
-// loads the page again by itself where nothing would be lost, or shows a sign with one button.
+// the page loads itself anew: once for a version, at its own address, at once, whatever the visitor
+// is doing. It shows nothing and asks nothing, and what the visitor had stands after it.
 //
 // Each story here has a host of its own that serves the suite's one build as the first version and,
 // from a moment the story chooses, a second version made from it (two-versions.ts): the same site
@@ -21,6 +22,9 @@ import { VersionsHost, nextVersion, versionsHost } from './two-versions'
 // host. The worker is let in (the suite blocks it everywhere else), and the guard of fixtures.ts
 // holds: a request to another host, a console error or a failed request for a file of the site fails
 // the story, but for what a story says it expects.
+//
+// A story counts the loads of its page, by the visitor, by the test and by the page itself, and says
+// how many there have to be: a page that loads itself anew a second time fails it.
 
 const BUILD = process.env.E2E_SITE || 'dist/wingsearch'
 /** The stamp of a build as the page's foot shows it: the day and minute in UTC and, where the build knew it, the commit. */
@@ -85,9 +89,8 @@ test.use({ serviceWorkers: 'allow' })
 
 /** The line of the page's foot that says which version it is. */
 const stampLine = (page: Page) => page.locator('footer .version')
-/** The sign that a new version is ready, and its one button. */
-const sign = (page: Page) => page.locator('app-new-version-sign .sign')
-const refresh = (page: Page) => sign(page).getByRole('button', { name: 'Refresh', exact: true })
+/** The one key of the tab's storage that the part keeps. */
+const KEY = 'wingsearch.new-version'
 
 /** The page shows this version: its stamp in the foot, and its line. */
 async function shows(page: Page, version: Version, message = 'the version the page shows') {
@@ -120,8 +123,25 @@ async function onDevice(page: Page, versions: Versions, path = './') {
   await expect.poll(() => missing(page, versions.upFront), { message: 'files the worker has yet to fetch by itself', timeout: 60_000 }).toEqual([])
 }
 
-/** What the tab's own storage holds: the one key of the part, as it is written. */
+/** What the tab's own storage holds, as it is written. */
 const kept = (page: Page) => page.evaluate(() => Object.fromEntries(Object.entries(sessionStorage)))
+/** The part's one entry of it. */
+const mark = async (page: Page) => JSON.parse((await kept(page))[KEY])
+
+/**
+ * The browser's word that the tab is in front again, sent by hand: the event, with the page visible
+ * as it is, because a real browser lets no test hide a tab. The page asks the worker for a new
+ * version at that word, where it has not asked within the last minute; a page that a first visit
+ * opened has not asked at all, because no worker controlled it at its start.
+ */
+const front = (page: Page) => page.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')) })
+
+/** The worker's word that a version is ready, said to the page by hand as the worker says it. The page may be gone before the saying has ended. */
+const said = (page: Page, hash: string) => page.evaluate(hash => {
+  navigator.serviceWorker.dispatchEvent(new MessageEvent('message', {
+    data: { type: 'VERSION_READY', currentVersion: { hash: '0'.repeat(40) }, latestVersion: { hash } },
+  }))
+}, hash).catch(() => undefined)
 
 /** The list as a visitor has it: the address, how many cards are drawn, and the first card in view with where it stands. */
 const place = (page: Page) => page.evaluate(() => {
@@ -148,17 +168,8 @@ async function scrollDown(page: Page, to: number) {
   await page.waitForTimeout(500)
 }
 
-/**
- * Makes the new version ready on a page that is past the time in which it would load again by
- * itself, with the page's own clock left alone: the browser's word that the tab is in front again
- * is sent by hand, which is an asking (the story of that name says why it is sent so).
- */
-async function readyOnAnOldPage(page: Page, host: VersionsHost, the: Locator) {
-  await page.waitForFunction(() => performance.now() > 10_500, null, { timeout: 30_000 })
-  host.publish('second')
-  await page.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')) })
-  await expect(the).toBeVisible({ timeout: 30_000 })
-}
+/** What a story measured, for whoever reads its output: a line of its own. */
+const measured = (what: string, ms: number) => console.log(`[measured] ${what}: ${(ms / 1000).toFixed(1)} s`)
 
 /** A search text and three filters whose list is long: birds of the forest that eat invertebrates, with an "e" in a name or a text. */
 const SEARCHED = '?find=e&kind=bird&habitat=forest&food=invertebrate'
@@ -166,38 +177,40 @@ const SEARCHED = '?find=e&kind=bird&habitat=forest&food=invertebrate'
 test.describe('a new version of the site', () => {
   test.setTimeout(180_000)
 
-  test('A: one plain refresh after a new version is published shows it, or shows the sign and one press shows it', async ({ page, host, versions }) => {
+  test('A: the site is opened anew after a new version was published: the page shows it with no press and no refresh', async ({ page, host, versions }) => {
+    await onDevice(page, versions)
+    // The visitor leaves the site, and opens it again once the second version is published.
+    await page.goto('about:blank')
+    host.publish('second')
+    const loads = loadsOf(page)
+    const began = Date.now()
+    await page.goto('./')
+    // The worker answers with the first version, from its store. The app asks the worker, the worker
+    // fetches the second, and the page loads itself anew.
+    await shows(page, versions.second)
+    measured('A, from the opening of the site to the new version on the page', Date.now() - began)
+    expect(loads.count, 'loads of the page: the opening, and one of its own').toBe(2)
+    // The mark that keeps a second load from following, and nothing else, in the tab's own storage.
+    expect(Object.keys(await kept(page))).toEqual([KEY])
+    expect(await mark(page)).toEqual({ taken: [expect.stringMatching(/^[0-9a-f]{40}$/)], kind: 'new-version', at: expect.any(Number) })
+    // And the page stays: the worker looks again by itself some seconds after a load, and has nothing new to say.
+    await page.waitForTimeout(7000)
+    expect(loads.count, 'loads of the page, seven seconds on').toBe(2)
+  })
+
+  test('A: one plain refresh after a new version was published shows it: the page takes it by one load of its own', async ({ page, host, versions }) => {
     await onDevice(page, versions)
     host.publish('second')
     const loads = loadsOf(page)
-    await page.reload()
-    // The refresh shows the first version, from the worker's store. The app asks the worker, the
-    // worker fetches the second, and the page, which was only just opened and holds nothing that a
-    // reload would lose, loads again by itself. On a machine that took longer than the page's ten
-    // seconds over it, the sign is there and its button does the same.
-    await expect(stampLine(page).filter({ hasText: versions.second.stamp }).or(sign(page))).toBeVisible({ timeout: 60_000 })
-    if (await sign(page).isVisible())
-      await refresh(page).click()
-    await shows(page, versions.second)
-    expect(loads.count, 'loads of the page: the refresh, and one more').toBe(2)
-    // The mark that kept a second reload from following, and nothing else, in the tab's own storage.
-    const held = await kept(page)
-    expect(Object.keys(held)).toEqual(['wingsearch.new-version'])
-    expect(JSON.parse(held['wingsearch.new-version'])).toEqual({ hash: expect.stringMatching(/^[0-9a-f]{40}$/), kind: expect.stringMatching(/^(by-itself|pressed)$/), at: expect.any(Number) })
-  })
-
-  test('A: a page that was just opened takes the new version by itself, by one reload, and shows no sign', async ({ page, host, versions }) => {
-    await onDevice(page, versions)
-    host.publish('second')
-    const loads = loadsOf(page)
+    const began = Date.now()
     await page.reload()
     await shows(page, versions.second)
-    expect(loads.count, 'loads of the page: the refresh, and one by itself').toBe(2)
-    await expect(sign(page)).toHaveCount(0)
-    expect(JSON.parse((await kept(page))['wingsearch.new-version']).kind).toBe('by-itself')
+    measured('A, from the refresh to the new version on the page', Date.now() - began)
+    expect(loads.count, 'loads of the page: the refresh, and one of its own').toBe(2)
+    expect((await mark(page)).kind).toBe('new-version')
   })
 
-  test('B: a tab that is left open shows the sign after the asking\'s time, and a press shows the new version', async ({ page, host, versions }) => {
+  test('B: a tab that is left open has loaded itself anew, once, after the asking\'s time, and shows the new version', async ({ page, host, versions }) => {
     // The page's clock is the test's: it runs as a clock does, and the test moves it on.
     await page.clock.install()
     await onDevice(page, versions)
@@ -207,115 +220,183 @@ test.describe('a new version of the site', () => {
     // Nothing happens for as long as the page is left alone and its time has not come.
     await page.clock.fastForward('20:00')
     expect(host.requests.slice(asked).filter(request => /ngsw\.json/.test(request.path)), 'requests for the manifest before the asking\'s time').toEqual([])
-    await expect(sign(page)).toHaveCount(0)
+    await shows(page, versions.first, 'the page before the asking\'s time')
+    expect(loads.count, 'loads of the page before the asking\'s time').toBe(0)
+    const began = Date.now()
     await page.clock.fastForward('10:30')
-    await expect(sign(page)).toBeVisible({ timeout: 30_000 })
-    await expect(sign(page)).toContainText('A new version is ready.')
-    await shows(page, versions.first, 'the page while the sign waits')
-    expect(loads.count, 'loads of the page while the sign waits').toBe(0)
-    await refresh(page).click()
     await shows(page, versions.second)
-    expect(loads.count).toBe(1)
+    measured('B, from the asking to the new version on the page', Date.now() - began)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
   })
 
-  test('B: a tab that comes back to the front asks, at most once a minute, and shows the sign', async ({ page, host, versions }) => {
+  test('B: a tab that comes back to the front asks, at most once a minute, and takes the new version by one load of its own', async ({ page, host, versions }) => {
     await page.clock.install()
     await onDevice(page, versions)
     const manifests = () => host.requests.filter(request => /ngsw\.json/.test(request.path)).length
-    // A real browser lets no test hide a tab, so the browser's word that the tab is in front again is
-    // sent by hand: the event, with the page visible as it is. (new-version.service.spec.ts holds
-    // the same with the page's visibility stood in.) The first such word is an asking.
-    const front = () => page.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')) })
+    const loads = loadsOf(page)
+    // The first word that the tab is in front again is an asking: the host has nothing new.
     const asked = manifests()
-    await front()
+    await front(page)
     await expect.poll(manifests, { message: 'requests for the manifest, with the tab in front again' }).toBe(asked + 1)
     host.publish('second')
     // Within a minute of that asking nothing is asked, however often the tab comes to the front.
     await page.clock.fastForward('00:30')
-    await front()
-    await front()
+    await front(page)
+    await front(page)
     await page.waitForTimeout(1500)
     expect(manifests(), 'requests for the manifest within a minute of the last asking').toBe(asked + 1)
-    await expect(sign(page)).toHaveCount(0)
+    expect(loads.count, 'loads of the page within that minute').toBe(0)
     await page.clock.fastForward('00:45')
-    await front()
-    await expect(sign(page)).toBeVisible({ timeout: 30_000 })
-    await refresh(page).click()
+    await front(page)
     await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
   })
 
-  test('C: a press on the sign loses nothing: the same search and filters, the same cards and the same place far down the list', async ({ page, host, versions }) => {
-    await onDevice(page, versions, SEARCHED)
-    await scrollDown(page, 6000)
-    const before = await place(page)
-    expect(before.cards, 'cards drawn, far down the list').toBeGreaterThan(3 * firstPage(page))
-    await readyOnAnOldPage(page, host, sign(page))
-    expect(await place(page), 'the list, with the sign on the page').toEqual(before)
-    await refresh(page).click()
-    await shows(page, versions.second)
-    await expect.poll(() => place(page), { message: 'the list after the press', timeout: 20_000 }).toMatchObject({ address: before.address, cards: before.cards, first: before.first })
-    await expect.poll(async () => Math.abs((await place(page)).top - before.top), { message: 'how far the first card in view stands from where it stood, in px', timeout: 20_000 }).toBeLessThanOrEqual(4)
-    // The place was kept in the tab's own storage for the reload and is used once.
-    expect(JSON.parse((await kept(page))['wingsearch.new-version'])).toEqual({ hash: expect.any(String), kind: 'pressed', at: expect.any(Number) })
+  test('B: every open tab takes the new version when one of them has asked, a tab that says it is hidden too', async ({ page, context, host, versions }) => {
+    await onDevice(page, versions)
+    // A real browser lets no test hide a tab, so the page's word for it is stood in for; the part's
+    // own spec holds a hidden tab with the browser stood in for (new-version.service.spec.ts).
+    await page.evaluate(() => Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' }))
+    host.publish('second')
+    const loads = loadsOf(page)
+    // A second tab is opened at the site: its start asks the worker, and the worker tells every page it serves.
+    const other = await context.newPage()
+    await other.goto('./')
+    await shows(page, versions.second, 'the tab that says it is hidden')
+    await shows(other, versions.second, 'the tab that asked')
+    expect(loads.count, 'loads of the hidden tab: one of its own').toBe(1)
+    await other.close()
   })
 
-  test('C: a reload by itself loses nothing: the same search and filters, the same cards and the same place far down the list', async ({ page, context, host, versions }) => {
+  test('C: the load of its own loses nothing: the same search and filters, the same cards and the same place far down the list', async ({ page, host, versions }) => {
     await onDevice(page, versions, SEARCHED)
     await scrollDown(page, 6000)
     const before = await place(page)
     expect(before.cards, 'cards drawn, far down the list').toBeGreaterThan(3 * firstPage(page))
     host.publish('second')
-    // A page that is far down its list is not one that was only just opened, so it takes a new
-    // version by itself only while its tab is hidden. A real browser lets no test hide a tab: the
-    // page's word for it is stood in for, and the new version is made ready by a second tab, whose
-    // own start asks the worker.
-    await page.evaluate(() => Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'hidden' }))
     const loads = loadsOf(page)
-    const other = await context.newPage()
-    await other.goto('./')
+    await front(page)
     await shows(page, versions.second)
-    expect(loads.count, 'loads of the hidden tab by itself').toBe(1)
-    await expect(sign(page)).toHaveCount(0)
-    await expect.poll(() => place(page), { message: 'the list after the reload by itself', timeout: 20_000 }).toMatchObject({ address: before.address, cards: before.cards, first: before.first })
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
+    await expect.poll(() => place(page), { message: 'the list after the load of its own', timeout: 20_000 }).toMatchObject({ address: before.address, cards: before.cards, first: before.first })
     await expect.poll(async () => Math.abs((await place(page)).top - before.top), { message: 'how far the first card in view stands from where it stood, in px', timeout: 20_000 }).toBeLessThanOrEqual(4)
-    await other.close()
+    // The place was kept in the tab's own storage for the load and is used once.
+    expect(await mark(page)).toEqual({ taken: [expect.any(String)], kind: 'new-version', at: expect.any(Number) })
   })
 
-  test('C: a card\'s page that is open is the same card after the press, at the place its reader was', async ({ page, host, versions }) => {
+  test('C: a card\'s page that is open is the same card after the load of its own, at the place its reader was', async ({ page, host, versions }) => {
     await onDevice(page, versions, 'card/3')
     const scroller = page.locator('.card-page-panel .card-page')
     await expect(scroller).not.toHaveClass(/arriving/)
     const name = await page.locator('.card-page-panel h1').textContent()
     await scroller.evaluate(element => { element.scrollTop = 700 })
-    const onPage = page.locator('.card-page-panel app-new-version-sign .sign')
-    await readyOnAnOldPage(page, host, onPage)
-    await onPage.getByRole('button', { name: 'Refresh', exact: true }).click()
+    host.publish('second')
+    const loads = loadsOf(page)
+    await front(page)
     await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
     await expect(page).toHaveURL(/\/wingsearch\/card\/3$/)
     await expect(page.locator('.card-page-panel h1')).toHaveText(name)
     await expect.poll(() => scroller.evaluate(element => Math.round(element.scrollTop)), { message: 'how far down the card\'s page the reader is', timeout: 20_000 }).toBe(700)
   })
 
-  test('D: where the reload does not bring the newest version the page loads once by itself and no more', async ({ page, host, versions }) => {
+  test.describe('on Birdle', () => {
+    test.use(ZONE)
+
+    test('C: the puzzle that is open is the same day with the same guesses after the load of its own', async ({ page, host, versions }) => {
+      await page.clock.install({ time: at() })
+      await onDevice(page, versions, 'birdle')
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+      const birds = wrongGuesses(2)
+      for (const bird of birds)
+        await guess(page, bird)
+      const day = await page.locator('app-daily-page .number').textContent()
+      const guessed = await rows(page).locator('.name').allTextContents()
+      expect([...guessed].sort()).toEqual([...birds].sort())
+      const game = await page.evaluate(() => localStorage.getItem('wingsearch.daily'))
+      host.publish('second')
+      const loads = loadsOf(page)
+      await front(page)
+      await shows(page, versions.second)
+      expect(loads.count, 'loads of the page: one of its own').toBe(1)
+      await expect(page).toHaveURL(/\/wingsearch\/birdle$/)
+      await expect(page.locator('app-daily-page .number')).toHaveText(day)
+      await expect(rows(page)).toHaveCount(2)
+      await expect(rows(page).locator('.name')).toHaveText(guessed)
+      expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the game as the browser keeps it').toBe(game)
+      // Someone who has played is not shown how to play again.
+      await expect(helpSheet(page)).toBeHidden()
+    })
+  })
+
+  test('D: on a host that has another version at every look the page loads itself anew once, and never a second time', async ({ page, host, versions }) => {
     await onDevice(page, versions)
-    // A host that has a new version at every look: its manifest is another at every request.
+    // Its manifest is another at every request.
     const manifest = JSON.parse(readFileSync(join(BUILD, 'ngsw.json'), 'utf8'))
     let looks = 0
     host.answerWith((_version, path) => path === 'ngsw.json' ? JSON.stringify({ ...manifest, timestamp: manifest.timestamp + ++looks }) : null)
     const loads = loadsOf(page)
     await page.reload()
-    // One reload by itself. The page that it brings is told of a newer version again: the sign, and no second reload.
-    await expect(sign(page)).toBeVisible({ timeout: 60_000 })
-    expect(loads.count, 'loads of the page: the refresh, and one by itself').toBe(2)
-    // The worker looks again by itself some seconds after a load, and finds a newer version once more.
-    const before = looks
-    await expect.poll(() => looks, { message: 'looks at the manifest', timeout: 30_000 }).toBeGreaterThan(before)
-    await page.waitForTimeout(3000)
+    // The refresh, and one load of the page's own for the version the worker found.
+    await expect.poll(() => loads.count, { message: 'loads of the page: the refresh, and one of its own', timeout: 60_000 }).toBe(2)
+    await page.waitForLoadState('load')
+    // The page that it brought is told of another version at once, because it asks at its start, and
+    // again when the worker looks by itself some seconds after a load.
+    await expect.poll(() => looks, { message: 'looks at the manifest: for the refresh, and at the start of the page that the load brought', timeout: 30_000 }).toBeGreaterThanOrEqual(2)
+    await page.waitForTimeout(9000)
     expect(loads.count, 'loads of the page: never a third').toBe(2)
-    await expect(sign(page)).toBeVisible()
+    expect((await mark(page)).taken, 'the versions the tab loaded itself anew for').toHaveLength(1)
   })
 
-  test('D: a worker that cannot recover: one reload by itself, then the site without the worker, and never a third load by itself', async ({ page, context, host, versions, guard }) => {
+  test('D: a load that did not bring the new version is not made again: the page stays as it is', async ({ page, versions }) => {
+    await onDevice(page, versions)
+    const loads = loadsOf(page)
+    // The worker says that a version is ready which the next load does not bring: the host has no other than the first.
+    const never = 'f'.repeat(40)
+    await said(page, never)
+    await expect.poll(() => loads.count, { message: 'loads of the page of its own' }).toBe(1)
+    await shows(page, versions.first)
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+    // Said again, and with the tab in front again: nothing.
+    await said(page, never)
+    await front(page)
+    await said(page, never)
+    await page.waitForTimeout(3000)
+    expect(loads.count, 'loads of the page: never a second of its own').toBe(1)
+    expect((await mark(page)).taken).toEqual([never])
+    await shows(page, versions.first)
+  })
+
+  test('D: the new version is taken once: said again, it loads nothing, and a third version within five minutes waits for the visitor\'s refresh', async ({ page, host, versions }) => {
+    await onDevice(page, versions)
+    host.publish('second')
+    const loads = loadsOf(page)
+    await front(page)
+    await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
+    const hash = (await mark(page)).taken[0]
+    await said(page, hash)
+    await said(page, hash)
+    await page.waitForTimeout(2000)
+    expect(loads.count, 'loads of the page, with the same version said again').toBe(1)
+    // Pinned as it is: the page loads itself anew for no version within five minutes of a load of its
+    // own, which is what holds a host that has another version at every look. So a third version
+    // that is published within those minutes is fetched by the worker and not taken by this page:
+    // the visitor's refresh shows the second version still, the page asks, and the refresh after that shows the third.
+    host.publish('third')
+    await page.reload()
+    await shows(page, versions.second)
+    await expect.poll(() => host.requests.some(request => request.version === 'third' && /\/main-[A-Z0-9]{8}\.js$/.test(request.path)),
+      { message: 'the worker has fetched the third version\'s script', timeout: 30_000 }).toBe(true)
+    await page.waitForTimeout(3000)
+    expect(loads.count, 'loads of the page: the one of its own and the visitor\'s refresh').toBe(2)
+    await shows(page, versions.second)
+    await page.reload()
+    await shows(page, versions.third)
+    expect(loads.count).toBe(3)
+  })
+
+  test('D: a worker that cannot recover: one load by itself, then the site without the worker, and never a third load by itself', async ({ page, context, host, versions, guard }) => {
     await onDevice(page, versions)
     // The worker loses a file that the page fetches only when it is needed, the daily puzzle's
     // script, as a browser that is short of room takes files from a site's store. The second
@@ -330,7 +411,6 @@ test.describe('a new version of the site', () => {
     }, versions.puzzleScript)
     expect(lost, 'the puzzle\'s script, taken out of the worker\'s store').toBe(1)
     host.publish('second')
-    host.answerWith((_version, path) => path === 'ngsw.json' ? null : null)
     const noManifest = host.hold(/ngsw\.json/)
     guard.mayFail.push(new RegExp(versions.puzzleScript.replace('.', '\\.')), /ngsw\.json/)
     guard.maySay.push(/./)
@@ -339,8 +419,8 @@ test.describe('a new version of the site', () => {
     await page.getByRole('navigation', { name: 'Parts of the site' }).getByRole('link', { name: /Birdle/ }).click()
     await expect.poll(() => loads.count, { message: 'loads of the page by itself', timeout: 30_000 }).toBe(1)
     await page.waitForLoadState('load')
-    expect(JSON.parse((await kept(page))['wingsearch.new-version'])).toMatchObject({ kind: 'cannot-recover', hash: '' })
-    // That reload was answered by the host: the worker, which knows that its version is broken, let it through.
+    expect(await mark(page)).toMatchObject({ kind: 'cannot-recover', taken: [] })
+    // That load was answered by the host: the worker, which knows that its version is broken, let it through.
     await shows(page, versions.second)
     // The worker is stopped, as a browser stops one that has nothing to do, and knows nothing of that
     // when it starts again. The visitor's own refresh is answered with the first version once more,
@@ -354,59 +434,65 @@ test.describe('a new version of the site', () => {
     await shows(page, versions.second)
     // The site without the worker: this load was not answered by a worker, and the mark says why.
     expect(await page.evaluate(() => (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming).workerStart), 'when a worker began to answer the page\'s load (0: none did)').toBe(0)
-    expect(JSON.parse((await kept(page))['wingsearch.new-version'])).toMatchObject({ kind: 'worker-off', hash: '' })
+    expect(await mark(page)).toMatchObject({ kind: 'worker-off', taken: [] })
     noManifest()
     // Never a third load by itself: the app registers its worker anew, as on a first visit, and the page stays.
     await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
     await page.waitForTimeout(3000)
     expect(loads.count, 'loads of the page: never a third by itself').toBe(3)
-    await expect(sign(page)).toHaveCount(0)
   })
 
-  test('E: a new version that is ready while the visitor types is never taken by itself: the sign, and every letter still there', async ({ page, host, versions }) => {
+  test('E: in the middle of typing the page loads itself anew all the same: every letter stands after it, in the field and in the address, and the field has the keyboard again', async ({ page, host, versions }) => {
     await onDevice(page, versions)
     host.publish('second')
     // The host holds its answer about the new version until the visitor is typing.
     const answer = host.hold(/ngsw\.json/)
     const loads = loadsOf(page)
-    await page.reload()
-    await expect(tiles(page).first()).toBeVisible()
+    await front(page)
     await searchBox(page).click()
     await searchBox(page).pressSequentially('heron', { delay: 80 })
     await expect(page).toHaveURL(/[?&]find=heron$/)
-    const typed = await tiles(page).count()
-    // The page is some three seconds old, well inside the time in which it would load again by itself.
-    await page.waitForFunction(() => performance.now() >= 3000)
-    expect(await page.evaluate(() => performance.now()), 'the age of the page when the new version is made ready, in ms').toBeLessThan(8000)
-    answer()
-    await expect(sign(page)).toBeVisible({ timeout: 30_000 })
-    expect(loads.count, 'loads of the page: the refresh alone').toBe(1)
-    await expect(searchBox(page)).toHaveValue('heron')
     await expect(searchBox(page)).toBeFocused()
-    await expect(page).toHaveURL(/[?&]find=heron$/)
-    expect(await tiles(page).count()).toBe(typed)
-    await shows(page, versions.first, 'the page while the sign waits')
-    // The visitor goes on typing: the sign stays, and nothing loads.
-    await searchBox(page).pressSequentially('s', { delay: 80 })
-    await expect(page).toHaveURL(/[?&]find=herons$/)
-    await page.waitForTimeout(1500)
-    expect(loads.count).toBe(1)
-    // The press: the new version, with the search as it was typed.
-    await refresh(page).click()
+    const typed = await tiles(page).count()
+    answer()
     await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
+    await expect(searchBox(page)).toHaveValue('heron')
+    await expect(page).toHaveURL(/[?&]find=heron$/)
+    await expect(tiles(page)).toHaveCount(typed)
+    // The keyboard is in the field again, with the caret after the letters: the next letter goes on from them.
+    await expect(searchBox(page)).toBeFocused()
+    expect(await searchBox(page).evaluate((field: HTMLInputElement) => [field.selectionStart, field.selectionEnd])).toEqual([5, 5])
+    await page.keyboard.type('s')
     await expect(searchBox(page)).toHaveValue('herons')
     await expect(page).toHaveURL(/[?&]find=herons$/)
+    // The tab's storage holds that the field had the keyboard only until it was given back, and never a letter.
+    expect(JSON.stringify(await kept(page))).not.toContain('heron')
+    expect(await mark(page)).toEqual({ taken: [expect.any(String)], kind: 'new-version', at: expect.any(Number) })
   })
 
-  test('F: without a connection the list opens: with the new version ready and not taken, and after it was taken', async ({ page, context, host, versions, guard }) => {
-    await page.clock.install()
+  test('E: letters that an input method is still putting together are in the address before the load, and in the field after it', async ({ page, context, host, versions }) => {
     await onDevice(page, versions)
+    await searchBox(page).click()
+    // A browser holds such letters back from the page's form until the visitor has settled them:
+    // the field shows them, and neither the list nor the address has heard of them.
+    const session = await context.newCDPSession(page)
+    await session.send('Input.imeSetComposition', { text: 'kiwi', selectionStart: 4, selectionEnd: 4 })
+    await expect(searchBox(page)).toHaveValue('kiwi')
+    await page.waitForTimeout(500)
+    expect(new URL(page.url()).search, 'the address while the letters are put together').toBe('')
     host.publish('second')
-    await page.clock.fastForward('30:30')
-    await expect(sign(page)).toBeVisible({ timeout: 30_000 })
-    // The connection is gone: the host answers nothing, and the browser knows that it has none.
-    host.down()
-    await context.setOffline(true)
+    const loads = loadsOf(page)
+    await front(page)
+    await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: one of its own').toBe(1)
+    await expect(searchBox(page)).toHaveValue('kiwi')
+    await expect(page).toHaveURL(/[?&]find=kiwi$/)
+    await expect(searchBox(page)).toBeFocused()
+  })
+
+  test('F: without a connection the list opens, before a new version was taken and after', async ({ page, context, host, versions, guard }) => {
+    await onDevice(page, versions)
     // What a page without a connection asks for in vain: the worker's look for a new version, and a
     // bird's picture that no visit has shown. Nothing of the worker's own lists is among it.
     guard.mayFail.push(/\/ngsw\.json\?ngsw-cache-bust=/, /\/ngsw-worker\.js$/, /\/assets\/cards\/birds[^/]*\/\d+\.webp$/)
@@ -415,16 +501,34 @@ test.describe('a new version of the site', () => {
       const path = new URL(request.url()).pathname
       if (versions.upFront.includes(path) || /\/(?:main|chunk|polyfills|styles)-[A-Z0-9]{8}\.(?:js|css)$/.test(path)) failed.push(path)
     })
+    // The connection is gone: the host answers nothing, and the browser knows that it has none.
+    const connection = async (there: boolean) => {
+      host.down(!there)
+      await context.setOffline(!there)
+    }
+    const loads = loadsOf(page)
+    await connection(false)
     await page.reload()
-    // The version that was ready is the one the worker opens: it had fetched it whole.
-    await shows(page, versions.second)
+    await shows(page, versions.first)
     await expect(tiles(page)).toHaveCount(firstPage(page))
-    await expect(sign(page)).toHaveCount(0)
-    // And once more, after it was taken.
+    // The page asked the worker at its start, the worker could ask nobody: nothing of its own follows.
+    await page.waitForTimeout(2500)
+    expect(loads.count, 'loads of the page without a connection: the refresh alone').toBe(1)
+    expect(await kept(page), 'the tab\'s storage').toEqual({})
+    // The connection is back, the second version is published, and one refresh shows it.
+    await connection(true)
+    host.publish('second')
+    await page.reload()
+    await shows(page, versions.second)
+    expect(loads.count, 'loads of the page: two refreshes, and one of its own').toBe(3)
+    // Without a connection once more: the version that was taken is the one the worker opens, whole.
+    await connection(false)
     await page.reload()
     await shows(page, versions.second)
     await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(2500)
+    expect(loads.count, 'loads of the page: three refreshes, and one of its own').toBe(4)
     expect(failed, 'files of the worker\'s own lists, and scripts and styles, that failed without a connection').toEqual([])
   })
 
@@ -456,152 +560,32 @@ test.describe('a new version of the site', () => {
     }
   })
 
+  test('G: a first visit is one load: the page loads nothing anew, and keeps nothing in the tab', async ({ page, versions }) => {
+    const loads = loadsOf(page)
+    await onDevice(page, versions)
+    // The worker looks for a new version by itself some seconds after it has had something to do.
+    await page.waitForTimeout(7000)
+    expect(loads.count, 'loads of the page').toBe(1)
+    expect(await kept(page), 'the tab\'s storage').toEqual({})
+    await shows(page, versions.first)
+  })
+
   test.describe('with the worker blocked', () => {
     test.use({ serviceWorkers: 'block' })
 
-    test('G: the page has its stamp and no sign, asks for no manifest and throws nothing', async ({ page, host, versions }) => {
+    test('G: the page has its stamp, asks for no manifest, loads nothing anew and throws nothing', async ({ page, host, versions }) => {
       await page.clock.install()
       await page.goto('./')
       await expect(stampLine(page)).toHaveText(`Version ${versions.first.stamp}`)
+      const loads = loadsOf(page)
       host.publish('second')
       await page.clock.fastForward('31:00')
-      await page.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')) })
+      await front(page)
       await page.waitForTimeout(1500)
-      await expect(sign(page)).toHaveCount(0)
+      expect(loads.count, 'loads of the page of its own').toBe(0)
       expect(host.requests.filter(request => /ngsw/.test(request.path)).map(request => request.path), 'requests for the worker or its manifest').toEqual([])
-      expect(await kept(page)).toEqual({})
+      expect(await kept(page), 'the tab\'s storage').toEqual({})
+      await shows(page, versions.first)
     })
-  })
-
-  /** Whether two boxes lie over one another. */
-  const over = (a: { x: number, y: number, width: number, height: number }, b: { x: number, y: number, width: number, height: number }) =>
-    a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height
-
-  /** Of the things named, by a selector each, those that are drawn in the window and that the sign lies over. */
-  async function covered(page: Page, the: Locator, things: Record<string, string>): Promise<string[]> {
-    const box = await the.boundingBox()
-    const lain: string[] = []
-    for (const [name, selector] of Object.entries(things)) {
-      for (const thing of await page.locator(selector).all()) {
-        const other = await thing.boundingBox()
-        if (other && other.width && other.height && over(box, other)) lain.push(name)
-      }
-    }
-    return [...new Set(lain)]
-  }
-
-  /** Makes the sign appear: the new version is published, and the page's clock is moved past the asking's time. */
-  async function withSign(page: Page, host: VersionsHost, the = sign(page)) {
-    host.publish('second')
-    await page.clock.fastForward('30:30')
-    await expect(the).toBeVisible({ timeout: 30_000 })
-  }
-
-  for (const width of [null, 320]) {
-    const wide = width ? ` in a window ${width}px wide` : ''
-
-    test(`H: the sign on the list${wide}: within the window, over nothing a visitor uses, moving nothing, named, and reached by the keyboard`, async ({ page, host, versions }) => {
-      if (width) await page.setViewportSize({ width, height: 568 })
-      await page.clock.install()
-      await onDevice(page, versions)
-      const row = () => tiles(page).first().evaluate(tile => tile.getBoundingClientRect().top)
-      const before = await row()
-      await withSign(page, host)
-      expect(await row(), 'where the list\'s first row stands, with the sign and without').toBe(before)
-      const box = await sign(page).boundingBox()
-      const size = page.viewportSize()
-      expect(box.x, 'the sign\'s left edge').toBeGreaterThanOrEqual(0)
-      expect(box.x + box.width, 'the sign\'s right edge').toBeLessThanOrEqual(size.width)
-      expect(box.y + box.height, 'the sign\'s lower edge').toBeLessThanOrEqual(size.height)
-      const used = {
-        'the search row': 'app-search .fieldrow',
-        'the row under it': 'app-search .found',
-        'a chip': 'app-filter-chips button, app-understood button',
-        'the filters': 'app-search aside.filters',
-        'the line that says how many cards are shown': 'app-display .shown-pill',
-        'the band': 'app-site-band',
-      }
-      expect(await covered(page, sign(page), used), 'what the sign lies over, with the page at its top').toEqual([])
-      // The same down the list, where the search row stays at the window's top, and with a filter set and its chip above the list.
-      await page.mouse.wheel(0, 1200)
-      await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(600)
-      expect(await covered(page, sign(page), used), 'what the sign lies over, down the list').toEqual([])
-      // It takes a press at its middle, and so does its button.
-      const hit = await page.evaluate(() => {
-        const at = (element: Element) => {
-          const box = element.getBoundingClientRect()
-          return element.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2))
-        }
-        return [at(document.querySelector('app-new-version-sign .sign')), at(document.querySelector('app-new-version-sign .refresh'))]
-      })
-      expect(hit, 'the sign and its button take a press at their middle').toEqual([true, true])
-      // Its name, and what a screen reader was told: once, by a line that says it politely.
-      await expect(page.getByRole('group', { name: 'A new version is ready.', exact: true })).toBeVisible()
-      await expect(page.locator('app-new-version-sign [role="status"]')).toHaveText('A new version of the site is ready. The Refresh button loads it.')
-      // It does not take the keyboard, and Tab comes to its button first.
-      expect(await page.evaluate(() => document.activeElement.tagName)).toBe('BODY')
-      await page.evaluate(() => window.scrollTo(0, 0))
-      await page.keyboard.press('Tab')
-      await expect(refresh(page)).toBeFocused()
-      const button = await refresh(page).boundingBox()
-      expect(button.height, 'the height of the button, for a finger').toBeGreaterThanOrEqual(44)
-    })
-  }
-
-  test('H: the sign and the filters: beside the open filters in a wide window, and not drawn while they stand in the list\'s place', async ({ page, host, versions }) => {
-    await page.clock.install()
-    await onDevice(page, versions)
-    await withSign(page, host)
-    await openFilters(page)
-    if (page.viewportSize().width >= FILTERS_BESIDE) {
-      expect(await covered(page, sign(page), { 'the filters': 'app-search aside.filters', 'the foot of the filters': 'app-search .dock' }), 'what the sign lies over, with the filters beside the list').toEqual([])
-    } else {
-      // In the list's place every row of the filters is a control, and their foot stays at the
-      // window's lower edge: the sign is not drawn over them, like everything else of the list's place.
-      await expect(sign(page)).toBeHidden()
-      await expect(page.locator('app-search .dock .show-cards')).toBeVisible()
-      await page.locator('app-search .dock .show-cards').click()
-      await expect(filtersButton(page)).toHaveAttribute('aria-expanded', 'false')
-      await expect(sign(page)).toBeVisible()
-    }
-  })
-
-  test('H: the sign on a card\'s page: in the page, clear of its bar and of its buttons, and reached by the keyboard there', async ({ page, host, versions }) => {
-    await page.clock.install()
-    await onDevice(page, versions, 'card/3')
-    await expect(page.locator('.card-page-panel .card-page')).not.toHaveClass(/arriving/)
-    const onPage = page.locator('.card-page-panel app-new-version-sign .sign')
-    await withSign(page, host, onPage)
-    // One sign is drawn, the page's own: the list's, behind the page, is not.
-    await expect(sign(page)).toHaveCount(1)
-    const box = await onPage.boundingBox()
-    expect(box.y + box.height, 'the sign\'s lower edge').toBeLessThanOrEqual(page.viewportSize().height)
-    expect(box.x + box.width, 'the sign\'s right edge').toBeLessThanOrEqual(page.viewportSize().width)
-    expect(await covered(page, onPage, {
-      'the page\'s bar': '.card-page-panel app-card-page-bar > :not(app-new-version-sign)',
-    }), 'what the sign lies over on a card\'s page').toEqual([])
-    // A card's page keeps the Tab key inside itself: the sign is in it, and Tab comes to it first.
-    await page.keyboard.press('Tab')
-    await expect(onPage.getByRole('button', { name: 'Refresh', exact: true })).toBeFocused()
-    // The page scrolls under the sign, which stays where it is.
-    await page.locator('.card-page-panel .card-page').evaluate(element => { element.scrollTop = 600 })
-    expect((await onPage.boundingBox()).y).toBe(box.y)
-  })
-
-  test('H: the sign on Birdle: clear of the guess field and of the buttons beside and under it', async ({ page, host, versions }) => {
-    await page.clock.install()
-    await onDevice(page, versions)
-    await page.getByRole('navigation', { name: 'Parts of the site' }).getByRole('link', { name: /Birdle/ }).click()
-    const field = page.locator('app-daily-page input').first()
-    await expect(field).toBeVisible()
-    // The sheet a newcomer is shown is closed by its button.
-    await page.locator('dialog[open]').getByRole('button').last().click()
-    await expect(page.locator('dialog[open]')).toHaveCount(0)
-    await withSign(page, host)
-    expect(await covered(page, sign(page), {
-      'the guess field': 'app-daily-page input',
-      'a button of the puzzle': 'app-daily-page button',
-      'the band': 'app-site-band',
-    }), 'what the sign lies over on Birdle').toEqual([])
   })
 })
