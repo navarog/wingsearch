@@ -22,9 +22,11 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
+import { NewVersion } from './new-version/new-version.service'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { FILTERS_BESIDE } from './search/filters-beside'
 import { SearchComponent } from './search/search.component'
+import { NO_STAMP, SITE_BUILD } from './site-stamp'
 import { tryRulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
 import { FakeAddressBar } from './view-address.fake'
@@ -173,6 +175,31 @@ describe('AppComponent', () => {
 
       expect(open).toHaveBeenCalledTimes(1)
       expect(open.calls.mostRecent().args[0]).toBe(PlateCreditsDialogComponent)
+    })
+  })
+
+  // The page says which version of the site it is: the stamp of the build that its scripts are of,
+  // which the build's command hands over. And the shell starts the part that asks the service
+  // worker for a new version and takes it by one load of the page's own (src/app/new-version).
+  describe('the version', () => {
+    it('is said in the footer\'s last line, in words and with no control: '
+      + 'a build without a stamp, as this one is, says that it is one', () => {
+      fixture.detectChanges()
+      const text = fixture.nativeElement.querySelector('footer .text') as HTMLElement
+      const line = text.querySelector('.version') as HTMLElement
+
+      expect(SITE_BUILD).toBe(NO_STAMP)
+      expect(line.textContent).toBe(`Version ${NO_STAMP}`)
+      expect(line.querySelector('a, button, input')).toBeNull()
+      expect(text.lastElementChild).toBe(line)
+      expect(line.matches('[lang], [dir]') || !!line.querySelector('[lang], [dir]')).toBe(false)
+    })
+
+    it('is looked for by the shell from its start: the part that asks for a new version is started once', () => {
+      const follow = spyOn(TestBed.inject(NewVersion), 'follow')
+      TestBed.createComponent(AppComponent)
+
+      expect(follow).toHaveBeenCalledTimes(1)
     })
   })
 

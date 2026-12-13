@@ -1,60 +1,63 @@
 import { DOCUMENT } from '@angular/common'
-import { Injectable, InjectionToken, NgZone, inject, signal } from '@angular/core'
+import { DestroyRef, Injectable, InjectionToken, Injector, NgZone, inject } from '@angular/core'
 import { SwUpdate } from '@angular/service-worker'
 import { Store } from '@ngrx/store'
-import { FILTERS_BESIDE } from '../search/filters-beside'
 import { scroll } from '../store/app.actions'
 import { AppState } from '../store/app.interfaces'
+import { ViewAddressService } from '../view-address.service'
 
 // How a new version of the site reaches a visitor whose browser has the one before.
 //
 // The site's service worker answers every load of the page from its own store, so that the site
 // opens without a connection. It looks for a new version only once it has had nothing to do for
 // five seconds, fetches it behind the page, and serves it from the next load on. Nothing told the
-// visitor: a refresh showed the old page again, and so did the next one where it came within those
-// seconds. This part asks the worker for a new version itself, listens for the worker's word that one
-// is ready, and then either loads the page again by itself, where nothing would be lost by it, or
-// shows a small sign with one button (new-version-sign.component.ts). It is alive only where the
-// worker is: a development build, a browser without service workers and a window in which the
-// worker is not registered are as they were, with no sign, no asking and no error.
+// page: a refresh showed the old page again, and so did the next one where it came within those
+// seconds. This part asks the worker for a new version itself, and when the worker says that one is
+// ready the page loads itself anew: once for a version, at its own address, at once, whatever the
+// visitor is doing. It shows nothing and asks nothing. What the visitor had stands after it: the
+// address holds the search, the filters and an open card, the browser keeps the language, the
+// display and Birdle's game, and this part keeps the place in the list and whether the search field
+// had the keyboard. It is alive only where the worker is: a development build, a browser without
+// service workers and a window in which the worker is not registered are as they were, with no
+// asking, no reload and no error.
 
-/** A page younger than this, counted from the start of its navigation, takes a new version by itself: it was only just opened. */
-export const YOUNG_PAGE = 10_000
-/** No reload by itself within this long of a key: the visitor is typing or working the page. */
-export const QUIET_AFTER_KEY = 5_000
 /** A tab that comes back to the front asks for a new version, and no more than once in this time. */
 export const ASK_AGAIN_AFTER = 60_000
 /** A tab that stays open in front asks this often. */
 export const ASK_EVERY = 30 * 60_000
-/** After a reload by itself, no other by itself for this long, whatever the version: no loop on a host with a new version at every look. */
+/**
+ * After a load of its own, a page loads itself anew for no version for this long, whatever the
+ * version: no loop on a host that has another version at every look. A version that comes within
+ * this time is taken the next time the page asks after it.
+ */
 export const ONE_BY_ITSELF_IN = 5 * 60_000
 /** A worker that says twice within this time that it cannot recover is taken off. */
 export const SAME_TROUBLE = 10 * 60_000
-/** After a reload of its own a page looks this often whether the visitor's place is back, in milliseconds, */
+/** How many versions a tab remembers that it loaded itself anew for: it never does so twice for one of them. */
+export const REMEMBERS = 12
+/** After a load of its own a page looks this often whether the visitor's place is back, in milliseconds, */
 export const BRINGS_BACK_EVERY = 50
 /** and this many times, which is eight seconds in a tab that is in front. */
 export const BRINGS_BACK_STEPS = 160
-/** The place that was kept is the page's only this long: a reload that took longer starts where the browser puts it. */
+/** The place that was kept is the page's only this long: a load that took longer starts where the browser puts it. */
 export const PLACE_HOLDS = 30_000
 
 /** The one key this part keeps, in the tab's own storage: gone when the tab closes. */
 export const KEPT_KEY = 'wingsearch.new-version'
 
-/**
- * Which kind of reload was made: by the page itself, by a press on the sign, or for a worker that
- * cannot recover (the second time without the worker).
- */
-export type ReloadKind = 'by-itself' | 'pressed' | 'cannot-recover' | 'worker-off'
+/** What a load of the page's own was for: a new version, or a worker that cannot recover (the second time without the worker). */
+export type ReloadKind = 'new-version' | 'cannot-recover' | 'worker-off'
 
 /** Where the visitor was: the address, how far down the page, how many cards the list had drawn and how far down a card's page. */
 export interface Place { at: string, y: number, cards: number, page: number }
 
 /**
- * What is kept over a reload: the version the reload was made for (the hash the worker gives it), which
- * kind of reload it was and when, and the visitor's place, which is used once. Nothing of it is of the
- * visitor, and nothing of it leaves the browser.
+ * What is kept over a load of the page's own: the versions this tab has loaded itself anew for
+ * (the hashes the worker gives them, the newest first), what the last such load was for and when,
+ * and, used once, the visitor's place and whether the search field had the keyboard: a yes or a
+ * no, never a letter. Nothing of it is of the visitor, and nothing of it leaves the browser.
  */
-export interface Kept { hash: string, kind: ReloadKind, at: number, place?: Place }
+export interface Kept { taken: string[], kind: ReloadKind, at: number, place?: Place, field?: boolean }
 
 /** What this part reads of the browser and does to it. A spec stands in for each, or it loads the specs' page again. */
 export interface VersionBrowser {
@@ -80,15 +83,8 @@ export const VERSION_BROWSER = new InjectionToken<VersionBrowser>('what the new 
   }),
 })
 
-/**
- * What is open on a page and would be closed by a reload: a sheet, a fold, a list, a note's box.
- * The button of the filters is none: they are looked at by themselves.
- */
-const OPEN = 'dialog[open], details[open], [aria-expanded="true"]:not([aria-controls="site-filters"])'
-/** A layer over the page that a reload brings back, because the address names it: a card's page and the place that asks for a drawing. */
-const NAMED_BY_THE_ADDRESS = '.card-page-panel, .draw-ask-panel'
-/** A field whose letters a visitor types. */
-const FIELD = 'input, textarea, select, [contenteditable=""], [contenteditable="true"]'
+/** The search field of the search row. */
+const SEARCH_FIELD = 'app-search .perch input'
 
 @Injectable({ providedIn: 'root' })
 export class NewVersion {
@@ -96,22 +92,21 @@ export class NewVersion {
   private browser = inject(VERSION_BROWSER)
   private document = inject(DOCUMENT)
   private zone = inject(NgZone)
+  private injector = inject(Injector)
   private store = inject<Store<{ app: AppState }>>(Store, { optional: true })
-
-  /** Whether a new version waits for the visitor's press. The sign is drawn while it does. */
-  readonly waits = signal(false)
-  /** The signs that are in the page, the last of them on top: a card's page has one of its own, over the list's. */
-  readonly signs = signal<readonly object[]>([])
-  /** Whether a screen reader was told: once for a page, whichever sign shows. */
-  told = false
+  private ends: (() => void)[] = []
 
   private following = false
   private leaving = false
-  private latest = ''
+  /** A version that came within `ONE_BY_ITSELF_IN` of a load of the page's own, and waits for the next asking. */
+  private waiting = ''
   private asked = -Infinity
-  private lastKey = -Infinity
   private drawn = 0
   private more = 0
+
+  constructor() {
+    inject(DestroyRef).onDestroy(() => this.ends.splice(0).forEach(end => end()))
+  }
 
   /** Starts listening and asking. Does nothing where the worker is not, and nothing the second time. */
   follow(): void {
@@ -119,33 +114,41 @@ export class NewVersion {
       return
     this.following = true
     const updates = this.updates
-    const win = this.document.defaultView as Window
-    updates.versionUpdates.subscribe(event => {
+    const doc = this.document
+    const win = doc.defaultView as Window
+    const ready = updates.versionUpdates.subscribe(event => {
       if (event.type === 'VERSION_READY')
         this.ready(event.latestVersion.hash)
     })
-    updates.unrecoverable.subscribe(() => void this.cannotRecover())
-    this.store?.select(({ app }) => app).subscribe(app => {
+    const lost = updates.unrecoverable.subscribe(() => void this.cannotRecover())
+    const cards = this.store?.select(({ app }) => app).subscribe(app => {
       this.drawn = app.displayedCards.length
       this.more = app.displayedCardsHidden.length
     })
+    this.ends.push(() => ready.unsubscribe(), () => lost.unsubscribe(), () => cards?.unsubscribe())
     // Outside Angular's zone: a timer inside it keeps the app from settling, and the worker is
     // registered only once the app has settled.
     this.zone.runOutsideAngular(() => {
-      this.document.addEventListener('keydown', () => { this.lastKey = this.browser.age() }, { capture: true, passive: true })
       // The tab comes back to the front, also out of the browser's store of pages gone back from.
-      this.document.addEventListener('visibilitychange', () => {
+      const front = () => {
         if (!this.browser.hidden())
           this.ask(ASK_AGAIN_AFTER)
-      })
-      win.addEventListener('pageshow', event => {
+      }
+      const shown = (event: PageTransitionEvent) => {
         if (event.persisted)
           this.ask(ASK_AGAIN_AFTER)
-      })
-      win.setInterval(() => {
+      }
+      doc.addEventListener('visibilitychange', front)
+      win.addEventListener('pageshow', shown)
+      const every = win.setInterval(() => {
         if (!this.browser.hidden())
           this.ask()
       }, ASK_EVERY)
+      this.ends.push(
+        () => doc.removeEventListener('visibilitychange', front),
+        () => win.removeEventListener('pageshow', shown),
+        () => win.clearInterval(every),
+      )
       // Once after the start, where a worker controls the page: this is what makes one plain
       // refresh enough. On a first visit no worker does yet, and the one that takes control then
       // has just read the newest version itself.
@@ -156,96 +159,79 @@ export class NewVersion {
 
   /** Asks the worker to look for a new version. Silent where it cannot: without a connection the worker says that there is none. */
   private ask(notWithin = 0): void {
+    // A version that was held back because the page had only just loaded itself anew: the worker says
+    // it once, so it is taken here, the next time the page asks, if that time is over.
+    if (this.waiting)
+      this.ready(this.waiting)
     const now = this.browser.age()
-    if (now - this.asked < notWithin || !this.browser.workers()?.controller)
+    if (this.leaving || now - this.asked < notWithin || !this.browser.workers()?.controller)
       return
     this.asked = now
     this.updates?.checkForUpdate().catch(() => undefined)
   }
 
-  /** The worker has a new version ready: the next load of the page is of it. */
+  /**
+   * The worker has a new version ready: the next load of the page is of it, and the page makes that
+   * load itself, at once. At most once for a version: a version this tab has loaded itself anew for
+   * is never a reason again, whether or not that load brought it. And not within `ONE_BY_ITSELF_IN`
+   * of another load of the page's own.
+   */
   private ready(hash: string): void {
     if (this.leaving)
       return
-    this.latest = hash
-    if (this.takesItByItself(hash))
-      this.reload('by-itself')
-    else
-      this.zone.run(() => this.waits.set(true))
-  }
-
-  /** A press on the sign's button: the page is loaded again at its own address. */
-  refresh(): void {
-    this.reload('pressed')
-  }
-
-  /**
-   * Whether the page loads again by itself for the version `hash`: only a page that was only just
-   * opened or whose tab is hidden, never while the visitor types, never where something of the
-   * page would be lost, at most once for a version, and never soon after another such reload.
-   */
-  private takesItByItself(hash: string): boolean {
-    if (this.waits())
-      return false
     const kept = this.kept()
-    if (kept && (kept.hash === hash || kept.kind === 'by-itself' && this.browser.now() - kept.at < ONE_BY_ITSELF_IN))
-      return false
-    if (this.browser.age() >= YOUNG_PAGE && !this.browser.hidden())
-      return false
-    return !this.typing() && this.losesNothing()
-  }
-
-  /** Whether a field has the keyboard, or a key was pressed a moment ago. */
-  private typing(): boolean {
-    const active = this.document.activeElement
-    return !!active?.matches(FIELD) || this.browser.age() - this.lastKey < QUIET_AFTER_KEY
+    if (kept?.taken.includes(hash)) {
+      this.waiting = ''
+      return
+    }
+    if (kept && this.browser.now() - kept.at < ONE_BY_ITSELF_IN) {
+      this.waiting = hash
+      return
+    }
+    this.waiting = ''
+    if (this.mark('new-version', hash, kept))
+      this.leave()
   }
 
   /**
-   * Whether a reload would bring the page back as it is. The address holds the search, the filters
-   * and an open card, the browser keeps the language, the display and Birdle's game, and the place is
-   * kept here. What a reload does not bring back, and what is looked for: letters in a field that the
-   * address does not hold, anything that is open over the page or in it, the filters shown or hidden
-   * otherwise than a page shows them when it opens, and the list's place behind a card's page.
+   * Writes down what the load is for, and what the visitor had that neither the address nor the
+   * browser keeps. It comes before the load, and it is what keeps a second load from following:
+   * where the browser refuses to keep it, the page does not load itself anew at all.
    */
-  private losesNothing(): boolean {
-    const doc = this.document
-    const win = doc.defaultView as Window
-    const address = this.address(win)
-    for (const field of Array.from(doc.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea'))) {
-      if (/^(checkbox|radio|button|submit|reset|hidden|range|file)$/.test(field.type))
-        continue
-      const letters = field.value.trim()
-      if (letters && !address.includes(letters))
-        return false
-    }
-    if (doc.querySelector(OPEN) || this.popoverOpen(doc))
-      return false
-    if (Array.from(doc.querySelectorAll('.cdk-overlay-pane')).some(pane => !pane.matches(NAMED_BY_THE_ADDRESS)))
-      return false
-    const filters = doc.getElementById('site-filters')
-    if (filters && (filters.offsetParent !== null) !== (win.innerWidth >= FILTERS_BESIDE))
-      return false
-    return !(doc.querySelector('.card-page-panel') && this.pinnedAt(doc) > 0)
+  private mark(kind: ReloadKind, hash: string, kept: Kept | null): boolean {
+    const field = this.searchField()
+    const before = kept?.taken ?? []
+    const taken = hash ? [hash, ...before].slice(0, REMEMBERS) : before
+    return this.keep({ taken, kind, at: this.browser.now(), place: this.place(), field })
   }
 
-  /** The address as a visitor reads it, for a look at whether it holds a field's letters. */
-  private address(win: Window): string {
-    const written = win.location.pathname + win.location.search + win.location.hash
-    try {
-      return decodeURIComponent(written)
-    } catch {
-      return written
-    }
+  private leave(): void {
+    this.leaving = true
+    this.browser.reload()
   }
 
-  private popoverOpen(doc: Document): boolean {
-    try {
-      return !!doc.querySelector(':popover-open')
-    } catch {
-      // A browser that does not know the selector has no such box.
+  /**
+   * Sees that the address holds the letters of the search field, and says whether that field has
+   * the keyboard. The form writes every letter into the address as it is typed, so there is
+   * something to do in two cases. A browser holds back the letters that an input method is still
+   * putting together, and the form has not heard of them: the end of that is what hands them to
+   * the form, which searches for them and writes them, so the field is told that it has ended.
+   * And a browser may refuse a write (it limits how often a page may change its address): that
+   * write is owed, and is made once more.
+   */
+  private searchField(): boolean {
+    const field = this.document.querySelector<HTMLInputElement>(SEARCH_FIELD)
+    if (!field)
       return false
+    try {
+      const address = this.injector.get(ViewAddressService)
+      if (field.value !== address.current.query.main)
+        field.dispatchEvent(new Event('compositionend'))
+      address.show(address.current, false)
+    } catch {
+      // The page is loaded anew all the same.
     }
+    return this.document.activeElement === field
   }
 
   /** How far down the list stands behind a dialog that pins it: the dialog holds the page at its top and keeps the place as an offset. */
@@ -268,23 +254,8 @@ export class NewVersion {
   }
 
   /**
-   * Writes down what the reload is for and where the visitor is, and loads the page again. The mark
-   * comes first: it is what keeps a second reload from following. Where the browser refuses to keep
-   * it, the page does not load again by itself: the sign then, and a press loads it.
-   */
-  private reload(kind: ReloadKind): void {
-    const marked = this.keep({ hash: this.latest, kind, at: this.browser.now(), place: this.place() })
-    if (!marked && kind !== 'pressed') {
-      this.zone.run(() => this.waits.set(true))
-      return
-    }
-    this.leaving = true
-    this.browser.reload()
-  }
-
-  /**
    * The worker says that it cannot recover: a file of the version it serves this page is neither
-   * in its store nor on the host any more. One reload by itself. If the page meets the same again
+   * in its store nor on the host any more. One load by itself. If the page meets the same again
    * soon after, the worker is taken off with its stores and the page is loaded once more, from the
    * host, with no worker in between. Never a third load by itself. The app registers its worker
    * anew at that start, as on a first visit.
@@ -298,10 +269,7 @@ export class NewVersion {
       return
     const off = again && kept.kind === 'cannot-recover'
     // Without the mark the next page would not know of this one: nothing by itself then.
-    const mark: Kept = off
-      ? { hash: '', kind: 'worker-off', at: this.browser.now() }
-      : { hash: '', kind: 'cannot-recover', at: this.browser.now(), place: this.place() }
-    if (!this.keep(mark))
+    if (!this.mark(off ? 'worker-off' : 'cannot-recover', '', kept))
       return
     this.leaving = true
     if (off)
@@ -328,60 +296,98 @@ export class NewVersion {
   }
 
   /**
-   * After a reload this part made: the same cards and the same place. A browser brings a page back
-   * to where it stood only as far as the page is long when it loads, and the list draws its cards
-   * as it is scrolled: far down, the place was lost. So the list is asked for as many cards as it
-   * had drawn, and the page and a card's page are put where they stood, once they are that long.
+   * After a load this part made: the same cards, the same place, and the keyboard in the search
+   * field where it was there. A browser brings a page back to where it stood only as far as the
+   * page is long when it loads, and the list draws its cards as it is scrolled: far down, the place
+   * was lost. So the list is asked for as many cards as it had drawn, and the page and a card's
+   * page are put where they stood, once they are that long.
    *
    * It looks again every twentieth of a second, `BRINGS_BACK_STEPS` times: the list begins anew when
    * a language's file arrives after the page, and a card's page grows as its parts come. A tab that
    * is hidden runs its timers seldom, so the steps are counted and not the time, and one is taken at
-   * once when the tab comes to the front. It ends when the visitor touches the page.
+   * once when the tab comes to the front. The place is given up when the visitor touches the page or
+   * presses a key, and the keyboard when the visitor touches the page: a key that is pressed
+   * meanwhile is a letter on its way to the field.
    */
   private bringBack(): void {
     const kept = this.kept()
-    const place = kept?.place
-    if (!kept || !place)
+    if (!kept || !kept.place && !kept.field)
       return
     // Used once: a reload of the visitor's own is the browser's to put right, as it was.
-    this.keep({ hash: kept.hash, kind: kept.kind, at: kept.at })
+    this.keep({ taken: kept.taken, kind: kept.kind, at: kept.at })
     const doc = this.document
     const win = doc.defaultView as Window
-    if (place.at !== win.location.pathname + win.location.search || this.browser.now() - kept.at > PLACE_HOLDS)
+    const place = kept.place
+    if (!place || place.at !== win.location.pathname + win.location.search || this.browser.now() - kept.at > PLACE_HOLDS)
       return
     let left = BRINGS_BACK_STEPS
     let timer = 0
-    const touched = ['wheel', 'touchstart', 'pointerdown', 'keydown']
+    let placed = true
+    let keyboard = !!kept.field
+    const touches = ['wheel', 'touchstart', 'pointerdown', 'keydown']
     const stop = () => {
       left = 0
       win.clearTimeout(timer)
-      touched.forEach(type => win.removeEventListener(type, stop, true))
+      touches.forEach(type => win.removeEventListener(type, touched, true))
       doc.removeEventListener('visibilitychange', step)
+    }
+    const touched = (event: Event) => {
+      placed = false
+      if (event.type !== 'keydown')
+        keyboard = false
+      if (!keyboard)
+        stop()
     }
     const step = () => {
       win.clearTimeout(timer)
-      if (left-- <= 0)
+      if (left-- <= 0 || !placed && !keyboard)
         return stop()
-      const across = this.across(doc)
-      // As many cards as the list had drawn, a page of the list at a time, as a scroll takes them.
-      const lacks = () => !!across && this.drawn > 0 && this.drawn < place.cards && this.more > 0
-      for (let pages = 0; lacks() && pages < 100; pages++) {
-        const before = this.drawn
-        this.zone.run(() => this.store?.dispatch(scroll({ across })))
-        if (this.drawn === before)
-          break
-      }
-      const pinned = doc.documentElement.classList.contains('cdk-global-scrollblock')
-      if (place.y && !pinned && Math.abs(win.scrollY - place.y) > 1 && doc.documentElement.scrollHeight - win.innerHeight >= place.y)
-        win.scrollTo(0, place.y)
-      const page = doc.querySelector('.card-page-panel .card-page:not(.arriving)')
-      if (place.page && page && Math.abs(page.scrollTop - place.page) > 1 && page.scrollHeight - page.clientHeight >= place.page)
-        page.scrollTop = place.page
+      if (keyboard)
+        keyboard = !this.keyboardBack(doc)
+      if (placed)
+        this.placeBack(doc, win, place)
       timer = win.setTimeout(step, BRINGS_BACK_EVERY)
     }
-    touched.forEach(type => win.addEventListener(type, stop, { capture: true, passive: true }))
+    touches.forEach(type => win.addEventListener(type, touched, { capture: true, passive: true }))
     doc.addEventListener('visibilitychange', step)
+    this.ends.push(stop)
     step()
+  }
+
+  /** One look at the place: as many cards as the list had drawn, and the page and a card's page where they stood. */
+  private placeBack(doc: Document, win: Window, place: Place): void {
+    const across = this.across(doc)
+    // As many cards as the list had drawn, a page of the list at a time, as a scroll takes them.
+    const lacks = () => !!across && this.drawn > 0 && this.drawn < place.cards && this.more > 0
+    for (let pages = 0; lacks() && pages < 100; pages++) {
+      const before = this.drawn
+      this.zone.run(() => this.store?.dispatch(scroll({ across })))
+      if (this.drawn === before)
+        break
+    }
+    const pinned = doc.documentElement.classList.contains('cdk-global-scrollblock')
+    if (place.y && !pinned && Math.abs(win.scrollY - place.y) > 1 && doc.documentElement.scrollHeight - win.innerHeight >= place.y)
+      win.scrollTo(0, place.y)
+    const page = doc.querySelector('.card-page-panel .card-page:not(.arriving)')
+    if (place.page && page && Math.abs(page.scrollTop - place.page) > 1 && page.scrollHeight - page.clientHeight >= place.page)
+      page.scrollTop = place.page
+  }
+
+  /**
+   * Gives the search field the keyboard, with the caret after its text, and says whether that is
+   * settled: done, or given up because the visitor has put the keyboard somewhere else. Not settled
+   * while the field is not in the page yet.
+   */
+  private keyboardBack(doc: Document): boolean {
+    const field = doc.querySelector<HTMLInputElement>(SEARCH_FIELD)
+    if (!field)
+      return false
+    const has = doc.activeElement
+    if (has && has !== doc.body && has !== field)
+      return true
+    field.focus({ preventScroll: true })
+    field.setSelectionRange(field.value.length, field.value.length)
+    return doc.activeElement === field
   }
 
   /** How many cards stand in a row of the list, as its own stylesheet lays it out now: 0 while it is not laid out. */
@@ -395,7 +401,9 @@ export class NewVersion {
   private kept(): Kept | null {
     try {
       const kept = JSON.parse(this.document.defaultView?.sessionStorage.getItem(KEPT_KEY) ?? 'null')
-      return kept && typeof kept.hash === 'string' && typeof kept.kind === 'string' && typeof kept.at === 'number' ? kept : null
+      const whole = kept && Array.isArray(kept.taken) && kept.taken.every((hash: unknown) => typeof hash === 'string')
+        && typeof kept.kind === 'string' && typeof kept.at === 'number'
+      return whole ? kept : null
     } catch {
       return null
     }
@@ -405,8 +413,9 @@ export class NewVersion {
   private keep(kept: Kept): boolean {
     try {
       const storage = (this.document.defaultView as Window).sessionStorage
-      storage.setItem(KEPT_KEY, JSON.stringify(kept))
-      return storage.getItem(KEPT_KEY) !== null
+      const written = JSON.stringify(kept)
+      storage.setItem(KEPT_KEY, written)
+      return storage.getItem(KEPT_KEY) === written
     } catch {
       return false
     }

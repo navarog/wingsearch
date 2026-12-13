@@ -12,6 +12,7 @@ import { COUNT_WORDS, CountService, knownAddress, pageKind } from './count.servi
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
+import { NewVersion } from './new-version/new-version.service'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
 import { SITE_BUILD } from './site-stamp'
 import { rulesPage } from './store/rules-page'
@@ -54,6 +55,10 @@ export class AppComponent implements OnInit {
     const sanitizer = inject(DomSanitizer)
 
     registry.addSvgIcon('externalLink', sanitizer.bypassSecurityTrustResourceUrl('assets/icons/svg/external-link.svg'))
+
+    // A new version of the site: the page asks the service worker for one and takes it by one load of
+    // its own. Nothing where the worker is not: a development build, a spec, a browser without one.
+    inject(NewVersion).follow()
 
     if (this.onDaily()) {
       // The service worker answers /birdle with the list's page, title and all: a visitor who has

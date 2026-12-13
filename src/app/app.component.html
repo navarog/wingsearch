@@ -1,7 +1,3 @@
-<!-- The sign that a new version of the site is ready: one sentence and one button, over the window's
-lower edge and in no part of the page's layout. It is drawn only while a new version waits for a
-press, and it is first here so that the Tab key comes to it first (src/app/new-version). -->
-<app-new-version-sign></app-new-version-sign>
 <!-- The page's first screen: the band, and under it on Birdle the puzzle. On the list this box
 holds the band alone and lays nothing out; on Birdle it is at least as tall as the window, so the
 footer begins at the window's foot or under it (app.component.scss). -->
@@ -105,8 +101,8 @@ footer begins at the window's foot or under it (app.component.scss). -->
       </span><br>
     }
     <!-- Which version of the site this is: the stamp of the build that the page's scripts are of,
-    its day and minute and, where the build knew it, the commit. Words and no control. After a
-    reload that takes a new version it is the new one (src/app/new-version). -->
+    its day and minute and, where the build knew it, the commit. Words and no control. After the
+    reload by which the page takes a new version it is the new one (src/app/new-version). -->
     <span class="version" appSentence="Version {stamp}" [fill]="{ stamp: stamp }"></span>
   </div>
 </div>
