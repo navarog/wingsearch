@@ -2940,7 +2940,8 @@ at Reset,
 when the sentence's chip is removed and at Back,
 and there again when the filter is on again and at Forward;
 the mark's place and size in the list for every count of eggs from none to six,
-at 1280x800 and 390x844,
+at 390x844 and at 1280x800,
+there beside the open filters and across the page with the filters hidden,
 under the eggs up to four eggs and beside the last row of eggs for five and six,
 in the same box on a card with a plate and on one with a silhouette,
 at the share of the card's height that the page's mark has;
@@ -13005,19 +13006,26 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **The mark is one element, the last of the card's left column, directly under the eggs** (`.beak` in `bird-card.component.html`), and under the points on a bird without an egg.
   On a page it is as large as the mark of a page's silhouette card always was, 16px, the text size the card is handed there, and stands where that mark stood.
   It has no size of its own there on purpose: a link's preview picture copies the page's card with the text size it inherits (see "A real page for every card").
-  On a card of the list it is 2.7% of the card's height (`2.7cqh`), which is 8.3px on a card 307.1px high.
+  On a card of the list it is 2.7% of the card's height (`2.7cqh`).
+  In a window 1280px wide that is 8.9px on the list's card beside the open filters, which is 330.9px high, and 8.3px on its card across the page, with the filters hidden, which is 307.1px high.
   That share is what the page's mark had of the page's card at 1280x800 when the size was settled (16px of 592.8px).
   The page's card is 624px high there since a card's page has its new look, of which 16px are 2.56%.
   **Three rows of eggs fill the column of a card of the list.**
-  Under five or six eggs the mark would reach into the power band at every width at which the list has more than one column: by 1.4px in a window 494px wide, by 4.3px at 1280px and by 8.1px at 990px.
-  So on those cards,
-  74 of the 707 birds,
-  the mark stands beside the last row of eggs,
-  right of the column,
-  at the same size (`.beak.beside`),
-  wherever the card is at most 400px high,
-  which it is in every window from 330px wide.
-  In a window 320 to 329px wide the list is one column of cards over 470px high, and the mark has its room under the eggs there.
+  Under five or six eggs the mark would end inside the power band on most cards of a list with more than one column:
+  by 6.9px on the lowest of them,
+  232.9px high in a window 990px wide,
+  and in a window 1280px wide by 2.8px across the page and by 1.5px beside the open filters.
+  So on those cards, 74 of the 707 birds, the mark stands beside the last row of eggs, right of the column, at the same size (`.beak.beside`), wherever the card is at most 400px high.
+  That is every card of a list with more than one column, which the list has in every window from 330px wide: the tallest such card is 376.6px high, beside the open filters in a window 1399px wide.
+  **On the tallest of those cards the mark stands beside the eggs although it would have its room under them** (answered on 13 December 2026).
+  Under the eggs it would end at the band's top to half a pixel, or above it, and beside them its place does not change inside one step of the grid.
+  They are the cards of a list of two columns in a window 473 to 494px wide,
+  347.8 to 364.0px high,
+  where the mark under the eggs would end from 0.5px inside the band to 0.4px above it,
+  and the cards beside the open filters in a window 1323 to 1399px wide,
+  347.5 to 376.6px high,
+  where it would end from 0.5px inside the band to 1.1px above it.
+  In a window 320 to 329px wide the list is one column of cards over 470px high, and the mark has its room under the eggs there, 10.8px of it and more.
   **A page's card is 395 to 624px high, and its mark is 16px on every one of them.**
   Under three rows of eggs that mark ends above the power band only on a card over 480px high:
   by 0.57px at 480.2px,
@@ -13049,7 +13057,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the soft edge of the Stubble Quail's,
   the Orange-Footed Scrubfowl's and the Bearded Reedling's shadow reaches under the mark there (read from the pictures on 12 Dec 2026,
   for every picture a card can be painted with at fourteen widths,
-  and again on the list as it is since its new look).
+  again on the list as it is since its new look,
+  and on 13 Dec 2026 at the sizes a card has beside the open filters and across the page).
   All three birds have a plate, so it shows only to a visitor who chose the silhouettes or Robbie's birds, in the list, while a beak filter is on.
   On a low card of a page the place beside the eggs is free under every plate and under both drawings too,
   and not under those three silhouettes (read the same day at the eleven sizes of low card that were measured on the new page);

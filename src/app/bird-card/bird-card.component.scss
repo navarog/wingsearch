@@ -432,13 +432,20 @@
     }
 }
 
-// Three rows of eggs fill the column of a card of the list: under them the mark would reach into
-// the power band (by 4.3px at 1280px wide, and at every step of the grid but the one of a single
-// column, whose cards are over 400px high and have the room). So on a card with five or six eggs
-// the mark stands beside the last row of eggs, on that row's own line, right of the column: in
-// the strip under the picture, which every plate leaves free (a plate is laid out inside one box
-// of the card canvas, which the card paints down to 62.3% of its height, and this row ends at
-// 69.7%).
+// Three rows of eggs fill the column of a card of the list: under them the mark would end inside
+// the power band on most cards of a list with more than one column (by 6.9px on the lowest, 232.9px
+// high in a window 990px wide; in a window 1280px wide by 2.8px across the page and by 1.5px beside
+// the open filters). So on a card with five or six eggs the mark stands beside the last row of
+// eggs, on that row's own line, right of the column: in the strip under the picture, which every
+// plate leaves free (a plate is laid out inside one box of the card canvas, which the card paints
+// down to 62.3% of its height, and this row ends at 69.7%).
+// The rule holds for every card of at most 400px, which is every card of a list with more than
+// one column (the tallest is 376.6px high), so that the mark's place does not change inside one
+// step of the grid. On the tallest of those cards the mark would have its room under the eggs, to
+// half a pixel: with two columns in a window 473 to 494px wide it would end from 0.5px inside the
+// band to 0.4px above it, and beside the open filters in one of 1323 to 1399px from 0.5px inside
+// it to 1.1px above it. A list of one column has cards over 470px high, where the rule does not
+// hold and the mark has its room under the eggs.
 @container (max-height: 400px) {
     :host-context(.card-tile) .beak.beside {
         position: relative;

@@ -235,7 +235,7 @@ for (const { way, on, lists } of WAYS) {
 // until then it is whole but for its bird: its mark does not wait for the picture.
 test('a card of the list that waits for its picture draws its beak mark all the same', async ({ page, context, baseURL, isMobile }) => {
   await returning(context, baseURL)
-  // A window in which some of the first eighteen cards are far from the screen.
+  // A window in which some cards of the list's first page are far from the screen.
   if (!isMobile) await page.setViewportSize({ width: 1280, height: 450 })
   await page.goto('./?beak=left')
   await drawn(page)

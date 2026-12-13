@@ -2905,6 +2905,10 @@ with neither by the same button pressed twice,
 by the address of each of the three,
 and by a search that is read as a sentence (`birds facing left`),
 whose chip the test waits for.
+A button of the filters is pressed with the filters open,
+and the list is brought back after it (`showList`):
+in a window narrower than 1080px the open filters stand in the list's place,
+where the list is not drawn and takes no cards.
 A card that still waits for its picture must draw its mark all the same (in a window 1280x450 and on the phone, where cards of the first page are far from the screen).
 A card with two birds that face left must show one beak, a card that faces both ways both, and a card that faces neither way both, faint, under a stroke that is not faint and at least 2px thick.
 The marks must go when the row's way back is pressed,
@@ -2913,8 +2917,15 @@ when the chip of a sentence's beak is removed and when Back leads to a view with
 and must be there again when the filter is pressed on again and at Forward;
 a mark that the test put on the window before the first press must still be there at the end,
 so nothing was loaded again.
-For each count of eggs from none to six the mark of a card of the list is measured,
-on a bird with a plate for both visitors:
+For each count of eggs from none to six the mark of a card of the list is measured, on a bird with a plate for both visitors.
+On the desktop it is measured twice,
+because the list's cards have two sizes there:
+beside the open filters,
+as the page opens,
+where the card is 330.9px high,
+and across the page with the filters hidden,
+where it is 307.1px high.
+Each time it must be so:
 one mark,
 the last thing of the left column,
 its height 2.7% of the card's height,
