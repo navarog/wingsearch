@@ -124,7 +124,8 @@ export const readOptions = (): OpenList => {
         for (const rect of range.getClientRects()) if (rect.width >= 0.01 && rect.height >= 0.01) runs.push([...box(rect), px(line)])
       }
       return {
-        runs, pictures: [...el.querySelectorAll('img')].map(img => box(img.getBoundingClientRect())),
+        // A picture that is in the row and has no size is not drawn.
+        runs, pictures: [...el.querySelectorAll('img')].map(img => img.getBoundingClientRect()).filter(r => r.width >= 0.01 && r.height >= 0.01).map(box),
         text: el.textContent.replace(/\s+/g, ' ').trim(), size: px(parseFloat(getComputedStyle(el).fontSize)),
       }
     }

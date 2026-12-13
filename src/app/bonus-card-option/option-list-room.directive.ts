@@ -22,6 +22,21 @@ export function listRoom(under: number, above: number): number {
 }
 
 /**
+ * How far a list that shows what lies between `top` and `bottom` has to be scrolled, in whole px,
+ * for a row that lies from `rowTop` to `rowBottom` to be whole in it: up (a negative number) where
+ * the row begins above the list, down where it ends under it, and nothing where the row is whole.
+ * A row that is taller than the list is brought to the list's top.
+ */
+export function rowLacks(top: number, bottom: number, rowTop: number, rowBottom: number): number {
+  // A hundredth of a pixel is no part of a row that anybody is shown.
+  const near = 0.01
+  if (rowBottom - rowTop > bottom - top + near) return Math.abs(rowTop - top) > near ? Math.round(rowTop - top) : 0
+  if (rowTop < top - near) return -Math.ceil(top - rowTop - near)
+  if (rowBottom > bottom + near) return Math.ceil(rowBottom - bottom - near)
+  return 0
+}
+
+/**
  * The open list of a field is as tall as the window has room beside the field.
  *
  * Material's list has one height, 256px, wherever its field stands. A row of the bonus cards' list
@@ -33,6 +48,12 @@ export function listRoom(under: number, above: number): number {
  *
  * Where the list goes, under the field or above it, stays Material's to decide: under where it
  * fits there, else above. The height is chosen so that it fits where it goes.
+ *
+ * And the row the keyboard is on is whole in that room. Material scrolls the list to the row an
+ * arrow key comes to by the row's place and height in whole pixels, and a row that is as tall as
+ * its text is seldom a whole number of pixels tall: the row then ended up to a pixel outside the
+ * list, with the edge of its ring. After Material's scroll the list is moved by what the row
+ * lacks. A row that is taller than the list is shown from its top, where its name is.
  */
 @Directive({
   standalone: false,
@@ -53,6 +74,10 @@ export class OptionListRoomDirective implements OnDestroy {
       this.listen(true)
     })
     this.list.closed.pipe(takeUntilDestroyed()).subscribe(() => this.listen(false))
+    // Material tells of the row before it scrolls to it, in one handler of the key: so once that handler is done.
+    this.list.optionActivated.pipe(takeUntilDestroyed()).subscribe(({ option }) => {
+      if (option) this.zone.runOutsideAngular(() => queueMicrotask(() => this.whole(option.id)))
+    })
   }
 
   ngOnDestroy() {
@@ -82,6 +107,16 @@ export class OptionListRoomDirective implements OnDestroy {
 
   private panel(): HTMLElement | null {
     return document.getElementById(this.list.id)
+  }
+
+  /** Moves the open list by what the row with that id lacks to be whole in it. */
+  private whole(id: string) {
+    const panel = this.panel()
+    const row = document.getElementById(id)
+    if (!panel || !row || !panel.contains(row)) return
+    const [list, box] = [panel.getBoundingClientRect(), row.getBoundingClientRect()]
+    const by = rowLacks(list.top, list.bottom, box.top, box.bottom)
+    if (by) panel.scrollTop += by
   }
 
   /** Gives the open list the height the window has room for. */

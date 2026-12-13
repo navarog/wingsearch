@@ -12,10 +12,14 @@ const NUMBER = /([0-9]+\[point\])/
 
 /**
  * A word that is longer than this is no word of a language that writes with spaces: a text in
- * Japanese is one run of letters. Of such a run only its end stays with the number.
+ * Japanese is one run of letters. Of such a run only its end stays with the number. The mark of a
+ * picture counts as one letter, and is never parted.
  */
 const LONGEST_WORD = 12
 const ENDS = 2
+
+/** What a word is drawn as, one thing after the other: its letters, and the mark of a picture as one thing. */
+const things = (word: string): string[] => word.match(/\[[a-z\-_]+\]|[\s\S]/gu) ?? []
 
 /** The words up to their last word, and that word with the space after it. */
 function lastWord(words: string): [string, string] {
@@ -23,9 +27,10 @@ function lastWord(words: string): [string, string] {
   if (!found) return [words, '']
   const [before = '', word] = found.slice(1)
   const letters = word.trimEnd()
-  // The mark of a picture is one thing, whatever its length.
-  if (letters.length <= LONGEST_WORD || /^\[[a-z\-_]+\]$/.test(letters)) return [before, word]
-  return [before + letters.slice(0, -ENDS), letters.slice(-ENDS) + word.slice(letters.length)]
+  const drawn = things(letters)
+  if (drawn.length <= LONGEST_WORD) return [before, word]
+  const end = drawn.slice(-ENDS).join('')
+  return [before + letters.slice(0, letters.length - end.length), end + word.slice(letters.length)]
 }
 
 /** The first word, with the space before it, and the words after it. */
@@ -34,8 +39,10 @@ function firstWord(words: string): [string, string] {
   if (!found) return ['', words]
   const [word, after] = found.slice(1)
   const letters = word.trimStart()
-  if (letters.length <= LONGEST_WORD || /^\[[a-z\-_]+\]$/.test(letters)) return [word, after]
-  return [word.slice(0, word.length - letters.length) + letters.slice(0, ENDS), letters.slice(ENDS) + after]
+  const drawn = things(letters)
+  if (drawn.length <= LONGEST_WORD) return [word, after]
+  const start = drawn.slice(0, ENDS).join('')
+  return [word.slice(0, word.length - letters.length) + start, letters.slice(start.length) + after]
 }
 
 /**
