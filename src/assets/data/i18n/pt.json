@@ -7230,9 +7230,6 @@
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card's bird.": {
       "Translated": null
     },
@@ -7246,6 +7243,9 @@
       "Translated": null
     },
     "The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card's bird.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
     }
   },

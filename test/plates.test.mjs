@@ -566,6 +566,9 @@ const CUT_ON_12_DECEMBER_CARDS_403_407_414_427 = ['403', '407', '414', '427']
 // And the files whose pictures were cut on 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 9 and 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_ON_12_DECEMBER_CARDS_285_329_342 = ['285', '329', '342']
+// And the files that came into the pack on 13 Dec 2026, whose pictures were cut on 10 and 12 Dec 2026: they are held with the files found by the
+// bird's name, their file pages are of 9, 11 and 12 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
+const CAME_ON_13_DECEMBER = ['457', '571', '674']
 // And the files whose pictures were cut by 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_12_DECEMBER_CARDS_39 = ['39']
@@ -605,9 +608,10 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     assert.match(changed(plate => { plate.read.name = plate.read.name.map(entry => ({ ...entry, on: 'plate' })) }), /quotes no words of the file page/)
     assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
 
-    // A file whose page gives only an older name: the tie's two steps, and each can fail.
+    // A file whose page gives only an older name: the tie's two steps, and each can fail. (A file that a note ties,
+    // by the list of names of Wikispecies, is not held to the two steps, so the trial does not pick one.)
     const tied = foundByName.filter(key => !everything[key].read.name.some(entry => entry.on === undefined && entry.in === undefined
-        && entry.words.includes(everything[key].scientific)))
+        && entry.words.includes(everything[key].scientific)) && tieOf(everything[key])?.kind !== 'name-tie-list')
     assert.ok(tied.length > 0 && tied.length < foundByName.length, 'some pages give the card\'s name, some an older one')
     const [older] = tied
     const lines = decisions.species
@@ -1276,8 +1280,8 @@ test('the line about the artist ground names who died last of those the credit s
     assert.deepEqual([manifest['681'].artist, manifest['681'].last, manifest['681'].died], ['Claude W. Wyatt', 'Claude W. Wyatt', 1900])
     // His year is still in the record, as it was read.
     assert.deepEqual(everything['681'].read.died.map(entry => [entry.who, entry.died]), [['Claude W. Wyatt', 1900], ['Richard Bowdler Sharpe', 1909]])
-    // Only a credit that ends "and others" does not say who drew its plate, on this ground: the four plates of Nederlandsche Vogelen.
-    assert.deepEqual(countsEveryone.map(id => everything[id].artist), Array(4).fill('Cornelius Nozeman, Christiaan Andreas Sepp and others'))
+    // Only a credit that ends "and others" does not say who drew its plate, on this ground: the five plates of Nederlandsche Vogelen.
+    assert.deepEqual(countsEveryone.map(id => everything[id].artist), Array(5).fill('Cornelius Nozeman, Christiaan Andreas Sepp and others'))
 
     // The rule itself, on made-up people.
     const people = [['A. Painter', 1850], ['B. Engraver', 1880], ['C. Author', 1901]]
@@ -2460,10 +2464,10 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.deepEqual(notTakenProblems(guide), [])
     // The check is tried on the guide as it was: with the sentence that said of all fifteen that they are not in the
     // pack, with a bird less in a sentence, with a bird that did not come in, and with another count.
-    const stale = guide.replace(/were not taken then \(nine of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
+    const stale = guide.replace(/were not taken then \(eleven of them, [^()]*, came into the pack later, [^()]*\)\. None of them gets a record or a picture with this batch\./,
         'are not in the pack; none of them gets a record or a picture.')
     assert.notEqual(stale, guide)
-    assert.equal(notTakenProblems(stale).length, 9)
+    assert.equal(notTakenProblems(stale).length, 11)
     assert.match(notTakenProblems(stale).join('\n'), /the Masked Lapwing's plate is in the list and came into the pack later, and the sentence does not say so/)
     assert.match(notTakenProblems(guide.replace("the Plains-Wanderer's and the Purple Heron's, came", "the Purple Heron's, came")).join('\n'),
         /the Plains-Wanderer's plate is in the list and came into the pack later, and the sentence does not say so$/)
@@ -2497,36 +2501,41 @@ test('the guide says of every plate that was not taken with its batch and came i
     // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names, and is held
     // back to be looked at again: the sentence as it once stood said that the plate came into the pack.
     // Two more plates of that list have a record since (the Canada Goose's, card 60, and the Daurian Jackdaw's, card
-    // 455), and the list's sentence speaks of all three. So what follows is tried on the list as it stood when the
-    // Night-Heron's was its one such plate: the sentence with that bird's clause alone, and the records without the
-    // two that came after it. The guide as it is, with all three, is held by the test's first line.
+    // 455), and two more came into the pack on 13 Dec 2026 (the Giant Fish Owl's, card 457, and the Whooper Swan's,
+    // card 571), which other lists name too; the list's sentence speaks of all five. So what follows is tried on
+    // the list with the Night-Heron's clause beside the clause of the two plates of 13 Dec alone, and on the records
+    // without the two that got a record between them. The guide as it is, with all five, is held by the test's
+    // first line.
     assert.ok('37' in everything && '37' in held, 'this part of the test is about a record that is held back: card 37')
     const alone = guide.replace(/(Ten more plates were looked at with it and were not taken then )\([^()]*\)/,
-        '$1(the bird of one of them, the Black-Crowned Night-Heron, got a record later, of another print, which is held back to be looked at again, as its line says)')
+        "$1(two of them, the Giant Fish Owl's and the Whooper Swan's, came into the pack later, and the bird of one of them, the Black-Crowned Night-Heron, "
+        + 'got a record later, of another print, which is held back to be looked at again, as its line says)')
     assert.notEqual(alone, guide)
     const before = Object.fromEntries(Object.entries(everything).filter(([id]) => id !== '60' && id !== '455'))
     assert.deepEqual(notTakenProblems(alone, before), [])
-    const cameInWords = alone.replace(/\(the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
-        "(one of them, the Black-Crowned Night-Heron's, came into the pack later, by another print of the bird, as its line says)")
+    const cameInWords = alone.replace(/\(two of them, the Giant Fish Owl's and the Whooper Swan's, came into the pack later, and the bird of one of them, the Black-Crowned Night-Heron, got a record later, [^()]*\)/,
+        "(three of them, the Giant Fish Owl's, the Whooper Swan's and the Black-Crowned Night-Heron's, came into the pack later, the last by another print of the bird, as their lines say)")
     assert.notEqual(cameInWords, alone)
     assert.deepEqual(notTakenProblems(cameInWords, before).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the sentence says that the Black-Crowned Night-Heron's plate came into the pack later, and it did not",
-        '"one of them" came into the pack later, and 0 did',
+        '"three of them" came into the pack later, and 2 did',
         "the Black-Crowned Night-Heron's plate is in the list and its bird got a record later that is held back, and the sentence does not say so",
     ])
     // And with the plate in the pack the sentence about a record that is held back is the one that is untrue.
     const { 37: _, ...without } = held
     assert.deepEqual(notTakenProblems(alone, before, without).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
+        '"two of them" came into the pack later, and 3 did',
         'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
         'the birds of "one of them" got a record that is held back, and those of 0 did',
     ])
-    assert.match(notTakenProblems(alone.replace('(the bird of one of them, the Black-Crowned', '(the bird of two of them, the Black-Crowned'), before).join('\n'),
+    assert.match(notTakenProblems(alone.replace('and the bird of one of them, the Black-Crowned', 'and the bird of two of them, the Black-Crowned'), before).join('\n'),
         /the birds of "two of them" got a record that is held back, and those of 1 did/)
     // The card's name in the list above is what tells its record from a plate of the pack that is out for a look:
     // without the name its record counts as a plate that came in, and the guide's sentence, which is true, is faulted.
     assert.deepEqual(notTakenProblems(alone, before, held, {}).map(problem => problem.replace(/^"[^"]*": /, '')), [
         "the Black-Crowned Night-Heron's plate is in the list and came into the pack later, and the sentence does not say so",
+        '"two of them" came into the pack later, and 3 did',
         'the sentence says that the Black-Crowned Night-Heron got a record later that is held back, and it did not',
         'the birds of "one of them" got a record that is held back, and those of 0 did',
     ])
@@ -6123,13 +6132,21 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_420_421, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_403_407_414_427, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_ON_12_DECEMBER_CARDS_285_329_342, forBirdsWithoutAPlate), [], 'a plate cut on 12 December that is no file of Wikimedia Commons outside the first import')
+    assert.deepEqual(difference(CAME_ON_13_DECEMBER, forBirdsWithoutAPlate), [], 'a plate that came on 13 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(CUT_BY_12_DECEMBER_CARDS_39, forBirdsWithoutAPlate), [], 'a plate cut by 12 December that is no file of Wikimedia Commons outside the first import')
     assert.deepEqual(difference(EDITED_ON_11_AND_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plates that were edited on 11 and 12 December 2026" that is no file found by the bird\'s name')
     assert.deepEqual(difference(EDITED_ON_12_DECEMBER, forBirdsWithoutAPlate), [], 'a plate told under "The plate that was edited on 12 December 2026: card 321" that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342])
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_9_DECEMBER, ...CUT_ON_10_DECEMBER, ...CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT, ...EDITED_ON_11_AND_12_DECEMBER, ...CUT_ON_11_DECEMBER, ...CUT_ON_12_DECEMBER_FROM_CARD_465, ...CUT_ON_10_DECEMBER_CARDS_354_562_649, ...EDITED_ON_12_DECEMBER, ...CUT_ON_12_DECEMBER_CARD_37, ...CUT_ON_12_DECEMBER_FROM_CARD_60, ...CUT_ON_12_DECEMBER_CARDS_455, ...CUT_ON_12_DECEMBER_CARDS_610_677, ...CUT_ON_12_DECEMBER_CARDS_230_499, ...CUT_BY_12_DECEMBER_CARDS_39, ...CUT_ON_12_DECEMBER_CARDS_38, ...CUT_ON_12_DECEMBER_CARDS_250, ...CUT_ON_12_DECEMBER_CARDS_420_421, ...CUT_ON_12_DECEMBER_CARDS_403_407_414_427, ...CUT_ON_12_DECEMBER_CARDS_285_329_342, ...CAME_ON_13_DECEMBER])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
-    const fetchedLater = commonsFiles.filter(row => !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))
+    const fetchedLater = commonsFiles.filter(row => !CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))
+    // The files of the plates that came into the pack on 13 Dec 2026 are held here, each row with its day, and are kept out of the
+    // rows above: their file pages are of 9, 11 and 12 Dec 2026, and a rendition is of 4 Dec 2026 or of the day this list gives.
+    const fetchedForThePlatesOf13December = commonsFiles.filter(row => CAME_ON_13_DECEMBER.includes(row.card_id))
+    assert.deepEqual(fetchedForThePlatesOf13December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Whooper Swan, page', '2026-12-11: Giant Fish Owl, page',
+            '2026-12-12: Scarlet Ibis, page', '2026-12-12: Scarlet Ibis, rendition'],
+        'the files of the plates that came into the pack on 13 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are kept out of the
     // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of that day or of the day this list gives.
     const fetchedForCards285And329And342 = commonsFiles.filter(row => CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id))
@@ -6306,7 +6323,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '; (\\w+) file pages? on 12 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
             + '; (\\w+) file pages? on 12 December and (\\w+) renditions? on 12 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
-            + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*\\),'),
+            + '; (\\w+) file pages? on 9 December and (\\w+) renditions? on 9 December, (\\w+) file pages? on 11 December and (\\w+) renditions? on 11 December, of the (\\w+) plates? whose pictures? (?:was|were) cut on 12 December[^()]*'
+            + '; (\\w+) file pages? on 9 December, (\\w+) file pages? on 11 December, (\\w+) file pages? on 12 December and (\\w+) renditions? on 12 December, of the (\\w+) plates? that came into the pack on 13 December, whose other (\\w+) files? (?:is|are) of 4 December[^()]*\\),'),
             [fetchedOn5.length, fetchedForThe9th.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length,
                 fetchedForThePlatesCutOn10DecemberWithANamedFault.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length,
                 filesOfEditedOn11And12December.length, EDITED_ON_11_AND_12_DECEMBER.length,
@@ -6334,7 +6352,12 @@ test('the numbers the READMEs and the project notes give for the pack are the re
                 fetchedForCards285And329And342.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
                 fetchedForCards285And329And342.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-09T')).length,
                 fetchedForCards285And329And342.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
-                fetchedForCards285And329And342.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length]],
+                fetchedForCards285And329And342.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-11T')).length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length,
+                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-09T')).length,
+                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-11T')).length,
+                fetchedForThePlatesOf13December.filter(row => row.what === 'page' && row.log_time_utc.startsWith('2026-12-12T')).length,
+                fetchedForThePlatesOf13December.filter(row => row.what === 'rendition' && row.log_time_utc.startsWith('2026-12-12T')).length, CAME_ON_13_DECEMBER.length,
+                fetchedForThePlatesOf13December.filter(row => row.log_time_utc.startsWith('2026-12-04T')).length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
             + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, and those of the (\\d+) files that came on 9 December on that day, '
@@ -6355,8 +6378,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
             + ', and those of the (\\w+) files? that follows? on 12 December'
-            + ', and those of the (\\w+) files? that follows? on 12 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length]],
+            + ', and those of the (\\w+) files? that follows? on 12 December'
+            + ', and those of the (\\w+) files? that came into the pack on 13 December on 10 and 12 December\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_9_DECEMBER.length, CUT_ON_10_DECEMBER.length, CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.length, EDITED_ON_11_AND_12_DECEMBER.length, CUT_ON_11_DECEMBER.length, CUT_ON_12_DECEMBER_FROM_CARD_465.length, CUT_ON_10_DECEMBER_CARDS_354_562_649.length, EDITED_ON_12_DECEMBER.length, CUT_ON_12_DECEMBER_CARD_37.length, CUT_ON_12_DECEMBER_FROM_CARD_60.length, CUT_ON_12_DECEMBER_CARDS_455.length, CUT_ON_12_DECEMBER_CARDS_610_677.length, CUT_ON_12_DECEMBER_CARDS_230_499.length, CUT_BY_12_DECEMBER_CARDS_39.length, CUT_ON_12_DECEMBER_CARDS_38.length, CUT_ON_12_DECEMBER_CARDS_250.length, CUT_ON_12_DECEMBER_CARDS_420_421.length, CUT_ON_12_DECEMBER_CARDS_403_407_414_427.length, CUT_ON_12_DECEMBER_CARDS_285_329_342.length, CAME_ON_13_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         // A clause for each reason that holds a plate back today, in this order, and none for a reason that holds none:
         // the sentence is looked for with exactly those clauses, so one that lost its last plate, or one that is missing, fails.
