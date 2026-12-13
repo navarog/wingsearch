@@ -10,10 +10,11 @@
     min-width: 0;
     min-height: var(--tile-height, 58px);
     border: 1px solid daily.$miss;
-    border-radius: 6px;
+    // A tile is a small card, and has a card's corners.
+    border-radius: var(--ws-r-card);
     overflow: hidden;
     background-color: daily.$miss-face;
-    color: daily.$ink;
+    color: var(--ws-ink);
 }
 
 .face {
@@ -72,10 +73,10 @@
 }
 
 .text {
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
+    font-family: var(--ws-f-text);
     font-size: var(--tile-text, 15px);
     line-height: 1.1;
-    font-weight: 500;
+    font-weight: 600;
     text-align: center;
     overflow-wrap: anywhere;
 }
@@ -91,8 +92,8 @@
     width: 70%;
     max-width: 44px;
     height: var(--tile-icon, 15px);
-    border-radius: 3px;
-    border: 1px solid rgba(0, 0, 0, 0.35);
+    border-radius: var(--ws-r-card);
+    border: 1px solid var(--ws-ink-3);
     box-sizing: border-box;
     background-size: cover;
     background-position: center;
@@ -101,7 +102,7 @@
     &.pink { background-image: url('../../assets/powers/pink.webp'); }
     &.teal { background-image: url('../../assets/powers/teal.webp'); }
     &.yellow { background-image: url('../../assets/powers/yellow.webp'); }
-    &.white { background-color: #ffffff; }
+    &.white { background-color: var(--ws-p-white); }
 }
 
 .mark {
@@ -109,18 +110,19 @@
     height: var(--tile-mark, 18px);
     line-height: var(--tile-mark, 18px);
     background-color: daily.$miss;
-    color: #ffffff;
-    font-family: CardenioModernBold, var(--script-name-face, sans-serif), sans-serif;
+    color: daily.$on-band;
+    font-family: var(--ws-f-head);
     font-size: calc(var(--tile-mark, 18px) * 0.9);
     font-weight: 700;
     text-align: center;
     letter-spacing: 1px;
 }
 
-// A value by itself, with nothing to compare it with: the day's bird's own, in the reveal.
+// A value by itself, with nothing to compare it with: the day's bird's own, in the reveal. It has
+// no state, so it is drawn in the look's own colours: the page's ground and its faintest ink.
 :host(.own) {
-    border-color: daily.$line;
-    background-color: #ffffff;
+    border-color: var(--ws-ink-3);
+    background-color: var(--ws-ground);
 }
 
 :host(.hit) {
@@ -130,19 +132,19 @@
     // The equals sign is Jost's: Cardenio Modern's is half the size of its other marks.
     .mark {
         background-color: daily.$hit;
-        font-family: Jost, var(--script-face, sans-serif), sans-serif;
+        font-family: var(--ws-f-text);
         font-size: var(--tile-mark, 18px);
         letter-spacing: 0;
     }
 }
 
 :host(.part), :host(.close) {
-    border: 2px dashed #8a6100;
+    border: 2px dashed daily.$near-edge;
     background-color: daily.$near-face;
 
     .mark {
         background-color: daily.$near;
-        background-image: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0 3px, transparent 3px 7px);
-        color: daily.$ink;
+        background-image: repeating-linear-gradient(135deg, daily.$band-stripe 0 3px, transparent 3px 7px);
+        color: var(--ws-ink);
     }
 }

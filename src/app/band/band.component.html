@@ -1,4 +1,4 @@
-<header class="band">
+<header class="band" [class.ends]="puzzle()">
   <div class="band-in">
     <!-- The site's name and what the site is: one link to the list. Its name for a screen reader
          also says where it leads. Not drawn in a window narrower than 1024px. -->
@@ -10,8 +10,10 @@
       <!-- The logo's bird: the logo's own file, of which the band shows the part that holds the bird. -->
       <span class="logobird" aria-hidden="true"><span class="bird" [style.background-image]="logo"></span></span>
       <nav class="doors" [attr.aria-label]="words('Parts of the site')">
-        <a class="door" routerLink="/" appCount="cards-link" [attr.aria-current]="onCards() ? 'page' : null"
-          (click)="toTop()" appWords="Cards"></a>
+        <!-- The door to the list. On the list it is the page a visitor is on, and a press brings the
+             page to its top; on Birdle it is the way back to the list. The count is told which of
+             the two a press was (toCards()). -->
+        <a class="door" routerLink="/" [attr.aria-current]="onCards() ? 'page' : null" (click)="toCards()" appWords="Cards"></a>
         <!-- The other doors, from the page's shell: the rules question page while the site has it, and Birdle. -->
         <ng-content></ng-content>
       </nav>

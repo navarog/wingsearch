@@ -18,36 +18,34 @@ dialog {
     flex: 1;
     min-height: 0;
     overflow-y: auto;
-    padding: 20px 20px 4px;
+    padding: var(--ws-s5) var(--ws-s5) var(--ws-s1);
 }
 
 p {
-    margin: 0 0 10px;
+    margin: 0 0 var(--ws-s3);
 }
 
 app-daily-legend {
-    margin: 0 0 12px;
+    margin: 0 0 var(--ws-s3);
 }
 
 .more {
-    font-size: 14px;
-    line-height: 20px;
-    margin-bottom: 8px;
+    font-size: var(--ws-t-small);
+    line-height: 1.35;
+    margin-bottom: var(--ws-s2);
 }
 
 .kept, .counted {
-    color: daily.$quiet;
+    color: var(--ws-ink-3);
 }
 
 .actions {
     display: flex;
     justify-content: center;
-    padding: 10px 20px 16px;
+    padding: var(--ws-s3) var(--ws-s5) var(--ws-s4);
 }
 
 .done {
     @include daily.button-main;
     min-width: 160px;
-    min-height: 44px;
-    font-size: 17px;
 }
