@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 599 plates: 562 birds and 37 hummingbirds; 487 are files of Wikimedia Commons and 112 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 13 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 14 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 6 held to be looked at again. 347 credits name who the scan comes from.
+The pack holds 600 plates: 563 birds and 37 hummingbirds; 488 are files of Wikimedia Commons and 112 are leaves of books at the Internet Archive. The scans of 39 of them are under a licence that asks for credit, 39 under CC BY 2.0 and 0 under a ShareAlike licence, and their credits name it. 0 picture files of the pack are offered under a ShareAlike licence. 13 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 14 more have a record and are held back: 3 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 6 held to be looked at again. 348 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -308,7 +308,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 478 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 479 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 21 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 38 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 41 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -1087,7 +1087,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 131 plates of that kind have had their scene taken away since (the
+  any plate was edited. 132 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1190,6 +1190,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   12 December 2026 ("The plates that were cut on 12 December 2026: cards 230 and 499", below), each a row of that table too:
   the Black-Necked Grebe (499) and the Squacco Heron (230);
   one of these two had no painted scene either and is counted for its credit's words: what
+  was taken away there is told in its row of the table;
+  and one more file of Wikimedia Commons, whose picture was cut
+  by 12 December 2026 ("The plate that came in for a bird whose first file was dropped: card 39", below), a row of that table too:
+  the Black-Necked Stilt (39);
+  it had no painted scene either and is counted for its credit's words: what
   was taken away there is told in its row of the table; six
   of the eighty-two others
   had no painted scene and are counted for their credits'
@@ -1403,6 +1408,7 @@ masks:
 | Baya Weaver (361) | the cut kept the print's frame line with scraps of the lettering above it and a wedge of scan paper between two twigs and the frame, and it took the bird's pale belly and under-tail for paper, so that the leg hung apart from the body: the picture is cut again just inside the frame, the bird's own mask stands over the belly and the under-tail alone (the leg and the feet keep the cut's own outline), the branch runs out soft where the frame ends it at the left, and at the right it runs out soft short of the place where the pasted print's scissor cut takes the underside of its elbow, so that the elbow and the branch's upturned end beyond it are not shown; a fleck of the clipping's bare paper stays inside the curl of the lower foot's hind claw (about 5 by 4 pixels of the card) | frame removed, background removed, edges softened |
 | Black-Crowned Night-Heron (37) | the cut had kept a second study of the sheet, the egg with its shadow, beside the bird and a piece of the printed caption above its head, and had taken the pale throat, the front of the neck, parts of the pale legs and the three thin plumes of the nape for paper: the bird and its branch stand by their own masks, so the egg and the caption are gone and the throat, the neck, the legs and the plumes show as the scan has them (the plumes as one band from the nape down to where their lines part), and the flat underside of the branch's lichen-grown end fades; a thin stem under the small leaf between the legs is not in the picture, as the cut had left it | background removed, edges softened |
 | Black-Necked Grebe (499) | the plain cut kept the print's painted scene as a straight-sided block with pieces of the printed lettering under it, and took the young bird's white throat, breast and belly for paper: both birds stand by their own masks, the young bird's front in the scan's own pixels, and the painted scene is taken away but for a soft patch of the bank under the two birds; round the adult's crown the picture keeps the cutter's own cut, which holds the fine strands of its crest; where that strip of the cut ends behind the nape, a tick of its pale fringe two pixels of the card wide stays | background removed, edges softened |
+| Black-Necked Stilt (39) | The plain cut took the white of the throat, the front of the neck, the breast and the belly for paper, and with it the lower end of the breast's outline and the breast's feather drawing, and it kept the second picture that is pasted beside the print and specks of the printed line under the mound: the recut raises the cutter's own number for the least size of a piece, which leaves the pasted picture out, the bird's own mask stands from the head to the thigh feathers, the wing tips and the under-tail feathers, three regions in bare paper under the mound take the printed line away, and both legs from the thigh feathers' lower ends to the feet, the feet and the mound with its grass stay as the cutter cut them, with the gap between the legs clear as it was. The second look at the plate let pass: the mound's own drawn underside is crisp over 52 card px (scan x 416..527; the scan's edge is as crisp, no ground patch, edges check 22); a detached tip of a grass blade left of the left tuft (scan 231..241, 871..882; 3 by 5 card px); a rest of lettering of 3 scan px at opacity 15 of 255 or less (379..380, 980..981); 1 to 2 card px of paper inside the mask at the wing tips' notch and at the top of the gap between wing and tail. | recut, background removed |
 | Blue-Black Grassquit (610) | The branch ends at the left in a straight cut, where the print itself was cut out of its sheet. One fade at the left softens that end; nothing else is changed. Two specks of the page stay, each a few pixels of the card: a grey one between the legs and a pale one between two toes. | edges softened |
 | Blue-Grey Tanager (612) | the cutter's window lay so close round the picture that it ended through the tip of the tail, and the cut kept letters of a signature that is written along the lower end of the stalk the bird sits on: the plate is cut again with the whole scan as the page, which gives the tail whole, and in one region at the stalk's lower end the stalk runs out softly before the signature begins; no painted background was there to take away, and everywhere else the picture is the cutter's own cut | recut, background removed |
 | Brahminy Starling (452) | the sheet is a mount with two prints, and the cut kept both, the large print of the card's bird and a clipping of another print pasted over its upper right, with a wedge of the scan's paper inside the stump and a speck of foxing beside it: the clipping, the wedge and the speck are taken away in three parts by the bird's and the branch's own masks, and the cut of the bird and its branch stands as it was | background removed |
@@ -1901,15 +1907,15 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-467 of the 599 plates have a larger picture: 467 from the scan's own pixels and none
+468 of the 600 plates have a larger picture: 468 from the scan's own pixels and none
 enlarged by an upscaler. 132 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 117 that were edited after the cut and have no larger picture of their edit
-(111 of the 228 plates that were edited after the cut have the larger picture of their edit: "An
+(112 of the 229 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 35.2 MB (the card's pictures are 16.4 MB); the mean is 75 kB and
+Together the larger pictures are 35.3 MB (the card's pictures are 16.4 MB); the mean is 75 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1949,9 +1955,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 228 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards
+Of the 229 plates that were edited, 14 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 562, 574, 658, 668 and 706), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 214 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 215 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -1990,8 +1996,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and eleven edited plates
-have the larger picture of their edit, and the pack has 467). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and twelve edited plates
+have the larger picture of their edit, and the pack has 468). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2021,8 +2027,8 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and eleven larger
-pictures of edited plates, the pack's larger pictures are 35.2 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and twelve larger
+pictures of edited plates, the pack's larger pictures are 35.3 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
@@ -3163,6 +3169,9 @@ Two more files of Wikimedia Commons had their pictures cut on 12 December 2026, 
 after the cut and are told below ("The plates that were cut on 12 December 2026: cards 230 and 499"):
 the Black-Necked Grebe's (card 499)
 and the Squacco Heron's (card 230).
+One more file of Wikimedia Commons had its picture cut by 12 December 2026, went through an edit
+after the cut and is told below ("The plate that came in for a bird whose first file was dropped: card 39"):
+the Black-Necked Stilt's (card 39).
 One file of the twenty that came first has an edit too and was not cut later:
 the Roadside Hawk's (card 667) came into the pack with its plain cut, of 5 December, and its edit
 came after, a fade where the plate's ruled frame cut the trunk and the branches ("The edit", above).
@@ -3891,6 +3900,22 @@ Two more birds that had no plate have one whose picture was cut on 12 December 2
 
 - the Snowy Egret (card 223), [the plate](https://commons.wikimedia.org/wiki/File:242_Snowy_Heron_or_White_Egret.jpg): the print (plate 242 of Audubon's *The Birds of America*, a file of Wikimedia Commons that the plate survey itself had picked for the bird and graded below what the pack takes) is a painted scene that reaches the edges of the picture, with the white bird against dark reeds and a grey sky. The plain cut keeps the scene as a block and takes the white neck, back and wing for paper. Two edits were tried, and neither gives a picture the pack takes. With the scene taken away and the bird kept by its own mask on a small patch of the bank, the edit tool's measure of a dark rim round the bird stayed above its limit of 0.30 in three tries (0.42, 0.38 and 0.34): the dark hatching with which the plate itself shades the white neck and breast, and the dark between the fine plumes of the tail, stand as a dark edge once the scene is gone, and a mask drawn further in would cut the bird's own outline and its toes. With the scene kept inside one oval, the bird reaches from the painting's left edge almost to its right, so that no oval inside the painting holds it: one leg and foot stand outside the oval, and the ground under the other foot is more than half faded
 
+### The plate that came in for a bird whose first file was dropped: card 39
+
+One plate came into the pack on 13 December 2026, after it was answered on 12 December 2026 that a bird whose dropped file was never the card's record can have a record of another file of Wikimedia Commons than the dropped one ("The hand review", below): the Black-Necked Stilt's (card 39).
+
+**One plate found by the bird's name, for a bird whose first file the hand review dropped** (card 39). The review dropped the survey's file of the bird, The game birds of California (Pl. 11) (6714573923).jpg, in these words: "Another species leads: an avocet shares the plate and is as prominent as the stilt. The plate is also credited on Commons to the book's authors, not to an artist." That file was never the card's record, and the bird had no record in the pack. This plate is another file of Wikimedia Commons, and its line under `again` says why the reason of the drop does not hold for it: "Another plate: a print in the Iconographia Zoologica of the University of Amsterdam's Special Collections, a file of Wikimedia Commons whose file history lists one version, the upload. It shows the stilt alone, and its page names who drew it and who printed it, each with a year of death, as the print itself letters them." What this chapter says of the record of a file found by the bird's name holds for it: it quotes, under `read.name`, the words of its own file page that give the card's scientific name, its file history was read (its line under `again` has what was found), and it has a `grade` and none of the survey's readings. The file page is in `fetched.tsv` as fetched on 11 December 2026 and the rendition as fetched on 9 December 2026, each once; `check-fetched.py` finds no row of the file's embedded data on the fetched page that speaks of a copyright.
+
+**The print letters another name than the card's.** Its line under `species` says what ties the two: "The print is lettered Himantopus nigricollis at the end of its title line (quoted under read.name as it was read on the scan), which is not the card's name today. The file's page gives that name as the print's old Latin name and Himantopus mexicanus, the card's scientific name, as its new one, and files the print under Himantopus mexicanus (illustrations) (all three quoted under read.name). That the printed name is an earlier name of the card's bird rests on the file's page alone: the page of Wikispecies for the species, as it was fetched on 12 December 2026, does not list the name. The credit says which name the plate prints."
+
+| plate | what the page gives and the print is lettered with | what became of the cut |
+|---|---|---|
+| Black-Necked Stilt (39) | The page: New Latin name "Himantopus mexicanus"; Old Latin name "Himantopus nigricollis"; category "Himantopus mexicanus (illustrations)"; the credit is Paul Louis Oudart and Charles Étienne Pierre Motte · Iconographia Zoologica · 1825–1834. The print: under the title at the left "P[.] Oudart del[.]"; under the title at the right "Lith. de C[.] Motte" (a point in square brackets is one that neither reading of the scan settled); the Latin name at the end of the print's title line: "Himantopus nigricollis". | edited after the cut (recut, background removed): the table of "The edit", above, has its row |
+
+The Black-Necked Stilt's plate: The plain cut took the white of the throat, the front of the neck, the breast and the belly for paper, and with it the lower end of the breast's outline and the breast's feather drawing, and it kept the second picture that is pasted beside the print and specks of the printed line under the mound: the recut raises the cutter's own number for the least size of a piece, which leaves the pasted picture out, the bird's own mask stands from the head to the thigh feathers, the wing tips and the under-tail feathers, three regions in bare paper under the mound take the printed line away, and both legs from the thigh feathers' lower ends to the feet, the feet and the mound with its grass stay as the cutter cut them, with the gap between the legs clear as it was. The plate passed two looks by eyes that had not made it. The second, of 12 December 2026, named what it let pass, and the plate's row of the table of edited plates names it too: the mound's own drawn underside is crisp over 52 card px (scan x 416..527; the scan's edge is as crisp, no ground patch, edges check 22); a detached tip of a grass blade left of the left tuft (scan 231..241, 871..882; 3 by 5 card px); a rest of lettering of 3 scan px at opacity 15 of 255 or less (379..380, 980..981); 1 to 2 card px of paper inside the mask at the wing tips' notch and at the top of the gap between wing and tail.
+
+**The day of the cut is not on record.** Nothing that came with the plate names the day on which its picture was made. The picture is cut from the rendition, which was fetched on 9 December 2026, and it is the picture that the look of 12 December 2026 passed: it was made by 12 December 2026, and the lists that name the plates by the day of their cut name this one so.
+
 ## The American Bittern's wider scan
 
 The plate survey picked a scan of Audubon's plate of the American Bittern (card 4, the file
@@ -3958,7 +3983,8 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   whose dropped file was never the card's record can have a record of another file of Wikimedia
   Commons as well (answered on 12 December 2026): its line under `drop` then names the dropped
   file under `file`, and the test fails on a record of that file, on a line that names no file and
-  on a card of the first import that comes this way. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
+  on a card of the first import that comes this way; the Black-Necked Stilt's plate (card 39) is the
+  first that came in so. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
   plate, or of another plate. Each entry says why the reason for the drop does not hold for it
   (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
   its own; the leaf is as the library scanned it and no retouched copy; the plate is another one,
