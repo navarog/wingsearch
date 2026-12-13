@@ -60,6 +60,8 @@ MADE_UP_LISTS = os.path.join(HERE, 'made-up-lists')      # the lands the made-up
 RULE = os.environ.get('BIRD_MAP_RULE') or os.path.normpath(os.path.join(MAP, '..', 'build', 'tools'))
 # the repository's own review of the species the cards name: what a card's printed name means today
 SPECIES_REVIEW = os.environ.get('BIRD_SPECIES_REVIEW') or os.path.normpath(os.path.join(HERE, '..', '..', 'species', 'overrides.json'))
+# The repository's match of the cards to eBird's taxonomy lies beside it: it names the checklist's file, and each card's species there.
+EBIRD_MATCH = os.path.join(os.path.dirname(SPECIES_REVIEW), 'ebird-match.json')
 LAND = Land(MAP)
 P = LAND.projection
 SEA, GROUND = '#f5f6f1', '#e4dfd2'               # the page's colours of the sea and the land (its style sheet's --map-sea, --map-land)
@@ -485,6 +487,34 @@ class TheFrame(unittest.TestCase):
         self.assertGreater(len(apart), 150, 'the boxes asked for are of many kinds')
         self.assertEqual(sightings_words.frame_edges(dict(LAND.frames['NZL'], id='NZL')), map_rule.frame_edges(LAND.frames['NZL']))
 
+    def test_a_frame_for_a_part_alone_is_given_to_a_box_in_that_part_and_to_no_other(self):
+        # The filled maps' rule can have frames for one small part of a country alone (a group of islands that stands
+        # apart from it in the sea), each cut for the part together with its country. Whether the list of this
+        # repository has such a frame depends on the build that was taken in, so the step is tried on a list made up
+        # here: the frames of the repository, and one more for a part whose box is made up.
+        frames = {fid: dict(f) for fid, f in LAND.frames.items() if not f.get('for_a_part_alone')}
+        world = frames['world-antarctica']['box']
+        part = [world[0] + 40.0, world[1] + world[3] / 2.0, world[0] + 46.0, world[1] + world[3] / 2.0 + 5.0]
+        with_its_land = [part[0] - 60.0, part[1] - 30.0, 120.0, 70.0]
+        frames['land-made-up'] = {'box': with_its_land, 'of': ['a land', 'a part'], 'cut_for': [part[0] - 50.0, part[1] - 20.0, part[2], part[3]],
+                                  'for_a_part_alone': 'a part', 'the_part_alone': part}
+        inside = (part[0] + 1.0, part[1] + 1.0, part[2] - 1.0, part[3] - 1.0)
+        self.assertEqual(sightings_rule.frame_for(inside, frames)['id'], 'land-made-up')
+        self.assertEqual(sightings_rule.frame_for((part[0] - 0.5, part[1] - 0.5, part[2] + 0.5, part[3] + 0.5), frames)['id'], 'land-made-up')
+        # a box that reaches out of the part is given another frame, though the frame of the part holds it and is about it
+        beyond = (part[0] - 30.0, part[1] - 10.0, part[2] - 1.0, part[3] - 1.0)
+        without = {fid: f for fid, f in frames.items() if fid != 'land-made-up'}
+        self.assertNotEqual(sightings_rule.frame_for(beyond, frames)['id'], 'land-made-up')
+        self.assertEqual(sightings_rule.frame_for(beyond, frames)['id'], sightings_rule.frame_for(beyond, without)['id'])
+        # not even the very box the frame was cut for
+        cut_for = tuple(frames['land-made-up']['cut_for'])
+        self.assertEqual(sightings_rule.frame_for(cut_for, frames)['id'], sightings_rule.frame_for(cut_for, without)['id'])
+        # and a list without such a frame is read as it was
+        self.assertEqual(sightings_rule.frame_for(inside, without)['id'], sightings_rule.frame_for(inside, {fid: dict(f) for fid, f in without.items()})['id'])
+        # the land's own reading gives each such frame of the repository the box of its part
+        for fid, frame in LAND.frames.items():
+            self.assertEqual(frame.get('the_part_alone'), list(LAND.areas[frame['for_a_part_alone']]['extent']) if frame.get('for_a_part_alone') else None, fid)
+
     def test_the_frame_holds_every_drawn_hexagon_and_the_width_fits_the_frame(self):
         got, plans = plans_of_five()
         seen = 0
@@ -873,7 +903,7 @@ class TheReader(unittest.TestCase):
         # and the command says the same sentence, writes nothing, and ends with 2
         out = os.path.join(scratch(), 'out')
         bad = table([ok, '2478133\tMelanerpes formicivorus\t76\t-244\t5\t1\t1'])
-        run = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), bad, '--keys', KEYS, '--map', MAP, '--out', out],
+        run = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), bad, '--keys', KEYS, '--map', MAP, '--out', out],
                              stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(run.returncode, 2)
         self.assertEqual(run.stderr.strip(), 'sightings: the file was refused. line 3: the square lat_cell 76, lon_cell -244 stands twice '
@@ -1044,7 +1074,7 @@ def a_small_file(name):
 
 
 def run_the_command(file, out, *more):
-    return subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), file, '--keys', KEYS, '--map', MAP, '--out', out] + list(more),
+    return subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), file, '--keys', KEYS, '--map', MAP, '--out', out] + list(more),
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
 
 
@@ -1584,8 +1614,8 @@ class TheDownload(unittest.TestCase):
         self.assertEqual(ran.returncode, 0, ran.stderr)
         with open(os.path.join(out, 'acorn-woodpecker.json'), encoding='utf-8') as f:
             numbers = json.load(f)
-        self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
-                         ('10.15468/dl.other', '9 December 2026', 'CC0 1.0', 'http://creativecommons.org/publicdomain/zero/1.0/legalcode', None))
+        self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address']),
+                         ('10.15468/dl.other', '9 December 2026', 'CC0 1.0', 'http://creativecommons.org/publicdomain/zero/1.0/legalcode'))
         # a licence that is none of the three, and a DOI that is none
         for more, said in ((('--date', 'x', '--doi', '10.15468/dl.abc123', '--licence', 'CC BY-SA 4.0'),
                             '--licence takes the name of a licence the download can state (CC0 1.0, CC BY 4.0, CC BY-NC 4.0); it was given "CC BY-SA 4.0".'),
@@ -1605,10 +1635,10 @@ class TheDownload(unittest.TestCase):
         for slug, card in (('acorn-woodpecker', 2), ('sri-lanka-frogmouth', 435)):
             with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
                 numbers = json.load(f)
-            # the download by its DOI, its date, its licence and its key; the file of counts by its SHA-256; the bird by the keys
+            # the download by its DOI, its date and its licence; the file of counts by its SHA-256; the bird by the keys
             # the file gave for its lines, as text, and by the names they came under
-            self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
-                             ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode', KEY))
+            self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address']),
+                             ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'))
             self.assertEqual(numbers['file_sha256'], sightings_read.sha256_of(counts))
             self.assertEqual(numbers['keys'], [str(k) for k in by_card[card]['keys']])
             self.assertEqual(numbers['names'], [by_card[card]['scientific']])
@@ -1619,7 +1649,45 @@ class TheDownload(unittest.TestCase):
         # a map from made-up counts names no download
         with open(os.path.join(TheDownload.made_up_out(), 'acorn-woodpecker.json'), encoding='utf-8') as f:
             numbers = json.load(f)
-        self.assertEqual((numbers['made_up'], numbers['doi'], numbers['date'], numbers['licence'], numbers['download_key']), (True, None, None, None, None))
+        self.assertEqual((numbers['made_up'], numbers['doi'], numbers['date'], numbers['licence']), (True, None, None, None))
+
+    def test_a_record_names_no_download_by_its_key_and_no_file_by_its_name(self):
+        # a download as GBIF gives it out: the file of counts and the download's own record are named after its key
+        counts, record = a_gbif_download()
+        self.assertIn(KEY, os.path.basename(counts))
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2,435')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        # the report stays with whoever made the run, and says the key
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            self.assertIn('Key: `%s`' % KEY, f.read())
+        # what a run hands to the way in does not: not a bird's record, not its picture, not its piece
+        self.never_in(out, ('acorn-woodpecker', 'sri-lanka-frogmouth'), (KEY, os.path.basename(counts), os.path.basename(record), os.path.dirname(counts)))
+        # nor where the lines came from two files read as one: neither download's key, neither file's name
+        first, second = a_download_of(made('codes'), KEY, '10.15468/dl.abc123', META['license']), \
+            a_download_of(made('follow-up'), '0005678-261209123456789', '10.15468/dl.xyz789', 'http://creativecommons.org/licenses/by/4.0/legalcode')
+        out = os.path.join(scratch(), 'out')
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
+                              '--cards', '2,95,201'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        records = self.never_in(out, ('acorn-woodpecker', 'coopers-hawk', 'red-cockaded-woodpecker'),
+                                (KEY, '0005678-261209123456789', os.path.basename(first), os.path.basename(second), os.path.dirname(first), os.path.dirname(second)))
+        for numbers in records:
+            self.assertEqual([sorted(further) for further in numbers['also']], [['date', 'doi', 'file_sha256', 'licence', 'licence_address']])
+
+    def never_in(self, out, slugs, never):
+        """The birds' records of a run, each held with its picture and its piece to holding none of these texts."""
+        records = []
+        for slug in slugs:
+            for ext in ('.json', '.svg', '.html'):
+                with open(os.path.join(out, slug + ext), encoding='utf-8') as f:
+                    text = f.read()
+                for words in never:
+                    self.assertNotIn(words, text, '%s%s' % (slug, ext))
+                if ext == '.json':
+                    records.append(json.loads(text))
+            self.assertFalse([field for field in records[-1] if 'key' in field and field != 'keys' or 'file' in field and field != 'file_sha256'], slug)
+        return records
 
     @staticmethod
     def made_up_out():
@@ -1948,6 +2016,14 @@ class TheMadeUpCounts(unittest.TestCase):
 
 NAMES = sightings_read.names_beside(KEYS)
 REGION = 'mainland Australia and Tasmania'
+AMERICAS = 'the Americas'
+AUSTRALIA_AND_NEW_ZEALAND = 'Australia, Tasmania and New Zealand'
+SOUTH_EAST_ASIA_TO_AUSTRALIA = 'South-East Asia, New Guinea and Australia'
+# The first ground of every card's own row, and the ground of a name that was settled by the card's printed name
+# against the checklist: what was chosen and why stands between its fixed beginning and its fixed end.
+OWN_NAME = 'keys.tsv, the card\'s scientific name'
+SETTLED = re.compile(r"settled by the card's printed name against the checklist, as answered on 12 December 2026: (.+); "
+                     r"the choice was made by a language model, and no person held it")
 # The request the tool's first download was made from, as that download's own record holds it, with made-up
 # numbers in the place of its keys: the tool's request is this text with two changes.
 RUN_REQUEST = (
@@ -2032,8 +2108,20 @@ class TheTableOfNames(unittest.TestCase):
     # it was before a split. Where GBIF's list of names holds another name of the split, the card's own name waits for a
     # person's yes: its lines would draw another bird, or a part of the card's. Where the list holds no such name, the
     # name is still the card's whole bird there, and is joined all the same.
-    OWN_NAME_WAITS = ('Anthus novaeseelandiae', 'Campylorhynchus rufinucha', 'Setophaga petechia', 'Tyto alba')
+    OWN_NAME_WAITS = ('Setophaga petechia', 'Tyto alba')
     OWN_NAME_STAYS = ('Cinnyris jugularis',)
+    # The cards of that review whose own name was settled by the card's printed name against the checklist: the card
+    # names the species as it was before a split, so every name of the split is the card's bird, and the lines under
+    # the card's own name are the card's. Each with the region the name is joined for, or None where it is joined whole.
+    OWN_NAME_OF_A_SPLIT = {'Anthus novaeseelandiae': AUSTRALIA_AND_NEW_ZEALAND, 'Campylorhynchus rufinucha': None}
+    # The cards whose own name is joined for one region alone, by a second ground of its row: the look at the first maps
+    # found another card's bird among what GBIF files under the name. The review of the species says nothing of such a name.
+    OWN_NAME_BY_THE_LOOK = {'Phoenicopterus ruber': AMERICAS}
+    # The names that were settled by the card's printed name against the checklist: the cell says the day
+    OWN_NAME_SETTLED = ('Phoenicopterus ruber',) + tuple(OWN_NAME_OF_A_SPLIT)
+    # The cards whose own name holds two groups of the checklist's, of which the card's bird is one: the name never waited,
+    # and is joined for the lands of the card's group alone.
+    OWN_NAME_OF_ONE_GROUP = {'Mirafra javanica': SOUTH_EAST_ASIA_TO_AUSTRALIA}
 
     def test_it_gives_every_card_its_own_name_and_a_name_to_one_card(self):
         cards, _ = sightings_read.read_keys(KEYS)
@@ -2041,11 +2129,14 @@ class TheTableOfNames(unittest.TestCase):
         rows = names_rows()
         self.assertEqual(rows[0], ['card_id', 'scientific_name', 'name', 'kind', 'asked', 'joined', 'region', 'source'])
         self.assertEqual(len(by_name), len(rows) - 1)                      # no name twice, in any case of its letters
-        waits = set(self.OWN_NAME_WAITS)                                   # (the test after the next holds these to the species' review)
+        waits = set(self.OWN_NAME_WAITS)                                   # (two tests below hold these to the species' review, and the regions to the look)
+        for_a_region = dict(self.OWN_NAME_BY_THE_LOOK, **{name: region for name, region in self.OWN_NAME_OF_A_SPLIT.items() if region})
+        for_a_region.update(self.OWN_NAME_OF_ONE_GROUP)
         for c in cards:
             own = [n for n in c['names'] if n['kind'] == 'card']
             self.assertEqual([(n['name'], n['request'], n['joined'], n['apart'], n['region']) for n in own],
-                             [(c['scientific'], 'yes', c['scientific'] not in waits, 'to be confirmed' if c['scientific'] in waits else None, None)], c['card'])
+                             [(c['scientific'], 'yes', c['scientific'] not in waits, 'to be confirmed' if c['scientific'] in waits else None,
+                               for_a_region.get(c['scientific']))], c['card'])
         for row in rows[1:]:
             self.assertEqual(len(row), 8, row)
             self.assertIn(row[3], sightings_read.KINDS)
@@ -2078,10 +2169,20 @@ class TheTableOfNames(unittest.TestCase):
             self.assertEqual(row[5], 'confirmed on 2026-12-09')
             self.assertIn('the name GBIF\'s list files the bird under', row[7])
             self.assertIn('confirmed by a person on 9 Dec 2026', row[7])
-        self.assertEqual(sorted(row[2] for row in rows[1:] if row[6]), ['Taeniopygia guttata'])
+        self.assertEqual(sorted(row[2] for row in rows[1:] if row[6]), sorted(['Taeniopygia guttata'] + list(for_a_region)))
         # a name that only eBird's taxonomy ties to its card waits for a person's yes
-        entry = by_name['tyto furcata']
-        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (22, 'ebird', 'no', False, 'to be confirmed'))
+        entry = by_name['oressochen jubatus']
+        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (657, 'ebird', 'no', False, 'to be confirmed'))
+        # two such names have it: the name the species' review gives for the bird of today, of two cards whose own name waits.
+        # Each is asked by a request that follows the full one, and joined
+        for card, name in ((22, 'Tyto furcata'), (707, 'Setophaga aestiva')):
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart'], entry['region']),
+                             (card, 'ebird', 'follow-up', True, None, None), name)
+            row = next(row for row in rows if row[2] == name)
+            self.assertEqual(row[5], 'confirmed on 2026-12-10')
+            self.assertIn('scripts/species/ebird-match.json', row[7])
+            self.assertIn('confirmed by a person on 10 Dec 2026', row[7])
         for row in rows[1:]:
             if row[3] in sightings_read.BY_A_YES:
                 self.assertTrue(row[5] == 'to be confirmed' or row[5].startswith('confirmed on '), row)
@@ -2132,8 +2233,10 @@ class TheTableOfNames(unittest.TestCase):
             (add('2', 'Picus formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
              'calls card 2 Picus formicivorus, and the table of keys calls it Melanerpes formicivorus'),
             (cell('Anser caerulescens', 'joined', 'yes'), 'a name of the kind species-of-race is the whole species of a race and is never joined'),
-            (cell('Melanerpes formicivorus', 'asked', 'no'), 'the own name of card 2 is asked by the full request, and is joined for no region alone'),
-            (cell('Melanerpes formicivorus', 'region', REGION), 'the own name of card 2 is asked by the full request, and is joined for no region alone'),
+            (cell('Melanerpes formicivorus', 'asked', 'no'), 'the own name of card 2 is asked by the full request, and its cell `asked` says "no"'),
+            # a card's own name is joined for one region alone only where its source says why
+            (cell('Melanerpes formicivorus', 'region', REGION),
+             'the own name of card 2 is joined for one region alone, and its source does not say why (a second ground, after " | ")'),
             (cell('Melanerpes formicivorus', 'joined', 'no'), 'is joined; the cell says "yes", "to be confirmed", or "confirmed on" and a day'),
             # a card's own name waits for a yes only where its source says why
             (cell('Melanerpes formicivorus', 'joined', 'to be confirmed'), 'the own name of card 2 waits for a person\'s yes, and its source does not say why'),
@@ -2170,13 +2273,13 @@ class TheTableOfNames(unittest.TestCase):
     def test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one(self):
         got = codes_read()
         # as the table stands: the lines under the name are read, counted apart under the card it is proposed for, and give it no square
-        code = next(key for (name, key) in got['apart'][22])
-        self.assertEqual(got['apart'][22], {('Tyto furcata', code): [2, 13, 'to be confirmed']})
-        self.assertNotIn(22, got['rows'])
-        self.assertNotIn(22, got['joined'])
+        code = next(key for (name, key) in got['apart'][657])
+        self.assertEqual(got['apart'][657], {('Oressochen jubatus', code): [2, 13, 'to be confirmed']})
+        self.assertNotIn(657, got['rows'])
+        self.assertNotIn(657, got['joined'])
 
         def yes(rows):
-            row = next(row for row in rows if row[2] == 'Tyto furcata')
+            row = next(row for row in rows if row[2] == 'Oressochen jubatus')
             self.assertEqual(row[5], 'to be confirmed')
             row[5] = 'confirmed on 2026-12-10'
 
@@ -2186,13 +2289,13 @@ class TheTableOfNames(unittest.TestCase):
         differ = [(a, b) for old, new in zip(names_rows(), after) for a, b in zip(old, new) if a != b]
         self.assertEqual(differ, [('to be confirmed', 'confirmed on 2026-12-10')])          # one cell, and no other
         now = read(made('codes'), KEYS, names_path=changed)
-        self.assertEqual(sorted(now['rows'][22].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
-        self.assertEqual(now['joined'][22], {('Tyto furcata', code): [2, 13, 'name']})
-        self.assertNotIn(22, now['apart'])
+        self.assertEqual(sorted(now['rows'][657].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
+        self.assertEqual(now['joined'][657], {('Oressochen jubatus', code): [2, 13, 'name']})
+        self.assertNotIn(657, now['apart'])
         # nothing else of the reading changed
         for what in ('lines', 'no_card', 'merged', 'key_forms'):
             self.assertEqual(now[what], got[what], what)
-        self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 22}, {card: rows.squares() for card, rows in got['rows'].items()})
+        self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 657}, {card: rows.squares() for card, rows in got['rows'].items()})
 
     # The names of old books that Wikispecies alone ties to their card's bird: each waits for a person's yes.
     BY_WIKISPECIES_ALONE = ('Archibuteo ferrugineus', 'Ardea coerulea', 'Ardea novaehollandiae', 'Centropus phasianus', 'Chelidon urbica',
@@ -2290,10 +2393,14 @@ class TheTableOfNames(unittest.TestCase):
         # the review's own marks: the printed name "is now" another species, or the review gives the card no species of
         # today's ("nothing on it picks one": no code)
         marked = sorted(name for name, said in review.items() if said['code'] is None or ('%s is now' % name) in said['reason'])
-        self.assertEqual(marked, sorted(self.OWN_NAME_WAITS + self.OWN_NAME_STAYS))
+        self.assertEqual(marked, sorted(self.OWN_NAME_WAITS + self.OWN_NAME_STAYS + tuple(self.OWN_NAME_OF_A_SPLIT)))
+        with open(EBIRD_MATCH, encoding='utf-8') as f:
+            checklist = json.load(f)['_taxonomy']['file']
         rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
-        self.assertEqual(sorted(name for name, row in rows.items() if row[5] != 'yes'), sorted(self.OWN_NAME_WAITS))
-        self.assertEqual(sorted(name for name, row in rows.items() if row[7] != 'keys.tsv, the card\'s scientific name'), marked)
+        by_the_look = list(self.OWN_NAME_BY_THE_LOOK)                          # (the next test holds those)
+        self.assertEqual(sorted(name for name, row in rows.items() if row[5] == 'to be confirmed'), sorted(self.OWN_NAME_WAITS))
+        self.assertEqual(sorted(name for name, row in rows.items() if row[5] not in ('yes', 'to be confirmed')), sorted(self.OWN_NAME_SETTLED))
+        self.assertEqual(sorted(name for name, row in rows.items() if row[7] != OWN_NAME), sorted(marked + by_the_look + list(self.OWN_NAME_OF_ONE_GROUP)))
         cards, _ = sightings_read.read_keys(KEYS)
         by_name = sightings_read.read_names(NAMES, cards)
         for name in marked:
@@ -2311,15 +2418,144 @@ class TheTableOfNames(unittest.TestCase):
                 self.assertIn(' | waits for a person\'s yes: ', row[7])
                 self.assertTrue(row[5] == 'to be confirmed' or re.fullmatch(r'confirmed on \d{4}-\d{2}-\d{2}', row[5]), row)
                 self.assertEqual((entry['joined'], entry['apart']), (False, 'to be confirmed') if row[5] == 'to be confirmed' else (True, None))
+            elif name in self.OWN_NAME_OF_A_SPLIT:
+                # settled: the row no longer waits. Its second ground is the review's, as before; its third says how the
+                # name was settled, names the checklist's file, gives the species of the split as the checklist has them
+                # (a code, the category, the two names), and says who chose
+                region = self.OWN_NAME_OF_A_SPLIT[name]
+                grounds = row[7].split(' | ')
+                self.assertEqual(len(grounds), 3, row)
+                self.assertTrue(grounds[1].startswith('scripts/species/overrides.json says "'), row)
+                self.assertNotIn('waits for a person\'s yes', row[7])
+                settled = SETTLED.fullmatch(grounds[2])
+                self.assertTrue(settled, row[7])
+                self.assertIn('the card prints %s, the species as it was before eBird\'s taxonomy (%s, which scripts/species/ebird-match.json '
+                              'names) parted it into ' % (review[name]['card'], checklist), settled.group(1))
+                species = re.findall(r'\(([a-z0-9]+), species, ([A-Z][A-Za-z\' -]+), ([A-Z][a-z]+ [a-z]+)\)', settled.group(1))
+                self.assertGreaterEqual(len(species), 2, row)
+                self.assertIn(name, [sci for _, _, sci in species])                # the card's own name is one of the split's
+                # the review names the split's species, each by one of its two names; one that it calls by another name
+                # than the checklist's has a code of the same stem as the others (the checklist's sign of one split)
+                by_the_review = [code for code, english, sci in species if sci in review[name]['reason'] or english in review[name]['reason']]
+                self.assertGreaterEqual(len(by_the_review), 2, row)
+                self.assertEqual(len({code[:6] for code, _, _ in species}), 1, species)
+                self.assertIn('joined for %s alone' % region if region else 'joined whole', settled.group(1))
+                self.assertEqual((row[5], row[6]), ('confirmed on 2026-12-12', region or ''), row)
+                self.assertEqual((entry['joined'], entry['apart'], entry['region']), (True, None, region))
             else:
                 self.assertIn(' | joined all the same: ', row[7])
                 self.assertIn('holds neither of those two names', row[7])
                 self.assertEqual((row[5], entry['joined'], entry['apart']), ('yes', True, None))
-        # the name the review says is the card's bird today waits for its own yes beside it
+        # the name the review says is the card's bird today is a row of its own beside it, joined by a yes of its own: the
+        # card's map is drawn from that name's lines, and the lines under the card's own name go on being counted apart
         for own, todays in (('Tyto alba', 'Tyto furcata'), ('Setophaga petechia', 'Setophaga aestiva')):
             self.assertIn('(%s)' % todays, rows[own][7])
             entry = by_name[todays.lower()]
-            self.assertEqual((entry['card'], entry['kind'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', 'to be confirmed'))
+            self.assertEqual((entry['card'], entry['kind'], entry['joined'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', True, None))
+            self.assertEqual((by_name[own.lower()]['joined'], by_name[own.lower()]['apart']), (False, 'to be confirmed'))
+            self.assertEqual(rows[own][5], 'to be confirmed')
+
+    def test_a_cards_own_name_under_which_the_look_found_another_cards_bird_is_joined_for_a_region_alone(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        of_name = {c['scientific']: c for c in cards}
+        rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
+        with open(SPECIES_REVIEW, encoding='utf-8') as f:
+            review = json.load(f)
+        with open(EBIRD_MATCH, encoding='utf-8') as f:
+            match = json.load(f)
+        lines, others = [], []
+        for at, (name, region) in enumerate(sorted(self.OWN_NAME_BY_THE_LOOK.items())):
+            row = rows[name]
+            self.assertNotIn(name, review)                                     # the review does not speak of the name: the look does
+            self.assertEqual((row[4], row[5], row[6]), ('yes', 'confirmed on 2026-12-12', region), name)   # asked as before: the request is the one that ran
+            grounds = row[7].split(' | ')
+            self.assertEqual((grounds[0], len(grounds)), (OWN_NAME, 3), row)
+            # the second ground says which look, where the hexagons lay, and whose bird the others are: a card of the table of keys
+            said = re.fullmatch(r"the look at the maps of the downloads of \d{1,2} [A-Z][a-z]{2} \d{4} found hexagons of this "
+                                r"name in [A-Z][A-Za-z ,]+ as well as in [A-Za-z ,]+; keys\.tsv has [a-z][A-Za-z ,]+ as another "
+                                r"card's bird \(card (\d+), ([A-Z][a-z]+ [a-z]+)\), so the name is joined for ([A-Za-z ,-]+) alone, and its "
+                                r"squares elsewhere are counted apart", grounds[1])
+            self.assertTrue(said, row[7])
+            other = of_name[said.group(2)]                                     # the other bird's name is a card's own, and the number is that card's
+            self.assertEqual((other['card'], said.group(3)), (int(said.group(1)), region), row)
+            self.assertNotEqual(other['card'], of_name[name]['card'])
+            self.assertEqual((rows[other['scientific']][5], rows[other['scientific']][6]), ('yes', ''))   # the other card's own name is joined, everywhere
+            # the third ground says how the name was settled: by the card's printed name against the checklist, which the
+            # repository's match of the species names by its file; the species it gives are the match's own for the two cards
+            settled = SETTLED.fullmatch(grounds[2])
+            self.assertTrue(settled, row[7])
+            self.assertIn('eBird\'s taxonomy (%s, which scripts/species/ebird-match.json names)' % match['_taxonomy']['file'], settled.group(1))
+            for sci in (name, other['scientific']):
+                m = match['cards'][sci]
+                self.assertIn('(%s, species, %s, %s)' % (m['code'], m['ebirdName'], m['ebirdSci']), settled.group(1), sci)
+            self.assertIn('the card prints %s' % match['cards'][name]['card'], settled.group(1))
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['joined'], entry['apart'], entry['region']), (True, None, region))
+            others.append((of_name[name]['card'], name, other['card'], other['scientific']))
+        self.assertEqual(others, [(601, 'Phoenicopterus ruber', 138, 'Phoenicopterus roseus')])
+        # Made-up lines under the one name on both sides of the Atlantic, and under the other card's name: the card gets
+        # the squares inside the Americas alone, the other card its own name's squares alone (also the one that lies in
+        # the Americas), and no square of the one name is added to the other card
+        here = ((42, -147, 30), (24, -137, 12), (-2, -181, 7))                 # Great Inagua, Bonaire, the Galapagos Islands
+        there = ((87, 9, 40), (-1, 72, 9), (25, 240, 3))                       # the Camargue, Lake Nakuru, a square in Asia
+        theirs = ((87, 9, 50), (-1, 72, 11), (42, -147, 4))                    # two of those squares, and Great Inagua's
+        lines = ['FL1A\tPhoenicopterus ruber\t%d\t%d\t%d\t3\t2' % sq for sq in here + there] + \
+                ['FL2B\tPhoenicopterus roseus\t%d\t%d\t%d\t3\t2' % sq for sq in theirs]
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows']), [138, 601])
+        self.assertEqual(sorted(got['rows'][601].squares()), sorted(sq + (3,) for sq in here))
+        self.assertEqual(sorted(got['rows'][138].squares()), sorted(sq + (3,) for sq in theirs))
+        self.assertEqual(got['joined'], {601: {('Phoenicopterus ruber', 'FL1A'): [3, 49, 'name']}, 138: {('Phoenicopterus roseus', 'FL2B'): [3, 65, 'name']}})
+        self.assertEqual(got['apart'], {601: {('Phoenicopterus ruber', 'FL1A'): [3, 52, 'outside the card\'s region']}})
+        self.assertEqual(got['no_card'], {})
+        # without the region in the row the name is the card's everywhere: the squares of the other card's bird come back
+        whole = read(table(lines), KEYS, names_path=a_names_table(lambda rows: next(row for row in rows if row[2] == 'Phoenicopterus ruber').__setitem__(6, '')))
+        self.assertEqual((len(whole['rows'][601]), whole['rows'][601].total(), whole['apart']), (6, 101, {}))
+
+    def test_a_cards_own_name_that_holds_two_groups_of_the_checklist_is_joined_for_the_lands_of_the_cards_group_alone(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
+        with open(SPECIES_REVIEW, encoding='utf-8') as f:
+            review = json.load(f)
+        with open(EBIRD_MATCH, encoding='utf-8') as f:
+            match = json.load(f)
+        sets = {'oceania': 'Oceania'}
+        for name, region in sorted(self.OWN_NAME_OF_ONE_GROUP.items()):
+            row, m = rows[name], match['cards'][name]
+            self.assertNotIn(name, review)                                     # the review of the species says nothing of the name
+            self.assertEqual((row[4], row[5], row[6]), ('yes', 'yes', region), name)   # it never waited: joined as before, and for the region alone
+            grounds = row[7].split(' | ')
+            self.assertEqual((grounds[0], len(grounds)), (OWN_NAME, 2), row)
+            said = re.fullmatch(r"narrowed to the card's bird, as answered on 12 December 2026: the card prints (.+) and is of the ([A-Z][a-z]+) "
+                                r"expansion; eBird's taxonomy \(([A-Za-z0-9_.-]+), which scripts/species/ebird-match\.json names\) has the card's "
+                                r"scientific name as \(([a-z0-9]+), species, ([^(),]+), ([A-Z][a-z]+ [a-z]+)\) with two groups, "
+                                r"\(([a-z0-9]+), issf, ([^,]+), ([^,]+)\) and \(([a-z0-9]+), issf, ([^,]+), ([^,]+)\), and GBIF files both under "
+                                r"this name; the card's bird is the first, so the name is joined for (.+) alone, and its squares from "
+                                r"[A-Z][A-Za-z ,-]+ are counted apart; the choice was made by a language model, and no person held it", grounds[1])
+            self.assertTrue(said, row[7])
+            # the card's printed name, its box and the checklist's species are the repository's match's own
+            self.assertEqual((said.group(1), said.group(2), said.group(3)), (m['card'], sets[m['set']], match['_taxonomy']['file']))
+            self.assertEqual((said.group(4), said.group(5), said.group(6)), (m['code'], m['ebirdName'], m['ebirdSci']))
+            # each group is the species' own: its English name and its scientific name begin with the species'
+            for code, english, sci in ((said.group(7), said.group(8), said.group(9)), (said.group(10), said.group(11), said.group(12))):
+                self.assertTrue(re.fullmatch(re.escape(m['ebirdName']) + r' \([A-Z][a-z]+\)', english), english)
+                self.assertTrue(re.fullmatch(re.escape(m['ebirdSci']) + r' \[[a-z]+ Group\]', sci), sci)
+                self.assertNotEqual(code, m['code'])
+            self.assertEqual(said.group(13), region)
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['joined'], entry['apart'], entry['region']), (True, None, region))
+        self.assertEqual(sorted(self.OWN_NAME_OF_ONE_GROUP), ['Mirafra javanica'])
+        # Made-up lines under the name: in the lands of the card's group (Australia, Thailand, New Guinea) and in the
+        # lands of the other (India, the west of Africa). The card gets the first alone.
+        here = ((-68, 302, 20), (27, 201, 6), (-19, 294, 3))                   # Sydney, Bangkok, Port Moresby
+        there = ((57, 154, 9), (29, -35, 4))                                   # Delhi, Dakar
+        lines = ['BL1A\tMirafra javanica\t%d\t%d\t%d\t3\t2' % sq for sq in here + there]
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows'][297].squares()), sorted(sq + (3,) for sq in here))
+        self.assertEqual(got['joined'], {297: {('Mirafra javanica', 'BL1A'): [3, 29, 'name']}})
+        self.assertEqual(got['apart'], {297: {('Mirafra javanica', 'BL1A'): [2, 13, 'outside the card\'s region']}})
 
     def test_a_cards_own_name_that_waits_gives_the_card_no_square_until_one_cell_says_yes(self):
         cards, _ = sightings_read.read_keys(KEYS)
@@ -2332,12 +2568,12 @@ class TheTableOfNames(unittest.TestCase):
                  'AB5C\tCinnyris jugularis\t10\t220\t8\t2\t2',                    # the review speaks of it, and it is joined all the same
                  'AB6C\tMelanerpes formicivorus\t76\t-244\t12\t3\t2']
         got = read(table(lines), KEYS)
-        self.assertEqual(sorted(got['rows']), [2, 410])
-        self.assertEqual(got['joined'], {2: {('Melanerpes formicivorus', 'AB6C'): [1, 12, 'name']}, 410: {('Cinnyris jugularis', 'AB5C'): [1, 8, 'name']}})
+        self.assertEqual(sorted(got['rows']), [2, 264, 410, 672])
+        self.assertEqual(got['joined'], {2: {('Melanerpes formicivorus', 'AB6C'): [1, 12, 'name']}, 410: {('Cinnyris jugularis', 'AB5C'): [1, 8, 'name']},
+                                         264: {('Anthus novaeseelandiae', 'AB3C'): [1, 5, 'name']},     # settled, and the square lies in New Zealand
+                                         672: {('Campylorhynchus rufinucha', 'AB4C'): [1, 6, 'name']}})  # settled, and joined whole
         self.assertEqual(got['apart'], {22: {('Tyto alba', str(number['Tyto alba'])): [1, 9, 'to be confirmed'], ('Tyto alba', 'AB1C'): [1, 4, 'to be confirmed']},
-                                        707: {('Setophaga petechia', 'AB2C'): [1, 7, 'to be confirmed']},
-                                        264: {('Anthus novaeseelandiae', 'AB3C'): [1, 5, 'to be confirmed']},
-                                        672: {('Campylorhynchus rufinucha', 'AB4C'): [1, 6, 'to be confirmed']}})
+                                        707: {('Setophaga petechia', 'AB2C'): [1, 7, 'to be confirmed']}})
         self.assertEqual(got['no_card'], {})
         # the command: such a card gets no map, and the report and the tables say why
         many = ['AB1C\tTyto alba\t%d\t%d\t60\t3\t2' % (lat, lon) for lat, lon, _, _ in row_of_hexagons(12)]
@@ -2368,7 +2604,7 @@ class TheTableOfNames(unittest.TestCase):
         changed = a_names_table(yes)
         now = read(table(lines), KEYS, names_path=changed)
         self.assertEqual(sorted(now['rows'][22].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
-        self.assertEqual(sorted(now['apart']), [264, 672, 707])
+        self.assertEqual(sorted(now['apart']), [707])
         out = os.path.join(scratch(), 'out')
         ran = run_the_command(table(many, name='made-up-own-name.tsv'), out, '--cards', '22', '--names', changed)
         self.assertEqual(ran.returncode, 0, ran.stderr)
@@ -2463,7 +2699,7 @@ class TheJoinByName(unittest.TestCase):
                 '- Cards whose lines came under two names: Northern Goshawk (card 178: Accipiter gentilis, Astur gentilis).',
                 '- Lines of the whole species of a card that is one race of it: Greater Snow Goose (card 481, under Anser caerulescens, 3 lines with '
                 '49 records); New Zealand Fairy Tern (card 530, under Sternula nereis, 2 lines with 10 records). They are counted apart',
-                '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under Tyto furcata, '
+                '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Orinoco Goose (card 657, under Oressochen jubatus, '
                 '2 lines with 13 records). They are counted apart under the name\'s card and give it no square',
                 '- Australian Zebra Finch (card 272) is joined to the name Taeniopygia guttata within the region "mainland Australia and Tasmania" '
                 'alone. Inside the region: 402 squares with 2,013 records. Outside the card\'s region: 6 squares with 124 records; they are counted '
@@ -2477,19 +2713,19 @@ class TheJoinByName(unittest.TestCase):
         with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
             birds = {int(r[0]): r for r in (l.rstrip('\n').split('\t') for l in list(f)[1:])}
         self.assertEqual(birds[481][3:8], ['3', '49', 'species of its race', 'no map', 'lines of the whole species'])
-        self.assertEqual(birds[22][3:8], ['2', '13', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'])
+        self.assertEqual(birds[657][3:8], ['2', '13', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'])
         self.assertEqual((birds[272][3:7], birds[100][3:7]), (['402', '2013', 'other name', 'map'], ['3', '15', 'other name', 'falls back']))
         self.assertEqual((birds[178][5], birds[2][5], birds[3][5]), ('name and other name', 'name', ''))
         # joined.tsv: every name and key a card's lines came under; no-card.tsv: the others
         with open(os.path.join(out, 'joined.tsv'), encoding='utf-8') as f:
             joined = [l.rstrip('\n').split('\t') for l in f]
         self.assertEqual(tuple(joined[0]), sightings.JOINED_COLUMNS)
-        self.assertEqual([r[2:] for r in joined if r[0] in ('272', '481', '22', '399')], [
-            ['Tyto furcata', 'ebird', codes_of(22), 'name, counted apart: to be confirmed', '2', '13', 'made-up counts, not data'],
+        self.assertEqual([r[2:] for r in joined if r[0] in ('272', '481', '657', '399')], [
             ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name', '402', '2013', 'made-up counts, not data'],
             ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name, counted apart: outside the card\'s region', '6', '124', 'made-up counts, not data'],
             ['Phasianus versicolor', 'earlier-request', codes_of(399), 'name', '2', '16', 'made-up counts, not data'],
-            ['Anser caerulescens', 'species-of-race', codes_of(481), 'name, counted apart: the whole species of a race', '3', '49', 'made-up counts, not data']])
+            ['Anser caerulescens', 'species-of-race', codes_of(481), 'name, counted apart: the whole species of a race', '3', '49', 'made-up counts, not data'],
+            ['Oressochen jubatus', 'ebird', codes_of(657), 'name, counted apart: to be confirmed', '2', '13', 'made-up counts, not data']])
         with open(os.path.join(out, 'no-card.tsv'), encoding='utf-8') as f:
             no_card = [l.rstrip('\n').split('\t') for l in f]
         self.assertEqual(sorted(r[1:] for r in no_card[1:]), [['Avis ignota', '2', '6', 'made-up counts, not data'], ['Avis ignota', '3', '9', 'made-up counts, not data'],
@@ -2604,7 +2840,7 @@ class TwoFilesAsOne(unittest.TestCase):
         self.assertEqual(str(caught.exception), 'made-up-second.tsv: line 2: records is 0; a line stands for at least one record')
         # and the command refuses, writes nothing, and ends with 2
         out = os.path.join(scratch(), 'out')
-        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), made('codes'), made('follow-up', '--clash'), '--keys', KEYS,
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), made('codes'), made('follow-up', '--clash'), '--keys', KEYS,
                               '--map', MAP, '--out', out], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(ran.returncode, 2)
         self.assertIn('sightings: the file was refused. the name Dryobates pubescens has lines in two files', ran.stderr)
@@ -2616,17 +2852,17 @@ class TwoFilesAsOne(unittest.TestCase):
             a_download_of(made('follow-up'), '0005678-261209123456789', '10.15468/dl.xyz789', 'http://creativecommons.org/licenses/by/4.0/legalcode',
                           created='2026-12-09T08:00:00.000+00:00')
         out = os.path.join(scratch(), 'out')
-        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
                               '--cards', '2,95,201'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(ran.returncode, 0, ran.stderr)
         one = 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).'
         two = 'Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/legalcode).'
         also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': '10.15468/dl.xyz789', 'date': '09 December 2026', 'licence': 'CC BY 4.0',
-                 'licence_address': 'http://creativecommons.org/licenses/by/4.0/legalcode', 'download_key': '0005678-261209123456789'}]
+                 'licence_address': 'http://creativecommons.org/licenses/by/4.0/legalcode'}]
         for slug, lines_from, credits in (('acorn-woodpecker', [0], [one]), ('coopers-hawk', [1], [two]), ('red-cockaded-woodpecker', [0, 1], [one, two])):
             with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
                 record = json.load(f)
-            self.assertEqual((record['file_sha256'], record['doi'], record['download_key']), (sightings_read.sha256_of(first), '10.15468/dl.abc123', '0001234-261208123456789'))
+            self.assertEqual((record['file_sha256'], record['doi']), (sightings_read.sha256_of(first), '10.15468/dl.abc123'))
             self.assertEqual((record['also'], record['lines_from']), (also, lines_from), slug)
             self.assertEqual([text for kind, text in record['words']['parts']['credit'] if kind == 'credit'], credits, slug)
             with open(os.path.join(out, slug + '.html'), encoding='utf-8') as f:
@@ -2642,7 +2878,7 @@ class TwoFilesAsOne(unittest.TestCase):
         for more, said in ((['--meta', sightings_download.meta_beside(first)], 'Every file of counts has its own record of its download: 2 files were given and 1 records'),
                            (['--date', '9 December 2026', '--doi', '10.15468/dl.abc123', '--licence', 'CC0 1.0'], '--date, --doi and --licence state one download, and 2 files were given')):
             out = os.path.join(scratch(), 'out')
-            ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first if more[0] == '--meta' else a_download(),
+            ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first if more[0] == '--meta' else a_download(),
                                   second if more[0] == '--meta' else table(['ZZ9Z\tAvis tertia\t1\t1\t1\t1\t1']), '--keys', KEYS, '--map', MAP, '--out', out] + more,
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
             self.assertEqual(ran.returncode, 2, ran.stderr)
@@ -2684,34 +2920,114 @@ class TheRegion(unittest.TestCase):
     def square(lat, lon):
         return int(math.floor(lat * 2)), int(math.floor(lon * 2))
 
+    # The regions there are: the short word a legend says of each, how many boxes it has, and named places inside it and
+    # outside it (written as IN and OUT above are)
+    REGIONS = {
+        REGION: ('Australia', 5, IN, OUT),
+        AMERICAS: ('the Americas', 6,
+                   (('Anchorage', 61.22, -149.90, 'US-AK'), ('Nome, in Alaska', 64.50, -165.41, 'US-AK'),
+                    ('Gambell, on Saint Lawrence Island', 63.78, -171.74, None), ('Adak, in the Aleutian Islands', 51.88, -176.65, 'US-AK'),
+                    ('Attu, the last of the Aleutian Islands, beyond the meridian of 180 degrees', 52.90, 173.15, None),
+                    ('Qaanaaq, in the north of Greenland', 77.47, -69.23, None), ('Nuuk, in Greenland', 64.18, -51.72, None),
+                    ('Ittoqqortoormiit, on the east coast of Greenland', 70.49, -21.97, None),
+                    ('St John\'s, on Newfoundland', 47.56, -52.71, 'CA-NL'), ('Hamilton, on Bermuda', 32.29, -64.78, None),
+                    ('Tijuana', 32.51, -117.04, None), ('Miami', 25.76, -80.19, 'US-FL'), ('Havana', 23.11, -82.37, None),
+                    ('Merida, in Yucatan', 20.97, -89.62, 'MX-YUC'), ('Great Inagua, in the Bahamas', 21.05, -73.35, None),
+                    ('Bridgetown, on Barbados', 13.10, -59.61, None), ('Bonaire', 12.20, -68.26, None),
+                    ('Puerto Ayora, on the Galapagos Islands', -0.74, -90.31, None), ('Lima', -12.05, -77.04, None),
+                    ('Recife', -8.05, -34.90, None), ('Stanley, on the Falkland Islands', -51.70, -57.85, None),
+                    ('Ushuaia', -54.80, -68.30, 'ARG'), ('Grytviken, on South Georgia', -54.28, -36.51, 'su-SGG')),
+                   (('Honolulu', 21.31, -157.86, None), ('Hilo, on Hawaii', 19.72, -155.09, 'US-HI'), ('Reykjavik', 64.15, -21.94, 'ISL'),
+                    ('Isafjordur, in the north-west of Iceland', 66.07, -23.12, None), ('Jan Mayen', 70.98, -8.50, None),
+                    ('Flores, the westmost of the Azores', 39.45, -31.19, None), ('Ponta Delgada, on the Azores', 37.74, -25.67, None),
+                    ('Praia, on Cape Verde', 14.93, -23.51, None), ('Dakar', 14.69, -17.44, 'SEN'), ('Lisbon, in Portugal', 38.72, -9.14, 'su-PRX'),
+                    ('the Camargue, in France', 43.50, 4.50, 'su-FXX'), ('Lake Nakuru, in Kenya', -0.37, 36.08, 'KEN'),
+                    ('Georgetown, on Ascension', -7.93, -14.41, None), ('Signy, on the South Orkney Islands', -60.72, -45.60, None),
+                    ('Hanga Roa, on Easter Island', -27.15, -109.43, None), ('Uelen, at the east end of Asia', 66.16, -169.81, None),
+                    ('Provideniya, in Chukotka', 64.42, -173.23, None), ('Anadyr', 64.73, 177.51, 'RU-CHU'),
+                    ('Nikolskoye, on the Commander Islands', 55.20, 165.98, None), ('Sydney', -33.87, 151.21, 'AU-NSW'))),
+        AUSTRALIA_AND_NEW_ZEALAND: ('Australia and New Zealand', 8,
+                                    IN + (('King Island', -39.87, 143.98, None), ('Flinders Island', -40.00, 148.05, None),
+                                          ('Auckland', -36.85, 174.76, None), ('Cape Reinga, at the north end of New Zealand', -34.43, 172.68, None),
+                                          ('Gisborne', -38.66, 178.02, None), ('Wellington', -41.29, 174.78, 'NZ-WGN'),
+                                          ('Christchurch', -43.53, 172.64, 'NZ-CAN'), ('Invercargill', -46.41, 168.35, 'NZ-STL'),
+                                          ('Oban, on Stewart Island', -46.90, 168.13, None), ('Port Ross, on the Auckland Islands', -50.55, 166.25, None),
+                                          ('Campbell Island', -52.55, 169.15, None),
+                                          ('Waitangi, on Chatham Island, beyond the meridian of 180 degrees', -43.95, -176.56, None)),
+                                    tuple(place for place in OUT if place[0] not in ('Auckland', 'King Island', 'Flinders Island')) +
+                                    (('Noumea, on New Caledonia', -22.27, 166.45, None), ('Macquarie Island', -54.62, 158.86, None),
+                                     ('Raoul Island, in the Kermadec Islands', -29.27, -177.92, None), ('Suva, on Fiji', -18.14, 178.44, None),
+                                     ('Port Moresby', -9.44, 147.18, 'su-PNX'), ('Manila', 14.60, 120.98, None), ('London', 51.51, -0.13, 'su-ENG'))),
+        SOUTH_EAST_ASIA_TO_AUSTRALIA: ('South-East Asia to Australia', 11,
+                                       IN + (('Yangon', 16.84, 96.17, None), ('Myitkyina, in the north of Myanmar', 25.38, 97.40, 'MMR'),
+                                             ('Sittwe, on the west coast of Myanmar', 20.15, 92.90, None), ('Bangkok', 13.76, 100.50, 'THA'),
+                                             ('Hanoi', 21.03, 105.85, 'VNM'), ('Quang Ngai, in Vietnam', 15.12, 108.80, 'VNM'),
+                                             ('Phnom Penh', 11.56, 104.92, 'KHM'), ('Singapore', 1.35, 103.82, None),
+                                             ('Medan, on Sumatra', 3.59, 98.67, 'ID-SU'), ('Jakarta', -6.21, 106.85, 'ID-JK'),
+                                             ('Denpasar, on Bali', -8.65, 115.22, 'ID-BA'), ('Kuching, on Borneo', 1.55, 110.34, None),
+                                             ('Puerto Princesa, on Palawan', 9.74, 118.74, 'PHL'), ('Manila', 14.60, 120.98, None),
+                                             ('Basco, on the northmost islands of the Philippines', 20.45, 121.97, None), ('Davao', 7.07, 125.61, None),
+                                             ('Makassar', -5.15, 119.43, None), ('Kupang, on Timor', -10.18, 123.58, 'ID-NT'),
+                                             ('Dili, on Timor', -8.56, 125.57, 'su-TLX'), ('Ambon', -3.70, 128.18, None),
+                                             ('Jayapura', -2.53, 140.72, 'ID-PA'), ('Merauke, on the south coast of New Guinea', -8.47, 140.33, 'ID-PA'),
+                                             ('Port Moresby', -9.44, 147.18, 'su-PNX'), ('Lae', -6.73, 147.00, None),
+                                             ('Rabaul, on New Britain', -4.20, 152.17, None), ('Alotau', -10.31, 150.46, 'su-PNX'),
+                                             ('Port Blair, on the Andaman Islands', 11.67, 92.74, 'IN-AN'), ('Christmas Island', -10.49, 105.63, None),
+                                             # a box cannot follow a border over land: a strip of India lies in the box of Myanmar's north
+                                             ('Imphal, in the east of India', 24.82, 93.94, 'su-INX')),
+                                       tuple(place for place in OUT if place[0] in ('Lord Howe Island', 'Norfolk Island', 'Auckland', 'Lisbon, in Portugal',
+                                                                                     'San Juan, in Puerto Rico', 'King Island', 'Flinders Island')) +
+                                       (('Kolkata', 22.57, 88.36, 'su-INX'), ('Delhi', 28.61, 77.21, 'su-INX'), ('Colombo', 6.93, 79.86, None),
+                                        ('Dhaka', 23.81, 90.41, 'BGD'), ('Chittagong', 22.36, 91.78, None), ('Guwahati, in Assam', 26.14, 91.74, 'su-INX'),
+                                        ('Aizawl, in the east of India', 23.73, 92.72, 'su-INX'), ('Kunming', 25.04, 102.71, 'CN-YN'),
+                                        ('Nanning', 22.82, 108.32, 'CN-GX'), ('Sanya, on Hainan', 18.25, 109.51, None), ('Haikou, on Hainan', 20.04, 110.34, None),
+                                        ('Hong Kong', 22.32, 114.17, None), ('Hengchun, at the south end of Taiwan', 22.00, 120.75, 'TWN'),
+                                        ('Koror, on Palau', 7.34, 134.48, None), ('Buka, by Bougainville', -5.43, 154.67, None),
+                                        ('Arawa, on Bougainville', -6.23, 155.57, None), ('Honiara', -9.43, 159.95, None),
+                                        ('West Island, of the Cocos Islands', -12.19, 96.83, None), ('Dakar', 14.69, -17.44, 'SEN'))),
+    }
+
     def test_the_named_places_are_in_and_out(self):
         import sightings_region
-        self.assertEqual(sorted(sightings_region.REGIONS), [REGION])
-        self.assertEqual(sightings_region.short_of(REGION), 'Australia')
-        for places, where in ((self.IN, True), (self.OUT, False)):
-            for name, lat, lon, area in places:
-                sq = self.square(lat, lon)
-                self.assertIs(sightings_region.inside(REGION, *sq), where, name)
-                self.assertEqual(LAND.area_of_square(*sq), area, name)
+        self.assertEqual(sorted(sightings_region.REGIONS), sorted(self.REGIONS))
+        for region, (short, boxes, inside, outside) in sorted(self.REGIONS.items()):
+            self.assertEqual((sightings_region.short_of(region), len(sightings_region.boxes_of(region))), (short, boxes), region)
+            for places, where in ((inside, True), (outside, False)):
+                for name, lat, lon, area in places:
+                    sq = self.square(lat, lon)
+                    self.assertIs(sightings_region.inside(region, *sq), where, '%s: %s' % (region, name))
+                    self.assertEqual(LAND.area_of_square(*sq), area, name)
         # the squares on the two sides of an edge: the last row inside the north edge at 11.0 south, and the first beyond it
         self.assertEqual([sightings_region.inside(REGION, lat, 262) for lat in (-23, -22)], [True, False])
         self.assertEqual([sightings_region.inside(REGION, -60, lon) for lon in (224, 225, 307, 308)], [False, True, True, False])
         self.assertEqual([sightings_region.inside(REGION, lat, 290) for lat in (-89, -88, -82, -81, -80, -79)], [False, True, True, False, False, True])
 
+    # The meridians and the parallels that states end on, by the lands a region's boxes lie over: no edge of a box
+    # lies on one. (Australia: the borders of its states. The Americas: Alaska's border with Canada and the meridians
+    # between Canada's provinces and between states of the United States that an edge could have met; the parallels of
+    # the border between Canada and the United States, of Canada's territories and of states of the United States.)
+    STATE_LINES = {REGION: ((129.0, 138.0, 141.0), (-26.0, -29.0)),
+                   AUSTRALIA_AND_NEW_ZEALAND: ((129.0, 138.0, 141.0), (-26.0, -29.0)),
+                   SOUTH_EAST_ASIA_TO_AUSTRALIA: ((129.0, 138.0, 141.0), (-26.0, -29.0)),   # (and the border across New Guinea lies on 141 east)
+                   AMERICAS: ((-141.0, -120.0, -114.0, -111.0, -110.0, -109.0, -104.0, -103.0, -102.0, -100.0),
+                              (60.0, 49.0, 46.0, 45.0, 43.0, 42.0, 41.0, 40.0, 37.0, 36.5, 36.0, 35.0, 33.0, 32.0, 31.0))}
+
     def test_the_boxes_stand_on_whole_and_half_degrees_and_on_no_border_of_a_state(self):
         import sightings_region
-        short, boxes = sightings_region.REGIONS[REGION]
-        self.assertEqual(len(boxes), 5)
-        for south, north, west, east, what, why in boxes:
-            for edge in (south, north, west, east):
-                self.assertEqual(edge * 2, int(edge * 2), what)
-            self.assertTrue(south < north and west < east, what)
-            self.assertEqual(sorted(why), ['east', 'north', 'south', 'west'], what)          # every edge has its reason
-            self.assertTrue(all(reason.strip() for reason in why.values()), what)
-            # the meridians and the parallels that states of Australia end on: no edge lies on one
-            self.assertFalse({west, east} & {129.0, 138.0, 141.0}, what)
-            self.assertFalse({south, north} & {-26.0, -29.0}, what)
-        self.assertEqual(len(sightings_region.squares_of(REGION)), sum((n - s) * (e - w) for s, n, w, e in sightings_region.boxes_of(REGION)))   # no two boxes share a square
+        for region in sorted(self.REGIONS):
+            short, boxes = sightings_region.REGIONS[region]
+            self.assertEqual(len(boxes), self.REGIONS[region][1])
+            meridians, parallels = self.STATE_LINES[region]
+            for south, north, west, east, what, why in boxes:
+                for edge in (south, north, west, east):
+                    self.assertEqual(edge * 2, int(edge * 2), what)
+                self.assertTrue(-90.0 <= south < north <= 90.0 and -180.0 <= west < east <= 180.0, what)   # and no box lies across the meridian of 180 degrees
+                self.assertEqual(sorted(why), ['east', 'north', 'south', 'west'], what)          # every edge has its reason
+                self.assertTrue(all(reason.strip() for reason in why.values()), what)
+                self.assertFalse({west, east} & set(meridians), what)
+                self.assertFalse({south, north} & set(parallels), what)
+            self.assertEqual(len(sightings_region.squares_of(region)),
+                             sum((n - s) * (e - w) for s, n, w, e in sightings_region.boxes_of(region)), region)   # no two boxes share a square
         # nothing of a region is drawn: no program that draws reads it
         for name in ('sightings_draw.py', 'sightings_rule.py', 'sightings_grid.py', 'sightings_land.py'):
             with open(os.path.join(HERE, name), encoding='utf-8') as f:
@@ -2742,6 +3058,164 @@ class TheRegion(unittest.TestCase):
         for number in ('113.18', '153.60', '39.14', '13.74', '11.18', '10.71', '14.24', '144.65', '148.34', '43.61', '40.67'):
             self.assertIn(number, said)
 
+    @staticmethod
+    def outline(areas, south=-90.0, north=90.0, west=-180.0, east=180.0):
+        """(southmost, northmost, westmost, eastmost) of the points that the outlines of some areas of the map base have
+        inside a window, in degrees; a longitude runs from -180 to 180. An area is a country, a part of one or a state."""
+        points = []
+        for area in areas.split():
+            for path in (['a-' + area] if 'a-' + area in LAND.paths else LAND.areas[area]['leaves']):
+                for ring, _ in LAND.paths[path][1]:
+                    for x, y in ring:
+                        lat, lon = P.lat(y), x / P.units + P.central
+                        lon = lon - 360.0 if lon >= 180.0 else lon
+                        if south <= lat <= north and west <= lon <= east:
+                            points.append((lat, lon))
+        return (min(p[0] for p in points), max(p[0] for p in points), min(p[1] for p in points), max(p[1] for p in points))
+
+    def said_of(self, region, numbers):
+        """The numbers of the outline that the reasons of a region's edges state: each is the outline's, and each is said."""
+        import sightings_region
+        said = ' '.join(reason for box in sightings_region.REGIONS[region][1] for reason in box[5].values())
+        for got, want in numbers:
+            self.assertAlmostEqual(abs(got), float(want), delta=0.006, msg=want)
+            self.assertIn(want, said)
+
+    def test_the_boxes_of_the_americas_hold_what_the_map_base_draws_of_them_and_no_other_land(self):
+        import sightings_region
+        squares = sightings_region.squares_of(AMERICAS)
+        # every square whose middle the base gives a land of the Americas lies in a box, and no square of a box has its
+        # middle in a land that is none of theirs
+        theirs = {path[2:] for path in LAND.areas['un-americas']['leaves']}
+        table = {}
+        for path in LAND.order:
+            for sq in LAND.squares_of_path(path):
+                table.setdefault(sq, path[2:])
+        of_the_americas = {sq for sq, area in table.items() if area in theirs or LAND.country_of(area) in theirs}
+        self.assertGreater(len(of_the_americas), 20000)
+        self.assertEqual(of_the_americas - squares, set())
+        self.assertEqual({area for sq, area in table.items() if sq in squares and sq not in of_the_americas}, set())
+        # Hawaii and Easter Island are no land of the Americas in the base, and no box holds a square of theirs
+        self.assertFalse({'US-HI', 'su-CHP'} & theirs)
+        o = self.outline
+        self.said_of(AMERICAS, (
+            (o('GRL')[1], '83.60'), (o('GRL')[3], '11.43'), (o('GRL', north=67.5)[3], '33.29'), (o('GRL', north=64.0)[3], '40.55'),
+            (o('ISL')[1], '66.53'), (o('ISL')[2], '24.48'), (o('su-NJM')[2], '9.10'),
+            (o('US-AK', south=64.0)[2], '168.09'), (o('US-AK', north=64.0, east=0.0)[2], '178.17'),
+            (o('RUS', east=0.0)[3], '169.73'), (o('RUS', east=0.0)[0], '64.28'), (o('RUS', north=64.0, west=0.0)[3], '179.57'),
+            (o('USA', west=0.0)[0], '51.38'), (o('USA', west=0.0)[1], '53.01'), (o('USA', west=0.0)[2], '172.49'),
+            (o('RUS', south=53.0, north=56.5, west=164.0, east=172.0)[3], '168.08'),
+            (o('CAN', south=40.0, north=60.0, west=-60.0)[3], '52.65'), (o('su-PAZ')[2], '31.28'), (o('CPV')[2], '25.34'), (o('CPV')[0], '14.83'),
+            (o('US-HI')[0], '18.96'), (o('US-HI')[1], '22.22'), (o('US-HI')[3], '154.80'), (o('MEX')[2], '118.40'),
+            (o('su-ECG')[2], '91.65'), (o('su-CHP')[2], '109.43'), (o('su-CHL')[0], '55.89'), (o('su-SGX')[0], '58.49'), (o('su-SGX')[3], '26.26'),
+            (o('su-ATS')[1], '60.52'), (o('su-BAC')[2], '14.41')))
+
+    def test_the_boxes_of_australia_and_new_zealand_hold_what_the_map_base_draws_of_them_and_no_other_land(self):
+        import sightings_region
+        squares = sightings_region.squares_of(AUSTRALIA_AND_NEW_ZEALAND)
+        # the boxes of the mainland and Tasmania are the first region's own; then the box of the strait between them, whose
+        # islands the first region leaves out, and the two of New Zealand
+        self.assertEqual(sightings_region.boxes_of(AUSTRALIA_AND_NEW_ZEALAND)[:5], sightings_region.boxes_of(REGION))
+        self.assertEqual(sightings_region.boxes_of(AUSTRALIA_AND_NEW_ZEALAND)[5:], [(-81, -79, 287, 297), (-106, -68, 331, 360), (-89, -87, -354, -351)])
+        # every square whose middle the base gives Australia or New Zealand lies in a box, and no square of a box has its
+        # middle in another country
+        self.assertGreater(len(LAND.squares_of('NZL')), 100)
+        self.assertEqual((LAND.squares_of('AUS') | LAND.squares_of('NZL')) - squares, set())
+        self.assertEqual({LAND.country_of(LAND.area_of_square(*sq)) for sq in squares if LAND.area_of_square(*sq)}, {'AUS', 'NZL'})
+        o = self.outline
+        self.said_of(AUSTRALIA_AND_NEW_ZEALAND, (
+            (o('NZL', north=-30.0, west=0.0)[0], '52.57'), (o('NZL', north=-30.0, west=0.0)[1], '34.43'),
+            (o('NZL', north=-30.0, west=0.0)[2], '165.89'), (o('NZL', north=-30.0, west=0.0)[3], '178.54'),
+            (o('NZL', south=-47.5, north=-34.0, west=0.0)[2], '166.49'),
+            (o('NZL', north=-40.0, east=0.0)[0], '44.33'), (o('NZL', north=-40.0, east=0.0)[1], '43.72'),
+            (o('NZL', north=-40.0, east=0.0)[2], '176.85'), (o('NZL', north=-40.0, east=0.0)[3], '176.12'),
+            (o('NFK')[0], '29.09'), (o('su-AUM')[1], '54.47'), (o('su-AUM')[3], '158.96'),
+            (o('AUS', south=-40.5, north=-39.5, west=143.0, east=149.0)[2], '143.84'), (o('AUS', south=-40.5, north=-39.5, west=143.0, east=149.0)[3], '148.47')))
+        # the squares on the two sides of the meridian of 180 degrees: New Zealand's box ends at it, and the Chatham
+        # Islands' lies beyond it, with one column more than the base draws of them
+        self.assertEqual([sightings_region.inside(AUSTRALIA_AND_NEW_ZEALAND, -88, lon) for lon in (359, -360, -355, -354, -353, -352, -351)],
+                         [True, False, False, True, True, True, False])
+        # the strait's two rows, between the mainland's boxes and Tasmania's
+        self.assertEqual([sightings_region.inside(AUSTRALIA_AND_NEW_ZEALAND, lat, 290) for lat in (-89, -88, -82, -81, -80, -79)], [False] + [True] * 5)
+        self.assertEqual([sightings_region.inside(AUSTRALIA_AND_NEW_ZEALAND, -80, lon) for lon in (286, 287, 296, 297)], [False, True, True, False])
+
+    def test_the_boxes_from_south_east_asia_to_australia_hold_what_the_map_base_draws_of_those_lands(self):
+        import sightings_region
+        squares = sightings_region.squares_of(SOUTH_EAST_ASIA_TO_AUSTRALIA)
+        # the six boxes of South-East Asia and New Guinea, and after them the first region's own
+        self.assertEqual(sightings_region.boxes_of(SOUTH_EAST_ASIA_TO_AUSTRALIA)[6:], sightings_region.boxes_of(REGION))
+        # The lands: the base's area of South-Eastern Asia, the main part of Papua New Guinea, and Australia
+        theirs = {path[2:] for path in LAND.areas['sub-south-eastern-asia']['leaves']} | {'su-PNX', 'AUS'}
+        table = {}
+        for path in LAND.order:
+            for sq in LAND.squares_of_path(path):
+                table.setdefault(sq, path[2:])
+        of_the_region = {sq for sq, area in table.items() if area in theirs or LAND.country_of(area) in theirs}
+        self.assertGreater(len(of_the_region), 4000)
+        self.assertEqual(of_the_region - squares, set())                       # every square of those lands lies in a box
+        self.assertEqual({area for sq, area in table.items() if sq in squares and area == 'su-PNB'}, set())   # and none of Bougainville's
+        # A box cannot follow a border over land. What the boxes hold of other lands is a strip of India, of Bangladesh
+        # and of China, all of it north of 21 north and west of 108 east, where the first two boxes lie
+        strip = {sq: area for sq, area in table.items() if sq in squares and sq not in of_the_region}
+        self.assertEqual({LAND.country_of(area) for area in strip.values()}, {'IND', 'BGD', 'CHN', 'B00'})
+        self.assertTrue(all(lat >= 42 and 184 <= lon < 216 for lat, lon in strip), sorted(strip)[:5])
+        self.assertLess(len(strip), 130)
+        o = self.outline
+        self.said_of(SOUTH_EAST_ASIA_TO_AUSTRALIA, (
+            (o('MMR')[1], '28.52'), (o('MMR', south=23.5)[2], '93.31'), (o('MMR', south=23.5)[3], '98.84'), (o('MMR')[2], '92.18'),
+            (o('IDN')[0], '10.91'), (o('VNM')[1], '23.35'), (o('VNM', south=18.0)[3], '107.97'), (o('VNM', west=108.0)[1], '16.33'),
+            (o('CHN', north=21.0)[0], '18.22'), (o('CHN', north=21.0)[3], '111.01'),
+            (o('PHL')[1], '20.84'), (o('PHL')[3], '126.58'), (o('TWN')[0], '21.93'),
+            (o('su-PNX', east=144.0)[0], '9.32'), (o('IDN', west=127.0)[1], '2.60'), (o('PLW')[0], '3.03'),
+            (o('su-PNX')[0], '11.63'), (o('su-PNX')[3], '154.28'), (o('su-PNB')[2], '154.54')))
+        # the edge that parts the two birds lies on no border and in the gap its reason states: 92.0 east, between 86.0 and 98.5
+        west = min(box[2] for box in sightings_region.REGIONS[SOUTH_EAST_ASIA_TO_AUSTRALIA][1])
+        self.assertEqual(west, 92.0)
+        said = sightings_region.REGIONS[SOUTH_EAST_ASIA_TO_AUSTRALIA][1][1][5]['west']
+        gap = re.search(r'end at ([\d.]+) east on the side of India and begin again at ([\d.]+) east, a gap ([\d.]+) degrees wide', said)
+        self.assertTrue(gap and float(gap.group(1)) < west < float(gap.group(2)), said)
+        self.assertEqual(float(gap.group(2)) - float(gap.group(1)), float(gap.group(3)))
+
+    def test_the_australasian_pipits_own_name_is_joined_for_australia_and_new_zealand_alone(self):
+        # Made-up lines under the card's own name: in Australia, on both sides of the meridian in New Zealand, and in
+        # other lands (England, the Philippines, New Guinea). The card gets the first alone.
+        here = ((-68, 302, 9), (-83, 349, 6), (-88, -354, 4))                   # Sydney, Wellington, the Chatham Islands
+        there = ((103, -1, 8), (29, 241, 5), (-19, 294, 3))                     # London, Manila, Port Moresby
+        lines = ['PIP1\tAnthus novaeseelandiae\t%d\t%d\t%d\t3\t2' % sq for sq in here + there]
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows'][264].squares()), sorted(sq + (3,) for sq in here))
+        self.assertEqual(got['joined'], {264: {('Anthus novaeseelandiae', 'PIP1'): [3, 19, 'name']}})
+        self.assertEqual(got['apart'], {264: {('Anthus novaeseelandiae', 'PIP1'): [3, 16, 'outside the card\'s region']}})
+        self.assertEqual(sightings_words.filed_under_line('Anthus novaeseelandiae', AUSTRALIA_AND_NEW_ZEALAND),
+                         'records filed under A. novaeseelandiae, Australia and New Zealand only')
+
+    def test_a_region_over_the_meridian_of_180_degrees_has_a_box_on_each_side_of_it(self):
+        import sightings_region
+        # the squares on the two sides of the meridian, in the row of the Aleutian Islands: the last square before it
+        # (lon_cell 359, which ends at 180 east) and the first after it (lon_cell -360, which begins at 180 west)
+        self.assertEqual([sightings_region.inside(AMERICAS, 104, lon) for lon in (343, 344, 359, -360, -359)], [False, True, True, True, True])
+        # south of that row's box the far side of the meridian is out, and the near side is in
+        self.assertEqual([sightings_region.inside(AMERICAS, 100, lon) for lon in (359, -360)], [False, True])
+        boxes = sightings_region.boxes_of(AMERICAS)
+        self.assertEqual(sorted(box for box in boxes if box[3] == 360 or box[2] == -360), [(60, 128, -360, -63), (102, 107, 344, 360)])
+        # a box across the meridian is refused: its west edge would lie east of its east edge, or an edge outside the world
+        whole = sightings_region.REGIONS[AMERICAS]
+        try:
+            for west, east in ((172.0, -168.5), (172.0, 191.5), (-191.5, -168.5)):
+                sightings_region.REGIONS[AMERICAS] = (whole[0], ((51.0, 53.5, west, east, 'a box across the meridian', {}),))
+                with self.assertRaises(ValueError) as caught:
+                    sightings_region.boxes_of(AMERICAS)
+                self.assertIn('no box lies across the meridian of 180 degrees', str(caught.exception))
+        finally:
+            sightings_region.REGIONS[AMERICAS] = whole
+        # a record at 180 degrees exactly is read as the square that begins at 180 west: a line of the card's own name
+        # there, in the row of the Aleutian Islands, is the card's, and the same line a row further south is not
+        lines = ['FL1A\tPhoenicopterus ruber\t104\t360\t5\t2\t1', 'FL1A\tPhoenicopterus ruber\t104\t359\t4\t2\t1',
+                 'FL1A\tPhoenicopterus ruber\t100\t359\t3\t2\t1']
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows'][601].squares()), [(104, -360, 5, 2), (104, 359, 4, 2)])
+        self.assertEqual(got['apart'], {601: {('Phoenicopterus ruber', 'FL1A'): [1, 3, 'outside the card\'s region']}})
+
     def test_a_name_joined_for_a_region_gives_the_card_its_squares_inside_and_counts_the_others_apart(self):
         got = codes_read()
         code = codes_of(272)
@@ -2759,6 +3233,48 @@ class TheRegion(unittest.TestCase):
         probe = read(table(['ZZ9Z\tTaeniopygia guttata\tCC0_1_0\t7'], header='specieskey\tspecies\tlicense\trecords'), KEYS)
         self.assertEqual((probe['apart'], probe['joined']),
                          ({272: {('Taeniopygia guttata', 'ZZ9Z'): [1, 7, 'no square to say whether it lies in the card\'s region']}}, {}))
+
+    def test_a_cards_own_name_can_be_joined_for_a_region_alone_and_its_row_says_why(self):
+        name = 'Melanerpes formicivorus'                                    # card 2: its own name, joined everywhere as the table stands
+        said = 'keys.tsv, the card\'s scientific name | made up for this test: the name holds a second bird outside the region'
+
+        def for_the_region(source):
+            def change(rows):
+                row = next(row for row in rows if row[2] == name)
+                self.assertEqual((row[3], row[5], row[6]), ('card', 'yes', ''))
+                row[6], row[7] = REGION, source
+            return change
+
+        # the squares of the made-up finch, inside the region and outside it, under the card's own name
+        inside = made_up.REGION_INSIDE + made_up.REGION_EDGE_IN
+        outside = made_up.REGION_EDGE_OUT + made_up.REGION_OUT
+        counts = table(['OWN1\t%s\t%d\t%d\t%d\t%d\t1' % ((name,) + sq) for sq in inside + outside], name='made-up-own-name.tsv')
+        got = read(counts, KEYS)
+        self.assertEqual((len(got['rows'][2]), got['rows'][2].total(), got['apart']), (408, 2137, {}))      # the card's everywhere
+        now = read(counts, KEYS, names_path=a_names_table(for_the_region(said)))
+        self.assertEqual(set(now['rows'][2].squares()), set(inside))
+        self.assertEqual(now['joined'], {2: {(name, 'OWN1'): [402, 2013, 'name']}})
+        self.assertEqual(now['apart'], {2: {(name, 'OWN1'): [6, 124, 'outside the card\'s region']}})
+        # the row says why: without a second ground in its source a card's own name is joined for no region
+        with self.assertRaises(Broken) as caught:
+            read(counts, KEYS, names_path=a_names_table(for_the_region('keys.tsv, the card\'s scientific name')))
+        self.assertIn('the own name of card 2 is joined for one region alone, and its source does not say why (a second ground, after " | ")',
+                      str(caught.exception))
+        # the command: the card's map holds the squares inside, its record says the name and the region, and its legend has the line
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2', '--names', a_names_table(for_the_region(said)))
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        with open(os.path.join(out, 'acorn-woodpecker.json'), encoding='utf-8') as f:
+            record = json.load(f)
+        line = 'records filed under M. formicivorus, Australia only'
+        self.assertEqual((record['filed_under'], record['words']['filed_under'], record['names'], record['records']),
+                         ([{'name': name, 'region': REGION}], [line], [name], 2013))
+        with open(os.path.join(out, 'acorn-woodpecker.html'), encoding='utf-8') as f:
+            self.assertEqual(f.read().count(line), 1)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        self.assertIn('- Acorn Woodpecker (card 2) is joined to the name Melanerpes formicivorus within the region "%s" alone. Inside the region: '
+                      '402 squares with 2,013 records. Outside the card\'s region: 6 squares with 124 records; they are counted apart' % REGION, report)
 
     def test_the_legend_of_such_a_map_says_under_which_name_the_records_are_filed(self):
         out = codes_run()
@@ -2787,7 +3303,14 @@ class TheRegion(unittest.TestCase):
             approved = f.read().split('\n')
         want = sorted(sightings_words.filed_under_line(row[2], row[6]) for row in names_rows()[1:] if row[6])
         self.assertEqual(sorted(l for l in approved if l.startswith('records filed under ')), want)
-        self.assertEqual(want, [line])
+        self.assertEqual(want, sorted(self.LINES))
+        # and they are the list's last lines, each added at the list's end when its name was joined
+        self.assertEqual(approved[-len(want) - 1:], list(self.LINES) + [''])
+
+    # The legend's line of every name the table joins for a region alone, in the order they were added to the list
+    LINES = ('records filed under T. guttata, Australia only', 'records filed under P. ruber, the Americas only',
+             'records filed under A. novaeseelandiae, Australia and New Zealand only',
+             'records filed under M. javanica, South-East Asia to Australia only')
 
 
 class TheRequest(unittest.TestCase):
@@ -2877,7 +3400,7 @@ class TheNamesOfGbifsList(unittest.TestCase):
         self.assertEqual(by_card[3], [['no lines'] + line('a name of the card\'s own', 'Recurvirostra americana', 'card', 'yes', 'yes'),
                                       ['no lines'] + line('a name in the card\'s genus', 'Recurvirostra ficta')])
         # a card whose only lines wait for a yes: the name that no request asks for, with what the table says of it
-        self.assertEqual(by_card[22], [['no map'] + line('a name of the card\'s own', 'Tyto furcata', 'ebird', 'no', 'no (to be confirmed)')])
+        self.assertEqual(by_card[657], [['no map'] + line('a name of the card\'s own', 'Oressochen jubatus', 'ebird', 'no', 'no (to be confirmed)')])
         # a card the list has a name for that a request following the full one asks, and that is joined
         self.assertEqual(by_card[95], [['no lines'] + line('a name of the card\'s own', 'Astur cooperii', 'gbif-list', 'follow-up', 'yes')])
         # a card the list holds nothing for

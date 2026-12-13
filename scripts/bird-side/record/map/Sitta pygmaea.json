@@ -1,0 +1,20 @@
+{
+ "bird": "Sitta pygmaea",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "western U.S.",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

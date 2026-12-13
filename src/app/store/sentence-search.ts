@@ -131,7 +131,7 @@ const rangeLabel = (kind: RangeKind, text: string): LabelPart[] =>
  * The size words use the game's own lines where it draws one: a small bird is the Passerine Specialist's
  * `30 cm or less`, a large one the Large Bird Specialist's `over 65 cm`, a low score the Backyard Birder's
  * `less than 4 points`, and expensive the Diet Specialist's `3 food`. `cheap` (at most 1 food), `huge` (100 cm
- * and up, the top step of the wingspan slider) and `high point` (7 and up) have no such line and are a
+ * and up) and `high point` (7 and up) have no such line and are a
  * judgement; the chip says which numbers were used.
  */
 const TERMS: { say: string, label: string, filter: Filter, titles?: string[], show?: LabelPart[] }[] = [
@@ -852,9 +852,10 @@ export const narrowQuery = (form: SearchQuery, phrases: Phrase[], text: string):
         }), {} as T)
     }
 
-    const range = (formState: { min: number, max: number }, kind: RangeKind) =>
+    // What else the form says of a range (the numbers of a set of steps, the flightless birds) stays as it is.
+    const range = <T extends { min: number, max: number }>(formState: T, kind: RangeKind): T =>
         filters.filter(filter => filter.range === kind).reduce((acc, filter) => ({
-            min: Math.max(acc.min, filter.min), max: Math.min(acc.max, filter.max),
+            ...acc, min: Math.max(acc.min, filter.min), max: Math.min(acc.max, filter.max),
         }), formState)
 
     const namesExpansion = filters.some(filter => filter.expansion && !filter.not)

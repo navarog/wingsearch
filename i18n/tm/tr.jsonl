@@ -2333,7 +2333,6 @@
 {"kind":"ui","en":"About this map","t":"Bu harita hakkında","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Bu metin hakkında","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Bu çeviri hakkında","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Kabul et","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"{author} tarafından {licence} altında paylaşılan bir taramadan uyarlanmıştır (karta göre kesilmiştir).","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Ek Asya Kuşları","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Ek ilgili kural açıklamaları","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"changed"}
@@ -2391,7 +2390,6 @@
 {"kind":"ui","en":"Conservation","t":"Koruma","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kıta göstergesi","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Diline katkıda bulun","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Cookie settings","t":"Çerez ayarları","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopyalandı. İstediğin yere yapıştırabilirsin.","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kopyalanamadı. Aşağıdaki metni seçip kopyala.","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Tüm kuşlardaki sayı","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
@@ -2399,7 +2397,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Tüm sinekkuşlarındaki sayı","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"{name} tarafından 🖤 ile yapıldı","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritik Tehlikede: Kırmızı Liste’nin, vahşi doğada yok olma riski son derece yüksek olan bir tür için kullandığı ad.","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Reddet","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"{name} desteğiyle Robbie tarafından çizildi","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Her çubuk, bir kitaptan alınmış ve tek bir cetvel üzerinde gösterilen bir uzunluktur.","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Her tahmin, onu bugünkü kuşla karşılaştıran yedi kare alır: yaşam alanı, yiyecek, yuva, kanat açıklığı, puan, yumurta ve güç rengi.","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"changed"}
@@ -2462,8 +2459,6 @@
 {"kind":"ui","en":"How the map is made","t":"Harita nasıl yapılmış","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Nasıl oynanır","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"{name} nasıl oynanır","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Kabul edersen Google Analytics ziyaretleri ve hangi özelliklerin kullanıldığını sayar. Dil ve genişleme ayarların her durumda bu cihazda çerezlerde saklanır.","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Çerezleri kabul ettiysen, Google Analytics bulmacayı açtığını, her tahminin sayısını ve bulmacayı çözdüğünü, pes ettiğini veya paylaştığını sayar. Hiçbir zaman bir kuş adı ya da yazdığın hiçbir şey gönderilmez.","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Sade bir dille, İngilizce olarak. Bir kartla ilgiliyse kartın adını yaz.","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Kitabın sözleriyle","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Oyunda","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
@@ -2497,7 +2492,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Aranmış, ama bulunamamıştır:","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"En düşük yiyecek bedeli","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Şimdiden çok teşekkürler!","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Ziyaretini sayabilir miyiz?","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Dil desteği hakkında daha fazla","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"En çok yumurta","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"En çok puan","from":"machine","by":"haiku","run":"2026-12-05-tr-01","glossary":1,"mcheck":"ok"}
@@ -2717,7 +2711,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Sorun {card} adını içeriyor. Sayfasında bir kural açıklaması var:","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Sorun {card} adını içeriyor. Sayfasında {count} kural açıklaması var:","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Sonuçların","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Sonuçların ve serin, çerezlerle ilgili cevabın ne olursa olsun bu tarayıcıda tutulur.","from":"machine","by":"haiku","run":"2026-12-05-tr-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"günlük bir Wingspan bulmacası","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"meşe palamudu","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"karta uyacak biçimde uyarlandı","from":"machine","by":"haiku","run":"2026-12-09-tr-01","glossary":3,"mcheck":"ok"}

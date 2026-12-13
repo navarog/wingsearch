@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import type { Drawn } from './count-names'
+import { Drawn, metBy } from './count-names'
 
 // The two lines of the build under test that say where visits are counted, and what a build
 // with those lines sends and says.
@@ -10,9 +10,8 @@ import type { Drawn } from './count-names'
 // and says nothing of a count, and the second switches the page views by kind on. With the first
 // set the site counts a visit, Birdle's own line, what is told of a game of Birdle, the controls a
 // visitor uses, the screens that are drawn and the language the site is shown in. The browser
-// tests follow the lines as they follow the flag of the Fan Art Pack filter: every test that finds
-// the cookie question by its heading, or that looks at what the build itself sends or says, asks
-// here. So no test changes when a line does, and a build with either line changed is held to its
+// tests follow the lines as they follow the flag of the Fan Art Pack filter: every test that looks
+// at what the build itself sends or says asks here. So no test changes when a line does, and a build with either line changed is held to its
 // own state by the same tests.
 //
 // This is the one place of the tests that reads the lines. Nothing here says which state ships:
@@ -42,9 +41,6 @@ export const LINES_AS_BUILT = [
   LINES.views ? `<meta name="count-views" content="${LINES.views}">` : '<meta name="count-views" content>',
 ]
 
-/** The one line of the cookie question while visits are counted without cookies, and the one it always had. */
-export const HEADING = 'May Google Analytics count your visit?'
-export const OLD_HEADING = 'May we count your visit?'
 /** The footer's one line about the count, wherever visits are counted, and the words of the link after it. */
 export const FOOTER = 'Visits are counted with GoatCounter, no cookies.'
 export const WHAT = 'What is counted'
@@ -54,8 +50,6 @@ export const WHAT_ADDRESS = 'https://github.com/navarog/wingsearch#what-is-count
 export const BIRDLE = 'Counted without cookies: a guess\'s number and result, how a game ended. No bird, nothing typed.'
 
 export interface Said {
-  /** The question's one line, which is also the name it is found by. */
-  heading: string
   /** The footer's line about the count, with the words of its link. Empty where no page speaks of a count. */
   line: string
   /** Birdle's two sheets have their sentence about the count. */
@@ -67,15 +61,12 @@ export interface Said {
  * it: what is counted there is said in the README's part, which the footer's link leads to.
  */
 export function says(visits: boolean): Said {
-  if (!visits) return { heading: OLD_HEADING, line: '', games: false }
-  return { heading: HEADING, line: `${FOOTER} ${WHAT}`, games: true }
+  if (!visits) return { line: '', games: false }
+  return { line: `${FOOTER} ${WHAT}`, games: true }
 }
 
 /** What this build says. */
 export const SAYS = says(COUNTS.visits)
-
-/** The name of the cookie question on this build, in English: every test that looks for the question finds it by this. */
-export const QUESTION = SAYS.heading
 
 /** This build's state in a few words, for the title of a test that holds the build to it. */
 export const STATE = !COUNTS.visits ? 'no visits address: nothing is counted'
@@ -95,12 +86,26 @@ const view = (kind: Kind) => `${LINES.views}?p=wingsearch-view-${kind}&e=true&b=
 /**
  * What this build asks the counter for when a page of that kind is loaded, in the order it
  * leaves: the visit, on Birdle its own line after it, with a views address the page view, the
- * names of the screen that is drawn (`draws`), and last the language the site is shown in. A
- * card's page is named by its card.
+ * names of the screen that is drawn (`draws`), the language the site is shown in, and last what
+ * the page of a bird or a hummingbird meets without a press (`meets`). A card's page is named by
+ * its card.
  */
 export function loads(kind: Kind, card?: Drawn, language = 'en'): string[] {
   if (!COUNTS.visits) return []
-  return [visit(), ...(kind === 'birdle' ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : []), ...draws(kind, card), ...shows(language)]
+  return [
+    visit(), ...(kind === 'birdle' ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : []), ...draws(kind, card), ...shows(language),
+    ...(kind === 'card' ? meets(card) : []),
+  ]
+}
+
+/**
+ * What it asks for the first time the page of a bird or a hummingbird is drawn after a page has
+ * loaded, beyond the names of the screen: that the card has a historical plate or none, that its
+ * "Fan art" part holds a picture, and which maps the page has. They leave after everything else
+ * the page says. A bonus card's dialog says none of them.
+ */
+export function meets(card: Drawn): string[] {
+  return COUNTS.visits ? metBy(card).map(told) : []
 }
 
 /**

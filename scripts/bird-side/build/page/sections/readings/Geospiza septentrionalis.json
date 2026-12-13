@@ -545,6 +545,53 @@
    "rests_on": [
     "wp:Conservation/p2/s1"
    ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "The whole of the Galápagos Islands is filled, for the sentence that calls the bird native to them. Another sentence says it lives only on Wolf and Darwin Island; these two are not drawn by themselves.",
+   "key_sha256": "e74ba819d3588faaebe89738f53e316f7d015505d5b689eba9aaa3583e0e29e6",
+   "note": "The map fills the whole of the Galapagos Islands under 'Lives' for 'native to the […]', as T4 and T5 require for a land named only as a whole. 'Endemic to Wolf […]' carries 'lives only on Wolf and Darwin Island', and T11 allows those two small parts to go undrawn when the line says so.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the Galápagos Islands: the whole group is filled. The first line below says more exactly where the bird lives: on Wolf and Darwin alone.",
+   "key_sha256": "d79e33705ab28bd16b83cb8da1cb7f64dc7cdb59848864e625807f435672013c",
+   "note": "The legend and map show one fill, the Galapagos Islands, from the 'native to the […]' sentence. The line below does say 'it lives on two islands alone: Wolf and Darwin', which is borne out by 'endemic to Wolf […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "carry5-1",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "46b2fb2ac01b02a0bb41b37de4ed844e74df75c98ba91e1183903c4263b6a347",
+   "note": "Everything under the title concerns where the bird lives: 'native to the […]', the map, and the 'home islands' that lack fresh water. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Diet/p3/s2"
+   ]
   }
  ]
 }

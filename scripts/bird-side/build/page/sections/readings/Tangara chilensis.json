@@ -1,0 +1,442 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tangara chilensis",
+   "fact": "col1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "This songbird is brilliant with many colours at once.",
+   "key_sha256": "c74d49e2cd79a2af9a548dfc3cf3450234c7228844fd56a30cb18d14d32640f9",
+   "note": "The source says \"a brilliantly multicolored ... songbird\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "col2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its upper body is black, its underparts are sky blue, and its head is light green.",
+   "key_sha256": "7a183067953da46592b459cfe660b6622d36c0215057ca481734b5e0ff1d5a86",
+   "note": "The source says \"a light green […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "col2b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its rear end is all red in some subspecies, and yellow and red in others.",
+   "key_sha256": "355a11bbc79a59ed63f29c292d6191366f5ed03f5e9158afdb30e0d096414984",
+   "note": "The source says \"Depending on subspecies […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "col3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It has grey legs and a black beak.",
+   "key_sha256": "9f34b13b96d7546cebbd9e89bb8c42688b258931ee0a970bd1cbe205c809fe8e",
+   "note": "The source says \"The beak is […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "len1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It is 13.5 to 15 cm long: a medium-sized songbird.",
+   "key_sha256": "96c39d6fb774b48f1d79bb36a008b4449c19416c67ebb6bc95884d7f2ab77080",
+   "note": "The source says \"medium-sized songbird […]\". The span and unit are kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "It lives in humid forests, both tropical and subtropical.",
+   "key_sha256": "35eac01cffeee06f7902ad5265361b18f98ad19b5568856a12d5ec4f641335f0",
+   "note": "The source says \"Found in humid […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Each of the six lands is filled whole, Ecuador as its main part. The sentence that names them places the bird in the west and north of the Amazon Basin, a region the map cannot draw.",
+   "key_sha256": "af55234f2a33931a94bc5aab590e12d8cc4f717553adbd0cfaadfa08718cd49e",
+   "note": "The legend fills Venezuela, Colombia, Peru, Brazil and Bolivia whole and Ecuador as \"Ecuador (main part)\", per T12, so the line matches it. The sentence does say \"western and northern […]\", and the legend shows only countries; per T10 a part the map cannot draw stays unfilled with the source's words under the map. The grounds do not list the map's set, so the claim that the region cannot be drawn rests on the legend and T10.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its native home is the Amazon rainforest.",
+   "key_sha256": "3621c08d02a72c7b353b2cd824ffc1a3d033cdbaf8be5a95c5e25fd857767d98",
+   "note": "The source says \"It is native […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "In South America it lives in the west and north of the Amazon Basin.",
+   "key_sha256": "78fcc26897c0ea4b34df473d97f6ffa912ee9a1e51d956d65555c520a7bc78c8",
+   "note": "The source says \"in the western […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The countries where it is found: Venezuela, Colombia, Ecuador, Peru, Brazil and Bolivia.",
+   "key_sha256": "1cfb0e28fdb523ff95bac69db24736e4ad63f65d7e503434f960b976a3951db3",
+   "note": "The source says \"can be found […]\". The line gives the same six countries in a different order.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its vivid colours have been linked to what lies beneath them: feather layers without colour, black or white.",
+   "key_sha256": "cb1ada946ffb2174736c5f47e5ec71b34e267e019921bb64035dbf5d98e30c6f",
+   "note": "The source says the vivid colours 'have been linked […])'. The line keeps the hedge 'have been linked' and renders 'achromatic' as 'without colour'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Layers like these make what are called structural colours more brilliant.",
+   "key_sha256": "ce78e3f2a957c98a883e6ec44d64ea98dec0631fe5ef2899063b9ef9a620e432",
+   "note": "The source's relative clause says these layers 'enhance the brilliance […]', stated as fact, and the line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its scientific name is Tangara chilensis. Yet the bird does not live in Chile.",
+   "key_sha256": "d0d9d1af5be2a3bcf5ad47d4049c141f615b2f63f68359126f6ac30cad7ff313",
+   "note": "The grounds give '(Tangara chilensis)' and 'Despite its scientific […].'",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Paradise tanager”, the revision of 15 November 2026: no sentence gives one. Wikidata, item Q1543890, revision 2565234882: no wingspan.",
+   "key_sha256": "b36d60dd31ea8e2ea6a8f8f51e30e8b6d0554a1a0f6ed0ba17146ff504856dbf",
+   "note": "No sentence, list or box row of the article gives a wingspan. Wikidata's tool reads P2050 (wingspan) and the item has no such statement."
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "901",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or how its numbers are doing. Read for it: Wikipedia, “Paradise tanager”, the revision of 15 November 2026: its seven sentences tell the bird’s look, its length and where it lives, and nothing of a threat or of its numbers. Wikidata, item Q1543890, revision 2565234882: the status alone.",
+   "key_sha256": "a5eba3a6d4e7ce481543ab5b817a1d2ac0bde7ebd7cacf36d79a2914ff3e9590",
+   "note": "The seven sentences (lead p1 s1–s5, p2 s1–s2) tell look, length, range and the Chile remark, but no threat or population trend. The box and Wikidata give only the status, 'Least Concern', which the line accounts for as 'the status alone'."
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names six lands. Each is filled whole, Ecuador as its main part, though the lines below place the bird in the Amazon rainforest and in the west and north of the Amazon Basin.",
+   "key_sha256": "a72ae1ea0e0023389d2482d052f696f0574bc8be1b69eed34ec5150ce95ca8fd",
+   "note": "The line truly describes the map: six lands from one sentence, filled under Lives, with Ecuador drawn as its main part. The sentence itself carries 'Amazon rainforest' and 'western and northern […]'. The fault of the Ecuador fill is judged under map-3; per T1 this line is not at fault for how the map could have been drawn.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cf73b06695fe3e4ce562a5d6bfce7a146669427f2fc6265c5c85fce9b6642b73",
+   "note": "'the species can […]' names the land as a place of the bird without a hedge, so a whole fill under Lives is right (T4, T5).",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "018d5710ac3f284976c30e5dd5f32c66276b83777e019f06efa4c80c8a2b41df",
+   "note": "'the species can […] … Colombia' names the land as a place of the bird without a hedge, so a whole fill under Lives is right (T4, T5).",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "false",
+   "line": "On the map the area “Ecuador (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "084c1c5f970c4bea4f719c09b4097a6f64b6466705ac2ea2fe103345426b45b3",
+   "note": "The sentence names only the land 'Ecuador', and T5 ('where it names only the land, fill the whole land') and T4 ask for a whole fill. The map fills only the main part and leaves the Galapagos Islands unfilled (T12). T6 allows a main part only for European lands, and T11 covers only a named part the map cannot draw.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c8bc833b269f26c4bfbea2b4ae781d396c9de750952bbf4ec4b5462de6ab0f28",
+   "note": "'the species can […] … Peru' names the land as a place of the bird without a hedge, so a whole fill under Lives is right (T4, T5).",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9876a630751fd0e6b9ea2cb750e455a529e140c9b8e90f34e6023c312c7bb92a",
+   "note": "The sentence says the species \"can […] ... Bolivia and Brazil\", naming Brazil as a place of the bird with no hedge. The \"western and […]\" is a region of the range, not a named part of Brazil, so T4/T5 (fill a named land whole) apply.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "65862d459a45bf04e7631b5a7a475a21c3792a36583a4ff86823d8bcd6ce94d0",
+   "note": "\"the species can […]\" names Bolivia as a place of the bird with no hedge, so filling it whole under \"Lives\" fits T4/T5.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "The colours",
+   "key_sha256": "6d5383813d8c29a4d85115717af62169fbfb2f613b2ac313147623c8f928069b",
+   "note": "Everything under the title is about the bird's colouring (\"brilliantly multicolored\", green head, sky […], black upper body, red or yellow-and-red rear, black beak, grey legs), so \"The colours\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "c484ce273d150f0f29c9476a6a1bcfd7a6a8bfa0823cf34974cdf34b22e5b823",
+   "note": "Wikidata gives \"mass: 21 gram\" with the role \"adult weight\"; \"How heavy\" names that figure rightly.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "a24902b1f12c3a8389c68a283df17ddca7d4eb97805ccf84adae832a38018571",
+   "note": "The row \"Its weight\" stands beside Wikidata's \"mass: 21 gram\", marked \"adult weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "d36eae3ce6ff9ec2208c7e58171ac48aec2ebe4d1e945ed45ef146b1c43dfd32",
+   "note": "Wikidata gives \"litter size: 2\", sourced to a study of \"avian clutch size\", so \"Eggs in a clutch\" fits.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what the page shows under this line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Each of the five lands on the map is filled whole. The sentence that names them places the bird in the west and north of the Amazon Basin, a region the map cannot draw. Ecuador, which the same sentence names, is left plain.",
+   "key_sha256": "b03c9ee41aa318b8b0d6e0426390f944000b25f6f438e2c67563a46f25174330",
+   "note": "The legend fills Venezuela, Colombia, Peru, Brazil and Bolivia, each whole, and leaves Ecuador out, though the sentence names it. That the sentence places the bird in the \"western […]\" is its own wording; drawing the part's lands whole agrees with T4, T5, T10 and T11, and the line says so.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names six lands. Five of them are filled, each whole, though the lines below place the bird in the Amazon rainforest and in the west and north of the Amazon Basin. Ecuador, the sixth, is named in the last line below and is left plain on the map.",
+   "key_sha256": "25d945613fa173f9aad79642757fc680fbfbc44a62d646b068718d61c90e2fee",
+   "note": "The sentence names six lands, and the map fills five of them whole. The lines on the page do say \"Amazon rainforest\" and \"west and north of the Amazon Basin\", and the last line names Ecuador, which the map leaves plain. A map may show less than the lines beside it when the line says so (T1, T8).",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "904",
+   "verdict": "true",
+   "line": "Each of the six lands is filled whole, Ecuador with its islands far out in the Pacific. The sentence that names them places the bird in the west and north of the Amazon Basin, a region the map cannot draw.",
+   "key_sha256": "c85ea4baa4dca9ce7fef78b6b8fa78a5f8c6ba19313e90ca0329dac33466a298",
+   "note": "The sentence names Venezuela, Peru, Colombia […] and places the bird in the 'western […]'. T12 shows Ecuador is filled with the Galapagos Islands, and the legend fills only named lands (T4, T5, T10), so the Amazon Basin is not drawn.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "904",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, which names six lands. Each is filled whole, Ecuador with its islands far out in the Pacific, though the lines below place the bird in the Amazon rainforest and in the west and north of the Amazon Basin.",
+   "key_sha256": "48aa0a4427f387118d8c12cb7b234c98d8a5a3bf1803e0fdbd8f5ac5893188bb",
+   "note": "One sentence names the six lands, and each is filled whole under T4/T5, with Ecuador including the Galapagos (T12). The page's lines do say 'native home is the Amazon rainforest' and 'west and north of the Amazon Basin', as the grounds do.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tangara chilensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "904",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a822e5601a2defa244ba10206895e592db017c27183fefc56f7d628b92d9eb0d",
+   "note": "'the species can […] ... Ecuador' names the land as a place of the bird, with no hedge and no cut-off population. Under T4/T5, and T11 for the Amazon part, filling Ecuador whole under 'Lives' follows the rulings.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

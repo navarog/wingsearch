@@ -1,0 +1,450 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Speckled Hummingbird",
+ "box": [
+  -945.5,
+  -153.5,
+  532.7,
+  532.7
+ ],
+ "by_step": [
+  17,
+  7,
+  22,
+  11,
+  2
+ ],
+ "card": 2013,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -85,
+   -7,
+   1
+  ],
+  [
+   -83,
+   -7,
+   1
+  ],
+  [
+   -81,
+   -7,
+   100
+  ],
+  [
+   -84,
+   -6,
+   167
+  ],
+  [
+   -82,
+   -6,
+   1
+  ],
+  [
+   -80,
+   -6,
+   238
+  ],
+  [
+   -78,
+   -6,
+   1026
+  ],
+  [
+   -85,
+   -5,
+   7
+  ],
+  [
+   -83,
+   -5,
+   473
+  ],
+  [
+   -81,
+   -5,
+   254
+  ],
+  [
+   -88,
+   -4,
+   358
+  ],
+  [
+   -86,
+   -4,
+   638
+  ],
+  [
+   -84,
+   -4,
+   1051
+  ],
+  [
+   -82,
+   -4,
+   2
+  ],
+  [
+   -87,
+   -3,
+   14512
+  ],
+  [
+   -85,
+   -3,
+   3701
+  ],
+  [
+   -83,
+   -3,
+   237
+  ],
+  [
+   -88,
+   -2,
+   5711
+  ],
+  [
+   -86,
+   -2,
+   394
+  ],
+  [
+   -84,
+   -2,
+   58
+  ],
+  [
+   -91,
+   -1,
+   2
+  ],
+  [
+   -89,
+   -1,
+   669
+  ],
+  [
+   -87,
+   -1,
+   2311
+  ],
+  [
+   -90,
+   0,
+   16784
+  ],
+  [
+   -88,
+   0,
+   3211
+  ],
+  [
+   -91,
+   1,
+   120
+  ],
+  [
+   -89,
+   1,
+   7063
+  ],
+  [
+   -92,
+   2,
+   1
+  ],
+  [
+   -90,
+   2,
+   1748
+  ],
+  [
+   -91,
+   3,
+   831
+  ],
+  [
+   -89,
+   3,
+   2323
+  ],
+  [
+   -87,
+   3,
+   1
+  ],
+  [
+   -90,
+   4,
+   422
+  ],
+  [
+   -88,
+   4,
+   435
+  ],
+  [
+   -89,
+   5,
+   7
+  ],
+  [
+   -87,
+   5,
+   80
+  ],
+  [
+   -85,
+   5,
+   8
+  ],
+  [
+   -88,
+   6,
+   125
+  ],
+  [
+   -86,
+   6,
+   723
+  ],
+  [
+   -87,
+   7,
+   5
+  ],
+  [
+   -85,
+   7,
+   123
+  ],
+  [
+   -83,
+   7,
+   324
+  ],
+  [
+   -81,
+   7,
+   1
+  ],
+  [
+   -84,
+   8,
+   1634
+  ],
+  [
+   -82,
+   8,
+   3027
+  ],
+  [
+   -80,
+   8,
+   47
+  ],
+  [
+   -79,
+   9,
+   206
+  ],
+  [
+   -77,
+   9,
+   11
+  ],
+  [
+   -80,
+   10,
+   1
+  ],
+  [
+   -78,
+   10,
+   17
+  ],
+  [
+   -76,
+   10,
+   263
+  ],
+  [
+   -74,
+   10,
+   4
+  ],
+  [
+   -77,
+   11,
+   3
+  ],
+  [
+   -75,
+   11,
+   103
+  ],
+  [
+   -74,
+   12,
+   3
+  ],
+  [
+   -75,
+   13,
+   40
+  ],
+  [
+   -76,
+   14,
+   444
+  ],
+  [
+   -77,
+   15,
+   23
+  ],
+  [
+   -75,
+   15,
+   9
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-BRA-COL",
+ "hexagon_width": 20,
+ "hexagons": 59,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "9XWY"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Adelomyia melanogenys"
+ ],
+ "records": 72082,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Adelomyia melanogenys",
+ "slug": "speckled-hummingbird",
+ "where": {
+  "countries": [
+   [
+    "Ecuador (main part)",
+    29832
+   ],
+   [
+    "Colombia",
+    29391
+   ],
+   [
+    "Peru",
+    9471
+   ],
+   [
+    "Venezuela",
+    1951
+   ],
+   [
+    "Bolivia",
+    628
+   ],
+   [
+    "Argentina",
+    516
+   ]
+  ],
+  "records": 72082,
+  "sea": 293,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 59 hexagons hold 72,082 records. Most records lie in Ecuador (main part) (41%), Colombia (41%) and Peru (13%). The darker a hexagon, the more records it holds. The picture shows: 84° W to 30° W, 15° N to 36° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 220 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 220 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Ecuador (main part) (41%), Colombia (41%) and Peru (13%)."
+ }
+}

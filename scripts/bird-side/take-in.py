@@ -7,8 +7,9 @@
 A hand-over is a folder: the build (the generator, its checker, the specs, the readings, the proved data, the
 labels, the icons, the pictures), the map base, and what the generator made of them where the pinned sources are:
 one page for each bird (sections/<slug>.html), each bird's list for the map (sections/map/), and the record
-(FACTS.tsv, PAGE-TEXTS.tsv). The pages are made and checked there, not here: this tool decides nothing about a
-bird. It
+(FACTS.tsv, PAGE-TEXTS.tsv). A page whose Range draws no map, and shows a note in the map's place, has no list:
+a page and its list are taken only together. The pages are made and checked there, not here: this tool decides
+nothing about a bird. It
 
   1. copies the files of the build that the repository keeps (TAKE below), unchanged, to scripts/bird-side/;
   2. cuts the record into one file for each bird (scripts/bird-side/record/);
@@ -65,6 +66,7 @@ TAKE = (
     'build/page/test_sections.py', 'build/page/test_sections_fonts.py', 'build/page/red_run_sections.py',
     'build/page/red_run_ties.py',                     # the checker on changed copies of the pages of the birds the list of ties takes
     'build/page/page.css', 'build/page/page-fit.css', 'build/page/page-lines.css', 'build/page/sections.css',
+    'build/page/sections-unwritten.css',              # the look of the fixed line of a part that is not written: only a page that shows the line carries it
     'build/page/icons.json', 'build/page/icons/*', 'build/page/pictures-read.json',
     'build/page/pictures-read/*.json',                # a second reader's verdicts on the lines about a later bird's picture, a file a bird
     'build/page/wikidata-figures.json', 'build/page/wikidata-records.json',
@@ -76,6 +78,9 @@ TAKE = (
     'build/page/sections/landed/*.sha256',            # the SHA-256 of every page that has landed, a list a batch: the checker holds each page to it
     # the tools the generator, the checker and the map's tests load
     'build/tools/booktext.py', 'build/tools/map_rule.py', 'build/tools/overlap.py', 'build/tools/proof.py',
+    'build/tools/map_ruled.py',                       # the words of a book that the map fills by a ruling, read: the generator loads it
+    'build/tools/batch_landed.py',                    # what the fixed line of a part that is not written adds to a page: the checker loads it
+    'build/dataset/*',                                # the rows of an open data set (AnAge): the pin, the rule, the record's check, the patterns' readings
     'build/tools/lists.py',                           # the build's lists, each read as the shared list with what later birds added
     'build/tools/ties.py',                            # the list of ties, read and held: the generator builds a bird of the list by its row, the checker holds it
     'build/tools/wikidata_entity.py', 'build/tools/wikidata_figures.py', 'build/tools/wikidata_hold.py',
@@ -137,6 +142,8 @@ LEFT = (
     ('*.md', 'the hand-over’s reports'),
     ('REQUESTS.tsv', 'what the hand-over fetched'),
     ('TEXTS-TO-TRANSLATE.tsv', 'the texts for a translation, which is not in the repository yet'),
+    ('PARTS.tsv', 'the count of each page’s parts (those that stand, those that show the fixed line): a report'),
+    ('build/tools/not-on-a-page.txt', 'the words that the hand-over’s own check looks for beside sentences and paths (since the fourth build): read where a hand-over is made, by its name in NOT_ON_A_PAGE'),
     ('BIRDS-DONE.tsv', 'the table of a batch’s birds (statements, words, minutes): a report'),
     ('MAP-NAMED.tsv', 'the lines under the maps with the lands each names, as a batch reads them against the map’s rule: a report'),
     ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),
@@ -268,8 +275,8 @@ def plan(handover):
         raise Refused('the pages of the hand-over are not the pages its record names: %s'
                       % ', '.join(sorted(set(pages_at_hand) ^ set(slug_of.values()))))
     lists_at_hand = sorted(os.path.basename(rel)[:-5] for rel in cut if matches(rel, 'sections/map/*.json'))
-    if lists_at_hand != sorted(order):
-        raise Refused('the lists for the map are not those of the birds the record names')
+    if set(lists_at_hand) - set(order):
+        raise Refused('a list for the map is of no bird the record names: %s' % ', '.join(sorted(set(lists_at_hand) - set(order))))
 
     cuts, used_by_page = {}, []
     for name in order:
@@ -284,9 +291,16 @@ def plan(handover):
             raise Refused('%s: the page does not come back byte for byte from its pieces' % slug)
         cuts[slug] = (skeleton, part, boxes, used, pictures, page)
         used_by_page.append(used)
+    # A page that draws a map has its list for the map, and a page that draws none has none: its Range shows a note in
+    # the map's place (what such a page must say, and that its record says it once, is the check's to hold).
+    with_a_map = sorted(n for n in order if pieces.has_map(cuts[slug_of[n]][1]))
+    if lists_at_hand != with_a_map:
+        raise Refused('the lists for the map are not those of the birds whose page draws a map: %s'
+                      % ', '.join('%s (%s)' % (n, 'a map and no list' if n in with_a_map else 'a list and no map')
+                                  for n in sorted(set(lists_at_hand) ^ set(with_a_map))))
     css = pieces.site_css(sheets, used_by_page)
     always = [n for n in pieces.order_of(used_by_page) if all(n in u for u in used_by_page)]
-    approved = files[pieces.LABELS].decode('utf-8').split('\n')
+    approved = pieces.approved_words(lambda rel: files[rel].decode('utf-8') if rel in files else None)
 
     pages = {}
     for name in order:
@@ -295,7 +309,8 @@ def plan(handover):
         files['%s/facts/%s.tsv' % (pieces.RECORD, slug)] = (fact_head + '\n' + ''.join(l + '\n' for l in facts_of[slug])).encode('utf-8')
         files['%s/texts/%s.tsv' % (pieces.RECORD, slug)] = (text_head + '\n' + ''.join(l + '\n' for l in texts_of[slug])).encode('utf-8')
         files['%s/pages/%s.html' % (pieces.RECORD, slug)] = skeleton.encode('utf-8')
-        files['%s/map/%s.json' % (pieces.RECORD, name)] = read(os.path.join(handover, 'sections', 'map', name + '.json'))
+        if name in with_a_map:
+            files['%s/map/%s.json' % (pieces.RECORD, name)] = read(os.path.join(handover, 'sections', 'map', name + '.json'))
         files['%s/%s.json' % (pieces.APP_DATA, slug)] = pieces.app_json(name, slug, used, always, part, boxes, approved).encode('utf-8')
         for figure in pictures:
             files['%s/%s.webp' % (pieces.APP_FILES, figure)] = figures[figure]
@@ -389,7 +404,9 @@ def what_changed(repo, files, info):
         for mark, key, text in sorted(t_old - t_new):
             if not any((mark, key) == (m, k) for m, k, _ in t_new):
                 mine.append('another text of the page is gone (%s %s): “%s”' % (mark, key, text[:120]))
-        m_new, m_old = files['%s/map/%s.json' % (pieces.RECORD, name)], old('%s/map/%s.json' % (pieces.RECORD, name))
+        m_new, m_old = files.get('%s/map/%s.json' % (pieces.RECORD, name)), old('%s/map/%s.json' % (pieces.RECORD, name))
+        if (m_new is None) != (m_old is None):
+            mine.append('the page has a map now, and had none' if m_old is None else 'the page has no map any more: its Range shows a note in the map’s place')
         if m_new != m_old:
             places = lambda data: {(str(f.get('area')), f.get('kind'), f.get('source', 'book')) for f in json.loads(data.decode('utf-8')).get('fills', [])} | \
                 {(str(f.get('area')), 'not here', f.get('source', 'book')) for f in json.loads(data.decode('utf-8')).get('not_here', [])} if data else set()
@@ -412,10 +429,13 @@ def what_changed(repo, files, info):
                 build.append('new: ' + rel)
             elif before != data:
                 build.append('changed: ' + rel)
-    labels_new = files['%s/build/page/sections/labels-approved.txt' % pieces.HOME].decode('utf-8').split('\n')
-    before = old(pieces.LABELS)
-    labels_old = before.decode('utf-8').split('\n') if before else []
-    labels = [l for l in labels_new if l and l not in labels_old]
+    # The fixed words: the pages' own list, and the words that a line of the data set brings onto a page (pieces.py).
+    labels_new = pieces.approved_words(lambda rel: files[rel].decode('utf-8') if rel in files else None)
+    try:
+        labels_old = pieces.approved_words(lambda rel: old(rel).decode('utf-8') if old(rel) else None)
+    except pieces.Refused:                               # a repository that holds no page yet
+        labels_old = []
+    labels = [l for l in labels_new if l not in labels_old]
     return said, build, labels
 
 

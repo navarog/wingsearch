@@ -1,0 +1,530 @@
+{
+ "bird": "Rhodospiza obsoleta",
+ "slug": "desert-finch",
+ "name": "Desert Finch",
+ "sources": {
+  "wikipedia": "Desert_finch",
+  "wikidata": "Q900715"
+ },
+ "why": [
+  "Both sources point at the wing: the article gives this brown finch a rosy-pink mark on each wing, and the book of 1850–83 names the bird for it. So the lead is the rosy wing, with the wingspan on a ruler; the page has no picture, because no figure of the book is held for this bird.",
+  "The article is very short (14 sentences), so the page is short too and shows nearly all of it; the book adds the plumage of male and female, the bill’s two colours, a length in inches and the only named region, which fills the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The rosy wing",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large brown finch wears a rosy-pink slash on each of its wings.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1850–83 calls it the Rosy-winged Finch, and describes the centre of the wings as rosy red.",
+      "on": [
+       "H:s",
+       "size23"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wings spread, on average",
+        "stat": {
+         "id": "span",
+         "fig": "26",
+         "unit": "cm",
+         "as": "average wingspan of 26 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "len-book",
+      "say": "The book of 1850–83 gives its total length as 5 inches.",
+      "on": [
+       "number1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is stout and black. Its flight feathers and tail feathers are black and white.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female’s colours are duller than the male’s. Apart from that, grown males and females have a similar pattern of colour.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A book of 1850–83 says the male in summer plumage has a very narrow reddish brown band across his forehead, while the female’s face is uniform.",
+      "on": [
+       "size23"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The description in the book of 1850–83, which starts with the male in summer plumage, gives the crown, the upper side of the body, the chest and the flanks as greyish brown, and the centre of the belly as white.",
+      "on": [
+       "size23"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is indeed a bird of the desert, in places where water is easy to get.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Low mountains, foothills and farmed valleys are other places to find it.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An orchard with plenty of water, set in dry country, makes an ideal home for it.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p3/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds are what it eats, plus an insect now and then.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4 to 6 pale green, lightly speckled eggs",
+        "on": [
+         "wp:Ecology/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a tree, often a fruit tree in an orchard. Spring is nesting time.",
+      "on": [
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale green with light speckles. The female lays them and sits on them.",
+      "on": [
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is no traveller: it does not migrate, except for local moves.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "To the writer of a book of 1850–83 it appeared so stationary that it never crosses the Himalayas towards the south.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it feeds, it can be met in big flocks of desert finches alone, or in mixed flocks of finches.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-central-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "inhabiting the great plains of Central Asia",
+       "to": "inhabiting the great plains of Central Asia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "To state the range of the present bird over the highlands of Asia is beyond my power",
+       "to": "To state the range of the present bird over the highlands of Asia is beyond my power"
+      },
+      "why": "the writer says that to state the bird’s range over these highlands is beyond his power"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "as familiar to the Kirghiz and other inhabitants of those desert countries",
+       "to": "as familiar to the Kirghiz and other inhabitants of those desert countries"
+      },
+      "why": "the Kirghiz are named as a people who know the bird, not as a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "it never crosses the Himalayas towards the south",
+       "to": "it never crosses the Himalayas towards the south"
+      },
+      "why": "a range of mountains, named as a limit that the bird does not pass"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "but seldom descends to the lower countries of Russia and Siberia on the north",
+       "to": "but seldom descends to the lower countries of Russia and Siberia on the north"
+      },
+      "why": "the book says the bird but seldom goes down to these two lands: a hedge, and a land named with a hedge is not filled"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "as the Greenfinch and Chaffinch are to the people of England",
+       "to": "as the Greenfinch and Chaffinch are to the people of England"
+      },
+      "why": "England is named only to compare: two other birds are familiar to its people, and the book does not place this bird there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Central Asia is filled whole, though the book speaks of its great plains. The highlands of Asia, the Himalayas, Russia, Siberia and England, which the book also names, are not drawn.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1850–83, which has the bird “inhabiting the great plains of Central Asia”: Central Asia is filled whole. Southern Eurasia, named in the first line below, is not drawn: its sentence names no single land. The highlands of Asia are not drawn: the book’s writer says he cannot state the bird’s range over them. Russia and Siberia are not filled: the book says the bird “but seldom descends” to them. The Himalayas, which it “never crosses”, are not drawn. England is not filled: the book names it only in a comparison with two other birds. The Kirghiz, whom the book names, are a people, not a land: nothing is filled for that name.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "nd4",
+     "nd5",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "beh1b",
+     "con1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the south of Eurasia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A book of 1850–83 places it on the great plains of Central Asia. Its writer says that to state its range over the highlands of Asia is beyond his power.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The book of 1850–83 says it but seldom comes down to the lower countries of Russia and Siberia, on the north.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It gathers near settlements of people, out in the country and in remote places.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A book of 1850–83 says it appeared as familiar to the Kirghiz, and to other people of those desert countries, as the Greenfinch and the Chaffinch are to the people of England.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The greenfinches, genus Chloris, are closer relatives of this bird: research by Zamora and others (2006) revealed it. The signs are its DNA, its voice and a black eye-stripe.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its genes seem very close to those of the ancestor that the greenfinches share.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "About 6 million years ago, the ancestor it shares with the greenfinches was alive.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Perhaps the greenfinches come from a form that lived in desert, and grew their green feathers only later. Or perhaps the ancestor they share with this finch lived in half-dry country, and its line split in two: a true desert branch, which this finch stands for today, and a woodland branch, the greenfinches.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its bill changes colour with the seasons, a book of 1850–83 says: black in the height of summer, yellowish horn-colour in winter plumage.",
+      "on": [
+       "size22",
+       "size21",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Lichtenstein’s desert finch is another name that is sometimes used for it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its classification is confused: in the past it was put in Carduelis, in Fringilla, in Rhodopechys and in Bucanetes.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The heading of a book of 1850–83 reads Erythrospiza obsoleta, Rosy-winged Finch.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The book of 1850–83 has the primaries and tail-coverts black, largely margined with white.",
+   "on": [
+    "size23"
+   ],
+   "why": "the article’s line already has the black and white feathers of wing and tail; the book’s two words for feathers would need explaining to a child"
+  },
+  {
+   "say": "In winter plumage, the book says, there are small black feathers at the base of the mandibles.",
+   "on": [
+    "range3"
+   ],
+   "why": "a fine point of plumage; the bill’s two colours from the same passage stand as a fun fact"
+  },
+  {
+   "say": "The book’s writer calls it one of the most charming perching birds of the great plains of Central Asia, in a group of finches with many harmonious tints.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a judgement of the writer’s, not a fact of the bird; the map’s legend and a line of Range already give the plains"
+  },
+  {
+   "say": "The book’s writer says his drawing was made from very perfect specimens of both sexes, killed in the height of summer.",
+   "on": [
+    "size21"
+   ],
+   "why": "it speaks of the book’s plate, which this page does not show"
+  },
+  {
+   "say": "The book says the bill changes as it does in the Sparrow and many other birds of the finch kind.",
+   "on": [
+    "size22"
+   ],
+   "why": "left out for length; the fun fact gives the two colours"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Desert finch”, the revision of 15 November 2026: no sentence gives a weight. Wikidata, item Q900715, as it stood on 14 November 2026: no mass. Gould, 1850–83, vol. 5, the passages held of its account: the only measure is a total length."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Desert finch”, the revision of 15 November 2026: no sentence speaks of either. Wikidata, item Q900715, as it stood on 14 November 2026: the status alone. Gould, 1850–83, vol. 5, the passages held of its account: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: no figure of the book is held for this bird, so the page has no hero and opens with its lead and a ruler. The ruler has one row, the wingspan: no source in hand gives a second figure in the same unit, since the book’s length stands in inches, in a line.",
+  "The wingspan: the article gives 26 cm as an average, so the row is named “on average” and the box shows the article’s word for it. The game card prints 26 cm too; the card’s figure is not shown.",
+  "The book’s measure: “Total length 5 inches” is held as a number with a metric value beside it. The page gives it in the book’s own words and units: a line in inches, and no figure or row of the ruler.",
+  "The bill: the article calls it black; the book of 1850–83 has it black in the height of summer and yellowish horn-colour in winter plumage, and says its colouring is totally different at opposite times of year. Both stand, each as its source’s: the article’s under How it looks, the book’s as a fun fact.",
+  "The book’s description of the plumage begins with the male in summer plumage and the female’s face, and then lists the colours without saying whose they are; the line says how the description starts and claims no more.",
+  "The map is the book’s alone (Gould, 1850–83): “inhabiting the great plains of Central Asia” fills the area Central Asia whole, as lives. The area is a region of today’s map set; what the book’s writer meant by the words in his day may have been wider or other land. The rule of names fills the area whose name the words hold.",
+  "Not filled, each named in the line under the map: the highlands of Asia (the writer cannot state the range there); Russia and Siberia (“but seldom descends”: taken as a hedge, since it speaks of how seldom the bird goes there, not of a bird that lives there in small numbers; read as a bird that is rare there, the words would fill the two lands, and the case is open); the Himalayas (a limit); England (a comparison with two other birds); the Kirghiz (a people).",
+  "The article names no land of the map’s set: its only word of place is southern Eurasia, a part of two continents with no single land named. No place rests on a sentence, and the line under the map says that those words are not drawn.",
+  "Wikidata has 13 days for the time on the eggs, with the Handbook of the Birds of the World as its source: a work this site links and never copies, so it is not shown. The article gives no such figure.",
+  "S3: no sentence of the article speaks of a status, of the Red List or of a threat; nothing stands beside Wikidata’s status, and a note says that no threat and no trend was found.",
+  "Conservation has nothing of its own in the sources beyond the status. Its second tile says what comes nearest: that the bird gathers near people’s settlements (the article), and how familiar it appeared to the people of its lands (the book).",
+  "Remiges and rectrices, the article’s words, are given as flight feathers and tail feathers.",
+  "The 2006 research: the article gives the greenfinches as closer kin without saying closer than what; the line keeps the comparative and adds nothing.",
+  "The food picture: “seeds” under the grain was read before as fitting; the insect is said in the line only."
+ ]
+}

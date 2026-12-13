@@ -2287,7 +2287,6 @@
 {"kind":"ui","en":"About this map","t":"Om denna karta","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Om denna text","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Om denna översättning","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Acceptera","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Anpassad (beskuren till kortet) från en skanning av {author} under {licence}.","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Ytterligare asiatiska fåglar","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Ytterligare relaterade regelförtydliganden","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
@@ -2345,7 +2344,6 @@
 {"kind":"ui","en":"Conservation","t":"Bevarande","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinentsymbol","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Bidra till ditt språk","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Cookieinställningar","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopierat. Klistra in var du vill.","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kunde inte kopiera. Markera texten nedan och kopiera den.","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Antal bland alla fåglar","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"changed"}
@@ -2353,7 +2351,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Antal bland alla kolibrier","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Skapad med 🖤 av {name}","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Akut hotad: Röda listans namn för en art med extremt hög risk att dö ut i naturen.","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Neka","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Tecknad av Robbie med hjälp från {name}","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Varje stapel är en längd från en bok, satt på en gemensam linjal.","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Varje gissning får sju brickor som jämför den med dagens fågel: livsmiljö, föda, bo, vingbredd, poäng, ägg och förmågans färg.","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
@@ -2416,8 +2413,6 @@
 {"kind":"ui","en":"How the map is made","t":"Hur kartan är gjord","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Så spelar du","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Så spelar du {name}","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Om du godkänner räknar Google Analytics besök och vilka funktioner som används. Ditt språk och dina expansionsinställningar sparas i cookies på den här enheten oavsett vad du väljer.","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Om du godkände cookies räknar Google Analytics att du öppnade dagens pussel, antalet för varje gissning, och om du löste det, gav upp eller delade det. Ett fågelnamn eller något du skrivit skickas aldrig dit.","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Med enkla ord, på engelska. Nämn kortet om det gäller ett.","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Med bokens egna ord","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"I spelet","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
@@ -2451,7 +2446,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Sökt efter, men inte hittat:","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Lägst födokostnad","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Stort tack på förhand!","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"May we count your visit?","t":"Får vi räkna ditt besök?","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Mer om språkstöd","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Flest ägg","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Flest poäng","from":"machine","by":"haiku","run":"2026-12-05-sv-01","glossary":1,"mcheck":"ok"}
@@ -2671,7 +2665,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Din fråga nämner {card}. Dess sida har ett regelförtydligande:","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Din fråga nämner {card}. Dess sida har {count} regelförtydliganden:","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Dina resultat","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Dina resultat och din svit sparas i den här webbläsaren, oavsett vad du svarade om kakor.","from":"machine","by":"haiku","run":"2026-12-05-sv-05","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"ett dagligt Wingspan-pussel","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"ekollon","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"anpassad för att passa kortet","from":"machine","by":"haiku","run":"2026-12-09-sv-01","glossary":3,"mcheck":"ok"}

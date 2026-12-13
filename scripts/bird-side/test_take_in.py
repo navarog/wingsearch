@@ -16,6 +16,11 @@ on that folder and on changed copies of it:
   a page's markup alone      changed, with no statement touched: exit 1, and the bird's line says so;
   a bird less                its page, its lines of the record and its list for the map taken out: exit 1, the bird
                              named as having no part any more and its files as taken out;
+  a Range without a map      a page whose Range shows a note in the map's place, with no list for the map: exit 1,
+                             the bird's line says that the page has no map any more, and the list is named as
+                             taken out. With the list still beside it, or a page that draws a map without its list,
+                             or the lands of a map left on a page that draws none: each refused, exit 2. (No page
+                             of the repository need be such a page: one is made here of a page that has a map.)
   a file on neither list     (TAKE, LEFT): refused before anything is planned, exit 2, the file named;
   a new kind of file         in a folder of its own below a folder a list takes, and below one a list leaves:
                              refused, exit 2, both named. A `*` in a list's name never reaches into a folder below,
@@ -84,7 +89,8 @@ def give_out(folder):
         write(folder, name, heads.pop() + '\n' + ''.join(text.split('\n', 1)[1] for text in files))
     for slug in BIRDS:
         write(folder, 'sections/%s.html' % slug, REPO.page(slug))
-        write(folder, 'sections/map/%s.json' % NAME[slug], REPO.bytes('%s/map/%s.json' % (pieces.RECORD, NAME[slug])))
+        if REPO.has('%s/map/%s.json' % (pieces.RECORD, NAME[slug])):               # a page whose Range draws no map has no list
+            write(folder, 'sections/map/%s.json' % NAME[slug], REPO.bytes('%s/map/%s.json' % (pieces.RECORD, NAME[slug])))
 
 
 def take_in(folder):
@@ -108,6 +114,27 @@ def a_statement(folder):
         if read(folder, cells[page]).count(piece) == 1 and all(r[fact] == cells[fact] and r[page] == cells[page] for r in rows if cells[shown] in r):
             return slug, cells[fact], cells[shown]
     raise SystemExit('test_take_in: no page has a plain statement to change')
+
+
+# The map of a page with all that belongs to it (the drawing, its legend, the line under it), which stands first in
+# the Range, before the Range's lines; and the note that stands in its place on a page whose article names no land
+# that the map has (the build's page/sections.py, no_map). The way in asks of the note only that the page draws no
+# map: what such a page must say is the check's to hold (test_check.py).
+THE_MAP = r'<div class="sx-map">.*?</div>(?=<div class="sx-tile|</section>)'
+THE_NOTE = ('<div class="sx-tile sx-l"><p class="sx-more"><span data-label>Looked for, and not found:</span> '
+            '<span class="st" data-fact="nomap">a land that the map can fill.</span></p></div>')
+
+
+def a_page_with_a_map(folder):
+    """(slug, the page, the map as it stands in it) of a page whose Range has its map and lines beside it."""
+    for slug in BIRDS:
+        page = read(folder, 'sections/%s.html' % slug)
+        the_range = re.search(r'<section class="part[^"]*" id="range"[^>]*>.*?</section>', page, re.S)
+        maps = re.findall(THE_MAP, the_range.group(0), re.S) if the_range else []
+        if (len(maps) == 1 and page.count(maps[0]) == 1 and '<svg id="map-%s" class="rangemap"' % slug in maps[0]
+                and 'class="sx-tile' in the_range.group(0).replace(maps[0], '')):
+            return slug, page, maps[0]
+    raise SystemExit('test_take_in: no page has a Range with a map and lines beside it')
 
 
 def copy_of(given):
@@ -157,7 +184,9 @@ def cases(given):
     gone = BIRDS[-1]
     folder = copy_of(given)
     os.remove(os.path.join(folder, 'sections', gone + '.html'))
-    os.remove(os.path.join(folder, 'sections', 'map', NAME[gone] + '.json'))
+    had_a_list = REPO.has('%s/map/%s.json' % (pieces.RECORD, NAME[gone]))
+    if had_a_list:
+        os.remove(os.path.join(folder, 'sections', 'map', NAME[gone] + '.json'))
     for name in ('FACTS.tsv', 'PAGE-TEXTS.tsv'):
         write(folder, name, ''.join(line + '\n' for line in read(folder, name).split('\n') if line and '\tsections/%s.html\t' % gone not in '\t' + line))
     code, said = take_in(folder)
@@ -165,7 +194,47 @@ def cases(given):
     yield ('a bird less: it is named as having no part any more, and its files as taken out',
            code == 1 and '%s: no longer has a part' % gone in said and 'take-in: %d birds;' % (len(BIRDS) - 1) in said
            and all('  out: %s' % rel in said for rel in ('%s/%s.json' % (pieces.APP_DATA, gone), '%s/facts/%s.tsv' % (pieces.RECORD, gone),
-                                                         '%s/pages/%s.html' % (pieces.RECORD, gone), '%s/map/%s.json' % (pieces.RECORD, NAME[gone]))), said)
+                                                         '%s/pages/%s.html' % (pieces.RECORD, gone))
+                   + (('%s/map/%s.json' % (pieces.RECORD, NAME[gone]),) if had_a_list else ())), said)
+
+    # ---- a Range without a map: the note in the map's place, and no list for the map
+    slug, page, the_map = a_page_with_a_map(given)
+    the_list = os.path.join('sections', 'map', NAME[slug] + '.json')
+    folder = copy_of(given)
+    write(folder, 'sections/%s.html' % slug, page.replace(the_map, THE_NOTE))
+    os.remove(os.path.join(folder, the_list))
+    code, said = take_in(folder)
+    yield ('a page whose Range shows a note in the map’s place, without a list for the map: taken, the bird’s line says that the page has no map '
+           'any more, and its list is named as taken out',
+           code == 1 and '%s: the page has no map any more: its Range shows a note in the map’s place' % slug in said and birds_named(said) == [slug]
+           and '  out: %s/map/%s.json' % (pieces.RECORD, NAME[slug]) in said and 'would be written' in said, said)
+
+    # ---- ... with the list for the map still beside it
+    shutil.copyfile(os.path.join(given, the_list), os.path.join(folder, the_list))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('such a page with a list for the map beside it: refused, and the bird is named as having a list and no map',
+           code == 2 and 'refused, and nothing written' in said and '%s (a list and no map)' % NAME[slug] in said, said)
+
+    # ---- a page that draws its map, without its list
+    folder = copy_of(given)
+    os.remove(os.path.join(folder, the_list))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a page that draws a map, without its list for the map: refused, and the bird is named as having a map and no list',
+           code == 2 and 'refused, and nothing written' in said and '%s (a map and no list)' % NAME[slug] in said, said)
+
+    # ---- the base of the map left on a page that draws no map
+    folder = copy_of(given)
+    base = pieces.base_block(read(folder, pieces.MAP[len(pieces.HOME) + 1:] + '/base.svg'))
+    kept = page.count(base) == 1
+    write(folder, 'sections/%s.html' % slug, page.replace(the_map, THE_NOTE + '<svg class="lands">%s</svg>' % base))
+    os.remove(os.path.join(folder, the_list))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a page that draws no map and holds the lands of one: refused',
+           kept and code == 2 and 'refused, and nothing written' in said and '%s: the part draws no map, and the map base stands in it' % slug in said,
+           said if kept else 'the base does not stand once in the page as this test knows it')
 
     # ---- a file on neither list
     folder = copy_of(given)

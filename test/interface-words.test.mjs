@@ -73,6 +73,7 @@ const NOT_WORDS = {
   'Wingsearch - Wingspan cards search': 'the tab\'s title, which is English in every language (HOME_TITLE, the title of index.html)',
   '(pointer: coarse)': 'a media query',
   '(pointer: fine)': 'a media query',
+  '(display-mode: standalone)': 'a media query',
   'at once': 'a state of the species links, never shown',
   'Stonemaier Games': 'the name of a site',
   'eBird': 'the name of a site',
@@ -490,8 +491,8 @@ function saidWith(code) {
 const IGNORED_CALL = new RegExp('^(console\\.|querySelector|getElementById|addEventListener|removeEventListener|matchMedia|setAttribute'
   + '|getAttribute|removeAttribute|classList\\.|closest$|matches$|createElement$|inject$|select$|createAction$|createEffect$|ofType$'
   + '|props$|InjectionToken$|Error$|TypeError$|RegExp$|URL$|fetch$)');
-// The same by the name of what is called on something: what the page is asked for, and the name of an event told to analytics.
-const IGNORED_METHOD = /^(querySelector(All)?|closest|matches|(set|get|has|remove|toggle)Attribute|sendEvent)$/;
+// The same by the name of what is called on something: what the page is asked for.
+const IGNORED_METHOD = /^(querySelector(All)?|closest|matches|(set|get|has|remove|toggle)Attribute)$/;
 const THROUGH = /(^|\.)(phrase|words|transform|inEnglish)$/;
 // A parameter that is the lookup, handed in by whoever calls: `words: (text: string) => string`.
 const LOOKUP_TYPE = '(text: string) => string';
@@ -799,8 +800,8 @@ test('the reader finds a text written in each way a template or the code can wri
     + '  heading() { return this.t(this.count ? COUNT.visits : \'May we count your visit?\') + this.t(this.line) + this.t(\'\') }\n}'),
   { keys: ['Edited for the site: {what}', 'Every visit is counted.', 'Every page too.', 'May we count your visit?'], bare: [] });
   forget();
-  // What is asked of the page and the name of an event are no texts.
-  assert.deepEqual(read('link.setAttribute(\'rel\', \'noopener noreferrer\'); this.analytics.sendEvent(\'Ruling source\', {})').bare, []);
+  // What is asked of the page is no text.
+  assert.deepEqual(read('link.setAttribute(\'rel\', \'noopener noreferrer\')').bare, []);
 });
 
 // A title is names with words between them, `Birdle – a daily Wingspan puzzle | Wingsearch`. It is
@@ -858,8 +859,8 @@ test('no text of the interface is written outside the lookup', () => {
 
 test('the reader finds the texts the site hands to the lookup', () => {
   assert.ok(FILES.length > 60 && FILES.some(file => file.endsWith('search.component.html')), `read ${FILES.length} files`);
-  for (const text of ['Official rulings', 'Appendix entry', 'Compatible bonus cards', 'brown power', 'Show all power colors', 'Close', 'WHEN ACTIVATED',
-    'Base game', 'Most eggs', 'Hide official rulings', 'Created with 🖤 by {name}', '{pack} promo pack', 'Ruling source: {source}'])
+  for (const text of ['Official rulings', 'Appendix entry', 'Compatible bonus cards', 'brown power', 'beak pointing left', 'Close', 'WHEN ACTIVATED',
+    'Base game', '{n} eggs', 'Hide official rulings', 'Created with 🖤 by {name}', '{pack} promo pack', 'Ruling source: {source}'])
     assert.ok(KEYS.has(text), `"${text}" is no longer among the texts handed to the lookup`);
   assert.ok(KEYS.size > 150, `${KEYS.size} texts`);
   for (const name of ['forest', 'point', 'no-food', 'beak_pointing_left', 'egg', 'wild'])

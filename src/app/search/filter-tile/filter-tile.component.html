@@ -1,0 +1,22 @@
+<span class="tile-pic">
+  @if (tile.picture) {
+    <img [src]="tile.picture" alt="">
+  } @else {
+    <span class="tile-none" appWords="no side"></span>
+  }
+  <!-- The state in a word, on the picture's corner. The name says it to a screen reader. -->
+  @if (state === 1) {
+    <span class="tile-badge" aria-hidden="true" appWords="on"></span>
+  } @else if (state === 2) {
+    <span class="tile-badge" aria-hidden="true" appWords="not"></span>
+  }
+</span>
+<span class="tile-word">
+  <span class="tile-name" [appWords]="tile.word"></span>
+  @if (tile.small) {
+    <small class="tile-small" [appWords]="tile.small"></small>
+  }
+  @if (count !== null) {
+    <small class="tile-n">{{ count }}</small>
+  }
+</span>

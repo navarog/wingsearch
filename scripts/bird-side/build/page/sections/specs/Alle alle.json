@@ -23,6 +23,7 @@
   {
    "part": "lead",
    "title": "A small auk, in huge numbers",
+   "with": ["habitat"],
    "tiles": [
     {
      "line": {

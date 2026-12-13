@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, firstPage } from './fixtures'
 
 // The text search in a script other than the Latin one, on the build. The index used to know the
 // letters a to z and no others: a Japanese word was no word, and a Ukrainian word with an о in it was
@@ -41,17 +41,21 @@ const namesOfBirdsWith = (language: string, part: string): string[] =>
 /** The most cards a test expects of a query whose cards it reads from the tiles: the first screen of the list. */
 const FIRST_SCREEN = 18
 
-// The site's search field, named by its form field in the panel's header. (The language picker has a
-// search field of its own, which is in the page while its panel is closed: it stands in the filters.)
-const box = (page: Page) => page.locator('mat-expansion-panel-header mat-form-field input')
+// The site's search field, named by its place in the search row. (The language picker has a search
+// field of its own, which is in the page while its panel is closed: it stands in the filters.)
+const box = (page: Page) => page.locator('app-search .fieldrow input.main-field')
 const note = (page: Page) => page.locator('.suggestion-note')
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 
-/** The three figures of the stats bar. The pictures tell them apart: their names follow the language. */
+/**
+ * The three figures of the tiles of the kinds of card, at the head of the filters. The pictures
+ * tell them apart: their words follow the language. A tile holds its word, its number and, while
+ * it is on, that word, so the number is read from its own element.
+ */
 const counters = (page: Page) => page.evaluate(() => {
   const figure = (picture: string) => {
     const entry = Array.from(document.querySelectorAll('.stats-entry')).find(el => el.querySelector(`img[src$="${picture}"]`))
-    return Number(entry.textContent.trim())
+    return Number(entry.querySelector('.tile-n').textContent.trim())
   }
   return {
     birds: figure('icons/png/bird.webp'),
@@ -71,7 +75,7 @@ async function openIn(page: Page, baseURL: string, language: string) {
   ])
   await page.goto('./')
   await expect(page.locator('html')).toHaveAttribute('lang', language)
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
 }
 
@@ -157,7 +161,7 @@ test('a Japanese name is found by its start and by letters inside it, and a text
   expect(names.length).toBeGreaterThan(FIRST_SCREEN)
   await ask(page, 'この鳥', { birds: names.length, hummingbirds: 0, bonus: 0 })
   const listed = await shown(page)
-  expect(listed.length).toBe(FIRST_SCREEN)
+  expect(listed.length).toBe(firstPage(page))
   expect(listed.filter(name => !names.includes(name)), 'cards on screen whose text does not have the characters').toEqual([])
 })
 
@@ -171,25 +175,25 @@ test('an English word finds the cards it found, in their order', async ({ page }
   const hummingbirds = named('hummingbirds.json', 'Common name')
   const bonus = named('bonus.json', 'Bonus card')
   const nameOf = (id: number) => birds.get(id) || hummingbirds.get(id) || bonus.get(id)
-  expect(ids.length).toBeGreaterThan(18)
+  expect(ids.length).toBeGreaterThan(firstPage(page))
   expect(ids.map(nameOf).filter(name => !name)).toEqual([])
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'tuck', {
     birds: ids.filter(id => birds.has(id)).length,
     hummingbirds: ids.filter(id => hummingbirds.has(id)).length,
     bonus: ids.filter(id => bonus.has(id)).length,
   })
-  // The first screen of the list: the first eighteen, as they were.
-  expect(await shown(page)).toEqual(ids.slice(0, 18).map(nameOf))
+  // The first page of the list, as its cards were and in their order.
+  expect(await shown(page)).toEqual(ids.slice(0, firstPage(page)).map(nameOf))
 })
 
 test('a Cyrillic word finds nothing among the English cards', async ({ page }) => {
   // It used to find nearly every card, here as in every language: no English card has the letters.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(box(page)).toHaveCount(1)
   await ask(page, 'чорновола', { birds: 0, hummingbirds: 0, bonus: 0 })
   await expect(tiles(page)).toHaveCount(0)

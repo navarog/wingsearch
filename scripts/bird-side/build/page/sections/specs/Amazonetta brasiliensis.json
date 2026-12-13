@@ -1,0 +1,536 @@
+{
+ "bird": "Amazonetta brasiliensis",
+ "slug": "brazilian-teal",
+ "name": "Brazilian Teal",
+ "sources": {
+  "wikipedia": "Brazilian_teal",
+  "wikidata": "Q456423"
+ },
+ "why": [
+  "The lead is what Wikipedia’s article opens with: this duck has its genus to itself. The extinct relative from Cuba and the bird’s place among the ducks stand with it.",
+  "A book of the 1880s on the birds of Argentina carries the length, the colours, the flight, the whistle and the perching; the article carries the lands, the food and the groups. The map shows the book’s wide range, the whole continent; the line under it says that the article gives the bird less."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The only living Amazonetta",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck has a genus to itself: no other living species belongs to Amazonetta.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "There was once another. Amazonetta cubensis, an extinct species, is known from Cuba, from the Late Pleistocene.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It shows that the genus was once spread more widely.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It used to be counted as a perching duck. Newer studies point to another place for it: among the dabbling ducks of South America.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The bronze-winged duck belongs to that group, as does the crested duck; the steamer ducks possibly do too.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length in an 1880s book",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a light brown duck. The male stands out by his red bill and red legs, and by a pale grey patch along the side of his head and neck.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female’s legs are much duller in colour.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1880s book on the birds of Argentina describes it as brown above and paler below, with a rusty red wash on the breast, a blackish bill and red feet.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The same book says that part of the wing shines bronzy green, and that a black band divides the green from broad white tips.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes best a stretch of fresh water inland, away from the sea, with thick plants growing close by.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880s book on the birds of Argentina says it prefers water-courses near woods.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Roots are part of its food too. Ducklings eat nothing but insects.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Father and mother both take care of the newly hatched young.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "They go about as pairs, or in small flocks of twenty birds at most.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Near Buenos Ayres, an 1880s book says, it was usually met in pairs, though as many as five or six were sometimes seen together.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its flight is slow, the same book says, with the wings held very low, as when a duck is about to land on the water.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "That makes the blue, green and white patch on its wing very easy to see.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In the season of courtship the male gives a long, sad whistle, very pure and sweet. It is usually heard in the evening, the same book says.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "widely extended in South America",
+       "to": "widely extended in South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits1",
+       "from": "from Guiana",
+       "to": "from Guiana"
+      },
+      "why": "given only as the northern end of the range; an end of a range is not drawn as a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "the Straits of Magellan",
+       "to": "the Straits of Magellan"
+      },
+      "why": "a strait, given as the southern end of the range; water, not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "near Buenos Ayres",
+       "to": "near Buenos Ayres"
+      },
+      "why": "a city, near which the bird is usually met; a city is not a land that the map can fill"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "name2",
+       "from": "in La Plata",
+       "to": "in La Plata"
+      },
+      "why": "named for what the bird is called there; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says the bird is widely spread in South America, and the whole continent is filled for those words. Guiana and the Straits of Magellan are given as the two ends of the range and are not drawn as places of their own. Buenos Ayres is a city and La Plata is no area of the map: neither is drawn.",
+    "on": [
+     "habits1",
+     "name2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is spread widely over the east of South America.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found from the central parts of Brazil to Uruguay, and to the north and east of Argentina.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Wikipedia’s article also names Paraguay, the east of Bolivia and of Colombia, the north-east of Peru, central Venezuela, Guyana, Suriname and French Guiana.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880s book on the birds of Argentina says it is spread widely in South America, from Guiana down to the Straits of Magellan.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from an 1880s book, which says the bird is widely spread in South America: the whole continent is filled. Guiana is named there only as the northern end of the range and is not marked by itself. Wikipedia’s article gives the bird less: the east of the continent, with the lands that the lines below name.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   }
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are plenty of them, Wikipedia’s article says.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880s book on the birds of Argentina calls it a tree-duck in its habits: it was often seen perched on level branches.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In La Plata its everyday name was Pato Portugues, an 1880s book says: as things were understood in that region, that means Brazilian Duck.",
+      "on": [
+       "name2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The book calls this a rather curious coincidence.",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the Brazilian duck.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Scientists count two subspecies of it.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a naturalist from Germany, described it for science in 1789. He named it Anas brasiliensis: for him every duck, swan and goose belonged to the one genus Anas.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He went by a bird that Georg Marcgrave, another German naturalist, had described in 1648.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Amazonetta, dates from 1929: Hans von Boetticher, a zoologist from Germany, set it up.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1880s book on the birds of Argentina lists it under an older scientific name, Querquedula brasiliensis.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The same book measured the wing at 7·0 inches and the tail at 3·3.",
+   "on": [
+    "size1"
+   ],
+   "why": "two more measures of a skin; the book’s whole length stands as the figure, and these two are no numbers of the proved data"
+  },
+  {
+   "say": "The book’s bird has a more rufous head, a whitish throat and a belly lightly banded with brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "more feather detail than a child needs; the main colours stand under Size and look"
+  },
+  {
+   "say": "Gmelin’s account stood in his edition of a work by Linnaeus; Marcgrave’s bird was the second of two that he called Mareca.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the history of a name, too fine for the page; who described the bird, and when, is told"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a whole number of eggs in a clutch.",
+   "looked": "Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives a number of eggs. Wikidata, item Q456423 (revision 2568849735): a “litter size” of 6.9, a count with a fraction, which looks like a mean; the item does not say so, and it is not shown. Sclater and Hudson, 1888–89, vol. 2, p. 133: nothing on the eggs."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q456423 (revision 2568849735): no mass among the statements read. Sclater and Hudson, 1888–89, vol. 2, p. 133: lengths only."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Brazilian teal”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q456423 (revision 2568849735): no wingspan among the statements read. Sclater and Hudson, 1888–89, vol. 2, p. 133: the folded wing only (“wing 7·0”)."
+  }
+ ],
+ "doubts": [
+  "The bill: Wikipedia gives the male a red bill, the 1880s book describes a bird with a blackish bill and red feet and names no sex. Both stand under Size and look, each with its source.",
+  "The range: the book carries the bird down to the Straits of Magellan; Wikipedia’s article keeps it to the east of the continent and, in Argentina, to the north and east. Both are told in the Range, each with its source.",
+  "The groups: Wikipedia has up to twenty birds together, the book five or six at most near Buenos Ayres. Both are told under Behaviour.",
+  "The map, the continent: the book says the bird is widely spread in South America and adds the two ends of that range, Guiana and the Straits of Magellan. The continent is filled whole for the book’s words. That colours the west and the far south too, which the article does not give the bird; the line under the map says so. The words can also be read as a continent named beside a range told by its ends, which would leave the continent plain; then nothing could be filled, and a map with nothing filled is not built. Not sure; to be decided.",
+  "The map, Guiana: the book gives it only as the northern end of the range, with no land named between the two ends. It was first filled as Guyana, Suriname and French Guiana (the book’s word is the old name of that region; the build’s list of words for regions has only its plural). The second reader doubted all three places, because a limit of a range is left unfilled; they were taken out, and Guiana stands among the words not drawn.",
+  "The map, Buenos Ayres and La Plata: a city and the name of a region; the set has neither as an area. Both lie inside the continent that is filled. The book’s passages do not name Argentina itself.",
+  "The map and the article: the sentence of the article that lists the bird’s lands is told in lines of this page’s own words, and no place of the map is marked from it. The opening’s words for the east of the continent name a part of a continent for which the set has no area: no place is marked from them either.",
+  "Wikidata’s litter size of 6.9 has a reference of its own but is a count with a fraction; it is not shown, and the note on the clutch says so.",
+  "Wikidata’s range map is a file without a source: not shown and not read.",
+  "The food word under the beetle: the sentence writes the word once without its last letter, for the grown birds, and once whole, for the ducklings; the picture carries the whole word.",
+  "The female’s duller colour: the sentence speaks of limbs after naming bill and legs; the page says it of the legs alone."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

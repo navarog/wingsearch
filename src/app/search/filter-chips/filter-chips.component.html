@@ -1,0 +1,30 @@
+@if (line) {
+  <!-- At the head of a group: what is set there, in words. -->
+  @for (filter of set; track filter.id; let last = $last) {
+    <span class="said">@if (filter.out) {<span appWords="not" after=" "></span>}<span
+      [appEnglish]="english(filter.short)">{{ say(filter.short) }}</span>@if (!last) {<span>, </span>}</span>
+  } @empty {
+    <span class="any" appWords="any"></span>
+  }
+} @else if (set.length) {
+  <!-- A chip for each filter that is set: a group of its own, which is there while something is set. -->
+  <div class="set" role="group" [attr.aria-label]="text('What is set')">
+    @for (filter of set; track filter.id; let index = $index) {
+      <button type="button" class="tag" [class.is-out]="filter.out" appCount="filter-chip" [attr.aria-label]="name(filter)"
+        (pointerdown)="onPointerDown($event)" (click)="remove(filter, index)" (keydown.enter)="once($event)">
+        @if (filter.picture) {
+          <img [src]="filter.picture" alt="">
+        } @else if (filter.glyph === 'gavel') {
+          <mat-icon>gavel</mat-icon>
+        } @else if (filter.glyph === 'palette') {
+          <mat-icon>palette</mat-icon>
+        }
+        @if (filter.out) {
+          <span appWords="not"></span>
+        }
+        <span class="tag-words" [appEnglish]="english(filter.said)">{{ say(filter.said) }}</span>
+        <mat-icon class="tag-off">cancel</mat-icon>
+      </button>
+    }
+  </div>
+}

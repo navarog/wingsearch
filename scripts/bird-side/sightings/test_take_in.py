@@ -91,6 +91,9 @@ def a_copy(run=None):
 
 REGION = 'mainland Australia and Tasmania'
 FILED = 'records filed under T. guttata, Australia only'
+# The legend's line of every name the table of names joins for a region alone, in the order they were added to the approved list
+FILED_LINES = (FILED, 'records filed under P. ruber, the Americas only', 'records filed under A. novaeseelandiae, Australia and New Zealand only',
+               'records filed under M. javanica, South-East Asia to Australia only')
 SECOND = {'key': '0005678-261209123456789', 'doi': '10.15468/dl.xyz789', 'licence': 'http://creativecommons.org/licenses/by/4.0/legalcode'}
 SEVEN = ('acorn-woodpecker', 'australian-zebra-finch', 'coopers-hawk', 'red-cockaded-woodpecker', 'red-crossbill', 'sri-lanka-frogmouth',
          'swainsons-hawk')
@@ -334,6 +337,32 @@ class TheWayIn(unittest.TestCase):
             code, said = take_in(run, '--into', T.scratch())
             self.assertEqual(code, 0, said)
 
+    def test_a_record_names_its_download_by_its_doi_and_never_by_its_key_or_a_files_name(self):
+        # a record that names the download's key beside its DOI
+        run = a_copy()
+        change(run, 'swainsons-hawk', lambda r: r.update(download_key=T.KEY))
+        self.refused(run, 'swainsons-hawk: the record has `download_key`, which a record does not keep: it names a download by its DOI and a file of '
+                          'counts by its SHA-256, never by a key of the download or by a file\'s name')
+        # the file's name, a path: anything a record does not keep
+        run = a_copy()
+        change(run, 'swainsons-hawk', lambda r: r.update(file='gbif-%s.zip' % T.KEY, path='/somewhere/inbox'))
+        self.refused(run, 'swainsons-hawk: the record has `file`, `path`, which a record does not keep')
+        # and of a further file, where the lines came from two files read as one
+        run = a_copy(a_run_of_two())
+        change(run, 'acorn-woodpecker', lambda r: r['also'][0].update(download_key=SECOND['key']))
+        self.refused(run, 'acorn-woodpecker: the record\'s further file 1 (`also`) has `download_key`, which a record does not keep')
+        # what is taken in of a download names neither its key nor its file: not a record, not a served file, not
+        # the list of what was taken in, which names each download by five things
+        for run, keys in ((a_run(), (T.KEY,)), (a_run_of_two(), (T.KEY, SECOND['key']))):
+            files = files_in(taken_in(run))
+            self.assertTrue(len(files) > 4, sorted(files))
+            for rel, data in files.items():
+                for never in keys + ('gbif-', '.zip', '.meta.json'):
+                    self.assertNotIn(never.encode('utf-8'), data, rel)
+            listed = json.loads(files[MANIFEST].decode('utf-8'))['download']
+            for download in [listed] + listed.get('also', []):
+                self.assertEqual(sorted(k for k in download if k != 'also'), ['date', 'doi', 'file_sha256', 'licence', 'licence_address'])
+
     def test_a_piece_has_to_be_what_its_record_makes_byte_for_byte(self):
         run = a_copy()
         path = os.path.join(run, 'red-crossbill.html')
@@ -403,10 +432,10 @@ class TheWayIn(unittest.TestCase):
         files = files_in(into)
         first, second = _made['two-files']
         also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': SECOND['doi'], 'date': '09 December 2026', 'licence': 'CC BY 4.0',
-                 'licence_address': SECOND['licence'], 'download_key': SECOND['key']}]
+                 'licence_address': SECOND['licence']}]
         listed = json.loads(files[MANIFEST].decode('utf-8'))
         self.assertEqual(listed['download'], {'file_sha256': sightings_read.sha256_of(first), 'doi': T.META['doi'], 'date': '08 December 2026',
-                                              'licence': 'CC BY-NC 4.0', 'licence_address': T.META['license'], 'download_key': T.KEY, 'also': also})
+                                              'licence': 'CC BY-NC 4.0', 'licence_address': T.META['license'], 'also': also})
         one, two = (sightings_words.sightings_credit(d) for d in (listed['download'], also[0]))
         self.assertIn('https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0', one)
         self.assertIn('https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0', two)
@@ -461,7 +490,8 @@ class TheWayIn(unittest.TestCase):
         doc = served(into, 'australian-zebra-finch')
         self.assertEqual((doc['labels'][3:5], len(doc['labels'])), (['Records in a hexagon', FILED], 14))
         self.assertEqual(len(served(into, 'acorn-woodpecker')['labels']), 13)
-        self.assertEqual(sightings_site.Site().regions, {'Taeniopygia guttata': REGION})
+        self.assertEqual(sightings_site.Site().regions['Taeniopygia guttata'], REGION)
+        self.assertEqual(sorted(sightings_words.filed_under_line(*of) for of in sightings_site.Site().regions.items()), sorted(FILED_LINES))
         for name, how, sentences in (
                 # the table of names joins the name for the region alone: a record that does not say so is refused
                 ('australian-zebra-finch', lambda r: r.pop('filed_under'),
@@ -796,13 +826,13 @@ class TheApprovedWords(unittest.TestCase):
         of_a_piece += [sightings_words.RULE, sightings_words.NON_COMMERCIAL, sightings_words.COUNTED_BY, sightings_words.BASE_CREDIT]
         # and last, the legend's line for each name the table of names joins for a region alone
         filed = sorted(sightings_words.filed_under_line(name, region) for name, region in sightings_site.Site().regions.items())
-        self.assertEqual(filed, [FILED])
-        self.assertEqual(lines[-len(filed):], filed)
+        self.assertEqual(filed, sorted(FILED_LINES))
+        self.assertEqual(lines[-len(filed):], list(FILED_LINES))
         lines = lines[:-len(filed)]
         self.assertEqual(lines[-len(of_a_piece):], of_a_piece)
         self.assertEqual(lines[:-len(of_a_piece)], ['Sightings', 'Range (books)', 'Previous map', 'Next map', 'Map', 'Map shown: {view}'])
         with open(os.path.join(a_run_of_two(), 'australian-zebra-finch.html'), encoding='utf-8', newline='') as f:
-            self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece[:4] + filed + of_a_piece[4:])
+            self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece[:4] + [FILED] + of_a_piece[4:])
         for name in FOUR:                                            # and a piece says them in this order
             with open(os.path.join(a_run(), name + '.html'), encoding='utf-8', newline='') as f:
                 self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece)

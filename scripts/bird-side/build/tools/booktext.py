@@ -29,7 +29,8 @@ sys.path.insert(0, HERE)
 import lists  # noqa: E402  (every list is the shared one with the files added to it: lists.py)
 
 SOURCES = os.environ.get('BIRD_SIDE_SOURCES') or os.path.join(os.path.dirname(HERE), 'sources')
-INDEX = os.path.join(HERE, '.index')          # parsed pages, made on first use; can be deleted
+# parsed pages, made on first use; can be deleted. BIRD_BOOK_INDEX names another folder for them (a run that may write nothing into the build)
+INDEX = os.environ.get('BIRD_BOOK_INDEX') or os.path.join(HERE, '.index')
 _LISTED = None
 _CHECKED = {}
 

@@ -427,7 +427,7 @@ describe('appReducer', () => {
       const birds = allResults(search({ beak: { left: false, right: false } }))
         .filter(isBirdOrHummingbirdCard)
 
-      expect(birds.length).toBe(29)
+      expect(birds.length).toBe(30)
       birds.forEach(card => expect(card['Beak direction']).toBe('N'))
     })
 
@@ -731,6 +731,89 @@ describe('appReducer', () => {
       const state = appReducer(initialState, appActions.scroll())
 
       expect(state.displayedCards.slice(0, SLICE_WINDOW).map(card => card.id)).toEqual(first)
+    })
+
+    // The list says how many cards stand in a row of it, and the page it takes is made up to a
+    // whole row: a short last row would read as the list's end while cards are still to come.
+    describe('with the cards across', () => {
+      const cards = (state: AppState) => state.displayedCards.filter(card => !isRulingCard(card)).length
+
+      it('takes a page as it is where the page ends a row', () => {
+        for (const across of [1, 2, 3, 4, 6]) {
+          const state = appReducer(initialState, appActions.scroll({ across }))
+          expect(state.displayedCards.length).withContext(`${across} across`).toBe(SLICE_WINDOW * 2)
+        }
+      })
+
+      it('makes a page up to the next whole row where it does not', () => {
+        // 18 shown and 18 more are 36: four short of 40 where five stand across.
+        const five = appReducer(initialState, appActions.scroll({ across: 5 }))
+        expect(five.displayedCards.length).toBe(40)
+        expect(five.displayedCardsHidden.length).toBe(TOTAL_CARDS - 40)
+        // 20 shown, as the first page is where four stand across, and 18 more are 38: two short of 40.
+        const first = appReducer(initialState, appActions.scroll({ across: 4, rowOnly: true }))
+        expect(first.displayedCards.length).toBe(20)
+        expect(appReducer(first, appActions.scroll({ across: 4 })).displayedCards.length).toBe(40)
+      })
+
+      it('takes only what the last row lacks when it is asked for the row alone', () => {
+        const four = appReducer(initialState, appActions.scroll({ across: 4, rowOnly: true }))
+        expect(four.displayedCards.length).toBe(20)
+        const five = appReducer(initialState, appActions.scroll({ across: 5, rowOnly: true }))
+        expect(five.displayedCards.length).toBe(20)
+        // A row that is whole takes nothing.
+        expect(appReducer(five, appActions.scroll({ across: 5, rowOnly: true })).displayedCards.length).toBe(20)
+        expect(appReducer(initialState, appActions.scroll({ across: 6, rowOnly: true })).displayedCards.length).toBe(SLICE_WINDOW)
+        // The cards it had are the first of those it has.
+        expect(five.displayedCards.slice(0, SLICE_WINDOW)).toEqual(initialState.displayedCards)
+      })
+
+      it('keeps every row whole to the last card, whatever the cards across are from one page to the next', () => {
+        let state: AppState = search()
+        let guard = 0
+        const widths = [5, 4, 6, 2, 5, 3, 4]
+        while (state.displayedCardsHidden.length && guard < 400) {
+          const across = widths[guard++ % widths.length]
+          // The window was made another width: the row is made whole, then the page is taken.
+          state = appReducer(state, appActions.scroll({ across, rowOnly: true }))
+          if (state.displayedCardsHidden.length) expect(cards(state) % across).withContext(`row made whole, ${across} across`).toBe(0)
+          state = appReducer(state, appActions.scroll({ across }))
+          if (state.displayedCardsHidden.length) expect(cards(state) % across).withContext(`after a page, ${across} across`).toBe(0)
+        }
+        expect(state.displayedCardsHidden.length).toBe(0)
+        expect(state.displayedCards.length).toBe(TOTAL_CARDS)
+        expect(state.scrollDisabled).toBe(true)
+      })
+
+      it('takes the last cards and no more where fewer are left than the row lacks', () => {
+        // Seven cards are left hidden: a page takes them all, and the list stops listening.
+        const left = { ...initialState, displayedCardsHidden: initialState.displayedCardsHidden.slice(0, 7) }
+        const state = appReducer(left, appActions.scroll({ across: 4 }))
+        expect(state.displayedCards.length).toBe(SLICE_WINDOW + 7)
+        expect(state.displayedCardsHidden.length).toBe(0)
+        expect(state.scrollDisabled).toBe(true)
+      })
+
+      it('counts the cards of a row and not the rulings, which span the list', () => {
+        // Every ruling stands before the first card, and a page is 18 of whatever comes next.
+        let state: AppState = search({ stats: { rulings: true } })
+        const rulings = state.displayedCards.concat(state.displayedCardsHidden).filter(isRulingCard).length
+        expect(state.displayedCards.every(isRulingCard)).toBe(true)
+        expect(rulings % SLICE_WINDOW).withContext('the last page of rulings holds cards too').not.toBe(0)
+        let pages = 1
+        while (!cards(state)) {
+          const before = state.displayedCards.length
+          state = appReducer(state, appActions.scroll({ across: 5 }))
+          // While a page holds rulings alone it is a page as it always was.
+          if (!cards(state)) expect(state.displayedCards.length - before).toBe(SLICE_WINDOW)
+          pages++
+        }
+        // The page that brought the first cards: the rulings that were left, and cards to a whole row of five.
+        expect(pages).toBe(Math.ceil(rulings / SLICE_WINDOW))
+        expect(state.displayedCards.filter(isRulingCard).length).toBe(rulings)
+        expect(cards(state)).toBe(Math.ceil((pages * SLICE_WINDOW - rulings) / 5) * 5)
+        expect(state.displayedCards.findIndex(card => !isRulingCard(card))).toBe(rulings)
+      })
     })
   })
 

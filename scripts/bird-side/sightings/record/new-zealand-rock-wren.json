@@ -1,0 +1,280 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "New Zealand Rock Wren",
+ "box": [
+  1524.2,
+  423.9,
+  140.0,
+  83.8
+ ],
+ "by_step": [
+  9,
+  4,
+  10,
+  1,
+  0
+ ],
+ "card": 532,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   322,
+   50,
+   1
+  ],
+  [
+   324,
+   50,
+   1
+  ],
+  [
+   323,
+   51,
+   183
+  ],
+  [
+   322,
+   52,
+   60
+  ],
+  [
+   324,
+   52,
+   3
+  ],
+  [
+   317,
+   53,
+   1
+  ],
+  [
+   319,
+   53,
+   228
+  ],
+  [
+   321,
+   53,
+   435
+  ],
+  [
+   323,
+   53,
+   103
+  ],
+  [
+   314,
+   54,
+   1
+  ],
+  [
+   316,
+   54,
+   113
+  ],
+  [
+   318,
+   54,
+   322
+  ],
+  [
+   320,
+   54,
+   2
+  ],
+  [
+   313,
+   55,
+   557
+  ],
+  [
+   315,
+   55,
+   1008
+  ],
+  [
+   317,
+   55,
+   115
+  ],
+  [
+   321,
+   55,
+   1
+  ],
+  [
+   312,
+   56,
+   238
+  ],
+  [
+   314,
+   56,
+   31
+  ],
+  [
+   316,
+   56,
+   13
+  ],
+  [
+   318,
+   56,
+   1
+  ],
+  [
+   311,
+   57,
+   14
+  ],
+  [
+   313,
+   57,
+   102
+  ],
+  [
+   312,
+   58,
+   5
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "su-NZS",
+ "hexagon_width": 10,
+ "hexagons": 24,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "5C99N"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Xenicus gilviventris"
+ ],
+ "records": 3538,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Xenicus gilviventris",
+ "slug": "new-zealand-rock-wren",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    3460
+   ]
+  ],
+  "records": 3538,
+  "sea": 78,
+  "states": [
+   [
+    "West Coast",
+    1623
+   ],
+   [
+    "Southland",
+    872
+   ],
+   [
+    "Otago",
+    629
+   ],
+   [
+    "Canterbury",
+    310
+   ],
+   [
+    "Tasman District",
+    26
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 24 hexagons hold 3,538 records. Most records lie in New Zealand (98%). In New Zealand most lie in the West Coast, Southland and Otago. 2% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 163° E to 177° E, 40° S to 47° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 81 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 81 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (98%). In New Zealand most lie in the West Coast, Southland and Otago. 2% lie at sea or on small islands the map does not name."
+ }
+}

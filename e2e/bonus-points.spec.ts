@@ -14,10 +14,10 @@ import { test, expect, expectPath } from './fixtures'
 // Anatomist has two printings and one row. Its card on the site keeps the 7 points for 4+ birds of
 // the base game's card, and the last sentence of the note under the card says what the Asia
 // expansion's printing pays. That sentence is the one thing on screen that came with the corrected
-// number, so it is tried the way everything added to a page is: on a first visit, with the cookie
-// question unanswered, at three sizes of the window, at the middle of each of its lines. The dialog
-// is drawn in the browser's top layer, over everything of the page behind it, the question among
-// it. What can lie over a line of the note is a part of the dialog itself: the close button, or the
+// number, so it is tried the way everything added to a page is: on a first visit, at three sizes
+// of the window, at the middle of each of its lines. The dialog is drawn in the browser's top
+// layer, over everything of the page behind it. What can lie over a line of the note is a part of
+// the dialog itself: the close button, or the
 // row of compatible cards, which stands under the card on a phone.
 
 const ASIA_PRINTING = 'The Asia expansion\'s printing of this card gives 6 points for 4+ birds.'
@@ -126,9 +126,6 @@ test('Anatomist\'s card keeps its 7 points, and its note says what the Asia prin
       await expect(dialogCard(page).locator('.title')).toHaveText('Anatomist')
       await expect.poll(() => scoringLines(page)).toEqual(['2 to 3 birds: 3 [point]', '4+ birds: 7 [point]'])
 
-      // A first visit: the question is behind the open card, and nobody has answered it.
-      await expect(page.locator('app-consent button')).toHaveCount(2)
-
       await expect(note(page)).toHaveCount(1)
       const said = (await note(page).innerText()).replace(/\s+/g, ' ')
       expect(said.split(ASIA_PRINTING).length - 1, 'the sentence stands in the note once').toBe(1)
@@ -142,7 +139,6 @@ test('Anatomist\'s card keeps its 7 points, and its note says what the Asia prin
       expect(lines.filter(line => !line.onScreen), 'every line of the sentence is on screen').toEqual([])
       expect(lines.filter(line => line.hit), 'a press at the middle of each line lands on the note').toEqual([])
 
-      await expect(page.locator('app-consent button')).toHaveCount(2)
       expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
     })
   }

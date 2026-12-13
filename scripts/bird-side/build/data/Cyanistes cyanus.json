@@ -1,0 +1,269 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanistes cyanus",
+ "common": "Azure Tit",
+ "card": {
+  "id": 360,
+  "common": "Azure Tit",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 22,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This species will hybridize with the Eurasian Blue Tit where their ranges overlap.",
+  "power": "Gain 1 [invertebrate], [seed], or [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1837-3",
+   "leaf": 27,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     27,
+     0
+    ],
+    [
+     27,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "unnumbered page",
+     "text_layer": "AZURE TIT. Parus cyanus, Pail. Le Mésange azurée.",
+     "text": "AZURE TIT. Parus cyanus, Pall. Le Mésange azurée.",
+     "differences": [
+      {
+       "text_layer": "Pail.",
+       "scan": "Pall."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Azure Tit”, “Parus cyanus, Pall.”: the card’s bird under its older scientific name; the English name is the card’s",
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 27,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     27,
+     3
+    ],
+    [
+     27,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "unnumbered page",
+     "text_layer": "Tus beautiful little Tit is a native of Siberia, whence it frequently strays into the northern parts of Europe, such as Russia and Poland, and it has been known to penetrate so far south as Germany.",
+     "text": "This beautiful little Tit is a native of Siberia, whence it frequently strays into the northern parts of Europe, such as Russia and Poland, and it has been known to penetrate so far south as Germany.",
+     "differences": [
+      {
+       "text_layer": "Tus beautiful",
+       "scan": "This beautiful"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 27,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     27,
+     4
+    ],
+    [
+     27,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "unnumbered page",
+     "text_layer": "Like the rest of its family it dwells in woods and forests, generally in the most retired parts; it is not so much to be _ wondered at, therefore, that its history is shrouded in obscurity, when we consider how little intercourse naturalists have hitherto had with the remote countries which it inhabits.",
+     "text": "Like the rest of its family it dwells in woods and forests, generally in the most retired parts; it is not so much to be wondered at, therefore, that its history is shrouded in obscurity, when we consider how little intercourse naturalists have hitherto had with the remote countries which it inhabits.",
+     "differences": [
+      {
+       "text_layer": "be _ wondered",
+       "scan": "be wondered"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 27,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     27,
+     14
+    ],
+    [
+     27,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "unnumbered page",
+     "text_layer": "Nothing is at present known respecting its nest or eggs.",
+     "text": "Nothing is at present known respecting its nest or eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1837-3",
+   "leaf": 27,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     27,
+     15
+    ],
+    [
+     27,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "unnumbered page",
+     "text_layer": "The forehead, throat, and breast are white; a band of deep blue extends from the eye round the back part of the head; the back and rump are fine blue grey; the tail-feathers fine deep blue with white tips, and the outer one on each side wholly white; the wings deep blue, the secondaries largely tipped with white; a band of the same colour crosses near the shoulders; primaries grey, brown on their inner webs and white on the outer; feet and bill lead colour.",
+     "text": "The forehead, throat, and breast are white; a band of deep blue extends from the eye round the back part of the head; the back and rump are fine blue grey; the tail-feathers fine deep blue with white tips, and the outer one on each side wholly white; the wings deep blue, the secondaries largely tipped with white; a band of the same colour crosses near the shoulders; primaries grey, brown on their inner webs and white on the outer; feet and bill lead colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsEuropeIIIGoul/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "nest1",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "habitat1",
+  "nest1",
+  "size1"
+ ]
+}

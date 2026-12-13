@@ -1,0 +1,134 @@
+{
+ "bird": "Setophaga pitiayumi",
+ "fills": [
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas, Mexico, and every Central American country",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Texas, Mexico, and every Central American country",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Texas, Mexico, and every Central American country",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-TTD",
+   "kind": "lives",
+   "words": "Trinidad",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ECD",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "every mainland South American country",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "South America",
+   "why": "the book names the continent whole; the article names the lands of it that have the bird, and the map fills those",
+   "fact": "nd3"
+  },
+  {
+   "words": "Its migration extends south to Buenos Ayres",
+   "why": "an end of its travels (“extends south to”), and a name that no area of the map’s set has",
+   "fact": "nd1"
+  },
+  {
+   "words": "extensively diffused in the New World",
+   "why": "said of a small group of Wood-warblers, not of this bird alone",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -9,7 +9,7 @@
 // - Every door of the filter asks the flag: the switch in the panel, the address, the sentence
 //   search and the reducer. The switch's template is drawn only where the flag says so.
 // - What the flag hides is still there for the day it is set: the card data's three columns, the
-//   strings in every language file, the switch's analytics event and its icon.
+//   strings in every language file and the switch's icon.
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -123,7 +123,6 @@ test('what the flag hides is kept for the day it is set', () => {
       assert.ok(row in other, `${language} has lost the row "${row}"`)
   }
 
-  // The switch's analytics event keeps its name, and its icon stays in the icon font.
-  assert.ok(read(TEMPLATE).includes('appAnalyticsEvent="Toggle fan art"'), 'the switch\'s analytics event')
+  // The switch's icon stays in the icon font.
   assert.ok(read('src/assets/fonts/material-icons.list').split('\n').includes('palette'), 'the switch\'s icon in the icon font\'s list')
 })

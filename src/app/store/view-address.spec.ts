@@ -6,7 +6,7 @@ import { LANGUAGE_CODES } from './languages'
 import { tokenize } from './sentence-search'
 import {
     AddressView, Home, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, languageIn, questionIn,
-    searchWithView, searchWithoutView, serialize, toParams,
+    searchWithView, serialize, stepsSet, toParams,
 } from './view-address'
 
 // A visitor who owns everything and reads English: for them the plain address is the site's defaults.
@@ -90,6 +90,24 @@ describe('the view in the address', () => {
         ['a range of points', query => query.points = { min: 0, max: 5 }, 'points=0-5'],
         ['a range of wingspans', query => query.wingspan = { min: 30, max: 75 }, 'wingspan=30-75'],
         ['a range of food costs', query => query.foodCost = { min: 1, max: 3 }, 'cost=1-3'],
+        // A set of steps that is no whole run is written as its numbers; a run is the range it always was.
+        ['three numbers of eggs that are no run', query => query.eggs = { min: 0, max: 5, only: [0, 2, 5] }, 'eggs=0,2,5'],
+        ['the two ends of the food cost', query => query.foodCost = { min: 0, max: 3, only: [0, 3] }, 'cost=0,3'],
+        // A typed range is written as it was typed: any number, also one no card holds.
+        ['points that no card holds', query => query.points = { min: 12, max: 40 }, 'points=12-40'],
+        ['one number of points', query => query.points = { min: 4, max: 4 }, 'points=4'],
+        ['a number below 0', query => query.points = { min: -3, max: 9 }, 'points=-3-9'],
+        ['two numbers below 0', query => query.points = { min: -3, max: -1 }, 'points=-3--1'],
+        ['a number with a point', query => query.wingspan = { min: 30.5, max: 75 }, 'wingspan=30.5-75'],
+        ['a range whose first number is the higher', query => query.points = { min: 7, max: 3 }, 'points=7-3'],
+        ['such a range of wingspans, which takes the flightless birds out by itself',
+            query => query.wingspan = { min: 50, max: 30, flightless: 'out' }, 'wingspan=50-30'],
+        // The birds whose wingspan is printed as `*`: said only where the view says them the other way round.
+        ['a range of wingspans without the flightless birds',
+            query => query.wingspan = { min: 31, max: 40, flightless: 'out' }, 'wingspan=31-40,-flightless'],
+        ['every wingspan without the flightless birds',
+            query => query.wingspan = { min: 0, max: 500, flightless: 'out' }, 'wingspan=-flightless'],
+        ['the flightless birds alone', query => query.wingspan = { min: 0, max: 500, flightless: 'only' }, 'wingspan=flightless'],
         ['a bonus card', query => query.bonus = [1000], 'bonus=1000'],
         ['two bonus cards, in the order they were chosen', query => query.bonus = [1016, 1000], 'bonus=1016,1000'],
         ['the Fan Art Pack', query => query.fanArt = true, 'fanart=on'],
@@ -127,7 +145,8 @@ describe('the view in the address', () => {
             if (typeof value === 'boolean')
                 changes.push([path.join('.'), set(!value)])
             else if (typeof value === 'number' && path.length > 1 && (path[path.length - 1] === 'min' || path[path.length - 1] === 'max'))
-                changes.push([path.join('.'), set(RANGE_STEPS[path[0]].at(path[path.length - 1] === 'min' ? 1 : -2))])
+                // The next number inwards: the next step of a filter of steps, and of a typed range the next whole number.
+                changes.push([path.join('.'), set(path[path.length - 1] === 'min' ? value + 1 : value - 1)])
             else if (typeof value === 'number')
                 changes.push([path.join('.'), set(1)], [path.join('.'), set(2)])
             else if (typeof value === 'string')
@@ -141,10 +160,19 @@ describe('the view in the address', () => {
                 Object.keys(value).forEach(key => walk([...path, key], value[key]))
         }
         walk([], defaultQuery())
+        // What a filter of numbers holds beside its two ends is not in the form a first visit shows, so
+        // the walk does not come to it: a set of steps that is no run, and the flightless birds said the
+        // other way round than a range says them.
+        changes.push(
+            ['eggs.only', query => query.eggs = { min: 0, max: 6, only: [0, 6] }],
+            ['foodCost.only', query => query.foodCost = { min: 0, max: 2, only: [0, 2] }],
+            ['wingspan.flightless only', query => query.wingspan = { ...query.wingspan, flightless: 'only' }],
+            ['wingspan.flightless out', query => query.wingspan = { ...query.wingspan, flightless: 'out' }],
+        )
 
         // 1 text, 1 removed chip, 1 bonus, 3 habitats x 2, 3 kinds, rulings, 5 + 6 sets, 4 ranges x 2, 5 colours,
-        // 8 foods x 2, 6 nests, 2 beaks, Fan Art.
-        expect(changes.length).toBe(62)
+        // 8 foods x 2, 6 nests, 2 beaks, Fan Art; and 2 sets of steps and the flightless birds x 2.
+        expect(changes.length).toBe(66)
         const seen = new Set<string>()
         for (const [path, change] of changes) {
             const shown = view(change)
@@ -271,27 +299,110 @@ describe('the view in the address', () => {
         })
     })
 
-    describe('a number the slider does not have', () => {
-        const range = (search: string, field: 'eggs' | 'points' | 'wingspan' | 'foodCost') => fromParams(search, everything()).query[field]
+    // Eggs and food cost have a button for each number. A number an address names that has no button
+    // goes to the closest one that has, as it did while these were sliders.
+    describe('a number that has no step', () => {
+        const range = (search: string, field: 'eggs' | 'foodCost') => fromParams(search, everything()).query[field]
 
         it('past either end is held at that end', () => {
             expect(range('eggs=2-99', 'eggs')).toEqual({ min: 2, max: 6 })
             expect(range('eggs=7-9', 'eggs')).toEqual({ min: 6, max: 6 })
-            expect(range('points=77', 'points')).toEqual({ min: 9, max: 9 })
-            expect(range('wingspan=40-9000', 'wingspan')).toEqual({ min: 40, max: 500 })
             expect(range('cost=2-4', 'foodCost')).toEqual({ min: 2, max: 3 })
         })
 
-        it('between two ticks goes to the closest, and half-way between them outwards', () => {
-            expect(range('wingspan=60-70', 'wingspan')).toEqual({ min: 65, max: 75 })
-            expect(range('wingspan=45-200', 'wingspan')).toEqual({ min: 40, max: 100 })
-            expect(range('wingspan=45', 'wingspan')).toEqual({ min: 40, max: 50 })
+        it('between two steps goes to the closest, and half-way between them outwards', () => {
             expect(range('eggs=2.4-3.6', 'eggs')).toEqual({ min: 2, max: 4 })
+            expect(range('cost=0.5-1.2', 'foodCost')).toEqual({ min: 0, max: 1 })
         })
 
         it('reads a range written backwards', () => {
             expect(range('eggs=4-2', 'eggs')).toEqual({ min: 2, max: 4 })
             expect(address(fromParams('eggs=4-2', everything()))).toBe('eggs=2-4')
+        })
+    })
+
+    describe('a set of steps', () => {
+        const read = (search: string) => fromParams(search, everything()).query
+
+        it('is read from numbers and ranges between commas, in any order and given twice', () => {
+            expect(read('eggs=0,2,5').eggs).toEqual({ min: 0, max: 5, only: [0, 2, 5] })
+            expect(read('eggs=5,0,2,2').eggs).toEqual({ min: 0, max: 5, only: [0, 2, 5] })
+            expect(read('eggs=0-1,4').eggs).toEqual({ min: 0, max: 4, only: [0, 1, 4] })
+            expect(read('cost=3,0').foodCost).toEqual({ min: 0, max: 3, only: [0, 3] })
+        })
+
+        it('that is a whole run is the range it always was, however it is written', () => {
+            expect(read('eggs=2,3,4').eggs).toEqual({ min: 2, max: 4 })
+            expect(read('eggs=2-3,4').eggs).toEqual({ min: 2, max: 4 })
+            expect(address(fromParams('eggs=4,2,3', everything()))).toBe('eggs=2-4')
+            expect(address(fromParams('eggs=0,2,5', everything()))).toBe('eggs=0,2,5')
+        })
+
+        it('that holds every number says nothing', () => {
+            expect(address(fromParams('eggs=0,1,2,3,4,5,6&cost=0-1,2-3', everything()))).toBe('')
+        })
+
+        it('leaves out a part that cannot be read, and says nothing with no part that can', () => {
+            expect(read('eggs=1,many,3').eggs).toEqual({ min: 1, max: 3, only: [1, 3] })
+            expect(read('eggs=many,few').eggs).toEqual({ min: 0, max: 6 })
+        })
+    })
+
+    // Points and wingspan are typed. What an address says of them is read as it is written: no number
+    // goes to another, and the two keep their order. The site itself only ever wrote the numbers its
+    // sliders had, in their order, and those are read as they were.
+    describe('a typed range', () => {
+        const range = (search: string, field: 'points' | 'wingspan') => fromParams(search, everything()).query[field]
+
+        it('reads every range a slider could write as that range', () => {
+            const marks = [0, 30, 40, 50, 65, 75, 100, 500]
+            for (const min of marks) {
+                for (const max of marks.filter(mark => mark >= min)) {
+                    const written = min === max ? `${min}` : `${min}-${max}`
+                    expect(range(`wingspan=${written}`, 'wingspan')).withContext(written).toEqual({ min, max })
+                }
+            }
+            for (let min = 0; min <= 9; min++) {
+                for (let max = min; max <= 9; max++)
+                    expect(range(`points=${min === max ? min : `${min}-${max}`}`, 'points')).toEqual({ min, max })
+            }
+        })
+
+        it('takes a number that no card holds as it is', () => {
+            expect(range('points=77', 'points')).toEqual({ min: 77, max: 77 })
+            expect(range('wingspan=40-9000', 'wingspan')).toEqual({ min: 40, max: 9000 })
+            expect(range('wingspan=45', 'wingspan')).toEqual({ min: 45, max: 45 })
+            expect(range('wingspan=60.5-70', 'wingspan')).toEqual({ min: 60.5, max: 70 })
+            expect(range('points=-3-4', 'points')).toEqual({ min: -3, max: 4 })
+        })
+
+        it('keeps a number to three places and to a hundred thousand either way', () => {
+            expect(range('wingspan=1.23456-2', 'wingspan')).toEqual({ min: 1.235, max: 2 })
+            expect(range('points=1-99999999', 'points')).toEqual({ min: 1, max: 100000 })
+            expect(range('points=-99999999-5', 'points')).toEqual({ min: -100000, max: 5 })
+        })
+
+        it('keeps the order of two numbers: the first above the second fits no bird, a flightless one neither', () => {
+            expect(range('points=7-3', 'points')).toEqual({ min: 7, max: 3 })
+            expect(range('wingspan=50-30', 'wingspan')).toEqual({ min: 50, max: 30, flightless: 'out' })
+            expect(address(fromParams('wingspan=50-30,flightless', everything()))).toBe('wingspan=50-30')
+        })
+
+        it('reads the flightless birds alone, and out of a range, and nothing of them beside a range that keeps them', () => {
+            expect(range('wingspan=flightless', 'wingspan')).toEqual({ min: 0, max: 500, flightless: 'only' })
+            expect(range('wingspan=FLIGHTLESS', 'wingspan')).toEqual({ min: 0, max: 500, flightless: 'only' })
+            expect(range('wingspan=-flightless', 'wingspan')).toEqual({ min: 0, max: 500, flightless: 'out' })
+            expect(range('wingspan=31-40,-flightless', 'wingspan')).toEqual({ min: 31, max: 40, flightless: 'out' })
+            expect(range('wingspan=-flightless,31-40', 'wingspan')).toEqual({ min: 31, max: 40, flightless: 'out' })
+            // A range keeps those birds by itself, as it always did.
+            expect(range('wingspan=31-40,flightless', 'wingspan')).toEqual({ min: 31, max: 40 })
+            expect(address(fromParams('wingspan=31-40,flightless', everything()))).toBe('wingspan=31-40')
+            expect(address(fromParams('wingspan=0-500,flightless', everything()))).toBe('wingspan=flightless')
+        })
+
+        it('has no word for the flightless birds among the points', () => {
+            expect(range('points=flightless', 'points')).toEqual({ min: 0, max: 9 })
+            expect(range('points=3-5,-flightless', 'points')).toEqual({ min: 3, max: 5 })
         })
     })
 
@@ -367,25 +478,6 @@ describe('the view in the address', () => {
             expect(fromParams('lang=fr', everything())).toEqual(view(() => {}, 'fr'))
         })
 
-        // A visitor who has not answered the cookie question keeps nothing, so a language they picked is
-        // carried by the address: it is said there also where it is what the plain address would show.
-        it('says a language that only the address can hold, their own included', () => {
-            const carrying = (language: string, home = everything()): Home => ({ ...home, language, carried: language })
-
-            expect(address(view(() => {}, 'en'), carrying('en'))).toBe('lang=en')
-            expect(address(view(() => {}, 'de'), carrying('de'))).toBe('lang=de')
-            expect(address(view(query => query.fanArt = true, 'de'), carrying('de'))).toBe('fanart=on&lang=de')
-            expect(address(view(query => query.main = 'osprey', 'en'), carrying('en'))).toBe('find=osprey&lang=en')
-            // The sets are said beside it where they are not all on: such an address is complete in itself.
-            expect(address({ ...homeView(mine()), language: 'de' }, carrying('de', mine())))
-                .toBe('expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
-            // A view in another language than the carried one goes by the rules it always had.
-            expect(address(view(() => {}, 'en'), { ...everything(), carried: 'de' })).toBe('')
-            expect(address(view(() => {}, 'fr'), { ...everything(), carried: 'de' })).toBe('lang=fr')
-            // And it reads back as the same view.
-            expect(fromParams('lang=en', carrying('en'))).toEqual(view(() => {}, 'en'))
-        })
-
         it('finds the language an address names', () => {
             expect(languageIn('?find=owl&lang=de')).toBe('de')
             expect(languageIn('lang=JP')).toBe('ja')
@@ -424,6 +516,7 @@ describe('the view in the address', () => {
             'українська', '"quoted" \'text\'', '-forest', 'tab\there', '/card/5', '%20', '%E0%A4%A', '\u{1F426}', '<b>', '  ',
         ]
         const bonusIds = BonusCards.map(card => card.id)
+        const typed = [0, 1, 3, 5, 9, 30, 41.5, 100, 303, 500, 1000, -3, -0.25]
         const switches = (values: { [key: string]: boolean }, share: number) =>
             Object.keys(values).forEach(key => values[key] = chance(share))
         const sets = (home: Home, share: number) => {
@@ -465,12 +558,24 @@ describe('the view in the address', () => {
                 switches(query.nest, 0.6)
             if (chance(0.2))
                 switches(query.beak, 0.5)
-            for (const field of ['eggs', 'points', 'wingspan', 'foodCost'] as const) {
-                if (chance(0.25)) {
-                    const [a, b] = [pick(RANGE_STEPS[field]), pick(RANGE_STEPS[field])]
-                    query[field] = { min: Math.min(a, b), max: Math.max(a, b) }
-                }
+            for (const field of ['eggs', 'foodCost'] as const) {
+                // A set of steps: any of the numbers, as the form holds it.
+                if (chance(0.25))
+                    query[field] = stepsSet(RANGE_STEPS[field].filter(() => chance(0.5)), RANGE_STEPS[field])
             }
+            for (const field of ['points', 'wingspan'] as const) {
+                // A typed range: any two numbers, in either order, as they were typed.
+                if (chance(0.25))
+                    query[field] = { min: pick(typed), max: pick(typed) }
+            }
+            // The flightless birds, said the other way round: taken out of a range, or alone without one.
+            // A range whose first number is the higher takes them out by itself.
+            const { min, max } = query.wingspan
+            const said = next()
+            if (min > max || said < 0.1)
+                query.wingspan = { min, max, flightless: 'out' }
+            else if (min === 0 && max === 500 && said < 0.2)
+                query.wingspan = { min, max, flightless: 'only' }
             if (chance(0.25))
                 query.bonus = Array.from(new Set(Array.from({ length: 1 + Math.floor(next() * 4) }, () => pick(bonusIds))))
             query.fanArt = chance(0.15)
@@ -498,7 +603,7 @@ describe('the view in the address', () => {
                 // Written again, it is the same address: it does not change under the visitor.
                 expect(searchWithView(search, toParams(fromParams(search, home), home))).withContext(context).toBe(search)
                 // Nothing in it is left for the router, and the router reads the same values out of it.
-                expect(searchWithoutView(search)).withContext(context).toBe('')
+                expect(searchWithView(search, [])).withContext(context).toBe('')
                 expect(router.parse('/' + search).queryParams).withContext(context)
                     .toEqual(Object.fromEntries(params))
 
@@ -544,7 +649,7 @@ describe('the view in the address', () => {
                 // The address from before: the same view without the filter, and that view's address.
                 expect(fromParams(before, home)).withContext(context).toEqual(without)
                 expect(searchWithView(before, toParams(fromParams(before, home), home))).withContext(context).toBe(search)
-                expect(searchWithoutView(before)).withContext(context).toBe('')
+                expect(searchWithView(before, [])).withContext(context).toBe('')
 
                 if (shown.query.fanArt) {
                     asked++
@@ -563,15 +668,15 @@ describe('the view in the address', () => {
 
     describe('beside the parameters of others', () => {
         it('takes the view out of a query string and leaves the rest as it is written', () => {
-            expect(searchWithoutView('')).toBe('')
-            expect(searchWithoutView('?')).toBe('')
-            expect(searchWithoutView('?find=heron&nest=bowl')).toBe('')
-            expect(searchWithoutView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x')).toBe(
+            expect(searchWithView('', [])).toBe('')
+            expect(searchWithView('?', [])).toBe('')
+            expect(searchWithView('?find=heron&nest=bowl', [])).toBe('')
+            expect(searchWithView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x', [])).toBe(
                 '?utm_source=news+letter&utm_medium=e%2Dmail&x')
-            expect(searchWithoutView('?fbclid=AbC&lang=de')).toBe('?fbclid=AbC')
+            expect(searchWithView('?fbclid=AbC&lang=de', [])).toBe('?fbclid=AbC')
             // A name is a name however it is encoded.
-            expect(searchWithoutView('?%66ind=heron&n%65st=bowl&a=1')).toBe('?a=1')
-            expect(searchWithoutView('?%=1&%E0%A4%A=2&find=3')).toBe('?%=1&%E0%A4%A=2')
+            expect(searchWithView('?%66ind=heron&n%65st=bowl&a=1', [])).toBe('?a=1')
+            expect(searchWithView('?%=1&%E0%A4%A=2&find=3', [])).toBe('?%=1&%E0%A4%A=2')
         })
 
         it('puts the view after them', () => {
@@ -592,12 +697,12 @@ describe('the view in the address', () => {
         })
 
         // The question of the rules question page: no part of a view, and one of the site's names all the
-        // same, so that it is taken out of whatever is shown to another script wherever the view is.
+        // same, so that the router never sees it and it is written where the view is.
         it('owns the name of the rules question, which no view writes or reads', () => {
             expect(QUESTION).toBe('ask')
-            expect(searchWithoutView('?ask=Can+I+look+through+the+discard+pile%3F')).toBe('')
-            expect(searchWithoutView('?utm_source=x&ask=pink%20power&find=heron')).toBe('?utm_source=x')
-            expect(searchWithoutView('?%61sk=pink')).toBe('')
+            expect(searchWithView('?ask=Can+I+look+through+the+discard+pile%3F', [])).toBe('')
+            expect(searchWithView('?utm_source=x&ask=pink%20power&find=heron', [])).toBe('?utm_source=x')
+            expect(searchWithView('?%61sk=pink', [])).toBe('')
 
             const asked = fromParams('?ask=heron&nest=bowl', everything())
             expect(asked).toEqual(fromParams('?nest=bowl', everything()))
@@ -614,10 +719,10 @@ describe('the view in the address', () => {
             expect(questionIn('?q=pink+power&query=pink&search=pink')).toBe('')
         })
 
-        // Google's tag, where the Analytics property has "Site search" switched on, looks in the address bar
-        // itself for these five names and sends the value it finds as the visitor's search term, whatever
-        // page address the site gave it. So the view may not use one of them, for the search text or for
-        // anything else; a link that carries one is not read, and the parameter stays as it was written.
+        // A tag that reads the address bar for a site search goes by these five names (Google's does, where
+        // a property has "Site search" switched on) and sends the value it finds as the visitor's search
+        // term. The site loads no such tag. The view uses none of the names all the same, for the search
+        // text or for anything else; a link that carries one is not read, and the parameter stays as it was written.
         const GOOGLE_READS_AS_A_SEARCH = ['q', 's', 'search', 'query', 'keyword']
 
         it('owns no name that Google\'s tag reads from the address bar as a site search', () => {
@@ -642,7 +747,7 @@ describe('the view in the address', () => {
                 const bowlNests = view(query => Object.keys(query.nest).forEach(nest => query.nest[nest] = nest === 'bowl'))
 
                 expect(fromParams(search, everything())).toEqual(bowlNests)
-                expect(searchWithoutView(search)).toBe(`?${name}=heron`)
+                expect(searchWithView(search, [])).toBe(`?${name}=heron`)
                 expect(searchWithView(search, toParams(fromParams(search, everything()), everything()))).toBe(search)
             })
         })
@@ -753,9 +858,9 @@ describe('the view in the address', () => {
             expect(fromParams('fanart=maybe&nest=bowl', everything())).toEqual(fromParams('nest=bowl', everything()))
         })
 
-        it('still owns the name, so that it is taken out of an address and kept from another script', () => {
+        it('still owns the name, so that it is taken out of an address', () => {
             expect([...VIEW_PARAMS]).toContain('fanart')
-            expect(searchWithoutView('?utm_source=x&fanart=on')).toBe('?utm_source=x')
+            expect(searchWithView('?utm_source=x&fanart=on', [])).toBe('?utm_source=x')
             expect(searchWithView('?fanart=on&utm_source=x&find=owl', toParams(fromParams('?fanart=on&utm_source=x&find=owl', everything()),
                 everything()))).toBe('?utm_source=x&find=owl')
         })
