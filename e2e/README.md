@@ -2880,7 +2880,7 @@ nothing reaches the scan's host.
 In each of the site's other languages (the test counts eleven in `i18n/languages.json`),
 at both sizes,
 for a visitor who chose the silhouettes,
-the Greater Roadrunner's page (the longest credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
+the Greater Roadrunner's page (a long credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
 the credit's lines must read as the language file has them,
 a line the language has no words for must say that it is English and no other line may,
 nothing may be wider than the plate's column,
@@ -3254,6 +3254,28 @@ from two it has to be the larger picture,
 where the plate has one;
 and the bird has to be on the same place of the same sheet in all six prints,
 to a point.
+One kind of plate may lie on another sheet from the two screens.
+A plate that these tests serve as upscaled has a line more in its credit on the screen with two device pixels,
+"Upscaled for Wingsearch",
+and the plate with its credit is one thing that no sheet ends in.
+Where that line no longer fits into what is left of a sheet, the two begin the next sheet.
+Such a plate is held to one place of one sheet in the three prints from each screen,
+to beginning the sheet after the other screen's with its frame at that sheet's top,
+and to being as far from the sheet's sides and as tall from both.
+The Purple Finch's page (card 591) is such a page: from two device pixels its plate begins the fourth sheet, and from one it stands on the third.
+It is not one of the printed pages.
+Which pages are printed follows the list of the birds that have the part about the bird and a plate,
+so no printed page need be such a page:
+of the fourteen that were printed on 13 Dec 2026 one is served as upscaled,
+the Acadian Flycatcher's (card 573),
+and its plate begins the fourth sheet from both screens.
+So a test of its own tries the rule for the six prints of a page on made-up places:
+all six on one place,
+which is held for every plate,
+the three from the screen with the line at the top of the next sheet,
+which is held for a plate that is served as upscaled and refused for any other,
+and each thing such a plate is held to,
+missed one at a time.
 The plate has to be whole on one sheet with its credit under it:
 its picture drawn once (a picture across the end of a sheet is drawn on both sheets),
 its frame,
