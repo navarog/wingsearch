@@ -170,8 +170,10 @@ test('the link is in the shell\'s template only where the flag says so, and in n
   assert.doesNotMatch(rest, /<app-ruling-finder/, 'the link or the page itself is drawn outside the flag\'s `@if`')
   assert.doesNotMatch(rest, /(routerLink|href|applink)\]?="[^"]*\brulings\b/,
     'the shell writes a link to the page\'s address outside the flag\'s `@if`')
-  assert.match(rest, /<app-site-band>\s*<app-daily-link><\/app-daily-link>\s*<\/app-site-band>/,
+  // The band is drawn once, above the list and above the puzzle alike, and is told which of the two the page is.
+  assert.match(rest, /<app-site-band \[puzzle\]="onDaily\(\)">\s*<app-daily-link \[current\]="onDaily\(\)"><\/app-daily-link>\s*<\/app-site-band>/,
     'the puzzle\'s link is the one door the shell hands the band without the flag')
+  assert.equal(rest.split('<app-site-band').length - 1, 1, 'the shell draws the band once')
 
   // No other template draws the link or writes a link to the page's address.
   const templates = filesUnder('src/app').filter(file => file.endsWith('.html') && file !== SHELL)

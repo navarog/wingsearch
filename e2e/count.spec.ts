@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { GOOGLE, test, expect, searchBox, tiles, openFilters, pressesMissed, firstPage } from './fixtures'
+import { cardsDoor } from './daily'
 import { fromOwnServer } from './own-server'
 import { device } from './device'
 import {
@@ -202,7 +203,7 @@ test.describe('what is sent', () => {
     // Birdle's own line goes to the visits address, with a views address too, and before the view.
     await expect.poll(told.plain).toEqual([...soFar, puzzle, view('birdle')])
     await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await expect(tiles(page).first()).toBeVisible()
     await expect.poll(told.plain).toEqual([...soFar, puzzle, view('birdle'), view('list')])
     // Birdle a second time is a view, and no second line of its own.
@@ -215,7 +216,8 @@ test.describe('what is sent', () => {
     // The controls that were pressed on the way, each once though two tiles were pressed: to the visits
     // address. While the site has the rules question page, the link to it and the link to a card
     // under one of its results are two of them.
-    // The way back from Birdle to the list is a control with a name of its own (count-met.spec.ts holds it).
+    // The way back from Birdle to the list, the band's door "Cards" pressed there, is a control with a name
+    // of its own (count-met.spec.ts holds it): the door says another name on the list.
     expect(told.controls()).toEqual(['card-opened-bird', ...(RULES_PAGE ? ['rules-link', 'card-link'] : []), 'birdle-link', 'birdle-to-list'])
     // And the screens that were drawn, each once however often: to the visits address too, and none to the views address.
     expect(told.views().filter(name => !/^view-(no-)?bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', ...(RULES_PAGE ? ['view-rulings'] : [])])
@@ -275,7 +277,7 @@ test.describe('what is sent', () => {
     await expect.poll(told.uses).toEqual(['language-shown-en'])
     // To the list and back to Birdle, a card over the list, Birdle again: nothing more.
     await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await expect(tiles(page).first()).toBeVisible()
     await page.goBack()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
@@ -381,7 +383,7 @@ test.describe(`the build as it is (${STATE})`, () => {
     }
     await expect(page.locator('app-daily-reveal .result')).toBeVisible()
     // Back to the list and to Birdle once more: its own line is not sent a second time.
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await expect(tiles(page).first()).toBeVisible()
     await page.goBack()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')

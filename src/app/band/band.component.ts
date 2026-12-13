@@ -79,7 +79,8 @@ export class BandComponent {
    * has gone anywhere.
    */
   toCards() {
-    this.count.used(this.puzzle() ? 'birdle-to-list' : 'cards-link')
+    const onPuzzle = this.puzzle()
+    this.count.used(onPuzzle ? 'birdle-to-list' : 'cards-link')
     this.toTop()
   }
 }

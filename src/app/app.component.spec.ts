@@ -85,7 +85,10 @@ describe('AppComponent', () => {
     fixture.detectChanges()
     const compiled: HTMLElement = fixture.nativeElement
 
-    expect(Array.from(compiled.children, part => part.tagName.toLowerCase())).toEqual(['app-site-band', 'app-search', 'footer'])
+    // The band stands in the box of the page's first screen, which on the list holds nothing else.
+    expect(Array.from(compiled.children, part => part.tagName.toLowerCase())).toEqual(['div', 'app-search', 'footer'])
+    expect(Array.from(compiled.querySelector('.first-screen').children, part => part.tagName.toLowerCase())).toEqual(['app-site-band'])
+    expect(compiled.querySelector('.first-screen').classList.contains('of-puzzle')).toBe(false)
     expect(compiled.querySelectorAll('app-display').length).toBe(1)
     expect(compiled.querySelector('app-search > app-display')).toBeTruthy()
   })
@@ -173,8 +176,9 @@ describe('AppComponent', () => {
     })
   })
 
-  // Birdle, the daily puzzle, is a page of its own at /birdle: the shell shows it in place of the band,
-  // the search form and the list, and fetches its code when the address first asks for it.
+  // Birdle, the daily puzzle, is a page of its own at /birdle: the shell shows it in place of the
+  // search form and the list, under the band it draws above both, and fetches its code when the
+  // address first asks for it.
   describe('the daily puzzle', () => {
     let router: Router
     let load: jasmine.Spy
@@ -194,23 +198,35 @@ describe('AppComponent', () => {
       expect(component.onDaily()).toBe(false)
       expect(load).not.toHaveBeenCalled()
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
-      // The way to the puzzle is a door of the band.
+      // The way to the puzzle is a door of the band, which is told that the page is not the puzzle's.
       expect(fixture.nativeElement.querySelector('app-site-band > app-daily-link')).toBeTruthy()
       expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(1)
-      expect(fixture.nativeElement.querySelector('.daily-wait')).toBeNull()
+      expect(fixture.nativeElement.querySelector('app-site-band').puzzle).toBe(false)
+      expect(fixture.nativeElement.querySelector('app-daily-link').current).toBe(false)
+      expect(fixture.nativeElement.querySelector('.daily-wait, .puzzle-room')).toBeNull()
     })
 
-    it('takes the place of the band, the search form and the list at /birdle, with its own tab title', async () => {
+    it('takes the place of the search form and the list at /birdle, under the band, with its own tab title', async () => {
+      const band = fixture.nativeElement.querySelector('app-site-band')
       await router.navigateByUrl('/birdle')
       fixture.detectChanges()
       expect(component.onDaily()).toBe(true)
       expect(load).toHaveBeenCalledTimes(1)
-      expect(fixture.nativeElement.querySelector('app-site-band')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-search')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-display')).toBeNull()
-      expect(fixture.nativeElement.querySelector('app-daily-link')).toBeNull()
-      expect(fixture.nativeElement.querySelector('.daily-wait')).toBeTruthy()
-      expect(fixture.nativeElement.querySelector('footer')).toBeTruthy()
+      // The band is the one the list had, with its doors: it is drawn once, above either page, and
+      // the band and Birdle's door are told that the page is the puzzle's.
+      expect(fixture.nativeElement.querySelectorAll('app-site-band').length).toBe(1)
+      expect(fixture.nativeElement.querySelector('app-site-band')).toBe(band)
+      expect(fixture.nativeElement.querySelectorAll('app-site-band > app-daily-link').length).toBe(1)
+      expect(band.puzzle).toBe(true)
+      expect(fixture.nativeElement.querySelector('app-daily-link').current).toBe(true)
+      // The page's first screen is the band and the puzzle's room under it; the footer follows.
+      const screen: HTMLElement = fixture.nativeElement.querySelector('.first-screen')
+      expect(screen.classList.contains('of-puzzle')).toBe(true)
+      expect(Array.from(screen.children, part => part.className || part.tagName.toLowerCase())).toEqual(['app-site-band', 'puzzle-room'])
+      expect(fixture.nativeElement.querySelector('.puzzle-room > .daily-wait')).toBeTruthy()
+      expect(Array.from(fixture.nativeElement.children as HTMLCollection, part => part.tagName.toLowerCase())).toEqual(['div', 'footer'])
       expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
     })
 
@@ -220,6 +236,9 @@ describe('AppComponent', () => {
       fixture.detectChanges()
       expect(component.onDaily()).toBe(false)
       expect(fixture.nativeElement.querySelector('app-site-band')).toBeTruthy()
+      expect(fixture.nativeElement.querySelector('app-site-band').puzzle).toBe(false)
+      expect(fixture.nativeElement.querySelector('.first-screen').classList.contains('of-puzzle')).toBe(false)
+      expect(fixture.nativeElement.querySelector('.puzzle-room')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
       expect(fixture.nativeElement.querySelector('app-display')).toBeTruthy()
       expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
@@ -280,6 +299,9 @@ describe('AppComponent, started at an address', () => {
     expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
     expect(load).toHaveBeenCalledTimes(1)
     expect(fixture.nativeElement.querySelector('app-search')).toBeNull()
+    // The band is told at once that the page is the puzzle's: the router has said nothing yet.
+    expect(fixture.nativeElement.querySelector('app-site-band').puzzle).toBe(true)
+    expect(fixture.nativeElement.querySelector('app-daily-link').current).toBe(true)
   })
 
   it('leaves the title it was served with at a card\'s address, and fetches nothing of the puzzle', () => {
@@ -702,7 +724,8 @@ describe('AppComponent with the search form drawn', () => {
     expect(page.querySelectorAll('app-display').length).toBe(1)
     expect(list().parentElement).toBe(results)
     expect(results.lastElementChild).toBe(list())
-    expect(Array.from(page.children, part => part.tagName.toLowerCase())).toEqual(['app-site-band', 'app-search', 'footer'])
+    expect(Array.from(page.children, part => part.tagName.toLowerCase())).toEqual(['div', 'app-search', 'footer'])
+    expect(page.querySelector('.first-screen > app-site-band')).toBeTruthy()
     // In the box above the list the form has its own row and nothing of the shell's.
     const above = results.querySelector(':scope > .below-panel')
     expect(Array.from(above.children, part => part.tagName.toLowerCase())).toEqual(['app-understood'])

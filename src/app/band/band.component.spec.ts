@@ -1,4 +1,4 @@
-import { Component, NO_ERRORS_SCHEMA } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { Dialog } from '@angular/cdk/dialog'
 import { RouterTestingModule } from '@angular/router/testing'
@@ -6,6 +6,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { NEVER, of } from 'rxjs'
 import { CountDirective } from '../count.directive'
 import { CountService } from '../count.service'
+import { DailyLinkComponent } from '../daily/daily-link.component'
 import { RulingFinderLinkComponent } from '../ruling-finder/ruling-finder-link.component'
 import { RULINGS_PATH } from '../store/router'
 import { tryRulesPage } from '../store/rules-page'
@@ -14,9 +15,9 @@ import { ViewAddressService } from '../view-address.service'
 import { WORDS } from '../words.directive'
 import { BAND_LOGO, BandComponent, SITE_NAME } from './band.component'
 
-// The band at the head of the list's page: the site's name with what the site is, which together
-// are one link to the list, the logo's bird, and the doors to the parts of the site. The first
-// door, "Cards", is the band's own; the others are handed in by the page's shell.
+// The band at the head of the page, the list's and Birdle's alike: the site's name with what the
+// site is, which together are one link to the list, the logo's bird, and the doors to the parts of
+// the site. The first door, "Cards", is the band's own; the others are handed in by the page's shell.
 
 /** The page's shell around the band: it hands in two doors, as the shell hands in its own. */
 @Component({
@@ -35,6 +36,15 @@ class ShellComponent {}
   template: '<app-site-band><app-ruling-finder-link></app-ruling-finder-link></app-site-band>',
 })
 class ShellWithRulesComponent {}
+
+/** The shell as it draws the band above the list and above Birdle: it says which page it is, to the band and to Birdle's door. */
+@Component({
+  standalone: false,
+  template: '<app-site-band [puzzle]="puzzle()"><app-daily-link [current]="puzzle()"></app-daily-link></app-site-band>',
+})
+class ShellWithPuzzleComponent {
+  readonly puzzle = signal(false)
+}
 
 describe('BandComponent', () => {
   let fixture: ComponentFixture<unknown>
@@ -63,11 +73,12 @@ describe('BandComponent', () => {
   }
 
   /** The band, drawn by a shell at the router's address `url`. */
-  function draw(url = '/', shell: typeof ShellComponent | typeof ShellWithRulesComponent = ShellComponent) {
+  function draw(url = '/', shell: typeof ShellComponent | typeof ShellWithRulesComponent | typeof ShellWithPuzzleComponent = ShellComponent) {
     used = jasmine.createSpy('used')
     TestBed.configureTestingModule({
       imports: [RouterTestingModule, CountDirective],
-      declarations: [BandComponent, ShellComponent, ShellWithRulesComponent, RulingFinderLinkComponent, ...WORDS],
+      declarations: [BandComponent, ShellComponent, ShellWithRulesComponent, ShellWithPuzzleComponent, RulingFinderLinkComponent,
+        DailyLinkComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: state(url) }),
         TranslatePipe,
@@ -195,6 +206,107 @@ describe('BandComponent', () => {
       draw(`/${RULINGS_PATH}?ask=pink%20power`)
 
       expect(cards().getAttribute('aria-current')).toBe('page')
+    })
+  })
+
+  // The shell draws the one band above Birdle as above the list, and says which of the two the
+  // page is. Above Birdle the door of the page a visitor is on is Birdle's, the band ends under
+  // its doors, and the door "Cards" is the way back to the list: the count is told the name that
+  // way always had.
+  describe('above Birdle', () => {
+    const birdle = () => one<HTMLAnchorElement>('nav.doors > app-daily-link > a')
+    const press = () => new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
+    /** The shell says that the page is Birdle's, or the list's again. */
+    const onPuzzle = (puzzle: boolean) => {
+      (fixture.componentInstance as ShellWithPuzzleComponent).puzzle.set(puzzle)
+      fixture.detectChanges()
+    }
+
+    beforeEach(() => draw('/', ShellWithPuzzleComponent))
+
+    it('says that Birdle\'s door is the page a visitor is on, and that "Cards" is not: one door alone, on either page', () => {
+      expect(cards().getAttribute('aria-current')).toBe('page')
+      expect(birdle().hasAttribute('aria-current')).toBe(false)
+      expect(band.querySelectorAll('[aria-current]').length).toBe(1)
+
+      onPuzzle(true)
+      expect(birdle().getAttribute('aria-current')).toBe('page')
+      expect(cards().hasAttribute('aria-current')).toBe(false)
+      expect(band.querySelectorAll('[aria-current]').length).toBe(1)
+
+      onPuzzle(false)
+      expect(cards().getAttribute('aria-current')).toBe('page')
+      expect(birdle().hasAttribute('aria-current')).toBe(false)
+    })
+
+    it('goes by what the shell says and not by where the router is, which a page that opens on Birdle has not said yet', () => {
+      show({ ...state(), router: undefined })
+      onPuzzle(true)
+
+      expect(birdle().getAttribute('aria-current')).toBe('page')
+      expect(cards().hasAttribute('aria-current')).toBe(false)
+    })
+
+    it('is the same band with the same doors in the same order, which ends under its doors there and not above the list', () => {
+      const header = one('header.band')
+      const doors = () => Array.from(one('.doors').children, door => door.tagName.toLowerCase())
+      expect(doors()).toEqual(['a', 'app-daily-link'])
+      expect(header.classList.contains('ends')).toBe(false)
+
+      onPuzzle(true)
+      expect(one('header.band')).toBe(header)
+      expect(doors()).toEqual(['a', 'app-daily-link'])
+      expect(header.classList.contains('ends')).toBe(true)
+      expect(cards().getAttribute('href')).toBe('/')
+      expect(birdle().getAttribute('href')).toBe('/birdle')
+
+      onPuzzle(false)
+      expect(header.classList.contains('ends')).toBe(false)
+    })
+
+    it('hands the count the name of the way back to the list for "Cards", once, and the name of the door on the list', () => {
+      onPuzzle(true)
+      expect(handed()).toEqual([])
+
+      cards().dispatchEvent(press())
+      expect(handed()).toEqual([['birdle-to-list']])
+
+      onPuzzle(false)
+      expect(handed()).toEqual([])
+      cards().dispatchEvent(press())
+      expect(handed()).toEqual([['cards-link']])
+    })
+
+    it('hands the count the same name for the site\'s name and for Birdle\'s door on either page', () => {
+      for (const puzzle of [true, false]) {
+        onPuzzle(puzzle)
+        home().dispatchEvent(press())
+        expect(handed()).toEqual([['home-link']])
+        birdle().dispatchEvent(press())
+        expect(handed()).toEqual([['birdle-link']])
+      }
+    })
+
+    // On Birdle the router is at the door's address already, so a press moves nothing in the
+    // address: it brings the page to its top, as "Cards" does on the list. On the list the router
+    // goes to the puzzle, and the page is not moved under the press.
+    it('brings the page to its top when Birdle\'s door is pressed on Birdle, and not when it is pressed on the list', () => {
+      const pressed = press()
+      birdle().dispatchEvent(pressed)
+      expect(scrollTo).not.toHaveBeenCalled()
+      // The router follows the link: the browser loads no page for it.
+      expect(pressed.defaultPrevented).toBe(true)
+
+      onPuzzle(true)
+      birdle().dispatchEvent(press())
+      expect(scrollTo.calls.allArgs()).toEqual([[0, 0]])
+    })
+
+    it('says Birdle\'s name, what the puzzle is and "Play" in its door on either page', () => {
+      for (const puzzle of [false, true]) {
+        onPuzzle(puzzle)
+        expect(birdle().textContent.replace(/\s+/g, ' ').trim()).toBe('Birdle Guess today\'s bird Play')
+      }
     })
   })
 
