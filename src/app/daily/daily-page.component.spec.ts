@@ -185,6 +185,26 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.count').textContent).toBe('Guess 1 of 8')
   })
 
+  // The band at the page's head stands above the puzzle as above the list, and its door "Cards" is
+  // the way to the list. The puzzle's page has no link of its own: its head is the name with its
+  // line and the two buttons that open a sheet, and the page holds the one heading of its rank.
+  it('has no way to the list of its own: its head is its name with the line under it and the two buttons that open a sheet', () => {
+    open()
+    start()
+    const head = element.querySelector('main.daily > header.head')
+    expect(Array.from(head.children, part => part.className)).toEqual(['title', 'tools'])
+    expect(Array.from(head.querySelector('.title').children, part => part.tagName.toLowerCase())).toEqual(['h1', 'div'])
+    expect(Array.from(head.querySelectorAll('.tools > *'), part => `${part.tagName.toLowerCase()}.${part.className}`))
+      .toEqual(['button.open-help', 'button.open-stats'])
+    expect(element.querySelectorAll('a').length).toBe(0)
+    expect(element.querySelectorAll('h1').length).toBe(1)
+    expect(element.querySelectorAll('main').length).toBe(1)
+    // And nothing of the page tells the count of a way back: the band's door does.
+    guess(wrong(1)[0])
+    expect(element.querySelectorAll('a').length).toBe(0)
+    expect(controls).toEqual([])
+  })
+
   it('explains itself to a visitor who has not played here, and not again once they have', () => {
     open()
     const sheet = element.querySelector<HTMLDialogElement>('app-daily-help dialog')

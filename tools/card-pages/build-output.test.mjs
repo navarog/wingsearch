@@ -114,7 +114,10 @@ test('the daily puzzle has a page of its own, with its own title, address and de
   assert.equal(unescape(first(daily, /<title>([^<]*)<\/title>/)), DAILY_TITLE)
   assert.ok(daily.includes(`<link rel="canonical" href="${DAILY_URL}">`), 'canonical')
   assert.ok(daily.includes(`<meta property="og:url" content="${DAILY_URL}">`), 'og:url')
-  assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  // The page begins with a block in the band's place, which says nothing and is kept from a screen
+  // reader, and then its summary (e2e/look-birdle.spec.ts holds where each stands in a browser).
+  assert.match(daily,
+    /<app-root>\s*<div class="band-room" aria-hidden="true"><\/div>\s*<article class="card-summary daily-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
   assert.equal(unescape(first(daily, /<meta property="og:title" content="([^"]*)">/)), DAILY_TITLE)
   // The address is /birdle. Nothing is kept for /daily, where the puzzle was while it was being
   // built: without a file, Pages answers that address from 404.html, as any address the site
@@ -264,6 +267,21 @@ function jpegSize(buffer) {
   }
   return null
 }
+
+// No stylesheet draws the painted flycatcher any more, so the build has no copy of it among the
+// stylesheets' pictures and the service worker fetches it for nobody ahead of time. The file itself
+// still ships under assets/, as every file of that folder does, where nothing asks for it: the
+// worker's lazy group names it and keeps it only once a request for it has passed through.
+test('the painted flycatcher is drawn by no stylesheet: media/ has no copy of it and no list the service worker fetches by itself names it', () => {
+  const ngsw = JSON.parse(read('ngsw.json'))
+  assert.deepEqual(readdirSync(join(dist, 'media')).filter(name => /flycatcher/.test(name)), [], 'copies of the painting among the stylesheets\' pictures')
+  for (const name of readdirSync(dist).filter(name => /\.css$/.test(name)))
+    assert.doesNotMatch(read(name), /flycatcher\.webp/, `${name} draws the painting`)
+  const ahead = ngsw.assetGroups.filter(group => group.installMode === 'prefetch')
+  assert.ok(ahead.length >= 2, 'the groups that the worker fetches by itself were read')
+  for (const group of ahead)
+    assert.deepEqual([...group.urls, ...(group.patterns ?? [])].filter(url => /flycatcher/.test(url)), [], `the group ${group.name}, which the worker fetches by itself`)
+})
 
 test('every card page names its own preview picture, and the home page keeps the site picture', () => {
   for (const { card, html } of pages) {

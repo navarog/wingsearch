@@ -1,90 +1,127 @@
-// What the puzzle's parts share: its colours and the look of a button.
-// The colours of the five tile states. Each pair is a band and the text on it; the measured
-// contrast of every pair is in the pull request that added the page (all at least 4.5:1).
-$hit: #2e7d32;
-$hit-face: #e3f1e4;
-$near: #f6b100;
-$near-face: #fdf3d3;
-$miss: #5f6368;
-$miss-face: #ececec;
-$ink: #1f1f1f;
-$quiet: #555555;
-$link: #2a5d14;
-$paper: #f5f6f1;
-$line: #c9cbc2;
+// What the puzzle's parts share: the colours of the tile states, and the look of a button, of a
+// panel and of a sheet. Every colour, face, type size, corner and shadow of the puzzle's page is a
+// token of the site's look (src/_tokens.scss), but for the stripes and the squares below.
 
+// ---- The colours of the tile states: the only colours the puzzle names for itself ----
+// A state is a band with the mark of the comparison on it, and a face with the guessed bird's value
+// on it. The three kinds of state are in the look's own colours: the accent for the same, the warm
+// colour for close or in part, and the faintest ink for no match, each with the colour the look
+// has for what is written on it. Each mark on its band, on a stripe of it too, and the page's ink
+// on each face is 4.5 to 1 or more, and each edge 3 to 1 or more on its face and on the page's
+// surface. A state is told by its mark, its edge and its stripes as well, never by its colour alone.
+$hit: var(--ws-accent);
+$hit-face: var(--ws-accent-soft);
+// The mark on the band of the same.
+$on-hit: var(--ws-on-accent);
+$near: var(--ws-warm);
+$near-face: var(--ws-warm-soft);
+// The mark on a warm band.
+$on-near: var(--ws-on-warm);
+// The dashed edge of a tile that is partly right or close: the warm colour of its band is too light for an edge.
+$near-edge: var(--ws-warm-ink);
+$miss: var(--ws-ink-3);
+$miss-face: var(--ws-sunken);
+// The mark on the band of no match.
+$on-miss: var(--ws-surface);
+// The stripes of a warm band, so that it is told from the band of the same without its colour:
+// a tenth of black over the band. The look has no colour for a pattern.
+$band-stripe: rgba(0, 0, 0, 0.1);
+// The squares of a shared result as they are drawn under a finished game: the colours of the three
+// squares the shared text is made of, which are a device's own and not the look's.
+$square-hit: #3aa23f;
+$square-near: #f6c400;
+$square-miss: #2b2b2b;
+// ---- No colour is written out below this line, or in any other file of the puzzle ----
+
+// The ring of the keyboard, as the rest of the site draws it.
+@mixin ring($offset: 2px) {
+    outline: 3px solid var(--ws-focus);
+    outline-offset: $offset;
+}
+
+// The site's quiet pill: a button that is not the page's main one.
 @mixin button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    min-height: 40px;
-    padding: 0 16px;
-    border: 1px solid $line;
-    border-radius: 20px;
-    background-color: #ffffff;
-    color: $ink;
-    font: inherit;
-    font-size: 15px;
-    line-height: 20px;
+    gap: var(--ws-s2);
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0 var(--ws-s4);
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-pill);
+    background: var(--ws-surface);
+    color: var(--ws-ink);
+    font: 600 var(--ws-t-small)/1.1 var(--ws-f-text);
+    letter-spacing: normal;
     text-decoration: none;
     cursor: pointer;
 
-    &:hover {
-        background-color: $paper;
+    // Under a pointer that can rest over it, and not after a finger's tap, which leaves the
+    // button "under the pointer" until the next tap elsewhere.
+    @media (hover: hover) {
+        &:hover {
+            background: var(--ws-sunken);
+        }
     }
 
     &:focus-visible {
-        outline: 3px solid #0b57d0;
-        outline-offset: 2px;
+        @include ring;
     }
 
     &[disabled] {
-        color: #6b6b6b;
+        border-color: var(--ws-ink-3);
+        background: var(--ws-sunken);
+        color: var(--ws-ink-3);
         cursor: default;
     }
 }
 
+// The main button of a part: filled with the look's accent.
 @mixin button-main {
     @include button;
-    border-color: $link;
-    background-color: $link;
-    color: #ffffff;
-    font-weight: 500;
+    border-color: var(--ws-accent);
+    background: var(--ws-accent);
+    color: var(--ws-on-accent);
 
-    &:hover {
-        background-color: #1f480e;
+    @media (hover: hover) {
+        &:hover {
+            border-color: var(--ws-ink);
+            background: var(--ws-ink);
+        }
     }
 }
 
+// A panel of the page: on the look's surface, with its edge and its corners, and no shadow.
 @mixin panel {
-    border-radius: 10px;
-    background-color: rgba(255, 255, 255, 0.94);
-    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    box-sizing: border-box;
+    border: 2px solid var(--ws-edge);
+    border-radius: var(--ws-r-panel);
+    background: var(--ws-surface);
+    color: var(--ws-ink);
 }
 
+// A sheet over the page: a panel with the look's shadow, over the look's scrim.
 @mixin sheet {
-    box-sizing: border-box;
-    width: calc(100% - 24px);
+    @include panel;
+    width: calc(100% - var(--ws-s5));
     max-width: 520px;
-    max-height: calc(100% - 24px);
-    padding: 20px;
-    border: none;
-    border-radius: 12px;
-    background-color: #ffffff;
-    color: $ink;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 16px;
-    line-height: 24px;
-    box-shadow: 0 11px 15px -7px rgba(0, 0, 0, .2), 0 24px 38px 3px rgba(0, 0, 0, .14);
+    max-height: calc(100% - var(--ws-s5));
+    padding: var(--ws-s5);
+    font: 400 var(--ws-t-body)/1.45 var(--ws-f-text);
+    // The scrim behind the sheet is the sheet's own second shadow, as wide as any window. A browser
+    // from before 2024 hands the backdrop no custom property of the page, so a token read there
+    // would be no colour at all.
+    box-shadow: var(--ws-shadow-drop), 0 0 0 100vmax var(--ws-scrim);
 
     &::backdrop {
-        background-color: rgba(0, 0, 0, 0.5);
+        background: none;
     }
 
     h2 {
-        margin: 0 0 12px;
-        font: normal 34px/36px CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-        letter-spacing: 0;
+        margin: 0 0 var(--ws-s3);
+        font: 400 var(--ws-t-h2)/1 var(--ws-f-head);
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
     }
 }

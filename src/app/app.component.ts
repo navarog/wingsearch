@@ -74,11 +74,18 @@ export class AppComponent implements OnInit {
     // An address the app has no page for shows the list: the count is told that there was one, and never which.
     if (!knownAddress(opened))
       this.count.met('address-unknown')
+    // The page the router is at, without what follows its path. What lies over a card's page at the
+    // card's address with something after it (the place that says what a hand-made picture is asked
+    // to be) is no other page: the card never left, so going there and back is no view of a card.
+    let at: string | null = null
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed())
       .subscribe((event: NavigationEnd) => {
         this.showDaily(isDailyUrl(event.urlAfterRedirects))
-        this.count.page(pageKind(event.urlAfterRedirects))
+        const path = event.urlAfterRedirects.replace(/[?#].*$/s, '')
+        if (path !== at)
+          this.count.page(pageKind(event.urlAfterRedirects))
+        at = path
         this.count.drawn(pageKind(event.urlAfterRedirects), cardNumber(event.urlAfterRedirects))
         if (!knownAddress(event.urlAfterRedirects))
           this.count.met('address-unknown')
