@@ -98,8 +98,8 @@ test('every hand decision names a card and gives a reason', () => {
 
 test('a bird with no confident species gets no links at all', () => {
   const unmapped = Object.entries(matched).filter(([, m]) => !m.code).map(([sci]) => sci)
-  // Australasian Pipit, Olive-backed Sunbird, Rufous-naped Wren: all split by eBird since printing.
-  assert.deepEqual(unmapped.sort(), ['Anthus novaeseelandiae', 'Campylorhynchus rufinucha', 'Cinnyris jugularis'])
+  // Rufous-naped Wren alone: eBird split it since printing, and its card does not say which species of the split it is.
+  assert.deepEqual(unmapped.sort(), ['Campylorhynchus rufinucha'])
   for (const file of Object.values(files))
     for (const sci of unmapped)
       assert.equal(file[sci], undefined, sci)
@@ -115,6 +115,37 @@ test('birds on the far side of a split or lump link the half the card means', ()
   }
   for (const [sci, links] of Object.entries(expect))
     assert.deepEqual(files.en[sci], links, sci)
+})
+
+test('a card that names a species as it was before a split links the species that kept its scientific name', () => {
+  // The card's English name and its lands cover every species of the split, so neither picks one. The scientific
+  // name printed on the card went with one of them, and the links follow it (answered on 13 December 2026; the
+  // reasons are in overrides.json). It is one species of the split, not the whole of the card's bird.
+  const expect = {
+    'Anthus novaeseelandiae': { e: 'auspip3', w: 'New Zealand pipit' }, // Australasian Pipit: New Zealand Pipit, not Australian Pipit (auspip2)
+    'Cinnyris jugularis': { e: 'olbsun31', w: 'Garden sunbird' },       // Olive-backed Sunbird: Garden Sunbird, not Ornate (olbsun4) or Sahul Sunbird (olbsun2)
+  }
+  for (const [sci, links] of Object.entries(expect)) {
+    assert.deepEqual(files.en[sci], links, sci)
+    // By a hand decision, whose reason the record carries; the species is the one that has the card's scientific name.
+    const m = matched[sci]
+    assert.deepEqual([m.method, m.code, m.ebirdSci, m.reason], ['override', links.e, sci, overrides[sci]?.reason], sci)
+    for (const [language, file] of Object.entries(files))
+      assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
+  }
+})
+
+test('a hand decision may stand for the Wikipedia link alone', () => {
+  // Western Rockhopper Penguin: the card, eBird and Wikipedia name one bird, and the card's scientific name finds
+  // the eBird code by itself. The Wikidata item that carries that code is the subspecies', which has no English
+  // article, so the decision makes the article follow the card's own scientific name, to the species' own item.
+  const sci = 'Eudyptes chrysocome'
+  assert.deepEqual(files.en[sci], { e: 'rocpen2', w: 'Western rockhopper penguin' })
+  const m = matched[sci]
+  assert.deepEqual([m.method, m.code, m.ebirdSci, m.reason], ['override', 'rocpen2', sci, overrides[sci]?.reason])
+  assert.deepEqual([overrides[sci]?.wikipedia, m.wikipediaFrom, m.wikidataBy], ['card name', 'card name', 'card name'])
+  for (const [language, file] of Object.entries(files))
+    assert.ok(file[sci]?.w ?? file[sci]?.en, `${language}: ${sci} has no Wikipedia title`)
 })
 
 const taxonomyPath = process.env.EBIRD_TAXONOMY
