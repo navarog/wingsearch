@@ -592,11 +592,14 @@ describe('historical plates', () => {
           expect(groundFacts(noted(paged), english)).toEqual([tied.page])
         })
 
-        it('says of a tie that rests on a category alone exactly that', () => {
+        it('says of a tie that rests on a category what the page does, and no more', () => {
           expect(groundFacts(noted(filed), english)).toEqual([tied.category])
-          expect(groundFacts(noted(filed), english)[0]).toContain('only a category')
-          // No other kind's sentence says "only": a tie that rests on more is not said to rest on less.
-          for (const sentence of [tied.list, tied.page, tied.book]) expect(sentence).not.toContain('only')
+          // The page files the plate under the card's bird: that is what the note quotes, and what the sentence says.
+          expect(groundFacts(noted(filed), english)[0]).toContain('files it under this card\'s bird')
+          // It does not say what the stronger kind says, that the page gives the card's scientific name.
+          expect(groundFacts(noted(filed), english)[0]).not.toContain('scientific name')
+          // No kind's sentence says "only": what else a page says of its plate is not a note's to speak of.
+          for (const sentence of [tied.list, tied.page, tied.category, tied.book]) expect(sentence).not.toContain('only')
         })
 
         it('says which name the plate letters and that the plate\'s own book gives the card\'s scientific name', () => {
