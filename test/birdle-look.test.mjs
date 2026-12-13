@@ -2,10 +2,11 @@
 // band above the puzzle as above the list). The browser tests hold what is drawn
 // (e2e/look-birdle.spec.ts); this reads the stylesheets, the templates and the code as text:
 //
-//   - the puzzle writes no colour out but the colours of the tiles' states, which are variables of
-//     one marked block at the head of src/app/daily/_daily.scss and stand nowhere else: every
-//     other colour is a token of the look (src/_tokens.scss), and so is every face, corner and
-//     shadow, but for the two faces the test names with why;
+//   - the colours of the tiles' states are variables of one marked block at the head of
+//     src/app/daily/_daily.scss, each a token of the look (src/_tokens.scss), and the puzzle
+//     writes no colour out but the stripes of a band and the three squares of a shared result,
+//     in that block and nowhere else; every face, corner and shadow is a token as well, but for
+//     the two faces the test names with why;
 //   - the shell draws the band once, above the puzzle and the list alike, tells it which of the
 //     two is on the page, and gives the puzzle the window's height by the unit that follows a
 //     phone's bars, after the unit a browser without it knows;
@@ -114,20 +115,32 @@ const OWN_FACES = [
 
 const sheets = () => Object.fromEntries(puzzleFiles().filter(file => file.endsWith('.scss')).map(file => [file, read(file)]));
 
-test('the puzzle writes no colour out but the colours of the tiles\' states, in one block, and takes every other colour, its faces, corners and shadows from the look', () => {
+test('the puzzle writes no colour out but a band\'s stripes and the squares of a shared result, in one block, and takes every other colour, its faces, corners and shadows from the look', () => {
   const all = sheets();
   assert.ok(Object.keys(all).length >= 8, `the puzzle's stylesheets were found (${Object.keys(all).length})`);
   assert.deepEqual(faults(all), []);
 
   // The block: variables of the tiles' states and of the squares of a shared result, each a
   // colour, and nothing else. A state is what a tile says: the same, close or in part, no match.
+  // Its band, its face, its edge and what is written on its band are tokens of the look. What is
+  // written out is what the look has no colour for: the stripes of a band, which are a tenth of
+  // black, and the three squares of a shared result, which are a device's own colours.
   const { block, rest } = sharedParts(all[SHARED]);
   const declared = [...uncomment(block).matchAll(/^\s*(\$[a-z-]+)\s*:\s*([^;]+);/gm)].map(found => [found[1], found[2].trim()]);
   assert.ok(declared.length >= 9, `the block declares the tiles' colours (${declared.length})`);
+  const tokens = new Set([...read('src/_tokens.scss').matchAll(/^\s*(--ws-[a-z0-9-]+)\s*:/gm)].map(found => found[1]));
   for (const [name, value] of declared) {
-    assert.match(name, /^\$(hit|near|miss|on-band|band-stripe|square-(hit|near|miss))(-(face|edge))?$/, `${name} is a colour of a tile's state`);
-    assert.match(value, /^(#[0-9a-f]{6}|rgba\(0, 0, 0, 0?\.\d+\))$/, `${name} is a colour`);
+    assert.match(name, /^\$(hit|near|miss|on-(hit|near|miss)|band-stripe|square-(hit|near|miss))(-(face|edge))?$/, `${name} is a colour of a tile's state`);
+    if (name === '$band-stripe') assert.match(value, /^rgba\(0, 0, 0, 0?\.\d+\)$/, `${name} is a share of black`);
+    else if (name.startsWith('$square-')) assert.match(value, /^#[0-9a-f]{6}$/, `${name} is a colour`);
+    else {
+      const token = /^var\((--ws-[a-z0-9-]+)\)$/.exec(value);
+      assert.ok(token, `${name} is a token of the look, and no colour written out: ${value}`);
+      assert.ok(tokens.has(token[1]), `${token[1]} is a token the look's list declares`);
+    }
   }
+  assert.deepEqual(declared.filter(([, value]) => !value.startsWith('var(')).map(([name]) => name),
+    ['$band-stripe', '$square-hit', '$square-near', '$square-miss'], 'the colours the block writes out');
   assert.equal(uncomment(block).replace(/^\s*\$[a-z-]+\s*:\s*[^;]+;\s*$/gm, '').trim(), '', 'the block holds its variables and nothing else');
   assert.equal(new Set(declared.map(([name]) => name)).size, declared.length, 'each variable is declared once');
   // Under the block nothing declares a variable of that kind again, and every one of the block is used by a stylesheet of the puzzle.

@@ -56,19 +56,20 @@ h3 {
         text-align: right;
     }
 
-    // A bar is a tile's band laid on its side: green for the wins there were, grey for none.
+    // A bar is a tile's band laid on its side: the band of the same for the wins there were, the band of no match for none.
     .bar {
         box-sizing: border-box;
         min-width: 24px;
         padding: 0 6px;
         border-radius: var(--ws-r-pill);
         background-color: daily.$hit;
-        color: daily.$on-band;
+        color: daily.$on-hit;
         font-weight: 600;
         text-align: right;
 
         &.none {
             background-color: daily.$miss;
+            color: daily.$on-miss;
         }
     }
 }

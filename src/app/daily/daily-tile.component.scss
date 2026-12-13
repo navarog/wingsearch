@@ -110,7 +110,7 @@
     height: var(--tile-mark, 18px);
     line-height: var(--tile-mark, 18px);
     background-color: daily.$miss;
-    color: daily.$on-band;
+    color: daily.$on-miss;
     font-family: var(--ws-f-head);
     font-size: calc(var(--tile-mark, 18px) * 0.9);
     font-weight: 700;
@@ -132,6 +132,7 @@
     // The equals sign is Jost's: Cardenio Modern's is half the size of its other marks.
     .mark {
         background-color: daily.$hit;
+        color: daily.$on-hit;
         font-family: var(--ws-f-text);
         font-size: var(--tile-mark, 18px);
         letter-spacing: 0;
@@ -145,6 +146,6 @@
     .mark {
         background-color: daily.$near;
         background-image: repeating-linear-gradient(135deg, daily.$band-stripe 0 3px, transparent 3px 7px);
-        color: var(--ws-ink);
+        color: daily.$on-near;
     }
 }

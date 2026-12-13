@@ -27,7 +27,7 @@ li {
     padding: 0 2px;
     border-radius: var(--ws-r-card);
     background-color: daily.$miss;
-    color: daily.$on-band;
+    color: daily.$on-miss;
     font-family: var(--ws-f-head);
     font-size: 18px;
     font-weight: 700;
@@ -38,6 +38,7 @@ li {
 
     &.hit {
         background-color: daily.$hit;
+        color: daily.$on-hit;
         font-family: var(--ws-f-text);
         font-size: 20px;
     }
@@ -45,6 +46,6 @@ li {
     &.near {
         background-color: daily.$near;
         background-image: repeating-linear-gradient(135deg, daily.$band-stripe 0 3px, transparent 3px 7px);
-        color: var(--ws-ink);
+        color: daily.$on-near;
     }
 }

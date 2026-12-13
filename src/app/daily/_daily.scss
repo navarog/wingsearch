@@ -1,26 +1,33 @@
 // What the puzzle's parts share: the colours of the tile states, and the look of a button, of a
 // panel and of a sheet. Every colour, face, type size, corner and shadow of the puzzle's page is a
-// token of the site's look (src/_tokens.scss), but for the colours of the tile states below.
+// token of the site's look (src/_tokens.scss), but for the stripes and the squares below.
 
-// ---- The colours of the tile states: the only colours the puzzle writes out ----
+// ---- The colours of the tile states: the only colours the puzzle names for itself ----
 // A state is a band with the mark of the comparison on it, and a face with the guessed bird's value
-// on it. Green, amber and grey are what the squares of a shared result say (daily-share.ts), so a
-// tile says a state in the colour its square has. Each band with its mark, and each face with the
-// page's ink on it, is 4.5 to 1 or more, and each edge 3 to 1 or more on the page's surface.
-$hit: #2e7d32;
-$hit-face: #e3f1e4;
-$near: #f6b100;
-$near-face: #fdf3d3;
-// The dashed edge of a tile that is partly right or close: the amber of its band is too light for an edge.
-$near-edge: #8a6100;
-$miss: #5f6368;
-$miss-face: #ececec;
-// The mark on a green or a grey band.
-$on-band: #ffffff;
-// The stripes of an amber band, so that it is told from a green one without its colour.
+// on it. The three kinds of state are in the look's own colours: the accent for the same, the warm
+// colour for close or in part, and the faintest ink for no match, each with the colour the look
+// has for what is written on it. Each mark on its band, on a stripe of it too, and the page's ink
+// on each face is 4.5 to 1 or more, and each edge 3 to 1 or more on its face and on the page's
+// surface. A state is told by its mark, its edge and its stripes as well, never by its colour alone.
+$hit: var(--ws-accent);
+$hit-face: var(--ws-accent-soft);
+// The mark on the band of the same.
+$on-hit: var(--ws-on-accent);
+$near: var(--ws-warm);
+$near-face: var(--ws-warm-soft);
+// The mark on a warm band.
+$on-near: var(--ws-on-warm);
+// The dashed edge of a tile that is partly right or close: the warm colour of its band is too light for an edge.
+$near-edge: var(--ws-warm-ink);
+$miss: var(--ws-ink-3);
+$miss-face: var(--ws-sunken);
+// The mark on the band of no match.
+$on-miss: var(--ws-surface);
+// The stripes of a warm band, so that it is told from the band of the same without its colour:
+// a tenth of black over the band. The look has no colour for a pattern.
 $band-stripe: rgba(0, 0, 0, 0.1);
 // The squares of a shared result as they are drawn under a finished game: the colours of the three
-// squares the shared text is made of.
+// squares the shared text is made of, which are a device's own and not the look's.
 $square-hit: #3aa23f;
 $square-near: #f6c400;
 $square-miss: #2b2b2b;
