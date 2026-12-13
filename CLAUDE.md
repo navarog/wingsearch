@@ -7328,7 +7328,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A hand-over whose generator has another line for the rule is refused, in the words for a style that is not the build's style sheets, until `pieces.py` takes that line on purpose.
   The rule is for the handed-over page's own frame, which the site does not draw, so no file the site serves has it and the part's style sheet is made from the build's style sheets alone.
   The check holds each skeleton to the rule the generator gives the card's name, and to nothing after the style sheets where it gives none.
-  No page of the repository has such a title, and the tests give a page one in memory.
+  The tests give a page such a title in memory, by a made-up long word before its card's name.
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
