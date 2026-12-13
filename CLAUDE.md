@@ -14547,7 +14547,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which had a painted scene,
   and one whose picture was cut on 12 December 2026,
   the Shiny Cowbird's,
-  which had a painted scene,
+  which had no painted scene either,
   and two whose pictures were cut on 12 December 2026,
   the Black-Necked Grebe's and the Squacco Heron's,
   one of which had no painted scene either,
