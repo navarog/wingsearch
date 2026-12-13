@@ -5,6 +5,7 @@ import { test, expect, searchBox, tiles, birdTile, openFilters, filtersOpen, sho
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { group, groupSays, rangeField, step, tile, tileState } from './filter-controls'
 import { device } from './device'
+import { workbooksAlone } from './workbook-only'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
 // link shows the same list, a reload keeps it and Back undoes the last change. These walk it the
@@ -61,8 +62,14 @@ const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 async function freshVisitor(browser: Browser, baseURL: string): Promise<BrowserContext> {
   const context = await browser.newContext({ ...device(), baseURL })
   await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  await workbooksAlone(context, 'de', 'fr')
   return context
 }
+
+// German and French are here for what an address carries of a language and for the names the cards print, not for
+// how much of the site is translated: every visitor of these tests gets the language as its workbook
+// has it (workbook-only.ts), so the tests are the same whatever a translation run has added.
+test.beforeEach(({ context }) => workbooksAlone(context, 'de', 'fr'))
 
 test('the plain address stays plain', async ({ page }) => {
   await page.goto('./')

@@ -11,7 +11,8 @@ import { beginning } from '../src/app/correction/correction-address'
 // A language's translated rulings: a file of its own, which the site asks for when a ruling is
 // first shown in a language that has one (src/app/ruling-texts.service.ts), and not before.
 //
-// No language of the site has such a file yet. So the language of these tests is made up: its
+// Which language of the site has such a file changes a language at a time. So the language of
+// these tests is made up: its
 // memory is lines written here, the repository's own builder (scripts/i18n/build.mjs, run as the
 // command it is) makes its language file and its rulings file from them, and the tests answer the
 // requests for the German files with the two. It stands in no file of the repository and in no build.
@@ -21,7 +22,7 @@ import { beginning } from '../src/app/correction/correction-address'
 // to the form for a better wording. The tests of both are a place a test.
 //
 // The last tests are about the build as it is: a language asks for a rulings file exactly when its
-// language file says that it has one, which today is no language. They are a test a language, so
+// language file says that it has one. They are a test a language, so
 // that a language more is a test more and no test gets longer (README, "How long a test may take").
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
@@ -149,7 +150,8 @@ const PLACES: { [name: string]: (page: Page, language: string) => Promise<{ text
     // A place only while the site has the page: without it the test of this place is skipped.
     test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
     await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
-    const finder = page.getByRole('dialog', { name: 'Rules questions' })
+    // The page's dialog, by what it holds: its name follows the language.
+    const finder = page.getByRole('dialog').filter({ has: page.locator('app-ruling-finder') })
     await expect(finder.locator('.finder-status')).not.toHaveClass(/waiting/)
     const rulings = finder.locator('li.ruling')
     await expect(rulings.first()).toBeAttached()

@@ -206,7 +206,7 @@ const TRANSLATION_EXCEPTIONS = {
   'fr 1008': 'Citizen Scientist: 7 points for 7+ birds, English 6',
   'lt 1017': 'Historian: 3 points per bird, English 2',
   'pl 1007': 'Cartographer: 8 points for 4+ birds, English 7',
-  'pt 1016': 'Forester: 5 points for 5 birds, English 8',
+  'pt-BR 1016': 'Forester: 5 points for 5 birds, English 8',
   // One of the three cards the Asia expansion printed again (see its test above); the others are
   // Photographer and Cartographer.
   'lt 1000': 'Anatomist: 6 points for 4+ birds, English 7; 6 is what the Asia printing pays',
@@ -380,7 +380,7 @@ test('Inca Tern faces neither way, on a visitor\'s report that the bird faces st
 // The tests after the Portuguese one hold those four languages to that, so that this comment
 // cannot go on naming them once it is no longer so. Whoever reads the printed appendix and finds
 // the entry placed another way changes the cell (the sheet Birds of
-// scripts/transform/wingspan-note-list.xlsx; for Portuguese the sheet Birds of i18n/pt.xlsx),
+// scripts/transform/wingspan-note-list.xlsx; for Portuguese the sheet Birds of i18n/pt-BR.xlsx),
 // makes the data again, and writes here where it was read.
 // Each bird is found by its name and not by its id, for the reason given at the Bushlark's test.
 const CACHES_A_SEED = 'Cache 1 [seed] from the supply on this bird.'
@@ -413,7 +413,7 @@ test('the appendix entry about caching food is on Mountain Chickadee, which cach
 })
 
 test('the Portuguese appendix entry about caching food is on Mountain Chickadee and not on Mourning Dove', () => {
-  const row = translated('pt')
+  const row = translated('pt-BR')
   const entry = row('Carolina Chickadee')?.Note
   assert.ok(entry, 'the Portuguese data has no appendix entry on Carolina Chickadee, which this test takes the entry about caching food from')
   assert.ok(!row('Mourning Dove')?.Note,
@@ -648,7 +648,7 @@ test('three appendix entries have the brackets and the comma of the printed appe
 const COPIED_INSIDE_A_LANGUAGE = {
   da: ['Danish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Loggerhead Shrike': 'Acorn Woodpecker' }],
   pl: ['Polish', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern' }],
-  pt: ['Portuguese', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Hooded Merganser': 'Gray Catbird' }],
+  'pt-BR': ['Portuguese', { 'Broad-Winged Hawk': 'American Kestrel', 'Canvasback': 'Northern Shoveler', 'Red-Breasted Merganser': 'Black Tern', 'Hooded Merganser': 'Gray Catbird' }],
 }
 
 for (const [language, [name, copies]] of Object.entries(COPIED_INSIDE_A_LANGUAGE)) {

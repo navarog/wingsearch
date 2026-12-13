@@ -3,7 +3,7 @@
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
 //   every language's workbook, so a translator is shown it; and the heading over what the card
-//   says, "The card in words", is translated in all eleven. The bar hands over five ("Back", the
+//   says, "The card in words", is translated in every language. The bar hands over five ("Back", the
 //   pair's two buttons and the pair's name, and the name of its link to the list), and the sign of
 //   a page that waits one, its line.
 // - Its plate. Where the site has a historical plate for a card, the page shows it to every
@@ -74,7 +74,7 @@ const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...fact
 const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
 
 test('the page takes its words from the translation, and the test finds them', () => {
-  assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
+  assert.equal(LANGUAGES.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English');
   for (const word of ['The card in words', 'Back', 'Card', 'Bird', 'Loading…', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
     'The beak filter uses the regular card.', 'Fan art', 'No fan art for this bird yet.', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
@@ -203,13 +203,19 @@ test('the words of a plate\'s credit are rows of the Other sheet once the site h
   assert.deepEqual(missing, [], 'the plates are there and these words of their credit on a card\'s page have no row');
 });
 
-test('the heading over what the card says in words is translated in all eleven languages', () => {
-  const lines = Object.fromEntries(LANGUAGES.map(language => [language, other(language)['The card in words']?.Translated ?? null]));
+test('the heading over what the card says in words is translated in every language', () => {
+  const rows = Object.fromEntries(LANGUAGES.map(language => [language, other(language)['The card in words']]));
+  const lines = Object.fromEntries(Object.entries(rows).map(([language, row]) => [language, row?.Translated ?? null]));
   for (const [language, line] of Object.entries(lines)) {
     assert.ok(line && line.trim(), `${language} has no translation of "The card in words"`);
     assert.notEqual(line, 'The card in words', `${language} repeats the English line`);
   }
-  assert.equal(new Set(Object.values(lines)).size, LANGUAGES.length, 'two languages share one line');
+  // A line that translators wrote into a workbook is one language's: the same line in two workbooks is
+  // a line that was copied into the wrong one. A machine's line (`m`) can be the line of a sister
+  // language letter for letter, as Danish, Norwegian and Swedish say this one alike.
+  const typed = Object.entries(lines).filter(([language]) => !rows[language].m);
+  assert.equal(new Set(typed.map(([, line]) => line)).size, typed.length,
+    `two workbooks share one line: ${typed.map(([language, line]) => `${language} "${line}"`).join(', ')}`);
 });
 
 // ---- the plate ----

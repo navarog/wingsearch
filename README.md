@@ -17,7 +17,7 @@ Wingsearch is a web app for searching the cards of the board game Wingspan: its 
 | **find a card** | Type a name or a word of a card's text, set the filters (habitat, food, nest, eggs, points, wingspan and more), or say what you are after in plain words: `cheap wetland birds that tuck cards`. |
 | **read a card** | Each card has a page of its own. A bird's page has what the card says, the rulings on it with their sources, and the bonus cards it counts for. |
 | **meet the bird** | A plate from an old bird book, a part about the bird itself with a source behind every statement, and a map of recorded sightings, where the site has them. |
-| **read in your language** | The cards in other languages, as far as players have typed them in from their printed editions. |
+| **read in your language** | The cards in other languages, as far as players have typed them in from their printed editions. In some languages the rest is a machine translation, which each card's page marks as one. |
 | **play** | Birdle, a daily puzzle: guess today's bird. |
 | **use it at the table** | Wingsearch can be installed as an app, and opens without a connection once it has been visited. |
 

@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
@@ -9,6 +9,7 @@ import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from '.
 import { roomForALateCredit } from './credit-room'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
+import { LISTED } from './languages-today'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // what a visitor who has chosen nothing is shown, and the last option of the "Bird display" select
@@ -89,8 +90,13 @@ const BARBET = 376
 // The very last has everything the second of the plates from books has, and the sentence about a name
 // that was first given to another bird after it: it is the longest credit of a bird's page.
 const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660]
-// The languages that have words of their own for the credit.
-const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
+// The languages that have words of their own for the credit: English, and every language of the
+// list whose file in the build under test has the pack's name. `m` on that row says that a machine
+// translated it.
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const packName = (language: string): { Translated?: string, m?: boolean } | undefined =>
+  JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${language}.json`), 'utf8')).other['Historical plates']
+const WORDED = ['en', ...LISTED.map(language => language.code).filter(code => code !== 'en' && packName(code)?.Translated)]
 // The four of them whose words take the most room on a phone.
 const WORDIEST = ['pl', 'nl', 'ja', 'es']
 // Prints no beak direction (it faces neither way), and has a plate.
@@ -261,6 +267,8 @@ const LIST_ABOUT = [
     + 'painted scene whole, or where a painted scene is not removed yet.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
+// The sentence of the note of Robbie's birds, as the translators' sheet has it: `{name}` is who helped.
+const ROBBIES_NOTE = 'This fan art is drawn by Robbie with the help from {name} 👏'
 
 const PLATE = /\/assets\/cards\/birds-plates\/(\d+)\.webp$/
 // A plate's larger picture, which only a card's page asks for, and only on a screen with more device pixels than CSS pixels.
@@ -658,7 +666,8 @@ for (const language of ['en', 'de'] as const) {
       const dialog = page.getByRole('dialog')
       await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names[language])
       await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
-      await expect(dialog.locator('app-bird-card .beak img')).toHaveAttribute('alt', 'beak_pointing_left')
+      // The symbol's name is a text of the language, like every name of a symbol.
+      await expect(dialog.locator('app-bird-card .beak img')).toHaveAttribute('alt', words('beak_pointing_left'))
       await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
       const whole = pagePlate(dialog).getByRole('img')
       await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
@@ -676,7 +685,7 @@ for (const language of ['en', 'de'] as const) {
       // The credit leads to the full list, which opens on top of the page; closed, the page is as it was.
       await credit(dialog).getByRole('button', { name: words(CREDITS_NAME) }).click()
       await expect(creditsList(page).getByRole('heading', { name: words(CREDITS_NAME) })).toBeVisible()
-      await creditsList(page).getByRole('button', { name: 'Close' }).click()
+      await creditsList(page).getByRole('button', { name: words('Close') }).click()
       await expect(creditsList(page)).toHaveCount(0)
       await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names[language])
       await expect(credit(dialog)).toBeVisible()
@@ -732,7 +741,8 @@ test('after a reload, the field and the list name the plates in the site\'s lang
   async ({ page, context, baseURL, request }) => {
     const words = await wordsOf(request, 'de')
     expect(words(PLATES_NAME), 'the German name of the plates').not.toBe(PLATES_NAME)
-    const names = ['Silhouettes', 'Robbie\'s birds', words(PLATES_NAME)]
+    // The two other packs go by the names the build's German file has for them, which are the English ones where it has none.
+    const names = [words('Silhouettes'), words('Robbie\'s birds'), words(PLATES_NAME)]
     await setLanguage(context, baseURL, 'de')
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(firstPage(page))
@@ -750,7 +760,8 @@ test('after a reload, the field and the list name the plates in the site\'s lang
   })
 
 test('the field and the list follow a change of language made in the same panel', async ({ page, request }) => {
-  const german = (await wordsOf(request, 'de'))(PLATES_NAME)
+  const words = await wordsOf(request, 'de')
+  const german = words(PLATES_NAME)
   expect(german, 'the German name of the plates').not.toBe(PLATES_NAME)
   const chooseLanguage = async (name: string) => {
     await pickLanguage(page, name)
@@ -770,7 +781,7 @@ test('the field and the list follow a change of language made in the same panel'
 
   await chooseLanguage('Deutsch')
   await expect(packField(page)).toHaveText(german)
-  expect(await namesInList()).toEqual(['Silhouettes', 'Robbie\'s birds', german])
+  expect(await namesInList()).toEqual([words('Silhouettes'), words('Robbie\'s birds'), german])
 
   await chooseLanguage('English')
   await expect(packField(page)).toHaveText(PLATES_NAME)
@@ -784,12 +795,32 @@ test('the field and the list follow a change of language made in the same panel'
 // While the Fan Art Pack filter is hidden (src/app/store/fan-art-filter.ts) its toggle is not in
 // the row: the field then has its 144px on every screen and its line to itself. (It shared the line
 // with Reset while the filters were a panel; Reset is in the foot of the filters' frame.)
-const NAMES_SHOWN_WHOLE = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
+const NAMES_SHOWN_WHOLE = WORDED
+// A language whose name for the plates is longer than the closed field holds, by the width of the
+// window: the field then ends the name with an ellipsis, and the open list has it whole. Such a
+// language is named here and held to it, so that a shorter name takes it out of the list.
+const NAME_CUT: { [code: string]: number[] } = {
+  // "Исторически илюстрации"
+  bg: [1280, 390, 320],
+}
+
+test('every language that has a name for the plates has one that is not the English name, and the names people wrote are each their own',
+  async ({ request }) => {
+    const names: [string, string][] = []
+    for (const language of NAMES_SHOWN_WHOLE) names.push([language, (await wordsOf(request, language))(PLATES_NAME)])
+    // A name that people wrote is its language's own. A machine's can be another language's
+    // letter for letter (two kinds of one language), so it is held to not being the English one.
+    const byPeople = names.filter(([language]) => language === 'en' || !packName(language)?.m)
+    expect(new Set(byPeople.map(([, name]) => name)).size, 'every language has a name of its own for the plates').toBe(byPeople.length)
+    for (const [language, name] of names) if (language !== 'en') expect(name, `${language}: its name for the plates`).not.toBe(PLATES_NAME)
+  })
+
+// A test a language and a width: with every language in one test, a width took a minute.
 for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
-  test(`the closed field shows each pack's name whole, in every language that has one, at ${width}px`,
-    async ({ page, context, baseURL, request, isMobile }) => {
+  for (const language of NAMES_SHOWN_WHOLE) {
+    test(`the closed field shows the pack's name whole in ${language}, at ${width}px`,
+      async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
-      test.setTimeout(240_000)
       await page.setViewportSize({ width, height })
       const { hostname } = new URL(baseURL)
       const cookie = (name: string, value: string) => ({ name, value, domain: hostname, path: '/wingsearch' })
@@ -856,14 +887,21 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
       expect(oneLine.lines, 'the name is not on one line where the field has its whole width').toBe(1)
       await page.setViewportSize({ width, height })
 
-      const chosen = [['robbie', 'en', 'Robbie\'s birds']]
-      for (const language of NAMES_SHOWN_WHOLE) chosen.push(['plates', language, (await wordsOf(request, language))(PLATES_NAME)])
-      expect(new Set(chosen.map(([, , name]) => name)).size, 'every language has a name of its own for the plates').toBe(chosen.length)
-      for (const [pack, language, name] of chosen) {
+      // In English the other pack with a long name is looked at too.
+      const chosen = [
+        ...(language === 'en' ? [['robbie', 'en', 'Robbie\'s birds']] : []),
+        ['plates', language, (await wordsOf(request, language))(PLATES_NAME)],
+      ]
+      for (const [pack, , name] of chosen) {
         await show(pack, language)
         const long = await field()
-        expect(long, `"${name}" (${language}) at ${width}px`)
-          .toMatchObject({ name, cut: false, underArrow: false, outsideField: false, pageWider: 0 })
+        if (pack === 'plates' && NAME_CUT[language]?.includes(width)) {
+          expect(long, `"${name}" (${language}) at ${width}px, which NAME_CUT names: it is no longer cut`)
+            .toMatchObject({ name, cut: true, pageWider: 0 })
+        } else {
+          expect(long, `"${name}" (${language}) at ${width}px`)
+            .toMatchObject({ name, cut: false, underArrow: false, outsideField: false, pageWider: 0 })
+        }
         expect(long.lines, `"${name}" (${language}) at ${width}px, in lines`).toBeLessThanOrEqual(width < 360 ? 2 : 1)
         expect(Math.abs(long.boxes.field[3] - oneLine.boxes.field[3]),
           `the field with "${name}" (${language}) at ${width}px is not as tall as with one line`).toBeLessThanOrEqual(0.5)
@@ -878,16 +916,18 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
             'the Fan Art toggle and the field are not on one line').toBeLessThan(long.boxes.field[3] / 2)
         }
 
-        // The same panel with the short name every language has: nothing is anywhere else.
+        // The same panel with the short name of the silhouettes, as the language has it: nothing is anywhere else.
+        const silhouettes = (await wordsOf(request, language))('Silhouettes')
         await packSelect(page).click()
-        await page.getByRole('option', { name: 'Silhouettes', exact: true }).click()
+        await page.getByRole('option', { name: silhouettes, exact: true }).click()
         await expect(page.getByRole('option')).toHaveCount(0)
-        await expect(packField(page)).toHaveText('Silhouettes')
+        await expect(packField(page)).toHaveText(silhouettes)
         const short = await field()
-        expect(short).toMatchObject({ name: 'Silhouettes', lines: 1, cut: false, underArrow: false, pageWider: 0 })
-        expect(long.boxes, `"${name}" (${language}) at ${width}px moves something that "Silhouettes" does not`).toEqual(short.boxes)
+        expect(short).toMatchObject({ name: silhouettes, lines: 1, cut: false, underArrow: false, pageWider: 0 })
+        expect(long.boxes, `"${name}" (${language}) at ${width}px moves something that "${silhouettes}" does not`).toEqual(short.boxes)
       }
     })
+  }
 }
 
 // A card's own address shows its page from the first moment, and the credits file is smaller
@@ -1115,7 +1155,7 @@ for (const language of ['en', 'de'] as const) {
         await expect(row.locator('.ground')).toHaveText(ground)
         await expect(row.getByRole('link')).toHaveText(ARCHIVE)
         await expect(row.getByRole('link')).toHaveAttribute('target', '_blank')
-        await creditsList(page).getByRole('button', { name: 'Close' }).click()
+        await creditsList(page).getByRole('button', { name: words('Close') }).click()
         await expect(creditsList(page)).toHaveCount(0)
       }
 
@@ -1523,19 +1563,21 @@ for (const language of ['en', 'de'] as const) {
       await expect(page.getByRole('dialog')).toHaveCount(0)
 
       // The silhouettes and the plates, each picked by hand: no note. Robbie's birds: their note.
-      await choosePack(page, 'Silhouettes')
-      await expect(packField(page)).toHaveText('Silhouettes')
+      // Every name and sentence goes by the build's words for the language, which are the English
+      // ones where its file has none.
+      await choosePack(page, words('Silhouettes'))
+      await expect(packField(page)).toHaveText(words('Silhouettes'))
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await choosePack(page, words(PLATES_NAME))
       await expect(packField(page)).toHaveText(words(PLATES_NAME))
       await expect(page.getByRole('dialog')).toHaveCount(0)
-      await choosePack(page, 'Robbie\'s birds')
+      await choosePack(page, words('Robbie\'s birds'))
       const note = packNote(page)
-      await expect(note.getByRole('heading', { level: 2 })).toHaveText('Robbie\'s birds')
-      await expect(note).toContainText('This fan art is drawn by Robbie')
-      await expect(note.getByRole('heading', { level: 3 })).toHaveText(NOT_OFFICIAL)
+      await expect(note.getByRole('heading', { level: 2 })).toHaveText(words('Robbie\'s birds'))
+      await expect(note).toContainText(words(ROBBIES_NOTE).split('{name}')[0].trim())
+      await expect(note.getByRole('heading', { level: 3 })).toHaveText(words(NOT_OFFICIAL))
       await expect(note).not.toContainText(/hidden/i)
-      await note.getByRole('button', { name: 'Close' }).click()
+      await note.getByRole('button', { name: words('Close') }).click()
       await expect(page.getByRole('dialog')).toHaveCount(0)
 
       // The footer, under a list of one card: the line, and the button that ends it.
@@ -1546,7 +1588,7 @@ for (const language of ['en', 'de'] as const) {
       await line.getByRole('button', { name: words(CREDITS_NAME) }).click()
       await expect(creditsList(page).getByRole('heading', { name: words(CREDITS_NAME) })).toContainText(`(${plates})`)
       await expect(creditsList(page).locator('li')).toHaveCount(plates)
-      await creditsList(page).getByRole('button', { name: 'Close' }).click()
+      await creditsList(page).getByRole('button', { name: words('Close') }).click()
       await expect(page.getByRole('dialog')).toHaveCount(0)
     })
 }

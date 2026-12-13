@@ -529,9 +529,13 @@ test('the link is the same in another language, from a filtered list and with an
     page: FORM, names: ['template', 'title', 'bird', 'card'],
     template: 'bird-art.yml', title: 'Bird art: Acorn Woodpecker', bird: 'Acorn Woodpecker', card: '2', hash: '',
   })
-  // The picture's text is for the reader, and names the bird as their card does.
+  // The picture's text is for the reader, and names the bird as their card does. Its words are the
+  // language's where the build's file has them with both of their places, and English where not.
+  const row = '{bird}, fan art by {artist}'
+  const german: string | null | undefined = data('i18n/de.json').other[row]?.Translated
+  const words = german && ['{bird}', '{artist}'].every(place => german.includes(place)) ? german : row
   await reach(page)
-  expect((await drawn(page)).pictures[0].alt).toBe('Eichelspecht, fan art by Robbie')
+  expect((await drawn(page)).pictures[0].alt).toBe(words.replace('{bird}', 'Eichelspecht').replace('{artist}', 'Robbie'))
 })
 
 // ---- a first visit ----

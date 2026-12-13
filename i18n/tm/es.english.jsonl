@@ -1,0 +1,7 @@
+{"kind":"bonus.condition","en":"Consecutive birds in [forest] with ascending or descending scores","why":"with it, one text of its card stands on another (Forest Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [forest] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Forest Data Analyst, phone)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [grassland] with ascending or descending scores","why":"with it, one text of its card stands on another (Grassland Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [grassland] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Grassland Data Analyst, phone)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [wetland] with ascending or descending scores","why":"with it, one text of its card stands on another (Wetland Ranger, desktop)","run":"fit","glossary":1}
+{"kind":"bonus.condition","en":"Consecutive birds in [wetland] with ascending or descending wingspans","why":"with it, one text of its card stands on another (Wetland Data Analyst, phone)","run":"fit","glossary":1}
+{"kind":"bonus.vp","en":"0 to 2 points: 6[point]; 3 points: 3[point]; 4+ points: 0[point]","why":"with it, one text of its card stands on another (Ecolodge Owner, desktop)","run":"fit","glossary":1}

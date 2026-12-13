@@ -44,10 +44,11 @@ describe('the families of the count without cookies', () => {
     expect(members('view-card-bird')).toEqual(birdCards.map(card => String(card.id)))
     expect(members('view-card-hummingbird')).toEqual(HummingbirdCards.map(card => String(card.id)))
     expect(members('view-card-bonus')).toEqual(BonusCards.map(card => String(card.id)))
-    expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code))
+    // A code is said as every member is, in small letters: a code with a region (`xx-YY`) too.
+    expect(members(SHOWN_IN)).toEqual(LANGUAGES.map(language => language.code.toLowerCase()))
     // What a visitor picks: the display, by the list's own values, and the language, by the site's codes.
     expect(members('bird-display')).toEqual(['silhouette', 'robbie', 'plates'])
-    expect(members('language-picked')).toEqual(LANGUAGES.map(language => language.code))
+    expect(members('language-picked')).toEqual(LANGUAGES.map(language => language.code.toLowerCase()))
     // Fixed words of the code, each list written out here once more.
     expect(members('first-visit-way')).toEqual(['english', 'kept', 'taken'])
     expect(members('rulings-asked')).toEqual(['found', 'nothing'])
