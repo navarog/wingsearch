@@ -14,7 +14,6 @@ import { MatIconModule } from '@angular/material/icon'
 import { MAT_SELECT_CONFIG, MatSelectModule } from '@angular/material/select'
 import { MatTooltipModule } from '@angular/material/tooltip'
 import { ServiceWorkerModule } from '@angular/service-worker'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
 import { EffectsModule } from '@ngrx/effects'
 import { StoreModule } from '@ngrx/store'
@@ -34,7 +33,9 @@ import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.co
 import { BonusCardComponent } from './bonus-card/bonus-card.component'
 import { RulingCardComponent } from './ruling-card/ruling-card.component'
 import { IconizePipe } from './iconize.pipe'
-import { StatsComponent } from './stats/stats.component'
+import { FilterTileComponent } from './search/filter-tile/filter-tile.component'
+import { FilterRangeComponent } from './search/filter-range/filter-range.component'
+import { FilterChipsComponent } from './search/filter-chips/filter-chips.component'
 import { CookiesService } from './cookies.service'
 import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-detail.component'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
@@ -95,7 +96,9 @@ import { SitePlatformLocation } from './browser-history'
     BonusCardComponent,
     RulingCardComponent,
     IconizePipe,
-    StatsComponent,
+    FilterTileComponent,
+    FilterRangeComponent,
+    FilterChipsComponent,
     BirdCardDetailComponent,
     BonusCardDetailComponent,
     TranslatePipe,
@@ -149,7 +152,6 @@ import { SitePlatformLocation } from './browser-history'
     MatInputModule,
     MatSelectModule,
     MatTooltipModule,
-    NgxSliderModule,
     ReactiveFormsModule,
     WordsModule,
     CountDirective,

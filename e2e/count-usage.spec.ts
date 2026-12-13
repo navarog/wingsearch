@@ -8,6 +8,7 @@ import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-s
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, pickLanguage, searchBox, tiles, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
+import { tile } from './filter-controls'
 
 // Which of the site's own things is used, as the count without cookies is told it
 // (src/app/count.service.ts, src/app/count-families.ts): beside the fixed name of a control or of
@@ -256,7 +257,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
           })
     })
 
-    // Two tests, so that neither waits half a minute for its names: the 38 buttons are 38 names, and four leave a second.
+    // Two tests, so that neither waits half a minute for its names: the 39 tiles are 39 names, and four leave a second.
     const PANEL_ROWS = ['filter-power', 'filter-food', 'filter-nest', 'filter-beak', 'filter-packs']
     for (const half of [PANEL_ROWS.slice(0, 3), [...PANEL_ROWS.slice(3), 'filter-card-kinds', 'filter-habitats', 'filter-expansions']])
       test(`every button of a row of the filter panel says which one it is, by the name the search form's own query has for it: ${half.join(', ')}`,
@@ -266,7 +267,6 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
           await page.goto('./')
           await expect(tiles(page)).toHaveCount(firstPage(page))
           await openFilters(page)
-          const chip = (alt: string) => page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) })
 
           const which: string[] = []
           // Row by row, so that no more wait for their turn than may: which one it was leaves after the rows' names.
@@ -275,13 +275,13 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
             return expect.poll(told.members, { message: `after ${names[0]} and the rest of its row`, ...soon }).toEqual(which)
           }
           for (const [row, buttons] of ROWS.filter(([row]) => half.includes(row))) {
-            for (const [name] of buttons) await page.getByRole('button', { name, exact: true }).click()
+            for (const [name] of buttons) await tile(page, name).click()
             await pressed(buttons.map(([, value]) => member(row, value)))
           }
           if (half.includes('filter-card-kinds')) {
-            for (const [alt] of KINDS) await chip(alt).click()
+            for (const [name] of KINDS) await tile(page, name).click()
             await pressed(KINDS.map(([, value]) => member('filter-card-kinds', value)))
-            for (const habitat of HABITATS) await chip(`${habitat} birds`).click()
+            for (const habitat of HABITATS) await tile(page, `${habitat} birds`).click()
             await pressed(HABITATS.map(habitat => member('filter-habitats', habitat)))
             await pickSets(page, SETS.map(([name]) => name))
             await pressed(SETS.map(([, value]) => member('filter-expansions', value)))
@@ -291,7 +291,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
           expect(sorted(which)).toEqual(sorted(half.flatMap(membersOf)))
           // A button that is pressed again says nothing again, in either of the states it goes on to.
           const again = ROWS.find(([row]) => half.includes(row))[1][0][0]
-          for (const _press of [1, 2]) await page.getByRole('button', { name: again, exact: true }).click()
+          for (const _press of [1, 2]) await tile(page, again).click()
           await page.waitForTimeout(1500)
           expect(told.members()).toEqual(which)
           expect(told.controls()).toEqual([...opened(page), ...half])
@@ -952,9 +952,10 @@ test('the families of this file and of count-controls.spec.ts are the families o
     'bonus-filter', 'bird-part-jump', 'bird-part-box', 'search-typed', 'view-card-bird', 'view-card-hummingbird', 'view-card-bonus',
     'language-shown',
   ]
+  // The pills under the two typed ranges are count-controls.spec.ts's, which presses every one of them.
   // The frame of a bird's two maps is count-controls.spec.ts's, with a made-up map: no test of this file turns the frame of a bird of the build.
   // So is the pair in the bar of a bird's page, each of whose two buttons is pressed there after a load of its own.
   // The families that came with the links, the picker, Birdle's buttons and what a page meets are count-met.spec.ts's.
-  expect(sorted([...here, 'bird-map-switched', 'card-page-jump', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
+  expect(sorted([...here, 'filter-points', 'filter-wingspan', 'bird-map-switched', 'card-page-jump', ...MORE_FAMILIES, ...FAMILIES_NOT_ON_THE_SITE])).toEqual(sorted(FAMILIES))
   expect(ANATOMIST).toBe(BONUS[0].id)
 })

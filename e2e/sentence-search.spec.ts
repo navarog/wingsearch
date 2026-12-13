@@ -4,6 +4,7 @@ import {
   test, expect, searchBox, tiles, firstPage, birdTile, birdCount, openFilters, closeFilters, showList, filtersButton, filtersFrame, pressesMissed, pickLanguage,
 } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
+import { group, setNumber, tile, tileState } from './filter-controls'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips above
 // the list, what they are called, and what removing one does. The second half is the sentence
@@ -23,6 +24,8 @@ const row = (page: Page) => page.locator('app-understood .understood')
 const chip = (page: Page, label: string) =>
   page.getByRole('button', { name: `Filter understood: ${label}. Remove.`, exact: true })
 const note = (page: Page) => page.locator('.suggestion-note')
+/** The steps of the food cost that are pressed: none while every cost is in the list. */
+const costSteps = (page: Page) => group(page, 'cost').locator('button.step[aria-pressed="true"]')
 /** Whether the filters stand beside the list in this window. */
 const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 
@@ -30,11 +33,11 @@ const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 
 /**
- * What a visitor would compare between two windows: the figures of the stats bar, the cards in order,
+ * What a visitor would compare between two windows: the figures on the six tiles that count the list, the cards in order,
  * the chips by their names and the notes beside them.
  */
 const shown = async (page: Page) => ({
-  figures: (await page.locator('.stats-entry').allTextContents()).map(text => text.trim()),
+  figures: (await page.locator('app-search .filters-form .stats-entry .tile-n').allTextContents()).map(text => text.trim()),
   names: (await tiles(page).locator('.title').allTextContents()).map(text => text.trim()),
   chips: await row(page).locator('button').evaluateAll(buttons => buttons.map(button => button.getAttribute('aria-label'))),
   notes: (await row(page).locator('.understood-note').allTextContents()).map(text => text.trim()),
@@ -313,10 +316,12 @@ test.describe('a sentence and the address', () => {
     const typed = await shown(page)
     expect(typed.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
 
-    // The panel's own controls are where they were.
+    // The filters' own controls are where they were: no step of the food cost is pressed, no
+    // habitat's tile is on, and the button that shows the filters counts nothing as set.
     await openFilters(page)
-    await expect(page.getByRole('slider', { name: 'Lowest food cost' })).toHaveAttribute('aria-valuenow', '0')
-    await expect(page.getByRole('slider', { name: 'Highest food cost' })).toHaveAttribute('aria-valuenow', '3')
+    await expect(costSteps(page)).toHaveCount(0)
+    expect(await tileState(tile(page, 'wetland birds'))).toBe(0)
+    expect(await setNumber(page)).toBe(0)
     expect(address(page)).toBe(FIND)
 
     await page.reload()
@@ -661,8 +666,8 @@ test.describe('a misspelt name and a sentence', () => {
 // The panel always wins and is never written to: a sentence narrows what the panel shows, for that
 // search, and the address says the panel's filters and the sentence side by side.
 test.describe('a sentence beside filters of the panel', () => {
-  const switchedOff = (page: Page, name: string) =>
-    page.getByRole('button', { name: `${name} nest`, exact: true }).evaluate(button => !!button.closest('.inactive'))
+  // Out of the list: the nests have a pick, and this nest is not it.
+  const switchedOff = async (page: Page, name: string) => await tileState(tile(page, `${name} nest`)) !== 1
 
   test('a link with both shows the cards that fit both, and deleting the sentence gives the panel\'s own list back', async ({ page }) => {
     await page.goto('./?find=cheap%20birds%20that%20tuck&habitat=forest&nest=bowl')
@@ -675,7 +680,7 @@ test.describe('a sentence beside filters of the panel', () => {
     await openFilters(page)
     expect(await switchedOff(page, 'bowl')).toBe(false)
     expect(await switchedOff(page, 'cavity')).toBe(true)
-    await expect(page.getByRole('slider', { name: 'Highest food cost' })).toHaveAttribute('aria-valuenow', '3')
+    await expect(costSteps(page)).toHaveCount(0)
     expect(address(page)).toBe('?find=cheap%20birds%20that%20tuck&habitat=forest&nest=bowl')
 
     await searchBox(page).fill('')

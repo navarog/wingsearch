@@ -47,11 +47,15 @@ const box = (page: Page) => page.locator('app-search .fieldrow input.main-field'
 const note = (page: Page) => page.locator('.suggestion-note')
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 
-/** The three figures of the stats bar. The pictures tell them apart: their names follow the language. */
+/**
+ * The three figures of the tiles of the kinds of card, at the head of the filters. The pictures
+ * tell them apart: their words follow the language. A tile holds its word, its number and, while
+ * it is on, that word, so the number is read from its own element.
+ */
 const counters = (page: Page) => page.evaluate(() => {
   const figure = (picture: string) => {
     const entry = Array.from(document.querySelectorAll('.stats-entry')).find(el => el.querySelector(`img[src$="${picture}"]`))
-    return Number(entry.textContent.trim())
+    return Number(entry.querySelector('.tile-n').textContent.trim())
   }
   return {
     birds: figure('icons/png/bird.webp'),

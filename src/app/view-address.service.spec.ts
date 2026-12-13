@@ -166,14 +166,40 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=heron'])
     })
 
-    it('is one entry for consecutive moves of one slider, and a new one for the next slider', () => {
+    // A typed range reports every letter, as a slider reported every move.
+    it('is one entry for consecutive letters of one typed range, and a new one for the next range', () => {
       const address = open()
-      address.show(changed(address, view => view.query.eggs = { min: 1, max: 6 }))
-      address.show(changed(address, view => view.query.eggs = { min: 2, max: 6 }))
-      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 4, max: 500 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 41, max: 500 }))
+      address.show(changed(address, view => view.query.wingspan = { min: 41, max: 50 }))
       address.show(changed(address, view => view.query.points = { min: 0, max: 5 }))
 
-      expect(bar.entries).toEqual(['', '?eggs=2-4', '?eggs=2-4&points=0-5'])
+      expect(bar.entries).toEqual(['', '?wingspan=41-50', '?points=0-5&wingspan=41-50'])
+    })
+
+    // A pill under the fields and the button for the flightless birds set the same range by a press:
+    // the form ends the run before and after one, so that each is a step back of its own.
+    it('is a new entry for a change of a typed range after the run was ended, and for the next letter after that', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.points = { min: 3, max: 9 }))
+      address.endRun()
+      address.show(changed(address, view => view.query.points = { min: 5, max: 6 }))
+      address.endRun()
+      address.show(changed(address, view => view.query.points = { min: 5, max: 7 }))
+      address.show(changed(address, view => view.query.points = { min: 5, max: 8 }))
+
+      expect(bar.entries).toEqual(['', '?points=3-9', '?points=5-6', '?points=5-8'])
+    })
+
+    // A step is a button: each press is a choice of its own, as a press on a tile is.
+    it('is a new entry for every press on a step', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 2 }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4, only: [2, 4] }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4 }))
+      address.show(changed(address, view => view.query.foodCost = { min: 1, max: 1 }))
+
+      expect(bar.entries).toEqual(['', '?eggs=2', '?eggs=2,4', '?eggs=2-4', '?eggs=2-4&cost=1'])
     })
 
     it('starts a new entry for a search after a filter, and for a search continued after one', () => {

@@ -344,6 +344,17 @@ export interface PromoPack {
  * which invalidate the results without touching the form -- a language change, which rewrites the
  * name-derived bonus card flags -- can re-run the search instead of guessing.
  */
+/**
+ * A filter of steps, each pressed by itself (the eggs a bird holds, what a bird costs): the lowest
+ * and the highest number that is pressed, and in `only` the numbers themselves where they are not
+ * every number between the two. Without `only` it is the range it always was.
+ */
+export interface Steps {
+    min: number,
+    max: number,
+    only?: number[]
+}
+
 export interface SearchQuery {
     main: string,
     bonus: number[],
@@ -362,22 +373,19 @@ export interface SearchQuery {
     },
     expansion: Expansion,
     promoPack: PromoPack,
-    eggs: {
-        min: number,
-        max: number
-    },
+    eggs: Steps,
     points: {
         min: number,
         max: number
     },
     wingspan: {
         min: number,
-        max: number
+        max: number,
+        // The birds whose wingspan is printed as `*`, the flightless ones, pass every range. This says
+        // them the other way: `only` shows them alone, and `out` takes them out of the list.
+        flightless?: 'only' | 'out'
     }
-    foodCost: {
-        min: number,
-        max: number
-    }
+    foodCost: Steps
     colors: {
         brown: boolean,
         pink: boolean,

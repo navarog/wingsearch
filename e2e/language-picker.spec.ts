@@ -485,9 +485,11 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
       }).map(control => control.getAttribute('aria-label') || control.textContent.trim().replace(/\s+/g, ' ') || control.tagName) }
     }, selector)
 
-    // The button, and what stands beside it in the filters: the beaks before it, the expansions after it.
-    const beside = 'app-language-picker .language-button, .beak-wrapper [role="button"], .expansion-wrapper mat-select'
-    expect(await missed(beside)).toEqual({ tried: 4, missed: [] })
+    // The button, and what stands beside it in the filters: the field of the bonus cards before it,
+    // the five tiles of the expansions after it.
+    const beside = 'app-language-picker .language-button, section.fgroup[aria-labelledby="fg-bonus"] mat-form-field, '
+      + 'section.fgroup[aria-labelledby="fg-expansions"] button.tile'
+    expect(await missed(beside)).toEqual({ tried: 7, missed: [] })
     await languageButton(page).click()
     await expect(languagePanel(page)).toBeVisible()
     await expect(page.locator('app-language-picker .row').first()).toBeVisible()
@@ -499,7 +501,7 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     await page.keyboard.press('Escape')
     await expect(languagePanel(page)).toHaveCount(0)
     await expect(languageButton(page)).toBeFocused()
-    expect(await missed(`${beside}, app-search input.main-field`)).toEqual({ tried: 5, missed: [] })
+    expect(await missed(`${beside}, app-search input.main-field`)).toEqual({ tried: 8, missed: [] })
     await expect(searchBox(page)).toBeEditable()
     // Nothing was stored by looking: no language is kept.
     expect((await context.cookies()).map(cookie => cookie.name)).toEqual([])
