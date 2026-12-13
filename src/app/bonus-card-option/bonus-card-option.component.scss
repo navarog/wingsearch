@@ -1,97 +1,133 @@
-.option-container {
-    display: flex;
-    flex-direction: column;
-    flex: auto 1 1;
-    flex-wrap: nowrap;
-    height: 128px;
-    width: 100%;
-    max-width: 100%;
-}
+// A suggestion of the bonus cards field. From the top: the card's name in the card's lettering,
+// what it asks for, every step of its scoring as the card's foot has them, and its note. Each has
+// the row's whole width, nothing lies on anything, and the row is as tall as what it holds: no
+// height is written anywhere. The one cut is the note's, after two lines.
+//
+// The row itself is Material's option, which is drawn in the layer of the open list and not inside
+// this component: what the row needs of it is at the end of this file.
 
-.description-container {
-    display: flex;
-    flex-direction: column;
-    padding-top: 8px;
+:host {
+    display: block;
+    // The row's own room above and under what it holds. Material gives the row its sides.
+    padding: var(--ws-s3) 0;
+    white-space: normal;
+    // A word that is longer than the row is wide breaks: it does not leave the row.
+    overflow-wrap: break-word;
 }
 
 .name {
-    font-size: large;
     font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
-    color: #666666;
-    line-height: 30px;
+    font-size: var(--ws-t-body);
+    line-height: 1.3;
+    color: var(--ws-print-ink);
     text-transform: uppercase;
 }
 
 .description {
+    margin-top: var(--ws-s1);
     font-family: Jost, var(--script-face, sans-serif), sans-serif;
+    font-size: var(--ws-t-small);
     font-weight: 300;
-    line-height: 20px;
-    white-space: normal;
-    margin-bottom: 10px;
+    line-height: 1.35;
+
+    // Two cards ask in a table. It keeps to the row's width, and its cells begin where the text does.
+    ::ng-deep {
+        table {
+            border-collapse: collapse;
+            max-width: 100%;
+        }
+
+        th,
+        td {
+            padding: 0 var(--ws-s3) 0 0;
+            text-align: left;
+            vertical-align: top;
+        }
+    }
 }
 
-.explanation {
-    font-style: italic;
-    font-size: smaller;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-weight: 300;
-    overflow-x: hidden;
-    overflow-y: hidden;
-    text-overflow: ellipsis;
-    line-height: 20px;
-    white-space: normal;
-    margin-top: auto;
-    margin-bottom: auto;
-}
-
+// The scoring: the steps side by side, in the card's own faces, each step a block of its own. A
+// block that has no room left on a line goes to the next line whole. Its words and its number are
+// on one line of text, so the number stands beside the words: never over them and never under.
 .points {
     display: flex;
-    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: var(--ws-s4);
+    margin-top: var(--ws-s1);
     font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-    color: #666666;
-    margin-left: auto;
-    padding-right: 0.2em;
+    font-size: var(--ws-t-body);
+    // One height for every line of the scoring, whatever stands on it: the number is set larger
+    // than the words, and a line by the number's own size would be taller than a line of words.
+    line-height: calc(1.75 * var(--ws-t-body));
+    color: var(--ws-print-ink);
+}
 
-    .condition {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        
-        .part.point {
-            font-size: 1.4em;
-            line-height: 1.8em;
+.condition {
+    // A block is never wider than the row. Where its words alone are, they break inside it.
+    max-width: 100%;
+    min-width: 0;
+}
 
-            ::ng-deep {
-                .icon-image {
-                    max-height: 1.5em;
-                    max-width: 1.5em;
-                    bottom: -0.5em;
-                    left: -0.3em;
-                }
+.keep {
+    white-space: nowrap;
+}
 
-                .icon-picture {
-                    max-height: 1.5em;
-                    max-width: 1.5em;
-                }
-            }
+.part.point {
+    font-size: 1.4em;
+    white-space: nowrap;
+
+    // The feather, as the card draws it: taller than the number, a little under its line and
+    // tucked against it. It is placed in the line itself, so that it takes the room it is drawn in.
+    ::ng-deep {
+        .icon-picture {
+            max-width: 1.2em;
+            max-height: 1.2em;
         }
 
-        .part.point:not(:first-child) {
-            margin-top: -1em;
+        .icon-image {
+            max-width: 1.2em;
+            max-height: 1.2em;
+            bottom: 0;
+            margin-left: -0.3em;
+            vertical-align: -0.35em;
         }
-
-        .part.point:first-child {
-            margin-bottom: -0.8em;
-        }
-
-    }
-
-    :not(:first-child) {
-        margin-left: 0.2em;
     }
 }
 
-.row {
-    display: flex;
-    flex-wrap: nowrap;
+// The note, in italics. Two lines of it, and an ellipsis where it has more.
+.explanation {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    margin-top: var(--ws-s1);
+    font-family: Jost, var(--script-face, sans-serif), sans-serif;
+    font-size: var(--ws-t-fine);
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.4;
+}
+
+// What the row and the list need of Material's own elements, which are drawn outside this
+// component, in the layer of the open list.
+::ng-deep {
+    // What a row holds has the row's whole width: Material makes it as wide as its longest line.
+    .bonus-card-option .mdc-list-item__primary-text {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    // Rows are as tall as their cards differ: a line tells one from the next.
+    .bonus-card-option + .bonus-card-option {
+        border-top: 1px solid var(--ws-line);
+    }
+
+    // The open list is as tall as the window has room on either side of the field, so that more
+    // than one row is in view and the tallest row is whole in it: never lower than Material's own
+    // list, and never taller than half the window less the field.
+    div.mat-mdc-autocomplete-panel:has(> .bonus-card-option) {
+        max-height: clamp(256px, 50vh - 40px, 440px);
+    }
 }

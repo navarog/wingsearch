@@ -476,18 +476,6 @@ strong[applink] {
     cursor: pointer;
 }
 
-@media screen and (min-width: 600px) {
-    .bonus-card-option {
-        height: 128px!important;
-    }
-}
-
-@media screen and (max-width: 599px) {
-    .bonus-card-option {
-        height: 148px!important;
-    }
-}
-
 @font-face {
     font-family: CardenioModernBold;
     src: url('assets/fonts/CardenioModern-Bold.otf') format("opentype");
