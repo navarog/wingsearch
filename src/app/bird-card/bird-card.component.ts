@@ -4,7 +4,7 @@ import { Store } from '@ngrx/store'
 import { BirdCard, AppState, ExpansionType, PackType, englishOnly } from '../store/app.interfaces'
 import { POWER_TITLES } from '../store/card-words'
 import { TranslatePipe, phrase } from '../translate.pipe'
-import { cardArtUrl, showsPlate } from '../store/asset-packs'
+import { cardArtUrl } from '../store/asset-packs'
 import { NearScreen } from '../near-screen'
 import { beakDirectionIcons } from '../store/fan-art'
 
@@ -25,6 +25,11 @@ export class BirdCardComponent implements OnInit, OnDestroy {
   @Input()
   card: BirdCard
 
+  /**
+   * Whether the card draws its beak mark. The card of a bird's page always does. A card of the
+   * list does while a beak filter is on (`beakFilterOn` of the store, which the list reads once and
+   * hands to its cards), and no other card does: the mark is no part of the printed card's layout.
+   */
   @Input()
   showBeakDirection = false
 
@@ -146,21 +151,23 @@ export class BirdCardComponent implements OnInit, OnDestroy {
   }
 
   /**
-   * A historical plate is never mirrored, and about half of them face the other way than the
-   * printed card, whose direction is what the beak goals count. So a card that shows a plate also
-   * shows the printed direction, in the grid as well as in the detail dialog.
-   */
-  plateShown(assetPack: string): boolean {
-    return showsPlate(assetPack, this.card.id)
-  }
-
-  /**
-   * The printed direction for a card that shows a plate. A bird that faces neither way gets both
-   * icons struck through rather than no icon, because the plate beside it does face some way.
+   * What the beak mark shows: the printed card's direction, which is what the beak filter reads,
+   * whatever picture the card is painted with. A historical plate is never mirrored and may face
+   * the other way, and a silhouette may not show which way its bird faces. A bird that faces
+   * neither way gets both icons struck through rather than no icon: a card without a mark would
+   * say nothing, and the picture beside it does face some way.
    */
   get printedBeak(): { icons: string, neither: boolean } {
     const icons = beakDirectionIcons(this.card['Beak direction'])
     return { icons: icons || '[beak_pointing_left][beak_pointing_right]', neither: !icons }
+  }
+
+  /**
+   * Five or six eggs are three rows, which fill the left column of a card of the list: there the
+   * mark stands beside the last row of eggs and not under it (the stylesheet says where).
+   */
+  get eggsFillColumn(): boolean {
+    return this.card['Egg limit'] > 4
   }
 
   displayName(card: BirdCard): string {
@@ -204,14 +211,6 @@ export class BirdCardComponent implements OnInit, OnDestroy {
       [ExpansionType.Asia]: 'swift_start_asia',
     }
     return this.card['Swift Start'] ? iconMap[this.card.Set] || '' : ''
-  }
-
-  /**
-   * The beak icon of a card on its page while it shows no plate: the icons every other place draws
-   * for the card's mark. A table of its own here had no line for `LL`, which counts as facing left.
-   */
-  getBeakDirectionIcon(): string {
-    return beakDirectionIcons(this.card['Beak direction'])
   }
 
   isPromo(): boolean {

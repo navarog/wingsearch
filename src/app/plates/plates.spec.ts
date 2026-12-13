@@ -2336,7 +2336,8 @@ describe('historical plates', () => {
       fixture.detectChanges()
 
       expect(art(el)).toContain(`assets/cards/birds-plates/${robin.id}.webp`)
-      expect(beak(el)).toEqual(['beak_pointing_right'])
+      // A card draws its beak mark when it is told to and not because it shows a plate.
+      expect(beak(el)).toEqual([])
     })
 
     // Every card on the screen is checked on every pass. The picture used to be bound through a new
@@ -2374,11 +2375,14 @@ describe('historical plates', () => {
       expect(subscriptions).toBe(1)
     })
 
-    // The grid shows no beak icon otherwise; the detail dialog always has.
-    it('shows the printed beak direction on a card that shows a plate, and only there', () => {
+    // The list tells its cards so while a beak filter is on; a card's page always does.
+    it('shows the printed beak direction on a card that shows a plate when the card is told to, and on no card that is not', () => {
       const robin = card('American Robin')
       expect(robin['Beak direction']).toBe('R')
-      expect(beak(render(BirdCardComponent, robin, PLATES).el)).toEqual(['beak_pointing_right'])
+      expect(beak(render(BirdCardComponent, robin, PLATES, { showBeakDirection: true }).el)).toEqual(['beak_pointing_right'])
+
+      TestBed.resetTestingModule()
+      expect(beak(render(BirdCardComponent, robin, PLATES).el)).toEqual([])
 
       TestBed.resetTestingModule()
       expect(beak(render(BirdCardComponent, robin, SILHOUETTES).el)).toEqual([])
@@ -2390,7 +2394,7 @@ describe('historical plates', () => {
     it('strikes through both directions for a bird whose printed card faces neither way', () => {
       const owl = card('Barn Owl')
       expect(owl['Beak direction']).toBe('N')
-      const { el } = render(BirdCardComponent, owl, PLATES)
+      const { el } = render(BirdCardComponent, owl, PLATES, { showBeakDirection: true })
 
       expect(beak(el)).toEqual(['beak_pointing_left', 'beak_pointing_right'])
       expect(el.querySelector('.beak').classList).toContain('neither')
@@ -2399,7 +2403,7 @@ describe('historical plates', () => {
     it('counts a card with two birds facing left as facing left', () => {
       const grebe = card('Great Crested Grebe')
       expect(grebe['Beak direction']).toBe('LL')
-      const { el } = render(BirdCardComponent, grebe, PLATES)
+      const { el } = render(BirdCardComponent, grebe, PLATES, { showBeakDirection: true })
 
       expect(beak(el)).toEqual(['beak_pointing_left'])
       expect(el.querySelector('.beak').classList).not.toContain('neither')
@@ -2427,12 +2431,12 @@ describe('historical plates', () => {
     // Every bird card, drawn as its page draws it for a visitor who has not chosen the plates. The
     // icons are written out mark by mark and not taken from the function that draws them, so a mark
     // the data gains later fails here until somebody has said what its card draws.
-    it('draws on a card\'s page the beak icon of every bird\'s mark, and none for a bird that faces neither way', () => {
+    it('draws on a card\'s page the beak icon of every bird\'s mark, and both icons for a bird that faces neither way', () => {
       const ICONS: Record<string, string[]> = {
         L: ['beak_pointing_left'],
         LL: ['beak_pointing_left'],
         LR: ['beak_pointing_left', 'beak_pointing_right'],
-        N: [],
+        N: ['beak_pointing_left', 'beak_pointing_right'],
         R: ['beak_pointing_right'],
       }
       const birds = initialState.birdCards.filter(isBirdCard)
@@ -2448,10 +2452,10 @@ describe('historical plates', () => {
       expect([...new Set(birds.map(bird => bird['Beak direction'] as string))].sort()).toEqual(Object.keys(ICONS))
     })
 
-    it('gives a hummingbird card the printed direction too, which it otherwise never shows', () => {
+    it('gives a hummingbird card the printed direction too, when the card is told to', () => {
       const hermit = card('Minute Hermit')
       expect(hermit['Beak direction']).toBe('L')
-      const shown = render(HummingbirdCardComponent, hermit, PLATES).el
+      const shown = render(HummingbirdCardComponent, hermit, PLATES, { showBeakDirection: true }).el
       expect(art(shown)).toContain(`assets/cards/birds-plates/${hermit.id}.webp`)
       expect(beak(shown)).toEqual(['beak_pointing_left'])
 
