@@ -379,7 +379,8 @@ describe('AppComponent and the count without cookies', () => {
   // The place that says what a hand-made picture is asked to be lies over a card's page, at the
   // card's own address with a name after it. The card never left: the way there and the way back
   // are no view of a card, as a card that closes over the page it was opened from is none.
-  it('tells the count of no page for the place over a card\'s page: the card\'s address with something after it is that card\'s page', async () => {
+  it('tells the count of no page for the place over a card\'s page: '
+    + 'the card\'s address with something after it is that card\'s page', async () => {
     const { count, router } = startAt('')
 
     for (const url of ['/card/182', '/card/182#draw-this-bird', '/card/182', '/card/183#draw-this-bird', '/card/183', '/'])

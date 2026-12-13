@@ -378,11 +378,15 @@ for (const [project, sizes] of Object.entries(LIST_SIZES)) {
 
 // ---- a press, and the keyboard ----
 
-test('a press and Enter on the sign open the place over the bird\'s page, in the same tab, and Tab comes to the sign after the card\'s page bar', async ({
+test('a press and Enter on the sign open the place over the bird\'s page, in the same tab; the keyboard shows on the sign, and Tab goes on from it to the links under the card', async ({
   page, context, baseURL, guard,
 }) => {
   await returning(context, baseURL)
   const holder = await open(page, BIRD)
+  // The sign is brought into the window first, as a press brings it, and the page is left to rest there:
+  // what a page asks for when it is scrolled, a picture whose place has come near, is not the sign's.
+  await sign(holder).scrollIntoViewIfNeeded()
+  await page.waitForLoadState('networkidle')
   const before = guard.requests.length
 
   // A press on the sign: the place, over the page, at the card's address with the place's name after it. No tab opens.
@@ -390,6 +394,8 @@ test('a press and Enter on the sign open the place over the bird\'s page, in the
   await placeOpen(page)
   await expect(page).toHaveURL(url => url.pathname === `/wingsearch/card/${BIRD.id}` && url.hash === `#${PLACE_FRAGMENT}`)
   expect(context.pages()).toHaveLength(1)
+  // Nothing was asked of any server for it: the sign, the place and its words are in what the page had.
+  expect(guard.requests.slice(before)).toEqual([])
   await expect(page.locator('.card-page')).toHaveCount(1)
   await ask(page).getByRole('button', { name: 'Close', exact: true }).click()
   await placeGone(page)
@@ -414,9 +420,6 @@ test('a press and Enter on the sign open the place over the bird\'s page, in the
   // After the sign comes what follows the card: the first link to the species.
   await page.keyboard.press('Tab')
   await expect(holder.locator('app-species-links a').first()).toBeFocused()
-
-  // Nothing was asked of any server for it: the sign, the place and its words are in what the page had.
-  expect(guard.requests.slice(before)).toEqual([])
 })
 
 // ---- where the sign lies ----

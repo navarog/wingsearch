@@ -493,6 +493,10 @@ and a pick by the language's code;
 a bird's page by what it meets (a plate or none, a picture of fan art, its maps),
 its links by the site or the kind of source,
 and its two forms by which form;
+the sign that asks for hand-made art under a card and the link to the form in the place it opens,
+each by its own name and once,
+where the place is no screen and no second view of its card,
+and nothing of the bird or of the form is in any request;
 Birdle played to its end with a guessed bird's card and the reveal's card opened,
 the result shared,
 the results cleared and the link back pressed,
@@ -513,6 +517,11 @@ while the same bird's card from the list says each;
 the links under a guessed bird's plate and "Plate credits" pressed over Birdle,
 which say a link's fixed name and no second name,
 and each from the list;
+the sign of a guessed bird's card over Birdle,
+which leaves Birdle for the place at the card's address,
+and the link to the form there,
+which say nothing,
+while from the list each says its name;
 the limit of four names of what a page met before a control is used,
 on a page where five files fail;
 a first visit's line by its kind and its buttons by a word each,
@@ -1007,10 +1016,11 @@ under 660px every tile must have its name under its card,
 the name its button says,
 hidden from a screen reader and inside what a press opens,
 and from 660px none;
-the sign that asks for hand-made art must keep to its card where a name stands under the card and where none does:
-at eight widths its room is 26% to 49% of the card's height down and never of the tile's,
-the sign ends above the card's middle and a press at the middle is the card's,
-on the bird and on the hummingbird with the longest names of those that carry the sign;
+the tile of a card that hand-made art is asked for must hold its card and nothing else where a name stands under the card and where none does:
+at eight widths it has no sign,
+no link and no box of its own for something laid over the card,
+and a press at the card's middle is the card's,
+on the bird and on the hummingbird with the longest names of those that carry the sign on their pages;
 the line over the window's foot must say how many of the cards are shown,
 and the line after the last card that every card is;
 and while cards are still to come the last row must be whole,
@@ -3036,128 +3046,223 @@ and a page's card its mark whatever filter the list behind it has:
 a test for each of the two visitors.
 The card the daily puzzle reveals must draw no mark, after a visit to the list with a beak filter on and on a visit that begins at the puzzle, and the page that card opens must draw one.
 On a first visit, at 1280x800, 1000x800 and 390x844, a press at the middle of a mark must land on its card and open the card's page, and Tab through the list must stop on no mark.
-After a card Tab must come to the next card, or first to the card's own sign that asks for hand-made art, which is a link after the card in its tile.
-A card that carries that sign is tried by itself: the bird with the most eggs of those that carry it and face left or right, by the list of those birds and the card data.
-Its sign,
+After a card Tab must come to the next card: a card of the list is its control and nothing else.
+A card that hand-made art is asked for is tried by itself: the bird with the most eggs of those that carry the sign on their pages and face left or right, by the list of those birds and the card data.
+In the list with a beak filter on its tile must hold its card alone, with no sign and no link, and a press at the mark's middle must be the card's.
+On the bird's page its sign,
 with the ring the keyboard draws round it,
-must lie clear of its beak mark,
-and a press at the mark's middle must be the card's:
-in the list with a beak filter on,
-on the bird's page,
-and on that page in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
-where a mark that stands beside the eggs must stand under the sign.
+must begin under the card and lie clear of the beak mark,
+and a press at the mark's middle must be the card's,
+also in a window whose card is low (860x800 on the desktop, 320x568 on the phone),
+where a mark of a bird with three rows of eggs stands beside them.
 And with a beak filter on, at 320x568, 390x844 and 1280x800, every card of the list must be the size it is without the filter, every mark whole inside its card, and the page no wider than its window.
 
 [art-wanted.spec.ts](art-wanted.spec.ts) is about the sign that asks for hand-made art (`src/app/art-wanted`):
-a link on the silhouette of a bird for which no free painted plate was found,
+a link in a line under the card on the page of a bird for which no free painted plate was found,
 for a visitor whose display is the historical plates.
+The list has no sign.
 No test names a bird for being on the list or for having no plate:
-each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build,
+each takes the first card of its kind by the list (`src/app/art-wanted/art-wanted.json`) and by the files of the build ([draw-ask.ts](draw-ask.ts)),
 and the tests that go over every card that carries the sign read the list when the tests are listed.
-A bird and a hummingbird of the list that have no plate must carry the sign in the list:
-one link to the bird-art form with the card's English name and its id,
-which opens a tab of its own and is named by its words,
-the bird's name and "(opens GitHub in a new tab)".
-It must stand in the tile after the card's control, and no card's control may hold a link.
-A bird without a plate that is not on the list and a bird with a plate must carry none, in the list and on their pages.
-The tile of each and the card's place on its page must be no positioned box:
-only the box of a card that carries the sign is one,
-and a browser paints such a box in a later pass,
-which on a bird's page put the card's shadow over the line under the card.
+**In the list** a bird and a hummingbird of the list that have no plate must have no sign:
+the tile of each must hold its card's control and nothing else,
+no link,
+no word of the sign,
+and be no positioned box.
+Every card that carries the sign on its page is held to that,
+by typing its name into the search box,
+at 1280x800 and 990x800 in the desktop project and at 390x844,
+330x640,
+990x800 and 320x568 in the phone project,
+the sizes at which the sign was held to its card while it lay in the list and the narrowest phone.
+At each of those sizes the list is also scrolled to its end twice,
+so that it takes its next cards twice:
+no tile may hold a sign or a link then,
+and some of the cards on the page must be cards that carry the sign on their own pages.
+**The phone project's 990x800 is a finger in a wide window**, as on a tablet, and a test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
+A bird without a plate that is not on the list and a bird with a plate must have no sign on their pages:
+what holds the card there must hold the card's place and the links to the species and nothing else,
+and the card's place must be no positioned box.
 **For a bird of the list that has a plate the test brings a list of its own.**
 The build holds the list in its script and has no door for another,
 so the test answers the request for the site's script with the script as it was built but for the list (`withList()`),
 which it finds by its ids as the build wrote them,
 and it fails where it does not find the list exactly once.
-The list it writes has one bird more that has a plate, which must carry no sign, and one bird more that has none, which must carry it: that the second does shows that the page went by the test's list.
-On a bird's page the sign must follow the card in the card's place, and the one other link to the form on the page must be the "Fan art" part's, to the same address.
-With a made-up player's picture of the bird the page's card must have no sign, the next bird of the list on the same open page must have its own, and the bird's tile in the list must keep its sign.
-With the silhouettes or Robbie's birds stored as the visitor's choice no card may carry a sign, in the list or on a page, and a choice made in the panel must take the sign away and bring it back.
-**The test that presses the sign for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
-A press on the sign and Enter on it must each open the form's address in a new tab that cannot reach the page it came from,
-with the list left at its address and no card opened;
-a press on the card as a whole,
-which lands at the card's middle,
-must open the bird's page,
-and so must a press on the card inside the sign's room,
-beside the sign;
-and a press on the sign of that page must open the form and leave the page open.
-The requests that left the site must be those three, to the form's address, and nothing else.
-Tab from the card must come to its sign, which must show a ring, Shift+Tab must go back to the card, and Enter on the card must open its page.
-**Where the sign lies is read on every card that carries it**,
-in the list at 1280x800 and 990x800 in the desktop project and at 390x844,
-330x640 and 990x800 in the phone project (990 and 330px have the smallest cards the list draws),
-and on the card's page at 1280x800,
-1000x800,
-390x844 and 320x568.
-The sign's box,
+The list it writes has one bird more that has a plate,
+whose page must have no sign,
+and one bird more that has none,
+whose page must have it:
+that the second does shows that the page went by the test's list.
+**On a bird's page** the sign must follow the card's place and stand before the links to the species,
+the card's place must hold the card alone,
+and the sign must be a link to the card's own address with the place's name after it,
+in the same tab,
+named by its words and the bird's name,
+with no word of GitHub or of a new tab.
+The one link to the form on the page must be the "Fan art" part's, as it was.
+With a made-up player's picture of the bird the page must have no sign and no line for one, and the next bird of the list on the same open page must have its own.
+With the silhouettes or Robbie's birds stored as the visitor's choice no page may have a sign, and a choice made in the panel must take the sign off the page and bring it back.
+A press on the sign and Enter on it must each open the place over the page,
+at the card's address with the place's name after it,
+with no tab opened;
+the keyboard must show on the sign as a ring of 3px,
+2px away,
+round what is painted;
+and after the place is closed Tab must go on from the sign to the first link to the species.
+The first press must ask no server for anything:
+the sign is brought into the window before it is pressed,
+and the requests are counted from when the page has rested there,
+because a page that is scrolled can ask for a picture whose place has come near.
+**Where the sign lies is read on every card that carries it**, on the card's page at 1280x800 and 1000x800 in the desktop project and at 390x844 and 320x568 in the phone project.
+The sign's painted box,
 made 5px larger on every side for the ring the keyboard draws round it,
-must lie on none of the card's marks (each of its pictures, each run of its letters, and the boxes of its name, its habitats, its power and its foot);
-the sign must not lie on the card's middle or within a pixel of it,
-where a press on the card as a whole lands;
-the sign must be inside the card,
-44px wide or more,
+must lie clear of the card's place,
+in which every printed mark of the card and every pixel of the silhouette's bird lies,
+and on no letter and no picture of the links to the species under it;
+the link,
+which is what takes a press,
+must lie on neither the card nor a link to the species;
+the painted box must be inside the card's column and,
+with its English words,
+no more than 3,841 px²,
+half of the least the sign took while it lay on the card (7,683 px² at 1280x800, measured on the build before);
+the link must be 44px wide or more,
 44px high or more in the phone project and 24px in the desktop project,
 with letters of 11px or more and none of its words cut off.
-**The phone project's 990x800 is a finger in a wide window**,
-as on a tablet:
-the list draws six cards in a row there,
-151.7px wide,
-and the sign is a finger's 44px tall all the same,
-so that is the size at which a sign comes nearest to its card's middle (2.6px above it on a hummingbird card, measured on 12 Dec 2026).
-A test of that size says "under a finger" in its title, because the desktop project has a test of the same size.
+**The look is tried first**:
+on a sign that the test lays over the card again,
+which it must name as lying on the card,
+and on a sign whose link is made no taller than what is painted,
+which it must name as too low for a finger.
 The cards are gone through in halves,
-a test a half:
-in the list by typing each card's name into the search box,
-and on the page by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`).
-That road was measured for what these tests read (11 Dec 2026):
-the sign's box,
-the room it stands in,
-the size of its letters,
-their lines and the distance to the nearest mark were read on a page loaded from the card's address and on a page that had gone on to the card,
-for every card that carried the sign,
-at the four sizes,
-and no number differed.
+a test a half,
+by opening the first card by its address and going on to every next one inside the open page (`open-page.ts`):
+the card and the sign are laid out by the card's column,
+which is the same on either road.
 Those tests say a limit of 60 s: on a busy machine a load took 2 s and a look half a second at the most, which is 12 s for the longest of them.
 The sign's words must stand out from their ground by 4.5 to 1 (`contrast.ts`), on a ground of their own and on no picture.
-In German,
-which has no words for the sign,
-the words must be the English ones and say that they are English on their own element,
-and the link's name must hold the bird's German name;
-the address must still hold the English name.
-With a long made-up translation the sign must stay on its card and off the card's marks and its middle,
+In German, which has no words for the sign, the words must be the English ones and say that they are English on their own element, and the link's name must hold the bird's German name.
+With a long made-up translation the sign must stay under its card,
+inside the card's column and clear of the card and of the links under it,
 of a size for a mouse or a finger,
-in the list and on the page,
-at the sizes of the list's tests but for 320x568 in the place of 330x640;
-its words may then be cut off.
+at the four sizes of the page's tests;
+its words take more lines then,
+and the bound on what is painted is not held.
 On a first visit,
 at 1280x800,
 1000x800 and 390x844,
-every sign among the first cards of the list and the sign of a bird's page must take a press at its middle and 4px inside either end,
+the list must have no sign,
+the sign of a bird's page must take a press at its middle and 4px inside either end,
+a press on it must open the place,
 and no cookie may be written.
-A first visit must ask for the same files with signs on its first screen as with an empty list in the site's script, and for none with `art-wanted` in its name.
+A first visit to the list must ask for the same files as the build has them and with an empty list in the site's script, and for none with `art-wanted`, `draw-ask` or `draw-this-bird` in its name.
 The build must hold no file of the list,
+of the sign or of the place,
 hold the list's ids once in its scripts,
 and neither the names the file has for them nor what the file says of itself,
-and the page written at build time for the bird must not hold the sign.
-Under the published name,
-with the counter answered by the tests' stand-in,
-a press and Enter on the sign,
-kept from going anywhere,
-must tell the count without cookies nothing:
-the card beside the sign is pressed after it,
-and the card's name must be the one name of a control that was sent,
-with nothing of the form's address in any request.
-And in the daily puzzle, on the first day whose bird carries the sign in the list, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
-**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign on its card.
+hold the place's name in one script,
+and the page written at build time for the bird must hold neither the sign nor the place.
+In the daily puzzle, on the first day whose bird carries the sign on its page, with another such bird guessed first, no row and no card of the reveal may have a sign or its words.
+**A guessed bird's card that the puzzle opens over itself is another matter**: it is that bird's page, at the puzzle's address, and a bird's page has the sign under its card.
 A second test plays the first day whose bird carries no sign,
 guesses a bird that carries the sign and one that has a plate,
 and opens each from its row:
-the first page must have the sign after the card in the card's place,
-with that bird's own address of the form,
+the first page must have the sign after the card's place,
+as a link to that bird's own address with the place's name after it,
 and the second none,
 with no sign in any row before,
 under or after either page and the address the puzzle's throughout.
+What the count is told of the sign is count-met.spec.ts's.
+
+[draw-ask.spec.ts](draw-ask.spec.ts) is about the place that the sign opens (`src/app/art-wanted/draw-ask.component`):
+a panel over the card's page that says what a hand-made picture of the bird is asked to be,
+and then has the one link that leaves the site,
+to the form a picture is sent with.
+Its address is the card's own with `draw-this-bird` after a `#`.
+It takes its cards as art-wanted.spec.ts does,
+and reads the place's words from the app's own file (`src/app/art-wanted/draw-ask-words.ts`),
+so a text that is reworded there is reworded in the tests by itself.
+What the words say is held to the form by `test/draw-ask.test.mjs`, not here.
+**What the place holds** is read as it is drawn,
+for a bird and for a hummingbird that carry the sign:
+one heading,
+an `h2` with the sign's words and the bird's name;
+the texts above the link,
+in their order,
+the first of them only where the site has no painted picture of the bird;
+one link,
+to the form's address with the card's English name and its id,
+in a tab of its own with `rel="noopener noreferrer"`,
+named by its words and "(opens GitHub in a new tab)";
+one button,
+"Close";
+under them the line about a GitHub account;
+and no picture,
+field or frame.
+The place must be a dialog named by its heading, with the card's page under it, and the words above the link must be 136 at the most.
+Every text of it must stand out from its ground as the page's own text has to.
+**The ways out.**
+"Close",
+Escape and a press on the veil beside the place must each lead back to the card's page,
+at the card's address,
+with the page as it was and its sign in sight,
+and add no entry to the history;
+Back from the place must be the card's page,
+and Forward the place again,
+with all it holds.
+A card that was opened from the list, whose place was opened and closed, must be left by "Back" in its bar for the list as it was, with the search in the address and the keyboard on the card's tile.
+An open page that goes on to another card must take its place with it:
+the place opened on the second card,
+two steps back and two steps forward,
+with no place over a card's page whose address does not name one.
+**The address.**
+On a fresh visit the place's address must be answered with status 200,
+show the card's page with the place over it and have the card's own title;
+"Close" there must leave the card's page at the card's own address with no entry added,
+and "Back" in the page's bar must then put the list in its place.
+The address with a view after the card's number must open the place too, and Escape must leave the card's page with that view.
+For a bird that has a plate the address must open the place without its first sentence;
+for a visitor who chose the silhouettes,
+whose pages have no sign,
+it must open the place as for any other;
+for a bonus card it must show the card's page and nothing over it,
+which "Back" leaves for the list;
+and for a number that is no card it must show the list,
+with no dialog.
+**The keyboard.**
+When Enter on the sign opens the place the keyboard must be with the place,
+Tab must come to the link and then to "Close" and stay inside the place,
+and Enter on "Close" must close it and hand the keyboard back to the sign.
+An Enter that is held on "Close" must close the place and nothing after it: the card's page stays, and the place does not open again.
+**The test that follows the link for real opens a browser profile of its own**, in which every address of another host is answered by the test with an empty page, and a host of the counter is refused.
+Until the link is pressed nothing may have asked another host for anything;
+a press and Enter on the link must each open the form's address in a new tab that cannot reach the page it came from,
+with the place left open at its address;
+and the requests that left the site must be those two.
+Between the press on the sign and the place at rest the page must ask no server for anything.
+In German every text of the place must be the English one and say so on its own element,
+the heading must hold the bird's German name,
+which says no language of its own,
+"Close" must say that it is English exactly where the language has no word for it,
+and the form's address must hold the English name.
+**A first visit**,
+at 1280x800,
+1000x800,
+390x844 and 320x568:
+the place must lie inside the window with 8px or more at each side,
+nothing may reach sideways out of it and the page may be no wider for it,
+the link must end within two of the window's heights of the place's top,
+the place must fit a window 800px tall or more whole,
+its link and its button must each take a press at the middle and 4px inside either end,
+once they are brought into view,
+and a press on "Close" must close it,
+with no cookie written.
+The size of 320x568 is where the place is taller than its window and has to scroll by itself:
+its link and its button lay under the window's edge there until the place's height was limited by a length of the window.
+**Over the daily puzzle** the sign of a guessed bird's card must leave the puzzle for the place at the card's address,
+with one card's page under it and no puzzle on the screen;
+"Close" must lead back to the puzzle with the card open over it,
+and "Back" in that card's bar to the puzzle with the guess in its row.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,

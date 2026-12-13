@@ -369,7 +369,8 @@ describe('the list', () => {
   }
   const parts = (tile: Element) => Array.from(tile.children).map(part => part.localName)
 
-  it('draws no sign: the tile of a card that hand-made art is asked for holds the card\'s control and nothing else, like every tile', () => {
+  it('draws no sign: the tile of a card that hand-made art is asked for holds the card\'s control and nothing else, '
+    + 'like every tile', () => {
     const tiles = draw()
 
     expect(showsArtSign(PLATES, BOOBY.id) && showsArtSign(PLATES, WOODSTAR.id)).toBe(true)
@@ -452,8 +453,12 @@ describe('a bird\'s page', () => {
       return { close: place.close, afterClosed: () => closed, keydownEvents: () => EMPTY, backdropClick: () => EMPTY }
     } }
     TestBed.configureTestingModule({
-      imports: [RouterTestingModule.withRoutes([{ path: 'card/:id', component: BlankComponent }, { path: 'birdle', component: BlankComponent }])],
-      declarations: [BirdCardDetailComponent, ArtWantedComponent, BlankComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...WORDS],
+      imports: [RouterTestingModule.withRoutes([
+        { path: 'card/:id', component: BlankComponent }, { path: 'birdle', component: BlankComponent },
+      ])],
+      declarations: [
+        BirdCardDetailComponent, ArtWantedComponent, BlankComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...WORDS,
+      ],
       providers: [
         provideMockStore({ initialState: state({ assetPack }) }),
         provideHttpClient(),
@@ -587,7 +592,8 @@ describe('a bird\'s page', () => {
 
   // ---- the place the sign opens ----
 
-  it('opens the place over itself when the address is the card\'s with the place\'s name after it, and closes it when it is the card\'s alone', async () => {
+  it('opens the place over itself when the address is the card\'s with the place\'s name after it, '
+    + 'and closes it when it is the card\'s alone', async () => {
     configure()
     open(BOOBY)
     await go('/card/263')
@@ -618,7 +624,8 @@ describe('a bird\'s page', () => {
     expect(opened[0].data.card()).toBe(BOOBY)
   })
 
-  it('opens it for a bird without a sign too: a bird with a plate, a bird that is not on the list, a display that is not the plates', async () => {
+  it('opens it for a bird without a sign too: a bird with a plate, a bird that is not on the list, '
+    + 'a display that is not the plates', async () => {
     configure(SILHOUETTES)
     for (const card of [WOODPECKER, PLOVER, BOOBY]) {
       opened = []
@@ -698,7 +705,8 @@ describe('a bird\'s page', () => {
     fixture.nativeElement.remove()
   })
 
-  it('opens no place over a card of the daily puzzle, whose page is not open by an address: its sign leads to the card\'s own address', async () => {
+  it('opens no place over a card of the daily puzzle, whose page is not open by an address: '
+    + 'its sign leads to the card\'s own address', async () => {
     configure()
     data = { card: null, leave: () => undefined }
     await go('/birdle')

@@ -142,7 +142,8 @@ describe('DrawAskComponent', () => {
     expect(text(links[0])).toBe('Continue on GitHub')
     expect(links[0].getAttribute('href')).toBe(submitArtUrl('Abbott\'s Booby', 263))
     expect(links[0].getAttribute('href'))
-      .toBe('https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml&title=Bird%20art%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263')
+      .toBe('https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml'
+        + '&title=Bird%20art%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263')
     const address = new URL(links[0].href)
     expect([...address.searchParams.keys()]).toEqual(['template', 'title', 'bird', 'card'])
     // It leaves the site: a tab of its own, and nothing told to the other site about this page.
