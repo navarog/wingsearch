@@ -1908,12 +1908,15 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-469 of the 601 plates have a larger picture: 469 from the scan's own pixels and none
-enlarged by an upscaler. 132 keep the card's picture: 9 because the scan has hardly more of the
+468 of the 601 plates have a larger picture: 468 from the scan's own pixels and none
+enlarged by an upscaler. 133 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 117 that were edited after the cut and have no larger picture of their edit
 (112 of the 229 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
+One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
+larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
+cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
 Together the larger pictures are 35.3 MB (the card's pictures are 16.5 MB); the mean is 75 kB and
@@ -1932,8 +1935,10 @@ colour. It is written as WebP at the quality of its kind (`quality()` in `cut-pl
 `LARGE_QUALITY`, 45, where it was made smaller, and `WHOLE_QUALITY`, 70, where it has the scan's
 pixels as they are (the card's pictures are written at 80). A plate whose painted scene the cutter
 left out ("Painted scenes", above) is cut with the same settings for both files, so the scene is
-left out of its larger picture as it is left out of its card's: the 11 such plates of the pack that
-were not edited after the cut have one. The California Scrub-Jay's (card 583), the Plains-Wanderer's
+left out of its larger picture as it is left out of its card's: ten of the 11 such plates of the
+pack that were not edited after the cut have one; the Northern Bobwhite's plate (card 174) had one
+that was taken out of the pack again when it was looked at ("The larger pictures that were looked at
+after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220", below). The California Scrub-Jay's (card 583), the Plains-Wanderer's
 (card 325) and the Purple Heron's (card 415) were edited after the cut as well, and their larger
 pictures are those of their edits.
 
@@ -1967,7 +1972,9 @@ what is kept, at every stretch where a mask's outline runs along its prompt box,
 between two masks and at every foot. The reader said of each whether the bird is whole, and whether
 there is a rim of the scene that was taken away, a step or a straight line along a mask, a
 see-through crack, paper of the scan left in a gap, or anything else the card's picture does not
-show. A picture with a fault that shows on white at that size is not in the pack, also where the
+show. Two of them (cards 151 and 220) were looked at so on 12 December 2026, the day they came in,
+after they had come in ("The larger pictures that were looked at after their plates came in on the
+answer of 12 December 2026: cards 151, 174 and 220", below). A picture with a fault that shows on white at that size is not in the pack, also where the
 card's picture has the same fault smaller, which is the usual case: the look kept 103 out (cards 2,
 4, 12, 14, 30, 32, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146,
 148, 161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271,
@@ -1996,9 +2003,9 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (eighteen
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
 plates came later, one hundred and seventeen were edited and lost theirs, one hundred and twelve edited plates
-have the larger picture of their edit, and the pack has 469). Two ways lead under 40, fewer pixels or
+have the larger picture of their edit, and the pack has 468). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2027,14 +2034,14 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the eighteen plates that came later, without the cutter's
+the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
 pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and twelve larger
 pictures of edited plates, the pack's larger pictures are 35.3 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 75 kB, so the pack has room for about sixty-two more.
+**When the 40 MB are full.** A larger picture is about 75 kB, so the pack has room for about sixty-three more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -3931,7 +3938,18 @@ One bird that had no plate has one that was made by 12 December 2026 and was not
 |---|---|---|
 | Northern Bobwhite (174) | The leaf: [n67](https://archive.org/details/bookofbirdscommo00nati/page/n67/mode/1up); the credit is Louis Agassiz Fuertes · The Book of Birds · 1918. The print: two pictures on the page, one above the other; in the lower left corner of the lower picture, which is the card's, three painted initials of which both readings are sure of the last, an F, and which the cut leaves out; under the lower picture, at the left, "RUFFED GROUSE" and under it "BOBWHITE"; at the foot of the page "54". | cut so that its painted scene is not in the picture, and not edited after the cut; the cut leaves out one rectangle: the painter's three initials in the paint, in the ground under the tail; the rock, the leaves and flowers and a second quail behind the rock stay, a leaf at the right and the outermost leaf at the left end in a straight line where the cut's box ends, and the rectangle that leaves the painter's initials out leaves a square corner in the ground under the tail |
 
-**Their larger pictures.** It has the larger picture of its picture for a card's page ("The larger picture on a card's page", above), made from the scan's own pixels by `plate_style.py large` or, for a plate that was not edited, by `cut-plate.py --large`; what stays of a plate, as its row names it, shows there at about twice the size.
+**Its larger picture.** A larger picture for a card's page ("The larger picture on a card's page", above) was made of it from the scan's own pixels by `cut-plate.py --large` and came in with it; it was taken out of the pack again when it was looked at ("The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220", below), and the plate keeps the card's picture alone.
+
+### The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220
+
+Every plate named here came in on what was answered on 12 December 2026, with a larger picture for a card's page ("The larger picture on a card's page", above). What was answered on was the card's picture. The larger picture was made on 12 December 2026, later than that, and when the plate came in it had not been looked at. Each of these larger pictures was looked at on 12 December 2026, after its plate had come in, by someone who had not made it (a fresh run of a language model that was given the scan, the cut, the record with its masks, the card's picture, the larger picture and the questions, and nothing of what anyone thought of the plate): the larger picture at its own size on white, on the card's paper and on a dark ground, beside the card's picture and the scan, and closer at every foot, the bill's tip and the tail's end, at every end of a kept perch, plant or ground, at every side of every region of an edit, at every place inside the bird that is not fully opaque, and along the picture's own four edges. It was said of each whether the bird is whole, whether anything is drawn, filled or recoloured, and what shows on white at the picture's own size that the eye takes for a fault. Whoever brought the plates in then looked at each larger picture at its own size on the same three grounds as well, and saw nothing else.
+
+**What stays in the pack** (cards 151 and 220). In each the bird is whole and nothing is drawn, filled or recoloured, and what the plate's row names shows on white at the picture's own size only if it is looked for, or not at all:
+
+- the House Finch (151): the steps at the leg tufts do not show on white. The lower end of the lowest leaf does: where the drawing fades into the paper, the cut ends it in a frayed line about 93 pixels wide, with teeth of 4 to 10 pixels. That end is the cutter's own and no mask's, the card's picture has it smaller, and drawing the card's picture in its place would not take it away: it was weighed and let stand
+- the Scissor-Tailed Flycatcher (220): the hair-thin bristles at the bill's base and the wisps of the throat's edge end at the mask, and the white marks of the tail are see-through; on white at the picture's own size none of that shows
+
+**What was taken out again** (card 174). The Northern Bobwhite's plate is the cutter's cut with its painted scene left out, and it was not edited after the cut. Its larger picture, 644 by 439 pixels, shows at nearly twice the size what the card's picture has small: the square corner that the rectangle left out over the painter's initials leaves in the ground under the tail, two ruler-straight sides of 71 and 23 pixels that meet in a right angle; a leaf that ends flat on the picture's right edge over 29 pixels; and the top of the rock, whose pale paint the cut's threshold breaks into specks over a band of about 150 by 60 pixels. On white at the picture's own size the square corner is the first thing the eye meets. The card's picture has all three at its own size and was answered on with them; the larger picture was not. So the plate keeps the card's picture alone: its record has no `large`, the file is not in `large/`, and its page draws the card's picture on every screen, as the page of every plate without a larger picture does. Both birds are whole in it, and nothing was drawn, filled or recoloured. The larger picture is the cutter's own, and `cut-plate.py --large` makes it again byte for byte (49,242 bytes, SHA-256 `00b072903ca1e370b750d205eeaa456a4589863889227cf1f511c505efa7789f`): it comes back with its line in the record, once it is answered that the plate may be drawn at that size.
 
 ## The American Bittern's wider scan
 

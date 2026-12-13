@@ -6923,7 +6923,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (469 of the 601; see "The larger picture" under "The historical plates"):
+    where the plate has one (468 of the 601; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -12782,7 +12782,7 @@ The asset pack `plates`: "Historical plates", the last option of the public site
 16.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 601 of the 747 bird and hummingbird cards (80.5%).
-469 of the 601 plates have a larger picture for a card's page as well,
+468 of the 601 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
 35.3 MB,
 which no list names and only that page asks for ("The larger picture" below).
@@ -13604,11 +13604,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  469 of the 601 plates have a larger picture: 469 from the scan's own pixels and none enlarged by an upscaler.
-  132 keep the card's picture:
+  468 of the 601 plates have a larger picture: 468 from the scan's own pixels and none enlarged by an upscaler.
+  133 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
   and 117 that were edited after the cut and have no larger picture of their edit.
+  One had a larger picture that was taken out of the pack again when it was looked at (card 174:
+  the folder's README,
+  "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
   Together they are 35.3 MB, 75 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
@@ -13622,7 +13625,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     A plate has one only where it is at least a quarter wider than the bird is in the card's picture (`WORTH`).
     A plate whose painted scene the cutter left out is cut with the same settings for both files,
     so its larger picture leaves the scene out too:
-    the 11 such plates of the pack that were not edited after the cut have one.
+    ten of the 11 such plates of the pack that were not edited after the cut have one;
+    the Northern Bobwhite's plate (card 174) had one that was taken out of the pack again when it was looked at (the folder's README,
+    "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
     The California Scrub-Jay's (card 583), the Plains-Wanderer's (card 325) and the Purple Heron's (card 415) were edited after the cut as well, and their larger pictures are those of their edits.
   - **A plate that was edited after the cut has the larger picture of its edit, where a look passed it.**
     What its card shows is the edit's picture (`edit.picture`), and the cutter's cut-out alone is the plate as it was before the edit: with its painted scene, its frame or the hard edge of its perch.
@@ -13652,6 +13657,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     along the prompt boxes,
     at the seams between two masks and at every foot,
     by a reader who had not made it (a fresh run of a language model that was given the pictures and the questions and nothing else).
+    Two of them (cards 151 and 220) were looked at so on 12 December 2026,
+    the day they came in,
+    after they had come in (the folder's README, "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
     One with a fault that shows on white at that size is not in the pack,
     also where the card's picture has the same fault smaller:
     the look kept 103 out,
