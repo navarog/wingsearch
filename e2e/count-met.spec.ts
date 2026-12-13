@@ -11,7 +11,7 @@ import {
   metBy, metWithout, partFilesOf,
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
-import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
+import { ZONE, answerOf, cardsDoor, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { IN_PLACE_OF, MadeUp, madeUp as madeUpTexts, reads } from './made-up-bird-texts'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
@@ -470,7 +470,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await page.locator('app-daily-stats .clear').click()
       await page.locator('app-daily-stats .clear-yes').click()
       await page.locator('app-daily-stats .done').click()
-      await page.locator('.daily a.back').click()
+      await cardsDoor(page).click()
       await expect(tiles(page).first()).toBeVisible()
 
       await expect.poll(() => pressed(told), soon).toEqual(['birdle-card', 'birdle-share', 'birdle-sheet', 'birdle-results-cleared', 'birdle-to-list'])
@@ -777,7 +777,7 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
     expect(met(told), 'after the day\'s bird\'s card').toEqual([])
 
     // The list, and then the request that was made over Birdle fails: it says nothing there either.
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await expect(tiles(page).first()).toBeVisible()
     await expect.poll(() => sinceLoad(told), soon).toContain('view-list')
     const before = failed.length
@@ -881,7 +881,7 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
 
     // The same bird's card from the list, and the same presses: each says which, and "Plate credits" its name.
     await closeCard(page)
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await searchBox(page).fill(guessed)
     await expect(tiles(page)).toHaveCount(1)
     await tiles(page).first().click()

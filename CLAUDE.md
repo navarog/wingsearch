@@ -283,7 +283,14 @@ which page the door "Cards" says a visitor is on,
 at a card's address,
 on the rules question page and at that page's address while the site has no such page,
 what the count is handed,
-and its words in a stand-in language that has some of them.
+its words in a stand-in language that has some of them,
+and the band above Birdle:
+Birdle's door as the one that says it is the page,
+by what the shell says and not by the router,
+the same band with the same doors,
+"Cards" handing the count the name of the way from the puzzle to the list there and its own name on the list,
+the names of the other two as on the list,
+and Birdle's door bringing the page to its top on Birdle alone.
 `src/app/search/filter-range/filter-range.component.spec.ts` holds a typed range of the filters (see "The filters: tiles, steps, typed ranges and what is set").
 `src/app/store/typed-range.spec.ts` holds the rules of a typed range to the cards the site ships.
 `src/app/search/what-is-set.spec.ts` holds the list of what is set, which the chips, the lines at the heads of the groups and the number on the buttons are drawn from.
@@ -396,6 +403,7 @@ It also holds each of the three buttons that open a sheet,
 pressed by itself,
 and the button of a hint to handing the count their names,
 and the sheet a newcomer is shown and a guess to handing it none.
+It holds the page to having no way to the list of its own: its head is the puzzle's name and the two buttons that open a sheet, with one heading of the first rank and one `main`.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -792,6 +800,13 @@ the place that the sign under a card opens,
 there and back,
 is no second view of its card,
 and a visit that starts on the place's address is one view of a card.
+It also holds the shell to drawing the band once:
+above the search form on the list's page,
+and at Birdle's address the same band,
+told that the puzzle is on the page,
+with Birdle's door told that it is the page's,
+in one box with the puzzle or the wait for its code,
+and with the search form and the list not drawn.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -1253,6 +1268,30 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/birdle-look.test.mjs` holds Birdle's look as far as files show it (see "The daily puzzle"):
+the colours of the tiles' states are the variables of one marked block at the head of `src/app/daily/_daily.scss`,
+each a token of the look,
+declared there alone and used;
+the puzzle's stylesheets write no colour out but the stripes of a band and the three squares of a shared result,
+in that block,
+and take every face,
+corner and shadow from the look's tokens,
+but for two faces the test names with why;
+the puzzle's templates and code write no style;
+the reading is tried on a colour,
+a face,
+a corner and a shadow planted in a stylesheet,
+ten of them,
+and on what is no fault;
+the shell's template draws the band once,
+under no condition,
+and tells it and Birdle's door which page it is,
+and the shell's stylesheet gives the band and the puzzle the window's height in `dvh` after `vh`;
+the puzzle's template has no link,
+and the band's door "Cards" hands the count its name from the band's code;
+no file under `src` has the large name or names the painted flycatcher,
+and the box around the app has its height and its column from 850px and no other rule;
+and the page that Birdle's address is served with changes its block for the band at steps of the band's stylesheet or of the puzzle's.
 `test/look-words.test.mjs` holds the words of the new look,
 `scripts/look/strings.json` (see "The tokens and the words of the new look"):
 the file lists each string once,
@@ -3417,9 +3456,11 @@ the site's name as a link to the list from 1024px of window and not before,
 with the search field under the doors there;
 Birdle's door with its line from 420px of window and its whole name for a screen reader at every width,
 leading to the puzzle,
-whose page has no band;
+whose page has the same band,
+with Birdle's door as the page a visitor is on;
 the page that Birdle's address is served with standing at one place from its first frame to the puzzle,
-with the large name above it from 850px;
+under a block as tall as the band,
+with no large name above it;
 the page that a card's address is served with having no room and no painting above its summary before the stylesheet is there,
 with the stylesheet and the app's scripts held back,
 and standing where it stood when the stylesheet comes;
@@ -3430,6 +3471,53 @@ which is nothing while they are drawn;
 the order of Tab and the ring;
 every text of the band standing out from its ground;
 and the band in German and in Japanese at three sizes.
+`e2e/look-birdle.spec.ts` holds Birdle in the site's look on the build (see "The daily puzzle"):
+the band above the puzzle against the band above the list at 1280,
+850,
+390 and 320px of window,
+the same doors in the same places,
+each a finger's height,
+with Birdle's door as the one that says it is the page a visitor is on and nothing of the list under the band;
+"Cards" leading from the puzzle to the list at the site's own address,
+Back bringing the game back as it was left,
+and the puzzle's page having no link of its own;
+no page having the large name,
+the room over it or the painted flycatcher,
+at any width;
+the band and the puzzle filling the window at 390x844,
+1280x800 and 1440x1200,
+with the footer at the window's foot while the puzzle's code is on its way,
+on a first visit and over an empty game,
+and in a window that is made lower or taller under the page;
+the page that Birdle's address is served with,
+with the stylesheet and the app's scripts held back,
+having a block of the band's colour as tall as the band and its summary where the puzzle's head begins,
+before the stylesheet is there and with it,
+at the two usual sizes and at the widths on either side of the band's two steps;
+on a phone 390 and 320px wide the band,
+the head,
+the guess field with its button and what the tiles say whole in the window,
+with an empty game,
+with three guesses and solved;
+what the count is told of the band's link and doors above the puzzle,
+which is nothing while the band is drawn and each of the four names once;
+the order of Tab through the band,
+the puzzle's head and the guess field,
+each link and button with the look's ring,
+with the page's one header,
+one navigation,
+one `main` and one heading of the first rank;
+the guess field with the caret in it,
+which has no outline of its own while its bar's edge is heavier by pixels that differ 3 to 1 from what was there,
+on every side of the bar and nowhere else,
+with no box of the guess box anywhere else,
+the same after a press with a pointer,
+and "Guess" with a ring of its own;
+the same field in a forced-colours mode,
+where the bar's edge is two pixels heavier by an outline that no other mode has;
+every text of the puzzle and of its three sheets standing out from its ground,
+the marks of the tiles' states on their bands among them;
+and the band above the puzzle in German and in Japanese at three sizes.
 `e2e/look-filters-frame.spec.ts` holds the search row,
 the row under it and the filters' frame on the build (the same section):
 the field with its name,
@@ -4088,7 +4176,7 @@ npm run preview   # then http://localhost:8080/wingsearch/
 
 **Visual comparison.**
 On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
-which screenshots twelve fixed views in both,
+which screenshots fourteen fixed views in both,
 in the same browser,
 and prints the changed-pixel share per view in the job summary,
 with side-by-side images in the `visual-diff` artifact.
@@ -8894,9 +8982,9 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is what any address does that the site has no page and no route for.
   `e2e/daily.spec.ts` holds that for `/daily` and for an address nobody ever had, and `build-output.test.mjs` that the build has no `daily.html`.
 - **A view of its own, not a dialog over the list.**
-  `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the band, the search form and the list.
+  `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the search form and the list, under the band.
   A page scrolls as a page does, which is what keeps the guess box above a phone's keyboard; and a visitor who opens a shared link does not load and draw the list behind it.
-  The link to it is `DailyLinkComponent`, a door of the band at the head of the list's page, which the shell makes and hands to the band (see "The band, the search row and the filters' frame").
+  The link to it is `DailyLinkComponent`, a door of the band at the page's head, which the shell makes and hands to the band (see "The band, the search row and the filters' frame").
   It is the last door: after "Cards", and after the door of the rules question page while the site has that page (see "The rules question page").
   It says the puzzle's name and after it the line "Guess today's bird", which is not drawn in a window narrower than 420px.
   It takes no room from the cards at any width.
@@ -8906,7 +8994,121 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   with the filters open as well,
   and at three sizes every control of the puzzle's page does.
   It also holds the doors: one row of the band at 1280, 850 and 390px, with the cards where a later visit finds them.
-  It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
+  It names the controls of each state of the puzzle's page, the band's link and doors among them, so **a control added to the puzzle's page fails there until it is named.**
+- **The band stands above the puzzle as above the list, and is the one way between the two.**
+  The shell draws one band (`<app-site-band>` in `app.component.html`), under no condition, and tells it whether the puzzle is on the page (`puzzle`).
+  It is the same element on both pages, so the keyboard stays on a door that led from one to the other.
+  Above the puzzle Birdle's door says that it is the page a visitor is on (`aria-current="page"`, filled, as "Cards" is above the list), and "Cards" does not.
+  A press on Birdle's door there leaves the address and the game as they are and brings the page to its top.
+  **"Cards" leads from the puzzle to the list,
+  at the site's own address**:
+  the list as the plain address shows it to that visitor,
+  at its top,
+  whatever the list was searched for before the puzzle was opened.
+  Back brings the game back as it was left, and one more step back the list as it was left for the puzzle.
+  The puzzle's page has no link of its own: until December 2026 its head began with "← All cards", and that link, its arrow and its row of the sheets are gone.
+  The link with the site's name, in a window from 1024px, leads to the list as well.
+  The search row and the filters are the list's and are not drawn above the puzzle;
+  the band keeps 6px of room at its foot there,
+  and 8px from 700px of window (`.band.ends`),
+  where above the list the search row follows it.
+  The band above the list is what it was: its box in the shell (`.first-screen`) is no box on the list's page (`display: contents`), and each door stands where it stood, to a tenth of a pixel.
+- **The band and the puzzle fill the window.**
+  Above the puzzle the band's box is a column that is at least as tall as the window (`.first-screen.of-puzzle` in `app.component.scss`), and the puzzle's room in it takes what the band leaves.
+  So the footer begins at the window's foot,
+  or under it where a game is longer,
+  and never part of the way up the page:
+  with an empty game,
+  with the sheet a newcomer is shown,
+  and while the puzzle's code is on its way,
+  when the room holds nothing.
+  The height is `100dvh`, which follows a phone's bars as they come and go, written after `100vh` for a browser that does not know it.
+  **No page has the site's large name any more, the room over it or the painted flycatcher.**
+  They stood above the puzzle from 850px of window while its page had no band.
+  The element of the name is out of `src/index.html`,
+  its rules and the painting's are out of `src/styles.scss`,
+  and no stylesheet draws `assets/flycatcher.webp`,
+  so the build has no copy of it under `media/` and no list that the service worker fetches by itself names it.
+  The file itself is still there and still ships under `assets/`, where nothing asks for it and the worker's lazy group names it, as it names every file of that folder (see "Two asset pipelines").
+  `tools/card-pages/build-output.test.mjs` holds the build to having no copy under `media/` and to naming the painting in no list that the worker fetches by itself.
+  The box around the app is still called `.flycatcher`: it is as tall as the window, and from 850px a column, which the list was measured in (the comment in `src/styles.scss` says what depends on it).
+- **The puzzle's parts are in the site's look.**
+  Every colour,
+  face,
+  corner and shadow of `src/app/daily/` is a token of `src/_tokens.scss`,
+  but for what the next paragraph names,
+  and so is every size of type and step of space but the measures of a tile and of a row,
+  which are the game's own.
+  **The tiles' three kinds of state are in the look's own colours**:
+  the accent for the same,
+  the warm colour for close or in part,
+  and the faintest ink for no match,
+  each with the look's colour for what is written on it and a soft face (`--ws-accent-soft`, `--ws-warm-soft`, `--ws-sunken`).
+  Until December 2026 they were a green, an amber and a grey of the puzzle's own.
+  The look's palette holds every pair,
+  by the tokens' values:
+  a mark is 6.06 to 1 on the band of the same,
+  5.88 on a warm band and 4.78 on a stripe of it,
+  and 6.06 on the band of no match;
+  the page's ink is 9.4 to 1 or more on each face;
+  and each edge is 4.7 to 1 or more on its face.
+  A state is still told by its mark, its edge and its stripes, and never by its colour alone: the bands of the same and of no match are equally dark.
+  The colours are variables of one block at the head of `_daily.scss`.
+  **Two things in that block are colours written out,
+  and nothing else in the folder is**:
+  the stripes of a warm band,
+  a tenth of black,
+  and the three squares of a shared result as they are drawn under a finished game,
+  which are the colours of the squares of the shared text,
+  a device's own.
+  `test/birdle-look.test.mjs` holds it.
+  The head is on the page's ground:
+  "Birdle",
+  the page's one `h1`,
+  in the head face,
+  what the puzzle is and the day's number under it,
+  and "How to play" and "Results" as quiet pills (`button` in `_daily.scss`: the look's edge round the look's surface, 44px high).
+  The guess box stays at the window's top, as it did, on the page's ground with a line at its foot under which the rows go.
+  Its field is a pill like the list's search field,
+  with "Guess" at its end as the page's one filled button;
+  what is typed is 17px,
+  and never under 16px,
+  or a phone zooms the page when the field takes the keyboard.
+  The guesses are one panel on the look's surface,
+  with the names of the clues at its head and a line between two rows;
+  a notice,
+  what the tiles say,
+  the hints and the reveal are panels of the same kind,
+  with no shadow.
+  The day's bird's card in the reveal keeps the card's paper and the look's one shadow, and its scientific name is the text face in italics, as the head of a card's page sets it.
+  The three sheets (how to play, the results, and the results asking) are such panels with the look's shadow,
+  over the look's scrim,
+  which is the sheet's own second shadow:
+  a browser from before 2024 hands a `::backdrop` no token of the page.
+  A button changes under the pointer only where the pointer can hover (`@media (hover: hover)`), or a tapped pill stayed filled on a phone.
+  The keyboard's ring is the look's on every link and button: 3px of `--ws-focus`, 2px off, and inside a row and the reveal's card.
+  **The guess field shows the keyboard by its bar, and draws no line of its own inside the bar** (asked on 13 December 2026).
+  With the caret in the field the bar's edge takes the ring's colour and is 2px heavier:
+  3px of `--ws-edge` without the keyboard,
+  and with it 3px of `--ws-focus` and 2px more of that colour inside them,
+  drawn as a shadow that grows inward and has no blur.
+  So no box of the row moves, nothing is drawn outside the bar, and the 2px are the room between the bar's edge and "Guess", where the heavier edge ends.
+  A press with a pointer in the field shows the same, as a text field does.
+  **In a forced-colours mode the 2px more are an outline.**
+  Such a mode (a high-contrast theme) draws no shadow and gives the edge the theme's own colour with the keyboard and without,
+  so the heavier edge would not be seen there and the caret alone would say where the keyboard is.
+  So in such a mode,
+  and in no other,
+  the bar has an outline of 2px with the caret in the field,
+  in the edge's colour and inside the edge,
+  where the shadow lies otherwise (`@media (forced-colors: active)`, `outline-offset: -5px`).
+  "Guess" has a ring of its own when the keyboard is on it, and the bar is then as it is without the keyboard (`:has()`; a browser that does not know it draws both).
+  That ring is 2px off the button, which is where the bar's edge lies above, under and after the button: there it lies on the edge, and before the button it is a line of its own on the field's surface.
+  The notes of the sheet that says how to play are the look's fine type:
+  at the size above it the sentence about the count was three lines on a phone 390px wide,
+  and the sheet's last sentence was cut by its button (see "The count without cookies").
+  The names of the seven clues keep the weight their widths were measured at, 500.
+  `e2e/look-birdle.spec.ts` holds every text of the page and of the sheets to 4.5 to 1 on its ground, 3 to 1 for large type, the mark of each state on its band among them.
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
   and everything of the game hangs off that import:
@@ -8947,9 +9149,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and a sentence for a screen reader;
   a row is one Tab stop named by its seven sentences,
   and a live region reads the newest.
-  The marks are text in the site's own fonts (`=` in Jost, the others in Cardenio Modern, as is the arrow of the link back to the list):
-  this repository adds no drawn icons,
-  and no font of the site has a tick.
+  The marks are text in the site's own fonts (`=` in Jost, the others in Cardenio Modern): this repository adds no drawn icons, and no font of the site has a tick.
   A character that no font of the site holds is drawn by whatever the visitor's device has,
   in another shape and weight;
   `e2e/daily.spec.ts` asks the browser which font drew every text of the page and fails on one the site did not serve.
@@ -8964,7 +9164,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The card writes `61cm` as one word in a face whose small letters are small capitals;
   set that way,
   or smaller,
-  the unit does not fit the tile of a phone beside a number of the size its neighbours have (a wingspan of three figures has 24px of room at 320px and 34px at 390px).
+  the unit does not fit the tile of a phone beside a number of the size its neighbours have (a wingspan of three figures has 23px of room at 320px and 33px at 390px).
   `e2e/daily-wingspan.spec.ts` holds the three numbers to one line and the three tiles to one height,
   to half a pixel,
   at 320,
@@ -9004,7 +9204,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   worked out from the screen's width and the paddings and gaps of a row:
   change one of those and that sum with it),
   and a name is centred over its tile also where it is wider than the tile.
-  On a screen 320px wide that is 8px for the names, 7.9px for the word and 11.1px for the numbers; from 380px up nothing is another size than it was.
+  On a screen 320px wide that is 7.9px for the names, 7.7px for the word and 10.8px for the numbers; from 380px up the names are 9.5px, the word 10px and the numbers 15px, as on any phone.
+  A tile is 0.6px narrower than it was at each of those widths: the rows stand in a panel, whose edge takes 4px of the screen's width.
   `e2e/daily.spec.ts` holds it at 320,
   344,
   360,
@@ -9014,6 +9215,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   nothing printed in a tile broken in two or wider than the room a tile has,
   and two neighbouring names at least 4px apart,
   the gap between two tiles.
+  **From the third guess on, the count, the hint's button and "Give up" are one row under the guess field at every width.**
+  The guess box stays at the window's top,
+  and on a screen narrower than 380px a second row of buttons there took a tenth of the screen:
+  the box was 200px tall with three guesses on a screen 320px wide,
+  and is 148px.
+  So below 380px the row's words are the look's fine type and its two buttons give up some of the room at their sides; they keep their height.
+  With one or two guesses the row holds a sentence in the place of the hint's button, and on a phone "Give up" stands under it, as it did.
+  `e2e/look-birdle.spec.ts` holds the row at 320 and at 390px.
 - **Pictures** (`daily-picture.ts`):
   beside a guess,
   the bird in the visitor's chosen "Bird display":
@@ -9109,14 +9318,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and the end of a game that ran out of guesses or was given up (see "The count without cookies").
   It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
   The two sheets say so in `countedAll` of `daily-words.ts`, after the sentence that says where the results are kept, wherever visits are counted.
-  Of the page's buttons it is told six,
+  Of the page's buttons it is told five,
   like the controls of every other page,
   each by a name of its own and once for a page load:
   that a sheet was opened ("How to play", "Results" or "Your results"),
   that a hint was shown,
   that "Share" was pressed,
-  and since 11 Dec 2026 that a card was opened over the puzzle,
-  that the results were cleared and that the link back to the list was pressed.
+  and since 11 Dec 2026 that a card was opened over the puzzle and that the results were cleared.
+  The way back to the list has the name it had since that day, `birdle-to-list`, and is the band's door "Cards" pressed above the puzzle.
   The sheets' sentence is about a game and does not name them: the part "What is counted" of the README does, which the footer's line about the count leads to.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
@@ -9167,6 +9376,21 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   the site's general preview picture,
   in the sitemap,
   and no bird in it.
+  **It stands where the puzzle stands.**
+  The page holds a summary until the app starts, and no band.
+  In the band's place it has a block of the band's colour (`.band-room`, kept from a screen reader),
+  as tall as the band is at that width:
+  76px,
+  80px from 700px of window and 34px and 3.495rem from 1024px,
+  which is 89.9px.
+  The summary begins under the block where the puzzle's head begins under the band, 12px under it and 16px from 700px.
+  The block's rules are a `<style>` of the page's own head (`DAILY_PAGE_STYLE`), so they hold before the stylesheet is there, and its colour is the look's token, which the page's head has as well.
+  Without the block the summary stood at the window's top and the page jumped down by the band when the app started.
+  **A change of the band's height or of the room over the puzzle's head is a change of those numbers**:
+  `e2e/look-band.spec.ts` reads the frames of a page that nothing holds back,
+  and `e2e/look-birdle.spec.ts` holds the block and the summary to half a pixel with the stylesheet held back and with it,
+  at the widths on either side of both steps.
+  A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: the band is drawn with the puzzle's page, and nothing that was drawn moves.
   `HOME_TITLE`'s counterpart is `DAILY_TITLE` in `daily-route.ts`, and `test:pages` holds the two to each other.
 
 ### Species links in the card dialog
@@ -9205,9 +9429,13 @@ where they fitted,
 the six counts,
 and the links to Birdle and to the rules question page were a row under that panel.
 The panel, its header and that row are gone; the form inside the filters is the form the panel held, control for control.
-Birdle's page has no band and is as it was.
+Birdle's page begins with the same band, with the puzzle under it in the place of the two rows, the filters and the list (see "The daily puzzle").
 
-- **The band** (`app-site-band`, [src/app/band/](src/app/band/)) is drawn by the shell above the search form, in the band's colour, no wider than 1480px inside.
+- **The band** (`app-site-band`, [src/app/band/](src/app/band/)) is drawn by the shell,
+  once,
+  above the search form on the list's page and above the puzzle on Birdle's,
+  in the band's colour,
+  no wider than 1480px inside.
   From 1024px of window it holds the site's name with "Unofficial fan site" under it, which together are one link to the list.
   Its name for a screen reader is one row, "Wingsearch, unofficial fan site: all cards".
   Beside it stands the logo's bird, a background picture that a screen reader is not told of (`aria-hidden`).
@@ -9219,7 +9447,7 @@ Birdle's page has no band and is as it was.
   which is the band's colour.
   The file's address is bound from the component (`BAND_LOGO`) and not written in the stylesheet, so that the file has one address (see "Two asset pipelines").
   Then come the doors, a `nav` named "Parts of the site": one pill with a door for each part.
-  "Cards" is the band's own door and says `aria-current="page"` on every page the band is drawn on but the rules question page.
+  "Cards" is the band's own door and says `aria-current="page"` on every page the band is drawn on but the rules question page and Birdle's, above which Birdle's door says it.
   The other doors are made by the shell and handed to the band as its content,
   because the rules link opens and closes its page and has to hear of an address before the list does:
   the link to the rules question page,
@@ -9243,6 +9471,7 @@ Birdle's page has no band and is as it was.
   **The link with the site's name and the door "Cards" lead to the list's own address.**
   On the list the router is at that address already, whatever is searched for and filtered, because the view is no part of what the router routes on (see "View in the address").
   So a press there takes nothing of the visitor's search or filters away and writes nothing to the address: it brings the page to its top.
+  Above the puzzle the two lead from Birdle to the list, which is then the list of the plain address, at its top, and Back brings the game back.
   From a card's page or the rules question page the band is behind a dialog and cannot be pressed.
 - **The search row** (`.fieldrow` in `search.component.html`) is `position: sticky` at the window's top, in the band's colour, `--ws-field-h` tall.
   It holds the field, in a pill, inside an element with `role="search"`.
@@ -9404,35 +9633,30 @@ Birdle's page has no band and is as it was.
   A press that hides them is `filters-hidden`,
   "Show {n} cards" is `filters-show-cards`,
   the button that clears the search field `search-cleared`,
-  the band's link `home-link` and the door "Cards" `cards-link` (see "The count without cookies").
+  the band's link `home-link` and the door "Cards" `cards-link`.
+  Pressed above the puzzle, "Cards" says `birdle-to-list`, the name the puzzle's own link to the list had.
+  The door is one element on both pages and hands no name over in its template: the band's code says which (`toCards()`; see "The count without cookies").
 - **Every colour, face, type size and corner of the band, the two rows and the frame is a token of the new look** (`src/_tokens.scss`); the widths and the steps of the window are their own.
   The one type size that no token has is the site's name in the band.
   The controls inside the form have the new look as well (see "The filters: tiles, steps, typed ranges and what is set").
 - **Not done.**
-  A browser without `:has()` (Firefox before 121) draws the site's old title above the band in a window from 850px wide,
-  and keeps no room at the page's foot for the filters' foot;
-  neither was tried in such a browser.
-  The page that a card's address is served with, before the app starts, has no band.
-  From 850px it has no large name and no painted flycatcher above it either,
-  which a reader without scripts and a crawler get as well:
-  the name is the band's on the list's page,
-  and the app draws the list's page behind a card.
-  **The page that Birdle's address is served with keeps both**,
-  as Birdle's page does (`where-no-puzzle` in `styles.scss`):
-  it is told by the address it names as its own in its head and by the summary it holds until the app starts.
-  Without them there, the summary stood 212px higher than the page that takes its place, and the page jumped when the app started.
-  **Each selector of that rule begins with the box itself (`.flycatcher`), and says what the page is after it.**
+  A browser without `:has()` (Firefox before 121) keeps no room at the page's foot for the filters' foot, which was not tried in such a browser.
+  (While a page still had the site's large name, such a browser drew it above the band from 850px; no page has the name now.)
+  The page that a card's address is served with, before the app starts, has no band, and nothing in the band's place.
+  The page that Birdle's address is served with has a block as tall as the band there (see "The daily puzzle", the built page).
+  **No page has the large name, the room over it or the painted flycatcher**, served or drawn by the app, at any width.
   A page is first drawn before its stylesheet is there,
   by the rules that the build writes into every page's head,
   and the build keeps a rule there by what is left of its selector once everything from the first `:` to the last bracket is taken away:
   what is left has to be something that the shell holds.
-  A selector that began with the page (`html:not(…) .flycatcher…`) left `html`,
-  which the build does not find,
-  because it looks through what the page's own element holds:
-  so the rule was not written into the pages.
-  A card's served page then stood under the room and across the painting until the stylesheet arrived, and its summary jumped up when it did, by 51px at 1280x800 and by 68px at 1920x1080.
-  `e2e/look-band.spec.ts` holds a card's served page with the stylesheet held back.
-  A visitor whose service worker answers Birdle's address gets the shell, which holds no summary: there the name is drawn with the puzzle's page, and nothing that was drawn moves.
+  While Birdle's page kept the three,
+  a rule took them off every other page,
+  and a form of it whose selector began with the page (`html:not(…) .flycatcher…`) was not written into the pages:
+  a card's served page then stood under the room and across the painting until the stylesheet arrived,
+  and its summary jumped up when it did,
+  by 51px at 1280x800 and by 68px at 1920x1080.
+  `e2e/look-band.spec.ts` still holds a card's served page with the stylesheet held back to having neither.
+  **A rule that a served page needs before its stylesheet begins with something the shell holds, or is written into the page itself**, as the block of Birdle's served page is.
 
 `src/app/band/band.component.spec.ts` and `search.component.spec.ts` hold the band and the frame, and `e2e/look-band.spec.ts` and `e2e/look-filters-frame.spec.ts` hold them in a browser.
 
@@ -9480,17 +9704,8 @@ So:
 - **Not held to the line:** the faces of the cards, which follow the printed cards, and text on a picture.
   The power in words on a bird's page is on no picture: it is the last tile of the card in words, on the tiles' ground whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  The site's name was under 3 to 1 over the picture the page stood on;
-  it is in the page's ink now,
-  which is 10.8 to 1 on the page's plain ground by the two colours,
-  and the spec still does not read it:
-  to its measure the name stands on a picture,
-  the bird's behind the page's head;
-  `e2e/look-list.spec.ts` holds the name's colour against the ground's token,
-  at 3 to 1,
-  where the name is drawn,
-  and not the pixels behind it;
-  where the tips of the bird's wing feathers reach the name is told in "The list on the page's ground".
+  The site's large name is on no page any more: the name is the band's, and `e2e/look-band.spec.ts` holds every text of the band to its line.
+  The puzzle's page is held by a spec of its own, `e2e/look-birdle.spec.ts`, with its three sheets.
 - **What leaves a bonus card is "Back" in its page's bar, on a ground of its own.**
   A bonus card's dialog had no surface, and the cross that closed it stood on whatever lay behind the dialog: the dimmed list, a card's coloured band, the site's background.
   No one colour is 3 to 1 on all of that, so the cross was white on a dark disc with a white rim.
@@ -10276,7 +10491,9 @@ Those requests are the whole count: no script of the counter's is loaded.
   by which of the two it was;
   a card opened over Birdle (`birdle-card`),
   which is one fixed name whichever card it is;
-  Birdle's link back to the list and the "Yes, clear" of its results;
+  the way from Birdle back to the list,
+  which is the band's door "Cards" pressed above the puzzle,
+  and the "Yes, clear" of Birdle's results;
   the rules question page's field,
   once a question has rested,
   by whether the page calls a ruling close (`rulings-asked-found`, `rulings-asked-nothing`),
@@ -10926,16 +11143,16 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `fan-art-submit` | The link "Submit your art" | The "Fan art" part of a bird's page | `src/app/fan-art/fan-art.component.html` |
 | `art-wanted-sign` | The sign "Draw this bird?" under the card, which opens the place that says what is asked | A bird's page, where no free painted plate was found for the bird and the display is the historical plates | `src/app/art-wanted/art-wanted.component.html` |
 | `art-wanted-form` | The link "Continue on GitHub", which leads to the form a picture is sent with | The place that the sign opens over a bird's page | `src/app/art-wanted/draw-ask.component.html` |
-| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, in a window from 1024px wide | `src/app/band/band.component.html` |
-| `cards-link` | The door "Cards", which leads to the list | The band at the page's head | `src/app/band/band.component.html` |
+| `home-link` | The link with the site's name, which leads to the list | The band at the page's head, above the list and above Birdle, in a window from 1024px wide | `src/app/band/band.component.html` |
+| `cards-link` | The door "Cards" pressed on the list, where it is the door of the page a visitor is on | The band at the page's head, above the list | `src/app/band/band.component.ts` |
 | `rules-link` | The door to the rules question page (only while the site has the rules question page; off on the default branch since 11 Dec 2026) | The band at the page's head | `src/app/ruling-finder/ruling-finder-link.component.html` |
-| `birdle-link` | The door to Birdle | The band at the page's head | `src/app/daily/daily-link.component.html` |
+| `birdle-link` | The door to Birdle, wherever it is pressed | The band at the page's head, above the list and above Birdle | `src/app/daily/daily-link.component.html` |
 | `birdle-sheet` | "How to play" or "Results", and "Your results" of a game that is over | Birdle | `src/app/daily/daily-page.component.html`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-hint` | The button that shows a hint | Birdle | `src/app/daily/daily-page.component.html` |
 | `birdle-share` | The button "Share" of a game that is over | Birdle | `src/app/daily/daily-page.component.ts`, `src/app/daily/daily-reveal.component.html` |
 | `birdle-card` | A card opened over Birdle: the button of a guessed bird's row, or the card the reveal draws | Birdle | `src/app/daily/daily-page.component.ts` |
 | `birdle-results-cleared` | "Yes, clear", which clears the results | The results sheet of Birdle | `src/app/daily/daily-stats.component.html` |
-| `birdle-to-list` | The link back to the list | Birdle | `src/app/daily/daily-page.component.html` |
+| `birdle-to-list` | The door "Cards" pressed on Birdle, where it is the way back to the list | The band at the page's head, above Birdle | `src/app/band/band.component.ts` |
 | `bird-display` | A display picked in the "Bird display" list | The filter panel | `src/app/search/search.component.html` |
 | `language-picked` | A language picked by the visitor: a row of the language picker, or a button of a first visit's line | The language picker, and above the list | `src/app/search/search.component.ts` |
 | `language-searched` | Something typed into the picker's field that finds a language | The language picker | `src/app/language-picker/language-picker.component.ts` |
@@ -11815,6 +12032,12 @@ A third was the page's background,
 `background.webp`:
 no stylesheet draws it since the page and a card's page stand on a plain ground,
 so `media/` no longer has it and the worker's list does not name it.
+A fourth was the painted flycatcher,
+`flycatcher.webp` (66,812 bytes),
+which stood behind the site's large name above Birdle's page:
+no page has that name since Birdle's page has the band,
+no stylesheet draws the painting,
+and `media/` and the list of the pictures that the worker fetches by itself are without it as well.
 The pictures' `assets/` twins still ship,
 unrequested;
 that is ~270 kB of artifact and no download,
@@ -12046,7 +12269,7 @@ The build also writes the list's rule into the styles it puts into each page's o
 With the 54 tokens the list began with, the stylesheet was 1,320 bytes larger for it and every page of the build 1,266 bytes (about 0.5 kB gzipped).
 A token that is added is paid for once in each page.
 **The list by itself changes no look: a part looks new once its rules take from it.**
-The list of cards and a card's page do (see "The list on the page's ground" and "The look of a card's page"), and a part that is not drawn anew looks as it did.
+The list of cards, a card's page and Birdle do (see "The list on the page's ground", "The look of a card's page" and "The daily puzzle"), and a part that is not drawn anew looks as it did.
 It is one list, so that each change that draws a part of the new look brings rules and none brings a list of its own.
 
 - **Every name begins with `--ws-`**, so that it meets no custom property a part of the site has already.
@@ -12196,7 +12419,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   **A list that ends in no generic family is read as well**: after its last family a browser goes on to a font of the device all the same.
   The test names each such list of a stylesheet with why no text in another script is drawn by it (`NO_GENERIC_LEFT`:
   the icon font's class,
-  the three lists of a scientific name,
+  the two lists of a scientific name,
   and the chip of a chosen bonus card,
   whose label Material's list sets),
   and fails on a new one.
@@ -12298,7 +12521,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the footer's picture in both sizes,
   the installed app's icon that the bar of a card's page shows the logo's bird from,
   the one that the band draws its bird from,
-  and the stylesheets' pictures in `media/` (the footer's background and the five power colours, and the page's background while a stylesheet drew it):
+  and the stylesheets' pictures in `media/` (the footer's background and the five power colours, and the page's background and the painted flycatcher while a stylesheet drew them):
   115 files,
   769 kB,
   on the build that first had the group.
@@ -12419,14 +12642,14 @@ So:
   and it is there to be noticed:
   the list was 768,777 bytes when it was written,
   which left room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
-  It is 786,344 bytes now.
+  It is 719,532 bytes now.
   The cards' symbols are drawn exactly,
   all but the five nests,
   which made the list 21,118 bytes larger;
   it holds the icon that the bar of a card's page shows the logo's bird from (10,688 bytes) and the one that the band draws its bird from (22,439 bytes);
-  and it no longer holds the page's background picture (36,678 bytes),
+  and it no longer holds the page's background picture (36,678 bytes) or the painted flycatcher (66,812 bytes),
   which no stylesheet draws.
-  That leaves 13,656 bytes: no room for one more expansion's two symbols at those sizes.
+  That leaves 80,468 bytes: room for the two symbols of two more expansions at those sizes, and not of three.
   A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
 - **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
   The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
@@ -12909,8 +13132,7 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   The file is still there and nothing draws it: the backdrop of a card's page is the page's ground as well, and the footer has a picture of its own.
   **A text that names no colour of its own takes the page's ink now**, wherever it stands on the page: the footer's plain words do, which were black.
   The cards do not (next point).
-  The site's large name is in the ink as well: it was the search panel's pale colour, which is 1.1 to 1 on the ground.
-  It stood above the search panel, and is drawn above Birdle's page alone since the list's page has its band.
+  The site's large name was in the ink as well, while a page had it: it stood above the search panel, and then above Birdle's page alone until that page had the band too.
 - **A tile paints nothing of its own.**
   A tile,
   `.card-tile`,
@@ -12951,9 +13173,10 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   and the darkest of it 1 to 1.
   The line after a short list lay on it there too, and in a tall or a wide window (measured at 900x1200, 1024x1366, 1920x1200 and 2560x1440).
   So `app-display` paints `--ws-ground` behind everything it holds, and the bird's picture ended at the top edge of the first row.
-  **On the list's page no picture is painted behind the list any more**:
-  the band took the place of the page's head,
-  and the bird's picture is Birdle's page's alone (see "The band, the search row and the filters' frame").
+  **No picture is painted behind the list any more,
+  or behind any page**:
+  the band took the place of the page's head on the list's page and then on Birdle's,
+  and no stylesheet draws the bird's picture (see "The band, the search row and the filters' frame").
   The fill stays, for whatever is painted behind the list again.
   The fill begins 20px under the top of the list's box:
   the list is an item of a column,
@@ -12965,13 +13188,12 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
-  The site's large name is such a text, and not the list's.
+  The site's large name was such a text, and not the list's.
   It was measured on the list's page while that page drew it:
   in a window 850 to about 950px wide and taller than about 830px the tips of the bird's wing feathers reached the foot of its first letter,
   under 1% of the name's box was under 4.5 to 1 there,
-  and the name read whole;
-  the picture and the name's place were left as they are,
-  and Birdle's page draws both.
+  and the name read whole.
+  Neither the name nor the picture is drawn on any page now.
 - **How many cards stand in a row goes by the window's width,
   as it did**:
   one under 330px,

@@ -119,7 +119,10 @@ and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address,
 and there the names of the controls the walk presses (a bird's tile,
-the link to Birdle and Birdle's link back to the list,
+Birdle's door of the band and,
+above Birdle,
+the band's door "Cards",
+which is the way back to the list,
 and while the site has the rules question page the link to it and the link to a card under one of its results),
 of the screens it draws and of the cards whose pages it draws (three with that page, two without),
 and nothing of them at the views address;
@@ -3837,7 +3840,7 @@ and the search row may have no scrollbar of its own.
 A pixel narrower the filters are closed, and opened they stand in the list's place with the counts at their head.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[look-band.spec.ts](look-band.spec.ts) is about the band at the head of the list's page (`src/app/band`), on both screens.
+[look-band.spec.ts](look-band.spec.ts) is about the band at the head of the list's page (`src/app/band`), on both screens; [look-birdle.spec.ts](look-birdle.spec.ts) holds the same band above Birdle.
 The band is the first thing of the page,
 a `banner`,
 and its doors are a navigation named "Parts of the site":
@@ -3860,21 +3863,25 @@ At 419px Birdle's door is the puzzle's name alone and at 420px it says what the 
 inside the door,
 with the whole line told to a screen reader at both,
 and the page no wider than its window.
-The door leads to the puzzle, whose page has no band, and Back to the list, which has.
+The door leads to the puzzle, whose page has the same band with Birdle's door as the page a visitor is on, and Back to the list, where "Cards" is.
 The page that Birdle's address is served with is watched from its first frame,
 by a script the test puts into the page before anything else runs:
-in every frame from the summary to the puzzle the large name ends at one place,
-and from 850px the page begins at one place under it;
-in a narrower window the name is drawn in no frame.
+in every frame from the summary to the puzzle the band,
+or the block that the served page has in its place,
+ends at one place,
+to half a pixel,
+and the summary begins where the puzzle's head begins;
+no frame holds the site's large name,
+which no page has any more.
 The page that a card's address is served with is looked at with its stylesheet and the app's scripts held back ([page-watch.ts](page-watch.ts)),
 as a slow connection holds them:
 with the summary in the page and no stylesheet yet,
-the box above it has no room and no painting and the large name is not drawn;
+the box above it has no room and no painting and the page holds no large name;
 the stylesheet is let go,
 and once it is there the same holds and the summary has moved by 4px at the most;
 then the scripts are let go and the app takes the summary away.
-The rule that takes the room and the painting away has to be among the rules the build writes into the page's head,
-and on a build where it is not the test fails at its first look,
+No rule of the rules that the build writes into the page's head may give the page a room or a painting that the stylesheet then takes away:
+on a build that did so the test failed at its first look,
 on the room at the desk and on the painting on both screens.
 The link with the site's name and the door "Cards" are pressed from down a filtered list:
 the address is what it was,
@@ -3886,6 +3893,138 @@ The count is told nothing while the band is drawn, and the name of the link and 
 Tab goes through the band in the order of the screen and each stop shows the ring of the new look, 3px of the focus colour 2px away from the control.
 Every text of the band is held to its line against its ground with [contrast.ts](contrast.ts).
 And in German and in Japanese at 360x640, 390x844 and 1280x800 no door is cut, none lies over another and the page is no wider than its window.
+
+[look-birdle.spec.ts](look-birdle.spec.ts) is about Birdle in the site's look (`src/app/daily`, and the shell that draws the band above it),
+on both screens,
+with the page's clock held at the day [daily.ts](daily.ts) fixes.
+At 1280x800,
+850x900,
+390x844 and 320x568 the band above the puzzle is held against the band above the list:
+the list is opened,
+the band is read (each door's words, box, fill and ink, the doors' pill, the logo's bird and the link with the site's name) and its element is marked;
+Birdle's door is pressed,
+and the band above the puzzle has to be that element,
+with the same doors in the same boxes,
+each 44px tall or more and as wide as the next.
+One door says `aria-current="page"` on either page, "Cards" above the list and Birdle's above the puzzle, drawn the same way, and under the band above the puzzle nothing of the list is drawn.
+"Cards" is pressed from a game with two guesses that was opened from a searched list:
+the list is shown at the site's own address,
+with no search,
+at its top,
+one entry further;
+Back shows the game with its two guesses and what the browser keeps of it unchanged,
+Back again the list as it was searched,
+and Forward goes the same way.
+The puzzle's page has no link of its own, and Birdle's door pressed above the puzzle leaves the address, the game and the history alone and brings the page to its top.
+No page (the list, the puzzle, a card's page) holds the large name's element,
+gives the box around the app a room or a painting,
+or asks for the painted flycatcher,
+at 320 and 390px on the phone and at 850,
+1280 and 1920px at the desk.
+At 390x844,
+1280x800 and 1440x1200 the footer begins at the window's foot,
+with the page at its top,
+in three states:
+while the puzzle's code is on its way,
+which the test holds back (the one script the served page does not name),
+on a first visit with the sheet that says how to play,
+and with that sheet closed over an empty game;
+and again in a window that is made 160px lower and 120px taller under the open page.
+The page that Birdle's address is served with is opened with the stylesheet and the app's scripts held back,
+at the two usual sizes and at 699,
+700,
+1023 and 1024px,
+the widths on either side of the band's two steps:
+before the stylesheet is there and with it,
+the block in the band's place begins at the window's corner,
+is as wide as the page,
+has the band's colour,
+is kept from a screen reader and ends where the band ends once the app has started,
+and the summary begins where the puzzle's head then begins,
+each to half a pixel.
+(With a mouse the guess field takes the keyboard when the sheet closes,
+and in a window narrower than 700px the page then brings the field up,
+so the puzzle is measured from the page's top and not from the window's.)
+On a phone 390 and 320px wide no part of the page reaches past the window's sides,
+with an empty game,
+with three guesses and solved,
+the page does not scroll sideways,
+the guess field's type is 16px or more,
+and its button and the head's two are 44px or more on their shorter side.
+The count is told under the site's published name,
+with the counter's stand-in:
+nothing of a control while the band is drawn above the puzzle,
+a guess by its name as before,
+and then `birdle-link` for Birdle's door,
+`birdle-to-list` for "Cards" above the puzzle,
+`cards-link` for "Cards" above the list and,
+at the desk,
+`home-link` for the site's name,
+each once however often it is pressed again,
+with no name that says which one.
+Tab is walked from the page's start on a page that was loaded with a game begun,
+so that no sheet opens;
+the test first holds a newcomer's sheet to having the keyboard on its one button and,
+with a mouse,
+to handing it to the guess field.
+The start of the walk is a press on the band's own corner,
+which is no control:
+with a mouse the page hands the keyboard to the guess field when it opens,
+and Tab goes on from where the last press was.
+The stops are the band's link at the desk,
+"Cards",
+Birdle's door,
+"How to play",
+"Results" and the guess field,
+each link and button showing the look's ring,
+3px of the focus colour 2px off,
+the field with no outline of its own,
+and each 44px tall or more;
+the page has one `banner`,
+one navigation,
+one `main` and one heading of the first rank,
+"Birdle".
+The guess field shows the keyboard by its bar.
+With the caret in the field the field has no outline of its own,
+and the bar's edge is the ring's colour and 2px heavier,
+inward:
+the test takes a picture with the caret in the field and one without,
+as [filters-keyboard.spec.ts](filters-keyboard.spec.ts) does for a ring,
+and holds the pixels that differ by 3 to 1 or more to standing two deep on every side of the bar,
+to going round it,
+and to lying nowhere else:
+none further inside the bar than its edge,
+which a line round the field or words that moved would be,
+and none outside it,
+which a glow would be.
+The bar is a pill, so how far in a pixel lies is reckoned from a straight line above and below and from half a circle at each end.
+Every box of the guess box is where it is without the keyboard, to a hundredth of a pixel.
+A press with a pointer in the field shows the same.
+"Guess" has the look's ring when Tab comes to it, the bar is then as it is without the keyboard, and the ring before the button, on the field's surface, is 3 to 1 against what was there.
+A test of its own puts the browser into a forced-colours mode,
+which draws no shadow and gives the bar's edge one colour with the keyboard and without:
+there,
+and in no other mode,
+the bar has an outline of 2px inside its edge with the caret in the field,
+in the edge's colour,
+and the same measure holds the pixels that differ to standing two deep on every side of the bar.
+Further in, one thing more differs there, the caret itself, in one column of pixels: such a mode gives the caret a colour of its own, so the picture cannot be taken without it.
+Every text of the sheet that says how to play,
+of the band,
+of an empty game,
+of the list of birds,
+of three guesses with a hint and the give-up question,
+of the solved page and of the results sheet with its question is held to its line with [contrast.ts](contrast.ts).
+A mark of a tile that is close or has a part in common is written on a band with stripes,
+which is a picture to that measure,
+so such a text is held by the pixels under it,
+the weakest twentieth of them.
+The marks are also read by themselves:
+three kinds of band are drawn,
+at least five different marks,
+and each mark is 4.5 to 1 or more on its band's colour and on that colour a tenth darker,
+which is a stripe.
+And in German and in Japanese at 360x640, 390x844 and 1280x800 no door of the band above the puzzle is cut or lies over another.
 
 [look-filters-frame.spec.ts](look-filters-frame.spec.ts) is about the search row, the row under it and the filters' frame (`src/app/search`), on both screens.
 The field is a text field in a `search` landmark,
@@ -4143,6 +4282,7 @@ a day of 23 hours:
 the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
 The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
+The way from the puzzle to the list is the band's door "Cards": the puzzle's page has no link of its own.
 The first day whose bird has a historical plate is played three times.
 By a visitor who chose the silhouettes:
 the reveal and the guesses are silhouettes,
@@ -4222,7 +4362,9 @@ and the cards start where a later visit finds them.
 On the puzzle's page every link,
 button,
 field,
-row of clues and listed bird is hit at its middle in each state of a game (the how-to-play sheet,
+row of clues and listed bird,
+and above it the band's link and doors,
+is hit at its middle in each state of a game (the how-to-play sheet,
 the empty board,
 the list of birds,
 three guesses,
@@ -5908,21 +6050,22 @@ npm run build-pages
 npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
 ```
 
-[visual-diff.mjs](visual-diff.mjs) shoots the same twelve views in both builds,
+[visual-diff.mjs](visual-diff.mjs) shoots the same fourteen views in both builds,
 one after the other in one browser,
 and writes `visual-diff/index.html` (base, head and the changed pixels side by side),
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
 Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
-"0 of 12 views changed" means those twelve screens are identical, not that nothing changed.
+"0 of 14 views changed" means those fourteen screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
 A view that still differs is shot again, up to three times, and the closest pair is kept, because the fitted text in a card occasionally settles one size smaller.
-Comparing a build with itself reports 0 of 12 views changed.
+Comparing a build with itself reports 0 of 14 views changed.
+Two of the views are the daily puzzle with an empty game, at both sizes: the puzzle is the one of the day the pictures are taken on, in both builds, and the sheet a newcomer is shown is closed first.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
+None of the fourteen views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

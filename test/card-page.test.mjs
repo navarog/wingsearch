@@ -108,9 +108,9 @@ test('the page takes its words from the translation, and the test finds them', (
 // the pair's name for a screen reader; and the name of the link to the list, which stands for the
 // logo's bird and the site's name beside it. The site's name is a name, the same in every language,
 // and is the one thing the bar's template prints as it is. The ways back the bar had before it had
-// one control were words of their own: "All cards" is still a row, because the daily puzzle's page
-// has a link of that name; "Back to the question" is a row that no page shows any more, and it
-// stays in the sheets; and "Back to {name}", which read "Back to Birdle" on a card that was opened
+// one control were words of their own: "All cards" was a row until the daily puzzle's page lost its
+// link of that name to the band's door "Cards", and is out of the sheets since (scripts/daily);
+// "Back to the question" is a row that no page shows any more, and it stays in the sheets; and "Back to {name}", which read "Back to Birdle" on a card that was opened
 // from the puzzle, was a row that nothing else read, so it is taken out of every workbook and
 // every language file (scripts/card-page/strings.py), and nothing the site is built from may ask
 // for it again.

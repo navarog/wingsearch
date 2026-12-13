@@ -7,7 +7,7 @@ import { counted, leave } from './count-stand-in'
 import { test, expect, expectPath, searchBox, tiles, firstPage } from './fixtures'
 import { holdBack } from './page-watch'
 
-// The band at the head of the list's page (src/app/band): the site's name with what the site is,
+// The band at the head of the list's page and of Birdle's (src/app/band): the site's name with what the site is,
 // which together are one link to the list, the logo's bird, and the doors to the parts of the
 // site. On both screens.
 //
@@ -145,14 +145,19 @@ test('the band begins the page: the logo\'s bird, kept from a screen reader, and
   if (wide(page) >= LINE_FROM) expect(line.width, 'the line "Guess today\'s bird" is drawn').toBeGreaterThan(40)
   else expect(line.width, 'the line "Guess today\'s bird" is not drawn').toBeLessThanOrEqual(1)
 
-  // The door leads to the puzzle, whose page has no band, and Back to the list, which has.
+  // The door leads to the puzzle, whose page has the same band, with Birdle's door as the page a
+  // visitor is on, and Back to the list (e2e/look-birdle.spec.ts holds the band above the puzzle).
   await birdle(page).click()
   await expectPath(page, 'birdle')
   await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-  await expect(page.locator('app-site-band')).toHaveCount(0)
+  await expect(page.locator('app-site-band')).toHaveCount(1)
+  await expect(band(page)).toBeVisible()
+  await expect(birdle(page)).toHaveAttribute('aria-current', 'page')
+  await expect(nav(page).locator('[aria-current]')).toHaveCount(1)
   await page.goBack()
   await expect(tiles(page).first()).toBeVisible()
   await expect(band(page)).toBeVisible()
+  await expect(cards(page)).toHaveAttribute('aria-current', 'page')
 })
 
 for (const width of [NAME_FROM - 1, NAME_FROM]) {
@@ -209,21 +214,29 @@ for (const width of [LINE_FROM - 1, LINE_FROM]) {
   })
 }
 
-// Birdle's page has no band and keeps the site's large name above itself, from 850px of window. The
-// page that Birdle's address is served with holds a summary until the app starts, and the large
-// name stands above that too (styles.scss): without it there the summary stood 212px higher than
-// the page that takes its place, and the page jumped when the app started.
-test('the page that Birdle\'s address is served with stands at one place from its first frame to the puzzle, with the large name above it from 850px', async ({ page }) => {
+// Birdle's page stands under the band, as the list's does, and no page has the site's large name
+// any more. The page that Birdle's address is served with holds a summary until the app starts,
+// and no band: in the band's place it has a block of the band's colour, as tall as the band is at
+// that width, and its summary begins under the block where the puzzle's head begins under the
+// band (tools/card-pages/card-pages.mjs writes the block, with its rules in the page's own head).
+// Without the block the summary stood at the window's top, and the page jumped down by the band
+// when the app started. While the page had no band the large name stood above the summary for the
+// same reason: without it there the summary stood 212px higher than the page that took its place.
+test('the page that Birdle\'s address is served with stands at one place from its first frame to the puzzle, under a block as tall as the band, with no large name above it', async ({ page }) => {
   await page.addInitScript(() => {
-    const frames: { top: number, name: number, holds: string }[] = []
+    const frames: { band: number, top: number, names: number, holds: string }[] = []
     ;(window as unknown as { framesSeen: typeof frames }).framesSeen = frames
     const look = () => {
       const root = document.querySelector('app-root')
-      const name = document.querySelector<HTMLElement>('.wingsearch-title')
-      if (root?.firstElementChild && name) frames.push({
-        // Where the page begins, and where the large name ends above it: nothing for a name that is not drawn.
-        top: Math.round(root.getBoundingClientRect().top), name: Math.round(name.getBoundingClientRect().bottom),
-        holds: root.querySelector('.card-summary') ? 'the summary' : root.querySelector('app-daily-page') ? 'the puzzle' : 'the wait',
+      const summary = root?.querySelector('.card-summary')
+      const puzzle = root?.querySelector('app-daily-page .head')
+      // Where the band ends, or the block that stands in its place, and where the page under it begins.
+      const above = root?.querySelector(summary ? '.band-room' : 'app-site-band header.band')
+      if (above) frames.push({
+        band: Math.round(above.getBoundingClientRect().bottom * 10) / 10,
+        top: summary || puzzle ? Math.round((summary ?? puzzle).getBoundingClientRect().top * 10) / 10 : null,
+        names: document.querySelectorAll('.wingsearch-title').length,
+        holds: summary ? 'the summary' : puzzle ? 'the puzzle' : 'the wait',
       })
       requestAnimationFrame(look)
     }
@@ -231,30 +244,35 @@ test('the page that Birdle\'s address is served with stands at one place from it
   })
   await page.goto('birdle')
   await expect(page.locator('app-daily-page')).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
   await drawn(page)
-  const frames = await page.evaluate(() => (window as unknown as { framesSeen: { top: number, name: number, holds: string }[] }).framesSeen)
+  const frames = await page.evaluate(() => (window as unknown as { framesSeen: { band: number, top: number, names: number, holds: string }[] }).framesSeen)
   const kinds = [...new Set(frames.map(frame => frame.holds))]
   expect(kinds, 'what the page held in the frames that were seen').toContain('the summary')
   expect(kinds).toContain('the puzzle')
-  // The large name ends at one place in every frame, and is not drawn in a narrower window.
-  const names = [...new Set(frames.map(frame => frame.name))]
-  expect(names, `where the large name ended in each of ${frames.length} frames`).toHaveLength(1)
-  expect(names[0] > 0, 'whether the large name is drawn').toBe(wide(page) >= 850)
-  // From 850px the page is laid out under the name, and begins at one place in every frame. (In a
-  // narrower window the page's own box begins with its first line of text, which is the summary's
-  // and then the puzzle's.)
-  if (wide(page) >= 850)
-    expect([...new Set(frames.map(frame => frame.top))], `where the page began in each of ${frames.length} frames`).toHaveLength(1)
-  await expect(band(page)).toHaveCount(0)
+  // The block of the served page ends where the band ends, in every frame, to half a pixel.
+  const ends = frames.map(frame => frame.band)
+  expect(Math.max(...ends) - Math.min(...ends), `where the band, or the block in its place, ended in each of ${frames.length} frames (${[...new Set(ends)].join(', ')}px)`)
+    .toBeLessThanOrEqual(0.5)
+  expect(Math.min(...ends), 'the band is as tall as a finger\'s target and its margins').toBeGreaterThanOrEqual(60)
+  // The summary begins where the puzzle's head begins. (While the puzzle's code is on its way the page under the band is empty.)
+  const tops = frames.filter(frame => frame.top !== null).map(frame => frame.top)
+  expect(Math.max(...tops) - Math.min(...tops), `where the page under the band began in each of ${tops.length} frames (${[...new Set(tops)].join(', ')}px)`)
+    .toBeLessThanOrEqual(0.5)
+  // The large name is in no frame, at any width: the site's name is the band's.
+  expect([...new Set(frames.map(frame => frame.names))], 'how many large names a frame held').toEqual([0])
+  await expect(band(page)).toHaveCount(1)
+  await expect(birdle(page)).toHaveAttribute('aria-current', 'page')
 })
 
-// A card's address is served with a page that holds the card's summary until the app starts. It is
-// no puzzle's page: the large name, the room over it and the painted flycatcher are not drawn on
-// it, from its first frame. The stylesheet arrives after a page is first drawn, so until then the
-// page has the rules that the build writes into its head, and the rule that takes the room and the
-// painting away has to be among them (styles.scss says how it is written for that). Left out, the
-// summary stood under the room, across the painting, until the stylesheet came, and jumped up when
-// it did. The stylesheet and the app's scripts are held back here, as a slow connection holds them.
+// A card's address is served with a page that holds the card's summary until the app starts. The
+// large name, the room over it and the painted flycatcher are not drawn on it, from its first
+// frame: no page has them. The stylesheet arrives after a page is first drawn, so until then the
+// page has the rules that the build writes into its head, and no rule there may give the page a
+// room or a painting that the stylesheet then takes away. While the puzzle's page still had the
+// three, a rule that took them off every other page was left out of the pages' heads: the summary
+// stood under the room, across the painting, until the stylesheet came, and jumped up when it
+// did. The stylesheet and the app's scripts are held back here, as a slow connection holds them.
 test('the page that a card\'s address is served with has no room and no painting above its summary before the stylesheet is there, and stays where it is when it comes', async ({ page }) => {
   const stylesheet = await holdBack(page, /\/styles[^/]*\.css$/)
   const scripts = await holdBack(page, /\.js$/)
@@ -263,12 +281,12 @@ test('the page that a card\'s address is served with has no room and no painting
   /** The page as it is drawn now: whether the stylesheet is there, the room and the painting above the summary, and where the summary begins. */
   const look = () => page.evaluate(() => {
     const frame = document.querySelector('.flycatcher')
-    const name = document.querySelector<HTMLElement>('.wingsearch-title')
     return {
       stylesheet: Array.from(document.styleSheets).some(sheet => /\/styles[^/]*\.css$/.test(sheet.href ?? '') && sheet.media.mediaText !== 'print'),
       room: getComputedStyle(frame).paddingTop,
       painting: getComputedStyle(frame).backgroundImage,
-      name: Math.round(name.getBoundingClientRect().height),
+      // The large name: no page holds its element.
+      name: document.querySelectorAll('.wingsearch-title').length,
       summary: Math.round(document.querySelector('app-root .card-summary').getBoundingClientRect().top),
     }
   })
