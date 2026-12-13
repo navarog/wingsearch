@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { ZONE, TODAY, answerOf, at, guess, openDaily, reveal } from './daily'
-import { test, expect, drawsCard, expectPath, openFilters, searchBox } from './fixtures'
+import { test, expect, closeFilters, drawsCard, expectPath, filtersOpen, firstPage, openFilters, searchBox, showList } from './fixtures'
 
 // The beak mark of a bird's and a hummingbird's card: the printed card's direction, which is what
 // the beak filter reads, whatever picture the card is painted with.
@@ -103,6 +103,17 @@ async function grow(page: Page) {
   await expect.poll(() => listCards(page).count(), 'cards in the list after a scroll to its end').toBeGreaterThan(before)
 }
 
+/**
+ * Presses buttons of the filters, one after the other, and brings the list back into sight: in a
+ * window in which the filters do not stand beside the list, the open filters stand in the list's
+ * place, where the list is not drawn and takes no cards.
+ */
+async function pressInFilters(page: Page, ...names: string[]) {
+  await openFilters(page)
+  for (const name of names) await button(page, name).click()
+  await showList(page)
+}
+
 /** The page's pass has been: for a press that must change nothing in the list. */
 const passed = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
 
@@ -147,12 +158,12 @@ for (const [who, kept] of VISITORS) {
 const WAYS: { way: string, on: (page: Page) => Promise<void>, lists: (card: Card) => boolean }[] = [
   {
     way: 'the left beak alone, by its button',
-    on: async page => { await page.goto('./'); await drawn(page); await openFilters(page); await button(page, 'beak pointing left').click() },
+    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, 'beak pointing left') },
     lists: facesLeft,
   },
   {
     way: 'the right beak alone, by its button',
-    on: async page => { await page.goto('./'); await drawn(page); await openFilters(page); await button(page, 'beak pointing right').click() },
+    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, 'beak pointing right') },
     lists: facesRight,
   },
   {
@@ -164,6 +175,7 @@ const WAYS: { way: string, on: (page: Page) => Promise<void>, lists: (card: Card
       await button(page, 'beak pointing left').click()
       await expect(button(page, 'beak pointing left')).toHaveAttribute('aria-pressed', 'true')
       await button(page, 'beak pointing left').click()
+      await showList(page)
     },
     lists: facesNeither,
   },
@@ -244,7 +256,7 @@ test('a hummingbird\'s card of the list draws its mark while a beak filter is on
       for (const [side, lists] of [['left', facesLeft], ['right', facesRight]] as const) {
         await page.goto(`./?kind=hummingbird&beak=${side}`)
         const listed = HUMMINGBIRDS.filter(lists)
-        await expect(listCards(page)).toHaveCount(Math.min(18, listed.length))
+        await expect(listCards(page)).toHaveCount(Math.min(firstPage(page), listed.length))
         for (const card of await listCards(page).all()) {
           await card.scrollIntoViewIfNeeded()
           await expect(card.locator('.content-wrapper')).toHaveAttribute('style', /assets\/cards\/birds/)
@@ -320,28 +332,28 @@ test('the marks go when the filter is cleared and come back when it is pressed o
   await drawn(page)
   // A mark on the page itself: a reload would take it away.
   await page.evaluate(() => { (window as unknown as { sameVisit: boolean }).sameVisit = true })
-  await openFilters(page)
   await noMarks(page, 'marks before a filter is on')
 
-  await button(page, 'beak pointing left').click()
+  // Each press is made in the filters, and the list is looked at where it is drawn: beside the
+  // filters in a wide window, and in a narrower one once the filters are closed again.
+  await pressInFilters(page, 'beak pointing left')
   await everyMark(page, 'marks with the left beak on')
   await grow(page)
   await everyMark(page, 'marks with the left beak on, on a list that has grown')
-  await button(page, 'Show all beak directions').click()
+  await pressInFilters(page, 'Show all beak directions')
   await noMarks(page, 'marks after the row\'s button put the row back')
   expect((await seen(page)).length).toBeGreaterThanOrEqual(18)
 
-  await button(page, 'beak pointing right').click()
+  await pressInFilters(page, 'beak pointing right')
   await everyMark(page, 'marks with the right beak on')
-  await button(page, 'Reset all filters').click()
+  await pressInFilters(page, 'Reset all filters')
   await noMarks(page, 'marks after Reset')
 
   // Neither beak, and then the other beak pressed on beside it: both are on again, which is no filter.
-  await button(page, 'beak pointing left').click()
-  await button(page, 'beak pointing left').click()
+  await pressInFilters(page, 'beak pointing left', 'beak pointing left')
   await expect(listCards(page).first()).toHaveAttribute('aria-label', BIRDS.filter(facesNeither)[0]['Common name'])
   await everyMark(page, 'marks with neither beak on')
-  await button(page, 'Show all beak directions').click()
+  await pressInFilters(page, 'Show all beak directions')
   await noMarks(page, 'marks after the row was put back from neither')
   expect(await page.evaluate(() => (window as unknown as { sameVisit: boolean }).sameVisit), 'the page was not loaded again').toBe(true)
 })
@@ -370,8 +382,7 @@ test('the marks go when the chip of a sentence\'s beak is removed and when "Back
     await drawn(page)
 
     // The row, and "Back" to the view before it; "Forward" brings the filter and the marks again.
-    await openFilters(page)
-    await button(page, 'beak pointing left').click()
+    await pressInFilters(page, 'beak pointing left')
     await everyMark(page, 'marks with the left beak on')
     await expect.poll(() => new URL(page.url()).searchParams.get('beak')).toBe('left')
     await page.goBack()
@@ -429,7 +440,7 @@ for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
   async ({ page, context, baseURL }) => {
     const bird = withEggs(eggs)
     expect(bird, `a bird with ${eggs} egg(s) that has a plate`).toBeTruthy()
-    const found: Places[] = []
+    const found: Record<string, Places[]> = {}
     for (const [who, kept] of VISITORS) {
       await context.clearCookies()
       await returning(context, baseURL, kept)
@@ -439,53 +450,65 @@ for (const eggs of [0, 1, 2, 3, 4, 5, 6]) {
         new RegExp(`assets/cards/${'assetPack' in kept ? 'birds' : 'birds-plates'}/${bird.id}\\.webp`))
       await expect(card.locator('.beak img')).toHaveCount(1)
       await page.evaluate(() => document.fonts.ready)
-      const at = await places(card)
-      found.push(at)
-      const [icons, height] = [around(at.icons), at.card.bottom - at.card.top]
-      const where = `the mark on the card of the ${bird['Common name']}, for a visitor ${who}`
+      // The list as the page opens. In a window in which the filters stand open beside the list
+      // then, the list has fewer cards across and its cards are another size than across the
+      // page: there the card is looked at once more with the filters hidden.
+      for (const list of await filtersOpen(page) ? ['beside the open filters', 'across the page'] : ['as the page opens']) {
+        if (list === 'across the page') {
+          const beside = (await places(card)).card.right
+          await closeFilters(page)
+          await expect.poll(async () => (await places(card)).card.right, 'the card\'s width once the filters are hidden').not.toBe(beside)
+        }
+        const at = await places(card)
+        ;(found[list] ??= []).push(at)
+        const [icons, height] = [around(at.icons), at.card.bottom - at.card.top]
+        const where = `the mark on the card of the ${bird['Common name']}, for a visitor ${who}, with the list ${list}`
 
-      expect(at.marks, `${where}: marks`).toBe(1)
-      expect(at.last, `${where} is the last thing of the left column`).toBe(true)
-      expect(at.eggs.length).toBe(eggs)
-      // Small: the share of the card's height that the page's mark has of the page's card.
-      expect(Math.abs(icons.bottom - icons.top - SHARE * height), `${where}: its height against ${SHARE * 100}% of the card's`).toBeLessThan(0.5)
-      expect(icons.right - icons.left, `${where}: its width`).toBeCloseTo(icons.bottom - icons.top, 1)
-      // Clear of the eggs, the nest, the points, the wingspan and the power band.
-      for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
-      if (at.nest) expect(touch(icons, at.nest), `${where} sits on the nest`).toBe(false)
-      expect(at.points, `${where}: the card's points`).toBeTruthy()
-      expect(touch(icons, at.points), `${where} sits on the points`).toBe(false)
-      for (const part of at.wingspan) expect(touch(icons, part), `${where} sits on the wingspan`).toBe(false)
-      expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
-      expect(icons.top, `${where} stands above the middle row`).toBeGreaterThan(at.column.top)
+        expect(at.marks, `${where}: marks`).toBe(1)
+        expect(at.last, `${where} is the last thing of the left column`).toBe(true)
+        expect(at.eggs.length).toBe(eggs)
+        // Small: the share of the card's height that the page's mark has of the page's card.
+        expect(Math.abs(icons.bottom - icons.top - SHARE * height), `${where}: its height against ${SHARE * 100}% of the card's`).toBeLessThan(0.5)
+        expect(icons.right - icons.left, `${where}: its width`).toBeCloseTo(icons.bottom - icons.top, 1)
+        // Clear of the eggs, the nest, the points, the wingspan and the power band.
+        for (const egg of at.eggs) expect(touch(icons, egg), `${where} sits on an egg`).toBe(false)
+        if (at.nest) expect(touch(icons, at.nest), `${where} sits on the nest`).toBe(false)
+        expect(at.points, `${where}: the card's points`).toBeTruthy()
+        expect(touch(icons, at.points), `${where} sits on the points`).toBe(false)
+        for (const part of at.wingspan) expect(touch(icons, part), `${where} sits on the wingspan`).toBe(false)
+        expect(icons.bottom, `${where} reaches into the power band`).toBeLessThanOrEqual(at.power.top + 0.5)
+        expect(icons.top, `${where} stands above the middle row`).toBeGreaterThan(at.column.top)
 
-      if (eggs > 4) {
-        // Three rows of eggs fill the column: the mark stands right of it, level with the last row.
-        const row = around(at.eggs.slice(-(eggs - 4)))
-        expect(at.beside, `${where} is marked as standing beside the eggs`).toBe(true)
-        expect(icons.left, `${where} stands right of the left column`).toBeGreaterThanOrEqual(at.column.right)
-        expect(icons.left - at.column.right, `${where}: how far right of the column, as a share of the card's width`)
-          .toBeLessThan(0.05 * (at.card.right - at.card.left))
-        expect(icons.bottom, `${where} stands on the line of the last row of eggs`).toBeCloseTo(row.bottom, 0)
-        expect(icons.top, `${where} stands level with the last row of eggs`).toBeGreaterThanOrEqual(row.top - 0.5)
-      } else {
-        // In the column, under the last row of eggs (under the points on a bird without an egg), and close to it.
-        expect(icons.left, `${where} begins in the left column`).toBeGreaterThanOrEqual(at.column.left - 0.5)
-        expect(icons.right, `${where} ends in the left column`).toBeLessThanOrEqual(at.column.right + 0.5)
-        if (eggs) {
-          const lowest = Math.max(...at.eggs.map(egg => egg.bottom))
-          expect(icons.top, `${where} stands under the eggs`).toBeGreaterThan(lowest)
-          expect(icons.top - lowest, `${where}: how far under the eggs, as a share of the card's height`).toBeLessThan(0.03 * height)
+        if (eggs > 4) {
+          // Three rows of eggs fill the column: the mark stands right of it, level with the last row.
+          const row = around(at.eggs.slice(-(eggs - 4)))
+          expect(at.beside, `${where} is marked as standing beside the eggs`).toBe(true)
+          expect(icons.left, `${where} stands right of the left column`).toBeGreaterThanOrEqual(at.column.right)
+          expect(icons.left - at.column.right, `${where}: how far right of the column, as a share of the card's width`)
+            .toBeLessThan(0.05 * (at.card.right - at.card.left))
+          expect(icons.bottom, `${where} stands on the line of the last row of eggs`).toBeCloseTo(row.bottom, 0)
+          expect(icons.top, `${where} stands level with the last row of eggs`).toBeGreaterThanOrEqual(row.top - 0.5)
         } else {
-          expect(icons.top, `${where} stands under the points`).toBeGreaterThanOrEqual(at.points.bottom)
-          expect(icons.top - at.points.bottom, `${where}: how far under the points, as a share of the card's height`).toBeLessThan(0.03 * height)
+          // In the column, under the last row of eggs (under the points on a bird without an egg), and close to it.
+          expect(icons.left, `${where} begins in the left column`).toBeGreaterThanOrEqual(at.column.left - 0.5)
+          expect(icons.right, `${where} ends in the left column`).toBeLessThanOrEqual(at.column.right + 0.5)
+          if (eggs) {
+            const lowest = Math.max(...at.eggs.map(egg => egg.bottom))
+            expect(icons.top, `${where} stands under the eggs`).toBeGreaterThan(lowest)
+            expect(icons.top - lowest, `${where}: how far under the eggs, as a share of the card's height`).toBeLessThan(0.03 * height)
+          } else {
+            expect(icons.top, `${where} stands under the points`).toBeGreaterThanOrEqual(at.points.bottom)
+            expect(icons.top - at.points.bottom, `${where}: how far under the points, as a share of the card's height`).toBeLessThan(0.03 * height)
+          }
         }
       }
     }
     // The same box with a plate and with a silhouette.
-    const [plate, silhouette] = found.map(at => around(at.icons))
-    for (const edge of ['left', 'right', 'top', 'bottom'] as const)
-      expect(Math.abs(plate[edge] - silhouette[edge]), `the mark's ${edge} edge with a plate and with a silhouette`).toBeLessThan(0.5)
+    for (const [list, both] of Object.entries(found)) {
+      const [plate, silhouette] = both.map(at => around(at.icons))
+      for (const edge of ['left', 'right', 'top', 'bottom'] as const)
+        expect(Math.abs(plate[edge] - silhouette[edge]), `the mark's ${edge} edge with a plate and with a silhouette, with the list ${list}`).toBeLessThan(0.5)
+    }
   })
 }
 
