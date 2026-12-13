@@ -9,7 +9,9 @@
 //
 // The line is there only on the page of a card that carries the sign, and such a page knows that
 // when it is drawn: the list of those cards is in the bundle, and the page waits for the players'
-// file before it shows itself. So nothing under the card moves for it.
+// file before it shows itself, for its three seconds. So nothing under the card moves for it, but
+// where that file answers later than that with a picture of the bird: the line then goes in sight,
+// as the "Fan art" part changes in sight then.
 // Nothing where the card carries no sign: no line and no room.
 :host {
     display: none;
