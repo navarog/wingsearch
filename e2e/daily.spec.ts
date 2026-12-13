@@ -888,33 +888,33 @@ for (const width of [320, 344, 360, 375, 390]) {
   })
 }
 
-// A first visit. On the list the links to the rules question page and to the puzzle are in the
-// room under the closed search panel from 850px. Nothing there may lie over anything
-// else. So the links and every control
-// of the puzzle's page are tapped at their middle, as the page stands and scrolled to the screen's
-// lower edge: at the two sizes of the other tests and at a width between them. For the list that is
-// two widths, 960 and 850px.
+// A first visit. On the list the links to the rules question page and to the puzzle are doors in
+// the band at the page's head. Nothing there may lie over anything else. So the doors and every
+// control of the puzzle's page are tapped at their middle, as the page stands and scrolled to the
+// screen's lower edge: at the two sizes of the other tests and at a width between them. For the
+// list that is two widths more.
 const ON_THE_LIST: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [850, 800, false], [390, 844, true]]
 const ON_THE_PUZZLE: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [390, 844, true]]
 test.describe('on a first visit', () => {
   for (const [width, height, phone] of ON_THE_LIST) {
     const size = `${width}x${height}`
-    test(`at ${size} the links on the list each take their own taps`, async ({ page, isMobile }) => {
+    test(`at ${size} the doors of the band on the list each take their own taps`, async ({ page, isMobile }) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.evaluate(() => document.fonts.ready)
-      const BOTH = '.list-links a'
-      const all = { looked: [...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link'], missed: [] }
+      const BOTH = 'app-site-band nav.doors a'
+      const DOORS = ['a.door', ...(RULES_PAGE ? ['a.finder-link'] : []), 'a.daily-link']
+      const all = { looked: DOORS, missed: [] }
       // Each is on the first screen, and on top where it is.
       expect(await taps(page, BOTH), 'on the first screen').toEqual(all)
       expect(await taps(page, BOTH, true), 'each scrolled to the screen\'s lower edge').toEqual(all)
-      // With the filter panel open the room under it is a third of what it was.
+      // With the filters open: beside the list from 1080px, and in the list's place below.
       await page.evaluate(() => scrollTo(0, 0))
       await openFilters(page)
-      expect(await taps(page, BOTH, true), 'under the open filter panel').toEqual(all)
+      expect(await taps(page, BOTH, true), 'with the filters open').toEqual(all)
 
       // The link leads to the puzzle.
       await page.getByRole('link', { name: LINK, exact: true }).click()
@@ -923,31 +923,25 @@ test.describe('on a first visit', () => {
     })
   }
 
-  // The two links between the search panel and the cards are one row where both fit. From 850px
-  // that row is in the foot of the room the closed panel keeps free, so the cards start where they
-  // start without the links. On a phone the two links do not fit side by side: they are two rows of 48px, and the cards
-  // start that much lower than without them.
-  // While the site has no rules question page (src/app/store/rules-page.ts) the puzzle's link has
-  // the row alone, which is one row of 48px on a phone.
+  // The links to the parts of the site are doors in the band, one row at every width: "Cards", the
+  // puzzle's, and before it the rules question page's while the site has that page
+  // (src/app/store/rules-page.ts). The links used to be a row of their own between the search panel
+  // and the cards, which cost the cards a row for each link on a phone and, from 850px, no room.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
-    const cost = phone ? (RULES_PAGE ? 'two rows' : 'one row') : 'no room'
-    test(`at ${width}x${height} the links between the search panel and the cards cost the cards ${cost}`, async (
+    test(`at ${width}x${height} the doors are one row of the band, and the cards start where a later visit finds them`, async (
       { page, isMobile },
     ) => {
       test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
       await page.setViewportSize({ width, height })
       await page.clock.install({ time: at() })
-      /** Where the two links and the first card start, and where that card starts with the row of links taken away. */
+      /** Where the doors and the first card start. */
       const places = () => page.evaluate(() => {
         const top = (selector: string) => Math.round(document.querySelector(selector).getBoundingClientRect().top * 10) / 10
-        const row = document.querySelector<HTMLElement>('.list-links')
-        const here = { rules: top('.list-links a'), puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile') }
-        row.style.display = 'none'
-        const without = top('.card-grid .card-tile')
-        row.style.removeProperty('display')
-        return { ...here, without }
+        return {
+          doors: Array.from(document.querySelectorAll('app-site-band nav.doors a'), door => Math.round(door.getBoundingClientRect().top * 10) / 10),
+          puzzle: top('app-daily-link a'), card: top('.card-grid .card-tile'),
+        }
       })
-      const rows = phone ? (RULES_PAGE ? 96 : 48) : 0
 
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(firstPage(page))
@@ -960,12 +954,12 @@ test.describe('on a first visit', () => {
 
       const times = [['on a first visit', first], ['on a later visit', later]] as const
       for (const [when, at] of times) {
-        // Alone in its row the puzzle's link is the row's first link: there is no second link to stand under or beside.
-        if (!RULES_PAGE) break
-        if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(48)
-        else expect(at.puzzle, `the two links in one row, ${when}`).toBe(at.rules)
+        expect(at.doors, `the doors, ${when}`).toHaveLength(RULES_PAGE ? 3 : 2)
+        expect(new Set(at.doors).size, `the doors in one row, ${when}`).toBe(1)
+        expect(at.doors, `the puzzle's door is the last of them, ${when}`).toContain(at.puzzle)
+        expect(at.doors, `the doors stay where they are, ${when}`).toEqual(first.doors)
       }
-      expect(first.card - first.without, 'what the links cost the cards').toBe(rows)
+      expect(first.card, 'the cards start below the doors').toBeGreaterThan(first.doors[0])
       expect(later, 'a later visit against the first').toEqual(first)
     })
   }

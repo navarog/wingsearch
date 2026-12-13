@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ANATOMIST, staysHere } from './controls-walk'
 import { FORM_ADDRESS, noTabs, tabs } from './correction-form'
@@ -11,7 +12,7 @@ import {
 } from './count-names'
 import { Counted, LIVE, VIEWS, VISITS, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuessThat, wrongGuesses } from './daily'
-import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles, firstPage } from './fixtures'
 import { IN_PLACE_OF, MadeUp, madeUp as madeUpTexts, reads } from './made-up-bird-texts'
 import { languageFile, manyLanguages, withLanguages } from './made-up-languages'
 import { madeUp, serveMadeUp } from './made-up-sightings'
@@ -54,6 +55,11 @@ const which = (told: Counted) => sinceLoad(told).filter(name => isMember(name) &
 /** What the page met without a press since it was loaded. */
 const met = (told: Counted) => sinceLoad(told).filter(isMet)
 const sorted = (names: string[]) => [...names].sort()
+/**
+ * What a press that shows the filters says: its name in a window where they are closed when the
+ * page opens, and nothing where they stand open beside the list from the start, with no press.
+ */
+const opened = (page: Page) => (page.viewportSize()?.width ?? 0) < FILTERS_BESIDE ? ['filters-opened'] : []
 
 /**
  * Every request to the counter is a POST without a body, a cookie or a referrer, with the fields
@@ -231,7 +237,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       const { page } = told
       await staysHere(told.context)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       // The three displays, each picked from the list: the list's name once, and each display by the word the code has for it.
@@ -255,10 +261,10 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       }
       const displays = ['silhouette', 'robbie', 'plates'].map(pack => member('bird-display', pack))
       expect(sorted(displays), 'the displays this test picks are the family\'s').toEqual(sorted(membersOf('bird-display')))
-      await expect.poll(() => pressed(told), soon).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      await expect.poll(() => pressed(told), soon).toEqual([...opened(page), 'bird-display', 'link-source'])
       await expect.poll(() => which(told), soon).toEqual([displays[0], displays[1], member('link-source', 'fan-art'), displays[2]])
       await page.waitForTimeout(1500)
-      expect(pressed(told)).toEqual(['filters-opened', 'bird-display', 'link-source'])
+      expect(pressed(told)).toEqual([...opened(page), 'bird-display', 'link-source'])
       expect(met(told)).toEqual([])
       for (const count of told.counts) expect(decodeURIComponent(count.url.split('?')[1])).not.toMatch(/nightpool|github/)
       await over(told)
@@ -271,7 +277,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await staysHere(told.context)
       await noLetters(told)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       // The picker: a made-up word typed into its field finds no language and says nothing; letters that find one say so.
@@ -303,7 +309,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await languageRow(page, 'Deutsch').click()
       await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
-      const expected = ['filters-opened', 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
+      const expected = [...opened(page), 'language-opened', ...MORE_CONTROLS.panel.filter(name => name !== 'bird-display')]
       await expect.poll(() => pressed(told), soon).toEqual(expected)
       await expect.poll(() => which(told), soon).toEqual([member('language-picked', 'de')])
       await page.waitForTimeout(1500)
@@ -457,14 +463,14 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
       await expect.poll(() => met(told), soon).toEqual(['list-empty'])
       // A list that shows cards says nothing, and one that a visitor's typing empties says so once it has rested.
       await loaded(told, './')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.waitForTimeout(2000)
       expect(met(told)).toEqual([])
       await searchBox(page).fill(`${WORD}${WORD}`)
       await expect(tiles(page)).toHaveCount(0)
       await expect.poll(() => met(told), soon).toEqual(['list-empty'])
       await searchBox(page).fill('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await searchBox(page).fill(`${WORD}${WORD}`)
       await expect(tiles(page)).toHaveCount(0)
       await page.waitForTimeout(2500)
@@ -636,7 +642,7 @@ test.describe('a file that does not arrive is told by its kind', () => {
     const told = await counted(browser, baseURL)
     const { page } = told
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.waitForLoadState('networkidle')
     // From here on no script arrives: the puzzle's is asked for at the press on its link.
     await told.context.route(/\/wingsearch\/[^/?]+\.js(\?|$)/, route => route.abort('connectionrefused'))
@@ -922,7 +928,7 @@ test.describe('a first visit\'s line about its language', () => {
     const told = await counted(browser, baseURL)
     await told.context.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['de-DE', 'de', 'en'] }))
     await told.page.goto('./')
-    await expect(tiles(told.page)).toHaveCount(18)
+    await expect(tiles(told.page)).toHaveCount(firstPage(told.page))
     await expect.poll(() => sinceLoad(told), soon).toContain('language-shown-en')
     await told.page.waitForTimeout(1500)
     expect(met(told)).toEqual([])

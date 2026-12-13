@@ -1,7 +1,7 @@
 import { Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, expectPath, tabToBack, tiles } from './fixtures'
+import { test, expect, expectPath, tabToBack, tiles, closeFilters, firstPage } from './fixtures'
 import { contrast, hex } from './contrast'
 
 // What leaves a bonus card: "Back", in the bar of its page. A bonus card's dialog had no surface of
@@ -182,7 +182,10 @@ test('the word of "Back" is 4.5 to 1 on its fill and its edge 3 to 1 on the bar 
 }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
+  // With the filters hidden, so that the list has the window's width: beside the filters a desk's
+  // cards are narrower, and the cross's column can fall between two of them, where no band is.
+  await closeFilters(page)
 
   // Where "Back" stands: opened once to read it, and closed again.
   await openOverTheList(page)

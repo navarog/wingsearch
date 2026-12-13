@@ -18,3 +18,6 @@ This site uses the counts for no commercial purpose.
 Counted by half-degree square.
 Coast: Natural Earth, public domain.
 records filed under T. guttata, Australia only
+records filed under P. ruber, the Americas only
+records filed under A. novaeseelandiae, Australia and New Zealand only
+records filed under M. javanica, South-East Asia to Australia only

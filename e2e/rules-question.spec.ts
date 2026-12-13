@@ -47,7 +47,7 @@ async function ask(page: Page, question: string, view = '') {
 
 test('the list links to the rules question page, which opens over it', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(entry(page)).toBeVisible()
   await expect(entry(page)).toBeInViewport()
 
@@ -58,20 +58,20 @@ test('the list links to the rules question page, which opens over it', async ({ 
   await expect(finder(page)).toContainText('It does not write an answer of its own.')
   await expect(rulings(page)).toHaveCount(0)
   // The list is still there under it.
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 })
 
-// On a first visit the link is between the search panel and the cards. From 850px it is pulled up
-// into the room the panel keeps free.
-async function expectLinkBetweenPanelAndCards(page: Page) {
+// On a first visit the link is a door of the band, above the search row. (While the link stood in a
+// row under the search panel it was pulled up into the room the panel kept free.)
+async function expectDoorAboveTheSearchField(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
-  const panel = await page.locator('mat-expansion-panel').boundingBox()
   const link = await entry(page).boundingBox()
+  const field = await searchBox(page).boundingBox()
   const card = await tiles(page).first().boundingBox()
-  expect(link.y, 'the link starts below the search panel').toBeGreaterThanOrEqual(panel.y + panel.height)
-  expect(card.y, 'the first card starts below the link').toBeGreaterThanOrEqual(link.y + link.height)
+  expect(field.y, 'the search field starts below the door').toBeGreaterThanOrEqual(link.y + link.height)
+  expect(card.y, 'the first card starts below the search field').toBeGreaterThanOrEqual(field.y + field.height)
   expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
 }
 
@@ -111,8 +111,8 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 // field, because a press on its label is a press on the field.
 const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-finder ${s}`).join(', ')
 
-// Each of these is hit at its middle and at its ends on a first visit: the link, and every control
-// of the page the link opens, empty and with a question's rulings.
+// Each of these is hit at its middle and at its ends on a first visit: the door, and every control
+// of the page the door opens, empty and with a question's rulings.
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))
@@ -141,8 +141,8 @@ async function expectEveryControlTakesItsPress(page: Page) {
   expect(line.misses, 'places on the line that belong to something else').toEqual([])
 }
 
-test('on a first visit the link stands between the search panel and the cards', async ({ page }) => {
-  await expectLinkBetweenPanelAndCards(page)
+test('on a first visit the door stands above the search field, and the cards below it', async ({ page }) => {
+  await expectDoorAboveTheSearchField(page)
 })
 
 test('on a first visit the link and every control of the page take their own presses',
@@ -153,8 +153,8 @@ test('on a first visit the link and every control of the page take their own pre
 test.describe('at 900px wide', () => {
   test.use({ viewport: { width: 900, height: 800 } })
 
-  test('on a first visit the link stands between the search panel and the cards', async ({ page }) => {
-    await expectLinkBetweenPanelAndCards(page)
+  test('on a first visit the door stands above the search field, and the cards below it', async ({ page }) => {
+    await expectDoorAboveTheSearchField(page)
   })
 
   test('on a first visit the link and every control of the page take their own presses',
@@ -644,7 +644,7 @@ test('the way back from a card finds the page as it was left: as far down, the l
 
 test('the keyboard opens it, stays inside it, and Escape gives the focus back to the link', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await entry(page).focus()
   await page.keyboard.press('Enter')
   await expect(box(page)).toBeFocused()

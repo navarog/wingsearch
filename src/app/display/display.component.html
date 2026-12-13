@@ -1,8 +1,7 @@
 <!-- A card of the list draws its beak mark only while a beak filter is on: one fact of the store,
      read here once and handed to every bird and hummingbird card. -->
 @let beakMarks = beakFilterOn$ | async;
-<div class="card-grid" #grid infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
-  [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()">
+<div class="card-grid" #grid>
   <!-- The query found nothing, so these cards are a guess at what it meant (see name-suggest.ts). Said
   above them rather than offered as a link, so the guess is visible without another tap. -->
   @if (suggestionsFor$ | async; as typed) {
@@ -52,6 +51,17 @@
     }
   }
 </div>
+<!-- The list's edge, which tells of a scroll near it. The library that listens there remembers the
+height the list had when it last took a page of cards, for as long as its element is in the page,
+and takes no page at that height again. A new result that is as tall as the list was then (eighteen
+cards again, and nothing above the list that a search or a filter makes taller) took no cards at
+any scroll. So the element is made anew for every result: the list's counts are made by each search
+and by nothing else, and a page of cards that the list takes leaves them as they are. It stands
+directly after the cards, before the lines under the list, so that its place is the cards' end. -->
+@for (result of [result$ | async]; track result) {
+  <div class="list-edge" infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
+    [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()"></div>
+}
 <!-- Under the list: once every card that was found is on the page, a line that says so; and a small
 line that stays in view and says how many of the cards found are shown. They count cards, not
 rulings, and are not there when no card was found. Neither is read out as the list grows: the small

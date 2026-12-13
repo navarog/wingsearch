@@ -1,12 +1,17 @@
 import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
-import { test, expect, tiles, openFilters } from './fixtures'
+import { test, expect, tiles, openFilters, showList, filtersFrame } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
-// The rows of buttons in the filter panel. A player who wants the birds with a yellow power clicks
+// The rows of buttons among the filters. A player who wants the birds with a yellow power clicks
 // the yellow button. Every colour was switched on to begin with, so that click used to switch
 // yellow off, and the list then held every bird except the yellow ones. Now the first click in a
 // row keeps what was clicked; these tests make the clicks a newcomer makes and compare the list
 // with the card data the build ships.
+//
+// The filters stand beside the list in a window from 1080px wide (src/app/search/filters-beside.ts),
+// where their form is 288px wide inside and laid out as on a narrow phone, and in the list's place
+// in a narrower window, where the list is not drawn while they are open.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 interface Bird { 'Common name': string, Color: string | null, 'Nest type': string, 'Beak direction': string, Set: string,
@@ -29,14 +34,17 @@ const WAYS_BACK = ['Show all power colors', 'Show all foods', 'Show all nest typ
 const colorOf = (bird: Bird) => (bird.Color || 'white').toLowerCase()
 const namesOf = (birds: Bird[]) => birds.map(bird => bird['Common name']).sort()
 
-/** A button of the panel by the name a screen reader gives it. */
+/** A button of the filters by the name a screen reader gives it. */
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
 /** The same button found the way a newcomer finds it: by its picture. */
-const picture = (page: Page, file: string) => page.locator(`mat-expansion-panel img[src$="/icons/png/${file}.webp"]`)
+const picture = (page: Page, file: string) => page.locator(`app-search aside.filters img[src$="/icons/png/${file}.webp"]`)
 const habitat = (page: Page, name: string) => page.locator('.stats-entry', { has: page.getByAltText(`${name} birds`, { exact: true }) })
 
+/** Whether the filters stand beside the list in this window, or in the list's place, where the list is not drawn while they are open. */
+const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
+
 /** The figure beside a picture of the count chips: how many cards of that kind the whole list holds. */
-// textContent, not innerText: on a phone the chips are inside the panel, and may be off screen.
+// textContent, not innerText: the chips stand among the filters, and may be off screen or not drawn.
 const figure = async (page: Page, alt: string) =>
   Number((await page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) }).textContent()).trim())
 
@@ -71,9 +79,14 @@ const markedOf = async (page: Page, names: string[]) => {
 
 const address = (page: Page) => new URL(page.url()).search
 
-/** The names of every bird in the list, which is drawn 18 cards at a time as the page is scrolled. */
+/**
+ * The names of every bird in the list, which is drawn 18 cards at a time as the page is scrolled.
+ * Where the filters stand in the list's place the list is not drawn under them and takes no more
+ * cards: they are closed first, as a visitor closes them to see what was found.
+ */
 async function listedBirds(page: Page): Promise<string[]> {
   const expected = await figure(page, 'birds')
+  await showList(page)
   const birds = tiles(page).locator('app-bird-card .title')
   await expect.poll(async () => {
     await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
@@ -82,10 +95,31 @@ async function listedBirds(page: Page): Promise<string[]> {
   return (await birds.allTextContents()).map(name => name.trim()).sort()
 }
 
+/**
+ * The filters have come to rest. Where they are shown in the list's place, the sliders learn their
+ * width only then, and put their upper handles in their places a frame or two after the filters are
+ * drawn: nothing is measured before every handle has stood still for ten frames.
+ */
+const atRest = (page: Page) => page.evaluate(() => new Promise<void>((done, fail) => {
+  const where = () => Array.from(document.querySelectorAll('app-search aside.filters .ngx-slider-pointer'))
+    .map(handle => { const box = handle.getBoundingClientRect(); return `${box.left} ${box.top}` }).join(', ')
+  let [last, still, frames] = [where(), 0, 0]
+  const look = () => {
+    const now = where()
+    still = now === last ? still + 1 : 0
+    last = now
+    if (still >= 10) done()
+    else if (++frames > 600) fail(new Error('the sliders\' handles are still moving'))
+    else requestAnimationFrame(look)
+  }
+  requestAnimationFrame(look)
+}))
+
 async function openPanel(page: Page, at = './') {
   await page.goto(at)
   await expect(tiles(page).first()).toBeVisible()
   await openFilters(page)
+  await atRest(page)
 }
 
 test('one click on yellow keeps the birds with a yellow power, and only those', async ({ page }) => {
@@ -232,7 +266,9 @@ test('the beaks keep the one that was clicked, and with neither switched on list
   await expect.poll(() => address(page)).toBe('?beak=')
   expect(await listedBirds(page)).toEqual(namesOf(neither))
 
+  // The way back is among the filters, which the look at the list has closed where they stand in its place.
   await page.evaluate(() => window.scrollTo(0, 0))
+  await openFilters(page)
   await button(page, 'Show all beak directions').click()
   await expect.poll(() => figure(page, 'birds')).toBe(BIRDS.length)
   await expect.poll(() => faint(page, BEAKS)).toEqual([])
@@ -320,7 +356,7 @@ test('the mark of a picked value shows in a forced-colours mode', async ({ page 
 
   const drawn = await button(page, 'yellow power').evaluate(el => {
     const mark = getComputedStyle(el, '::after')
-    return { bar: mark.borderTopColor, thick: mark.borderTopWidth, behind: getComputedStyle(el.closest('mat-expansion-panel')).backgroundColor }
+    return { bar: mark.borderTopColor, thick: mark.borderTopWidth, behind: getComputedStyle(el.closest('aside.filters')).backgroundColor }
   })
   expect(drawn.thick).toBe('3px')
   expect(drawn.bar, 'the bar is not in the colour of what is behind it').not.toBe(drawn.behind)
@@ -328,25 +364,31 @@ test('the mark of a picked value shows in a forced-colours mode', async ({ page 
   await expect.poll(() => markedOf(page, PACKS)).toEqual(PACKS)
 })
 
-test('nothing in the panel moves when a way back comes or goes', async ({ page }) => {
+test('nothing in the filters moves when a way back comes or goes', async ({ page }) => {
   await openPanel(page)
   // Each control's box, measured from the first button of the first row, and where that button is
-  // on the page. On a phone the count chips stand above the rows, and the list is short after the
-  // first click: the rows must not stand higher for that.
-  const places = () => page.locator('mat-expansion-panel').evaluate(panel => {
-    const first = panel.querySelector('.filter-row [role="button"]').getBoundingClientRect()
-    const boxes = Array.from(panel.querySelectorAll(
-      '.filter-row [role="button"], .packs [role="button"], .ngx-slider-pointer, mat-expansion-panel-header ~ * mat-form-field, '
-      + '.rulings-toggle, .fan-art-toggle, button[aria-label="Reset all filters"]'))
+  // on the page. The count chips stand above the rows, and the list is short after the first
+  // click: the rows must not stand higher for that. The filters beside the list scroll by
+  // themselves, and the foot of the filters, with Reset, stays in the window while the filters are
+  // scrolled: every look is taken with the page and the filters at their top, where the foot's
+  // place says how tall what is above it is.
+  const places = () => filtersFrame(page).evaluate(filters => {
+    filters.scrollTop = 0
+    window.scrollTo(0, 0)
+    const first = filters.querySelector('.filter-row [role="button"]').getBoundingClientRect()
+    const boxes = Array.from(filters.querySelectorAll(
+      '.filter-row [role="button"], .packs [role="button"], .ngx-slider-pointer, mat-form-field, '
+      + '.rulings-toggle, .fan-art-toggle, .dock button'))
       .map((el, index) => {
         const box = el.getBoundingClientRect()
         return [el.getAttribute('aria-label') || `${el.tagName.toLowerCase()} ${index}`,
           box.left, box.top - first.top, box.width, box.height].join(' ')
       })
-    return { first: first.top + scrollY, boxes }
+    return { first: first.top, boxes }
   })
   const before = await places()
   expect(before.boxes.length).toBeGreaterThan(35)
+  expect(before.boxes.filter(box => box.startsWith('Reset all filters ')), 'the form\'s Reset is one of them').toHaveLength(1)
 
   for (const name of ['yellow power', 'fish', 'platform nest', 'beak pointing left']) await button(page, name).click()
   for (const name of WAYS_BACK) await expect(button(page, name)).toBeVisible()
@@ -358,24 +400,28 @@ test('nothing in the panel moves when a way back comes or goes', async ({ page }
   expect(await places()).toEqual(before)
 })
 
-// The packs' marks need room under the packs, 8px: without it Reset lies over the marks of the
-// packs above it. On a window wider than 460px the room is taken from the margin above the packs'
-// row (or, where the Fan Art Pack switch is drawn after the row, from that switch's margin), so that
-// nothing else in the panel stands lower for it: every other control stands where it stands when
-// the row is drawn without the room.
-for (const width of [1280, 1000, 700, 500]) {
-  test(`the room for the promo packs' marks moves nothing else in the panel, at ${width}px`, async ({ page }, testInfo) => {
+// The packs' marks need room under the packs, 8px: without it what follows the packs lies over the
+// marks of the packs above it. In a form wider than 412px inside the room is taken from the margin
+// above the packs' row (or, where the Fan Art Pack switch is drawn after the row, from that switch's
+// margin), so that nothing else among the filters stands lower for it: every other control stands
+// where it stands when the row is drawn without the room. The form is that wide at each of these
+// widths of window, the last of which is the widest at which the filters stand in the list's
+// place. Beside the list, from 1080px, it is 288px wide inside and laid out as on a narrow phone,
+// where the foot of the form is a row that wraps and has no such margin.
+for (const width of [FILTERS_BESIDE - 1, 1000, 700, 500]) {
+  test(`the room for the promo packs' marks moves nothing else among the filters, at ${width}px`, async ({ page }, testInfo) => {
     test.skip((testInfo.project.name === 'phone') !== (width < 600), 'the widths below 600px in the phone project, the others in the desktop project')
     await page.setViewportSize({ width, height: 844 })
     await openPanel(page)
-    const places = () => page.locator('mat-expansion-panel').evaluate(panel => {
+    expect(await page.locator('app-search .filters-form').evaluate(form => form.clientWidth), 'the form\'s width inside').toBeGreaterThan(412)
+    const places = () => filtersFrame(page).evaluate(filters => {
       const box = (el: Element) => {
         const { left, top, width: wide, height } = el.getBoundingClientRect()
         return [left, top + scrollY, wide, height].map(n => Math.round(n * 10) / 10).join(' ')
       }
-      const others = Array.from(panel.querySelectorAll('.filter-row [role="button"], .beak-wrapper [role="button"], .ngx-slider-pointer, '
-        + 'mat-form-field, .rulings-toggle, .fan-art-toggle, button[aria-label="Reset all filters"]'))
-      return [`the panel ${box(panel)}`, ...others.map((el, index) => `${el.getAttribute('aria-label') || `${el.tagName.toLowerCase()} ${index}`} ${box(el)}`)]
+      const others = Array.from(filters.querySelectorAll('.filter-row [role="button"], .beak-wrapper [role="button"], .ngx-slider-pointer, '
+        + 'mat-form-field, .rulings-toggle, .fan-art-toggle, .dock button'))
+      return [`the filters ${box(filters)}`, ...others.map((el, index) => `${el.getAttribute('aria-label') || `${el.tagName.toLowerCase()} ${index}`} ${box(el)}`)]
     })
     const withRoom = await places()
     expect(withRoom.length).toBeGreaterThan(30)
@@ -428,13 +474,14 @@ test('a second tap at the place a button had when the panel opened presses that 
 })
 
 // A hand does not jump from one button to the next: it moves the mouse across the rows between
-// them. A row's tooltip comes up under the middle of what it is on as soon as the mouse is there,
-// stays while the mouse is on the tooltip itself, and takes the clicks where it lies. A click on
-// a button puts the row's tooltip away only once the tooltip has come up all the way, which takes
-// it 150 ms; the click of a quick hand is earlier than that, and so is Playwright's, which sends
-// the move and the press together. So the tooltip is still up when the mouse moves on.
-// While the tooltips were on the groups of buttons they stood under the middle of the buttons, over
-// the buttons of the row below: the mouse arrived on the dark box and the second click did nothing.
+// them. A row's tooltip comes up under the middle of what it is on as soon as the mouse is there.
+// A click on a button puts the row's tooltip away only once the tooltip has come up all the way,
+// which takes it 150 ms; the click of a quick hand is earlier than that, and so is Playwright's,
+// which sends the move and the press together. So the tooltip is still up when the mouse moves on.
+// The form is one column wherever it stands, so the tooltip of a row lies on the buttons of the row
+// below. A tooltip that stays while the mouse is on it and takes the clicks where it lies, as
+// Material's does when left to itself, was what the mouse arrived on: the second click did nothing.
+// No tooltip of the form takes a press (search.component.ts), so the click is the button's under it.
 for (const [first, second, afterFirst, afterBoth, birds] of [
   ['yellow power', 'ground nest', '?power=yellow', '?power=yellow&nest=ground',
     BIRDS.filter(bird => colorOf(bird) === 'yellow' && bird['Nest type'] === 'ground').length],
@@ -508,15 +555,14 @@ test('the way back shows its own tooltip, and the row its own, never the two tog
   }
 })
 
-// On a phone the chips are inside the panel, above the rows. Whatever the list holds, they take
-// the same room, so no first click moves the buttons under it. (In a window wide enough they are
-// in the panel's header, which has one height; search-row-counts.spec.ts has the widths from 600px
-// to there.)
+// The chips are one row at the head of the filters, above the rows of buttons. Whatever the list
+// holds, they take the same room, so no first click moves the buttons under it.
+// (search-row-counts.spec.ts has the same at 640px and beside the list at 1280px.)
 test('on a phone of any width the rows stand where they stood, however short the list gets', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'phone', 'the widths below 600px are tried once, in the phone project')
   test.setTimeout(180_000)
-  const places = () => page.locator('mat-expansion-panel').evaluate(panel =>
-    Array.from(panel.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
+  const places = () => filtersFrame(page).evaluate(filters =>
+    Array.from(filters.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
       const box = el.getBoundingClientRect()
       return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY}`
     }))
@@ -687,7 +733,7 @@ test('the address says the picked values the way it always said a row, and reloa
 })
 
 // Addresses written before the click changed, by the clicks of that time. Each must open the list
-// it opened then, and the panel must say what that list is.
+// it opened then, and the filters must say what that list is.
 test.describe('an address from before', () => {
   test('that switched one colour off opens every bird but that colour, with the other four marked', async ({ page }) => {
     await openPanel(page, './?power=brown,pink,white,teal')
@@ -791,9 +837,11 @@ test.describe('on a first visit', () => {
   }
 
   async function everyButtonTakesItsTaps(page: Page) {
-    await openPanel(page)
+    await page.goto('./')
+    await expect(tiles(page).first()).toBeVisible()
+    await openFilters(page)
     // 27 buttons in the rows and the six count chips.
-    expect(await missed(page), 'as the panel opens').toEqual({ checked: 33, found: [] })
+    expect(await missed(page), 'as the filters open').toEqual({ checked: 33, found: [] })
 
     // Every row filtering, so that every way back is there.
     for (const name of ['yellow power', 'pink power', 'fish', 'seed', 'platform nest', 'beak pointing left'])
@@ -820,7 +868,9 @@ test.describe('on a first visit', () => {
     })
   })
 
-  // The widths at which the panel's layout changes, and some between them.
+  // The widths at which the form's layout changed while it went by the window's width, some
+  // between them, and those on either side of the one from which the filters stand beside the list,
+  // where the form is 288px wide inside whatever the window.
   test('the same holds at every width from 320px to 1400px, and no way back lies over another control', async ({ page }) => {
     test.slow()
     await openPanel(page)
@@ -828,8 +878,10 @@ test.describe('on a first visit', () => {
       await button(page, name).click()
 
     for (const width of [320, 340, 360, 375, 390, 414, 460, 461, 480, 500, 540, 580, 599, 600, 620, 621, 660, 700, 768, 849,
-      850, 900, 950, 1000, 1050, 1100, 1280, 1400]) {
+      850, 900, 950, 1000, 1050, FILTERS_BESIDE - 1, FILTERS_BESIDE, 1100, 1280, 1400]) {
       await page.setViewportSize({ width, height: 800 })
+      // A window that becomes too narrow for the filters beside the list closes them: they are opened again.
+      await openFilters(page)
       // A slider draws its bar at a length it works out itself, a moment after the window changes.
       await expect.poll(() => page.evaluate(() => Array.from(document.querySelectorAll('ngx-slider')).every(slider =>
         slider.querySelector('.ngx-slider-selection-bar').getBoundingClientRect().right <= slider.getBoundingClientRect().right + 1)),
@@ -842,8 +894,8 @@ test.describe('on a first visit', () => {
       const covered = await page.evaluate(() => {
         const backs = Array.from(document.querySelectorAll('.row-clear button')).map(el => el.getBoundingClientRect())
         const others = Array.from(document.querySelectorAll(
-          'mat-expansion-panel [role="button"], mat-expansion-panel .rulings-toggle, mat-expansion-panel mat-form-field, '
-          + 'mat-expansion-panel .ngx-slider-pointer'))
+          'app-search aside.filters [role="button"], app-search aside.filters .rulings-toggle, app-search aside.filters mat-form-field, '
+          + 'app-search aside.filters .ngx-slider-pointer, app-search aside.filters .language-button'))
         return others.filter(el => {
           const box = el.getBoundingClientRect()
           const x = box.left + box.width / 2

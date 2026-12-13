@@ -53,7 +53,7 @@ name that one list alone ties to a card, a name of an old book that Wikispecies 
 and a card's own name where the repository's review of the species says that the name is another bird's today,
 or names a part of the card's bird alone. And a square outside the
 region a name is joined for: a name that GBIF files more birds under than the card's is the card's inside one
-region alone (sightings_region.py).
+region alone (sightings_region.py). A card's own name can be such a name, and its row then says why.
 
 Several files of one request's shape are read as one: the full request's file and the file of a request that
 follows it with further names. A name's lines lie in one file; a name with lines in two stops the reading, so
@@ -342,12 +342,16 @@ def read_names(path, cards):
     - `asked` is yes (the full request asks for the name), follow-up (a request that follows it does) or no;
     - `joined` says whether a line under the name is the card's (joined_of): yes; no for the species of a
       race; "to be confirmed" for a name whose lines are counted apart until a person has said yes; and
-      "confirmed on" with the day of that yes. A name tied by GBIF's list or by eBird's taxonomy alone
-      (BY_A_YES) is joined in no other way: one changed cell turns such a row into a joined one;
+      "confirmed on" with the day of that yes, or with the day a card's own name that waited was settled
+      by the card's printed name against the checklist (its source then says how, and who chose). A name
+      tied by GBIF's list or by eBird's taxonomy alone (BY_A_YES) is joined in no other way: one changed
+      cell turns such a row into a joined one;
     - `region` is empty, or a region of sightings_region.py that a joined name is joined for alone;
     - every card has one row of the kind `card`: its scientific name, asked by the full request. It is joined;
       or it waits for a person's yes, and then its source says why after the table of keys (the repository's
-      review of the species says the name is another bird's today, or a part of the card's bird);
+      review of the species says the name is another bird's today, or a part of the card's bird). It can be
+      joined for one region alone, as any name can, and then too its source says why, in a second ground: a
+      card's own name is the card's bird everywhere unless something that was read says otherwise;
     - a name of the kind `species-of-race` is the first two words of a card's name of three;
     - a ground of a source that rests on an old book (the grounds are parted by " | ") says where the name is
       printed: the Internet Archive's item, the leaf's number and the words that were read there, and then what
@@ -407,8 +411,12 @@ def read_names(path, cards):
         if kind == 'card':
             if name != scientific:
                 raise Broken('the table of names: line %d says %s is the own name of card %d, whose name is %s' % (n, name, card, scientific))
-            if asked != 'yes' or region:
-                raise Broken('the table of names: line %d: the own name of card %d is asked by the full request, and is joined for no region alone' % (n, card))
+            if asked != 'yes':
+                raise Broken('the table of names: line %d: the own name of card %d is asked by the full request, and its cell `asked` says "%s"'
+                             % (n, card, asked))
+            if region and ' | ' not in source:
+                raise Broken('the table of names: line %d: the own name of card %d is joined for one region alone, and its source does not say why '
+                             '(a second ground, after " | ")' % (n, card))
             if joined != 'yes' and ' | ' not in source:
                 raise Broken('the table of names: line %d: the own name of card %d waits for a person\'s yes, and its source does not say why '
                              '(a second ground, after " | ")' % (n, card))

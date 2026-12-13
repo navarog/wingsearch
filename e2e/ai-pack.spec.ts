@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { puzzleNumber } from '../src/app/daily/daily-schedule'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
-import { test, expect, openFilters, tiles } from './fixtures'
+import { test, expect, openFilters, tiles, firstPage } from './fixtures'
 
 // The "Bird display" select, at the foot of the filter panel.
 //
@@ -91,7 +91,10 @@ test.describe('the public site', () => {
     await expect(dialog).toContainText('This fan art is drawn by Robbie')
     await expect(dialog).not.toContainText(/AI-made|diffusion/i)
     await dialog.getByRole('button', { name: 'Close' }).click()
-    await expect(tiles(page)).toHaveCount(18)
+    // The list is there, in whole pages of cards: its first, and those it took while the page was
+    // brought to the field and back. Beside the filters the list takes a page at a small scroll.
+    await expect.poll(() => tiles(page).count()).toBeGreaterThanOrEqual(firstPage(page))
+    expect(await tiles(page).count() % firstPage(page), 'cards in the list beyond whole pages of cards').toBe(0)
     await expect.poll(async () => (await pictures(page)).filter(picture => /\/assets\/cards\/birds-robbie\//.test(picture)).length)
       .toBeGreaterThan(0)
   })
@@ -100,7 +103,7 @@ test.describe('the public site', () => {
     async ({ page, baseURL, guard }) => {
       await choseThePackBefore(page, baseURL)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.waitForLoadState('networkidle')
 
       // Every bird that is painted is drawn with its plate, or with its silhouette where it has no
@@ -122,7 +125,7 @@ test.describe('the public site', () => {
 
       // And it stays so on the next visit.
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await page.waitForLoadState('networkidle')
       expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
       expect(await storedChoice(page)).toEqual([])
@@ -179,7 +182,7 @@ test.describe('the public site', () => {
         expect((await storedChoice(page)).map(cookie => cookie.value)).toEqual(['diffusion'])
 
         await page.getByRole('link', { name: 'All cards' }).click()
-        await expect(tiles(page)).toHaveCount(18)
+        await expect(tiles(page)).toHaveCount(firstPage(page))
         await page.waitForLoadState('networkidle')
         expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
         expect(await storedChoice(page)).toEqual([])
@@ -214,7 +217,7 @@ test.describe('a local build with the pack', () => {
     await expect(select(page)).toHaveText('AI-made (Stable Diffusion)')
 
     // The cards are drawn with the pack's pictures, which this build serves.
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(async () => (await pictures(page)).filter(picture => PACK_PICTURE.test(picture)).length).toBeGreaterThan(0)
     await page.waitForLoadState('networkidle')
     expect(guard.requests.filter(url => PACK_PICTURE.test(url)).length).toBeGreaterThan(0)
@@ -222,7 +225,7 @@ test.describe('a local build with the pack', () => {
     // The choice is kept for the next visit, as it always was.
     expect((await storedChoice(page)).map(cookie => cookie.value)).toEqual(['diffusion'])
     await page.reload()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect.poll(async () => (await pictures(page)).filter(picture => PACK_PICTURE.test(picture)).length).toBeGreaterThan(0)
     expect((await storedChoice(page)).map(cookie => cookie.value)).toEqual(['diffusion'])
   })

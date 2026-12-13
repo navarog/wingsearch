@@ -1,5 +1,5 @@
 import { Locator } from '@playwright/test'
-import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
+import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage, firstPage } from './fixtures'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
@@ -14,7 +14,7 @@ const languageFiles = (requests: string[]) =>
 test('the page says which language it is shown in, and marks what is English inside another one', async ({ page }) => {
   const html = page.locator('html')
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(html).toHaveAttribute('lang', 'en')
   await expect(html).toHaveAttribute('dir', 'ltr')
   // On the English site nothing says its own language: the page has said it for everything.
@@ -26,8 +26,9 @@ test('the page says which language it is shown in, and marks what is English ins
   // What the German file has is German and unmarked: the cards' names.
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   await expect(tiles(page).first().locator('app-bird-card .title [lang]')).toHaveCount(0)
-  // What it has not is shown in English, and says so.
-  await expect(page.locator('[lang="en"][dir="ltr"]', { hasText: /^\s*Search birds and bonus cards\s*$/ }).first()).toBeAttached()
+  // What it has not is shown in English, and says so: the line under the search field. The field's
+  // own words are its name and what it shows while it is empty, which no element says.
+  await expect(page.locator('app-search .hintrow [lang="en"][dir="ltr"]', { hasText: /^\s*Name, scientific name or power text\.\s*$/ })).toBeVisible()
 
   await pickLanguage(page, 'English')
   await expect(html).toHaveAttribute('lang', 'en')
@@ -88,7 +89,7 @@ test('an English word under a slider keeps English capitals on the Turkish site'
   // made by the stylesheet followed the page's language: `MİN`.
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
   await openFilters(page)
 
