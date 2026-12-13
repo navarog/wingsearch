@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { ZONE, TODAY, answerOf, at, guess, openDaily, reveal } from './daily'
 import { test, expect, closeFilters, drawsCard, expectPath, filtersOpen, firstPage, openFilters, searchBox, showList } from './fixtures'
+import { setChip, tile } from './filter-controls'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 // The beak mark of a bird's and a hummingbird's card: the printed card's direction, which is what
@@ -12,14 +13,15 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 //     column, directly under the eggs, small. (A hummingbird's card has no eggs: its mark stands
 //     in the card's bottom margin.)
 //   - The card of a bird's page always draws it. A card of the list draws it only while a beak
-//     filter is on: the row of the two beaks is not at "both", however it came to be so, or the
-//     search was read as a sentence that set a beak. The card the daily puzzle reveals never does.
+//     filter is on: a tile of the filters' group of the beaks is on (left, right or neither way),
+//     however it came to be so, or the search was read as a sentence that set a beak. The card
+//     the daily puzzle reveals never does.
 //   - A bird that faces neither way has both icons, faint, under a stroke.
 //
 // No test here rests on a named bird having no historical plate: a card that shows a silhouette
 // is had by a visitor who chose the silhouettes, and which cards have a plate is read from the
 // index the site reads. The cards of the list are found by what a visitor finds them by, a button
-// named after the card, and the filter's buttons by their names.
+// named after the card, and the filters' tiles by what they are called.
 
 interface Card { id: number, 'Common name': string, 'Scientific name': string, 'Beak direction': string, 'Egg limit'?: number }
 const data = (file: string) => JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', file), 'utf8'))
@@ -59,8 +61,12 @@ const listCards = (page: Page) => page.locator('[role="button"][aria-label]').fi
 /** The card of the list with this name. */
 const listCard = (page: Page, card: Card) => page.locator(`[role="button"][aria-label="${card['Common name'].replace(/["\\]/g, '\\$&')}"]`)
   .filter({ has: page.locator('app-bird-card, app-hummingbird-card') })
-/** A button of the filter panel by the name a screen reader gives it. */
+/** A button by the name a screen reader gives it. */
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
+/** The three tiles of the filters' group of the beaks, by what each is called, and the filters' own Reset. */
+const [LEFT_TILE, RIGHT_TILE, NEITHER_TILE, RESET] = ['beak pointing left', 'beak pointing right', 'Beak direction: Neither', 'Reset all filters']
+/** What the chip above the list says of a beak that is set. */
+const BEAK_CHIP = { [LEFT_TILE]: 'beak facing left', [RIGHT_TILE]: 'beak facing right', [NEITHER_TILE]: NEITHER_TILE }
 /** The chip of a phrase that a search read as a sentence. */
 const chip = (page: Page, label: string) => page.getByRole('button', { name: `Filter understood: ${label}. Remove.`, exact: true })
 /** The card of the page that is open. */
@@ -105,13 +111,14 @@ async function grow(page: Page) {
 }
 
 /**
- * Presses buttons of the filters, one after the other, and brings the list back into sight: in a
+ * Presses a tile of the beaks, or the filters' Reset, and brings the list back into sight: in a
  * window in which the filters do not stand beside the list, the open filters stand in the list's
- * place, where the list is not drawn and takes no cards.
+ * place, where the list is not drawn and takes no cards. A tile's name says what it is set to, so
+ * a tile is found by what it is called (`tile` of filter-controls.ts).
  */
-async function pressInFilters(page: Page, ...names: string[]) {
+async function pressInFilters(page: Page, name: string) {
   await openFilters(page)
-  for (const name of names) await button(page, name).click()
+  await (name === RESET ? button(page, RESET) : tile(page, name)).click()
   await showList(page)
 }
 
@@ -158,26 +165,18 @@ for (const [who, kept] of VISITORS) {
 /** The ways a beak filter comes to be on, each with the cards it lists. */
 const WAYS: { way: string, on: (page: Page) => Promise<void>, lists: (card: Card) => boolean }[] = [
   {
-    way: 'the left beak alone, by its button',
-    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, 'beak pointing left') },
+    way: 'the left beak alone, by its tile',
+    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, LEFT_TILE) },
     lists: facesLeft,
   },
   {
-    way: 'the right beak alone, by its button',
-    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, 'beak pointing right') },
+    way: 'the right beak alone, by its tile',
+    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, RIGHT_TILE) },
     lists: facesRight,
   },
   {
-    way: 'neither beak, by the same button twice',
-    on: async page => {
-      await page.goto('./')
-      await drawn(page)
-      await openFilters(page)
-      await button(page, 'beak pointing left').click()
-      await expect(button(page, 'beak pointing left')).toHaveAttribute('aria-pressed', 'true')
-      await button(page, 'beak pointing left').click()
-      await showList(page)
-    },
+    way: 'neither beak, by its tile',
+    on: async page => { await page.goto('./'); await drawn(page); await pressInFilters(page, NEITHER_TILE) },
     lists: facesNeither,
   },
   { way: 'the address of a view with the left beak', on: page => page.goto('./?beak=left').then(() => {}), lists: facesLeft },
@@ -327,7 +326,7 @@ const everyMark = (page: Page, why: string) => expect.poll(async () => {
 }, why).toEqual([])
 
 test('the marks go when the filter is cleared and come back when it is pressed on again, with no reload: '
-  + 'by the row\'s button and by "Reset"', async ({ page, context, baseURL }) => {
+  + 'by a second press on the tile, by "Reset" and by the filter\'s chip above the list', async ({ page, context, baseURL }) => {
   await returning(context, baseURL)
   await page.goto('./')
   await drawn(page)
@@ -337,25 +336,28 @@ test('the marks go when the filter is cleared and come back when it is pressed o
 
   // Each press is made in the filters, and the list is looked at where it is drawn: beside the
   // filters in a wide window, and in a narrower one once the filters are closed again.
-  await pressInFilters(page, 'beak pointing left')
+  await pressInFilters(page, LEFT_TILE)
   await everyMark(page, 'marks with the left beak on')
   await grow(page)
   await everyMark(page, 'marks with the left beak on, on a list that has grown')
-  await pressInFilters(page, 'Show all beak directions')
-  await noMarks(page, 'marks after the row\'s button put the row back')
+  // A second press on the tile that is on takes its filter off.
+  await pressInFilters(page, LEFT_TILE)
+  await noMarks(page, 'marks after a second press on the tile took the filter off')
   expect((await seen(page)).length).toBeGreaterThanOrEqual(18)
 
-  await pressInFilters(page, 'beak pointing right')
+  await pressInFilters(page, RIGHT_TILE)
   await everyMark(page, 'marks with the right beak on')
-  await pressInFilters(page, 'Reset all filters')
+  await pressInFilters(page, RESET)
   await noMarks(page, 'marks after Reset')
 
-  // Neither beak, and then the other beak pressed on beside it: both are on again, which is no filter.
-  await pressInFilters(page, 'beak pointing left', 'beak pointing left')
+  // Neither way, by its own tile, and off again by the chip the filter has above the list.
+  await pressInFilters(page, NEITHER_TILE)
   await expect(listCards(page).first()).toHaveAttribute('aria-label', BIRDS.filter(facesNeither)[0]['Common name'])
   await everyMark(page, 'marks with neither beak on')
-  await pressInFilters(page, 'Show all beak directions')
-  await noMarks(page, 'marks after the row was put back from neither')
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await setChip(page, BEAK_CHIP[NEITHER_TILE]).click()
+  await expect(setChip(page, BEAK_CHIP[NEITHER_TILE])).toHaveCount(0)
+  await noMarks(page, 'marks after the filter\'s chip took the filter off')
   expect(await page.evaluate(() => (window as unknown as { sameVisit: boolean }).sameVisit), 'the page was not loaded again').toBe(true)
 })
 
@@ -366,11 +368,11 @@ test('the marks go when the chip of a sentence\'s beak is removed and when "Back
     await drawn(page)
     await page.evaluate(() => { (window as unknown as { sameVisit: boolean }).sameVisit = true })
 
-    // A sentence: the panel's own row stays at "both", and the chip says what was read.
+    // A sentence: no tile of the filters is set by it, and the chip says what was read.
     await searchBox(page).fill('wetland birds facing right')
     await expect(chip(page, 'beak facing right')).toBeVisible()
     await everyMark(page, 'marks with a sentence that sets a beak')
-    expect(new URL(page.url()).searchParams.has('beak'), 'the sentence sets no control of the panel').toBe(false)
+    expect(new URL(page.url()).searchParams.has('beak'), 'the sentence sets no control of the filters').toBe(false)
     await chip(page, 'beak facing right').click()
     await expect(chip(page, 'beak facing right')).toHaveCount(0)
     await noMarks(page, 'marks after the chip of the beak was removed')
@@ -383,7 +385,7 @@ test('the marks go when the chip of a sentence\'s beak is removed and when "Back
     await drawn(page)
 
     // The row, and "Back" to the view before it; "Forward" brings the filter and the marks again.
-    await pressInFilters(page, 'beak pointing left')
+    await pressInFilters(page, LEFT_TILE)
     await everyMark(page, 'marks with the left beak on')
     await expect.poll(() => new URL(page.url()).searchParams.get('beak')).toBe('left')
     await page.goBack()
