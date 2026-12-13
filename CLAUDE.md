@@ -6353,8 +6353,7 @@ The other languages, in the order of the list:
   More than 2 in 100 of its card texts are shown in English (`englishTexts`),
   since appendix entries were reworded or added in English after its texts were made,
   and it is held back as well:
-  the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page,
-  and the names of Black Robin (card 523),
+  the names of Black Robin (card 523),
   Red-Crowned Parakeet (card 536) and Shore Plover (card 538),
   with the bonus cards' symbols that Spanish prints after a name,
   take two lines over the cards' native names and leave their name plates.
@@ -6366,8 +6365,7 @@ The other languages, in the order of the list:
   and it has a rulings file.
   Its count of English card texts would make it shipped,
   and it is held back:
-  the flavour texts of Cockatiel (card 280) and Purple Sunbird (card 468) are cut at the card's lower edge on the card's page,
-  and the names of Long-Tailed Cuckoo (card 527),
+  the names of Long-Tailed Cuckoo (card 527),
   New Zealand Falcon (card 531),
   New Zealand Scaup (card 533) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates.
 - Japanese (`ja`):
@@ -6398,8 +6396,7 @@ The other languages, in the order of the list:
   More than 2 in 100 of its card texts are shown in English (`englishTexts`),
   since appendix entries were reworded or added in English after its texts were made,
   and it is held back as well:
-  the flavour text of Eurasian Kestrel (card 384) is cut at the card's lower edge on the card's page,
-  and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
+  the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
 - Polish (`pl`):
   only listed,
   with the publisher of its printed edition recorded,
@@ -6548,10 +6545,7 @@ The other languages, in the order of the list:
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
   More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
-  It is held back as well:
-  the flavour texts of Purple Sunbird (card 468),
-  Taiwan Blue-Magpie (card 471),
-  Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone.
+  It is held back as well: the flavour texts of Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone.
 - Greek (`el`):
   only listed,
   because the list has no sentence that offers it,
@@ -6560,7 +6554,7 @@ The other languages, in the order of the list:
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
   More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
-  It is held back as well: the flavour texts of Eurasian Treecreeper (card 386) and Tree Pipit (card 521) are cut at the lower edge of the card's tile on a phone.
+  It is held back as well: the flavour text of Tree Pipit (card 521) is cut at the lower edge of the card's tile on a phone.
   Its letters in Jost, Pangolin and Cardenio Modern are drawn by Open Sans' Greek files (see "Fonts are files of the site").
 
 ### The note on a card's texts that are not printed
