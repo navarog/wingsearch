@@ -4,7 +4,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { paintedTexts } from './contrast'
 import { CONTROL_NAMES, counted, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows } from './daily'
-import { COUNTER, test, expect, expectPath, openFilters, pressesMissed, searchBox, tiles } from './fixtures'
+import { COUNTER, test, expect, expectPath, openFilters, pressesMissed, searchBox, tiles, firstPage } from './fixtures'
 import { languageFile } from './made-up-languages'
 import { flatPicture } from './made-up-plate.mjs'
 import { goOnTo, shows } from './open-page'
@@ -225,7 +225,7 @@ test.describe('for a visitor whose display is the historical plates', () => {
 
     // In the whole list as it opens, too.
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.locator('.card-grid mat-card a, .card-grid [role=button] a')).toHaveCount(0)
     await expect(page.locator('.card-grid mat-card app-art-wanted')).toHaveCount(0)
   })
@@ -328,7 +328,7 @@ for (const [pack, name] of [['silhouette', 'the silhouettes'], ['robbie', 'Robbi
       await expect(tile, card.name).not.toContainText('Draw this bird')
     }
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.locator('a.art-wanted')).toHaveCount(0)
     await open(page, BIRD)
     await expect(place(page).locator('a')).toHaveCount(0)
@@ -646,7 +646,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     test.skip(isMobile !== (width === 390), 'this size is the other project\'s')
     await page.setViewportSize({ width, height })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await page.evaluate(() => document.fonts.ready)
     // A card of the first cards carries the sign.
     const signs = await sign(page).count()
@@ -671,7 +671,7 @@ test('a first visit asks for no file because of the sign: the same files with th
   const asked = () => [...new Set(guard.requests.map(url => new URL(url).pathname))].sort()
 
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(await sign(page).count(), 'signs among the first cards').toBeGreaterThan(0)
   await page.waitForLoadState('networkidle')
   const withSigns = asked()
@@ -680,7 +680,7 @@ test('a first visit asks for no file because of the sign: the same files with th
   guard.requests.length = 0
   const made = await withList(page, () => [])
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(made.times(), 'how often the list was found in the site\'s script').toBe(1)
   await expect(page.locator('app-art-wanted')).toHaveCount(0)
   await page.waitForLoadState('networkidle')

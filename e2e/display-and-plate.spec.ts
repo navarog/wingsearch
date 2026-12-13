@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
-import { test, expect, expectPath, searchBox, tiles, COUNTER, PARTS_OF_A_PAGE } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles, COUNTER, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { watchThePage } from './page-watch'
 
 // The plate of a bird's page and the "Bird display" list (src/app/page-plate/, src/app/store/asset-packs.ts),
@@ -238,7 +238,7 @@ for (const visitor of VISITORS) {
       // or Robbie's birds it asks the pack for nothing more.
       await page.keyboard.press('Escape')
       await expect(page.getByRole('dialog')).toHaveCount(0)
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       const platesInList = page.locator('.card-grid .content-wrapper[style*="birds-plates/"]')
       if (plates) await expect(platesInList.first()).toBeVisible()
       else await expect(platesInList).toHaveCount(0)
@@ -644,7 +644,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const press = (part: Locator) => hasTouch ? part.tap() : part.click()
 
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await searchBox(page).fill(ROADRUNNER.scientific)
       await expect(tiles(page)).toHaveCount(1)
       // The tile is painted with the bird's plate: nothing was chosen, and nothing has opened by itself.

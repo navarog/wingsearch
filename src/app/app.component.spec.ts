@@ -1,7 +1,18 @@
 import { Location } from '@angular/common'
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
+import { FormsModule, ReactiveFormsModule } from '@angular/forms'
+import { MatAutocompleteModule } from '@angular/material/autocomplete'
+import { MatButtonModule } from '@angular/material/button'
+import { MatChipsModule } from '@angular/material/chips'
 import { MatDialog } from '@angular/material/dialog'
+import { MatFormFieldModule } from '@angular/material/form-field'
+import { MatIconModule } from '@angular/material/icon'
+import { MatInputModule } from '@angular/material/input'
+import { MatSelectModule } from '@angular/material/select'
+import { MatTooltipModule } from '@angular/material/tooltip'
+import { NoopAnimationsModule } from '@angular/platform-browser/animations'
+import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { Title } from '@angular/platform-browser'
 import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
@@ -13,17 +24,31 @@ import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-
 import { HOME_TITLE } from './display/display.component'
 import { LeftBehind } from './left-behind'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
+import { FILTERS_BESIDE } from './search/filters-beside'
+import { SearchComponent } from './search/search.component'
 import { tryRulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
+import { FakeAddressBar } from './view-address.fake'
+import { ADDRESS_BAR } from './view-address.service'
 import { WORDS } from './words.directive'
 
 // When it starts, the shell has a returning visitor's browser cleared of what the site no longer
 // uses (left-behind.spec.ts holds what that is). Here it is a stand-in that says whether it was asked.
 const leftBehind = () => ({ provide: LeftBehind, useValue: jasmine.createSpyObj('LeftBehind', ['clear']) })
 
-// AppComponent's template is just the app-search / app-display shell, so NO_ERRORS_SCHEMA lets us
-// assert on the component without pulling in the whole module graph (store, Material, every card
-// component).
+/**
+ * The search form as the shell needs it where the form itself is not under test: the shell asks it
+ * whether the filters stand beside the list, and it holds what the shell hands it. The form is
+ * drawn for real in the last suite of this file.
+ */
+@Component({ standalone: false, selector: 'app-search', template: '<ng-content></ng-content>' })
+class SearchFormStandInComponent {
+  readonly beside = signal(false)
+}
+
+// AppComponent's template is just the shell: the band, the search form with the list handed to it,
+// and the footer. So NO_ERRORS_SCHEMA lets us assert on the component without pulling in the whole
+// module graph (store, Material, every card component).
 describe('AppComponent', () => {
   let fixture: ComponentFixture<AppComponent>
   let component: AppComponent
@@ -35,7 +60,7 @@ describe('AppComponent', () => {
 
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent, ...WORDS],
+      declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: cookies },
         leftBehind(),
@@ -57,12 +82,13 @@ describe('AppComponent', () => {
     expect(component.title).toEqual('wingsearch')
   })
 
-  it('renders the search and display shell', () => {
+  it('renders the band, the search form with the list in it, and the footer', () => {
     fixture.detectChanges()
     const compiled: HTMLElement = fixture.nativeElement
 
-    expect(compiled.querySelector('app-search')).toBeTruthy()
-    expect(compiled.querySelector('app-display')).toBeTruthy()
+    expect(Array.from(compiled.children, part => part.tagName.toLowerCase())).toEqual(['app-site-band', 'app-search', 'footer'])
+    expect(compiled.querySelectorAll('app-display').length).toBe(1)
+    expect(compiled.querySelector('app-search > app-display')).toBeTruthy()
   })
 
   // The site asked a cookie question until Google Analytics left it. Nothing asks now: a first
@@ -74,7 +100,8 @@ describe('AppComponent', () => {
 
       expect(compiled.querySelector('app-consent')).toBeNull()
       expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
-      expect(compiled.querySelector('app-search').children.length).toBe(0)
+      // The form holds what the shell hands it, which is the list and nothing else.
+      expect(Array.from(compiled.querySelector('app-search').children, part => part.tagName.toLowerCase())).toEqual(['app-display'])
     })
 
     it('can be asked for from the footer: its one button is the way to the plate credits', () => {
@@ -147,8 +174,8 @@ describe('AppComponent', () => {
     })
   })
 
-  // Birdle, the daily puzzle, is a page of its own at /birdle: the shell shows it in place of the search
-  // panel and the list, and fetches its code when the address first asks for it.
+  // Birdle, the daily puzzle, is a page of its own at /birdle: the shell shows it in place of the band,
+  // the search form and the list, and fetches its code when the address first asks for it.
   describe('the daily puzzle', () => {
     let router: Router
     let load: jasmine.Spy
@@ -168,15 +195,18 @@ describe('AppComponent', () => {
       expect(component.onDaily()).toBe(false)
       expect(load).not.toHaveBeenCalled()
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
-      expect(fixture.nativeElement.querySelector('app-daily-link')).toBeTruthy()
+      // The way to the puzzle is a door of the band.
+      expect(fixture.nativeElement.querySelector('app-site-band > app-daily-link')).toBeTruthy()
+      expect(fixture.nativeElement.querySelectorAll('app-daily-link').length).toBe(1)
       expect(fixture.nativeElement.querySelector('.daily-wait')).toBeNull()
     })
 
-    it('takes the place of the search panel and the list at /birdle, with its own tab title', async () => {
+    it('takes the place of the band, the search form and the list at /birdle, with its own tab title', async () => {
       await router.navigateByUrl('/birdle')
       fixture.detectChanges()
       expect(component.onDaily()).toBe(true)
       expect(load).toHaveBeenCalledTimes(1)
+      expect(fixture.nativeElement.querySelector('app-site-band')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-search')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-display')).toBeNull()
       expect(fixture.nativeElement.querySelector('app-daily-link')).toBeNull()
@@ -190,6 +220,7 @@ describe('AppComponent', () => {
       await router.navigateByUrl('/card/182')
       fixture.detectChanges()
       expect(component.onDaily()).toBe(false)
+      expect(fixture.nativeElement.querySelector('app-site-band')).toBeTruthy()
       expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
       expect(fixture.nativeElement.querySelector('app-display')).toBeTruthy()
       expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
@@ -228,7 +259,7 @@ describe('AppComponent, started at an address', () => {
   function startAt(path: string, served: string) {
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent],
+      declarations: [AppComponent, SearchFormStandInComponent],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         leftBehind(),
@@ -277,7 +308,7 @@ describe('AppComponent and the count without cookies', () => {
     const count = jasmine.createSpyObj('CountService', methods, { countsVisits, countsViews })
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent, ...WORDS],
+      declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         leftBehind(),
@@ -464,7 +495,7 @@ describe('AppComponent with the real count service', () => {
   it('shows no line about counting in the page the specs run in, which names no count address', () => {
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent],
+      declarations: [AppComponent, SearchFormStandInComponent],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         leftBehind(),
@@ -491,7 +522,7 @@ describe('AppComponent, in another language', () => {
   async function failedPuzzle(language: string, translatedContent: { [text: string]: { Translated: string } }) {
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent, ...WORDS],
+      declarations: [AppComponent, SearchFormStandInComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         leftBehind(),
@@ -557,5 +588,127 @@ describe('AppComponent, in another language', () => {
     TestBed.inject(MockStore).setState({ app: { language: 'de', translatedContent: {} } })
     fixture.detectChanges()
     expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
+  })
+})
+
+// The shell with the search form drawn for real. The form lays out what the shell hands it, the
+// list, and the shell says on the list's own element whether the filters stand beside it: the list
+// then has less of the window's width, and its own style sets fewer cards across.
+describe('AppComponent with the search form drawn', () => {
+  /**
+   * The shell on the list's page, in a window that is wide enough for the filters beside the list
+   * or in one that is not. `becomes` changes the window's width under the page, as a browser
+   * tells of it.
+   */
+  function shell(wide: boolean) {
+    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie'])
+    cookies.getCookie.and.returnValue('')
+    TestBed.configureTestingModule({
+      imports: [
+        RouterTestingModule, NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
+        MatChipsModule, MatFormFieldModule, MatInputModule, MatIconModule, MatSelectModule, MatTooltipModule, NgxSliderModule,
+      ],
+      declarations: [AppComponent, SearchComponent, TranslatePipe, ...WORDS],
+      providers: [
+        { provide: CookiesService, useValue: cookies },
+        leftBehind(),
+        // The form reads the view from the address: the real one is the address of the page the specs run in.
+        { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
+        provideMockStore({ initialState: { app: {
+          activeBonusCards: [], bonusCards: [], translatedContent: {},
+          displayedStats: { birdCards: 707, hummingbirdCards: 40, bonusCards: 61, rulingCards: 0, fanArtCards: 255 },
+        } } }),
+        TranslatePipe,
+      ],
+      // The band, the list and the parts of the form are not built.
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    // The window's width, as the form asks the browser for it and is told of a change.
+    const ask = window.matchMedia.bind(window)
+    const asked = `(min-width: ${FILTERS_BESIDE}px)`
+    const listening = new Set<(now: MediaQueryListEvent) => void>()
+    const answer = {
+      matches: wide,
+      addEventListener: (_change: string, listener: (now: MediaQueryListEvent) => void) => listening.add(listener),
+      removeEventListener: (_change: string, listener: (now: MediaQueryListEvent) => void) => listening.delete(listener),
+    }
+    spyOn(window, 'matchMedia').and.callFake((query: string) => query === asked ? answer as unknown as MediaQueryList : ask(query))
+    // The page the specs run in stays where it is.
+    spyOn(window, 'scrollTo')
+
+    const fixture = TestBed.createComponent(AppComponent)
+    fixture.detectChanges()
+    const page: HTMLElement = fixture.nativeElement
+    return {
+      fixture,
+      page,
+      list: () => page.querySelector('app-display'),
+      /** A press on the button that shows and hides the filters. */
+      press: () => {
+        page.querySelector<HTMLButtonElement>('app-search .filters-toggle').click()
+        fixture.detectChanges()
+      },
+      becomes: (nowWide: boolean) => {
+        answer.matches = nowWide
+        listening.forEach(listener => listener({ matches: nowWide } as MediaQueryListEvent))
+        fixture.detectChanges()
+      },
+    }
+  }
+
+  const beside = (list: Element) => list.classList.contains('beside-filters')
+
+  it('says on the list that the filters stand beside it while they are open in a wide window, and not once a press has hidden them', () => {
+    const { list, press } = shell(true)
+    expect(beside(list())).withContext('wide, open').toBe(true)
+
+    press()
+    expect(beside(list())).withContext('wide, hidden by the button').toBe(false)
+
+    press()
+    expect(beside(list())).withContext('wide, shown again by the button').toBe(true)
+  })
+
+  it('says nothing of it on the list in a narrow window, with the filters closed or opened by the button', () => {
+    const { list, press } = shell(false)
+    expect(beside(list())).withContext('narrow, closed').toBe(false)
+
+    press()
+    expect(beside(list())).withContext('narrow, opened by the button').toBe(false)
+
+    press()
+    expect(beside(list())).withContext('narrow, closed again').toBe(false)
+  })
+
+  it('follows a window that changes its width under the page', () => {
+    const { list, press, becomes } = shell(false)
+
+    becomes(true)
+    expect(beside(list())).withContext('wide now, which opens the filters').toBe(true)
+
+    becomes(false)
+    expect(beside(list())).withContext('narrow again, which closes them').toBe(false)
+
+    // Opened in the narrow window, they stand in the list's place, and beside it once the window is wide.
+    press()
+    expect(beside(list())).toBe(false)
+    becomes(true)
+    expect(beside(list())).toBe(true)
+  })
+
+  it('has the list drawn once, inside the form, as the last thing of the form\'s results', () => {
+    const { page, list } = shell(true)
+    const results = page.querySelector<HTMLElement>('app-search section.results')
+
+    expect(page.querySelectorAll('app-display').length).toBe(1)
+    expect(list().parentElement).toBe(results)
+    expect(results.lastElementChild).toBe(list())
+    expect(Array.from(page.children, part => part.tagName.toLowerCase())).toEqual(['app-site-band', 'app-search', 'footer'])
+    // In the box above the list the form has its own row and nothing of the shell's.
+    const above = results.querySelector(':scope > .below-panel')
+    expect(Array.from(above.children, part => part.tagName.toLowerCase())).toEqual(['app-understood'])
+    // The list is neither in the search row nor in the filters.
+    expect(list().closest('.fieldrow')).toBeNull()
+    expect(list().closest('aside.filters')).toBeNull()
   })
 })

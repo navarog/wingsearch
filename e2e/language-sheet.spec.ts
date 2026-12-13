@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
-import { test, expect, tiles, drawsCard, pressesMissed, openFilters, languageButton } from './fixtures'
+import { test, expect, tiles, drawsCard, pressesMissed, openFilters, showList, languageButton } from './fixtures'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
 // "All texts in this language as a spreadsheet": a button that fetches the workbook of the language
@@ -390,6 +390,9 @@ test.describe('a first visit', () => {
         await isTheBuilt(await saved(page, inThePicker(page)))
         await page.keyboard.press('Escape')
         await expect(panel(page)).toBeHidden()
+        // Where the filters stand in the list's place the list is not drawn while they are
+        // shown: they are hidden again, and the page is as it was.
+        await showList(page)
         await isTheBuilt(await saved(page, underTheList(page)))
 
         await page.goto(here(page, `card/${CARD}`))

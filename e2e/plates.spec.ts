@@ -2,8 +2,9 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -364,7 +365,7 @@ async function visitAgain(page: Page) {
   await expect(page).toHaveURL(url => !url.searchParams.has('find'))
   await page.evaluate(() => window.scrollTo(0, 0))
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 }
 
 /** The language file's words for the pack's strings. A string nobody has translated shows in English. */
@@ -410,7 +411,7 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   const seen = watch(context)
   const withPlate = new Set(Object.keys((await (await request.get('assets/data/plates.json')).json()).plates))
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
   // The first 18 cards, each looked at where it stands: the plate where the bird has one, with the
@@ -439,6 +440,8 @@ test('with nothing chosen, a bird that has a plate is painted with it and every 
   await page.keyboard.press('Escape')
   await expect(page.getByRole('option')).toHaveCount(0)
   await expect(page.getByRole('dialog')).toHaveCount(0)
+  // The cards again: in a narrow window the list is not drawn while the filters stand in its place.
+  await showList(page)
 
   // The page of a bird that has a plate: its card is painted with the plate, with the printed beak
   // under it, and the plate stands whole in its own place with its credit under it.
@@ -490,16 +493,19 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
   await chose(context, baseURL, 'silhouette')
   const seen = watch(context)
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await expect(packField(page)).toHaveText('Silhouettes')
   // The plates had a switch and a question mark of their own here.
   await expect(page.locator('.plates-toggle, .plates-credits')).toHaveCount(0)
-  await expect(page.locator('mat-expansion-panel')).not.toContainText(/historical plates|(picture|plate) credits/i)
+  await expect(filtersFrame(page)).not.toContainText(/historical plates|(picture|plate) credits/i)
+  // The cards again: a list that is not drawn, as it is not under the open filters of a narrow window, takes no cards.
+  await showList(page)
 
   // More than the first screen: three more pages of the grid. No card of them is painted with a
   // plate, and nothing of the pack is asked for.
-  for (const count of [36, 54, 72]) {
+  // Three pages of cards more, each made up to whole rows as the first is.
+  for (const count of [2, 3, 4].map(pages => pages * firstPage(page))) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await expect(tiles(page)).toHaveCount(count)
   }
@@ -548,7 +554,7 @@ test('with the silhouettes chosen, the list asks for nothing of the pack; a bird
 
 test('the "Bird display" list offers the silhouettes first and the historical plates last, which is what is chosen', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openPackList(page)
 
   await expect(page.getByRole('option')).toHaveText(['Silhouettes', 'Robbie\'s birds', PLATES_NAME])
@@ -557,8 +563,14 @@ test('the "Bird display" list offers the silhouettes first and the historical pl
 
 test('with another pack chosen, the list asks for nothing of the pack, '
   + 'and a bird\'s page shows the plate beside a card in the chosen pack\'s picture', async ({ page, context }) => {
-  await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  // The visit begins on a list without the Robin, whose plate the bird's page is held to asking for
+  // once, further down. With nothing chosen the list's cards are painted with their plates, and a
+  // browser that has a picture in the page already can draw it in another place without asking for
+  // it a second time: on the whole list the Robin is among the first cards.
+  await page.goto('./?find=hawk')
+  await expect(tiles(page).first().locator('.title')).toContainText(/hawk/i)
+  await expect(tiles(page).locator('.scientific').filter({ hasText: ROBIN.scientific })).toHaveCount(0)
+  await expect(platesInGrid(page).first()).toBeVisible()
   await choosePack(page, 'Robbie\'s birds')
   // That pack's note is headed by the pack's name, and has nothing about plates in it.
   await expect(packNote(page).getByRole('heading', { level: 2 })).toHaveText('Robbie\'s birds')
@@ -567,6 +579,7 @@ test('with another pack chosen, the list asks for nothing of the pack, '
   await expect(packNote(page).getByRole('button', { name: CREDITS_NAME })).toHaveCount(0)
   await packNote(page).getByRole('button', { name: 'Close' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
+  await showList(page)
   // What the page asks for from here on: the plates of the first cards were asked for before the choice.
   await page.waitForLoadState('networkidle')
   const seen = watch(context)
@@ -617,10 +630,11 @@ for (const language of ['en', 'de'] as const) {
       const words = await wordsOf(request, language)
       await setLanguage(context, baseURL, language)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // The field of the panel names what is shown, in the site's language.
       await openFilters(page)
       await expect(packField(page)).toHaveText(words(PLATES_NAME))
+      await showList(page)
 
       // In the grid: the plate, loaded from the site itself, and the printed beak direction beside it.
       const grackle = await find(page, GRACKLE.scientific)
@@ -713,12 +727,12 @@ test('after a reload, the field and the list name the plates in the site\'s lang
     const names = ['Silhouettes', 'Robbie\'s birds', words(PLATES_NAME)]
     await setLanguage(context, baseURL, 'de')
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
 
     await page.reload()
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(languageName(page)).toHaveText('Deutsch')
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
@@ -742,7 +756,7 @@ test('the field and the list follow a change of language made in the same panel'
     return names.map(name => name.trim())
   }
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await expect(packField(page)).toHaveText(PLATES_NAME)
 
@@ -760,7 +774,8 @@ test('the field and the list follow a change of language made in the same panel'
 // 320px screen, beside the Fan Art toggle) the name goes on two lines. Either way the field's
 // box in the row is the one a short name has, so nothing beside or below it moves.
 // While the Fan Art Pack filter is hidden (src/app/store/fan-art-filter.ts) its toggle is not in
-// the row: the field then has its 144px on every screen and shares its line with Reset.
+// the row: the field then has its 144px on every screen and its line to itself. (It shared the line
+// with Reset while the filters were a panel; Reset is in the foot of the filters' frame.)
 const NAMES_SHOWN_WHOLE = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
   test(`the closed field shows each pack's name whole, in every language that has one, at ${width}px`,
@@ -785,9 +800,10 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
       /** The field as it is drawn now. */
       const field = () => page.evaluate(() => {
         const round = (n: number) => Math.round(n * 10) / 10
-        const box = (el: Element) => {
+        const form = document.querySelector('app-search aside.filters .filters-form').getBoundingClientRect()
+        const inForm = (el: Element) => {
           const r = el.getBoundingClientRect()
-          return [r.left, r.top + scrollY, r.width, r.height].map(round)
+          return [r.left - form.left, r.top - form.top, r.width, r.height].map(round)
         }
         const wrapper = document.querySelector('.assetPack-wrapper')
         const value = wrapper.querySelector('.mat-mdc-select-value')
@@ -811,13 +827,15 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           underArrow: lines.some(r => r.right > arrow.left + 0.5),
           outsideField: lines.some(r => r.bottom > own.bottom + 0.5 || r.right > own.right + 0.5),
           pageWider: document.documentElement.scrollWidth - innerWidth,
-          // What must not move: the field's own box, the Fan Art toggle before it (while the site
-          // has that filter) and Reset after it.
+          // What must not move: the field's own box and the Fan Art toggle before it (while the
+          // site has that filter), by their places in the form, which scrolls by itself beside the
+          // list, and how large the form is, which is what everything after the field stands by.
+          // (Reset stood after the field while the filters were a panel. It is in the foot of the
+          // filters' frame now, which stays where it is whatever the form holds.)
           boxes: {
-            field: box(wrapper),
-            fanArt: document.querySelector('.fan-art-toggle') ? box(document.querySelector('.fan-art-toggle')) : null,
-            reset: box(document.querySelector('button[aria-label="Reset all filters"]')),
-            panel: box(document.querySelector('mat-expansion-panel')),
+            field: inForm(wrapper),
+            fanArt: document.querySelector('.fan-art-toggle') ? inForm(document.querySelector('.fan-art-toggle')) : null,
+            form: [round(form.width), round(form.height)],
           },
         }
       })
@@ -843,12 +861,13 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           `the field with "${name}" (${language}) at ${width}px is not as tall as with one line`).toBeLessThanOrEqual(0.5)
         // On a phone the field shares a line with the Fan Art toggle: beside it, not under it. The
         // line does not break for the wider field. (On a wide screen the toggle is a row further up.)
-        // Without the toggle it is Reset that the field shares its line with.
+        // Without the toggle the field has its line to itself: Reset, which it shared the line with
+        // while the filters were a panel, is in the foot of the filters' frame.
         expect(!!long.boxes.fanArt, 'the Fan Art toggle is in the panel').toBe(FAN_ART_FILTER)
-        if (width < 600) {
-          const beside = FAN_ART_FILTER ? long.boxes.fanArt : long.boxes.reset
+        if (width < 600 && FAN_ART_FILTER) {
+          const beside = long.boxes.fanArt
           expect(Math.abs(beside[1] + beside[3] / 2 - (long.boxes.field[1] + long.boxes.field[3] / 2)),
-            `${FAN_ART_FILTER ? 'the Fan Art toggle' : 'Reset'} and the field are not on one line`).toBeLessThan(long.boxes.field[3] / 2)
+            'the Fan Art toggle and the field are not on one line').toBeLessThan(long.boxes.field[3] / 2)
         }
 
         // The same panel with the short name every language has: nothing is anywhere else.
@@ -1199,7 +1218,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       // A visitor who has chosen nothing is shown the plates.
       const tile = await find(page, bird.scientific)
       await expect(art(tile)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
@@ -1482,7 +1501,7 @@ for (const language of ['en', 'de'] as const) {
 
       await setLanguage(context, baseURL, language)
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await expect(page.getByRole('dialog')).toHaveCount(0)
 
       // The silhouettes and the plates, each picked by hand: no note. Robbie's birds: their note.
@@ -1518,7 +1537,7 @@ for (const language of ['en', 'de'] as const) {
 // icon goes, a bird with five or six eggs left it no room and it ran into the power text.
 test('the printed beak direction stays clear of the eggs, the wingspan and the power text on a bird with six eggs', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const tit = await find(page, COAL_TIT.scientific)
   await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${COAL_TIT.id}\\.webp`))
@@ -1542,7 +1561,7 @@ test('the printed beak direction stays clear of the eggs, the wingspan and the p
 // that can be seen, two beak icons say "both ways", which scores the opposite.
 test('a bird that faces neither way shows both beak icons, faded, under a stroke thick enough to see', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   const owl = await find(page, BARN_OWL.scientific)
   await expect(art(owl)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${BARN_OWL.id}\\.webp`))
@@ -1589,6 +1608,7 @@ test('the choice is remembered on the device, both ways', async ({ page, context
   await page.getByRole('option', { name: PLATES_NAME, exact: true }).click()
   await expect(page.getByRole('option')).toHaveCount(0)
   await expect(page.getByRole('dialog')).toHaveCount(0)
+  await showList(page)
   await expect(platesInGrid(page).first()).toBeVisible()
   expect(await storedDisplay(context)).toBeUndefined()
   await visitAgain(page)
@@ -1605,7 +1625,7 @@ for (const [pack, name, folder] of [['plates', PLATES_NAME, 'birds-plates'], ['r
   }) => {
     await chose(context, baseURL, pack)
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await expect(page.getByRole('dialog')).toHaveCount(0)
     // American Robin has a plate and one of Robbie's drawings.
     const robin = await find(page, ROBIN.scientific)
@@ -1685,9 +1705,10 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
    * What a press on `part` would land on, where the part is now or scrolled to the lower edge of
    * the window: at its middle, 4px inside its left end, its right end and its upper edge, and 8px
    * inside its lower edge. 8px there, because a button of Material's takes presses 6px above and
-   * below its own box: on the two wide screens Reset stands right under the "Bird display" field,
-   * and the lowest 6px of the field's empty hint line are Reset's by that (on the phone the two
-   * share a line while the Fan Art toggle is hidden). A link in running text can be broken over
+   * below its own box: while the filters were a panel, Reset stood right under the "Bird display"
+   * field on the two wide screens, and the lowest 6px of the field's empty hint line were Reset's
+   * by that. Reset stands in the filters' foot now, and the walk still asks 8px inside. A link in
+   * running text can be broken over
    * two lines, and the middle of the box around both is on neither, so such a link is tried line
    * by line, and across each line only: the letters of the lines above and below it reach into a
    * line's own box.
@@ -1710,6 +1731,13 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
         // a row below the lower edge of that list is in the window and not to be seen. A box that
         // is fixed to the window (a dialog's layer, the list of a select) is cut by nothing above it.
         let onScreen = x >= 0 && y >= 0 && x <= innerWidth - 1 && y <= innerHeight - 1
+        // Out of sight as well: under the search row, which stays at the window's top, or under the
+        // foot of the filters, which stays at their lower edge. What scrolls under one of the two is
+        // pressed once it is scrolled out from under it, as what is under the window's edge is.
+        const bars = [...document.querySelectorAll('app-search .fieldrow, app-search aside.filters .dock')]
+          .filter(bar => !bar.contains(el)).map(bar => bar.getBoundingClientRect())
+        // By a whole pixel, as at the window's edge: a box is drawn from the pixel its edge falls in.
+        onScreen &&= !bars.some(bar => bar.width > 0 && x >= bar.left - 1 && x <= bar.right + 1 && y >= bar.top - 1 && y <= bar.bottom + 1)
         for (let inner = el; onScreen && inner.parentElement && getComputedStyle(inner).position !== 'fixed'; inner = inner.parentElement) {
           if (getComputedStyle(inner.parentElement).overflowY === 'visible') continue
           const shown = inner.parentElement.getBoundingClientRect()
@@ -1830,13 +1858,11 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   }
   const list = creditsList(page)
 
-  // The cards, with the panel closed again, as a visit begins: every card of the first 18 that
-  // shows a plate, and the printed beak direction on it. All of them as they stand first, because
-  // scrolling to one moves the others.
-  await page.locator('mat-expansion-panel-header').press('Enter')
-  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
-  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
-    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  // The cards, with the filters as a visit begins (closed in a narrow window, where they stand in
+  // the list's place while they are open): every card of the first 18 that shows a plate, and the
+  // printed beak direction on it. All of them as they stand first, because scrolling to one moves
+  // the others.
+  await showList(page)
   await page.evaluate(() => window.scrollTo(0, 0))
   // A card of the list is painted once it has been near the screen, and on a phone a visit begins
   // with some of the first 18 far from it: of their nine rows five are near, with a card's name
@@ -1954,7 +1980,7 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
 test('choosing another display changes no search result, and Reset leaves the choice alone', async ({ page }) => {
   const titles = () => tiles(page).locator('.title').allTextContents()
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await expect(platesInGrid(page).first()).toBeVisible()
   const before = { titles: await titles(), birds: await birdCount(page) }
   const hawks = async () => {
@@ -1967,13 +1993,19 @@ test('choosing another display changes no search result, and Reset leaves the ch
   await choosePack(page, 'Silhouettes')
   expect(await hawks()).toEqual(hawksBefore)
   await searchBox(page).fill('')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect({ titles: await titles(), birds: await birdCount(page) }).toEqual(before)
   await expect(platesInGrid(page)).toHaveCount(0)
 
   await openFilters(page)
+  // The form's Reset stands under the window here, so the press first brings the page down to it,
+  // past where the list begins. The list then begins anew and the page is brought up to it, which is
+  // a scroll near the list's end: the list may take its second page with it. So the list is held to
+  // being the whole list from its first card, in whole pages, and not to its first page alone.
   await page.getByRole('button', { name: 'Reset all filters' }).click()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect.poll(async () => (await titles()).slice(0, before.titles.length), 'the list\'s first page after Reset').toEqual(before.titles)
+  expect(await birdCount(page), 'birds in the list after Reset').toBe(before.birds)
+  expect([firstPage(page), 2 * firstPage(page)], 'cards in the list after Reset: one page, or two').toContain(await tiles(page).count())
   await expect(platesInGrid(page)).toHaveCount(0)
   await expect(packField(page)).toHaveText('Silhouettes')
   await openPackList(page)

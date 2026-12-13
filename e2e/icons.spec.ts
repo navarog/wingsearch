@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, openFilters, searchBox, languageButton, languagePanel } from './fixtures'
+import { test, expect, tiles, openFilters, searchBox, languageButton, languagePanel, firstPage } from './fixtures'
 
 // The icon font holds only the icons the site uses (src/assets/fonts/material-icons.list, and
 // the README beside it). A page draws an icon by writing its name, and the font turns the name
@@ -42,7 +42,7 @@ const ONE_GLYPH = [{ family: 'Material Icons', web: true, glyphs: 1 }]
 
 test('every icon in the list is drawn as one glyph of the icon font', async ({ page }) => {
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(ICONS.length).toBeGreaterThan(0)
 
   // Each listed name in an element of its own, with the class <mat-icon> puts on its element.
@@ -86,7 +86,7 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   // The open panel, with a search typed (its clear button) and a bonus card chosen (the chip's
   // remove button and the field's clear button).
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await openFilters(page)
   await searchBox(page).fill('hawk')
   const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })

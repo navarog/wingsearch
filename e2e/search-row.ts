@@ -1,9 +1,10 @@
 import { Page } from '@playwright/test'
 import { expect, tiles, firstPage } from './fixtures'
 
-// The search row as a browser has laid it out, for search-row-counts.spec.ts and
-// search-row-scrollbar.spec.ts: where the search field, the six counts and the arrow lie, and what
-// is wrong with a count's place. The row is the header of the filter panel.
+// The search row and the six counts as a browser has laid them out, for search-row-counts.spec.ts
+// and search-row-scrollbar.spec.ts. The search row holds the search field and stays at the window's
+// top. The counts are one row at the head of the filters' form: the three kinds of card, and at the
+// row's end the three habitats, one under the other. They are drawn while the filters are open.
 
 interface Box { left: number, right: number, top: number, bottom: number }
 
@@ -21,21 +22,26 @@ export interface Row {
   /** The window's width, and the width the page is laid out in: less by a scrollbar that is drawn as part of the window. */
   window: number
   layout: number
+  /** The search field with its edge, and how many px what the search row holds is wider than the row. */
   field: Box
-  /** The arrow as it is drawn. Its box is 8px wide, and the drawing reaches past the box on either side (`arrowReach`). */
-  arrow: Box
-  arrowReach: number
-  /** The counts in the row, and the counts inside the panel, which are drawn while the filters are open. */
-  inRow: Count[]
-  inPanel: Count[]
-  /** The panel's body, where the counts stand in a narrow window. */
-  body: Box
+  rowScrolls: number
+  /** The button of the row under the search row that shows and hides the filters. */
+  toggle: Box
+  /** The six counts, in the order of the page, and the row of the form they stand in. */
+  counts: Count[]
+  countsRow: Box
+  /** The form's inside, and how many px what the filters hold is wider than the filters: what they would scroll sideways. */
+  form: Box
+  filtersScroll: number
   /** How much wider than its window the page is: what a visitor could scroll sideways. */
   sideways: number
   open: boolean
+  /** Whether the filters stand beside the list (the list says so on its own element) or in its place. */
+  beside: boolean
 }
 
-export const header = (page: Page) => page.locator('mat-expansion-panel-header')
+/** The button that shows and hides the filters. */
+export const toggle = (page: Page) => page.locator('app-search .found .filters-toggle')
 
 /** The list as a visitor who has answered the cookie question gets it, with its fonts. */
 export async function start(page: Page) {
@@ -53,16 +59,6 @@ export async function widen(page: Page, width: number, height = 800) {
 
 export const row = (page: Page): Promise<Row> => page.evaluate(() => {
   const box = (el: Element) => { const b = el.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
-  const head = document.querySelector('mat-expansion-panel-header')
-  const arrow = head.querySelector('.mat-expansion-indicator')
-  // The arrow is drawn by a square piece that is turned an eighth of a turn, so its drawing is
-  // wider than the box of the element that holds it.
-  const piece = getComputedStyle(arrow, '::after')
-  const px = (name: string) => parseFloat(piece.getPropertyValue(name)) || 0
-  const turned = new DOMMatrixReadOnly(piece.transform === 'none' ? undefined : piece.transform)
-  const wide = px('width') + px('padding-left') + px('padding-right') + px('border-left-width') + px('border-right-width')
-  const high = px('height') + px('padding-top') + px('padding-bottom') + px('border-top-width') + px('border-bottom-width')
-  const arrowReach = Math.max(0, (Math.abs(turned.a) * wide + Math.abs(turned.c) * high - arrow.getBoundingClientRect().width) / 2)
   const layout = document.documentElement.clientWidth
   const count = (el: Element) => {
     const b = el.getBoundingClientRect()
@@ -80,53 +76,68 @@ export const row = (page: Page): Promise<Row> => page.evaluate(() => {
       cut: Math.round((b.width - Math.max(0, right - left)) * 100) / 100, takesPress: !!hit && el.contains(hit),
     }
   }
+  const search = document.querySelector('app-search')
+  const fieldRow = search.querySelector('.fieldrow')
+  const button = search.querySelector('.found .filters-toggle')
+  const filters = search.querySelector('aside.filters')
   return {
     window: innerWidth, layout,
-    field: box(head.querySelector('mat-panel-title > mat-form-field')),
-    arrow: box(arrow), arrowReach,
-    inRow: Array.from(head.querySelectorAll('.stats-entry')).map(count),
-    inPanel: Array.from(document.querySelectorAll('.mat-expansion-panel-body .stats-entry')).map(count),
-    body: box(document.querySelector('.mat-expansion-panel-body')),
+    field: box(search.querySelector('.fieldrow .perch')),
+    rowScrolls: fieldRow.scrollWidth - fieldRow.clientWidth,
+    toggle: box(button),
+    counts: Array.from(search.querySelectorAll('aside.filters .counts-row .stats-entry')).map(count),
+    countsRow: box(search.querySelector('aside.filters .counts-row')),
+    form: box(search.querySelector('aside.filters .filters-form')),
+    filtersScroll: filters.scrollWidth - filters.clientWidth,
     sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
-    open: head.getAttribute('aria-expanded') === 'true',
+    open: button.getAttribute('aria-expanded') === 'true',
+    beside: document.querySelector('app-display').classList.contains('beside-filters'),
   }
 })
 
 const px = (n: number) => `${Math.round(n * 100) / 100}px`
 
 /**
- * What is wrong with the row, in sentences; none where the row is as it has to be. The counts in the
- * row are looked at always, and the counts inside the panel while the filters are open.
+ * What is wrong with the search row and with the counts, in sentences; none where they are as they
+ * have to be. The search row is looked at always, and the counts while the filters are open: they
+ * are in the page while the filters are closed too, and not drawn then.
  */
 export function faults(now: Row): string[] {
   const found: string[] = []
-  if (now.inRow.length + now.inPanel.length !== 6) found.push(`the page has ${now.inRow.length} counts in the row and ${now.inPanel.length} in the panel`)
-  if (now.inRow.length && now.inPanel.length) found.push('the counts stand in the row and in the panel at once')
-  const drawnFrom = now.arrow.left - now.arrowReach
-  for (const count of now.inRow) {
-    if (count.cut > 0) found.push(`${px(count.cut)} of "${count.name}" are cut off`)
-    if (count.right > drawnFrom)
-      found.push(`"${count.name}" reaches ${px(count.right - drawnFrom)} under the arrow`)
-    if (count.left < now.field.right) found.push(`"${count.name}" lies ${px(now.field.right - count.left)} over the search field`)
-    if (!count.takesPress) found.push(`a press at the middle of "${count.name}" would not be its own`)
-  }
-  if (now.open) for (const count of now.inPanel) {
-    if (count.cut > 0) found.push(`${px(count.cut)} of "${count.name}" are cut off, in the panel`)
-    if (count.left < now.body.left || count.right > now.body.right) found.push(`"${count.name}" lies outside the panel`)
-    if (!count.takesPress) found.push(`a press at the middle of "${count.name}" would not be its own, in the panel`)
+  if (now.field.left < 0 || now.field.right > now.layout) found.push('the search field reaches out of the window')
+  if (now.rowScrolls > 0) found.push(`what the search row holds is ${now.rowScrolls}px wider than the row`)
+  if (now.counts.length !== 6) found.push(`the head of the filters has ${now.counts.length} counts`)
+  if (now.open) {
+    const [kinds, habitats] = [now.counts.slice(0, 3), now.counts.slice(3)]
+    for (const count of now.counts) {
+      if (count.cut > 0) found.push(`${px(count.cut)} of "${count.name}" are cut off`)
+      if (count.left < now.form.left - 0.5 || count.right > now.form.right + 0.5) found.push(`"${count.name}" lies outside the form`)
+      if (count.top < now.countsRow.top - 0.5 || count.bottom > now.countsRow.bottom + 0.5) found.push(`"${count.name}" lies outside the row of the counts`)
+      if (!count.takesPress) found.push(`a press at the middle of "${count.name}" would not be its own`)
+    }
+    // One row: the three kinds side by side at one height, and after them the habitats, one under the other.
+    const middle = (count: Count) => (count.top + count.bottom) / 2
+    if (kinds.some(count => Math.abs(middle(count) - middle(kinds[0])) > 1)) found.push('the three kinds of card are not at one height')
+    for (let i = 1; i < kinds.length; i++)
+      if (kinds[i].left < kinds[i - 1].right) found.push(`"${kinds[i].name}" lies over "${kinds[i - 1].name}"`)
+    for (const habitat of habitats)
+      if (kinds.length && habitat.left < kinds[kinds.length - 1].right) found.push(`"${habitat.name}" lies over the kinds of card`)
+    for (let i = 1; i < habitats.length; i++)
+      if (habitats[i].top < habitats[i - 1].bottom - 0.5) found.push(`"${habitats[i].name}" lies over "${habitats[i - 1].name}"`)
+    if (now.filtersScroll > 0) found.push(`what the filters hold is ${now.filtersScroll}px wider than the filters`)
   }
   if (now.sideways > 0) found.push(`the page is ${now.sideways}px wider than its window`)
   return found
 }
 
 /**
- * Puts into each count of the row the widest number it can show, and says which they are. A count
- * shows a whole number from nothing to its number of the whole list, and its face does not draw
- * every figure equally wide: 20 is wider than 61. The page has to show the whole list.
+ * Puts into each count the widest number it can show, and says which they are. A count shows a
+ * whole number from nothing to its number of the whole list, and its face does not draw every
+ * figure equally wide: 20 is wider than 61. The page has to show the whole list.
  */
 export const widestNumbers = (page: Page): Promise<string[]> => page.evaluate(() => {
   const texts: string[] = []
-  for (const el of Array.from(document.querySelectorAll('mat-expansion-panel-header .stats-entry'))) {
+  for (const el of Array.from(document.querySelectorAll('app-search aside.filters .counts-row .stats-entry'))) {
     const number = Array.from(el.childNodes).find(node => node.nodeType === Node.TEXT_NODE && node.textContent.trim())
     const most = Number(number.textContent.trim())
     const style = getComputedStyle(el)

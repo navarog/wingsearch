@@ -4,7 +4,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
-import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
+import { test, expect, tiles, openFilters, showList, SiteGuard, firstPage } from './fixtures'
 
 // A visitor who comes back without a connection. With offline-fonts.spec.ts these are the specs
 // that let the service worker register (playwright.config.ts blocks it everywhere else).
@@ -108,7 +108,7 @@ async function brokenPictures(page: Page): Promise<string[]> {
  * Brings a tile onto the screen as a visitor does before clicking it, and returns once the page
  * has been told of the scroll: the browser tells it with the next frame it draws.
  *
- * With the filter panel open every tile is below the screen. A click alone scrolls to its tile
+ * A tile can be below the screen. A click alone scrolls to its tile
  * too, but its dialog then pins the page, which reads as scrolled back to the top, and whether
  * the list had heard of the scroll by then differed from run to run. It had when what Playwright
  * does between the scroll and the click, a snapshot of the page for its trace above all, took
@@ -123,8 +123,8 @@ async function scrollToTile(page: Page, tile: Locator) {
  * The address of a bird's silhouette, when the visit with a connection did not load it
  * (`shown` are the pictures it did load).
  *
- * The list takes its next 18 cards once it has been scrolled 70% of the way down, and on the
- * desktop screen the scroll to the first tile under the open filter panel is that far. Those
+ * The list takes its next 18 cards once it has been scrolled 70% of the way down, and a scroll
+ * to a tile can be that far. Those
  * cards are rows below the screen, made ready ahead of the visitor. No visit has shown them, so
  * the worker cannot have their birds, and such a card is drawn without its bird and with nothing
  * broken in its place: the bird is a background of the card (the second test looks at that). A
@@ -157,7 +157,7 @@ const paintedWith = (page: Page) => page.locator('.card-grid .card-tile .content
 
 /** The first screen, the filter panel and a card opened from the list, all with every picture. */
 async function expectWholeFirstScreen(page: Page, lost: string[]) {
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   expect(await page.locator('img').count(), 'pictures on the first screen').toBeGreaterThan(100)
   await openFilters(page)
   expect(await brokenPictures(page), 'broken pictures on the first screen, with the filter panel open').toEqual([])
@@ -166,6 +166,8 @@ async function expectWholeFirstScreen(page: Page, lost: string[]) {
   // The first bird of the list that has no historical plate. The page of a bird that has one asks
   // for the plate's credit and its picture as well, and what that page is without a connection
   // has tests of its own below; which bird the list begins with is not what this one stands on.
+  // The list again: in a narrow window it is not drawn while the filters stand in its place.
+  await showList(page)
   const plain = tiles(page).nth((await cardsOfTiles(page)).findIndex(id => id > 0 && !PLATES[id]))
   await scrollToTile(page, plain)
   await plain.click()
@@ -191,7 +193,7 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
 
   // One visit with a connection, and no more than a look: the list, as it comes up.
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
   await page.waitForLoadState('networkidle')
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
@@ -326,7 +328,7 @@ const plate = (page: Page) => openPage(page).locator('app-page-plate')
 async function visitTheList(page: Page, baseURL: string) {
   const upFront = await fetchedUpFront(page, baseURL)
   await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   await page.evaluate(() => document.fonts.ready)
   await page.waitForLoadState('networkidle')
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
@@ -401,7 +403,7 @@ test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
     if (response.fromServiceWorker() && response.status() === 200) fromTheWorker.push(path(response.url(), baseURL))
   })
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
   const bird = (await cardsOfTiles(page)).find(id => PLATES[id])
   expect(bird, 'a bird on the first screen that has a plate').toBeTruthy()
   await openFromTheList(page, bird)
@@ -475,7 +477,7 @@ for (const silhouettes of [false, true]) test(ONE_PAGE_READ + (silhouettes
       refused.push(`${path(response.url(), baseURL)}: ${response.status()}${response.fromServiceWorker() ? ' from the worker' : ''}`)
   })
   await page.reload()
-  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(firstPage(page))
 
   // The bird whose page was read: the plate and its credit, as with a connection.
   await openFromTheList(page, read)
