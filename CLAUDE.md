@@ -32,6 +32,7 @@ node scripts/images/share-picture.mjs   # draws the picture a shared link shows,
 node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
 node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
+node tools/site-stamp.mjs          # prints the stamp a build is handed, which the page's foot shows: the day and minute in UTC and the commit (see "How a new version reaches a visitor")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -193,6 +194,41 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/new-version/new-version.service.spec.ts` holds how a new version of the site is taken (see "How a new version reaches a visitor"),
+with the worker,
+the browser and the clock stood in for:
+nothing where the worker is not;
+when the page asks (after its start where a worker controls it,
+with the tab in front again and no more than once a minute,
+out of the browser's store of pages,
+every half hour in front and not while hidden);
+one load of the page's own at the worker's word,
+on a young page and an old one,
+in front and hidden,
+with the keyboard in a field;
+the mark written before the load,
+with the browser told not to put the page back itself;
+never twice for a version,
+on one page or on the page the load brought,
+never within five minutes of another load of its own,
+a version that came within those minutes taken at the next asking after them,
+two versions that take turns,
+the last twelve versions remembered,
+and no load where the browser refuses or drops the mark;
+a worker that cannot recover,
+the first time,
+the second,
+the third and later than soon after;
+the search field written down as having the keyboard,
+as a yes or a no and never a letter,
+told that the putting together of its letters has ended where the form has not heard of them,
+and a write of the address that is owed made once more;
+and after the load the place used once,
+the list asked for as many cards as it had drawn,
+nothing at another address or after half a minute,
+the keyboard back in the search field with the caret after its text,
+also after a key,
+and neither after a touch.
 `src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
 a step back for a card that was opened on the site,
 the list in the card's place for a card the visit started on,
@@ -800,6 +836,7 @@ the place that the sign under a card opens,
 there and back,
 is no second view of its card,
 and a visit that starts on the place's address is one view of a card.
+It also holds the footer's last line to saying which version the page is, in words and with no control, and the shell to starting the part that takes a new version, once.
 It also holds the shell to drawing the band once:
 above the search form on the list's page,
 and at Birdle's address the same band,
@@ -1488,6 +1525,27 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/new-version.test.mjs` holds how a new version reaches a visitor as far as files show it (see "How a new version reaches a visitor"):
+each command of `package.json` that builds the site hands its build the stamp,
+once,
+and the development server none;
+the source holds no stamp and one file reads the name the build fills in;
+nothing under `.github/` makes a stamp;
+the stamp's form,
+and the tool printing it when it is started as a command,
+by a path that has a link in it too,
+and nothing when it is read as a module;
+the one text of the foot's line as a row of every workbook and a key of every language file,
+with its note;
+no file of the app,
+of the tests or of the translators with the words of a sign or its button's name;
+the part's one key in the tab's own storage,
+which the list of what the site keeps on a device names,
+and nothing of the part in a cookie or in the browser's storage;
+one place of the app that loads the page anew,
+and no taking of the worker's update without a load;
+and this guide's part with the key,
+the tool and the tests.
 `test/count.test.mjs` holds the count without cookies as far as files show it:
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
@@ -2275,6 +2333,16 @@ the one that the band draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/site-stamp.test.mjs`,
+part of `npm run test:pages` as well,
+reads the stamp from the build (see "How a new version reaches a visitor"):
+the page's script holds one stamp,
+which names a commit,
+and no other script holds one;
+its minute is no later than the moment the builder wrote the worker's manifest and less than a quarter of an hour before it,
+so a stamp that was written into the source fails from the next build on;
+the name the source reads the stamp by is not left in the script;
+and every page of the build loads that script.
 `tools/card-pages/translations.test.mjs`,
 part of `npm run test:pages` as well,
 holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
@@ -3749,6 +3817,55 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/new-version.spec.ts` holds how a new version reaches a visitor on the build (see "How a new version reaches a visitor"),
+with the worker let in,
+a host of its own for each story and a second and a third version made from the suite's one build (`e2e/two-versions.ts`);
+each story counts the loads of its page and says how many there have to be:
+the site opened anew after a new version was published,
+and one plain refresh,
+each showing the new version by one load of the page's own,
+with the mark in the tab's storage and nothing else;
+a tab that is left open,
+which asks nothing before its time and has loaded itself anew once after it;
+a tab that comes back to the front,
+which asks at most once a minute;
+every open tab taking the version when one has asked,
+a tab that says it is hidden too;
+the list far down a search with three filters at the same address,
+with the same cards drawn and the first card in view within 4px of where it stood;
+a card's page that is open,
+the same card at the place its reader was;
+Birdle,
+the same day with the same guesses;
+a host that has another version at every look,
+where the page loads itself anew once and never a second time;
+a load that did not bring the new version,
+which is not made again;
+a version said again,
+and a third version within five minutes,
+which waits for the visitor's refresh;
+a worker that cannot recover,
+one load by itself,
+then the site without the worker,
+and never a third;
+typing in the search field,
+where every letter stands in the field and in the address after the load and the field has the keyboard again with the caret after the letters;
+letters that an input method is still putting together,
+which are in the address before the load;
+a visit without a connection before a new version was taken and after;
+the stamp as the last line of the foot,
+on one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and with the worker blocked,
+no request for a manifest,
+no load and nothing kept.
+`e2e/two-versions.ts` is that tool:
+a second version of a build as the files a change of the site changes,
+and a host that answers as Pages is known to,
+changes from one version to the next at a moment the test chooses,
+writes down every request,
+can hold an answer back and can stop answering.
 `e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
 at 390px wide in windows 568,
 667,
@@ -10292,6 +10409,10 @@ A language that an address only names is shown and not kept.
 The `assetPack` cookie holds a display only where it is not the one a first visit is shown, and choosing that one again deletes the cookie (see "The display a visitor starts with").
 The sets are written together when one is switched: the five expansions by the Expansions list, the six promo packs by a pack's button.
 The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
+The tab's own storage holds one entry,
+`wingsearch.new-version`:
+the mark of a page that loaded itself anew for a new version of the site,
+gone when the tab is closed (see "How a new version reaches a visitor").
 The service worker and its caches are the browser's copy of the site's files (see "What the service worker keeps for a visit without a connection").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
 which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
@@ -12868,6 +12989,153 @@ the same requests and bytes,
 the lists complete about six seconds after the cards were on screen.
 
 What is left open: the birds of cards a visitor has not seen yet; in Safari none of it was measured.
+
+### How a new version reaches a visitor
+
+The site's service worker answers every load of the page from its own store, so a browser that has the site shows the version it has, and not the one the host has.
+The worker looks for a new version by itself only once it has had nothing to do for five seconds after a load, fetches the new version behind the page, and serves it from the next load on.
+Until December 2026 nothing in the app listened to it.
+So a refresh after a deploy showed the old page, and a refresh within those five seconds started the wait anew.
+That was measured on 13 Dec 2026,
+with two builds at one address under a name that is not local to the worker:
+a visitor who refreshed every five seconds was shown the new version at the fourth or fifth refresh,
+a visitor who waited ten seconds or more before the next refresh at that refresh,
+and a tab that was left open for ten minutes never.
+[src/app/new-version/](src/app/new-version/) changed that, as asked on 13 December 2026.
+**The page asks the worker for a new version itself, and when the worker has one ready the page loads itself anew: once for a version, at its own address, at once.**
+It shows no sign and asks nothing, whatever the visitor is doing: on a page that was just opened or has been open for an hour, in a tab that is in front or hidden, with the keyboard in a field or not.
+What the visitor had stands after the load, as far as the points below say.
+
+- **When the page asks** (`ask()` of `NewVersion`, which is `SwUpdate.checkForUpdate()`):
+  once after its start,
+  where a worker controls the page;
+  when the tab comes back to the front,
+  also out of the browser's store of pages gone back from,
+  and no more than once in a minute (`ASK_AGAIN_AFTER`);
+  and every half hour while the tab is in front (`ASK_EVERY`).
+  On a first visit no worker controls the page at its start,
+  and the worker that takes control then has just read the newest version itself:
+  the page asks nothing,
+  and the worker is registered when it always was.
+  The timers and the listeners are outside Angular's zone, because a timer inside it keeps the app from settling, and the worker is registered only once the app has settled.
+  Without a connection the worker says that there is no new version, and nothing follows.
+- **What the worker's word does** (`ready()`).
+  `VERSION_READY` is the worker's word that it has fetched a new version whole, so the next load is of that version and of nothing else.
+  The page writes down what the load is for, and loads itself anew (`leave()`, the one `location.reload()` of the app).
+  The worker tells every page it serves, so every open tab of the site does the same when one of them has asked.
+  `activateUpdate()` is never used: a page whose scripts are of one version and whose worker answers with another asks for files that are gone.
+  In the browser tests, on the tests' own host, the new version was on the page 1.7 to 2.6 s after the asking or after a visitor's refresh.
+- **Never in a loop.**
+  A page that loads itself anew again and again is the one way this part can hurt a visitor, and three things hold it.
+  The mark is written before the load (`mark()`), and where the browser refuses to keep it the page does not load itself anew at all.
+  A version that the tab has loaded itself anew for is never a reason again (`taken` of the mark, the last `REMEMBERS` versions),
+  whether or not that load brought the version:
+  where it did not,
+  the page stays as it is until a later version or the visitor's own refresh.
+  And the page loads itself anew for no version within five minutes of another load of its own (`ONE_BY_ITSELF_IN`),
+  whatever the version,
+  which is what holds a host whose manifest is another at every look.
+  **What the five minutes cost**: a version that is published within five minutes of a load of the page's own is fetched by the worker and not taken by that tab at once.
+  The worker says a version once, so the page keeps it in mind (`waiting`) and takes it the next time it asks after those minutes; a refresh by the visitor shows it before that.
+  A guard by the version alone was not built: on a host that has another version at every look it is a load at every look.
+- **A worker that cannot recover** (`cannotRecover()`, `SwUpdate.unrecoverable`): a file of the version the worker serves this page is neither in its store nor on the host any more.
+  The page loads itself anew once.
+  If it meets the same again within ten minutes (`SAME_TROUBLE`),
+  the worker is taken off with its stores (`takeWorkerOff()`: its registration for the site's folder, and the caches it keeps under that folder's name) and the page is loaded once more,
+  from the host.
+  It never makes a third load by itself: met a third time, nothing happens.
+  The app registers its worker anew at the start after that, as on a first visit.
+- **What stands after the load, and who keeps it.**
+  The address holds the search text,
+  every filter and an open card or place (see "View in the address"),
+  the cookies hold the language,
+  the sets and the display,
+  and the browser's storage holds Birdle's game:
+  a load at the same address brings all of that back,
+  as a refresh always did.
+  **The place in the list is this part's** (`place()`, `bringBack()`).
+  A browser puts a page back where it stood only as far as the page is long when it loads, and the list draws its cards as it is scrolled, so far down the list a plain refresh lost the place.
+  The mark holds how far down the page stood, how many cards the list had drawn and how far down a card's page was.
+  After the load the list is asked for as many cards as it had drawn, a page of the list at a time, and the page and a card's page are put where they stood once they are that long.
+  It looks every twentieth of a second, a hundred and sixty times (`BRINGS_BACK_STEPS`): the list begins anew when a language's file arrives after the page, and a card's page grows as its parts come.
+  The place is given up when the visitor touches the page or presses a key, and it is the page's only for half a minute after the load began (`PLACE_HOLDS`).
+  **Over that load the browser is told not to put the page back itself** (`history.scrollRestoration`, in `leave()`), and is given its say again after it.
+  With both at work the list took a page of cards for the browser's scroll beside the ones this part asked for:
+  measured on a phone 2,000 px down the list,
+  54 cards where there had been 36,
+  at the same place.
+  **The search field's letters are in the address before the load** (`searchField()`).
+  The form writes every letter into the address as it is typed, so there is something to do in two cases.
+  A browser holds back the letters that an input method is still putting together,
+  and the form has not heard of them:
+  the field is told that the putting together has ended,
+  which is what hands them to the form,
+  and the form searches for them and writes them.
+  And a write that the browser refused (it limits how often a page may change its address) is made once more.
+  **The search field has the keyboard again after the load where it had it before**, with the caret after its text (`keyboardBack()`): the mark holds a yes or a no, and never a letter.
+  A key that is pressed while the page is away goes nowhere: in the tests' browser the field was without the keyboard for 0.3 to 0.5 s.
+- **What the load loses** is what neither the address, nor a cookie, nor the browser's storage, nor the mark holds.
+  It was measured place by place on 13 Dec 2026, at both sizes.
+  Letters are lost in Birdle's guess field, in the bonus cards field and in the language picker's field, and so are letters that are no number in a field of a typed range.
+  Whatever is open over the page or in it and has no address is closed:
+  the list of plate credits,
+  the note beside a ruling,
+  a box of the part about the bird,
+  an open list of the filters,
+  the language picker,
+  a sheet of Birdle and its question "Give up?",
+  and a fold.
+  The frame of a bird's two maps shows the sightings again, the filters are shown or hidden as a page shows them when it opens, and the open filters stand at their top.
+  The list behind an open card's page is at its top once the card is left, and the keyboard is nowhere unless it was in the search field.
+  None of these is mended, and none of them brings a sign back: a load of the page's own happens at most once for a version.
+- **The mark is one key of the tab's own storage**,
+  `wingsearch.new-version` (`KEPT_KEY`),
+  gone when the tab is closed:
+  the versions the tab loaded itself anew for,
+  by the hashes the worker gives them,
+  what the last such load was for and when,
+  and,
+  used once,
+  the place and whether the search field had the keyboard.
+  Nothing of it is of the visitor and nothing of it is sent anywhere.
+  `e2e/kept-on-device.json` names it, as the one entry of its kind, with the README's sentence for it (see "Cookies, consent, and preferences").
+  `LeftBehind` does not touch it.
+- **The count without cookies is told nothing of it.**
+  No control is pressed, so the list of the controls' names has no name for it.
+  And neither the load nor a worker that cannot recover is told as a thing a page meets:
+  the page that meets either is about to be left,
+  a name that still waits when its page is left is lost,
+  and the count keeps nothing to be sent later.
+  The page that the load brings is a page load like any other, and is counted as one.
+- **The page says which version it is**: the last line of the footer, `Version 2026-12-13 17:24 UTC, be40cd5`, small, in words and with no control.
+  The stamp is the day and minute of the build in UTC and the short id of the commit it was built from, or the time alone where git does not say.
+  `tools/site-stamp.mjs` makes it,
+  and each command of `package.json` that builds the site hands it to the builder (`--define "SITE_STAMP='$(node tools/site-stamp.mjs)'"`),
+  so the workflow needs no change and no file is written into the tree.
+  `src/app/site-stamp.ts` reads it, and a build that was handed none, the development server's and the one the specs run in, says `Version dev`.
+  The text is one row of the translators' sheets, `Version {stamp}`, which `scripts/new-version/add-strings.py` adds from `scripts/new-version/strings.json`; no language has translated it.
+  A stamp in a generated file would have to be written before every build and kept out of every commit,
+  and a stamp in the worker's manifest (`appData`) would be the worker's and not the page's:
+  a page without the worker would have none.
+- **Where the part is alive.**
+  Only where `SwUpdate.isEnabled` says so: a production build in a browser that has service workers.
+  The development server, a spec and a browser without service workers have no asking, no load and no error.
+  The shell starts it (`inject(NewVersion).follow()` in `AppComponent`), and a spec stands in for what it reads of the browser (`VERSION_BROWSER`), or it would load the specs' page anew.
+- **No group of `ngsw-config.json` changed for it.**
+  The worker's word comes when it has fetched the files of its `prefetch` groups that the new version changed, so how soon it comes on a slow line follows those groups.
+- **For a browser test.**
+  A test that lets the worker register (`serviceWorkers: 'allow'`) sees one request for the worker's manifest after a page's start where a worker controls that page,
+  and the page loads itself anew where the host has another build than the worker.
+  The suite serves one build, so no page of it does.
+  `e2e/two-versions.ts` gives a test a second version without a second build (`nextVersion`:
+  every script under a new name,
+  with a change the test asks for,
+  and the manifest made anew) and a host that changes from one to the other at a moment the test chooses (`versionsHost`).
+  `e2e/new-version.spec.ts` holds the stories with it, and counts the loads of each page.
+- **Not checked.**
+  No browser but the tests' Chromium, and no phone.
+  A tab cannot be hidden in a browser test, so the hidden tab is held by the part's spec and, in a browser, with the page's word for it stood in.
+  The line of a visitor's connection was not slowed in the stories.
 
 ### The Fan Art Pack
 
@@ -15708,6 +15976,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `art-wanted/` (the list of the birds for which no free painted plate was found),
+`new-version/` (the one text of the line in the page's foot that says which version the page is),
 `ci/` (what a run of the workflow's browser tests took, from its log),
 `readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,
