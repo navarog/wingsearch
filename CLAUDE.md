@@ -2645,6 +2645,20 @@ no egg lies over another and none reaches out of the card;
 and its reading is held to made-up boxes with a third egg in a row,
 an egg over another,
 an egg out of the card and an egg too few.
+`e2e/swift-marker.spec.ts` holds the Swift Start marker of a bird's card to the card's lower left corner (see "Under the card is where a line is added" in "A bird's page"):
+for every card that the build's card data marks `Swift Start`,
+in its tile of the list and on its own page,
+at the two usual sizes and on a phone 320px wide,
+the marker inside the card's box with its left and lower edges on the card's,
+on a page as large a share of the card's height as in the list,
+over nothing that stands under the card,
+and each link to the species taking a press at its middle and just inside either end;
+three of those cards on the page their tile opens and on a page that went on to them from another card,
+one on the page a ruling's link leads to,
+a card that carries the sign that asks for hand-made art over neither the sign's line nor the links,
+and one card in German;
+the wingspan's symbol of three cards at the place of the card on a page that it has in the list's card;
+and every part of a bird's card that is taken out of the flow to being laid out against a box of the card.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
@@ -7792,6 +7806,24 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
   and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
+  **No part of the card is laid out against the box that holds the card and the lines under it.**
+  A part of a bird's card that is taken out of the flow,
+  the Swift Start marker in the card's lower left corner and the wingspan's symbol,
+  is laid out against the card's own box (`.content-wrapper` in `bird-card.component.scss`, a positioned box for that),
+  wherever the card is drawn.
+  Until 13 December 2026 no box of the card was a positioned one, and such a part was laid out against a box of whatever draws the card.
+  On a card's page that box is `.card-wrapper`, which the library's own rule for a card makes a positioned box.
+  So the marker stood at the wrapper's foot,
+  under the card and on the links to the species,
+  a twentieth of the wrapper's height high:
+  74px under the card's foot at 1280x800 and at 390x844,
+  where it lay on 36px² of the first link,
+  and 106 and 126px under it on the page of a card that carries the sign.
+  It stands in the card's corner now,
+  a twentieth of the card high,
+  as in the list (31.2px on a card 624px high, where it was 34.9px, and 24.6px on a phone 390px wide, where it was 28.3px),
+  and the wingspan's symbol stands where it stood.
+  `e2e/swift-marker.spec.ts` holds it.
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
   on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived,
