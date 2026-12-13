@@ -184,7 +184,8 @@ test('a language of a translation run says how many of its card texts are shown 
 // gave no card text (Turkish: its workbook has birds' names) would be shown by itself on the day a
 // translation run has brought every card text, with not one of them read by a person. Its line of
 // today's record says that it stays only listed until a person has read its texts (untilRead), and
-// that line holds whatever its count is.
+// that line holds whatever its count is. On the day a person has read them the list names the reader
+// (`read`): the line goes, and the language's state follows its count like any other's.
 // And a language that is only listed although its count would make it shipped says why, in one of
 // three ways: the cards that hold it back (heldBack), that it waits for a reader (untilRead), or the
 // list has nothing behind it, neither an edition nor a reader nor a sentence that offers it, so that
@@ -217,13 +218,18 @@ const stateFaults = (list, record, fileOf, cards) => {
     const [english, all] = shownInEnglish(file, cards)
     const within = english * 100 <= 2 * all
     const machineOnly = machine > 0 && other === 0
-    if (machineOnly && language.firstVisit === 'shown')
-      faults.push(`${code}: every one of its ${machine} card texts is a machine's, and a first visit is shown the site in it by itself. A language whose every card text is a machine's is not shown by itself`)
-    if (machineOnly && (listed.edition || listed.read) && language.untilRead === undefined)
-      faults.push(`${code}: every one of its ${machine} card texts is a machine's and the list has an edition or a reader for it, so its count alone would show it by itself. `
+    // Texts that no person has read: the list names no reader of them.
+    const unread = machineOnly && !listed.read
+    if (unread && language.firstVisit === 'shown')
+      faults.push(`${code}: every one of its ${machine} card texts is a machine's, the list names no reader of them, and a first visit is shown the site in it by itself. `
+        + 'A language whose every card text is a machine\'s is not shown by itself until a person has read its texts')
+    if (unread && listed.edition && language.untilRead === undefined)
+      faults.push(`${code}: every one of its ${machine} card texts is a machine's and the list has an edition for it and no reader, so its count alone would show it by itself. `
         + 'Its line of test/languages-today.json says that it stays only listed until a person has read its texts (untilRead)')
     if (language.untilRead !== undefined && !machineOnly)
       faults.push(`${code}: untilRead is said of a language whose every card text is a machine's, and its built file has ${other} card texts that are not: the line can go, and the language's state follows its count`)
+    if (language.untilRead !== undefined && machineOnly && listed.read)
+      faults.push(`${code}: untilRead says that the language waits for a reader, and the list names one (read): the line can go, and the language's state follows its count`)
     if (within && language.firstVisit === 'english' && language.heldBack === undefined && language.untilRead === undefined
       && (listed.edition || listed.read || listed.offer))
       faults.push(`${code}: ${english} of ${all} card texts are shown in English, which is at most 2 in 100 and would make it shipped, and it is only listed. `
@@ -262,11 +268,12 @@ test('a language whose every card text is a machine\'s is not shown by itself, a
   const withFile = (code, file) => other => other === code ? file : files[other]
 
   // A language that waits for a reader: one with an edition whose every card text is a machine's.
+  // (Where the record has none, the rule is tried on the made-up language below.)
   const waiting = Object.keys(today.languages).filter(code => today.languages[code].untilRead !== undefined)
-  assert.ok(waiting.length > 0, 'no language of the record waits for a reader: the rule is tried on one that does')
   for (const code of waiting) {
     // Its line taken out, as it stands today.
-    assert.ok(named(stateFaults(languages, changed(code, language => without(language, 'untilRead')), fileOf, cards), code, 'untilRead'),
+    const out = stateFaults(languages, changed(code, language => without(language, 'untilRead')), fileOf, cards)
+    assert.ok(out.length > 0 && out.every(fault => fault.startsWith(`${code}: `)) && out.some(fault => fault.includes('untilRead')),
       `${code}: its untilRead taken out is not named`)
     // Its line taken out on the day its count is within the rule again: listed with no reason, and no reader.
     const again = withFile(code, translatedAgain(code))
@@ -279,6 +286,12 @@ test('a language whose every card text is a machine\'s is not shown by itself, a
     const shown = changed(code, language => ({ ...without(without(language, 'untilRead'), 'englishTexts'), firstVisit: 'shown' }))
     assert.ok(stateFaults(shipped, shown, again, cards).some(fault => fault.startsWith(`${code}: `) && fault.includes('is not shown by itself')),
       `${code}: shown by itself with every card text a machine's is not named`)
+    // The day a person has read its texts: the list names the reader, and the line that it waits has to go.
+    const readBy = shipped.map(entry => entry.code === code ? { ...entry, read: 'a reader, on a day' } : entry)
+    assert.ok(named(stateFaults(readBy, changed(code, language => ({ ...without(language, 'englishTexts'), firstVisit: 'shown' })), again, cards), code, 'the list names one'),
+      `${code}: its untilRead beside a reader in the list is not named`)
+    // Then the language follows its count: within the rule, with an edition and a reader, it is shown by itself.
+    assert.deepEqual(stateFaults(readBy, shown, again, cards), [])
     // With its line, the day its count is within the rule is no fault: it stays only listed.
     assert.deepEqual(stateFaults(languages, changed(code, language => without(language, 'englishTexts')), again, cards), [])
   }
@@ -314,6 +327,10 @@ test('a language whose every card text is a machine\'s is not shown by itself, a
   const unsaid = one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english' }, machines)
   assert.ok(unsaid.length === 2 && unsaid.every(fault => fault.startsWith('xx: ') && fault.includes('untilRead')))
   assert.deepEqual(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english', untilRead: 'until a person has read its texts' }, machines), [])
+  // Read by a person: the list names the reader, the line goes, and shown by itself is no fault.
+  const reader = { edition: 'A publisher', read: 'a reader, on a day' }
+  assert.deepEqual(one({ state: 'shipped', ...reader }, { firstVisit: 'shown' }, machines), [])
+  assert.ok(named(one({ state: 'shipped', ...reader }, { firstVisit: 'shown', untilRead: 'until a person has read its texts' }, machines), 'xx', 'the list names one'))
   // A line that says every card text is a machine's of a file that has a printed one.
   assert.ok(named(one({ state: 'listed', edition: 'A publisher' }, { firstVisit: 'english', untilRead: 'until a person has read its texts' }, printed), 'xx', 'the line can go'))
 })

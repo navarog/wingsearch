@@ -6744,10 +6744,11 @@ Where its cards hold it back as well, its line keeps its `heldBack`.
 Where the list has an edition for such a language, its count alone would show it by itself on the day a translation run has brought every card text.
 So its line says that it stays only listed until a person has read its texts (`untilRead`), and that holds whatever its count is.
 When a person has read them, the list names the reader (`read`), `untilRead` goes, and the language's state follows its count.
-`test/languages.test.mjs` holds the line to the built file:
-it fails on a language whose every card text is a machine's and that is shown by itself,
+`test/languages.test.mjs` holds the line to the built file and to the list:
+it fails on a language whose every card text is a machine's and that is shown by itself while the list names no reader of its texts,
 on such a language with an edition in the list whose line does not say `untilRead`,
-and on an `untilRead` of a language whose built file has a card text that is not a machine's.
+on an `untilRead` of a language whose built file has a card text that is not a machine's,
+and on an `untilRead` of a language whose reader the list names.
 **A language that is only listed although its count would make it shipped says why**, and the same test fails on one that does not.
 The reason is the cards that hold it back (`heldBack`),
 that it waits for a reader (`untilRead`),
