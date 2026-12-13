@@ -101,6 +101,13 @@ test('a first visit asks no other host for anything, but the counter for what th
   await openFilters(page)
   await page.locator('footer').scrollIntoViewIfNeeded()
   await settled(page)
+  // On a phone a press opened the filters, and its name is the fifth thing this page tells the
+  // counter: no more than four requests leave in a second, so it waits for its turn, and a name
+  // that still waits when its page is left is lost. Opening the filters asks the site for nothing
+  // (their words are set in the faces the list has loaded), so the page is at rest before that
+  // turn: it is left once the counter has been told all of it.
+  await expect.poll(() => told.counts.length, { timeout: 10_000 })
+    .toBe([...loads('list'), ...(isMobile ? uses('filters-opened') : [])].length)
 
   // A card's own page.
   await page.goto('card/182')
