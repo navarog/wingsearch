@@ -1,0 +1,333 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fregata ariel",
+ "common": "Lesser Frigatebird",
+ "card": {
+  "id": 304,
+  "common": "Lesser Frigatebird",
+  "set": "oceania",
+  "points": 9.0,
+  "wingspan_cm": 175,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Frigatebirds love to eat fish and squid, but they also eat seabird eggs.",
+  "power": "All players may discard 1 [egg] from a [wetland] bird. Each player that discards an [egg] gains 1 [wild] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-7",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     0
+    ],
+    [
+     297,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "ATTAGEN ARIEL, Gowa. Small Frigate Bird.",
+     "text": "ATTAGEN ARIEL, Gould. Small Frigate Bird.",
+     "differences": [
+      {
+       "text_layer": "Gowa.",
+       "scan": "Gould."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Attagen ariel, “Small Frigate Bird”: the card’s bird under its older name",
+   "scan": "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-7",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     3
+    ],
+    [
+     297,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "Tuts species of dttagen, which may be distinguished from all the other members of the genus by its smaller size, is rather abundantly dispersed over the seas washing the shores of the tropical parts of the Australian continent, particularly those of Torres’ Straits.",
+     "text": "This species of Attagen, which may be distinguished from all the other members of the genus by its smaller size, is rather abundantly dispersed over the seas washing the shores of the tropical parts of the Australian continent, particularly those of Torres’ Straits.",
+     "differences": [
+      {
+       "text_layer": "Tuts species of dttagen,",
+       "scan": "This species of Attagen,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1848-7",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     23
+    ],
+    [
+     297,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "The male has the entire plumage brownish black, the feathers of the head glossed with green, and the lengthened plumes of the back with purple and green reflexions; orbits and gular pouch deep red; bill bluish horn-colour; irides black; feet dark reddish brown.",
+     "text": "The male has the entire plumage brownish black, the feathers of the head glossed with green, and the lengthened plumes of the back with purple and green reflexions; orbits and gular pouch deep red; bill bluish horn-colour; irides black; feet dark reddish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-7",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     26
+    ],
+    [
+     297,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "The female is similar to the male, but browner; is destitute of the coloured plumes on the back; has some of the wing-coverts and tertiaries edged with light brown, forming a mark along the wing; a collar at the back of the neck, the breast and upper part of the flanks white, washed with rufous.",
+     "text": "The female is similar to the male, but browner; is destitute of the coloured plumes on the back; has some of the wing-coverts and tertiaries edged with light brown, forming a mark along the wing; a collar at the back of the neck, the breast and upper part of the flanks white, washed with rufous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "gould1848-7",
+   "leaf": 297,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     297,
+     29
+    ],
+    [
+     297,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "unnumbered page",
+     "text_layer": "A nestling bird in my collection is clothed in white down, except on the back and scapularies, where the dark brown coloured and perfect feathers have just been assumed.",
+     "text": "A nestling bird in my collection is clothed in white down, except on the back and scapularies, where the dark brown coloured and perfect feathers have just been assumed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav7Goul/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "size2",
+     "size3",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 297,
+   "parts": [
+    [
+     "Fly, was for",
+     "above it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 297,
+   "parts": [
+    [
+     "The eggs, which",
+     "either end."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 297,
+   "parts": [
+    [
+     "Upon one occasion",
+     "young birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 297,
+   "parts": [
+    [
+     "Some of the eggs",
+     "three weeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 297,
+   "parts": [
+    [
+     "We regarded these",
+     "or water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 297,
+   "parts": [
+    [
+     "I have found",
+     "small crabs.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "size2",
+  "size3",
+  "size4"
+ ]
+}

@@ -1,8 +1,7 @@
-import { Component, NO_ERRORS_SCHEMA, WritableSignal, signal } from '@angular/core'
+import { Component, NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { RouterLink, provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { AnalyticsService } from '../analytics.service'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { CountService } from '../count.service'
 import { IconizePipe } from '../iconize.pipe'
@@ -100,7 +99,6 @@ describe('DailyPageComponent in another language', () => {
   let page: DailyPageComponent
   let element: HTMLElement
   let store: MockStore
-  let counting: WritableSignal<boolean>
 
   const answer = answerOf(birdCards, TODAY)
   const wrong = birdCards.filter(card => inPool(card) && scheduleKey(card) !== scheduleKey(answer))
@@ -114,7 +112,6 @@ describe('DailyPageComponent in another language', () => {
   function open(state: object = elsewhere(cards), countsGames = false) {
     const [year, month, day] = dateOf(TODAY).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, 12))
-    counting = signal(false)
     TestBed.resetTestingModule()
     TestBed.configureTestingModule({
       imports: [DailyPageComponent],
@@ -123,7 +120,6 @@ describe('DailyPageComponent in another language', () => {
       schemas: [NO_ERRORS_SCHEMA],
       providers: [
         provideMockStore({ initialState: state }), provideRouter([]), TranslatePipe,
-        { provide: AnalyticsService, useValue: { counting, sendEvent: () => undefined } },
         {
           provide: CountService,
           useValue: {
@@ -179,12 +175,12 @@ describe('DailyPageComponent in another language', () => {
   it('marks every sentence of "How to play" and of the results', () => {
     open()
     expect(all('app-daily-help h2, app-daily-help p, app-daily-help button').map(english).every(Boolean)).toBe(true)
-    expect(all('app-daily-help h2, app-daily-help p, app-daily-help button').length).toBe(9)
+    expect(all('app-daily-help h2, app-daily-help p, app-daily-help button').length).toBe(8)
     expect(all('app-daily-help app-daily-legend li').map(english)).toEqual([true, true, true, true, true])
     page.openStats()
     fixture.detectChanges()
     const sheet = ['h2', 'dt', 'h3', 'p.kept', 'p.counted', 'button'].map(part => `app-daily-stats ${part}`).join(', ')
-    expect(all(sheet).length).toBe(10)
+    expect(all(sheet).length).toBe(9)
     expect(all(sheet).map(english).every(Boolean)).toBe(true)
     // The figures are figures.
     expect(all('app-daily-stats dd').every(unmarked)).toBe(true)
@@ -346,7 +342,7 @@ describe('DailyPageComponent in another language', () => {
   })
 })
 
-// The line on the list that leads to the puzzle: the name is a name, the words are rows.
+// The door of the band that leads to the puzzle: the name is a name, the words are rows.
 describe('DailyLinkComponent in another language', () => {
   @Component({ standalone: false, template: '<app-daily-link></app-daily-link>' })
   class HostComponent {}
@@ -370,7 +366,9 @@ describe('DailyLinkComponent in another language', () => {
 
   it('marks its words as English where the language lacks them, and follows a file that arrives late', () => {
     const { fixture, link, store } = draw({ app: { ...initialState, language: 'de', translatedContent: {} } })
-    const [name, what, action] = [...link.querySelectorAll('span span')]
+    // The name, and after it, in one element, what the puzzle is and the word that asks to play.
+    const [name, what, action] = [link.querySelector(':scope > .name'), ...link.querySelectorAll(':scope > .about > span')]
+    expect(action.classList).toContain('action')
     expect([unmarked(name), english(what), english(action)]).toEqual([true, true, true])
     store.setState({ app: { ...initialState, language: 'de', translatedContent: rows({ [SHELL_WORDS.play]: 'Spielen' }) } })
     fixture.detectChanges()

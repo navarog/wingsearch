@@ -2275,7 +2275,6 @@
 {"kind":"ui","en":"About this map","t":"Tietoja tästä kartasta","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Tietoja tästä tekstistä","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Tietoja tästä käännöksestä","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Hyväksy","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Mukautettu (leikattu kortin mukaiseksi) tekijän {author} skannauksesta lisenssillä {licence}.","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Lisää aasialaisia lintuja","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Lisää aiheeseen liittyviä sääntötulkintoja","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
@@ -2333,7 +2332,6 @@
 {"kind":"ui","en":"Conservation","t":"Suojelu","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Maanosamerkki","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Osallistu kielesi kääntämiseen","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Evästeasetukset","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopioitu. Liitä se haluamaasi paikkaan.","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kopiointi ei onnistunut. Valitse alla oleva teksti ja kopioi se.","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Laske mukaan kaikki linnut","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"changed"}
@@ -2341,7 +2339,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Laske mukaan kaikki kolibrit","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Tehnyt {name} 🖤:llä","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Äärimmäisen uhanalainen: Punaisen listan nimitys lajille, jolla on äärimmäisen suuri vaara hävitä luonnosta.","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Hylkää","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Piirtänyt Robbie, avustanut {name}","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Jokainen palkki on kirjasta otettu pituus, asetettu yhdelle viivaimelle.","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Jokainen arvaus saa seitsemän ruutua, jotka vertaavat sitä tämän päivän lintuun: elinympäristö, ruoka, pesä, siipiväli, pisteet, munat ja kyvyn väri.","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"changed"}
@@ -2404,8 +2401,6 @@
 {"kind":"ui","en":"How the map is made","t":"Miten kartta on tehty","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Pelin ohje","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Pelin ohje: {name}","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Jos hyväksyt, Google Analytics laskee käyntejä ja sitä, mitä ominaisuuksia käytetään. Kielesi ja lisäosa-asetuksesi tallennetaan evästeisiin tälle laitteelle joka tapauksessa.","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Jos hyväksyit evästeet, Google Analytics laskee, että avasit päivän pulman, kunkin arvauksen numeron sekä sen, ratkaisitko sen, luovutitko vai jaoitko sen. Lintujen nimiä tai kirjoittamaasi ei lähetetä koskaan.","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Selkeällä kielellä, englanniksi. Nimeä kortti, jos kysymys koskee sitä.","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Kirjan sanoin","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Pelissä","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
@@ -2439,7 +2434,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Haettu, mutta ei löytynyt:","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Matalin ruokahinta","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Kiitos etukäteen!","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Saammeko laskea käyntisi?","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Lisätietoja kielituesta","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Eniten munia","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Eniten pisteitä","from":"machine","by":"haiku","run":"2026-12-05-fi-01","glossary":1,"mcheck":"ok"}
@@ -2659,7 +2653,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Kysymyksesi nimeää kortin {card}. Sen sivulla on yksi sääntötulkinta:","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Kysymyksesi nimeää kortin {card}. Sen sivulla on {count} sääntötulkintaa:","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Tuloksesi","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Tuloksesi ja putkesi tallennetaan tähän selaimeen, mitä ikinä evästeistä vastasitkin.","from":"machine","by":"haiku","run":"2026-12-05-fi-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"päivittäinen Wingspan-pulma","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"tammenterhot","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"sovitettu kortille sopivaksi","from":"machine","by":"haiku","run":"2026-12-08-fi-04","glossary":3,"mcheck":"ok"}

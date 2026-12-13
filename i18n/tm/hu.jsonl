@@ -2253,7 +2253,6 @@
 {"kind":"ui","en":"About this map","t":"A térképről","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"A szövegről","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"A fordításról","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Elfogadom","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Átdolgozva (a kártyára vágva) {author} szkennelt képe alapján, a következő licenc szerint: {licence}.","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Additional Asian Avians","t":"További ázsiai madarak","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"További kapcsolódó szabálypontosítások","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
@@ -2311,7 +2310,6 @@
 {"kind":"ui","en":"Conservation","t":"Természetvédelem","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinensjelző","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Segíts a nyelved fordításában","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Sütibeállítások","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Lemásolva. Illeszd be, ahova szeretnéd.","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nem sikerült lemásolni. Jelöld ki az alábbi szöveget, és másold le.","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Összes madár száma","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
@@ -2319,7 +2317,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Összes kolibri száma","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"🖤-vel készítette: {name}","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritikusan veszélyeztetett: a Vörös Lista elnevezése olyan fajra, amelynél rendkívül nagy a kockázata annak, hogy a vadonban kihal.","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Elutasítás","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Rajzolta Robbie {name} segítségével","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Minden egyes oszlop egy könyvben szereplő hosszt mutat, egy közös vonalzón.","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Minden tipphez hét csempe jelenik meg, amely összeveti a mai madárral: élőhely, táplálék, fészek, szárnyfesztáv, pontok, tojások és képesség színe.","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
@@ -2382,8 +2379,6 @@
 {"kind":"ui","en":"How the map is made","t":"Hogyan készült a térkép","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Hogyan kell játszani","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Hogyan kell játszani: {name}","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Ha elfogadod, a Google Analytics számolja a látogatásokat és azt, mely funkciókat használják. A nyelved és a kiegészítőbeállításaid így vagy úgy sütikben maradnak meg ezen az eszközön.","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Ha elfogadtad a sütiket, a Google Analytics rögzíti, hogy megnyitottad a napi rejtvényt, minden egyes tipp sorszámát, és azt, hogy megoldottad, feladtad vagy megosztottad. Soha nem kap meg madárnevet, sem semmit, amit beírtál.","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Közérthetően, angolul. Nevezd meg a kártyát, ha egyről szól.","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"A könyv szavaival","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"A játékban","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
@@ -2417,7 +2412,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Kerestük, de nem találtuk:","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Legkisebb táplálékköltség","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Előre is nagyon köszönöm!","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Beleszámíthatjuk a látogatásodat?","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Továbbiak a nyelvi támogatásról","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Legtöbb tojás","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Legtöbb pont","from":"machine","by":"haiku","run":"2026-12-05-hu-01","glossary":1,"mcheck":"ok"}
@@ -2637,7 +2631,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"A kérdésed a(z) {card} kártyát nevezi meg. Az oldalán egy szabálypontosítás van:","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"A kérdésed a(z) {card} kártyát nevezi meg. Az oldalán {count} szabálypontosítás van:","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Az eredményeid","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Az eredményeidet és a sorozatodat ez a böngésző őrzi, bármit is válaszoltál a sütikre.","from":"machine","by":"haiku","run":"2026-12-05-hu-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"napi Wingspan-rejtvény","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"makkok","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"a kártyához igazítva","from":"machine","by":"haiku","run":"2026-12-08-hu-03","glossary":3,"mcheck":"ok"}

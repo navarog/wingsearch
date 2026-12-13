@@ -1,0 +1,785 @@
+{
+ "bird": "Lophophanes cristatus",
+ "slug": "crested-tit",
+ "name": "Crested Tit",
+ "sources": {
+  "wikipedia": "Crested_tit",
+  "wikidata": "Q207831"
+ },
+ "why": [
+  "The lead is the crest: Wikipedia’s article says the crest and the marks of throat and neck make this tit easy to know, the 1899 book describes the feathers the crest is made of, and the book’s picture shows it. A child sees it at once.",
+  "The article is short (18 sentences) and gives no measure of the bird, so the 1899 book carries much of the page: the length, the eggs, the nest, the lands of the map. The spread of the wings and the days on the eggs are Wikidata’s, each named as such; the weight, the longest life and the age of maturity are lines of the open data set AnAge. The page tells nothing of the bird’s voice: the article’s one sentence on it cannot be cited, and the book is silent on it."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf251",
+  "alt": "An old black-and-white engraving of a small bird perched on a thin, twisted twig, seen from the side. A pointed, speckled crest stands up on its head; its throat is dark, and a dark line curves round its pale cheek.",
+  "credit": "From Saunders, 1899, p. 111, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Here is a tit that is easy to recognise. It has a crest that it can raise, and the crest’s tip is often curved back.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Its gorget, the patch on its throat, and its collar mark it out as well.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book describes the crest of the grown male: the feathers of the head are dull black with broad greyish-white edges, and so long that they make a crest that catches the eye.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book describes the grown male’s face: on either side a black streak runs from the eye to the back of the head; the two join and come down behind the cheeks, which are mottled black and white, till they meet the black throat and upper breast.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1899 book’s measure."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, in an 1899 book"
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings spread, from Wikidata",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-weight",
+      "ds": "weight"
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book gives the grown male an olive-brown back and wings, hair-brown quills and tail, and a dull white belly that turns to buff on the flanks. Its bill is black, its feet and legs lead-coloured.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "All over central and northern Europe its home is conifer forest. On the Iberian Peninsula and in France it lives in woods of deciduous trees.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says that abroad it is by no means kept to conifers: in several districts of Holland it breeds, though sparingly, mainly in oak trees.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "An 1899 book says that in Spain and the south of France it may often be seen among trees close by the sea. In Spain it breeds in the cork woods near Gibraltar, and on higher ground as well.",
+      "on": [
+       "range3",
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p3/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Caterpillars” is Wikipedia’s word; “insects”, “seeds” and “berries” are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects and seeds; caterpillars are among the insects.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It often looks for its food low down in the trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "from 5–8 in number",
+        "to": "from 5–8 in number"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is made in a hole in a rotting stump.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: in Scotland the nest is often in the rotten stump of a fir, in a hole bored two to eight feet above the ground.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1899 book says what the nest is made of: moss, deer’s hair, wool and fur, felted together.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "anage-maturity",
+      "ds": "maturity"
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book: the eggs are white, with bold spots or a zone of light red. In Scotland they are usually laid at the end of April or early in May.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Sometimes, the book adds, there are two broods in a season.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In winter it will join flocks of tits, other species among them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1899 book: in winter it may often be seen in company with tree-creepers, golden-crested wrens and tits.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1899 book calls it very lively: it flits rapidly from one pine to another.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "beh3",
+      "say": "It is not shy. Even so, getting near it is not always easy.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "a resident species in the old forests of Scotland",
+       "to": "a resident species in the old forests of Scotland"
+      }
+     },
+     {
+      "area": "su-NLD",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "it breeds sparingly in several districts of Holland",
+       "to": "it breeds sparingly in several districts of Holland"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "ruled": "Scandinavia",
+      "word": {
+       "id": "map7",
+       "word": "habitat3",
+       "from": "the pine-forests of Scandinavia",
+       "to": "the pine-forests of Scandinavia"
+      }
+     },
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat3",
+       "from": "It inhabits the pine-forests of Scandinavia and Russia",
+       "to": "It inhabits the pine-forests of Scandinavia and Russia"
+      }
+     },
+     {
+      "area": [
+       "DEU",
+       "su-FXX"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "In Germany and in the higher districts of France",
+       "to": "In Germany and in the higher districts of France"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range3",
+       "from": "in Spain",
+       "to": "in Spain"
+      }
+     },
+     {
+      "area": "su-PRX",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "range4",
+       "from": "it is also frequent in Portugal",
+       "to": "it is also frequent in Portugal"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "should occasionally visit England",
+       "to": "should occasionally visit England"
+      },
+      "why": "the book has the bird there only as an occasional visitor, a straggler"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "it is resident in Normandy",
+       "to": "it is resident in Normandy"
+      },
+      "why": "no area of the map’s set has that name; France, of which it is a part, is filled for other words of the book"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat3",
+       "from": "up to about 64° N. lat.",
+       "to": "the valleys of the Don and the Volga"
+      },
+      "why": "limits of the range in the north and the east: a line of latitude and the valleys of two rivers; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "in the Jura, Alps, Carpathians, and other ranges down to the Balkans",
+       "to": "in the Jura, Alps, Carpathians, and other ranges down to the Balkans"
+      },
+      "why": "ranges of mountains, and a limit (“down to”); no area of the map’s set has one of these names"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "it does not go far into Italy",
+       "to": "it does not go far into Italy"
+      },
+      "why": "a limit: the book says only that the range ends not far inside this land"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range3",
+       "from": "In some parts of the Lower Pyrenees",
+       "to": "In some parts of the Lower Pyrenees"
+      },
+      "why": "a range of mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range4",
+       "from": "in the vicinity of Gibraltar",
+       "to": "in the vicinity of Gibraltar"
+      },
+      "why": "the neighbourhood of one place, and no area of the map’s set has that name; Spain, the country the book speaks of there, is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each area is filled whole, though the book says less: of Scotland the old forests, of Holland several districts, of France the higher districts and the south, of Scandinavia and Russia the pine-forests up to about 64° N., and eastward as far as the valleys of the Don and the Volga. Holland is drawn as the Netherlands, and Scandinavia as Norway and Sweden. France, Spain, Portugal, the Netherlands and Norway are drawn as their main parts, for the book speaks of the bird in Europe and names none of their far parts. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "habitat2",
+     "habitat3",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899, land by land: it fills only lands the book names, each area whole. France, Spain, Portugal, the Netherlands and Norway are drawn as their main parts, and the book’s Scandinavia as Norway and Sweden. A line below speaks of central and northern Europe as a whole; the map fills only the lands the book names there. The Iberian Peninsula of that line is shown as Spain and Portugal. England, where another line has a few vagrants, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map7",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds and stays all year across central and northern Europe; so it does on the Iberian Peninsula and in France. Most birds do not migrate.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Great Britain it keeps mainly to old pinewoods in Scotland, those of Strathspey and Inverness, and it seldom wanders far from them. England has seen a few vagrants.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common bird, and a widespread one, in the woods where it breeds.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1899 book thought it probable that the bird had lived for ages in the old forests of Scotland. Those forests, it says, then survived mainly in the valley of the Spey.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "anage-life",
+      "ds": "life"
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Germany it also uses the deserted nests of magpies, crows and squirrels, an 1899 book says.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An excellent observer, the book adds, saw it occupy nests built in bushes, apparently those of the wren and the long-tailed tit.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Scotland, says an 1899 book, its nest is sometimes in a gate-post or in the iron support of a fence.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Both words of its scientific name speak of a crest. Lophophanes joins two Ancient Greek words, one for “crest” and one for “to show”; in Latin, cristatus means “crested”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758. He named it Parus cristatus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book heads its account “The Crested Titmouse” and gives Linnaeus’s name, Parus cristatus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus today is Lophophanes, which it shares with the grey-crested tit. Johann Jakob Kaup, a German naturalist, set that genus up in 1829.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised",
+       "stat": {
+        "id": "subs",
+        "fig": "7",
+        "unit": "subspecies",
+        "as": "Seven subspecies",
+        "on": [
+         "wp:Taxonomy/p3/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its other English name is the European crested tit.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page stands at 60 statements, and a page that passes 60 is cut; of the lines on names this one tells a child the least"
+  },
+  {
+   "say": "An 1899 book: in Germany and in the higher districts of France it is tolerably abundant wherever firs are plentiful.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; the map’s legend shows the book’s words for the two lands"
+  },
+  {
+   "say": "An 1899 book did not find it remarkable that the bird should now and then visit England, for it lives all year in Normandy.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran long; both places stand in “About this map”, and the line on Great Britain has the vagrants"
+  },
+  {
+   "say": "An 1899 book names its food: insects and their larvae, small seeds, and berries.",
+   "on": [
+    "food1"
+   ],
+   "why": "three of the book’s words stand under the food pictures; only the larvae and the word “small” would be new"
+  },
+  {
+   "say": "Crested tits go about two and two, as other tits do.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "the page ran long when it was written; a small thing beside the winter flocks"
+  },
+  {
+   "say": "An 1899 book: in Scotland the nest may be in the old stump of a large tree within six inches of the soil, or in a crack of a living fir.",
+   "on": [
+    "size1"
+   ],
+   "why": "Nesting is full; the gate-post and the fence are the more surprising places and stand among the fun facts"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ measurements in inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage’s figures are no number of the proved data, and the size of an egg says little without a picture"
+  },
+  {
+   "say": "Linnaeus named only Europe as the home of his bird; the article says the place was later narrowed to Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a matter of type localities, and the year the sentence gives does not sit well with the sentence after it (see the doubts)"
+  },
+  {
+   "say": "It was once placed in the genus Parus; two unions of ornithologists, the American and the British, now accept Lophophanes as a genus of its own.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “genus” explained once more; Its names has four tiles, and the line on Linnaeus gives the old name"
+  },
+  {
+   "say": "It is a passerine of the tit family, the Paridae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a line of classification; nothing a child would repeat"
+  },
+  {
+   "say": "An 1899 book: on the Continent it is generally distributed in the Jura, the Alps, the Carpathians and other ranges down to the Balkans, though it does not go far into Italy.",
+   "on": [
+    "range2"
+   ],
+   "why": "a list of mountain ranges; they stand in “About this map” among the places not drawn"
+  },
+  {
+   "say": "An 1899 book found it common in some parts of the Lower Pyrenees, and frequent in Portugal.",
+   "on": [
+    "range3",
+    "range4"
+   ],
+   "why": "the legend shows Portugal in the book’s words; the Pyrenees stand in “About this map”"
+  },
+  {
+   "say": "An 1899 book sends its reader to a paper of 1890 by J. H. Gurney for details.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a reference to another work, not a fact about the bird"
+  },
+  {
+   "say": "An 1899 book measures the wing to the tip of the fourth primary, the longest.",
+   "on": [
+    "size3"
+   ],
+   "why": "the ruler shows the wing’s length; which feather is the longest is not for a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives none. The 1899 book’s 4·5 inches, 11.4 cm, stands as the figure, named as the book’s; it is one writer’s measure of an old specimen.",
+  "The wingspan: the article gives none. Wikidata’s 18 centimetre (its source is a page of the British Trust for Ornithology’s BirdFacts, given as an address) is shown as Wikidata’s. The game card prints 19 cm, which a page does not show. The book’s “wing 2·5 in.” is one wing as an old book measures it, to the tip of the longest feather, and stands on the ruler as the book’s.",
+  "The weight: the article and the 1899 book give none, and Wikidata’s only mass is 1.31 gram, marked “birth weight”, which is not shown. The page shows the open data set’s line, an adult weight of 11.1 g, named as AnAge’s; the note that no weight was found is taken out.",
+  "The longest life and the age at which the bird is grown: no other source in hand gives either, so the page shows AnAge’s two lines (11.6 years, in the wild; 365 days, for females and for males). Nesting has its four tiles, so the line on maturity stands as the smaller line under the line on what the nest is made of.",
+  "The voice: the article’s one sentence on it (Behaviour and ecology, paragraph 1, sentence 2) writes the sound out in letters in its middle and cannot be cited, and the 1899 book says nothing of the voice. The line on the bird’s talk and the block of the sound were taken out, and the part is headed Behaviour alone; the page tells nothing of the voice.",
+  "The clutch: the article gives none. The book’s “from 5–8 in number” stands as the figure, in the book’s words. Wikidata’s “litter size” is 6.3, a number with a fraction, and is not shown; it lies inside the book’s span.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 14 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The nest: the article has it in holes of stumps that are rotting, the card prints “cavity”, and the 1899 book adds, for Germany, old nests of magpies, crows and squirrels, and nests in bushes. All three are shown, each as its source’s; they need not disagree.",
+  "The woods: the article has conifer forest for the north and the middle of Europe, and deciduous woodland for France and Iberia. The 1899 book has firs in Germany and the higher parts of France, oak trees in Holland, cork woods near Gibraltar, and trees by the sea in Spain and the south of France. The page shows both; the book’s firs in France and the article’s deciduous woodland there are not the same, and the page does not settle it.",
+  "England: the article has a few vagrants there, the 1899 book an occasional visitor. England is not filled on the map; both lines say so.",
+  "“Gorget” is the article’s word; the page keeps it and adds what it means, the patch on the throat, which the 1899 book describes as the black throat and upper breast.",
+  "The eggs: the book’s “zoned with light red” is said as “a zone of light red”; a first wording said “banded”, which is the writer’s reading of the word.",
+  "Taxonomy: the article has one German naturalist, Kaup, introduce the genus in 1829 and narrow Linnaeus’s Europe to Sweden in 1905, 76 years apart. The page uses the sentence on the genus and leaves the other among the candidates; the sources in hand cannot settle whether the later year or the name is a slip.",
+  "The map, how it is drawn: every fill is the 1899 book’s, by the rule of names, and every named land is filled whole. France, Spain, Portugal and the Netherlands are drawn as their main parts in Europe: the book speaks of the bird in Europe and names no far part of them. An earlier form of this page filled the four whole lands with their parts overseas; the four places were changed and read again. Russia is the whole country, as far as the Pacific, though the book follows the bird eastward only to the valleys of the Don and the Volga and northward to about 64°; the second reader passed it. The set has Russia in Europe as an area of its own, but the book writes “Russia” alone, and the guide gives no word for that case: it is left as it was, for a decision. So the map still shows far more land than the bird has.",
+  "The map, Scandinavia: no area of the set has the name. The book’s words now fill Sweden and the main part of Norway, as the build draws that word. An earlier form of this page first drew the same two lands; a second reader, who then had nothing that said how the word is drawn, said false of both, and the words went among the places not drawn. They are a fill again, and the line under the legend and the line under the map say how the word is drawn. Finland and Denmark, where the article’s wide words would have the bird, are named by no source in hand and are not filled.",
+  "The map, Scotland: “All year” for the book’s “resident species”, which the book says with a “seems probable” that is meant of the ages gone by, not of the bird’s presence. Scotland is filled whole, islands and all, though the book means the old forests, mainly in the valley of the Spey.",
+  "The map, Holland: drawn as the main part of the Netherlands and marked “Breeds”, the book’s word; the book says sparingly, in several districts.",
+  "The map, Spain and Portugal: “Lives” for both, each drawn as its main part. The book also says that the bird breeds in Spain, near Gibraltar and on higher ground; the legend keeps the plainer word, and Habitat has the cork woods.",
+  "The map, not drawn: England (an occasional visitor), Normandy, the Jura, the Alps, the Carpathians, the Balkans and the Lower Pyrenees (no area has these names; mountains), Gibraltar (the neighbourhood of one place), the latitude and the two river valleys (limits), and Italy, into which the book says the bird does not go far. Italy has an area in the set; it is not filled because the book’s words tell where the range stops, not that the land is a place of the bird.",
+  "The map, nothing from the article: its opening names the north and the middle of Europe, then France and Iberia. France, Spain and Portugal are filled for the book. The set’s “Northern Europe” holds Iceland, Ireland and the whole United Kingdom, where the article’s own next sentences do not have the bird (but for Scotland’s pinewoods, and vagrants in England), and central Europe is no area of the set; so no place is added for the article’s words. Scotland is the book’s already; England is named only for vagrants; Sweden is named by the article only as the place Linnaeus’s bird is held to come from (“restricted to Sweden”), a sentence on another matter, and is filled for the book’s Scandinavia alone.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the mass (a birth weight) and the “litter size” (a number with a fraction).",
+  "The picture: the book’s engraving at the head of the account, on page 111. Its lines of description and credit are still to be held against the cut by a reader of pictures.",
+  "Length: 60 statements and about 1,170 words on the face, above the guide’s aim; the map with its legend and its two lines takes a large share of them. The line on the voice and the block of the sound went; three lines of AnAge came, and the note of the weight went. The line on the bird’s other English name, cut at an earlier time for length, stays among the candidates with the other cuts."
+ ],
+ "status_read": []
+}

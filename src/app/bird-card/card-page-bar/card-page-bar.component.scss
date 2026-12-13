@@ -1,36 +1,131 @@
-$ink: #4a4139;
-$line: #c7c1b3;
-$bar: 52px;
-$bar-phone: 48px;
-// The cross is set in a font the device has, and in no font of the site: it is drawn with the bar,
-// whatever file is late, and nothing of it changes when a font arrives.
-$plain: system-ui, sans-serif;
+// The bar of a card's page, in the band's colour and ink. Every control in it is 44px high or
+// more, and the bar is never lower than `--ws-bar-h`.
+@mixin ring {
+    &:focus-visible {
+        outline: 3px solid var(--ws-focus);
+        outline-offset: 2px;
+    }
+}
 
 :host {
     box-sizing: border-box;
     display: flex;
     align-items: center;
-    gap: 22px;
-    height: $bar;
-    padding: 0 12px 0 32px;
-    // Opaque: the page's text passes under the bar, and showed through it behind the name.
-    background-color: #f5f6f1;
-    border-bottom: 1px solid $line;
-    color: $ink;
+    gap: var(--ws-s2);
+    min-height: var(--ws-bar-h);
+    padding: 6px var(--ws-s3);
+    // Opaque: the page's text passes under the bar.
+    background-color: var(--ws-band);
+    color: var(--ws-on-band);
+    font-family: var(--ws-f-text);
+}
+
+// The link to the list: the logo's bird and the site's name. Not in a narrow window, where the
+// bar's room is "Back" and the pair's.
+.home {
+    display: none;
+    flex: none;
+    align-items: center;
+    gap: var(--ws-s2);
+    min-height: 44px;
+    margin-right: var(--ws-s2);
+    border-radius: var(--ws-s2);
+    color: var(--ws-on-band);
+    text-decoration: none;
+    @include ring;
+
+    // The picture is the logo on a tile of the band's colour, 192 units wide. Of the tile, the
+    // bird alone is in sight: it lies 70 units from the left edge and 35 from the top, 106 wide
+    // and 72 high, and is drawn here at half a pixel a unit.
+    .logo {
+        width: 53px;
+        height: 36px;
+        background-repeat: no-repeat;
+        background-size: 96px 96px;
+        background-position: -35px -17.5px;
+    }
+
+    // The name's box is as wide as the name is in the site's own face, whatever face draws it:
+    // while that face is on its way a font of the device draws the name wider, and the bar's
+    // controls after it are not to move when the face arrives.
+    .site {
+        width: 5em;
+        overflow-x: clip;
+        white-space: nowrap;
+        font-family: var(--ws-f-head);
+        font-size: var(--ws-t-h3);
+        line-height: 1;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+}
+
+// A control's box has a least width in its own letters' size, which a short word is inside in the
+// site's face and in a font of the device, plain and bold: so nothing in the bar moves when the
+// face arrives or when a button of the pair is marked.
+//
+// The line is taller than the letters of either face. A word stands in the middle of its line, so
+// a face with taller letters begins higher: with a line as tall as the letters' size a word stood
+// 3px higher when the site's face arrived, which a browser counts as a move, and with this line 2px.
+button {
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-small);
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--ws-on-band);
+    cursor: pointer;
+    @include ring;
+}
+
+.back {
+    flex: none;
+    min-width: 5.5em;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 2px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+    background-color: var(--ws-band-fill);
+}
+
+.pair {
+    display: inline-flex;
+    flex: none;
+    box-sizing: border-box;
+    min-height: 52px;
+    padding: 2px;
+    border: 2px solid var(--ws-band-edge);
+    border-radius: var(--ws-r-pill);
+
+    button {
+        min-width: 5em;
+        min-height: 44px;
+        padding: 0 var(--ws-s4);
+        border: 0;
+        border-radius: var(--ws-r-pill);
+        background: none;
+    }
+
+    // The container that has reached the bar: its button is filled, bold and underlined, so that
+    // it is told by more than a colour.
+    button[aria-current="true"] {
+        background-color: var(--ws-on-band);
+        color: var(--ws-band-fill);
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
 }
 
 .bar-name {
     flex: 1 1 0;
     min-width: 0;
+    margin-left: var(--ws-s1);
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
-    font-size: 24px;
-    line-height: $bar;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-    color: #3d362f;
+    font-size: var(--ws-t-small);
+    font-weight: 600;
+    line-height: 1.2;
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.15s ease, visibility 0s linear 0.15s;
@@ -48,47 +143,19 @@ $plain: system-ui, sans-serif;
     }
 }
 
-.close {
-    flex: none;
-
-    // The cross stands in the box an icon has in such a button, 24px each way.
-    .cross {
-        display: block;
-        width: 24px;
-        height: 24px;
-        font: 400 30px/24px $plain;
-        text-align: center;
-        color: $ink;
-    }
-}
-
-@media (max-width: 760px) {
-    :host {
-        height: $bar-phone;
-        gap: 10px;
-        padding: 0 6px 0 10px;
-    }
-
+// A narrow window has no room for the name beside "Back" and the pair.
+@media (max-width: 559px) {
     .bar-name {
-        font-size: 19px;
-        line-height: $bar-phone;
-    }
-
-    // In the lower bar the cross is a box of 44px, the least a finger's target should be, and takes
-    // touches over Material's 48px around the same middle. The bar's padding at the right keeps the
-    // middle of the cross where the close icon had its middle: 28px from the window's edge here, and
-    // 24px on a phone, where the touches then reach the edge and not past it (past it, the page was
-    // 2px wider than the screen).
-    .close {
-        --mat-icon-button-state-layer-size: 44px;
-        width: 44px;
-        height: 44px;
-        padding: 10px;
+        display: none;
     }
 }
 
-@media (max-width: 599px) {
+@media (min-width: 860px) {
     :host {
-        padding-right: 2px;
+        padding: 6px 20px;
+    }
+
+    .home {
+        display: inline-flex;
     }
 }

@@ -38,10 +38,10 @@ const LIST_ABOUT = 'The bird pictures are plates from old bird books and, where 
   + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
   + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
 // The sentence that follows it in the same paragraph, a string of its own: it is about the plates whose
-// painted scene the cut itself left out, which are not edited plates in this spec's sense and have a
-// line of their own (e2e/plates.spec.ts holds that line).
+// painted scene the cut itself left out. Such a plate has a line of its own for that (e2e/plates.spec.ts
+// holds that line), and is an edited plate in this spec's sense only where it was edited after the cut too.
 const LIST_ABOUT_A_SCENE = 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene '
-  + 'around it was left out as the plate was cut to the card; no outline was marked for it.'
+  + 'around it was left out as the plate was cut to the card.'
 const CREDITS_NAME = 'Plate credits'
 
 type Say = (text: string) => string

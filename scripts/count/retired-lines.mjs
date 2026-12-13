@@ -13,6 +13,9 @@
 // (scripts/bird-display/strings.py, `GONE`): test/bird-display.test.mjs fails on a memory that
 // holds a line of it. Those rows are retired sentences here as well.
 //
+// And for a sentence that the daily puzzle shows no more (scripts/daily/retired.json):
+// test/daily-words.test.mjs fails on a memory that holds a line of it.
+//
 //     node scripts/count/retired-lines.mjs            every memory: takes those lines out, and names each
 //     node scripts/count/retired-lines.mjs de uk      these two
 //     node scripts/count/retired-lines.mjs --check    writes nothing; fails where a memory holds such a line
@@ -45,8 +48,20 @@ export const goneFromTheDisplay = (at = root) => {
   return [...list[1].matchAll(/'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"/g)].map(text => (text[1] ?? text[2]).replace(/\\(.)/g, '$1'))
 }
 
-/** Every retired sentence: the count's, then the bird display's. */
-export const retired = (at = root) => [...retiredOfTheCount(at), ...goneFromTheDisplay(at)]
+/**
+ * The sentences the daily puzzle shows no more (scripts/daily/retired.json, `strings`). A tree
+ * without the list has none.
+ */
+export const retiredOfThePuzzle = (at = root) => {
+  const file = path.join(at, 'scripts/daily/retired.json')
+  if (!fs.existsSync(file)) return []
+  const { strings } = JSON.parse(fs.readFileSync(file, 'utf8'))
+  if (!strings || typeof strings !== 'object' || Array.isArray(strings)) throw new Error('scripts/daily/retired.json: no `strings`, the sentences with why each was retired')
+  return Object.keys(strings)
+}
+
+/** Every retired sentence, each once: the count's, then the bird display's, then the daily puzzle's. */
+export const retired = (at = root) => [...new Set([...retiredOfTheCount(at), ...goneFromTheDisplay(at), ...retiredOfThePuzzle(at)])]
 
 /** The languages that have a memory in `memories`: `<code>.jsonl`, and not a list beside it. */
 const codesIn = memories => fs.readdirSync(memories).map(name => /^([A-Za-z0-9-]+)\.jsonl$/.exec(name)?.[1]).filter(Boolean).sort()

@@ -1,0 +1,302 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "North Island Brown Kiwi",
+ "box": [
+  1576.2,
+  353.0,
+  140.0,
+  93.9
+ ],
+ "by_step": [
+  10,
+  11,
+  5,
+  0,
+  0
+ ],
+ "card": 318,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   324,
+   42,
+   15
+  ],
+  [
+   326,
+   42,
+   540
+  ],
+  [
+   325,
+   43,
+   214
+  ],
+  [
+   327,
+   43,
+   194
+  ],
+  [
+   326,
+   44,
+   13
+  ],
+  [
+   328,
+   44,
+   988
+  ],
+  [
+   330,
+   44,
+   91
+  ],
+  [
+   327,
+   45,
+   1
+  ],
+  [
+   329,
+   45,
+   6
+  ],
+  [
+   331,
+   45,
+   1
+  ],
+  [
+   328,
+   46,
+   3
+  ],
+  [
+   330,
+   46,
+   86
+  ],
+  [
+   332,
+   46,
+   50
+  ],
+  [
+   334,
+   46,
+   6
+  ],
+  [
+   327,
+   47,
+   8
+  ],
+  [
+   329,
+   47,
+   8
+  ],
+  [
+   331,
+   47,
+   36
+  ],
+  [
+   333,
+   47,
+   9
+  ],
+  [
+   326,
+   48,
+   159
+  ],
+  [
+   328,
+   48,
+   92
+  ],
+  [
+   330,
+   48,
+   63
+  ],
+  [
+   332,
+   48,
+   10
+  ],
+  [
+   328,
+   50,
+   2
+  ],
+  [
+   330,
+   50,
+   9
+  ],
+  [
+   327,
+   51,
+   25
+  ],
+  [
+   329,
+   51,
+   10
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "NZ-region-north-island",
+ "hexagon_width": 10,
+ "hexagons": 26,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "FYYR"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Apteryx mantelli"
+ ],
+ "records": 2639,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Apteryx mantelli",
+ "slug": "north-island-brown-kiwi",
+ "where": {
+  "countries": [
+   [
+    "New Zealand",
+    1688
+   ]
+  ],
+  "records": 2639,
+  "sea": 951,
+  "states": [
+   [
+    "Auckland",
+    654
+   ],
+   [
+    "Northland",
+    424
+   ],
+   [
+    "Waikato",
+    233
+   ],
+   [
+    "Taranaki",
+    198
+   ],
+   [
+    "Hawke's Bay",
+    66
+   ],
+   [
+    "Manawatu-Wanganui",
+    52
+   ],
+   [
+    "Wellington",
+    44
+   ],
+   [
+    "Bay of Plenty",
+    12
+   ],
+   [
+    "Gisborne District",
+    5
+   ]
+  ],
+  "states_of": "New Zealand"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 26 hexagons hold 2,639 records. Most records lie in New Zealand (64%). In New Zealand most lie in Auckland, Northland and Waikato. 36% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. The picture shows: 169° E to 177° W, 34° S to 42° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 88 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 88 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in New Zealand (64%). In New Zealand most lie in Auckland, Northland and Waikato. 36% lie at sea or on small islands the map does not name."
+ }
+}

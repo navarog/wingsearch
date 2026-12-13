@@ -2156,7 +2156,6 @@
 {"kind":"ui","en":"About this map","t":"Selle kaardi kohta","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Selle teksti kohta","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Selle tõlke kohta","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Nõustun","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Kohandatud (kaardi mõõtu lõigatud) skaneeringust, autor {author}, litsentsi {licence} alusel.","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Täiendavad Aasia linnud","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Täiendavad seotud reeglitõlgendused","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
@@ -2214,7 +2213,6 @@
 {"kind":"ui","en":"Conservation","t":"Kaitse","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Mandri tähis","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Aita oma keelt täiendada","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Küpsiste seaded","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopeeritud. Kleebi, kuhu soovid.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kopeerimine ebaõnnestus. Vali allolev tekst ja kopeeri see.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Arvesta kõiki linde","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"changed"}
@@ -2222,7 +2220,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Arvesta kõiki koolibrisid","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Loonud 🖤-ga {name}","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Äärmiselt ohustatud: punase nimestiku nimetus liigile, millel on looduses äärmiselt suur risk välja surra.","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Ei nõustu","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Joonistanud Robbie, abiks {name}","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Iga tulp on pikkus raamatust, pandud ühele joonlauale.","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Iga pakkumise kohta on seitse ruutu, mis võrdlevad seda tänase linnuga: elupaik, toit, pesa, tiibade siruulatus, punktid, munad ja võime värv.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
@@ -2285,8 +2282,6 @@
 {"kind":"ui","en":"How the map is made","t":"Kuidas kaart on koostatud","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Kuidas mängida","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"{name}: kuidas mängida","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"changed"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Kui nõustud, loeb Google Analytics külastusi ja seda, millised funktsioonid on kasutusel. Sinu keele- ja laiendusseaded salvestatakse selles seadmes küpsistesse igal juhul.","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Kui nõustusid küpsistega, loeb Google Analytics, et avasid päeva mõistatuse, iga pakkumise numbri ning seda, kas lahendasid, andsid alla või jagasid. Sellele ei saadeta kunagi linnu nime ega sisestatud teksti.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Lihtsas keeles, inglise keeles. Nimeta kaart, kui küsimus on kindla kaardi kohta.","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Raamatu sõnadega","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Mängus","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
@@ -2320,7 +2315,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Otsitud, kuid ei leitud:","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Madalaim toiduhind","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Suur tänu ette!","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Kas võime sinu külastuse arvestada?","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"More about language support","t":"Lisateave keeletoe kohta","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Kõige rohkem mune","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Kõige rohkem punkte","from":"machine","by":"haiku","run":"2026-12-05-et-01","glossary":1,"mcheck":"ok"}
@@ -2540,7 +2534,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Sinu küsimus nimetab kaarti {card}. Selle leheküljel on üks reeglitõlgendus:","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Sinu küsimus nimetab kaarti {card}. Selle leheküljel on {count} reeglitõlgendust:","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Sinu tulemused","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Sinu tulemusi ja seeriat hoitakse selles brauseris, sõltumata sellest, mida küpsiste kohta vastasid.","from":"machine","by":"haiku","run":"2026-12-05-et-09","glossary":2,"mcheck":"changed"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"igapäevane Wingspani mõistatus","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"tammetõrud","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"kaardile sobivaks kohandatud","from":"machine","by":"haiku","run":"2026-12-08-et-01","glossary":4,"mcheck":"ok"}

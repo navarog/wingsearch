@@ -1,20 +1,26 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, searchBox, openFilters, languageName } from './fixtures'
-import { QUESTION } from './count-lines'
+import { test, expect, tiles, firstPage, searchBox, openFilters, showList, filtersFrame, languageName } from './fixtures'
+import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
+import { group, step, tile, tileState } from './filter-controls'
 import { workbooksAlone } from './workbook-only'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
 // picture of any of those cards. These tests read that flag and hold the site to the state it says:
 //
-// - hidden, the panel has no switch, no room for one, no Tab stop and no word of it, and nothing
+// - hidden, the filters have no switch, no room for one, no Tab stop and no word of it, and nothing
 //   narrows the list to the pack: not a link or a bookmark from before, not Back or Forward to an
 //   entry made while the switch was there, not the words "fan art" typed into the search box. An
 //   address that asks for the filter is put right where it stands, without a new entry.
 // - shown, the switch is back with everything it did: its count, the address, a link, the typed phrase.
 //
 // Only the tests of the state the flag says run; the others are skipped until the flag is changed.
+//
+// The filters stand beside the list in a window from 1080px wide (src/app/search/filters-beside.ts)
+// and in the list's place in a narrower one, where the list is not drawn while they are shown.
+// Their foot stays at the lower edge of what is seen of them: it holds Reset at its right end and,
+// where the filters stand in the list's place, the button that shows the cards before it.
 
 // Twelve birds have "heron" in a name, seven of them in the pack; Osprey has a platform nest.
 const OSPREY = { id: 182, name: 'Osprey' }
@@ -22,8 +28,8 @@ const OSPREY = { id: 182, name: 'Osprey' }
 /** The address without the site's own start: `?nest=bowl`, `card/182?nest=bowl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 
-/** The figures of the stats bar: bonus cards, hummingbirds, birds and the three habitats. */
-const figures = (page: Page) => page.locator('.stats-entry').allTextContents().then(all => all.map(text => text.trim()))
+/** The figures of the six tiles that carry a count: birds, hummingbirds, bonus cards and the three habitats. */
+const figures = (page: Page) => page.locator('.stats-entry .tile-n').allTextContents().then(all => all.map(text => text.trim()))
 
 /** The names on the cards drawn so far, in the order they are drawn. */
 const names = (page: Page) => tiles(page).locator('.title').allTextContents().then(all => all.map(text => text.trim()))
@@ -31,24 +37,30 @@ const names = (page: Page) => tiles(page).locator('.title').allTextContents().th
 /** What a visitor would compare between two windows: the figures and the cards in order. */
 const list = async (page: Page) => ({ figures: await figures(page), names: await names(page) })
 
-const panel = (page: Page) => page.locator('mat-expansion-panel')
 const fanArtSwitch = (page: Page) => page.locator('.fan-art-toggle')
 const reset = (page: Page) => page.getByRole('button', { name: 'Reset all filters' })
-/** The "Bird display" select, which stands between the promo packs and Reset. */
+/** The button at the foot of the filters that hides them and shows the cards, where they stand in the list's place. */
+const showCards = (page: Page) => page.getByRole('button', { name: /^Show \d+ cards?$/ })
+/** Whether the filters stand beside the list in this window. */
+const beside = (page: Page) => page.viewportSize().width >= FILTERS_BESIDE
+/** The "Bird display" select, which ends the form: after the promo packs and the rulings switch, before the foot with Reset. */
 const display = (page: Page) => page.getByRole('combobox', { name: 'Bird display' })
-const expansions = (page: Page) => page.getByRole('combobox', { name: 'Expansions' })
-const lastPack = (page: Page) => page.getByRole('button', { name: 'Birds of U.S.A. promo pack', exact: true })
-// The six promo packs are buttons of the panel, in this order, between the Expansions list and what follows them.
+/** The switch that adds the rulings to the list: the first of what follows the promo packs. */
+const rulings = (page: Page) => page.getByRole('switch', { name: /Official rulings$/ })
+/** The last tile of the expansions, which the promo packs follow. */
+const lastExpansion = (page: Page) => tile(page, 'Americas expansion')
+const lastPack = (page: Page) => tile(page, 'Birds of U.S.A. promo pack')
+// The six promo packs are tiles of the filters, in this order, between the expansions' tiles and what follows them.
 const PACKS = [
   'Additional Asian Avians promo pack', 'British Birds promo pack', 'Birds of Canada promo pack',
   'Birds of Continental Europe promo pack', 'Birds of New Zealand promo pack', 'Birds of U.S.A. promo pack',
 ]
-/** Tab from the Expansions list goes through the six promo packs, one after the other, and stops at nothing else on the way. */
+/** Tab from the last expansion goes through the six promo packs, one after the other, and stops at nothing else on the way. */
 async function tabThroughPacks(page: Page) {
-  await expansions(page).focus()
+  await lastExpansion(page).focus()
   for (const pack of PACKS) {
     await page.keyboard.press('Tab')
-    await expect(page.getByRole('button', { name: pack, exact: true })).toBeFocused()
+    await expect(tile(page, pack)).toBeFocused()
   }
 }
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
@@ -81,61 +93,94 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   test.skip(FAN_ART_FILTER, 'the site has the filter: the tests of the filter shown run instead')
 
   for (const [width, height] of [[320, 568], [390, 844], [768, 1024], [1280, 800], [1920, 1080]]) {
-    test(`has no switch in the open panel, and no room for one, at ${width}px`, async ({ page, isMobile }) => {
+    test(`has no switch in the open filters, and no room for one, at ${width}px`, async ({ page, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
-      // The panel is open, and what stood around the switch is there: the promo packs before it,
-      // the "Bird display" field and Reset after it.
+      const filters = filtersFrame(page)
+      // The filters are open, and what stood around the switch is there: the promo packs and the
+      // rulings switch before it, the "Bird display" field and Reset after it.
       await expect(lastPack(page)).toBeVisible()
+      await expect(rulings(page)).toBeVisible()
       await expect(display(page)).toBeVisible()
       await expect(reset(page)).toBeVisible()
 
       await expect(page.locator('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toHaveCount(0)
       await expect(page.getByText(/fan\s*art/i)).toHaveCount(0)
       await expect(page.getByRole('button', { name: /fan\s*art/i })).toHaveCount(0)
-      // What a screen reader is given of the panel, and what a tooltip or a label could say.
-      expect(await panel(page).ariaSnapshot()).not.toMatch(/fan\s*art|palette/i)
-      expect(await panel(page).evaluate(root => Array.from(root.querySelectorAll('*'))
+      // What a screen reader is given of the filters, and what a tooltip or a label could say.
+      expect(await filters.ariaSnapshot()).not.toMatch(/fan\s*art|palette/i)
+      expect(await filters.evaluate(root => Array.from(root.querySelectorAll('*'))
         .flatMap(el => Array.from(el.attributes).map(attribute => attribute.value)).filter(value => /fan\s*art/i.test(value)))).toEqual([])
-      // The 255 of the switch's count is nowhere in the panel either.
-      await expect(panel(page).getByText('255', { exact: true })).toHaveCount(0)
+      // The 255 of the switch's count is nowhere in the filters either.
+      await expect(filters.getByText('255', { exact: true })).toHaveCount(0)
 
-      // No room: the "Bird display" field follows the promo packs, on their line or right under it,
-      // and Reset follows the field, on its line or right under it, at the panel's right edge.
+      // No room: what follows the promo packs is one more group of the form, as far under the packs
+      // as the packs are under the expansions, and it holds the rulings switch and the "Bird display"
+      // field and nothing else. The field follows the switch, on its line or right under it, and the
+      // foot of the filters follows the group, with Reset in it at the filters' right edge.
+      // The foot stays at the lower edge of what is seen of the filters, over what it follows, until
+      // their end is in sight: the look is taken with the filters scrolled to their end, by
+      // themselves where they stand beside the list and with the page where they stand in the list's place.
+      await filters.evaluate(root => {
+        root.scrollTop = root.scrollHeight
+        root.scrollIntoView({ block: 'end', behavior: 'instant' })
+      })
       const edges = (el: Element) => {
         const { top, bottom, right } = el.getBoundingClientRect()
         return { top, bottom, right }
       }
-      const packs = await lastPack(page).locator('xpath=ancestor::div[1]').evaluate(edges)
+      const sets = await group(page, 'expansions').evaluate(edges)
+      const packs = await page.locator('app-search section.fgroup.packs').evaluate(edges)
+      const last = await filters.locator('.fgroup.more').evaluate(edges)
+      const held = await filters.locator('.fgroup.more').evaluate(more => Array.from(more.children).map(el =>
+        ['switch', 'fan-art-wrapper', 'assetPack-wrapper'].find(name => el.classList.contains(name)) ?? el.className))
+      // What the group keeps between two of its lines: "right under it" is that far and no further.
+      // And what it keeps under its last line, which is all that stands between the field and the foot.
+      const [lines, under] = await filters.locator('.fgroup.more').evaluate(more =>
+        [parseFloat(getComputedStyle(more).rowGap) || 0, parseFloat(getComputedStyle(more).paddingBottom) || 0])
+      const rule = await rulings(page).evaluate(edges)
       const field = await page.locator('.assetPack-wrapper').evaluate(edges)
+      const foot = await filters.locator('.dock').evaluate(edges)
       const button = await reset(page).evaluate(edges)
-      const whole = await panel(page).evaluate(edges)
-      expect(field.top - packs.bottom, 'from the promo packs down to the "Bird display" field').toBeLessThanOrEqual(4.5)
-      expect(field.bottom, 'the "Bird display" field is not above the promo packs').toBeGreaterThan(packs.top)
-      expect(button.top - field.bottom, 'from the "Bird display" field down to Reset').toBeLessThanOrEqual(4.5)
-      expect(button.bottom, 'Reset is not above the "Bird display" field').toBeGreaterThan(field.top)
-      expect(whole.right - button.right, 'from Reset to the panel\'s right edge').toBeGreaterThanOrEqual(20)
-      expect(whole.right - button.right, 'from Reset to the panel\'s right edge').toBeLessThanOrEqual(30)
-      expect(whole.bottom - Math.max(button.bottom, field.bottom), 'from the lower of the two to the panel\'s foot').toBeLessThanOrEqual(20)
+      const whole = await filters.evaluate(edges)
+      expect(whole.bottom, 'the end of the filters is in the window').toBeLessThanOrEqual(height + 0.5)
+      expect(held, 'what follows the promo packs').toEqual(['switch', 'assetPack-wrapper'])
+      expect(last.top - packs.bottom, 'from the promo packs down to what follows them').toBeCloseTo(packs.top - sets.bottom, 0)
+      expect(last.top - packs.bottom, 'what follows the promo packs is not over them').toBeGreaterThanOrEqual(-0.5)
+      expect(lines, 'what the group keeps between two of its lines').toBeLessThanOrEqual(8)
+      expect(field.top - rule.bottom, 'from the rulings switch down to the "Bird display" field').toBeLessThanOrEqual(lines + 0.5)
+      expect(field.bottom, 'the "Bird display" field is not above the rulings switch').toBeGreaterThan(rule.top)
+      expect(under, 'what the group keeps under its last line').toBeLessThanOrEqual(12)
+      expect(last.bottom - field.bottom, 'the "Bird display" field ends the group, but for what the group keeps under its last line')
+        .toBeCloseTo(under, 0)
+      expect(foot.top - last.bottom, 'from what follows the promo packs down to the foot of the filters').toBeLessThanOrEqual(4.5)
+      expect(foot.top - field.bottom, 'the foot of the filters is not over the "Bird display" field').toBeGreaterThanOrEqual(-0.5)
+      expect(button.top, 'Reset is in the foot of the filters').toBeGreaterThanOrEqual(foot.top)
+      expect(button.bottom, 'Reset is in the foot of the filters').toBeLessThanOrEqual(foot.bottom)
+      expect(whole.right - button.right, 'from Reset to the filters\' right edge').toBeGreaterThanOrEqual(10)
+      expect(whole.right - button.right, 'from Reset to the filters\' right edge').toBeLessThanOrEqual(20)
+      expect(whole.bottom - foot.bottom, 'from the foot to the end of the filters').toBeLessThanOrEqual(4)
     })
   }
 
-  // Up to 460px the foot of the panel is a row that wraps, and what shares a line changes with the width:
-  // the "Bird display" field beside the promo packs, or under them where it does not fit there, and Reset
-  // after it. A lone item of that row stands at the left, where Reset stood on some of these widths while
-  // the switch was drawn. Without the switch it ends its line on all of them.
-  test('keeps Reset at the right end of its line at every width up to 460px', async ({ page, isMobile }) => {
+  // Up to 460px of window the end of the form is a row that wraps, and what shares a line changes with
+  // the width: the "Bird display" field beside the rulings switch, or under it where it does not fit
+  // there. Reset stood after the field in such a row, where a lone item stands at the left, and stood
+  // there on some of these widths while the switch was drawn. It stands in the foot of the filters
+  // now, after the button that shows the cards, and ends the foot on all of them.
+  test('keeps Reset at the right end of the foot of the filters at every width up to 460px', async ({ page, isMobile }) => {
     test.skip(!isMobile, 'a phone\'s widths in the phone project')
     // 36 widths: more than the usual time on a busy machine.
     test.setTimeout(120_000)
     await page.setViewportSize({ width: 320, height: 844 })
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
     await expect(reset(page)).toHaveCount(1)
+    await expect(showCards(page)).toHaveCount(1)
     await expect(page.locator('.assetPack-wrapper')).toHaveCount(1)
 
     for (let width = 320; width <= 460; width += 4) {
@@ -144,45 +189,73 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       const row = await reset(page).evaluate(button => {
         button.scrollIntoView({ block: 'center', behavior: 'instant' })
         const { left, right, top, bottom } = button.getBoundingClientRect()
+        const foot = button.closest('.dock')
         return {
-          fromEdge: button.closest('mat-expansion-panel').getBoundingClientRect().right - right,
+          fromEdge: button.closest('aside.filters').getBoundingClientRect().right - right,
+          // Reset is the last thing in the foot, on one line with the button that shows the cards.
+          last: foot.lastElementChild === button,
+          afterShow: left - foot.querySelector('.show-cards').getBoundingClientRect().right,
+          oneLine: Math.abs((top + bottom) / 2 - (r => (r.top + r.bottom) / 2)(foot.querySelector('.show-cards').getBoundingClientRect())),
           // What a press at its middle would land on.
           pressed: button.contains(document.elementFromPoint((left + right) / 2, (top + bottom) / 2)),
           pageWidth: document.documentElement.scrollWidth,
           field: document.querySelector('.assetPack-wrapper')?.getBoundingClientRect().width,
         }
       })
-      expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeGreaterThanOrEqual(20)
-      expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeLessThanOrEqual(30)
+      expect(row.fromEdge, `from Reset to the filters' right edge ${at}`).toBeGreaterThanOrEqual(10)
+      expect(row.fromEdge, `from Reset to the filters' right edge ${at}`).toBeLessThanOrEqual(20)
+      expect(row.last, `Reset ends the foot ${at}`).toBe(true)
+      expect(row.afterShow, `from the button that shows the cards to Reset ${at}`).toBeGreaterThanOrEqual(0)
+      expect(row.oneLine, `Reset and the button that shows the cards are on one line ${at}`).toBeLessThan(1)
       expect(row.pressed, `a press at the middle of Reset lands on it ${at}`).toBe(true)
       expect(row.pageWidth, `the page's width ${at}`).toBeLessThanOrEqual(width)
       // The field keeps its width whatever it stands beside: it does not grow into an empty line.
-      expect(row.field, `the "Bird display" field's width ${at}`).toBeCloseTo(144, 0)
+      expect(row.field, `the "Bird display" field's width ${at}`).toBeCloseTo(176, 0)
     }
   })
 
-  test('leaves Tab from the Expansions list to go through the promo packs and the "Bird display" select to Reset', async ({ page }) => {
+  test('leaves Tab from the last expansion to go through the promo packs, the rulings switch and the "Bird display" select to the foot of the filters, which ends with Reset', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await openFilters(page)
-    await expect(expansions(page)).toHaveCount(1)
+    await expect(lastExpansion(page)).toHaveCount(1)
 
-    // The promo packs are buttons, so they are stops between the two, and the "Bird display" select
-    // is the one stop between the packs and Reset. There is no other.
+    // The promo packs are tiles, so they are stops after the expansions' tiles, and the rulings
+    // switch and the "Bird display" select are the two stops between the packs and the foot of the
+    // filters. There is no other. The foot is Reset, and before it, where the filters stand in the
+    // list's place, the button that shows the cards.
     await expect(display(page)).toHaveCount(1)
     await tabThroughPacks(page)
     await page.keyboard.press('Tab')
+    await expect(rulings(page)).toBeFocused()
+    await page.keyboard.press('Tab')
     await expect(display(page)).toBeFocused()
+    await expect(showCards(page)).toBeVisible({ visible: !beside(page) })
+    if (!beside(page)) {
+      await page.keyboard.press('Tab')
+      await expect(showCards(page)).toBeFocused()
+    }
     await page.keyboard.press('Tab')
     await expect(reset(page)).toBeFocused()
+    // Reset is the last stop of the filters.
+    await page.keyboard.press('Tab')
+    expect(await page.evaluate(() => !!document.activeElement.closest('app-search aside.filters'))).toBe(false)
     await page.keyboard.press('Shift+Tab')
+    await expect(reset(page)).toBeFocused()
+    await page.keyboard.press('Shift+Tab')
+    if (!beside(page)) {
+      await expect(showCards(page)).toBeFocused()
+      await page.keyboard.press('Shift+Tab')
+    }
     await expect(display(page)).toBeFocused()
+    await page.keyboard.press('Shift+Tab')
+    await expect(rulings(page)).toBeFocused()
     for (const pack of [...PACKS].reverse()) {
       await page.keyboard.press('Shift+Tab')
-      await expect(page.getByRole('button', { name: pack, exact: true })).toBeFocused()
+      await expect(tile(page, pack)).toBeFocused()
     }
     await page.keyboard.press('Shift+Tab')
-    await expect(expansions(page)).toBeFocused()
+    await expect(lastExpansion(page)).toBeFocused()
   })
 
   test('is not what a link that asks for it opens: the same list as without it, at the address without it', async ({ page }) => {
@@ -213,9 +286,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     expect(await list(page)).toEqual(plain)
   })
 
-  test('is left out of a long link, and the rest of the view is kept: text, sets, a slider, a nest, the language', async ({ page }) => {
-    // German as its workbook has it: the language is here for the address to carry, and the panel's
-    // buttons are asked for by the names they have without a translation.
+  test('is left out of a long link, and the rest of the view is kept: text, sets, steps of the eggs, a nest, the language', async ({ page }) => {
+    // German as its workbook has it: the language is here for the address to carry, and the filters'
+    // controls are asked for by the names they have without a translation.
     await workbooksAlone(page.context(), 'de')
     const rest = '?find=reiher&nest=bowl,platform&eggs=2-5&expansion=base,european,oceania&promo=&lang=de'
     const without = await shownAt(page, rest)
@@ -228,9 +301,12 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(searchBox(page)).toHaveValue('reiher')
     await expect(languageName(page)).toHaveText('Deutsch')
     await openFilters(page)
-    await expect(page.getByRole('button', { name: 'cavity nest', exact: true })).toHaveCount(1)
-    expect(await page.getByRole('button', { name: 'cavity nest', exact: true }).evaluate(button => !!button.closest('.inactive'))).toBe(true)
-    expect(await page.getByRole('button', { name: 'bowl nest', exact: true }).evaluate(button => !!button.closest('.inactive'))).toBe(false)
+    await expect(tile(page, 'cavity nest')).toHaveCount(1)
+    expect(await tileState(tile(page, 'cavity nest')), 'the cavity nest, which the link does not name').toBe(0)
+    expect(await tileState(tile(page, 'bowl nest')), 'the bowl nest, which the link names').toBe(1)
+    // The eggs of the link are the steps from 2 to 5.
+    expect(await Promise.all([0, 1, 2, 3, 4, 5, 6].map(n => step(page, 'eggs', n).getAttribute('aria-pressed'))))
+      .toEqual(['false', 'false', 'true', 'true', 'true', 'true', 'false'])
     // The link's language and sets are the link's: nothing of them is stored.
     expect((await page.context().cookies()).map(cookie => cookie.name).filter(name => /^(language|expansion\.)/.test(name))).toEqual([])
   })
@@ -246,7 +322,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
     await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
-    const close = page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true })
+    const close = page.getByRole('dialog').getByRole('button', { name: 'Back', exact: true })
     await expect(close).toHaveCount(1)
     await close.click()
     await settled(page, '?nest=platform')
@@ -256,7 +332,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   test('is not brought back by Back or Forward to an entry made while the site had the switch', async ({ page }) => {
     const herons = await shownAt(page, '?find=heron')
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     const plain = await list(page)
 
     // An entry as the switch made it, in this tab's history: what a visitor has who pressed the
@@ -275,6 +351,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     const narrowed = await list(page)
     expect(narrowed.figures).not.toEqual(plain.figures)
     const all = await entries(page)
+    // Hiding the filters where they stand in the list's place is no entry of the history.
+    await showList(page)
+    expect(await entries(page)).toBe(all)
 
     // Back to the entry of the filter alone: everything, at the plain address.
     await page.goBack()
@@ -301,7 +380,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   for (const typed of ['fan art', 'fan art pack', 'Fan Art Pack']) {
     test(`is not what "${typed}" typed into the search box asks for: the words are searched as words`, async ({ page }) => {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await searchBox(page).fill(typed)
       await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(typed)}`)
 
@@ -318,14 +397,14 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await expect(tiles(page)).toHaveCount(0)
       await expect(chips(page)).toHaveCount(0)
       await searchBox(page).fill('')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       expect(address(page)).toBe('')
     })
   }
 
   test('is not one of the filters a sentence is read as: "wetland fan art" is the wetland birds with "art" in a name', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await searchBox(page).fill('wetland fan art')
 
     await expect(chip(page, 'Wetland')).toHaveCount(1)
@@ -335,7 +414,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     expect((await names(page)).sort()).toEqual(['Plumbeous Redstart', 'Purple Gallinule', 'Purple Martin', 'Sand Martin', 'Turkey Vulture'])
   })
 
-  test('is not there for Reset to clear, and the counts in the panel\'s header are those of the list without it', async ({ page }) => {
+  test('is not there for Reset to clear, and the counts at the head of the filters are those of the list without it', async ({ page }) => {
     const plain = await shownAt(page, '')
     const without = await shownAt(page, '?find=heron&nest=platform')
     expect(without.figures).not.toEqual(plain.figures)
@@ -347,31 +426,33 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await openFilters(page)
     await expect(reset(page)).toHaveCount(1)
     await reset(page).click()
-    await settled(page, '')
+    await expect.poll(() => address(page)).toBe('')
     await expect.poll(() => figures(page)).toEqual(plain.figures)
+    await showList(page)
+    await settled(page, '')
     expect(await list(page)).toEqual(plain)
     await expect(searchBox(page)).toHaveValue('')
   })
 
-  // The "Bird display" field and Reset stand where the switch's row was. On a first visit the
-  // cookie question is under the panel: each control of the panel's foot still takes a press at
+  // The "Bird display" field stands where the switch would stand before it, and Reset in the foot of
+  // the filters after it. On a first visit each control of the end of the filters takes a press at
   // its middle, at the two usual sizes and at a width between them.
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     const size = `${width}x${height}`
-    test(`leaves the foot of the open panel to its own presses on a first visit, at ${size}`, async ({ page, context, isMobile }) => {
+    test(`leaves the end of the open filters to its own presses on a first visit, at ${size}`, async ({ page, context, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
       await context.clearCookies()
       await page.setViewportSize({ width, height })
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
       const pressed = await page.evaluate(() => {
-        const controls = Array.from(document.querySelectorAll('mat-expansion-panel .flex-column.justify-end .pointer, '
-          + 'mat-expansion-panel .flex-column.justify-end mat-form-field, mat-expansion-panel .ngx-slider-pointer, '
-          + 'mat-expansion-panel button[aria-label="Reset all filters"]'))
+        const filters = 'app-search aside.filters'
+        const controls = Array.from(document.querySelectorAll(['button.step', 'button.pill', 'app-filter-range input',
+          'section[aria-labelledby="fg-beak"] button.tile', 'section[aria-labelledby="fg-expansions"] button.tile', 'section.packs button.tile',
+          '.fgroup.more .switch', '.fgroup.more mat-form-field', 'button[aria-label="Reset all filters"]'].map(each => `${filters} ${each}`).join(', ')))
         const missed: string[] = []
         for (const el of controls) {
           el.scrollIntoView({ block: 'nearest', behavior: 'instant' })
@@ -384,12 +465,13 @@ test.describe('hidden, the Fan Art Pack filter', () => {
         }
         return { tried: controls.length, missed }
       })
-      // The rulings switch, two beaks, the expansions, six promo packs, the "Bird display" field,
-      // eight slider handles and Reset. The language's button stands between the beaks and the
-      // expansions and is not one of these: e2e/language-picker.spec.ts presses it on a first visit.
-      expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
+      // The steps of the eggs and of the food cost, the fields and the pills of the two typed ranges,
+      // three beaks, five expansions, six promo packs, the rulings switch, the "Bird display" field
+      // and Reset. The language's button stands between the bonus cards and the expansions and is
+      // not one of these: e2e/language-picker.spec.ts presses it on a first visit.
+      // Eleven steps, eleven pills and the flightless birds' button, four fields, fourteen tiles, the switch, the field and Reset.
+      expect(pressed.tried, 'controls pressed').toBe(44)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
   }
 })
@@ -397,10 +479,10 @@ test.describe('hidden, the Fan Art Pack filter', () => {
 test.describe('shown, the Fan Art Pack filter', () => {
   test.skip(!FAN_ART_FILTER, 'the filter is hidden (src/app/store/fan-art-filter.ts): the tests of the hidden filter run instead')
 
-  test('is a switch in the open panel, between the promo packs and the "Bird display" field, with the count of the birds that have a Fan Art card',
+  test('is a switch in the open filters, between the promo packs and the "Bird display" field, with the count of the birds that have a Fan Art card',
     async ({ page }) => {
       await page.goto('./')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page)).toHaveCount(firstPage(page))
       await openFilters(page)
 
       await expect(fanArtSwitch(page)).toBeVisible()
@@ -408,13 +490,20 @@ test.describe('shown, the Fan Art Pack filter', () => {
       await expect(page.locator('.fan-art-count')).toHaveText('255')
       await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'false')
 
-      // Tab from the Expansions list goes through the promo packs to the switch, and from there
-      // through the "Bird display" select to Reset.
+      // Tab from the last expansion goes through the promo packs and the rulings switch to the
+      // switch, and from there through the "Bird display" select to the foot of the filters: Reset,
+      // and before it, where the filters stand in the list's place, the button that shows the cards.
       await tabThroughPacks(page)
+      await page.keyboard.press('Tab')
+      await expect(rulings(page)).toBeFocused()
       await page.keyboard.press('Tab')
       await expect(fanArtSwitch(page)).toBeFocused()
       await page.keyboard.press('Tab')
       await expect(display(page)).toBeFocused()
+      if (!beside(page)) {
+        await page.keyboard.press('Tab')
+        await expect(showCards(page)).toBeFocused()
+      }
       await page.keyboard.press('Tab')
       await expect(reset(page)).toBeFocused()
     })
@@ -424,13 +513,13 @@ test.describe('shown, the Fan Art Pack filter', () => {
     await openFilters(page)
     await expect(fanArtSwitch(page)).toHaveCount(1)
     await fanArtSwitch(page).click()
-    await settled(page, '?fanart=on')
+    await expect.poll(() => address(page)).toBe('?fanart=on')
     await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'true')
-    await expect.poll(() => figures(page).then(all => all[2])).toBe('255')
+    await expect.poll(() => figures(page).then(all => all[0])).toBe('255')
     const narrowed = await figures(page)
     expect(narrowed).not.toEqual(plain.figures)
-    // Bonus cards pass, hummingbirds do not, and the birds are the pack's 255.
-    expect(narrowed.slice(0, 3)).toEqual([plain.figures[0], '0', '255'])
+    // The birds are the pack's 255, hummingbirds do not pass, and bonus cards do.
+    expect(narrowed.slice(0, 3)).toEqual(['255', '0', plain.figures[2]])
 
     // A link opens the same, and Reset clears the filter.
     await page.reload()
@@ -440,18 +529,20 @@ test.describe('shown, the Fan Art Pack filter', () => {
     await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'true')
     await expect(reset(page)).toHaveCount(1)
     await reset(page).click()
-    await settled(page, '')
+    await expect.poll(() => address(page)).toBe('')
     await expect.poll(() => figures(page)).toEqual(plain.figures)
     await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'false')
+    await showList(page)
+    await settled(page, '')
   })
 
   test('is what "fan art" typed into the search box asks for, under a chip that can be removed', async ({ page }) => {
     await page.goto('./')
-    await expect(tiles(page)).toHaveCount(18)
+    await expect(tiles(page)).toHaveCount(firstPage(page))
     await searchBox(page).fill('fan art')
 
     await expect(chip(page, 'Fan Art Pack')).toHaveCount(1)
-    await expect.poll(() => figures(page).then(all => all[2])).toBe('255')
+    await expect.poll(() => figures(page).then(all => all[0])).toBe('255')
     await chip(page, 'Fan Art Pack').click()
     await expect(chips(page)).toHaveCount(0)
     await expect(tiles(page)).toHaveCount(0)

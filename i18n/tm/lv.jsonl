@@ -2034,7 +2034,6 @@
 {"kind":"ui","en":"About this map","t":"Par šo karti","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Par šo tekstu","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Par šo tulkojumu","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Piekrītu","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Pielāgots (izgriezts pēc kartes izmēra) no {author} skenējuma saskaņā ar {licence}.","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Papildu Āzijas putni","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Papildu saistītie oficiālie skaidrojumi","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
@@ -2092,7 +2091,6 @@
 {"kind":"ui","en":"Conservation","t":"Aizsardzība","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinenta norāde","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Palīdzi tulkot savā valodā","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Cookie settings","t":"Sīkdatņu iestatījumi","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Nokopēts. Ielīmē, kur vien vēlies.","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nevarēja nokopēt. Atlasi tekstu zemāk un nokopē to.","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Putnu skaits kopā","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
@@ -2100,7 +2098,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Kolibri skaits kopā","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Veidojis ar 🖤 {name}","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritiski apdraudēta: Sarkanā saraksta nosaukums sugai ar ārkārtīgi augstu risku izmirt savvaļā.","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Noraidīt","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Zīmējis Robijs ar {name} palīdzību","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Katrs stabiņš ir garums no grāmatas, attēlots uz vienas mērlatas.","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Katrs minējums saņem septiņas plāksnītes, kas to salīdzina ar šodienas putnu: dzīvotni, barību, ligzdu, spārnu plētumu, punktus, olas un spējas krāsu.","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
@@ -2163,8 +2160,6 @@
 {"kind":"ui","en":"How the map is made","t":"Kā veidota karte","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Kā spēlēt","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Kā spēlēt {name}","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Ja piekrīti, Google Analytics skaita apmeklējumus un to, kuras funkcijas tiek izmantotas. Tavas valodas un paplašinājumu iestatījumi neatkarīgi no izvēles tiek saglabāti šajā ierīcē sīkdatnēs.","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Ja esi piekritis sīkdatnēm, Google Analytics skaita, ka tu atvēri šodienas uzdevumu, katra minējuma numuru un to, vai tu to atrisināji, padevies vai ar to dalījies. Tam nekad netiek nosūtīts ne putna nosaukums, ne nekas no tā, ko tu ievadīji.","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Vienkāršos vārdos, angliski. Ja jautājums par kādu kārti, nosauc to.","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the book’s words","t":"Grāmatas vārdos","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Spēlē","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
@@ -2198,7 +2193,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Meklēts, bet nav atrasts:","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Zemākā barības cena","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Liels paldies iepriekš!","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Vai varam ieskaitīt tavu apmeklējumu?","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"More about language support","t":"Vairāk par valodas atbalstu","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Visvairāk olu","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Visvairāk punktu","from":"machine","by":"haiku","run":"2026-12-05-lv-01","glossary":1,"mcheck":"ok"}
@@ -2418,7 +2412,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Tavā jautājumā minēta kārts {card}. Tās lapā ir viens oficiālais skaidrojums:","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Tavā jautājumā minēta kārts {card}. Tās lapā ir {count} oficiālie skaidrojumi:","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Your results","t":"Tavi rezultāti","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Tavi rezultāti un sērija tiek glabāti šajā pārlūkprogrammā neatkarīgi no tā, ko atbildēji par sīkdatnēm.","from":"machine","by":"haiku","run":"2026-12-05-lv-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"ikdienas Wingspan mīkla","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"ozolzīles","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"pielāgots kartei","from":"machine","by":"haiku","run":"2026-12-08-lv-01","glossary":3,"mcheck":"ok"}

@@ -1,0 +1,1139 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stocky heron with a buff-brown back. In flight its look is transformed: it seems very white, because of the colour of its wings.",
+   "key_sha256": "7af32b97a4614b2c0653164baac649f254e65960c752b2160aa83a9fb6f0dbd3",
+   "note": "Grounds say 'a stocky species with... buff-brown back' and 'Its appearance is […]'. The line keeps both.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 44–47 cm",
+   "key_sha256": "436d4c69ebc058be951c3d512e29c6f8fbf5c43fea90718373be028b94d35b60",
+   "note": "The sentence gives '44–47 cm... long' as the bird's length. The figure, unit and span match.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 80–92 cm",
+   "key_sha256": "2f960d4ec0ca89e1556922341e6de2986b76833070eb7f3d8e6f204a95dc32f2",
+   "note": "The sentence gives '80–92 cm... wingspan'. The line gives the same figure as the spread wings.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book goes through the colours of an adult in breeding plumage, with buff on the head, the neck and the wing-coverts, and closes with the words:",
+   "key_sha256": "920974a4a9cfe7bff90e03c7ae0dca6641c1ce4c2b9c287a22ea32aa60cf5777",
+   "note": "The 1899 Saunders passage gives 'head and hind neck pale buff', 'sides and front of the neck warm buff' and 'wing-coverts pale buff' for the 'adult in breeding-plumage'. The book's kind and year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "body",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body alone: 20–23 cm",
+   "key_sha256": "facddda67808a8bb46b360faa8eeb5a40ee0975675d50d9d8c314335e105875d",
+   "note": "The sentence says 'of which the […]'. The figure matches and is said of the body.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults have long feathers on the neck in summer.",
+   "key_sha256": "faf7517f5e23bf0266d1c444edab8b1a221fa4f0c0921a02c286b51ed07cbb29",
+   "note": "The line restates 'In summer, adults […].'",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book counts eight or nine long plumes on the back of a breeding adult’s head, pure white in the middle and edged with black.",
+   "key_sha256": "0765254e47f9b32684a4d504ca271443c82dcc6e53bfb49f0dcc5d82f067f69a",
+   "note": "The book says 'the occiput furnished with eight or nine long lanceolate plumes, which are pure white in the centre and margined with black'. The occiput is the back of the head, and the passage is of the breeding adult in an 1899 book.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a short neck and a bill that is short and thick.",
+   "key_sha256": "7c0c7ed554d8b596d26f6de003ed7c09d3eabef35e048bfc4aa9f6bb53d912b6",
+   "note": "The line restates 'a short neck […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1899 book the breeding adult’s bill is cobalt-blue at the base and black at the point, its irises are yellow and its legs yellowish-pink.",
+   "key_sha256": "868da97d1abcbcb668a6ba52512132a9304f22f27775ccf7d2ba2cd2af543cee",
+   "note": "The book says 'bill cobalt-blue at the base, black at the point', 'irides yellow' and 'legs yellowish-pink' of the adult in breeding-plumage, 1899.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in warm countries, in wetlands that are marshy.",
+   "key_sha256": "d0c4f78e78524b42bed4dd25c7ac95b8bb020460c6322f5a6e3a756d368bec64",
+   "note": "The line restates 'breeding habitat is […]'.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds are places with fresh water.",
+   "key_sha256": "ba470c52736d8c74d76c6a769dab3822b8f5f29439007745ef3f2195f7742527",
+   "note": "The grounds say it 'uses freshwater localities […]'. The line only leaves out the places.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book places its nests in flooded marshes.",
+   "key_sha256": "e6c428191e6271274234b0e2f76cb74f985264ee4da9937263a44aab036177cd",
+   "note": "The 1899 Saunders manual says it builds its nest 'on bushes or trees in flooded marshes'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, frogs and fish are its food.",
+   "key_sha256": "f6dbbe5bae0335c98eae5536b29b9b84fa3c92cb57c458d6da940c31c65681e8",
+   "note": "The grounds say 'They feed on […]'. The line has the same three foods in another order.",
+   "rests_on": [
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its food is largely water-beetles and other insects, small crabs, molluscs, frogs and minute fish, and occasionally small mammals.",
+   "key_sha256": "c8b0c3a682915c3c9c1d0090a6bf61fc13685616d148262861c0b673f3f0eb1c",
+   "note": "The book says the food 'consists largely of water-beetles and other insects, small crabs, molluscs, frogs, minute fish, and occasionally small mammals'. The line keeps both 'largely' and 'occasionally'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "654ae49461c5a7fda27f5b16bbd1b8a05de01e481d9b6420a689d3e5b08cd057",
+   "note": "The grounds say 'Three to four […]', which matches 3–4 eggs.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in small colonies, which it often shares with wading birds of other kinds. A nest is usually a platform made of sticks, in a tree or a shrub.",
+   "key_sha256": "8a62a7a3457a1c7278518313ba6db5554770951cd7733f6fa74c5931c602face",
+   "note": "The grounds say 'nest in small […]'. The line keeps both 'often' and 'usually'.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: a slight nest of sticks on bushes or trees, built in colonies along with other birds of its family.",
+   "key_sha256": "ea177e1f4e4bce9de1d8e69fbf398588e453414a005e6373adeef70a1e55f6e1",
+   "note": "The book says 'breeds in colonies, in company with other members of the family; building a slight nest of sticks, on bushes or trees'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as greenish-blue and gives their measurements as 1·5 by 1·1 inches.",
+   "key_sha256": "29cd955317a43641db41bf9ff3e62a3eb7fd1c0e1356848d8f860d9aeef398de",
+   "note": "The book says the eggs 'are greenish-blue' and gives 'measurements 1·5 by 1·1 in.' The line leaving out the 4–6 count is not a fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that they are smaller and darker than the eggs of the Buff-backed Heron.",
+   "key_sha256": "1ce805caf69a5568a477889c02b35c3a7574d45ff615ea403a6ef20fc28134e5",
+   "note": "The book says the eggs are 'smaller and darker than those of the Buff-backed Heron'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it somewhat inactive: it passes the greater part of the day in one position, its head drawn in between its shoulders like a Bittern’s.",
+   "key_sha256": "995ea9e0474d0cd81fe341737c53b64dbb8133695dc03e832e591c5b4d642f4e",
+   "note": "The book says it is 'somewhat inactive, passing the greater portion of the day in one position, the head being drawn in between the shoulders like that of a Bittern'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is usually very silent, though occasionally it utters a harsh call, which the book writes “rarr”.",
+   "key_sha256": "9ca7977043f82bf42bbce1c8fa7e6ec17d4a72aae56995acb5ba603faee6d1a7",
+   "note": "The 1899 book says \"usually very silent, but occasionally utters a harsh rarr\". The line keeps both hedges.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that where it breeds it is very ready to fight other birds of its own genus.",
+   "key_sha256": "cf5268da378f8ebf2c7b586fee394e61e8bc33a2fad8cc8f2402c191cc6316e2",
+   "note": "The book says \"In its breeding-haunts this species is very pugnacious towards its congeners\". Congeners are birds of the same genus, and \"very ready to fight\" is a fair plain rendering of \"very pugnacious\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern Europe and Africa are filled whole, though the book sets limits: it speaks of Europe south of the Alpine ranges, and of Africa as far south as Namaqua Land, the Transvaal and Natal. North Africa is drawn as the map’s Northern Africa. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "5df8541c05e45523296dcdf1012a6a4508c7068251d463010797e2cf8e8dc1c5",
+   "note": "The legend shows Lives for Southern Europe, Africa and Madagascar and All year for Northern Africa. The list \"Named in the book, not drawn\" holds the Alpine limit and \"as far south as Namaqua Land, the Transvaal and Natal\", so the line describes the map as the grounds give it.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the Greater Middle East and in southern Europe. Its origins are in the Old World.",
+   "key_sha256": "701287dbee28f5fbd6f54f30f2f86b8696d2e88e55c2d18aca39d8603fdd648c",
+   "note": "The source says \"It is of […]\". The line only rephrases this.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant: it winters in Africa. From its breeding grounds it later flies south, to the region of Africa below the Sahara.",
+   "key_sha256": "91d87b57d44fa5ea58ae05e1c2e7cf05a524542b0032e15d3e36f23a243ed338",
+   "note": "The sources say \"is a migrant […]\" and \"uses freshwater localities […]\". The line says nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book finds it generally spread through central and southern Europe, south of the Alpine ranges, from spring to autumn. In North Africa the book calls it resident.",
+   "key_sha256": "5957ec5bfdca77dd96ac55b7f145ff5ab1d3a65928d6bf914ba76a6e0f595ea9",
+   "note": "The book says \"generally distributed in suitable localities throughout Central and Southern Europe\". By dropping \"in suitable localities\", the line can be read as saying the bird is spread everywhere there. The North Africa part, \"resident in North Africa\", is carried.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North of the lands where it breeds it is rare.",
+   "key_sha256": "69ba977db9c5c9d99a1ce7b894d1b7facbc509784af1943062da874ee82e1ca5",
+   "note": "The source says \"It is rare […]\". The line matches.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France.",
+   "key_sha256": "f4dde13ac1f9e3feba84936049517880e633c8f4a4600eea15c84df173d5eeaf",
+   "note": "The book says \"only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France\". The line gives exactly that list.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it not uncommon in the valley of the Loire, and numerous in North Africa.",
+   "key_sha256": "9a90eee7e8e032074b32be2d37226f21fd4cd7e0b99e70f1623392aab21c27b4",
+   "note": "The book says \"not uncommon in the valley of the Loire\" and \"numerous and resident in North Africa\". Both parts of the line are carried.",
+   "rests_on": [
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of one bird that had an entire shrew in its crop.",
+   "key_sha256": "7054d2c40db61a81d3dcd2aced8a052491c29e6cd6f87054df8c439d54a102cd",
+   "note": "The book says \"an entire shrew having been found in the crop of one examined by the late Mr. Rodd\". The line tells the same single case.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stray birds of this species have been recorded on the islands of Fernando de Noronha and, more rarely, on South America’s mainland.",
+   "key_sha256": "e73de7d2d3365c08bb50b7ed26d58ef52e271358016fbb680f2665c1c7aeeae7",
+   "note": "Grounds: \"recorded in Fernando […]\". The line's \"stray birds\" is a plain word for vagrant, and the hedge \"more rarely\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a host to Ardeirhynchus spiralis, a parasite that lives in the gut.",
+   "key_sha256": "8740770ee024efc5ae9843d4591005c9fca1a02d515f4bd84036b5b617563a76",
+   "note": "Grounds: \"a host of […]\". \"Lives in the gut\" is a plainer word for intestinal.",
+   "rests_on": [
+    "wp:Behaviour/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name “squacco” came by way of Francis Willughby. About 1672 he quoted “sguacco”, a local name from Italy.",
+   "key_sha256": "7a3c2af9b575aecc1d8d61c77b1f32cb55b0185c57e2195f54ce4d3a7a518bb2",
+   "note": "Grounds: \"comes via Francis […]\". The line keeps the hedge \"c.\" as \"About\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Hill gave it the spelling used now, in 1752.",
+   "key_sha256": "78dec39868ff19d03557c3a878a804204aff5a7bc2d00c47c4ceeec83d36fe86",
+   "note": "Grounds: \"The current spelling […].\"",
+   "rests_on": [
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The scientific name is built from Latin and Greek. Ardeola is Latin for a small heron; ralloides joins rallus, the Latin for a rail, to a Greek ending that means “resembling”.",
+   "key_sha256": "43972483541509f5209243620b7395b8cd39504df98eb8579d37c1381dcef43f",
+   "note": "Grounds: \"Latin ardeola, a […]'\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1899 book its scientific name is Ardea ralloídes; today it is Ardeola ralloides.",
+   "key_sha256": "00cdc398475af1626e25ebfccadc738a72d478fba55fffca5e683cc8142caeed",
+   "note": "Saunders 1899, p. 377 has \"Ardea ralloídes, Scopoli\", and the Wikipedia lead gives \"Ardeola ralloides\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Squacco heron”, the revision of 15 November 2026: no sentence speaks of either; one names a parasite of the gut and says nothing of harm. Wikidata, item Q191394, as it stood on 13 November 2026: the status alone. Saunders, 1899, pp. 377–378: nothing on either.",
+   "key_sha256": "28106f01228e64e8e10276137a53a07375fa1ccdda2394b558fedf5536b6fdc5",
+   "note": "No sentence or list entry speaks of a threat or a trend; the box has only \"Least Concern (IUCN 3.1)\", which is a status. The parasite sentence names no harm, Wikidata has only the IUCN status on this point, and the Saunders passages speak of neither."
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spread wings are much wider than the bird is long.",
+   "key_sha256": "075e6aaa391433ee43ca852e02cf24dec712de9d1311e380dcf42e7a973a9cb2",
+   "note": "The wingspan is \"80–92 cm\" and the length is \"44–47 cm\", so the wings are nearly twice the length; \"much wider\" holds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old book’s measures are 20 inches for the length and 9 inches for the wing, turned into centimetres here. Its length is greater than Wikipedia’s.",
+   "key_sha256": "e533e17f98539591371208427ba4f4e9972e21a5fe28b10961b01599aff5efee",
+   "note": "The book has \"Length 20 in.; wing 9 in.\", which makes 50.8 cm and 22.9 cm. 50.8 cm is greater than Wikipedia's 44–47 cm.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "number1",
+    "wp:lead/p1/s1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three are an 1899 book’s words.",
+   "key_sha256": "3eaee82485126e8c6e371e3454bfdbb7d6243a15899fa83aecdbb5585bced1a6",
+   "note": "The book's food passage names \"water-beetles and other insects, small crabs, ... frogs\", so all three are its words. The picture under insects is a scarab beetle, which the reader held to be a stand-in, as the line says.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France”, and the map does not draw it: the book has it in these lands only as a straggler, and a straggler’s land is not filled.",
+   "key_sha256": "8baa80d7d767313cd30908d4920c99f047d58e3846d772ce21632825fd06f5dc",
+   "note": "The book says the bird is \"only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France\". The line rightly calls these straggler lands, which the rule does not fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valley of the Loire, where I believe it breeds”, and the map does not draw it: the valley of a river, which is no area of the map’s set; and the book only believes that it breeds there.",
+   "key_sha256": "1f591ace0e17e535e9d5ab1445bfda557b8c80d25fefc8275cdebbc9daf7f268",
+   "note": "The book says \"not uncommon in the valley of the Loire, where I believe it breeds\". That is a river valley, and the breeding is hedged with \"I believe\"; the line keeps both points.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South of that line and of the Alpine ranges”, and the map does not draw it: a direction, told by a line and by a range of mountains; not a land.",
+   "key_sha256": "8a366d80ca42d18698ca2929bb765b7812a5d5a3816be33201a0d33413e7af28",
+   "note": "\"South of that line and of the Alpine ranges\" is a direction set by a line and a mountain range, not a land, as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Central and Southern Europe”, and the map does not draw it: of these words only Southern Europe is an area of the map’s set, and it is drawn; no area is named Central Europe.",
+   "key_sha256": "387234dd12c49ac2e73cee77405760250003686a4737da0338823fd0a6be4282",
+   "note": "The map lists Southern Europe under \"Lives\", and no area of the set is named Central Europe. The line's account of \"Central and Southern Europe\" matches the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From the Canaries”, and the map does not draw it: a starting point (“From …”): one end of the stretch where the book finds the bird, not a place of its own.",
+   "key_sha256": "e359bbc1d7bff79eb85f7382da8ec1ec0269794d01091142c480ddcec3134dc3",
+   "note": "\"From the Canaries we find it numerous and resident in North Africa\" uses the Canaries as the starting end of a stretch. The line describes this correctly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Namaqua Land, the Transvaal and Natal”, and the map does not draw it: a limit (“as far south as”): the three names are the southern ends of its range, not places of their own.",
+   "key_sha256": "7d4a6bdd0bbebc451a518c236e3a62125b3e7bcf80ae9244e71a817fd1c41419",
+   "note": "\"as far south as Namaqua Land, the Transvaal and Natal\" is a limit of the range, and the line treats it as one.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Persia appears to be its eastern limit in Asia”, and the map does not draw it: a limit: the book names the land only as the eastern end of the range, and with “appears to be”.",
+   "key_sha256": "e8ae2034049b3c5fba1195eeb249e7253607a3605859bcaaa688949c522a5fbf",
+   "note": "\"Persia appears to be its eastern limit in Asia\" is a limit, and the line keeps the hedge \"appears to be\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899: Southern Europe, Africa and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. The Greater Middle East, which the first line names, is not drawn.",
+   "key_sha256": "b269bba74c169b0d3458395f9e3132973de5eb469414087514028aa6ad580b51",
+   "note": "The fills match the map summary (Lives: Southern Europe, Africa, Madagascar; All year: Northern Africa). The Wikipedia sentences say \"breeding in southern […]\" and \"wintering in Africa\", and the Greater […] is indeed not drawn.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Spain, Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal, San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “generally distributed in suitable localities throughout Central and Southern Europe, from spring to autumn”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a5e73112cfb3630b56ed624bf955a32089fd994fc43f4c43390e47d7c36caff",
+   "note": "The book says the bird is \"generally distributed in suitable localities throughout Central and Southern Europe, from spring to autumn\", so it is found in Southern Europe and \"Lives\" fits. The book means only suitable localities, and only from spring to autumn, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “it inhabits that vast continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c436e4b5e1205156c6645585771dda3403f797f978ec66c6a0c5890f02e1839e",
+   "note": "\"it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal\" covers mainland Africa. It is unclear whether those words cover the islands the area holds (Cape Verde, Madeira, Comoros, Mayotte, São Tomé and Príncipe). Madagascar is named only as a place where Newton \"obtained it\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “obtained it in Madagascar”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "625bfa05efcb71bba313f4cf6145abeaea84e0c056c95afb398c5d3170fbfa3c",
+   "note": "The book says Newton \"obtained it in Madagascar\". This names the area and says the bird was found there, which carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “All year”, for these words of the book: “numerous and resident in North Africa—including Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "25f7b233677961f9d96d2fa5c709bd9ee73ed36de1dfa4c11485ec531b40eb90",
+   "note": "The book says \"numerous and resident in North Africa—including Egypt\". This names the area by the same name and says the bird stays all year. That it may mean only part of the area (perhaps not Sudan) is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very white in flight",
+   "key_sha256": "d2746736367d53b7364853e96325f53e722a54b3e3ec97396d3b11a5cacff3f6",
+   "note": "The grounds say \"in flight, when […]\", which carries the title.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of an adult",
+   "key_sha256": "6108d63a8321cd3254529fa74d6b6623a037711c99901ad052d45bb9ca56681f",
+   "note": "Wikidata gives \"mass: 288 gram\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ff51144e1b56369d46e745aac358cf5d98ecc60fa69470737f996f0c9cb50142",
+   "note": "The 288 g figure is Wikidata's statement, as the grounds show.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0b4e946ae55334ed1cd5fa7b9c9b47715c210edafb2e788a14cba6c3eded9a8e",
+   "note": "The sentence says \"44–47 cm ... long\", which is the bird's length.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in an 1899 book",
+   "key_sha256": "a5160cb1bc2a26cfa6cb9d5c7b1562e4605c5b80af12b27ca37fcee88e3c3eec",
+   "note": "The 1899 book (Saunders) gives \"Length 20 in\", and 20 in is 50.8 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The body alone",
+   "key_sha256": "0ac9f99a97d95507a5a42153c3d7c4c54159f6f89dc2f69f599981ad2c04ad0d",
+   "note": "The sentence says \"of which the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing in an 1899 book",
+   "key_sha256": "d7efac9737d129f14f33f4f269044fe896cdd31b3125df05ec8a9152e0191546",
+   "note": "The 1899 book gives \"wing 9 in\", which is about 22.9 cm. It is the wing, not the wingspan, as the label says.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "97d4981631e00ae094618a171fa85c408ed0428029aa018669b3b16258e8391e",
+   "note": "The part holds the length, body, weight, wing and descriptions of plumes, neck, bill and colours, so \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P2067:2",
+    "number1",
+    "number2",
+    "wp:Behaviour/p2/s2",
+    "look1",
+    "wp:Behaviour/p2/s1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "0a9533fcf68a722fe2bc5d67e0c6648650d7069759acd4be5aad2d78d7dd49dc",
+   "note": "The words under it, \"The 4–6 eggs are greenish-blue\", come from Howard Saunders, An Illustrated Manual of British Birds, 1899, so the label names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label claims only what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "38a8f69dd94afafd679edd7ae9cb7d107fa5b30567c23bf125ca5f1f84d7aa40",
+   "note": "The lines under it speak of habits (\"somewhat inactive\", \"very pugnacious towards its congeners\") and voice (\"usually very silent, but occasionally utters a harsh rarr\"), which the title \"Behaviour and voice\" covers without claiming more.",
+   "rests_on": [
+    "habits1",
+    "voice1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The rest of Africa is not drawn, but for Madagascar, though the book says the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "9d9fcfc6e3357095062416f14eb409191426469febf9fe7e01bac87d17bafdea",
+   "note": "The map lists \"Lives: Southern Europe, Madagascar. All year: Northern Africa.\" The book says the bird is \"generally distributed … throughout Central and Southern Europe\" south \"of the Alpine ranges\" and \"inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal.\" The \"Named in the book, not drawn\" list bears out the last sentence.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book finds it generally spread, in places that suit it, through central and southern Europe south of the Alpine ranges, from spring to autumn. In North Africa the book calls it resident.",
+   "key_sha256": "ffa6405b48cbf5de7260a47660a218b3eb818545a2b76b9151e5b5cb8cc0bdfe",
+   "note": "The 1899 Saunders book says \"South of that line and of the Alpine ranges, it is generally distributed in suitable localities throughout Central and Southern Europe, from spring to autumn\" and \"numerous and resident in North Africa.\" The line keeps both points.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “it inhabits that vast continent”, and the map does not draw it: the book does not name the continent here, and the map’s only area for it, Africa, holds far islands (Madeira and Cape Verde among them) that the words “that vast continent” do not cover.",
+   "key_sha256": "4567227845858e338f57456625e859d9ba67082714ec5c9ee88d31915efc9098",
+   "note": "Nothing in the grounds says what the map's Africa area holds, so the claim that it includes Madeira and Cape Verde cannot be checked. Also, \"that vast continent\" refers back to Africa after \"North Africa\", so saying the book does not name the continent is open to question.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. Of Africa only Northern Africa and Madagascar are drawn. The Greater Middle East, which the first line names, is not drawn at all.",
+   "key_sha256": "5081c0b0b368992d768fbedb5d6348cc4098aa71aaae7a3fd29ca5887daac7c7",
+   "note": "The map's fills (\"Lives: Southern Europe, Madagascar. All year: Northern Africa\") match the book's words. Wikipedia's \"breeding in southern […]\" and \"wintering in Africa\" bear out the contrast the note draws. The Greater Middle East does not appear among the drawn areas.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The rest of Africa is not drawn, but for Madagascar, though the book says the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "62ac7ff42d8c82c135212c0315eac9d414059df322521501b0ba00d437e25318",
+   "note": "The map lists Lives: Southern Europe, Madagascar and All year: Northern Africa. The book says \"South of that line and of the Alpine ranges … Central and Southern Europe\" and \"inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal\", which is not drawn, so the line matches the legend and the book.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal”, and the map does not draw it: a part of a continent, told by a limit (“as far south as”): the three names after it are the southern ends of the range, not places of their own.",
+   "key_sha256": "ffb6bc6f137ab745adb9f84ebbd226cfc6c870b28e202321aeb9d908bf3abb13",
+   "note": "The book's words \"inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal\" give a southern limit. The map's list puts this phrase under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. Of Africa only Northern Africa and Madagascar are drawn. The Greater Middle East, which the first line names, is not drawn at all.",
+   "key_sha256": "73066484c9660d3e6a29ecb56e882a45f23e3c821fe2333277dd28fc73cfdbd4",
+   "note": "The fills match the 1899 book (Lives: Southern Europe, Madagascar; All year: Northern Africa). The page lines say \"It breeds in the Greater Middle East and in southern Europe\" and \"it winters in Africa\", and the Greater […] is not among the map's filled areas.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three are an 1899 book’s words.",
+   "key_sha256": "422ff347da874b2f74d2f97b6a142e501eeb19b4f3035a70e6500c061c5719fb",
+   "note": "Saunders' 1899 Manual says the food is \"water-beetles and other insects, small crabs, molluscs, frogs\", so all three words are the book's. The picture under \"insects\" is a beetle, judged a stand-in, which the line rightly calls it.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The rest of Africa is not drawn, but for Madagascar, though the book says the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "292ffefbe9fb7729e9073b3591a387f9a24a445d206500ef30a5707bfc5861e8",
+   "note": "The book says the bird is 'generally distributed … throughout Central and Southern Europe' south 'of the Alpine ranges' and is 'resident in North Africa'. Its 'as far south as Namaqua Land, the Transvaal and Natal' is a limit that is not drawn, and Madagascar is filled. The grounds show the list 'Named in the book, not drawn' but not the heading 'About this map', so I judged only the list's content.",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. Of Africa only Northern Africa and Madagascar are drawn. The Greater Middle East, which the first line names, is not drawn at all.",
+   "key_sha256": "0b125d0709b9840e3f227a41f144ea1a6f9bbf78a6a5a572af20d8a6c8edc9ea",
+   "note": "The fills match the legend: Lives Southern Europe and Madagascar, All year Northern Africa, from Saunders 1899. The page's lines give breeding in southern […] and wintering in Africa. No fill covers the Greater Middle East, so the line's account of what is drawn holds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Balearic Islands, Spain (main part), Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal (main part), San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “generally distributed in suitable localities throughout Central and Southern Europe, from spring to autumn”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "37697821af101c00910ed17648c0b91e1e274ae636b7f991cda8559d57f506f1",
+   "note": "'generally distributed … throughout Central and Southern Europe, from spring to autumn' names Southern Europe as a place where the bird is found. Under T3, a seasonal presence filled as 'Lives' is no fault. Under T4 and T6, filling the area whole, with Spain and Portugal as their main parts, follows the rulings.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "An 1899 book says it is usually very silent, though occasionally it utters a harsh call.",
+   "key_sha256": "bf4f1cb3a26dba017844e5a5de4dba2188210b559b11c91e0c7d5b2de585c826",
+   "note": "The 1899 book says \"usually very silent, but occasionally utters a harsh rarr\". The line keeps \"usually\" and \"occasionally\", and \"harsh call\" is a plainer word for \"harsh rarr\". The book and year match the grounds.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "efaec696ccf6b24b1020add99b16cc10bb6dde3b0372731af00b7ab64814ccf9",
+   "note": "Under the title stand lines on habits (\"somewhat inactive\", \"very pugnacious towards its congeners\") and on voice (\"usually very silent ... harsh rarr\"). \"Behaviour and voice\" claims nothing more than these.",
+   "rests_on": [
+    "habits1",
+    "voice1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "903",
+   "verdict": "true",
+   "line": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The book’s words that the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal fill nothing: Africa south of Northern Africa is filled as winter land for a sentence of Wikipedia’s instead, and of it only Madagascar is shown as the book has it. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "e01a6b10aed8d85aa298968c87fcafb669ea899e95045aef59202ac8628cf790",
+   "note": "The book has 'South of that line and of the Alpine ranges … Central and Southern Europe' and 'numerous and resident in North Africa'. Its words 'as far south as Namaqua Land, the Transvaal and Natal' stand in the map's not-drawn list. The winter fill rests on Wikipedia's 'Sub-Saharan' sentence, and Madagascar is under Lives for 'obtained it in Madagascar'. The line describes the map as it is drawn.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "903",
+   "verdict": "true",
+   "line": "Three fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. For the second line, Western, Middle and Southern Africa and the lands of Eastern Africa are filled as winter lands, from a sentence of Wikipedia’s on the region south of the Sahara; Madagascar is shown as the book has it. The Greater Middle East, which the first line names, is not drawn at all.",
+   "key_sha256": "d42b2abf8e5f215e5c4e4cbacb573013c49cb41ad7f107fba09049d4ed61b0d4",
+   "note": "The three book fills (Southern Europe and Madagascar under Lives, Northern Africa under All year) match the legend. The two Wikipedia lines say 'breeding in southern […] 'wintering in Africa'. The winter fills come from the 'Sub-Saharan' sentence. No Middle East area is filled, and Persia is among the words not drawn.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "903",
+   "verdict": "false",
+   "line": "On the map the areas “Western Africa”, “Middle Africa”, “Eritrea”, “Djibouti”, “Somalia”, “Ethiopia”, “South Sudan”, “Ilemi Triangle”, “Kenya”, “Uganda”, “Rwanda”, “Burundi”, “Tanzania”, “Seychelles”, “Comoros”, “Mayotte”, “Malawi”, “Zambia”, “Mozambique”, “Zimbabwe”, “Mauritius”, “Réunion” and “Southern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “Sub-Saharan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e3138feef7d5166a0248aa620d6047226a95b10502f6b2b1e63cd97d8ecaa414",
+   "note": "The sentence says only that the bird breeds in Europe and the […]'. These are words of a journey ('migrate south to …'), which are not drawn, and the sentence does not itself say that the bird winters there. It does not carry the 'Winters' fill of these areas under the clause that it names the land as a place of the bird.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "which",
+   "kind": "say",
+   "round": "904",
+   "verdict": "true",
+   "line": "Southern Europe is filled whole, though the book speaks of Europe south of the Alpine ranges. North Africa is drawn as the map’s Northern Africa. The book’s words that the bird inhabits the continent as far south as Namaqua Land, the Transvaal and Natal fill nothing: Africa south of Northern Africa is filled as winter land for a sentence of Wikipedia’s instead, and of it only Madagascar is shown as the book has it. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "b1cb43d2edd543781d144c74281be9b8f80efb20330b10f88a649c46c058d4cd",
+   "note": "The book's 'South of that line and of the Alpine ranges… Central and Southern Europe' is drawn as Southern Europe (Central Europe left out), and 'resident in North Africa—including Egypt' as Northern Africa. 'As far south as Namaqua Land, the Transvaal and Natal' is a limit and stands under 'not drawn'. The rest of Africa is filled as Winters for 'wintering in Africa', and Madagascar is shown as 'Lives' from 'obtained it in Madagascar'; each of these matches the legend and the map's list.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "904",
+   "verdict": "true",
+   "line": "Three fills are from a book of 1899: Southern Europe and Madagascar as lands where the bird lives, Northern Africa as a land where it stays all year. The first two lines below, from Wikipedia, tell it otherwise: breeding in southern Europe, winter in Africa. For the second line the rest of Africa is filled as winter land, from Wikipedia’s sentence that the bird winters in Africa: Western, Middle and Southern Africa and the lands of Eastern Africa. Northern Africa and Madagascar are shown as the book has them. The Greater Middle East, which the first line names, is not drawn at all.",
+   "key_sha256": "6ce35de6aa97518ba6e5dbaa7b861484f483d9e0b8fd0ed4d12762b5744062e5",
+   "note": "The legend shows the three book fills: Southern Europe and Madagascar under Lives, Northern Africa under All year. The Winters fill for Wikipedia's 'wintering in Africa' covers Western, Middle and Southern Africa and the Eastern African lands. No area of the Greater Middle East is filled in the map's lists, so 'not drawn at all' holds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardeola ralloides",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "904",
+   "verdict": "true",
+   "line": "On the map the areas “Western Africa”, “Middle Africa”, “Eritrea”, “Djibouti”, “Somalia”, “Ethiopia”, “South Sudan”, “Ilemi Triangle”, “Kenya”, “Uganda”, “Rwanda”, “Burundi”, “Tanzania”, “Seychelles”, “Comoros”, “Mayotte”, “Malawi”, “Zambia”, “Mozambique”, “Zimbabwe”, “Mauritius”, “Réunion” and “Southern Africa” are filled and listed under “Winters”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "feeb14d9bca22cd09ea3a1c7ad382a26b073c70ce15e7eb455a171d616033682",
+   "note": "'The squacco heron […]' names the land with no hedge, so by the 6 Dec ruling (T5) the whole land is filled. These areas are the African areas not drawn otherwise; Northern Africa and Madagascar carry the book's fills.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  }
+ ]
+}

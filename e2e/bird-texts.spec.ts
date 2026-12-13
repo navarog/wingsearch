@@ -2,7 +2,6 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { test, expect } from './fixtures'
-import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
 import {
   ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, NO_FACE, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
@@ -26,8 +25,8 @@ import { layoutFaults } from './part-layout'
 // every other text is as the part was passed; one request for a bird's texts, and none for a bird
 // the language has no texts of or in English; the mark, its box, the keyboard and the way out; the
 // English texts in place and back, with nothing asked for; a file that comes late, and one that does
-// not come; nothing past its box at the widths where the part's layout changes; a first visit; that
-// Analytics hears nothing; which face draws the letters of each alphabet; and, on every bird that has
+// not come; nothing past its box at the widths where the part's layout changes; a first visit;
+// which face draws the letters of each alphabet; and, on every bird that has
 // the part, that the site finds the texts the builder finds, each written the same way.
 //
 // No test is a test a language: the languages are a list, and a language more adds no test here.
@@ -104,6 +103,11 @@ type Text = { mark: string, markup: string, lang: string | null, dir: string | n
 /**
  * Every marked text of the part, in the part's order: its mark, what its element holds, written the one
  * way a line of a pages memory has it (scripts/i18n/pages.mjs), and what the element says of its language.
+ *
+ * A bird that has a map of recorded sightings shows it in one frame with its range map, in the part's Range
+ * section. The view of sightings is no text of the part: it is a piece of its own, from a file of its own, and its
+ * marked words are the site's fixed words, which no builder of a bird's texts reads. So it is left out here. The
+ * range view is the part's own, and is read whichever view is on.
  */
 const texts = (page: Page): Promise<Text[]> => side(page).evaluate(part => {
   const MARKS = ['fact', 'label', 'source', 'credit', 'whose', 'conv', 'numlabel', 'area', 'frame', 'mapnote', 'looked', 'wd', 'wikidata', 'passage', 'licence', 'card']
@@ -116,7 +120,8 @@ const texts = (page: Page): Promise<Text[]> => side(page).evaluate(part => {
     return `<${inner.localName}${Array.from(inner.attributes).map(a => ` ${a.name}="${text(a.value).replace(/"/g, '&quot;')}"`).join('')}>${markup(inner)}</${inner.localName}>`
   }).join('')
   const marksOf = (element: Element) => Array.from(element.attributes).map(a => a.name).filter(name => name.startsWith('data-') && MARKS.includes(name.slice(5)))
-  return Array.from(part.querySelectorAll('*')).filter(element => !element.closest('app-bird-texts-note') && element.localName !== 'svg').flatMap(element => {
+  const apart = 'app-bird-texts-note, .map-frame .mf-seen'
+  return Array.from(part.querySelectorAll('*')).filter(element => !element.closest(apart) && element.localName !== 'svg').flatMap(element => {
     const marks = marksOf(element)
     if (marks.length !== 1 || Array.from(element.querySelectorAll('*')).some(inner => !INLINE.includes(inner.localName) || marksOf(inner).length)) return []
     return [{ mark: marks[0].slice(5), markup: markup(element), lang: element.getAttribute('lang'), dir: element.getAttribute('dir') }]
@@ -130,6 +135,12 @@ const places = (page: Page, within = '.card-page .sheet') => page.evaluate(withi
     const at = element.getBoundingClientRect()
     return `${element.localName}.${element.getAttribute('class') ?? ''} ${[at.left, at.top + document.querySelector('.card-page').scrollTop, at.width, at.height].map(n => Math.round(n * 2) / 2).join(' ')}`
   }), within)
+
+/**
+ * What of the page is neither the part nor holds it: the head, the container "Card", and in the
+ * container "Bird" what stands before the part. (The container itself grows with the part.)
+ */
+const ABOVE_THE_PART = '.card-page .sheet :not(app-bird-side, app-bird-side *, :has(app-bird-side))'
 
 // ---- the texts ----
 
@@ -466,7 +477,7 @@ test('a part waits three seconds for its texts and is then drawn in English, and
   const title = await side(page).locator('#lead h2').textContent()
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
-  const above = await places(page, '.card-page .sheet > :not(app-bird-side)')
+  const above = await places(page, ABOVE_THE_PART)
   expect(above.length).toBeGreaterThan(50)
 
   arrive()
@@ -476,7 +487,7 @@ test('a part waits three seconds for its texts and is then drawn in English, and
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
   // Nothing above the part moves for them.
-  expect(await places(page, '.card-page .sheet > :not(app-bird-side)')).toEqual(above)
+  expect(await places(page, ABOVE_THE_PART)).toEqual(above)
   expect(await layoutFaults(page)).toEqual([])
 })
 
@@ -576,7 +587,7 @@ for (const { slug, id, name } of THREE) {
 
 // ---- a first visit ----
 
-// With the cookie question unanswered nothing is kept and nothing kept is read, so the language is the address's.
+// Nothing is kept on a first visit, so the language is the address's: a language that an address names is shown and not kept.
 const firstVisit = async (page: Page, context: BrowserContext, baseURL: string) => {
   const { id } = THREE[0]
   await reads(context, baseURL, MADE(), undefined, false)
@@ -600,13 +611,12 @@ const firstVisit = async (page: Page, context: BrowserContext, baseURL: string) 
   expect((await tabs(page)).length).toBe(1)
   await swap(page).click()
   await expect(side(page).locator(`#lead h2[lang="${IN_PLACE_OF}"]`)).toHaveCount(1)
-  // The question is still to be answered, and nothing was kept.
+  // Nothing was kept.
   expect(await page.evaluate(() => document.cookie)).toBe('')
-  await expect(page.locator('app-consent')).toHaveCount(1)
   return size
 }
 
-test('on a first visit, with the cookie question unanswered, the mark and each control of its box take a press at their middle', async ({
+test('on a first visit the mark and each control of its box take a press at their middle, and nothing is kept', async ({
   page, context, baseURL, isMobile,
 }) => {
   const size = await firstVisit(page, context, baseURL)
@@ -630,42 +640,6 @@ test.describe('at 1000x800', () => {
     await firstVisit(page, context, baseURL)
   })
 })
-
-// ---- what the part tells nobody ----
-
-for (const consent of [undefined, 'denied', 'granted'] as const) {
-  test(`Analytics is told nothing of the texts, the mark, its buttons and the English texts: ${consent ?? 'unanswered'}`, async ({ browser, baseURL }) => {
-    const { id, name } = THREE[2]
-    const told = await visitor(browser, baseURL, consent)
-    await reads(told.context, baseURL, MADE(), undefined, false)
-    await noTabs(told.page)
-    await told.page.goto(`./card/${id}?lang=${IN_PLACE_OF}`)
-    await expect(mark(told.page)).toHaveCount(1)
-    await expect(told.page.locator('.card-page.arriving')).toHaveCount(0)
-    await told.page.waitForLoadState('networkidle')
-    const before = { attempts: told.attempts.length, events: events(told) }
-
-    await mark(told.page).click()
-    await expect(box(told.page)).toBeVisible()
-    await swap(told.page).click()
-    await expect(swap(told.page)).toHaveAttribute('aria-pressed', 'true')
-    await suggest(told.page).click()
-    await swap(told.page).click()
-    await told.page.keyboard.press('Escape')
-    await expect(box(told.page)).toBeHidden()
-    await told.page.waitForTimeout(300)
-
-    expect(told.attempts.length, 'requests to an analytics host because of the texts').toBe(before.attempts)
-    expect(events(told)).toEqual(before.events)
-    if (consent !== 'granted') expect(told.attempts, 'nothing reaches an analytics host without a yes').toEqual([])
-    expect(heard(told.hits), 'changes of the address the tag heard of').toEqual([])
-    // No request the tag was sent names the texts' folder, and the page's title is the card's, as in every language.
-    expect(told.attempts.filter(url => /bird-texts/.test(url))).toEqual([])
-    expect(await told.page.title()).toMatch(new RegExp(`^${name} .* \\| Wingsearch$`))
-    expect(told.errors).toEqual([])
-    await leave(told)
-  })
-}
 
 // ---- the letters ----
 

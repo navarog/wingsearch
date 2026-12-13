@@ -1,0 +1,704 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Jacana jacana",
+ "common": "Wattled Jacana",
+ "card": {
+  "id": 702,
+  "common": "Wattled Jacana",
+  "set": "americas",
+  "points": 7.0,
+  "wingspan_cm": 40,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Jacanas’ long toes allow them to walk on floating vegetation without sinking.",
+  "power": "Refill the bird tray. If you do, you may trade 1 [card] from your hand with 1 [card] in the tray.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-2",
+   "leaf": 207,
+   "page": "163",
+   "lines": [
+    [
+     207,
+     21
+    ],
+    [
+     207,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "163",
+     "text_layer": "385. PARRA JACANA (Linn.). (COMMON JACANA.)",
+     "text": "385. PARRA JACANA (Linn.). (COMMON JACANA.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Parra jacana (Linn.)”, “Common Jacana”: the card’s bird under an older genus name, with the card’s species word",
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 207,
+   "page": "163",
+   "lines": [
+    [
+     207,
+     27
+    ],
+    [
+     207,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "163",
+     "text_layer": "Description. — Head and neck purplish black; back and wings bright chestnut; primaries and secondaries pale greenish yellow tipped with brown; flanks dark chestnut; breast dark black; abdomen purplish; tail chestnut tipped with black; wattles on head and base of bill red, rest of bill yellow; feet olive; whole length 10*5 inches, wing 5'8, tail 2'2.",
+     "text": "Description. — Head and neck purplish black; back and wings bright chestnut; primaries and secondaries pale greenish yellow tipped with brown; flanks dark chestnut; breast dark black; abdomen purplish; tail chestnut tipped with black; wattles on head and base of bill red, rest of bill yellow; feet olive; whole length 10·5 inches, wing 5·8, tail 2·2.",
+     "differences": [
+      {
+       "text_layer": "10*5 inches",
+       "scan": "10·5 inches"
+      },
+      {
+       "text_layer": "wing 5'8",
+       "scan": "wing 5·8"
+      },
+      {
+       "text_layer": "tail 2'2",
+       "scan": "tail 2·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-2",
+   "leaf": 207,
+   "page": "163",
+   "lines": [
+    [
+     207,
+     31
+    ],
+    [
+     207,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "163",
+     "text_layer": "length 10*5 inches",
+     "text": "length 10·5 inches",
+     "differences": [
+      {
+       "text_layer": "10*5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up"
+   ],
+   "label": "Length",
+   "value": "10·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 207,
+   "page": "163",
+   "lines": [
+    [
+     207,
+     32
+    ],
+    [
+     207,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 207,
+     "page": "163",
+     "text_layer": "South America from Venezuela down to Buenos Ayres.",
+     "text": "South America from Venezuela down to Buenos Ayres.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n206/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     7
+    ],
+    [
+     208,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "In the southern part of the Plata district the Jacana is migratory, arriving from the north in Buenos Ay res early in October, either singly or in small parties.",
+     "text": "In the southern part of the Plata district the Jacana is migratory, arriving from the north in Buenos Ayres early in October, either singly or in small parties.",
+     "differences": [
+      {
+       "text_layer": "Buenos Ay res",
+       "scan": "Buenos Ayres"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     9
+    ],
+    [
+     208,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "In their migration they appear to follow the course of the Plata; and, though some individuals are found breeding inland, they are for the most part confined to the littoral marshes.",
+     "text": "In their migration they appear to follow the course of the Plata; and, though some individuals are found breeding inland, they are for the most part confined to the littoral marshes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     12
+    ],
+    [
+     208,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "The Jacanas journey by very easy stages, frequently alighting to rest by the way; for they are so incapable of sustained flight that boys on the pampas occasionally take them, pursuing them on horseback till the birds drop down exhausted.",
+     "text": "The Jacanas journey by very easy stages, frequently alighting to rest by the way; for they are so incapable of sustained flight that boys on the pampas occasionally take them, pursuing them on horseback till the birds drop down exhausted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     22
+    ],
+    [
+     208,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "The Jacana flies swiftly, in a straight line and close to the surface: the wings flutter rapidly; and there are frequent intervals of gliding.",
+     "text": "The Jacana flies swiftly, in a straight line and close to the surface: the wings flutter rapidly; and there are frequent intervals of gliding.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     24
+    ],
+    [
+     208,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "When rising it presents a most novel appearance, as the lovely pale green of the wings is quite concealed when the bird is at rest; the beauty of its flight is thus greatly enhanced by the sudden display of a hue so rare and delicate.",
+     "text": "When rising it presents a most novel appearance, as the lovely pale green of the wings is quite concealed when the bird is at rest; the beauty of its flight is thus greatly enhanced by the sudden display of a hue so rare and delicate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     32
+    ],
+    [
+     208,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "When several of these birds live in company^ occasionally they all in one moment leave their feeding, and with quick excited notes, and clustering together in a close group, go through a singular and pretty performance, all together holding their wings outstretched and agitated, some with a rapid fluttering, others with a slow-moving leisurely motion like that of a butterfly sunning itself.",
+     "text": "When several of these birds live in company, occasionally they all in one moment leave their feeding, and with quick excited notes, and clustering together in a close group, go through a singular and pretty performance, all together holding their wings outstretched and agitated, some with a rapid fluttering, others with a slow-moving leisurely motion like that of a butterfly sunning itself.",
+     "differences": [
+      {
+       "text_layer": "company^ occasionally",
+       "scan": "company, occasionally"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     40
+    ],
+    [
+     208,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "Shortly after arriving they pair, and build a simple nest with few materials, usually on the floating weeds.",
+     "text": "Shortly after arriving they pair, and build a simple nest with few materials, usually on the floating weeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 208,
+   "page": "164",
+   "lines": [
+    [
+     208,
+     41
+    ],
+    [
+     209,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 208,
+     "page": "164",
+     "text_layer": "The eggs are four, in shape like Snipe's eggs, and have deep-brown spots on a pale yellowish- brown",
+     "text": "The eggs are four, in shape like Snipe’s eggs, and have deep-brown spots on a pale yellowish-brown",
+     "differences": [
+      {
+       "text_layer": "yellowish- brown",
+       "scan": "yellowish-brown"
+      },
+      {
+       "text_layer": "Snipe's",
+       "scan": "Snipe’s"
+      }
+     ]
+    },
+    {
+     "leaf": 209,
+     "page": "165",
+     "text_layer": "ground.",
+     "text": "ground.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n207/mode/1up",
+    "https://archive.org/details/argentineornitho02sclarich/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 209,
+   "page": "165",
+   "lines": [
+    [
+     209,
+     1
+    ],
+    [
+     209,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "165",
+     "text_layer": "During incubation the male keeps guard at some distance from the nest, and utters a warning cry at the approach of an intruder; the female instantly flies from the nest, but in rising renders herself very conspicuous.",
+     "text": "During incubation the male keeps guard at some distance from the nest, and utters a warning cry at the approach of an intruder; the female instantly flies from the nest, but in rising renders herself very conspicuous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "sclater1888-2",
+   "leaf": 209,
+   "page": "165",
+   "lines": [
+    [
+     209,
+     4
+    ],
+    [
+     209,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 209,
+     "page": "165",
+     "text_layer": "When the nest is approached the parent birds hover about, occasionally fluttering as if wounded, all the time keeping up a clamour of hurried angry notes somewhat resembling the barking cries of the Black-collared Stilt.",
+     "text": "When the nest is approached the parent birds hover about, occasionally fluttering as if wounded, all the time keeping up a clamour of hurried angry notes somewhat resembling the barking cries of the Black-collared Stilt.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho02sclarich/page/n208/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho02sclarich/page/n208/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "voice2",
+     "nest1",
+     "habits1",
+     "habits2",
+     "habits3",
+     "food1",
+     "nest2",
+     "nest3",
+     "nest4",
+     "nest5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 207,
+   "parts": [
+    [
+     "P. Z. S. 1868,",
+     "277 (Entrerios)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 207,
+   "parts": [
+    [
+     "The beautiful Jacana",
+     "ii. p. 195."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "voice2",
+  "nest1",
+  "habits1",
+  "habits2",
+  "habits3",
+  "food1",
+  "nest2",
+  "nest3",
+  "nest4",
+  "nest5"
+ ]
+}

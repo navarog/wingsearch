@@ -2728,7 +2728,6 @@
 {"kind":"ui","en":"About this map","t":"Om dette kort","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Om denne tekst","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Om denne oversættelse","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Accepter","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Tilpasset (beskåret til kortet) fra en scanning af {author} under {licence}.","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Ekstra asiatiske fugle","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Yderligere relaterede regelafklaringer","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
@@ -2786,7 +2785,6 @@
 {"kind":"ui","en":"Conservation","t":"Bevaring","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinentsymbol","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Bidrag til dit sprog","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Cookie-indstillinger","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopieret. Indsæt det, hvor du vil.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kunne ikke kopiere. Markér teksten nedenfor, og kopiér den.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Antal fugle i alt","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
@@ -2794,7 +2792,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Antal kolibrier i alt","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Lavet med 🖤 af {name}","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritisk truet: Rødlistens navn for en art med ekstremt høj risiko for at uddø i naturen.","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Afvis","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Tegnet af Robbie med hjælp fra {name}","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Hver søjle er en længde fra en bog, sat på én lineal.","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Hvert gæt får syv felter, der sammenligner det med dagens fugl: levested, føde, rede, vingefang, point, æg og effektfarve.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
@@ -2857,8 +2854,6 @@
 {"kind":"ui","en":"How the map is made","t":"Sådan er kortet lavet","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Sådan spiller du","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Sådan spiller du {name}","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Hvis du accepterer, tæller Google Analytics besøg og hvilke funktioner der bliver brugt. Dine indstillinger for sprog og udvidelser gemmes i cookies på denne enhed uanset hvad.","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Hvis du accepterede cookies, tæller Google Analytics, at du åbnede dagens puslespil, nummeret på hvert gæt, og om du løste det, gav op eller delte det. Der sendes aldrig en fugls navn eller noget, du har skrevet.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Med almindelige ord, på engelsk. Nævn kortet, hvis det handler om et.","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the book’s words","t":"Med bogens ord","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"In the game","t":"I spillet","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
@@ -2892,8 +2887,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Slået op, men ikke fundet:","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Laveste fødepris","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Mange tak på forhånd!","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit?","t":"Må Google Analytics tælle dit besøg?","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"May we count your visit?","t":"Må vi tælle dit besøg?","from":"community","source":"i18n/da.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"More about language support","t":"Mere om sprogunderstøttelse","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Flest æg","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Flest point","from":"machine","by":"haiku","run":"2026-12-05-da-01","glossary":1,"mcheck":"ok"}
@@ -3114,7 +3107,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Dit spørgsmål nævner {card}. Dens side har én regelafklaring:","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Dit spørgsmål nævner {card}. Dens side har {count} regelafklaringer:","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Dine resultater","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Dine resultater og din stribe gemmes i denne browser, uanset hvad du svarede om cookies.","from":"machine","by":"haiku","run":"2026-12-05-da-06","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"et dagligt Wingspan-puslespil","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"agern","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"tilpasset til kortet","from":"machine","by":"haiku","run":"2026-12-08-da-02","glossary":3,"mcheck":"ok"}

@@ -159,7 +159,7 @@ export const ANY_TEXTS_FILE = /\/assets\/data\/bird-texts\//
  * A visitor who reads the site in the made-up language: the requests for German's language file and for
  * German's texts of a bird are answered with the made-up ones. `texts` answers the second in another
  * way, where a test holds a file back or has it fail. The language is the visitor's kept choice, but
- * where `kept` is false: a visitor who has not answered the cookie question has nothing kept, and the
+ * where `kept` is false: a first visit has nothing kept, and the
  * test then names the language in the address.
  */
 export async function reads(

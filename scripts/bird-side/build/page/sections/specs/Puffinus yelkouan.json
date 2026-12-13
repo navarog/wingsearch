@@ -217,6 +217,7 @@
   {
    "part": "range",
    "title": "Where it lives",
+   "with": ["habitat"],
    "map_wikipedia": [
     {
      "area": "su-ESI",

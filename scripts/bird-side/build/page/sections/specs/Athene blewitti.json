@@ -1,0 +1,695 @@
+{
+ "bird": "Athene blewitti",
+ "slug": "forest-owlet",
+ "name": "Forest Owlet",
+ "sources": {
+  "wikipedia": "Forest_owlet",
+  "wikidata": "Q62566317"
+ },
+ "why": [
+  "The lead is the loss and the finding: the owl went unseen from 1884 until 1997, and the article tells that story in two places; the stolen specimen that misled the searchers stands under Fun facts.",
+  "Food is drawn as shares of prey on one ruler, because the article gives three percentages. The bird has no book: every line rests on the article, the status on Wikidata, and the map is filled for the five states that one sentence names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Lost, and found again",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Nobody saw this owl after 1884, and for many years people thought it had died out. In 1997 it was found again.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Until then, all that science had of it were seven specimens kept in museums.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Ornithologists from America, working as a group, came upon it in November 1997 in the Satpura Range’s foothills.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Pamela Rasmussen is named as its rediscoverer.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How small",
+       "stat": {
+        "id": "len",
+        "fig": "23",
+        "unit": "cm",
+        "as": "23 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its size"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small, stocky owl with a rather big skull and beak.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its eyes are yellow in a pale face; the upper side is dark grey-brown.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Wings and tail carry heavy bands and have white rear edges. A flying bird shows a dark patch on the underside of the wing.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "On crown and back it has fewer spots than the Spotted Owlet, and fainter ones.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is deciduous forest, in some places dense and in others open.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Four kinds of tree are named for these forests, among them Tectona grandis and Boswellia serrata.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For hunting, it was reported to prefer forest that people have disturbed, where there are more clearings.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Toranmal Reserve Forest it used places where the canopy is open and the undergrowth thick.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "What it hunts",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lizards and skinks",
+        "stat": {
+         "id": "prey-lizards",
+         "fig": "60",
+         "unit": "%",
+         "as": "nearly 60%",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s3"
+         ],
+         "q": "nearly"
+        }
+       },
+       {
+        "label": "Rodents",
+        "stat": {
+         "id": "prey-rodents",
+         "fig": "15",
+         "unit": "%",
+         "as": "15%",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Birds",
+        "stat": {
+         "id": "prey-birds",
+         "fig": "2",
+         "unit": "%",
+         "as": "2%",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Each bar is a share of its prey. What is left over is invertebrates and frogs."
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”. Lizards and skinks, the main prey, have no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually hunts from a perch: there it keeps still until prey comes by.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A study in Madhya Pradesh’s forests found a generalist hunter that eats many kinds of small mammals.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Height of nest holes",
+       "stat": {
+        "id": "nest-height",
+        "fig": "5.0–8.0",
+        "unit": "m",
+        "as": "5.0–8.0 m",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days as a nestling",
+       "stat": {
+        "id": "fledge",
+        "fig": "30–32",
+        "unit": "days",
+        "as": "30–32 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a hole of a tree, such as Soymida febrifuga.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Most areas had only young trees, without holes fit for a nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Hunting is the male’s job at nesting time. He feeds his mate at the nest, and she feeds the young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "January and February are the months when courting peaks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It seems to be very much a bird of the day, and often hunts in daylight. After ten in the morning it is not very active.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A perched bird flicks its tail quickly from one side to the other. During a chase after prey the flicking grows more excited.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its song is short and mellow, which sets it apart from most owls. Among its several calls is a short hiss.",
+      "on": [
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In the courting months it answers readily when a mix of its song and territory calls is played to it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Males have been seen eating their own young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "IN-GJ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Gujarat"
+     }
+    },
+    {
+     "area": "IN-MH",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Maharashtra"
+     }
+    },
+    {
+     "area": "IN-MP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Madhya Pradesh"
+     }
+    },
+    {
+     "area": "IN-CT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Chhattisgarh"
+     }
+    },
+    {
+     "area": "IN-OR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Odisha"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the five states is filled whole: the sentence names every one of them as a land where the owl was observed.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, which names five states of India where the owl was observed. India is coloured in these five states only. The reserves and sanctuaries named in the lines below are not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Central India’s forests are its only home in the world.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It has been seen in five Indian states: Gujarat, Maharashtra, Madhya Pradesh, Chhattisgarh and Odisha.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Outside protected areas, a 2011 survey met it at two places in Madhya Pradesh and Maharashtra.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Purna Wildlife Sanctuary in Gujarat is one of its places. Inside Maharashtra’s Melghat Tiger Reserve it was observed at a few spots.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The Thane district’s Tansa Wildlife Sanctuary had a sighting of one bird in 2014.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it has stood on the Red List as Endangered from 2018 on.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Mature birds, estimated",
+        "stat": {
+         "id": "pop",
+         "fig": "250",
+         "unit": "birds",
+         "as": "about 250 mature individuals",
+         "on": [
+          "wp:Conservation/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The estimate belongs to the assessment of 2018."
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The number of mature birds has also been estimated at under 1,000.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its greatest threat is the loss of forest.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Forest is lost or damaged by illegal logging, by people moving in, by forest fires and by the building of dams for irrigation.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Searchers looked for the lost owl in the wrong place: the label on the last specimen named a false locality.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Richard Meinertzhagen had stolen that specimen out of the British Museum and handed it in again under a false label.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a winter morning is cold, it suns itself at the top of a tall tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its first scientific name was Heteroglaux blewitti. Allan Octavian Hume proposed it in 1873.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He described it from a female. Francis Robert Blewitt, who worked with him, had shot her in 1872 near Basna.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Hume gave it a genus of its own, Heteroglaux: he noted a smaller head than other Athene owls have, and a stronger notch in the lower half of the bill.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A study published in 2018 indicates that it belongs to the Athene group after all.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its family is Strigidae, the typical owls.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its upper breast looks nearly all brown; lower down a white wedge sits between barred sides.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a fourth line of plumage; Size and look has its four tiles"
+  },
+  {
+   "say": "It stands in Appendix I of CITES.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the article does not say what that list means, and a child cannot use the bare name"
+  },
+  {
+   "say": "Six birds were seen in Khaknar, in Madhya Pradesh; Toranmal Reserve Forest had seven pairs in 2004 and later one.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "counts at single places, without a year for most of them; the Range names the larger places"
+  },
+  {
+   "say": "It has a contact call, an alarm call and begging calls.",
+   "on": [
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s6"
+   ],
+   "why": "the article tells these calls by writing each out in letters, which a page does not show; the song and the hiss are told in plain words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence gives one. Wikidata, item Q62566317: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence gives one. Wikidata, item Q62566317: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a number of eggs in a clutch.",
+   "looked": "Wikipedia, “Forest owlet”, the revision of 1 December 2026: no sentence speaks of the eggs. Wikidata, item Q62566317: no clutch size."
+  }
+ ],
+ "doubts": [
+  "The number of birds: the article’s opening puts the mature birds below 1,000, its Conservation part at about 250, both beside the listing of 2018. The page shows the 250 as a figure and the other in a line, each with its sentence.",
+  "The status: Wikidata gives endangered from the Red List’s edition 2021.3; the article gives the same status and the year 2018, which stands beside it as the article’s.",
+  "The map: five states are filled for the one sentence that lists them, each by the clause of a named land. India is not filled whole though the opening says central India, because the set has the states. The set’s region of central India is not used: no sentence names it as an area, and it may hold states the article does not name.",
+  "Gujarat is filled for two sentences that place the owl there. The same article tells of a specimen claimed for Gujarat in 1914 whose locality was false; the page keeps that story under Fun facts without naming the state.",
+  "The finder: the opening names Pamela Rasmussen, the part on distribution a group from America; the page gives both and does not say that she led the group.",
+  "Males eating their own young: the article’s term is filial cannibalism, which the page says in plain words.",
+  "The 23 cm: the sentence sets the figure in brackets after the word small and does not say what is measured. The figure is therefore named for its smallness and its bar for its size, not for a length.",
+  "The frog under the food word is a pair of picture and word that no reader of pictures has held yet; an earlier reader described the picture as a frog. The rat under the word for rodents was read before, as a stand-in."
+ ],
+ "status_read": []
+}

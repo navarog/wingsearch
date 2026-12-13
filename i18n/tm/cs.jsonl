@@ -2277,7 +2277,6 @@
 {"kind":"ui","en":"About this map","t":"O této mapě","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"O tomto textu","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"O tomto překladu","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Přijmout","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Upraveno (vystřiženo na kartu) podle skenu od {author} pod licencí {licence}.","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Další asijští ptáci","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Další související výklady","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
@@ -2335,7 +2334,6 @@
 {"kind":"ui","en":"Conservation","t":"Ochrana","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Symbol kontinentu","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Přispěj k překladu do svého jazyka","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Nastavení cookies","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Zkopírováno. Vlož to, kam chceš.","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nepodařilo se zkopírovat. Vyber text níže a zkopíruj ho.","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Počet ze všech ptáků","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
@@ -2343,7 +2341,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Počet ze všech kolibříků","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Vytvořil {name} s 🖤","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kriticky ohrožený: označení Červeného seznamu pro druh s extrémně vysokým rizikem vyhynutí ve volné přírodě.","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Odmítnout","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Nakreslil Robbie s pomocí {name}","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Každý sloupec je délka z knihy, nanesená na jedno pravítko.","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Každý pokus má sedm políček, která ho porovnávají s dnešním ptákem: stanoviště, potrava, hnízdo, rozpětí křídel, body, vejce a barva schopnosti.","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
@@ -2406,8 +2403,6 @@
 {"kind":"ui","en":"How the map is made","t":"Jak vznikla mapa","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Jak hrát","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Jak hrát {name}","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Pokud přijmeš, služba Google Analytics bude počítat návštěvy a to, které funkce se používají. Tvoje nastavení jazyka a rozšíření se v každém případě uchovávají v cookies na tomto zařízení.","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Pokud je souhlas s cookies udělen, Google Analytics eviduje, že byla otevřena denní hádanka, číslo každého pokusu a zda byla vyřešena, vzdána nebo sdílena. Nikdy se neodesílá název žádného ptáka ani cokoli, co bylo napsáno.","from":"machine","by":"haiku","run":"2026-12-05-cs-10","glossary":2,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Srozumitelně, anglicky. Pokud se to týká konkrétní karty, uveď její název.","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the book’s words","t":"Slovy knihy","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Ve hře","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
@@ -2441,7 +2436,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Hledáno, ale nenalezeno:","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Nejnižší cena v potravě","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Předem moc děkujeme!","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Můžeme započítat tvou návštěvu?","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"More about language support","t":"Více o podpoře jazyků","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Nejvíce vajec","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Nejvíce bodů","from":"machine","by":"haiku","run":"2026-12-05-cs-01","glossary":1,"mcheck":"ok"}
@@ -2661,7 +2655,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Tvoje otázka jmenuje {card}. Její stránka má jeden výklad:","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Tvoje otázka jmenuje {card}. Její stránka obsahuje výklady ({count}):","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Tvé výsledky","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Tvé výsledky a série se uchovávají v tomto prohlížeči, bez ohledu na tvou odpověď ohledně cookies.","from":"machine","by":"haiku","run":"2026-12-05-cs-07","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"denní hádanka Wingspan","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"žaludy","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"upraveno tak, aby se vešlo na kartu","from":"machine","by":"haiku","run":"2026-12-08-cs-03","glossary":4,"mcheck":"ok"}

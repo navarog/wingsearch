@@ -1,0 +1,134 @@
+{
+ "bird": "Lonchura caniceps",
+ "slug": "grey-headed-mannikin",
+ "name": "Grey-Headed Mannikin",
+ "sources": {
+  "wikipedia": "Grey-headed_mannikin",
+  "wikidata": "Q1300919"
+ },
+ "why": [
+  "The article has four sentences. The one thing they tell of this bird alone is where it is native, so the lead is the Papuan Peninsula; beside it stand what kind of finch it is and its second name.",
+  "The bird has no book and no picture, and nothing in hand tells its size, its food, its nest or its ways: those parts are left out. Its habitat stands in Range under “Where it lives”. The estimate of how large its range is stands beside the status. No sentence names a land of the map’s set, so Range has no map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A finch of the Papuan Peninsula",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Papuan Peninsula is this finch’s native home.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is one of the estrildid finches.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Wetlands, shrubland and moist savanna are the places where it is found.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead2b",
+      "say": "Another name for it is the grey-headed munia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its scientific name is Lonchura caniceps.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the head of the page shows the scientific name already; a part of names would hold this one line and the second name, which stands in the lead"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nomap",
+   "what": "map",
+   "none": "a land that the map can fill.",
+   "looked": "Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: its sentences name one place of the bird, the Papuan Peninsula, and no country, state, province or island of the map’s set."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence gives one, and neither does its box. Wikidata, item Q1300919, revision 2534030433: its one mass names as its source a work that this site links and never copies, so it is not shown."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence gives one, and neither does its box. Wikidata, item Q1300919, revision 2534030433: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Grey-headed mannikin”, the revision of 17 October 2026: no sentence speaks of eggs or of a nest, and neither does its box. Wikidata, item Q1300919, revision 2534030433: its one count of young names as its source a work that this site links and never copies, so it is not shown."
+  }
+ ],
+ "doubts": [
+  "The page is thin because the article is: four sentences, 52 words. Every line says what one of them carries and nothing is added. Size, Food, Nesting, Behaviour, Fun facts and Its names are left out: no source in hand has anything for them but the second name and the scientific name.",
+  "The estimate of the range: the build’s reading of the article skips raised text, so the sentence in hand ends in “km”; the pinned page writes km with a raised 2. The line says square kilometres, as the pinned page does. A second reader who is given the sentence as the build reads it may doubt the word “square”; the line is then to be dropped, not argued. The numbers are not shown as a figure: as written they are four of Wikipedia’s words, and this page may show two.",
+  "The map: the Papuan Peninsula is the only place a sentence names. The map’s set has no area of that name. It has Papua New Guinea, whole and as its main part, and Papua, a province of Indonesia; the sentence names neither, and no source in hand says in which land the peninsula lies. So nothing is filled and Range has no map. This is an open case for whoever rules on maps: whether the peninsula’s name fills a land.",
+  "The name: the card calls the bird Grey-Headed Mannikin; the article has two names, grey-headed mannikin and grey-headed munia. The page’s head is the card’s, and the lead tells the second name.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s last sentence says the same and names no year; the note under the article’s box dates its own source 2018, which is no sentence and is not shown.",
+  "Wikidata’s mass (11.5 gram, marked as an adult’s weight) and its “litter size” of 5 both name the Handbook of the Birds of the World as their source, a work this site links and never copies: neither is shown.",
+  "The card: only its nest may stand on a page. Nesting is left out, since no source says a word of eggs or nest, so the card’s nest (“wild”) is not shown. The card’s habitat is grassland; the article has moist savanna, shrubland and wetlands, and the page shows the article’s.",
+  "The trial of the fifth build (10 Dec 2026): a second reader doubted the word “square” of the line on the estimate of the range, as this spec foresaw. The line is dropped; Conservation is the status alone."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

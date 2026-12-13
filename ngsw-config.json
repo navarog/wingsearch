@@ -36,7 +36,6 @@
       "installMode": "prefetch",
       "resources": {
         "files": [
-          "/media/background.webp",
           "/media/flycatcher.webp",
           "/media/footer-background.webp",
           "/media/brown.webp",
@@ -48,6 +47,8 @@
           "/assets/cards/backgrounds/hummingbird-background.webp",
           "/assets/tit-400.webp",
           "/assets/tit-800.webp",
+          "/assets/icons/pwa/192-any-perch.png",
+          "/assets/icons/pwa/512-maskable-perch.png",
           "/assets/icons/svg/*.svg",
           "/assets/icons/**/*.webp",
           "!/assets/icons/png/action_cube.webp",
@@ -86,7 +87,7 @@
       ],
       "cacheConfig": {
         "strategy": "freshness",
-        "maxSize": 1000,
+        "maxSize": 1500,
         "maxAge": "180d",
         "timeout": "4s"
       }

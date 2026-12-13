@@ -2613,7 +2613,6 @@
 {"kind":"ui","en":"About this map","t":"Apie šį žemėlapį","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Apie šį tekstą","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Apie šį vertimą","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Sutinku","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Adaptuota (iškirpta iki kortos) pagal {author} nuskaitymą pagal {licence}.","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Papildomi Azijos paukščiai","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Papildomi susiję oficialūs paaiškinimai","from":"machine","by":"haiku","run":"2026-12-09-lt-01","glossary":3,"mcheck":"ok"}
@@ -2671,7 +2670,6 @@
 {"kind":"ui","en":"Conservation","t":"Apsauga","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Žemyno ženklas","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Prisidėkite prie savo kalbos","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Slapukų nustatymai","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Nukopijuota. Įklijuokite, kur norite.","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Nepavyko nukopijuoti. Pažymėkite toliau esantį tekstą ir nukopijuokite jį.","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Įtraukti visus paukščius","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"changed"}
@@ -2679,7 +2677,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Įtraukti visus kolibrius","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Su 🖤 sukūrė {name}","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"changed"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Kritiškai nykstanti: Raudonojo sąrašo pavadinimas rūšiai, kuriai labai didelis pavojus visiškai išnykti laisvėje.","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Atsisakyti","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Nupiešė Robbie su {name} pagalba","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Kiekviena juosta – ilgis iš knygos, nubrėžtas vienoje liniuotėje.","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Kiekvienas spėjimas gauna septynias plyteles, lyginančias jį su šiandienos paukščiu: buveinė, maistas, lizdas, sparnų plotis, taškai, kiaušiniai ir galios spalva.","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
@@ -2742,8 +2739,6 @@
 {"kind":"ui","en":"How the map is made","t":"Kaip sudarytas žemėlapis","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Kaip žaisti","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Kaip žaisti {name}","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Jei sutinkate, Google Analytics skaičiuoja apsilankymus ir tai, kurios funkcijos naudojamos. Jūsų kalbos ir papildymų nustatymai vis tiek išsaugomi slapukuose šiame įrenginyje.","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Jei sutikote su slapukais, Google Analytics suskaičiuoja, kad atidarėte dienos galvosūkį, kiekvieno spėjimo numerį ir ar įveikėte jį, atsisakėte ar pasidalijote. Niekada nesiunčiamas paukščio pavadinimas ar tai, ką įvedėte.","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Paprastais žodžiais, angliškai. Nurodykite kortą, jei klausimas apie konkrečią kortą.","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Knygos žodžiais","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Žaidime","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
@@ -2777,7 +2772,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Ieškota, bet nerasta:","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Mažiausia kaina maistu","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Iš anksto ačiū!","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Ar galime skaičiuoti jūsų apsilankymą?","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Daugiau apie kalbos palaikymą","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Daugiausia kiaušinių","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Daugiausia taškų","from":"machine","by":"haiku","run":"2026-12-05-lt-01","glossary":1,"mcheck":"ok"}
@@ -2997,7 +2991,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Jūsų klausime minima {card}. Jos puslapyje yra vienas oficialus paaiškinimas:","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Jūsų klausime minima {card}. Jos puslapyje yra {count} oficialių paaiškinimų:","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Jūsų rezultatai","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Jūsų rezultatai ir serija saugomi šioje naršyklėje, kad ir ką atsakytumėte dėl slapukų.","from":"machine","by":"haiku","run":"2026-12-05-lt-08","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"kasdienis Wingspan galvosūkis","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"gilės","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"pritaikyta prie kortos","from":"machine","by":"haiku","run":"2026-12-08-lt-01","glossary":3,"mcheck":"ok"}

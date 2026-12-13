@@ -1,0 +1,436 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Spotted Owl",
+ "box": [
+  -1391.7,
+  -561.7,
+  646.5,
+  438.7
+ ],
+ "by_step": [
+  32,
+  18,
+  2,
+  0,
+  0
+ ],
+ "card": 226,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -133,
+   -31,
+   2
+  ],
+  [
+   -134,
+   -30,
+   2
+  ],
+  [
+   -132,
+   -30,
+   3
+  ],
+  [
+   -135,
+   -29,
+   2
+  ],
+  [
+   -133,
+   -29,
+   5
+  ],
+  [
+   -134,
+   -28,
+   5
+  ],
+  [
+   -132,
+   -28,
+   1
+  ],
+  [
+   -135,
+   -27,
+   21
+  ],
+  [
+   -133,
+   -27,
+   4
+  ],
+  [
+   -136,
+   -26,
+   6
+  ],
+  [
+   -134,
+   -26,
+   59
+  ],
+  [
+   -132,
+   -26,
+   1
+  ],
+  [
+   -135,
+   -25,
+   55
+  ],
+  [
+   -133,
+   -25,
+   18
+  ],
+  [
+   -134,
+   -24,
+   12
+  ],
+  [
+   -132,
+   -24,
+   41
+  ],
+  [
+   -135,
+   -23,
+   1
+  ],
+  [
+   -133,
+   -23,
+   214
+  ],
+  [
+   -131,
+   -23,
+   52
+  ],
+  [
+   -123,
+   -23,
+   5
+  ],
+  [
+   -121,
+   -23,
+   1
+  ],
+  [
+   -132,
+   -22,
+   26
+  ],
+  [
+   -130,
+   -22,
+   62
+  ],
+  [
+   -124,
+   -22,
+   42
+  ],
+  [
+   -122,
+   -22,
+   1
+  ],
+  [
+   -118,
+   -22,
+   2
+  ],
+  [
+   -131,
+   -21,
+   2
+  ],
+  [
+   -129,
+   -21,
+   10
+  ],
+  [
+   -123,
+   -21,
+   18
+  ],
+  [
+   -121,
+   -21,
+   1
+  ],
+  [
+   -119,
+   -21,
+   1
+  ],
+  [
+   -117,
+   -21,
+   8
+  ],
+  [
+   -130,
+   -20,
+   2
+  ],
+  [
+   -128,
+   -20,
+   29
+  ],
+  [
+   -124,
+   -20,
+   1
+  ],
+  [
+   -122,
+   -20,
+   25
+  ],
+  [
+   -120,
+   -20,
+   35
+  ],
+  [
+   -118,
+   -20,
+   18
+  ],
+  [
+   -116,
+   -20,
+   7
+  ],
+  [
+   -121,
+   -19,
+   251
+  ],
+  [
+   -119,
+   -19,
+   1
+  ],
+  [
+   -115,
+   -19,
+   6
+  ],
+  [
+   -120,
+   -18,
+   4
+  ],
+  [
+   -116,
+   -18,
+   2
+  ],
+  [
+   -119,
+   -17,
+   19
+  ],
+  [
+   -117,
+   -17,
+   2
+  ],
+  [
+   -118,
+   -16,
+   1
+  ],
+  [
+   -117,
+   -15,
+   2
+  ],
+  [
+   -111,
+   -15,
+   10
+  ],
+  [
+   -116,
+   -14,
+   4
+  ],
+  [
+   -113,
+   -13,
+   5
+  ],
+  [
+   -114,
+   -12,
+   8
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-MEX-su-USB",
+ "hexagon_width": 20,
+ "hexagons": 52,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "CPL3G"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Strix occidentalis"
+ ],
+ "records": 1115,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Strix occidentalis",
+ "slug": "spotted-owl",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    821
+   ],
+   [
+    "Mexico",
+    160
+   ],
+   [
+    "Canada",
+    2
+   ]
+  ],
+  "records": 1115,
+  "sea": 132,
+  "states": [
+   [
+    "California",
+    402
+   ],
+   [
+    "Arizona",
+    212
+   ],
+   [
+    "Oregon",
+    86
+   ],
+   [
+    "New Mexico",
+    53
+   ],
+   [
+    "Utah",
+    47
+   ],
+   [
+    "Washington",
+    13
+   ],
+   [
+    "Texas",
+    8
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 52 hexagons hold 1,115 records. Most records lie in the United States of America (74%) and Mexico (14%). In the United States of America most lie in California, Arizona and Oregon. 12% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 128° W to 64° W, 51° N to 12° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 190 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 190 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (74%) and Mexico (14%). In the United States of America most lie in California, Arizona and Oregon. 12% lie at sea or on small islands the map does not name."
+ }
+}

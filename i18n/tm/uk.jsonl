@@ -2518,7 +2518,6 @@
 {"kind":"ui","en":"About this map","t":"Про цю карту","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Про цей текст","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Про цей переклад","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Прийняти","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Адаптовано (обрізано під карту) зі скану: {author}, ліцензія {licence}.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Додаткові азійські птахи","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Додаткові пов'язані роз'яснення правил","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2576,7 +2575,6 @@
 {"kind":"ui","en":"Conservation","t":"Охорона природи","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Позначка континенту","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Долучіться до перекладу","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Налаштування cookie","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Скопійовано. Вставте, куди потрібно.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Не вдалося скопіювати. Виділіть текст нижче та скопіюйте його.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Враховувати всіх птахів","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2584,7 +2582,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Враховувати всіх колібрі","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Створено з 🖤 від {name}","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Критично зникаючий: назва Червоного списку для виду з надзвичайно високим ризиком вимирання в природі.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Відхилити","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Намальовано Robbie за допомогою {name}","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Кожен стовпчик — довжина з книжки, подана на одній шкалі.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Кожна спроба отримує сім плиток, що порівнюють її з птахом дня: ареал, корм, гніздо, розмах крил, бали, яйця та колір властивості.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2647,8 +2644,6 @@
 {"kind":"ui","en":"How the map is made","t":"Як зроблено карту","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Як грати","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Як грати в {name}","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Якщо ви погодитеся, Google Analytics рахуватиме відвідування і те, якими функціями користуються. Налаштування мови й доповнень у будь-якому разі зберігаються в cookie на цьому пристрої.","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Якщо ви прийняли cookies, Google Analytics рахує, що ви відкрили головоломку дня, номер кожної спроби і чи розв'язали ви її, здалися або поділилися. Їй ніколи не надсилають назву птаха чи будь-що, що ви ввели.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Простими словами, англійською. Назвіть карту, якщо питання стосується карти.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Словами книги","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"In the game","t":"У грі","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2682,8 +2677,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Шукалося, але не знайдено:","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Найменша вартість у кормі","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Заздалегідь дякуємо!","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit?","t":"Чи може Google Analytics врахувати ваш візит?","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"May we count your visit?","t":"Чи можемо ми врахувати ваш візит?","from":"community","source":"i18n/uk.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"More about language support","t":"Більше про підтримку мов","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Найбільше яєць","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Найбільше балів","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
@@ -2904,7 +2897,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Ваше запитання стосується {card}. На її сторінці одне роз'яснення правил:","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Ваше запитання стосується {card}. На її сторінці є роз'яснення правил ({count}):","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Your results","t":"Ваші результати","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Ваші результати та серія зберігаються в цьому браузері незалежно від вашої відповіді щодо файлів cookie.","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"щоденна головоломка Wingspan","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"жолуді","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"адаптовано під карту","from":"machine","by":"haiku","run":"2026-12-09-uk-02","glossary":1,"mcheck":"ok"}

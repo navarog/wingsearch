@@ -1707,7 +1707,6 @@
 {"kind":"ui","en":"About this map","t":"Σχετικά με αυτόν τον χάρτη","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Σχετικά με αυτό το κείμενο","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Σχετικά με αυτή τη μετάφραση","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Αποδοχή","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Προσαρμοσμένο (κομμένο στην κάρτα) από σάρωση του {author}, με άδεια {licence}.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Additional Asian Avians","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Επιπλέον σχετικές διευκρινίσεις","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
@@ -1765,7 +1764,6 @@
 {"kind":"ui","en":"Conservation","t":"Προστασία","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Ένδειξη ηπείρου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Συνεισφέρε στη γλώσσα σου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Ρυθμίσεις cookies","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Αντιγράφηκε. Επικόλλησέ το όπου θέλεις.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Δεν ήταν δυνατή η αντιγραφή. Επίλεξε το κείμενο παρακάτω και αντίγραψέ το.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Συμπερίληψη όλων των πουλιών","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
@@ -1773,7 +1771,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Συμπερίληψη όλων των κολιμπρί","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Δημιουργήθηκε με 🖤 από {name}","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Κρισίμως Κινδυνεύον: η ονομασία της Κόκκινης Λίστας για είδος με εξαιρετικά υψηλό κίνδυνο εξαφάνισης στη φύση.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"Decline","t":"Απόρριψη","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Σχεδιάστηκε από τον Robbie με τη βοήθεια του {name}","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Κάθε μπάρα είναι ένα μήκος από κάποιο βιβλίο, στην ίδια κλίμακα.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Κάθε προσπάθεια παίρνει επτά πλακίδια που τη συγκρίνουν με το πουλί της ημέρας: βιότοπος, τροφή, φωλιά, άνοιγμα φτερών, πόντοι, αυγά και χρώμα ικανότητας.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
@@ -1836,8 +1833,6 @@
 {"kind":"ui","en":"How the map is made","t":"Πώς φτιάχτηκε ο χάρτης","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Πώς να παίξεις","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Πώς να παίξεις το {name}","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Αν αποδεχτείς, το Google Analytics μετράει τις επισκέψεις και ποιες λειτουργίες χρησιμοποιούνται. Οι ρυθμίσεις γλώσσας και επεκτάσεων αποθηκεύονται σε cookies σε αυτή τη συσκευή όπως και να έχει.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Αν αποδέχτηκες τα cookies, το Google Analytics μετράει ότι άνοιξες το σημερινό παζλ, τον αριθμό κάθε εικασίας, και αν το έλυσες, το παράτησες ή το μοιράστηκες. Ποτέ δεν στέλνεται το όνομα ενός πουλιού ούτε ό,τι έχεις γράψει.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"Με απλά λόγια, στα αγγλικά. Ονόμασε την κάρτα, αν αφορά κάποια.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Με τα λόγια του βιβλίου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Στο παιχνίδι","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
@@ -1871,7 +1866,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Αναζητήθηκαν, και δεν βρέθηκαν:","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Χαμηλότερο κόστος σε τροφή","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Σε ευχαριστώ εκ των προτέρων!","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"May we count your visit?","t":"Να μετράμε την επίσκεψή σου;","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Περισσότερα για την υποστήριξη γλωσσών","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Περισσότερα αυγά","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Περισσότεροι πόντοι","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
@@ -2091,7 +2085,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Η ερώτησή σου αναφέρει την κάρτα {card}. Η σελίδα της έχει μία διευκρίνιση:","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Η ερώτησή σου αναφέρει την κάρτα {card}. Η σελίδα της έχει {count} διευκρινίσεις:","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Τα αποτελέσματά σου","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Τα αποτελέσματά σου και το σερί σου διατηρούνται σε αυτόν τον περιηγητή, ό,τι κι αν απάντησες για τα cookies.","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"ένα καθημερινό παζλ του Wingspan","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"βελανίδια","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"προσαρμοσμένο για να χωράει στην κάρτα","from":"machine","by":"haiku","run":"2026-12-09-el-02","glossary":1,"mcheck":"ok"}

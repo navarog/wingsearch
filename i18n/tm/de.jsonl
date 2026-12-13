@@ -2834,7 +2834,6 @@
 {"kind":"ui","en":"About this map","t":"Über diese Karte","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"Über diesen Text","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"Über diese Übersetzung","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Akzeptieren","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Angepasst (auf die Karte zugeschnitten) nach einem Scan von {author} unter {licence}.","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Zusätzliche asiatische Vögel","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Zusätzliche verwandte Regelklarstellungen","from":"machine","by":"haiku","run":"2026-12-09-de-01","glossary":12,"mcheck":"ok"}
@@ -2892,7 +2891,6 @@
 {"kind":"ui","en":"Conservation","t":"Naturschutz","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Kontinentsymbol","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Zu deiner Sprache beitragen","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Cookie-Einstellungen","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Kopiert. Füge es ein, wo du möchtest.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Kopieren nicht möglich. Markiere den Text unten und kopiere ihn.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Anzahl bei allen Vögeln","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
@@ -2900,7 +2898,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Anzahl bei allen Kolibris","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Erstellt mit 🖤 von {name}","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Vom Aussterben bedroht: Die Bezeichnung der Roten Liste für eine Art mit extrem hohem Risiko, in freier Natur auszusterben.","from":"machine","by":"haiku","run":"2026-12-09-de-03","glossary":12,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Ablehnen","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Gezeichnet von Robbie mit Hilfe von {name}","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Jeder Balken ist eine Länge aus einem Buch, auf einem gemeinsamen Lineal dargestellt.","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Jeder Versuch erhält sieben Kacheln, die ihn mit dem heutigen Vogel vergleichen: Lebensraum, Futter, Nest, Spannweite, Siegpunkte, Eier und Fähigkeitsfarbe.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
@@ -2963,8 +2960,6 @@
 {"kind":"ui","en":"How the map is made","t":"Wie die Karte entsteht","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"So wird gespielt","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"So wird {name} gespielt","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Wenn du zustimmst, zählt Google Analytics die Besuche und welche Funktionen genutzt werden. Deine Sprach- und Erweiterungseinstellungen werden so oder so in Cookies auf diesem Gerät gespeichert.","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Wenn du Cookies akzeptiert hast, zählt Google Analytics, dass du das Tagesrätsel geöffnet hast, die Nummer jedes Versuchs, und ob du es gelöst, aufgegeben oder geteilt hast. Es wird nie ein Vogelname oder etwas, das du eingegeben hast, übermittelt.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"In einfachen Worten, auf Englisch. Nenne die Karte, falls es um eine geht.","from":"machine","by":"haiku","run":"2026-12-05-de-01","glossary":5,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"Mit den Worten des Buches","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"Im Spiel","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
@@ -2998,8 +2993,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Gesucht, aber nicht gefunden:","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Niedrigste Futterkosten","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Vielen Dank im Voraus!","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
-{"kind":"ui","en":"May Google Analytics count your visit?","t":"Darf Google Analytics deinen Besuch zählen?","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
-{"kind":"ui","en":"May we count your visit?","t":"Dürfen wir deinen Besuch zählen?","from":"community","source":"i18n/de.xlsx, sheet Other: a label of the site, not printed on a card","by":"the translators of the workbook"}
 {"kind":"ui","en":"More about language support","t":"Mehr zur Sprachunterstützung","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Meiste Eier","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Meiste Siegpunkte","from":"machine","by":"haiku","run":"pilot-de","glossary":4,"mcheck":"ok"}
@@ -3220,7 +3213,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Deine Frage nennt {card}. Die Seite der Karte hat eine Regelklarstellung:","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"changed"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Deine Frage nennt {card}. Die Seite der Karte hat {count} Regelklarstellungen:","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"changed"}
 {"kind":"ui","en":"Your results","t":"Deine Ergebnisse","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Deine Ergebnisse und deine Serie werden in diesem Browser gespeichert, unabhängig davon, was du zu Cookies geantwortet hast.","from":"machine","by":"haiku","run":"2026-12-05-de-10","glossary":6,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"ein tägliches Wingspan-Rätsel","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"Eicheln","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"an die Karte angepasst","from":"machine","by":"haiku","run":"2026-12-08-de-10","glossary":12,"mcheck":"ok"}

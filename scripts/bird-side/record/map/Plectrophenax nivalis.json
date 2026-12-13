@@ -46,7 +46,7 @@
    "fact": "map6"
   },
   {
-   "area": "NLD",
+   "area": "su-NLD",
    "kind": "winters",
    "words": "the Netherlands, Germany, Poland, Ukraine",
    "fact": "mapw2",
@@ -67,7 +67,7 @@
    "source": "wikipedia"
   },
   {
-   "area": "UKR",
+   "area": "su-UKR",
    "kind": "winters",
    "words": "the Netherlands, Germany, Poland, Ukraine",
    "fact": "mapw2",

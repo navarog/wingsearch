@@ -1,7 +1,5 @@
-// The beak of the Fan Art Pack's card, under the fold over what the card says. Set as the page's
-// running text is: the colours and the face are the page's (bird-card-detail.component.scss).
-$ink: #4a4139;
-$soft: #73675d;
+// The beak of the Fan Art Pack's card, under what the card says in words. Set as the page's running
+// text is.
 // The widest a block of running text gets on the page.
 $measure: 540px;
 
@@ -11,17 +9,16 @@ $measure: 540px;
 
 .pack-beak {
     max-width: $measure;
-    margin-top: 14px;
-    font-family: Jost, var(--script-face, sans-serif), sans-serif;
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 1.58;
+    font-family: var(--ws-f-text);
+    font-size: var(--ws-t-body);
+    font-weight: 400;
+    line-height: 1.5;
     letter-spacing: normal;
-    color: $ink;
+    color: var(--ws-ink);
 }
 
 .beak-label {
-    font-weight: 400;
+    font-weight: 600;
 }
 
 // The two cards side by side, and one under the other where the line is too short for both.
@@ -41,16 +38,7 @@ $measure: 540px;
 }
 
 .beak-note {
-    font-size: 13px;
-    font-weight: 400;
+    font-size: var(--ws-t-fine);
     line-height: 1.45;
-    color: $soft;
-}
-
-// ---- a phone ----
-
-@media (max-width: 760px) {
-    .pack-beak {
-        font-size: 16px;
-    }
+    color: var(--ws-ink-2);
 }

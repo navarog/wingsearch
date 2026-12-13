@@ -1,0 +1,33 @@
+{
+ "bird": "Amazonetta brasiliensis",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "widely extended in South America",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Guiana",
+   "why": "given only as the northern end of the range; an end of a range is not drawn as a place of its own",
+   "fact": "nd5"
+  },
+  {
+   "words": "the Straits of Magellan",
+   "why": "a strait, given as the southern end of the range; water, not a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "near Buenos Ayres",
+   "why": "a city, near which the bird is usually met; a city is not a land that the map can fill",
+   "fact": "nd3"
+  },
+  {
+   "words": "in La Plata",
+   "why": "named for what the bird is called there; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

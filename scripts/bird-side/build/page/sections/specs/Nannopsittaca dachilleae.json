@@ -1,0 +1,467 @@
+{
+ "bird": "Nannopsittaca dachilleae",
+ "slug": "amazonian-parrotlet",
+ "name": "Amazonian Parrotlet",
+ "sources": {
+  "wikipedia": "Manu_parrotlet",
+  "wikidata": "Q1269126"
+ },
+ "why": [
+  "The article is short, and the one story that is this bird’s alone is how late it was found: in 1985, by three people on a river journey in Peru, who named it after a colleague. So the lead is the finding; the clay it eats, which a child would repeat first, is told as the fun facts.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and weight, and on the card’s nest. The one possible nest and the flocks stand as one part, since each alone is too thin; the map is filled for the one sentence that names three countries."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Discovered in 1985",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In 1985 three explorers found a bird new to science, on a river in eastern Peru.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1",
+       "wp:Taxonomy_and_naming/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Three people found it together: Irma Franke, John P. O’Neill and Charles A. Munn.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The river they were exploring was the Manú, in the national park of the same name.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The new bird was named after a colleague of the scientists, Barbara D’Achille, a journalist and conservationist.",
+      "on": [
+       "wp:Taxonomy_and_naming/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, for a grown bird."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is bright green, from the nape down over the rump to the tail.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The forehead and the front of the crown are pale blue.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Underneath it is a paler green with more yellow in it: on the breast, the belly and below the tail.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "So far nobody has described a difference between males and females.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest in the lowlands, close to rivers and to bamboo.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For the most part it lives in forests that grow along rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Above all, those riverside forests that are made up of two particular kinds of tree, one of them a cecropia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually feeds on the ground, looking for seeds, or at places where rivers have left minerals.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Above all it takes the seeds that Guadua bamboos leave behind.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "title": "Nest and flocks",
+   "with": [
+    "behaviour"
+   ],
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A burrow seen in a cluster of bromeliads was possibly a nest of this bird.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds in a flock",
+        "stat": {
+         "id": "flock",
+         "fig": "5–12",
+         "unit": "birds",
+         "as": "5 to 12 birds",
+         "on": [
+          "wp:Behavior/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The researchers who described the bird found it in flocks of this size again and again.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The sounds a flock makes are rather like squawking or peeping.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru, Bolivia and Brazil are each filled whole, though the bird has only a patchy spread there. Another sentence names parts: southern Peru and north-west Bolivia.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only from a sentence of Wikipedia’s that names three countries; each is filled whole. The bird’s spread in them is patchy, and the first line below names parts only: southern Peru and north-western Bolivia. The lines below name no part of Brazil. The Amazon basin has no fill of its own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a native of the west of the Amazon basin, and lives from southern Peru as far as north-western Bolivia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is spread in patches over Peru, Bolivia and Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Most of the birds live in Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main trouble it faces is that industry breaks up its habitat and spoils it.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Mining above all, and the roads that go with it.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It eats clay.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Clay licks are narrow layers laid bare in a sheer river bank. For this bird they are an important source of sodium and other minerals.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It turned up to eat clay once in two or three days, around the middle of the day, and ate for about 30 minutes.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Groups of tui parakeets, cobalt-winged parakeets and dusky-billed parrotlets appeared with it.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls this bird the Manu parrotlet, and gives Amazonian parrotlet as its other name.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name, Nannopsittaca dachilleae, means d’Achille’s dwarf parrot.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Nannopsittaca is made of Latin and Greek words for a dwarf and for a parrot; dachilleae is the surname d’Achille in a Latin form.",
+      "on": [
+       "wp:Taxonomy_and_naming/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata’s item gives the bird’s daily rhythm as “diurnality”: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a parrot that is awake by day surprises nobody, and the item’s word is no word for a child of ten"
+  },
+  {
+   "say": "The riverside forests it is found in above all are those of Cecropia membranacea and of a second tree.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "two Latin names of trees, one of them in a spelling that is not the usual one; the line of Habitat says “two kinds of tree” and its “i” leads to the names"
+  },
+  {
+   "say": "Nannopsittaca: the Latin word for a dwarf goes back to a Greek one, and so does the Latin word for a parrot, which is used here in its feminine form.",
+   "on": [
+    "wp:Taxonomy_and_naming/p2/s1"
+   ],
+   "why": "left out for length; the line of Its names says that the word is made of Latin and Greek words for a dwarf and a parrot"
+  },
+  {
+   "say": "The ear feathers, some inner wing feathers and the feathers that cover the wing are bright green too; the cheek stripe is of the paler green.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the sentences name them by words of the trade that a child does not know; the lines keep to nape, rump, tail, breast and belly"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Manu parrotlet”, the revision of 3 October 2025: no sentence gives one, and nothing else the article shows does. Wikidata, item Q1269126 (revision 2577242377): no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Manu parrotlet”, the revision of 3 October 2025: no sentence speaks of eggs, and nothing else the article shows does. Wikidata, item Q1269126 (revision 2577242377): no statement about eggs."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Amazonian Parrotlet, the article is headed Manu parrotlet and gives the card’s name second; the page’s head is the card’s, and Its names tells both.",
+  "The size: the article gives no length, no weight and no wingspan. The weight shown (42 g) is Wikidata’s, marked there as an adult weight and resting on a paper about parrots at clay licks in south-eastern Peru. The card prints a wingspan of 25 cm; a page shows only the card’s nest, so the wingspan stands as looked for and not found.",
+  "The look: the sentence on the blue parts names a third part by a word that seems to be a slip for the patch between eye and bill; the page leaves it out. The words of the trade in the three sentences (for the ear feathers, the inner wing feathers, the cheek stripe) are left out too; the lines say less than the sentences, never more.",
+  "The trees: the sentence on the riverside forests names two trees in Latin, one in a spelling other than the usual one for that tree. The page names neither and says “two kinds of tree”.",
+  "The food: the sentence on foraging can be read two ways (seeds looked for on the ground or among what rivers leave; or the minerals themselves taken). The line keeps both open: it feeds on the ground and looks for seeds, or goes to places where rivers have left minerals.",
+  "The clay: the sentence on clay licks is not whole in its grammar. The page takes from it only that the licks are an important source of nutrients, that they are narrow layers open in an upright river bank, and that sodium and other minerals are what the bird gets there. That the bird eats the clay is the next sentence’s.",
+  "The nest: the article knows one possible nest, a burrow among bromeliads; the card’s word is cavity. Both are shown, each as its source’s. No source in hand gives a number of eggs.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article’s opening says the same status and names no year.",
+  "The map rests on one sentence alone, which names Brazil, Bolivia and Peru as lands of the bird: each is filled whole by the clause “named”, kind “lives”. The opening sentence names parts (the south of Peru, the north-west of Bolivia) that the map’s set does not have, and the article calls the spread patchy; no sentence names a part of Brazil, so by the ruling of 6 Dec 2026 on a land named only as a land Brazil is filled whole, and is the largest patch of the map for a bird of the western Amazon. The line under the map says so. No ruling of 7 Dec 2026 on Europe’s main parts, on old books or on ruled words meets this map; the answer of that day on a part the set does not have is followed in that the line under the map names the two parts.",
+  "Wikidata’s “diurnality” (active by day) has a reference of its own and may be shown; it is not, as a child learns nothing from it."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

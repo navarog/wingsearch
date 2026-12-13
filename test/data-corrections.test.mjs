@@ -2,8 +2,9 @@
 // the data was once wrong in exactly this way. The JSON is generated from the spreadsheets
 // under scripts/transform/ and i18n/, so a failure here is fixed there and regenerated,
 // never by editing the JSON.
-// Five checks are of another kind and say so where they stand: the points of Horsfield's Bushlark,
-// and a habitat, a food cost or a facing of four other birds, were read on no printed card.
+// Six checks are of another kind and say so where they stand: the points of Horsfield's Bushlark,
+// a habitat, a food cost or a facing of four other birds, and the facing of the Inca Tern were
+// read on no printed card.
 // So do the checks of the appendix entry about caching food, which stands on Mountain Chickadee
 // and not on Mourning Dove: the publisher's appendix was not read for it.
 import { test } from 'node:test'
@@ -329,6 +330,30 @@ test('Gould\'s Finch faces right, as the data said until October 2025 and the Wi
   assert.equal(card['Beak direction'], 'R')
   // The line of the bird's page about the beak of its Fan Art Pack card goes by these two.
   assert.equal(card['Fan art beak direction'], 'R')
+})
+
+// The Inca Tern (card 638, Americas expansion) faces neither way in this data, and that was not
+// read on the printed card: no printed card and no file of the publisher's that shows this card
+// was read.
+// What it rests on:
+// - a report to this repository (issue 114): it was reported on 12 December 2026 by a visitor,
+//   asked how the printed card shows the bird, that the bird faces straight ahead;
+// - the printed rules of the Oceania expansion (p. 11), by which a bird whose beak points straight
+//   ahead counts neither for the goal of beaks pointing left nor for the goal of beaks pointing
+//   right. The list of such birds that follows there ends with that expansion's birds, and no
+//   printed list of the Americas expansion's was found, so no printed list that was read names
+//   this card.
+// The row came facing right in commit 96cb6966db (24 January 2026), which brought the Americas
+// expansion's birds, and the data said right until December 2026.
+// So a spreadsheet that is brought in whole can bring the right back, and this test is what says
+// so then. Whoever reads the printed card writes here where the facing was read, and where the
+// beak points to a side changes the cell (the sheet Birds of
+// scripts/transform/wingspan-card-list.xlsx) and makes the data again.
+test('Inca Tern faces neither way, on a visitor\'s report that the bird faces straight ahead (no printed card was read)', () => {
+  const card = birdNamed('Inca Tern')
+  assert.notEqual(card['Beak direction'], 'R',
+    'Inca Tern faces right again, as this data had it from January to December 2026')
+  assert.equal(card['Beak direction'], 'N')
 })
 
 // The appendix entry about caching food stands on Mountain Chickadee (card 171, base game) and not

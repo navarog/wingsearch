@@ -2076,7 +2076,6 @@
 {"kind":"ui","en":"About this map","t":"За тази карта","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this text","t":"За този текст","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"About this translation","t":"За този превод","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Accept","t":"Приемам","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Adapted (cut to the card) from a scan by {author} under {licence}.","t":"Адаптирано (изрязано по картата) от сканиране на {author} под {licence}.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional Asian Avians","t":"Допълнителни азиатски птици","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Additional related rulings","t":"Допълнителни свързани разяснения","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
@@ -2134,7 +2133,6 @@
 {"kind":"ui","en":"Conservation","t":"Опазване","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Continent indicator","t":"Индикатор за континент","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Contribute to your language","t":"Допринеси за своя език","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Cookie settings","t":"Настройки на бисквитките","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Copied. Paste it wherever you like.","t":"Копирано. Постави го където искаш.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Could not copy. Select the text below and copy it.","t":"Не можа да се копира. Избери текста по-долу и го копирай.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Count in all birds","t":"Включи всички птици","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
@@ -2142,7 +2140,6 @@
 {"kind":"ui","en":"Count in all hummingbirds","t":"Включи всички колибрита","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"changed"}
 {"kind":"ui","en":"Created with 🖤 by {name}","t":"Създадено с 🖤 от {name}","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.","t":"Критично застрашен: наименованието на Червения списък за вид с изключително висок риск да изчезне от дивата природа.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Decline","t":"Откажи","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Drawn by Robbie with the help from {name}","t":"Нарисувано от Robbie с помощта на {name}","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each bar is a length from a book, set on one ruler.","t":"Всяка лента е дължина от книга, поставена върху една линийка.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.","t":"Всеки опит получава седем плочки, които го сравняват с днешната птица: местообитание, храна, гнездо, размах на крилете, точки, яйца и цвят на способността.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
@@ -2205,8 +2202,6 @@
 {"kind":"ui","en":"How the map is made","t":"Как е направена картата","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play","t":"Как се играе","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"How to play {name}","t":"Как се играе {name}","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.","t":"Ако приемеш, Google Analytics брои посещенията и кои функции се използват. Езикът и настройките за разширения се запазват в бисквитки на това устройство във всеки случай.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.","t":"Ако си приел бисквитките, Google Analytics брои, че си отворил днешната задача, броя на всеки опит и дали си я решил, предал си се или си я споделил. Никога не се изпраща името на птица или нещо, което си написал.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In plain words, in English. Name the card if it is about one.","t":"С прости думи, на английски. Назови картата, ако въпросът е за една.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the book’s words","t":"С думите от книгата","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"In the game","t":"В играта","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
@@ -2240,7 +2235,6 @@
 {"kind":"ui","en":"Looked for, and not found:","t":"Търсено, но не е намерено:","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Lowest food cost","t":"Най-ниска цена в храна","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Many thanks in advance!","t":"Много благодаря предварително!","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"changed"}
-{"kind":"ui","en":"May we count your visit?","t":"Може ли да броим посещението ти?","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"More about language support","t":"Още за поддръжката на езици","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most eggs","t":"Най-много яйца","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Most points","t":"Най-много точки","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
@@ -2460,7 +2454,6 @@
 {"kind":"ui","en":"Your question names {card}. Its page has one ruling:","t":"Въпросът ти споменава {card}. Страницата му има едно разяснение:","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your question names {card}. Its page has {count} rulings:","t":"Въпросът ти споменава {card}. Страницата му има {count} разяснения:","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"Your results","t":"Твоите резултати","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
-{"kind":"ui","en":"Your results and streak are kept in this browser, whatever you answered about cookies.","t":"Твоите резултати и серия се пазят в този браузър, независимо какво си отговорил за бисквитките.","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"a daily Wingspan puzzle","t":"ежедневна загадка за Wingspan","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"acorns","t":"жълъди","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}
 {"kind":"ui","en":"adapted to fit the card","t":"адаптирано към картата","from":"machine","by":"haiku","run":"2026-12-09-bg-02","glossary":1,"mcheck":"ok"}

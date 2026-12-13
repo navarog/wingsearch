@@ -14370,26 +14370,6 @@
       "Translated": "Filtr zob\u00e1ku vyu\u017e\u00edv\u00e1 b\u011b\u017enou kartu.",
       "m": true
     },
-    "May we count your visit?": {
-      "Translated": "M\u016f\u017eeme zapo\u010d\u00edtat tvou n\u00e1v\u0161t\u011bvu?",
-      "m": true
-    },
-    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
-      "Translated": "Pokud p\u0159ijme\u0161, slu\u017eba Google Analytics bude po\u010d\u00edtat n\u00e1v\u0161t\u011bvy a to, kter\u00e9 funkce se pou\u017e\u00edvaj\u00ed. Tvoje nastaven\u00ed jazyka a roz\u0161\u00ed\u0159en\u00ed se v ka\u017ed\u00e9m p\u0159\u00edpad\u011b uchov\u00e1vaj\u00ed v cookies na tomto za\u0159\u00edzen\u00ed.",
-      "m": true
-    },
-    "Accept": {
-      "Translated": "P\u0159ijmout",
-      "m": true
-    },
-    "Decline": {
-      "Translated": "Odm\u00edtnout",
-      "m": true
-    },
-    "Cookie settings": {
-      "Translated": "Nastaven\u00ed cookies",
-      "m": true
-    },
     "No card matches": {
       "Translated": "\u017d\u00e1dn\u00e1 karta neodpov\u00edd\u00e1",
       "m": true
@@ -14892,14 +14872,6 @@
     },
     "Guesses per win": {
       "Translated": "Pokus\u016f na v\u00fdhru",
-      "m": true
-    },
-    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
-      "Translated": "Tv\u00e9 v\u00fdsledky a s\u00e9rie se uchov\u00e1vaj\u00ed v tomto prohl\u00ed\u017ee\u010di, bez ohledu na tvou odpov\u011b\u010f ohledn\u011b cookies.",
-      "m": true
-    },
-    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
-      "Translated": "Pokud je souhlas s cookies ud\u011blen, Google Analytics eviduje, \u017ee byla otev\u0159ena denn\u00ed h\u00e1danka, \u010d\u00edslo ka\u017ed\u00e9ho pokusu a zda byla vy\u0159e\u0161ena, vzd\u00e1na nebo sd\u00edlena. Nikdy se neodes\u00edl\u00e1 n\u00e1zev \u017e\u00e1dn\u00e9ho pt\u00e1ka ani cokoli, co bylo naps\u00e1no.",
       "m": true
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
@@ -15568,10 +15540,6 @@
     },
     "Edited for Wingsearch: painted scene removed.": {
       "Translated": "Upraveno pro Wingsearch: malovan\u00e1 sc\u00e9na odstran\u011bna.",
-      "m": true
-    },
-    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card; no outline was marked for it.": {
-      "Translated": "Kde uveden\u00ed \u0159\u00edk\u00e1 \u201emalovan\u00e1 sc\u00e9na odstran\u011bna\u201c, pt\u00e1k st\u00e1l v malovan\u00e9 sc\u00e9n\u011b a okoln\u00ed sc\u00e9na byla p\u0159i o\u0159\u00edznut\u00ed pl\u00e1tu na kartu vynech\u00e1na; pro ni nebyl vyzna\u010den \u017e\u00e1dn\u00fd obrys.",
       "m": true
     },
     "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
@@ -16618,9 +16586,6 @@
     "The painted birds are plates from old bird books, not the game's art.": {
       "Translated": null
     },
-    "May Google Analytics count your visit?": {
-      "Translated": null
-    },
     "Visits are counted with GoatCounter, no cookies.": {
       "Translated": null
     },
@@ -16646,6 +16611,369 @@
       "Translated": null
     },
     "The English texts were checked against their sources; the translation was checked against the English only, by machines.": {
+      "Translated": null
+    },
+    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card.": {
+      "Translated": null
+    },
+    "The plate shows the female.": {
+      "Translated": null
+    },
+    "Not written yet: no free source was found for this part.": {
+      "Translated": null
+    },
+    "AnAge": {
+      "Translated": null
+    },
+    "AnAge cites the references for this entry by number. This site has not read them.": {
+      "Translated": null
+    },
+    "AnAge\u2019s entry": {
+      "Translated": null
+    },
+    "See AnAge": {
+      "Translated": null
+    },
+    "clutch": {
+      "Translated": null
+    },
+    "clutches": {
+      "Translated": null
+    },
+    "day": {
+      "Translated": null
+    },
+    "year": {
+      "Translated": null
+    },
+    "records filed under T. guttata, Australia only": {
+      "Translated": null
+    },
+    "Propose this part": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser.": {
+      "Translated": null
+    },
+    "Draw this bird for Wingsearch?": {
+      "Translated": null
+    },
+    "Unofficial fan site": {
+      "Translated": null
+    },
+    "Wingsearch, unofficial fan site: all cards": {
+      "Translated": null
+    },
+    "Parts of the site": {
+      "Translated": null
+    },
+    "Cards": {
+      "Translated": null
+    },
+    "Name, scientific name or power text.": {
+      "Translated": null
+    },
+    "Filters": {
+      "Translated": null
+    },
+    "Hide filters": {
+      "Translated": null
+    },
+    "{n} set": {
+      "Translated": null
+    },
+    "1 set": {
+      "Translated": null
+    },
+    "What is set": {
+      "Translated": null
+    },
+    "{n} cards": {
+      "Translated": null
+    },
+    "1 card": {
+      "Translated": null
+    },
+    "Show {n} cards": {
+      "Translated": null
+    },
+    "Show 1 card": {
+      "Translated": null
+    },
+    "{n} of {m} cards": {
+      "Translated": null
+    },
+    "1 of 1 card": {
+      "Translated": null
+    },
+    "All {n} cards are shown.": {
+      "Translated": null
+    },
+    "The one card is shown.": {
+      "Translated": null
+    },
+    "More cards come as you scroll down.": {
+      "Translated": null
+    },
+    "No card fits what is set.": {
+      "Translated": null
+    },
+    "{name}, bird card": {
+      "Translated": null
+    },
+    "{name}, hummingbird card": {
+      "Translated": null
+    },
+    "{name}, bonus card": {
+      "Translated": null
+    },
+    "Automa: {name}": {
+      "Translated": null
+    },
+    "Wingsearch: all cards": {
+      "Translated": null
+    },
+    "Back": {
+      "Translated": null
+    },
+    "Go to a part of this page": {
+      "Translated": null
+    },
+    "Card": {
+      "Translated": null
+    },
+    "Bird": {
+      "Translated": null
+    },
+    "Bird card": {
+      "Translated": null
+    },
+    "Hummingbird card": {
+      "Translated": null
+    },
+    "Bonus card": {
+      "Translated": null
+    },
+    "Egg limit": {
+      "Translated": null
+    },
+    "left": {
+      "Translated": null
+    },
+    "right": {
+      "Translated": null
+    },
+    "left and right": {
+      "Translated": null
+    },
+    "Set": {
+      "Translated": null
+    },
+    "Promo pack": {
+      "Translated": null
+    },
+    "Continents ({n})": {
+      "Translated": null
+    },
+    "On the card's foot": {
+      "Translated": null
+    },
+    "* (flightless: counts as any)": {
+      "Translated": null
+    },
+    "Group": {
+      "Translated": null
+    },
+    "Benefit": {
+      "Translated": null
+    },
+    "Share of the cards": {
+      "Translated": null
+    },
+    "a card of the Automa's own": {
+      "Translated": null
+    },
+    "marked for play with the Automa": {
+      "Translated": null
+    },
+    "a card of the swift-start guide": {
+      "Translated": null
+    },
+    "Credit of the plate": {
+      "Translated": null
+    },
+    "Plate: {credit}.": {
+      "Translated": null
+    },
+    "No plate of this bird yet: the card shows its silhouette.": {
+      "Translated": null
+    },
+    "No plate yet": {
+      "Translated": null
+    },
+    "The site has no old plate of this bird, so its card shows the silhouette.": {
+      "Translated": null
+    },
+    "{name}: the card's silhouette": {
+      "Translated": null
+    },
+    "A bonus card has no bird: this part stays empty for it.": {
+      "Translated": null
+    },
+    "Open": {
+      "Translated": null
+    },
+    "Card kind": {
+      "Translated": null
+    },
+    "Food in the cost": {
+      "Translated": null
+    },
+    "Power colour": {
+      "Translated": null
+    },
+    "Fits a bonus card": {
+      "Translated": null
+    },
+    "fits {name}": {
+      "Translated": null
+    },
+    "Press once for cards with it, twice for cards without it.": {
+      "Translated": null
+    },
+    "on": {
+      "Translated": null
+    },
+    "no side": {
+      "Translated": null
+    },
+    "any": {
+      "Translated": null
+    },
+    "One press takes one step, a second press takes all from the first to it.": {
+      "Translated": null
+    },
+    "{n} eggs": {
+      "Translated": null
+    },
+    "1 egg": {
+      "Translated": null
+    },
+    "{lo} to {hi} eggs": {
+      "Translated": null
+    },
+    "food cost {n}": {
+      "Translated": null
+    },
+    "cost {n}": {
+      "Translated": null
+    },
+    "cost {lo} to {hi}": {
+      "Translated": null
+    },
+    "From": {
+      "Translated": null
+    },
+    "To": {
+      "Translated": null
+    },
+    "Any number can be typed. An empty field leaves that end open.": {
+      "Translated": null
+    },
+    "A flightless bird\u2019s wingspan is printed as *. A typed range keeps those birds in the list; press * to take them out, or press * alone to see only them.": {
+      "Translated": null
+    },
+    "For the birds printed \u201c*\u201d, press \u201c* flightless\u201d under the fields: a field takes a number.": {
+      "Translated": null
+    },
+    "\u201c{text}\u201d is no number: that end is left open.": {
+      "Translated": null
+    },
+    "\u201c{first}\u201d and \u201c{second}\u201d are no numbers: both ends are left open.": {
+      "Translated": null
+    },
+    "From {lo} is above To {hi}: no bird fits.": {
+      "Translated": null
+    },
+    "Swap them": {
+      "Translated": null
+    },
+    "No card holds such a number: the site\u2019s birds have {lo} to {hi} points.": {
+      "Translated": null
+    },
+    "No bird holds such a number: the site\u2019s birds have {lo} to {hi} points. The hummingbird cards hold {n}.": {
+      "Translated": null
+    },
+    "No card holds such a number: the site\u2019s birds have {lo} to {hi} cm, or *.": {
+      "Translated": null
+    },
+    "No bird holds such a number: the site\u2019s birds have {lo} to {hi} cm, or *. The hummingbird cards hold {n}.": {
+      "Translated": null
+    },
+    "Points: ranges the cards hold": {
+      "Translated": null
+    },
+    "Wingspan: ranges the cards hold": {
+      "Translated": null
+    },
+    "Points {lo} to {hi}": {
+      "Translated": null
+    },
+    "Wingspan {lo} to {hi} cm": {
+      "Translated": null
+    },
+    "up to {n}": {
+      "Translated": null
+    },
+    "over {n}": {
+      "Translated": null
+    },
+    "Wingspan printed as a star: flightless birds": {
+      "Translated": null
+    },
+    "{lo} to {hi}": {
+      "Translated": null
+    },
+    "{n} or more": {
+      "Translated": null
+    },
+    "{lo} to {hi} cm": {
+      "Translated": null
+    },
+    "{n} cm or more": {
+      "Translated": null
+    },
+    "up to {n} cm": {
+      "Translated": null
+    },
+    "points {range}": {
+      "Translated": null
+    },
+    "wingspan {range}": {
+      "Translated": null
+    },
+    "{range}, and *": {
+      "Translated": null
+    },
+    "{range}, without *": {
+      "Translated": null
+    },
+    "* only": {
+      "Translated": null
+    },
+    "{range} (no bird: the lower number is the higher)": {
+      "Translated": null
+    },
+    "\u201cReset\u201d keeps the expansions and promo packs chosen here.": {
+      "Translated": null
+    },
+    "No bonus card found.": {
+      "Translated": null
+    },
+    "Change": {
+      "Translated": null
+    },
+    "Languages marked \u201cpartly translated\u201d show English where a text has no translation yet.": {
       "Translated": null
     }
   },

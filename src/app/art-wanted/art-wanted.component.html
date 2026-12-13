@@ -1,0 +1,8 @@
+<!-- The sign on the silhouette of a bird for which no free painted plate was found. A link of its
+     own, to the form a picture is sent with: it leaves the site, so it opens in a tab of its own
+     and is told nothing of the page it came from. Its words say on their element when they are English
+     inside another language. Nothing is drawn for a card that does not carry the sign. -->
+@if (shown) {
+  <a class="art-wanted" [href]="formUrl" target="_blank" rel="noopener noreferrer" [attr.aria-label]="label"
+    ><span class="words" [appEnglish]="english">{{words(signWords)}}</span></a>
+}

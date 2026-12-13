@@ -1,0 +1,67 @@
+// The tokens of the site's new look, light values. One list, one place.
+// Every name begins with --ws- so that it meets no custom property the site's parts already use
+// (--ink, --line, --text, --soft and others are names of single components).
+:root {
+  // colour: the band
+  --ws-band: #67c1b8;
+  --ws-on-band: #462c08;
+  --ws-band-edge: #62430f;
+  --ws-band-fill: #f5f6f1;
+  // colour: the page
+  --ws-ground: #ecebe2;
+  --ws-surface: #f5f6f1;
+  --ws-sunken: #e0dccd;
+  --ws-ink: #462c08;
+  --ws-ink-2: #62430f;
+  --ws-ink-3: #6f5a36;
+  --ws-edge: #62430f;
+  --ws-line: #d0c7b7;
+  --ws-accent: #0b695c;
+  --ws-accent-soft: #cfe9e4;
+  --ws-on-accent: #f5f6f1;
+  --ws-warm: #ff9439;
+  --ws-warm-ink: #9a4a08;
+  --ws-warm-soft: #ffd9b5;
+  --ws-on-warm: #462c08;
+  --ws-focus: #462c08;
+  --ws-scrim: rgba(70, 44, 8, .55);
+  // colour: the five power colours and the card's paper, as the cards print them
+  --ws-p-brown: #c27532;
+  --ws-p-pink: #f59ca8;
+  --ws-p-white: #f5f6f1;
+  --ws-p-teal: #6cc3bf;
+  --ws-p-yellow: #fed139;
+  --ws-print-paper: #f5f6f1;
+  --ws-print-ink: #4a4139;
+  // the tile a filter's picture stands on
+  --ws-tile: var(--ws-ground);
+  --ws-tile-on: var(--ws-accent-soft);
+  --ws-tile-ink: var(--ws-ink-2);
+  // type
+  --ws-f-text: Jost, var(--script-face, sans-serif), sans-serif;
+  --ws-f-head: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
+  --ws-t-fine: .8125rem;
+  --ws-t-small: .9375rem;
+  --ws-t-body: 1.0625rem;
+  --ws-t-lead: 1.25rem;
+  --ws-t-h3: 1.625rem;
+  --ws-t-h2: 2.125rem;
+  --ws-t-h1: 3rem;
+  // space
+  --ws-s1: 4px;
+  --ws-s2: 8px;
+  --ws-s3: 12px;
+  --ws-s4: 16px;
+  --ws-s5: 24px;
+  --ws-s6: 32px;
+  --ws-s7: 48px;
+  // corners and shadows
+  --ws-r-card: 4.03% / 2.63%;
+  --ws-r-panel: 20px;
+  --ws-r-pill: 999px;
+  --ws-shadow-sheet: 0 -8px 32px rgba(40, 25, 5, .3);
+  --ws-shadow-drop: 0 8px 24px rgba(40, 25, 5, .3);
+  // measures
+  --ws-field-h: 64px;
+  --ws-bar-h: 60px;
+}
