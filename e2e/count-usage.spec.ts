@@ -5,7 +5,7 @@ import { ANATOMIST, HABITATS, KINDS, ROWS, SETS, pickSets } from './controls-wal
 import { FAMILIES_NOT_ON_THE_SITE, MORE_FAMILIES } from './count-more'
 import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, familyOf, isMet, isUse, member, membersOf, metBy } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
-import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
+import { ZONE, answerOf, birdNamed, cardsDoor, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, pickLanguage, searchBox, tiles, firstPage } from './fixtures'
 import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { tile } from './filter-controls'
@@ -133,7 +133,7 @@ for (const [views, where] of [['', 'without a views address'], [VIEWS, 'with a v
         await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
         await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
         await page.locator('app-daily-help dialog').getByRole('button', { name: 'Start guessing' }).click()
-        await page.locator('.daily a.back').click()
+        await cardsDoor(page).click()
         await expect(tiles(page).first()).toBeVisible()
         // The link to Birdle, and the way back from it, which has a name of its own (count-met.spec.ts).
         expected.push('birdle-link', 'birdle-to-list')
@@ -740,7 +740,7 @@ test.describe('Birdle', () => {
       await expect(openCards(page)).toHaveCount(1)
       await page.goBack()
       await expect(openCards(page)).toHaveCount(0)
-      await page.getByRole('link', { name: 'All cards' }).click()
+      await cardsDoor(page).click()
       await expect(tiles(page)).toHaveCount(firstPage(page))
       await tiles(page).first().click()
       await expect(page).toHaveURL(/\/card\/\d+$/)

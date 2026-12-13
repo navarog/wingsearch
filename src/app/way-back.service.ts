@@ -83,11 +83,33 @@ export class WayBackService {
     this.nowhere = setTimeout(() => this.toTheList(), NOWHERE_AFTER)
   }
 
+  /**
+   * Leaves what lies over a card's page at an address of its own, the card's with something after
+   * it: the place that says what a hand-made picture is asked to be. `card` is the card's address,
+   * as the router writes it. By the same rule as a card is left: where the visitor came to the
+   * place from the card's page, a step back, which ends at that page as it was; where the visit
+   * started on the place (a copied address), the card's address in the place's stead, so that the
+   * card is then a card the visit started on. `by` as for `leave()`.
+   */
+  leaveOver(card: string, by?: Event) {
+    if (!ownWish(by) || this.leaving || !this.router.url.startsWith(card))
+      return
+    this.leaving = true
+    if (!ownHistory.fromSite())
+      return this.inPlace(card)
+    this.location.back()
+    this.nowhere = setTimeout(() => this.inPlace(card), NOWHERE_AFTER)
+  }
+
   // The list, in the card's place: the view the address holds stays in it (ViewAddressService), so
   // a link to a card with a search after it leads to that search.
   private toTheList() {
+    this.inPlace('/')
+  }
+
+  private inPlace(url: string) {
     this.heard()
-    this.router.navigateByUrl('/', { replaceUrl: true })
+    this.router.navigateByUrl(url, { replaceUrl: true })
   }
 
   private heard() {

@@ -16,7 +16,6 @@ import { scroll } from '../store/app.actions'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard, BonusCard, RulingCard } from '../store/app.interfaces'
 import { WayBackService } from '../way-back.service'
-import { artWanted } from '../art-wanted/art-wanted'
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll'
 
 // The list's own element, for a list that is made and not drawn: the list asks its element
@@ -653,54 +652,49 @@ describe('DisplayComponent, the tiles and the lines under the list', () => {
       ['a hummingbird', hummingbird, hummingbird['Common name'], 'card-opened-hummingbird'],
       ['a bonus card', bonus, bonus['Bonus card'], 'card-opened-bonus'],
     ] as const) {
-      it(`of ${kind} is what a press opens: the card in its place and the card's name under it, said once`, () => {
+      it(`of ${kind} is what a press opens: the card in its place and nothing under it, named after the card`, () => {
         show([card])
         const opens = tile(0).querySelector('mat-card')
         // The element that is pressed is the one that was: it leads to the card, takes the keys,
-        // is named after the card and is counted. It is the tile's one element, but for the sign
-        // that follows it on a card that hand-made art is asked for.
-        expect([...tile(0).children].map(child => child.localName))
-          .toEqual(card.CardType !== 'Bonus' && artWanted(card.id) ? ['mat-card', 'app-art-wanted'] : ['mat-card'])
+        // is named after the card and is counted. It is the tile's one element, on a card that
+        // hand-made art is asked for too: the sign that asks for it is on the card's page alone.
+        expect([...tile(0).children].map(child => child.localName)).toEqual(['mat-card'])
         expect(opens.getAttribute('aria-label')).toBe(name)
         expect(opens.getAttribute('appcount')).toBe(counted)
         expect(opens.hasAttribute('apppresstoopen')).toBe(true)
         expect(opens.getAttribute('tabindex')).toBe('0')
-        // In it: the card's place with the card, and then the name, which a screen reader is not told twice.
-        expect([...opens.children].map(child => child.className)).toEqual(['card-face', 'card-name'])
+        // In it: the card's place with the card, and nothing else. The card prints its name, and the
+        // control says it to a screen reader, once.
+        expect([...opens.children].map(child => child.className)).toEqual(['card-face'])
         expect(opens.querySelector('.card-face').children.length).toBe(1)
         expect(opens.querySelector('.card-face').firstElementChild.tagName.toLowerCase())
           .toBe(kind === 'a bird' ? 'app-bird-card' : kind === 'a hummingbird' ? 'app-hummingbird-card' : 'app-bonus-card')
-        const under = opens.querySelector('.card-name')
-        expect(under.textContent).toBe(name)
-        expect(under.getAttribute('aria-hidden')).toBe('true')
-        // English on the English site says nothing of its language.
-        expect(under.hasAttribute('lang')).toBe(false)
+        expect(opens.textContent.trim()).toBe('')
       })
     }
 
-    it('says the mark of a bonus card of the Automa\'s own as a word, to a screen reader and under the card', () => {
+    it('says the mark of a bonus card of the Automa\'s own as a word to a screen reader', () => {
       show([automa])
       const plain = automa['Bonus card'].replace('[automa] ', '')
       expect(tile(0).querySelector('mat-card').getAttribute('aria-label')).toBe(`Automa: ${plain}`)
-      expect(tile(0).querySelector('.card-name').textContent).toBe(`Automa: ${plain}`)
     })
 
-    it('says in another language that a name the language lacks is English, and nothing of a name it has', () => {
+    it('names a tile in another language by the name the language has, and by the English one where it has none', () => {
       const translated = { ...bird, 'Common name': 'Fischadler', translated: ['Common name'] }
       const english = { ...hummingbird, translated: [] as string[] }
       show([translated, english], [], { language: 'de' })
-      expect(tile(0).querySelector('.card-name').hasAttribute('lang')).toBe(false)
-      expect(tile(0).querySelector('.card-name').textContent).toBe('Fischadler')
       expect(tile(0).querySelector('mat-card').getAttribute('aria-label')).toBe('Fischadler')
-      expect(tile(1).querySelector('.card-name').getAttribute('lang')).toBe('en')
-      expect(tile(1).querySelector('.card-name').getAttribute('dir')).toBe('ltr')
+      expect(tile(1).querySelector('mat-card').getAttribute('aria-label')).toBe(hummingbird['Common name'])
+      // The name is the control's name and no element of the tile: a name cannot say its language,
+      // and the card's own print, which is the card component's, says that it is English.
+      for (const at of [0, 1]) expect(tile(at).querySelector('[lang]')).toBeNull()
     })
 
-    it('leaves a ruling as it was: a panel that spans the list, with no name under it', () => {
+    it('leaves a ruling as it was: a panel that spans the list, and no control of a card', () => {
       show([ruling, bird])
       const first = element().querySelector('.card-grid').firstElementChild
       expect(first.className).toBe('ruling-tile')
-      expect(first.querySelector('.card-name')).toBeNull()
+      expect(first.querySelector('.opens')).toBeNull()
       expect(element().querySelectorAll('.card-grid .card-tile').length).toBe(1)
     })
   })

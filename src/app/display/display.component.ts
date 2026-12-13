@@ -2,10 +2,9 @@ import { AfterViewInit, Component, DestroyRef, ElementRef, Injector, OnInit, Vie
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
-  BirdCard, BonusCard, RulingCard, beakFilterOn, englishOnly, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
+  BirdCard, BonusCard, RulingCard, beakFilterOn, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
 import { isRulingsUrl, selectCard, State } from '../store/router'
-import { artWanted } from '../art-wanted/art-wanted'
 import { Observable } from 'rxjs'
 import { distinctUntilChanged, filter, map } from 'rxjs/operators'
 import { MatDialog, MatDialogRef } from '@angular/material/dialog'
@@ -66,20 +65,13 @@ export class DisplayComponent implements OnInit, AfterViewInit {
   private count: ListCount | null = null
 
   /**
-   * A card's name as its tile says it: to a screen reader, and under the card on a narrow screen.
-   * A bonus card of the Automa's own carries a mark in its name (`[automa]`), which the card draws
-   * as a picture: here it is a word.
+   * A card's name as its tile says it to a screen reader. A bonus card of the Automa's own carries
+   * a mark in its name (`[automa]`), which the card draws as a picture: here it is a word.
    */
   name(card: BirdCard | BonusCard): string {
     const name = isBonusCard(card) ? card['Bonus card'] : card['Common name']
     const own = AUTOMA.exec(name)
     return own ? this.translate.transform('Automa: {name}', { name: own[1] }) : name
-  }
-
-  /** Whether that name is English shown in another language: every part of it is. */
-  nameInEnglish(card: BirdCard | BonusCard): boolean {
-    const field = isBonusCard(card) ? 'Bonus card' : 'Common name'
-    return englishOnly(card, field) && (!AUTOMA.test(card[field]) || this.translate.inEnglish('Automa: {name}'))
   }
 
   /**
@@ -92,15 +84,6 @@ export class DisplayComponent implements OnInit, AfterViewInit {
 
   get noteInEnglish(): boolean {
     return this.translate.inEnglish('No card matches') && this.translate.inEnglish('Showing the closest names instead.')
-  }
-
-  /**
-   * Whether a card of the list is one that hand-made art is asked for: a bird or a hummingbird for
-   * which no free painted plate was found and that has no plate. Such a card's tile holds the sign
-   * (`app-art-wanted`), which shows itself while the cards are painted with the plates.
-   */
-  asksForArt(card: BirdCard | BonusCard | RulingCard): boolean {
-    return (isBirdCard(card) || isHummingbirdCard(card)) && artWanted(card.id)
   }
 
   private readonly BIRD_DIALOG_ID = '0'

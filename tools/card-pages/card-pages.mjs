@@ -649,6 +649,23 @@ export const DAILY_TITLE = 'Birdle – a daily Wingspan puzzle | Wingsearch'
 export const DAILY_DESCRIPTION = 'A new Wingspan bird to guess every day. Each guess shows how its habitat, food, nest, '
   + 'wingspan, points, eggs and power colour compare with the bird of the day.'
 
+// Where the page stands until the app starts. The app draws the band at the page's head and the
+// puzzle under it; the page written here holds a summary in the puzzle's place. So that the summary
+// begins where the puzzle's page then begins, the room of the band stands above it, in the band's
+// colour, and the summary is as far under it as the puzzle's first line is under the band. The
+// rules are the page's own, in its head, and not the stylesheet's: the stylesheet arrives after the
+// page is first drawn, and the page stands at one place with it and without it. The heights are the
+// band's on Birdle (src/app/band/band.component.scss): its padding over the doors, the doors or,
+// from 1024px, the site's name with its line, and its padding under them. The colour is the look's
+// token, which the build writes into every page's own styles. e2e/look-band.spec.ts holds the room
+// to the band and the summary to the puzzle.
+export const DAILY_PAGE_STYLE = '<style>'
+  + '.band-room{height:76px;background:var(--ws-band)}'
+  + '.card-summary.daily-summary{margin-top:12px;padding-top:16px}'
+  + '@media (min-width:700px){.band-room{height:80px}.card-summary.daily-summary{margin-top:16px}}'
+  + '@media (min-width:1024px){.band-room{height:calc(34px + 3.495rem)}}'
+  + '</style>'
+
 export function renderDailyPage(shell) {
   const title = escapeHtml(DAILY_TITLE)
   const description = escapeHtml(DAILY_DESCRIPTION)
@@ -660,9 +677,12 @@ export function renderDailyPage(shell) {
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:url" content="${url}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
+    DAILY_PAGE_STYLE,
   ]
   const summary = [
-    '<article class="card-summary" lang="en">',
+    // The room of the band. It says nothing, and goes with the summary when the app starts.
+    '<div class="band-room" aria-hidden="true"></div>',
+    '<article class="card-summary daily-summary" lang="en">',
     `<h1>${escapeHtml(DAILY_NAME)}</h1>`,
     '<p>Guess today&#39;s bird</p>',
     `<p>${description}</p>`,

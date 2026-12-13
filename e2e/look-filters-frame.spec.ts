@@ -201,12 +201,8 @@ test.describe('on the list\'s page', () => {
         lying.push(`card ${at + 1}, ${way}: it begins at ${tile.y.toFixed(1)}, and the row ends at ${(stays.y + stays.height).toFixed(1)}`)
       if (tile.y + tile.height > page.viewportSize().height + 0.5) lying.push(`card ${at + 1}, ${way}: it ends under the window`)
     }
-    // A card that asks for hand-made art has its sign after it, a link of its own that the keyboard
-    // comes to between that card and the next: the walk goes on from it to the card.
-    const step = async (key: 'Tab' | 'Shift+Tab') => {
-      await page.keyboard.press(key)
-      if (await page.evaluate(() => !!document.activeElement?.closest('app-art-wanted'))) await page.keyboard.press(key)
-    }
+    // A card of the list is one stop of the keyboard, and nothing stands between two cards.
+    const step = (key: 'Tab' | 'Shift+Tab') => page.keyboard.press(key)
     for (let at = start.first + 1; at <= start.first + walk; at++) {
       await step('Tab')
       await look(at, 'by Tab')
@@ -223,9 +219,11 @@ test.describe('on the list\'s page', () => {
   test('the row under the search row holds the button that shows and hides the filters, the count of cards as the page\'s one heading, and Reset', async ({ page }) => {
     await open(page)
     await expect(tiles(page)).toHaveCount(firstPage(page))
-    // Three things and no box between them: what is set stands under the row, above the list.
-    expect(await found(page).evaluate(row => Array.from(row.children, child => `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
-      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset'])
+    // Three things and no box between them, and after them the chips of what is set, which draw no box while nothing is set.
+    expect(await found(page).evaluate(row => Array.from(row.children, child => child.matches('app-filter-chips') ? 'the chips of what is set'
+      : `${child.tagName.toLowerCase()}.${child.classList[child.classList.length - 1]}`)))
+      .toEqual(['button.filters-toggle', 'h1.count', 'button.row-reset', 'the chips of what is set'])
+    expect(await found(page).locator('app-filter-chips').evaluate(chips => chips.getClientRects().length), 'the boxes the chips draw with nothing set').toBe(0)
     await expect(heading(page)).toHaveCount(1)
     const everything = await counts(page)
     expect(everything, 'cards in the whole list').toBeGreaterThan(700)

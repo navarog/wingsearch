@@ -14,6 +14,8 @@ export const MORE_CONTROLS = {
   panel: ['bird-display', 'language-searched', 'language-help', 'link-translations', 'link-mail', 'language-picked'],
   /** A bird's page: the way to propose or to correct the part about the bird. */
   page: ['bird-page-form'],
+  /** A bird's page: the sign that asks for hand-made art under the card, and the link to the form in the place the sign opens. */
+  drawAsk: ['art-wanted-sign', 'art-wanted-form'],
   /** Birdle: a guessed bird's card, the way back to the list and the results cleared. */
   birdle: ['birdle-card', 'birdle-to-list', 'birdle-results-cleared'],
   /** A first visit's line about its language, with a list of languages of the test's own. */

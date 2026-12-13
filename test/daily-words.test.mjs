@@ -33,10 +33,11 @@ test('every sentence of the daily puzzle is a row of every language file', () =>
 // 12 Dec 2026): where the results are kept, which also spoke of an answer about cookies, and what
 // Google Analytics was told of a game. Nothing but the count without cookies hears of a game, and
 // the two sheets say where the results are kept and what that count is told, and nothing else of counting.
+// A third went when the band came to stand above the puzzle: the link "All cards" of the puzzle's own page.
 test('a sentence the puzzle shows no more is in no language file, in no translation memory and nowhere in the puzzle; its two sheets name no Google Analytics and no answer about cookies', () => {
   const retired = JSON.parse(read('scripts/daily/retired.json')).strings
   const gone = Object.keys(retired)
-  assert.equal(gone.length, 2)
+  assert.equal(gone.length, 3)
   const files = readdirSync(join(root, 'src/app/daily')).filter(name => /\.(ts|html)$/.test(name)).map(name => `src/app/daily/${name}`)
   for (const text of gone) {
     assert.ok(retired[text], `no reason for retiring: ${text}`)

@@ -18,36 +18,37 @@ dialog {
     flex: 1;
     min-height: 0;
     overflow-y: auto;
-    padding: 20px 20px 4px;
+    padding: var(--ws-s5) var(--ws-s5) var(--ws-s1);
 }
 
 p {
-    margin: 0 0 10px;
+    margin: 0 0 var(--ws-s3);
 }
 
 app-daily-legend {
-    margin: 0 0 12px;
+    margin: 0 0 var(--ws-s3);
 }
 
+// The notes under what the tiles say, in the look's fine type: at that size the sentence about the
+// count is two lines on a phone 390px wide, and the sheet shows all it says on a screen 844px tall
+// (e2e/count.spec.ts).
 .more {
-    font-size: 14px;
-    line-height: 20px;
-    margin-bottom: 8px;
+    font-size: var(--ws-t-fine);
+    line-height: 1.4;
+    margin-bottom: var(--ws-s2);
 }
 
 .kept, .counted {
-    color: daily.$quiet;
+    color: var(--ws-ink-3);
 }
 
 .actions {
     display: flex;
     justify-content: center;
-    padding: 10px 20px 16px;
+    padding: var(--ws-s3) var(--ws-s5) var(--ws-s4);
 }
 
 .done {
     @include daily.button-main;
     min-width: 160px;
-    min-height: 44px;
-    font-size: 17px;
 }

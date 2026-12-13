@@ -847,20 +847,15 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       }))
       expect(missed, 'marks whose middle is not the card\'s to press').toEqual([])
 
-      // No mark, and nothing in one, is a stop of the keyboard: after a card comes the next card,
-      // or first the card's own sign that asks for hand-made art, a link that follows the card in
-      // its tile where the bird has no plate (see art-wanted.spec.ts).
+      // No mark, and nothing in one, is a stop of the keyboard: after a card comes the next card.
+      // (A card of the list is its control and nothing else: the sign that asks for hand-made art
+      // is on a bird's page alone, see art-wanted.spec.ts.)
       expect(await listCards(page).evaluateAll(cards => cards.flatMap(card =>
         [...card.querySelectorAll('.beak, .beak *')].filter(el => (el as HTMLElement).tabIndex >= 0).map(() => card.getAttribute('aria-label')))),
       'cards whose mark takes the keyboard').toEqual([])
       const names = await listCards(page).evaluateAll(cards => cards.slice(0, 2).map(card => card.getAttribute('aria-label')))
       await listCards(page).first().focus()
       await page.keyboard.press('Tab')
-      const sign = page.locator('.card-tile').filter({ has: page.locator('app-bird-card, app-hummingbird-card') }).first().locator('app-art-wanted a')
-      if (await sign.count()) {
-        await expect(sign).toBeFocused()
-        await page.keyboard.press('Tab')
-      }
       await expect(listCards(page).nth(1)).toBeFocused()
 
       // A press on the first card's mark opens that card's page.
@@ -877,21 +872,26 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
 // ---- 8. The sign that asks for hand-made art ----
 
-// A bird for which no free painted plate was found carries a sign on its silhouette, for a visitor
-// whose display is the historical plates (see art-wanted.spec.ts): a link of its own, laid over the
-// card in a room between the card's name and the card's middle, right of the left column. The beak
-// mark stands in that column, or beside the last row of eggs, which is under the room. Here on the
-// bird with the most eggs that carries the sign and faces left or right, by the list of those
-// birds and the card data, so that no bird is named: in the list with a beak filter on, on the
-// bird's page in the project's window, and on that page in a window whose card is low.
+// A bird for which no free painted plate was found has a sign on its page, for a visitor whose
+// display is the historical plates (see art-wanted.spec.ts): a link of its own in a line under the
+// card, where it lies on nothing of the card. The list has no sign: the bird's tile is its card
+// alone, with its beak mark while a beak filter is on. Here on the bird with the most eggs that
+// carries the sign and faces left or right, by the list of those birds and the card data, so that
+// no bird is named: in the list with a beak filter on, on the bird's page in the project's window,
+// and on that page in a window whose card is low.
 const ASKED_FOR: number[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'app', 'art-wanted', 'art-wanted.json'), 'utf8')).ids
 const WITH_SIGN = BIRDS.filter(card => ASKED_FOR.includes(card.id) && !WITH_PLATE[card.id] && !facesNeither(card))
   .reduce<Card | undefined>((most, card) => !most || card['Egg limit'] > most['Egg limit'] ? card : most, undefined)
 
-/** The sign and the beak mark of one card lie clear of each other, and a press at the mark's middle is the card's. */
+/**
+ * The sign under a page's card and the card's beak mark lie clear of each other: the sign begins
+ * under the card, also with the ring the keyboard draws round it, and a press at the mark's middle
+ * is the card's.
+ */
 async function clearOfTheSign(card: Locator, sign: Locator, where: string) {
   await card.scrollIntoViewIfNeeded()
-  const link = await sign.boundingBox()
+  const link = await sign.locator('.painted').boundingBox()
+  const face = await card.boundingBox()
   const icons = await card.locator('.beak img').evaluateAll(pictures => pictures.map(picture => {
     const { left, right, top, bottom } = picture.getBoundingClientRect()
     return { left, right, top, bottom }
@@ -901,13 +901,14 @@ async function clearOfTheSign(card: Locator, sign: Locator, where: string) {
   // With the ring the keyboard draws round the sign: 3px wide, 2px from it.
   const ring = { left: link.x - 5, right: link.x + link.width + 5, top: link.y - 5, bottom: link.y + link.height + 5 }
   expect(touch(mark, ring), `${where}: the sign, with its ring, lies on the beak mark`).toBe(false)
+  expect(ring.top, `${where}: the sign, with its ring, begins under the card`).toBeGreaterThanOrEqual(face.y + face.height - 0.5)
   const own = await card.evaluate((root, [x, y]) => root.contains(document.elementFromPoint(x, y)),
     [(mark.left + mark.right) / 2, (mark.top + mark.bottom) / 2])
   expect(own, `${where}: a press at the mark's middle is the card's`).toBe(true)
 }
 
-test('a card that asks for hand-made art has its sign clear of its beak mark, in the list with a beak filter on and on the bird\'s page, '
-  + 'in a window whose page card is low too', async ({ page, context, baseURL, isMobile }) => {
+test('a card that asks for hand-made art has no sign in the list with a beak filter on, and on the bird\'s page its sign stands under the card, '
+  + 'clear of its beak mark, in a window whose page card is low too', async ({ page, context, baseURL, isMobile }) => {
   expect(WITH_SIGN, 'a bird that carries the sign and faces left or right').toBeTruthy()
   const icons = SHOWN[WITH_SIGN['Beak direction']].length
   await returning(context, baseURL)
@@ -917,16 +918,23 @@ test('a card that asks for hand-made art has its sign clear of its beak mark, in
   const tile = page.locator('.card-tile').filter({ has: listCard(page, WITH_SIGN) })
   await expect(tile, `the tile of the ${WITH_SIGN['Common name']}`).toHaveCount(1)
   await expect(tile.locator('.beak img')).toHaveCount(icons)
-  await expect(tile.locator('app-art-wanted a'), 'the sign in the tile').toHaveCount(1)
   await page.evaluate(() => document.fonts.ready)
   await passed(page)
-  await clearOfTheSign(tile.locator('app-bird-card'), tile.locator('app-art-wanted a'), 'in the list')
+  // The tile is the card's control and nothing else, and a press at the mark's middle is the card's.
+  await expect(tile.locator('app-art-wanted, a'), 'a sign or a link in the tile').toHaveCount(0)
+  expect(await tile.evaluate(el => Array.from(el.children).map(part => part.localName))).toEqual(['mat-card'])
+  const inList = around(await tile.locator('.beak img').evaluateAll(pictures => pictures.map(picture => {
+    const { left, right, top, bottom } = picture.getBoundingClientRect()
+    return { left, right, top, bottom }
+  })))
+  expect(await tile.locator('app-bird-card').evaluate((root, [x, y]) => root.contains(document.elementFromPoint(x, y)),
+    [(inList.left + inList.right) / 2, (inList.top + inList.bottom) / 2]), 'in the list: a press at the mark\'s middle is the card\'s').toBe(true)
 
   // On the bird's page, where the mark is always drawn.
   await page.goto(`card/${WITH_SIGN.id}`)
   await shown(page, WITH_SIGN)
-  const sign = page.getByRole('dialog').locator('.card-content app-art-wanted a')
-  await expect(sign, 'the sign on the page\'s card').toHaveCount(1)
+  const sign = page.getByRole('dialog').locator('.card-wrapper > app-art-wanted a')
+  await expect(sign, 'the sign under the page\'s card').toHaveCount(1)
   await expect(pageCard(page).locator('.beak img')).toHaveCount(icons)
   await clearOfTheSign(pageCard(page), sign, 'on the page')
 
@@ -936,11 +944,8 @@ test('a card that asks for hand-made art has its sign clear of its beak mark, in
   await passed(page)
   const at = await places(pageCard(page))
   if (WITH_SIGN['Egg limit'] > 4) {
-    // Beside the last row of eggs, which is where a mark comes nearest to the sign's room: under it.
+    // Beside the last row of eggs, right of the left column: the lowest place a mark has on a card.
     expect(around(at.icons).left, 'the mark stands right of the left column on a low card').toBeGreaterThanOrEqual(at.column.right)
-    const link = await sign.boundingBox()
-    const top = await pageCard(page).locator('.beak img').first().boundingBox()
-    expect(top.y, 'the mark beside the eggs stands under the sign').toBeGreaterThan(link.y + link.height + 5)
   }
   await clearOfTheSign(pageCard(page), sign, 'on the page, on a low card')
 })
@@ -963,7 +968,7 @@ for (const [width, height] of [[320, 568], [390, 844], [1280, 800]]) {
       await page.evaluate(() => document.fonts.ready)
       const withMarks = await sizes()
       const cut = await listCards(page).evaluateAll(cards => cards.slice(0, 18).flatMap(card => {
-        // The card itself: under 660px its tile also holds the card's name, under the card.
+        // The card itself, by its own element: a mark is held to its card, whatever a tile holds.
         const tile = card.querySelector('app-bird-card, app-hummingbird-card').getBoundingClientRect()
         return [...card.querySelectorAll('.beak img')].filter(icon => {
           const box = icon.getBoundingClientRect()

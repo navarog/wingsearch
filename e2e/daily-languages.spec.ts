@@ -115,7 +115,7 @@ test(marked, async ({ page, context, baseURL }) => {
   await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
 
   // The board.
-  for (const part of ['.back', '.what', '.number', '.open-help', '.open-stats', 'label[for=daily-guess]', '.go', '.count', '.start',
+  for (const part of ['.what', '.number', '.open-help', '.open-stats', 'label[for=daily-guess]', '.go', '.count', '.start',
     '#daily-legend-title'])
     await expect(page.locator(`app-daily-page ${part}`), part).toHaveAttribute('lang', 'en')
   await expect(page.locator('app-daily-page h1')).not.toHaveAttribute('lang')
