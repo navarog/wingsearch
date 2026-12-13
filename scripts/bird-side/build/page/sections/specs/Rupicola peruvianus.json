@@ -1,0 +1,843 @@
+{
+ "bird": "Rupicola peruvianus",
+ "slug": "andean-cock-of-the-rock",
+ "name": "Andean Cock-of-the-Rock",
+ "sources": {
+  "wikipedia": "Andean_cock-of-the-rock",
+  "wikidata": "Q490393"
+ },
+ "why": [
+  "The article opens with the male’s colours and crest and with the gatherings where males compete, so the lead is the males’ show. The packet names no figure of the book: the page has no picture and opens with its lead and a ruler of the two weights the article gives.",
+  "The 1869 book’s account is of the blood-red bird of western Ecuador, which it held to be a species of its own; the article lists a form of nearly that name among four. So every line from the book says whether it speaks of that bird or of the book’s “Peruvian Cock-of-the-rock”, which is the card’s bird under an older spelling. The book gives no nest, egg or food: those parts are the article’s, and the book stands under Size and look, Habitat, Behaviour, Range and Its names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bright males and their show",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male is scarlet or brilliant orange, with a large crest shaped like a disk. Males gather and compete for the females: each shows off his colourful feathers, bobs, hops and makes a variety of calls.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "w",
+         "fig": "265",
+         "unit": "g",
+         "as": "around 265 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The heaviest can reach",
+        "other": true,
+        "stat": {
+         "id": "wmax",
+         "fig": "300",
+         "unit": "g",
+         "as": "can reach 300 grams",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Male birds are a little larger."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is Peru’s national bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32",
+        "unit": "cm",
+        "as": "approximately 32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male’s tail and wings are black, and his shoulder feathers (the scapulars) are pale and greyish.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is much browner and drabber than he is, and her crest is less prominent.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look-f-b",
+      "say": "His bill is yellowish. Hers is dark, with a tip that is small and yellow.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "An 1869 book calls this bird the “Peruvian Cock-of-the-rock”, R. peruviana: an older spelling of its scientific name.",
+      "on": [
+       "range8",
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "book1b",
+      "say": "It sets a “Blood-red Cock-of-the-rock” of Ecuador apart as a species of its own, differing mainly in being slightly smaller, and blood-red rather than orange-tinted.",
+      "on": [
+       "H:s",
+       "range1",
+       "look1",
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in cloud forest in the Andes mountains of South America: mostly in mountain country, in ravines and along forested streams.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up, mostly",
+       "stat": {
+        "id": "elev",
+        "fig": "500–2,400",
+        "unit": "m",
+        "as": "500 to 2,400 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It usually keeps to the lower and middle levels of the forest. It will go higher into trees that are in fruit, and sometimes it enters clearings and crosses them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab-book",
+      "say": "The 1869 book tells of blood-red birds that Mr. L. Fraser obtained in February 1859 at Nanegal, a village on the western slope of Pichincha, “about 4000 feet above the sea-level”.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly fruit and insects. Frogs and lizards are on record too.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It has been recorded following army ants, as many other species have.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "typically lays two white eggs",
+        "on": [
+         "wp:Nesting/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25–28",
+        "unit": "days",
+        "as": "about 25 to 28 days",
+        "on": [
+         "wp:Nesting/p1/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest all by herself. She plasters it with mud onto the mouth of a cave or onto a rocky outcrop, in a forest ravine.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Often the nest is made of her saliva, mixed with mud and plant matter. Its shape is a hollow cup.",
+      "on": [
+       "wp:Nesting/p1/s2",
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female sits on them and brings up the young by herself; the male takes no part in nesting after he has mated.",
+      "on": [
+       "wp:Nesting/p1/s4",
+       "wp:lead/p2/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "Breeding falls at different times of year in different places: normally February to July in Colombia, but July to February in Ecuador.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "lek1",
+      "say": "The males display together at a shared ground called a lek. There they challenge rivals and call the females in.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lek1b",
+      "say": "Males at a lek have been seen to split into pairs and face each other: they bow, jump and flap their wings, sometimes even snap their bills, and squawk and grunt all the while.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lek2",
+      "say": "The whole display becomes a frenzy of bright colour, and very strange sounds fill the air.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "shy",
+      "say": "A shy bird as a rule, and hard to notice. Often it is seen only for a moment: after it has been scared out of hiding, or as it flies swiftly down a valley.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "habits-book",
+      "say": "The 1869 book had no account of how its blood-red bird lives in the wild. Its habits, the writers supposed, were “doubtless similar” to those of the other known birds of the group.",
+      "on": [
+       "H:s",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call",
+      "say": "A bird out looking for food gives a loud, complaining call when it is disturbed or flying.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ECD",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range7",
+       "from": "strictly confined to the Transandean forests of Ecuador",
+       "to": "strictly confined to the Transandean forests of Ecuador"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book says this of its blood-red bird, R. sanguinolenta; Wikipedia has a form sanguinolentus of this species in north-western Ecuador",
+       "on": [
+        "range7",
+        "H:s",
+        "wp:Distribution_and_habitat/p2/s3"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "size1",
+       "from": "Nanegal, a village on the western slope of Pichincha",
+       "to": "Nanegal, a village on the western slope of Pichincha"
+      },
+      "why": "a village on a slope; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the western slope of the main range",
+       "to": "the eastern face of the Andes"
+      },
+      "why": "two sides of a range of mountains, not lands of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range6",
+       "from": "the eastern slope of the Andes of Yungas",
+       "to": "the mountains east of Cochabamba"
+      },
+      "why": "a slope and mountains, told by a direction; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range8",
+       "from": "collections from Bogota",
+       "to": "collections from Bogota"
+      },
+      "why": "the place the collections came from; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of Ecuador is filled whole, though the book speaks only of its Transandean forests, and only of its blood-red bird. A passage on “this bird” in Bolivia does not name the bird: Bolivia is filled for a sentence of Wikipedia’s, not for the book.",
+    "on": [
+     "range7",
+     "H:s",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "VEN",
+      "COL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Venezuela",
+      "to": "Colombia"
+     }
+    },
+    {
+     "area": [
+      "PER",
+      "BOL"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Peru",
+      "to": "Bolivia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of Ecuador is filled from a book of 1869, for its words on the blood-red bird; Venezuela, Colombia, Peru and Bolivia for a sentence of Wikipedia’s. All five areas are filled whole, though the bird lives in the Andes, which have no area of their own, and the lines below name only parts of four: eastern and western Colombia, western Venezuela, eastern and north-western Ecuador, eastern Peru. Nanegal, Pichincha and Bogota, named in lines from the book, are not drawn; nor is South America as a whole, nor Europe, where the book says skins were brought.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b",
+     "hab1",
+     "hab-book",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its large range lies across Bolivia, Colombia, Ecuador, Peru and Venezuela, in Andean cloud forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "There are four forms (subspecies). The most widespread ranges through the Andes from eastern Colombia to western Venezuela, eastern Ecuador and eastern Peru.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Another form, R. p. sanguinolentus, ranges through the Andes from western Colombia to north-western Ecuador. Its name is almost that of the 1869 book’s blood-red bird, Rupicola sanguinolenta.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The 1869 book believed its blood-red bird lived only in Ecuador, on the western slope of the main range. There, it says, it takes the place of the Peruvian bird of the eastern face of the Andes.",
+      "on": [
+       "H:s",
+       "range2",
+       "range7"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Most specimens of the Peruvian bird that came before the book’s writers had been received in collections from Bogota.",
+      "on": [
+       "range8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The places where it lives are being destroyed, and that is affecting the bird.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No one has worked out how many of these birds the world holds, or whether their numbers are going up or down.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "Now and then, people have kept young and grown birds as pets.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A nest that one of these birds had abandoned was found fixed up by a white-capped dipper, for laying its own eggs in.",
+      "on": [
+       "wp:Impact_on_environment/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Seeds it has swallowed often turn up around leks and nesting places, and that helps those seeds to sprout and grow.",
+      "on": [
+       "wp:Impact_on_environment/p1/s2",
+       "wp:Impact_on_environment/p1/s3",
+       "wp:Impact_on_environment/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The showy behaviour of the displaying males draws predators to the leks.",
+      "on": [
+       "wp:Predators/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Reported hunters of the grown birds include the boa constrictor, ocelots, mountain lions and jaguars, owls, hawks, forest-falcons and hawk-eagles.",
+      "on": [
+       "wp:Predators/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its genus name, Rupicola, is made from Latin words for “rock” or “cliff” and for “inhabiting”: it nests in walls of rock.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The second part, peruvianus, means “of Peru”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Quechua it is called tunki.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Latham, an English ornithologist, was the first to describe it, in 1790.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The 1869 book believes the first skins of its blood-red bird brought to Europe were collected in Ecuador about 1850. The bird was not told apart from the Peruvian one until 1859, when Mr. Gould pointed out how it differs.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "says only that the bird is not counted as threatened, which agrees with Wikidata’s Least Concern; it names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "says the bird is believed not to be threatened; no other status and no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The colour of the eye changes with sex and subspecies: a male’s runs from red to bluish-white, by way of orange and yellow; a female’s from whitish to brown, by way of reddish.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a long list for a child of ten, and Size and look has its four tiles"
+  },
+  {
+   "say": "The fruits it eats often belong to three families of plants: Rubiaceae, Annonaceae and Lauraceae.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "three Latin family names say little to a child, and the page may not explain them without a source"
+  },
+  {
+   "say": "Fruits rich in protein it eats now and then, but it likes its other fruits better.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "left out for length; the sentence does not say which fruits those are"
+  },
+  {
+   "say": "The article’s opening counts the smaller mice among its foods too, with amphibians and reptiles.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "the Food section names no mice; only the opening does, so the page keeps to the section (told in the doubts)"
+  },
+  {
+   "say": "One study reported that how much the males display hangs on how strong the light is: the morning and the afternoon displays fall at one and the same level of light.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "one study’s finding, and abstract for a child; left out for length"
+  },
+  {
+   "say": "A male mates with more than one female.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the line on the eggs already says that the male takes no part in nesting"
+  },
+  {
+   "say": "Displaying males take fright easily, so what they do is hard to watch.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the line on the shy bird says as much; left out for length"
+  },
+  {
+   "say": "The form that was named first has a small range, only in central Peru’s Andes; another ranges over south-eastern Peru and western Bolivia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "Range has its three lines beside the map, and the two forms that matter for the old book are told"
+  },
+  {
+   "say": "Its nearest relative is the Guianan bird of the same genus, the only other species in it.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s1"
+   ],
+   "why": "left out for length: with it the page passed 60 statements"
+  },
+  {
+   "say": "It belongs to the cotingas, a family of forest birds of the tropics that mostly eat fruit.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "More kinds of such seeds have been found at leks and nests, and fewer in the forest round about.",
+   "on": [
+    "wp:Impact_on_environment/p1/s5"
+   ],
+   "why": "the fun fact on the seeds says what a child needs; left out for length"
+  },
+  {
+   "say": "Its predators are a little bigger than those of smaller songbirds.",
+   "on": [
+    "wp:Predators/p1/s1"
+   ],
+   "why": "vague; the list of hunters says it better"
+  },
+  {
+   "say": "The opening has the nest made under an overhang of rock.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the Nesting section’s cave mouths and outcrops say it more fully"
+  },
+  {
+   "say": "The 1869 book’s own plate was drawn from one of Fraser’s birds from Nanegal, then in Mr. Sclater’s collection.",
+   "on": [
+    "name3"
+   ],
+   "why": "the packet names no figure of the book, so the page shows no picture that this line could stand beside"
+  },
+  {
+   "say": "The 1869 book tells of “this bird” got by D’Orbigny in the wood-region of Bolivia, on the eastern slope of the Andes.",
+   "on": [
+    "range6"
+   ],
+   "why": "the passage as held does not name which of the book’s birds it means; it is told only in the line under the map’s legend"
+  },
+  {
+   "say": "Its range is large, though the bird is spread over it in patches.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "the first line of Range already calls the range large; left out for length"
+  },
+  {
+   "say": "The 1869 book adds that the blood-red colour is striking enough to be noticed at first sight.",
+   "on": [
+    "look1"
+   ],
+   "why": "left out for length; the small line under Size and look gives the two differences"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia’s article on this bird, the revision of 10 November 2026: no sentence, list, box or caption gives one. Wikidata, item Q490393, as it stood on 7 December 2026: no wingspan among its statements. Sclater and Salvin, 1869, pp. 29–30: the passages held for this bird give no measure of its wings."
+  }
+ ],
+ "doubts": [
+  "Which bird the book speaks of: its heading and most of its passages are of “Rupicola sanguinolenta”, the “Blood-red Cock-of-the-rock” of western Ecuador; two passages name the “Peruvian Cock-of-the-rock (R. peruviana)”. The page takes the second for the card’s bird on the strength of the article’s sentence that the spelling peruviana stands in older works (wp:Taxonomy_and_etymology/p1/s4), and sets the first beside the form the article calls R. p. sanguinolentus (wp:Distribution_and_habitat/p2/s3) on the strength of the name: no sentence says outright that the two are one. The article’s list of subspecies (a list, not a sentence, so not cited) gives Gould, 1859, for sanguinolentus: the year in which, by the book, Gould told the blood-red bird apart.",
+  "Where the blood-red form lives: the book believes it strictly confined to Ecuador, on the western slope; the article has the form sanguinolentus from western Colombia to north-western Ecuador. Both stand in Range, each as its source’s.",
+  "The passage range6 (birds got by D’Orbigny in Bolivia) says only “this bird”. In the text layer of the book’s page the lines before it speak of cocks-of-the-rock seen in Peru, so it is most likely the book’s Peruvian bird; but the passage as held does not name it. The page builds no line on it and fills Bolivia for the article’s sentence; the line under the legend says so.",
+  "The map: Ecuador is the book’s (range7, said of the blood-red bird; a bracket in the legend says so). Venezuela, Colombia, Peru and Bolivia are filled for the article’s sentence that lists the five lands (wp:Distribution_and_habitat/p1/s2), by the clause “named”. Ecuador is filled as its main part, the area “Ecuador (main part)” of the map’s set: the book speaks of forests of the mainland, and neither its passages nor the article name the Galapagos Islands, which stay plain. That area and the four other lands are each filled whole, though the bird is a bird of the Andes and the sentences on the subspecies name only parts: of Venezuela and of Bolivia only the west, of Colombia the east and the west, of Peru the east, the centre and the south-east, of Ecuador the east and the north-west.",
+  "The area of the range: the article gives it twice as a length in km with square miles in brackets after it. The unit is plainly garbled; the figure is not used.",
+  "Length and weight: one sentence gives all three figures and adds that males are somewhat larger. The book gives no measure of the bird; its 4000 feet is the height of a village above the sea, told in the book’s own words.",
+  "Clutch and days on the eggs: Wikidata’s 2 eggs and 28 days both cite the Handbook of the Birds of the World, a work this site links and never copies; neither is shown. The article’s figures stand.",
+  "The wingspan: the card prints 62 cm; the article, the item and the book’s passages give none (not_found).",
+  "Food: the article’s opening names amphibians, reptiles and mice besides fruit and insects; its Food section names lizards and frogs as recorded, and no mice. The page follows the Food section. The card’s food has a rodent.",
+  "wp:Breeding/p2/s3 reads oddly: by its words it is the female who grows more intense as she approaches. A first wording tied the frenzy to a female coming near; a second reader doubted that the two sentences carry the tie, so the line now rests on the sentence after it alone and says only what the display turns into.",
+  "wp:Impact_on_environment/p1/s2 is cut by the reader tool as one sentence though it holds two (the dipper, and the spreading of seeds); two fun facts cite it.",
+  "The colour: the article calls the male scarlet or brilliant orange; the book tells its blood-red bird of Ecuador from an orange-tinted Peruvian one. The lead gives the article’s words for the species; the book’s difference stands under Size and look as the book’s.",
+  "“Shoulder feathers” is this page’s plain word for the article’s scapulars.",
+  "S3: four sentences speak of the status or of the bird not being threatened (the third paragraph of the opening, and the three of Conservation). None states another status than Wikidata’s Least Concern (the Red List’s edition 2021.3) and none a year: all four are in status_read, and the status tile has no second line. The article’s box also names CITES Appendix II, which is no Red List status and stands in no sentence.",
+  "Food pictures: both pairs were read before (a cherry under “fruits”, a beetle under “insects”, each a stand-in named under the pictures); the page asks for no new pair. Frogs and lizards are said in a line.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 59 statements and about 1,150 words on the face, above the guide’s aim. The map’s legend with its bracket, the line under the legend and the line under the map take some 200 of them, because each must say of which of the book’s two birds it speaks. Seventeen further facts were weighed and stand under candidates.",
+  "The checker: two of its tests on rows of five words are red for the bird’s own English name alone, which is five words long by the measure and stands in the article’s title, and so in the generator’s own line of every box that names the article, and in the card’s name at the head of the page. No line of this spec causes it; a request is written."
+ ]
+}

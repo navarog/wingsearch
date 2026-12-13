@@ -59,6 +59,13 @@ export interface PlateLicence {
  * her plumage because nothing says it. `maker-unsure`: the print's own line names its maker and
  * was not read for certain, so the credit names whom the page names, and `role` is what the page
  * says that one is. `year-not-known`: the year's place in the credit says it, and no sentence.
+ * The four kinds that begin `name-tie` say how a name is tied where the plate letters another
+ * name than the card's: `name` is the name the plate letters, and the kind says what ties it to
+ * the card's bird: the list of names Wikispecies has for the bird (`name-tie-list`), the words of
+ * the plate's own page (`name-tie-page`), a category of that page alone (`name-tie-category`),
+ * or the plate's own book (`name-tie-book`). `name-tie-unlettered` is for a leaf of a book that
+ * letters no name at all: `name` is then the name its own book gives the bird, which the list of
+ * Wikispecies ties to the card's bird.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -66,6 +73,11 @@ export type PlateNote =
   | { kind: 'sex-from-plumage' }
   | { kind: 'maker-unsure', role: string }
   | { kind: 'year-not-known' }
+  | { kind: 'name-tie-list', name: string }
+  | { kind: 'name-tie-page', name: string }
+  | { kind: 'name-tie-category', name: string }
+  | { kind: 'name-tie-book', name: string }
+  | { kind: 'name-tie-unlettered', name: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -265,8 +277,8 @@ export const SHOWS_FEMALE = phrase('The plate shows the female.')
  * said. They stand last, in the order the record has its notes. One sentence a kind; where a
  * sentence has braces, the note gives what goes there: the other bird in the words of the plate's
  * page, the part of the bird that lies beyond the scan's edge, what the page says the named
- * person is. The note that a plate's year is not known has no sentence: the credit says "year not
- * known" where the year stands.
+ * person is, the name the plate letters. The note that a plate's year is not known has no
+ * sentence: the credit says "year not known" where the year stands.
  */
 export const NOTE_ANOTHER_BIRD = phrase('The page of this plate says that it shows another bird than this card\'s: {bird}.')
 export const NOTE_SCAN_CUTS_FIGURE = phrase('The scan ends before the bird does, and what is beyond its edge is not shown: {part}.')
@@ -274,6 +286,23 @@ export const NOTE_SEX_FROM_PLUMAGE =
   phrase('The plate shows the female alone, which was read from her plumage because neither the plate nor its page says so.')
 export const NOTE_MAKER_UNSURE =
   phrase('The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.')
+/**
+ * How a name is tied, where the plate letters another name than the card's: the name the plate
+ * letters goes where the braces are, and each sentence says what ties that name to the card's
+ * bird and nothing more: a list of names that volunteers write, the words of the plate's own
+ * page, a category of that page and nothing else, or the plate's own book. The last is for a
+ * plate that letters no name: the name is the one its own book gives the bird.
+ */
+export const NOTE_NAME_TIE_LIST =
+  phrase('The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card\'s bird.')
+export const NOTE_NAME_TIE_PAGE =
+  phrase('The plate letters this bird {name}, and the page of this plate gives it this card\'s scientific name.')
+export const NOTE_NAME_TIE_CATEGORY =
+  phrase('The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.')
+export const NOTE_NAME_TIE_BOOK =
+  phrase('The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.')
+export const NOTE_NAME_TIE_UNLETTERED =
+  phrase('The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.')
 
 /** The sentence of one note and what fills its place, or null for a note that has no sentence. */
 const noteSentence = (note: PlateNote): { text: string, place?: string, fill?: string } | null => {
@@ -282,6 +311,11 @@ const noteSentence = (note: PlateNote): { text: string, place?: string, fill?: s
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
     case 'sex-from-plumage': return { text: NOTE_SEX_FROM_PLUMAGE }
     case 'maker-unsure': return { text: NOTE_MAKER_UNSURE, place: '{role}', fill: note.role }
+    case 'name-tie-list': return { text: NOTE_NAME_TIE_LIST, place: '{name}', fill: note.name }
+    case 'name-tie-page': return { text: NOTE_NAME_TIE_PAGE, place: '{name}', fill: note.name }
+    case 'name-tie-category': return { text: NOTE_NAME_TIE_CATEGORY, place: '{name}', fill: note.name }
+    case 'name-tie-book': return { text: NOTE_NAME_TIE_BOOK, place: '{name}', fill: note.name }
+    case 'name-tie-unlettered': return { text: NOTE_NAME_TIE_UNLETTERED, place: '{name}', fill: note.name }
     default: return null
   }
 }

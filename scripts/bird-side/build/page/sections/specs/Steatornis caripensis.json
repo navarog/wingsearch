@@ -1,0 +1,892 @@
+{
+ "bird": "Steatornis caripensis",
+ "slug": "oilbird",
+ "name": "Oilbird",
+ "sources": {
+  "wikipedia": "Oilbird",
+  "wikidata": "Q213785"
+ },
+ "why": [
+  "What the article and the game card both put first is how this bird gets about: it feeds at night and steers by echolocation, as bats do, with clicks that people can hear. So the lead is that, with the pitch of the clicks as its one figure. The packet names no figure of the book, so the page has no picture.",
+  "The 1921 book (Sharpe) tells of the bird in running text, much of it as what the traveller Stolzmann and a friend of the writer saw: how the fruit is taken and the stones thrown up, the nest, the cries in the cave, the oil. Those stand as the book’s, beside the article’s figures on rulers (length and wings, weights, the egg, the numbers). The book gives no measure of the bird itself."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Finding its way like a bat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird feeds at night, on fruit. Like a bat, it steers by echolocation, which few birds can do.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pitch of its clicks",
+       "stat": {
+        "id": "khz",
+        "fig": "2",
+        "unit": "kHz",
+        "as": "around 2 kHz",
+        "on": [
+         "wp:lead/p1/s7"
+        ],
+        "q": "about"
+       },
+       "whose": "High-pitched, and people can hear them."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other bird in the world flies, eats fruit and is active by night, all three.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1921 book calls it “the Guacharo, or Oil-bird”: “strictly a bird of the night”, which “breeds only in the darkest caves”.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It looks for food by sight as well, with eyes specially fitted for that. When the light gets poor enough, it adds echolocation: a series of sharp clicks.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its size",
+        "stat": {
+         "id": "len",
+         "fig": "40–49",
+         "unit": "cm",
+         "as": "40–49 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "95",
+         "unit": "cm",
+         "as": "95 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Bristles round its beak",
+        "other": true,
+        "stat": {
+         "id": "bristle",
+         "fig": "5",
+         "unit": "cm",
+         "as": "up to 5 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s weight",
+        "stat": {
+         "id": "w-ad",
+         "fig": "350–475",
+         "unit": "g",
+         "as": "350–475 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A well-fed chick, before it flies",
+        "other": true,
+        "stat": {
+         "id": "w-ch",
+         "fig": "600",
+         "unit": "g",
+         "as": "up to 600 grams",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "A chick can weigh considerably more than a grown bird, when its parents bring it plenty of fruit."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A large, slim bird with a flattened, strongly hooked beak. Most of it is reddish-brown; white spots mark the nape and the wings.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It needs two things: caves, where it breeds and often roosts, and forest with trees in fruit.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it ranges, from sea level",
+       "stat": {
+        "id": "alt",
+        "fig": "3,400",
+        "unit": "m",
+        "as": "3,400 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where the fruit trees it wants are found but no fit caves, it will breed and roost in grottos and narrow gorges that have suitable shelves of rock.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1921 book says that in some places people light a cave with torches on long poles. Then nests can be seen “at a height of fifty or sixty feet up”, some 15 to 18 metres, in holes like funnels at the top of enormous grottoes.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s3",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a specialist: it eats fruit. It feeds on the oil palm’s fruits and on those of tropical laurels.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "One survey, at the Cueva de los Guácharos in Colombia, counted 52 kinds of plants whose fruit it ate. It found a liking for oily fruit, rich in fats: mainly of palms and laurels.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A 1921 book draws on Stolzmann, a naturalist who observed the bird in Peru. He says the birds seize the fruit in full flight, from the ends of the slender boughs it grows on.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A 1921 book says old birds throw up the fruit stones when flying. Of nestlings it reports Stolzmann: they do it with no visible effort; the throat feathers stir slightly, the mouth opens gently, and the stone appears.",
+      "on": [
+       "range1",
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "In its roosting caves, seeds it has brought up often pile up on the floor. Now and then they sprout, but conditions in a cave do not let them mature.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "2–4 glossy white eggs",
+        "on": [
+         "wp:Reproduction/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An average egg: the larger measure",
+        "stat": {
+         "id": "egg-l",
+         "fig": "41.2",
+         "unit": "mm",
+         "as": "41.2 millimetres",
+         "on": [
+          "wp:Reproduction/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "An average egg: the smaller measure",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "33.2",
+         "unit": "mm",
+         "as": "33.2 millimetres",
+         "on": [
+          "wp:Reproduction/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in colonies, in caves. The nest is a pile of droppings; usually there is water below it: the sea, or a stream.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1921 book calls the nest mud-built: a hard structure, shaped like a cheese.",
+      "on": [
+       "nest3",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are glossy white when laid and soon get stained brown. They are rounded, but the smaller end is distinctly pointed.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By day oilbirds rest on the ledges of a cave. At night they leave it and look for fruit outside.",
+      "on": [
+       "wp:Biology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its long wings let it hover and twist in flight, so that it can steer through the narrow places of its caves. Its feet are small and nearly useless, except for clinging to upright surfaces.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Besides the clicks, oilbirds give various harsh screams inside their caves. A light brought into the cave provokes them especially.",
+      "on": [
+       "wp:Description/p5/s1",
+       "wp:Description/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A 1921 book: when scared, the birds fly round and round the cave, or hide in recesses of the rocks, and from there “call to each other with plaintive cries”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-TTD",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "name1",
+       "from": "principally known as an inhabitant of the island of Trinidad",
+       "to": "principally known as an inhabitant of the island of Trinidad"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "One land is filled for a 1921 book: the island of Trinidad, where it says the bird is chiefly known. The book also tells of a naturalist’s observations in Peru; Peru is filled for a sentence of Wikipedia’s, not for the book.",
+    "on": [
+     "name1",
+     "food2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GUY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guyana"
+     }
+    },
+    {
+     "area": "su-TTG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Tobago"
+     }
+    },
+    {
+     "area": [
+      "BRA",
+      "BOL",
+      "PER",
+      "ECU",
+      "COL",
+      "VEN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela",
+      "to": "Brazil"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Trinidad is filled from a book of 1921; Tobago, Guyana, Brazil, Bolivia, Peru, Ecuador, Colombia and Venezuela for a sentence of Wikipedia’s, each whole. South America is not filled as a whole: the first line below speaks of its north. Wyoming and France, named under Fun facts for fossils, are no places of the living bird.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found in the north of South America, the island of Trinidad included. Its lands are Brazil, Bolivia, Peru, Ecuador, Colombia, Venezuela and Guyana, with Trinidad and Tobago.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1921 book knows it chiefly as “an inhabitant of the island of Trinidad”, which had sent the British Museum most of its specimens.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Over part of its range it migrates with the seasons: it leaves its breeding caves to look for trees in fruit.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "As of 2021, the IUCN counts the species as Least Concern.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grown birds in all, an estimate",
+        "stat": {
+         "id": "pop",
+         "fig": "20,000–50,000",
+         "unit": "birds",
+         "as": "20,000 – 50,000 mature individuals",
+         "on": [
+          "wp:Status_and_conservation/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "The Guácharo Cave may hold, by some estimates, at least",
+        "other": true,
+        "stat": {
+         "id": "cave",
+         "fig": "15,000",
+         "unit": "birds",
+         "as": "15,000 or more birds",
+         "on": [
+          "wp:Status_and_conservation/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The numbers of the species are stable."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The Guácharo Cave was the first national monument of Venezuela, and a national park has it as its centrepiece.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The Cueva de los Guácharos of Colombia has also given its name to a national park.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "About 130 oilbirds live in Dunston Cave, at Trinidad’s Asa Wright Nature Centre.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Do oilbirds ever see daylight? People once thought not. Then birds that were not breeding were given loggers: they roosted just one night in three in a cave or other rock shelter, and the other nights in trees.",
+      "on": [
+       "wp:Biology/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its eyes are small, yet their pupils are relatively large, and no bird’s eye can gather more light.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The retina of its eye is mostly rod cells, packed more densely than in the eye of any other animal with a backbone. The rods lie in layers: no other bird has that, but deep-sea fish do.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Fossils suggest that its family once lived more widely around the globe. The first oilbird fossil to be described came from Wyoming, and another species has been found in France.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name oilbird goes back to an old practice: people caught the chicks and boiled them down to make oil.",
+      "on": [
+       "wp:Etymology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1921 book tells of huts of palm leaves built near the entrance of the cave, and of the nestlings’ fat melted down in clay pots. The “oil season” fell about midsummer, and the fat was known as “Guacharo butter”.",
+      "on": [
+       "name2",
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Steatornis means “fat bird”, because the chicks are so fat. Caripensis means “of Caripe”: in that town in Venezuela the bird was classified by science in 1799.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The writer of a 1921 book was sent a young bird from the caves of Trinidad: “such a mass of yellow oily fat” that it took him some little time to find the bird itself.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Spanish it is a guácharo or a tayo; both words are of indigenous origin.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "“Little devil” was a name people on Trinidad sometimes gave it, in French: diablotin. Presumably its loud cries earned it.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its genus, its family and its order each hold just this one living species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Apart from the oilbird, only some kinds of swift are known to add echolocation to sight.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "left out for length; the lead keeps “few birds”"
+  },
+  {
+   "say": "The kākāpō is a bird of the night too, but it cannot fly.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "an aside about another bird, inside brackets in the article; the line says “no other bird”"
+  },
+  {
+   "say": "Its feathers are soft, as many night birds’ are, yet less soft than an owl’s or a nightjar’s: it is no hunter and has no need to be silent.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length; a 61st statement"
+  },
+  {
+   "say": "Below it is cinnamon-buff, and its white spots there are diamonds with a black edge; its tail feathers, which are stiff, are of a rich brown and spotted white along both sides.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length; the one line on its look keeps the main colour and the white spots"
+  },
+  {
+   "say": "One colony in a canyon of Ecuador, on ledges sheltered by plants, numbered a hundred birds.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length; the line before it says that gorges are used"
+  },
+  {
+   "say": "Some of the smaller gorges and caves serve as roosts and nothing more.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The wing tips are deeply slotted, as a New World vulture’s are, and the whole wing is made for flying slowly.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "terms of flight the article does not explain; the line on hovering says what a child needs"
+  },
+  {
+   "say": "Wikidata lists the bird as nocturnal.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the article’s sentences say the same and more; the statement names its source only by another item’s number"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 2.8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a number with a fraction: by its look a mean, and the item does not say so; a page may not show it. The article’s 2 to 4 eggs is the figure"
+  },
+  {
+   "say": "As a rare stray it has reached Aruba, Panama and Costa Rica.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "left out for length; the three lands would stay plain on the map, since the sentence calls the bird a vagrant there"
+  },
+  {
+   "say": "Oilbirds are reported from other places along the Andes, among them a cave in Ecuador and Brazil, and are known to live as far south as a national park of Bolivia.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "the range line names the lands; the sentence’s places are a cave and a park, no areas of the map’s set, and it would make the line under the map longer"
+  },
+  {
+   "say": "Humboldt first studied the bird at the Guácharo Cave, in the Caripe district of Venezuela, and described how the oil was made there: once a year, about midsummer, most nests were knocked down with poles and several thousand birds killed.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Etymology/p2/s2"
+   ],
+   "why": "the 1921 book tells the oil-making on this page; the killing of thousands is told once, and more gently, by the book’s huts and clay pots"
+  },
+  {
+   "say": "Humboldt, as the article quotes him, found the oil half liquid, clear and without smell, and pure enough to keep for over a year; the monks of Caripe cooked with no other.",
+   "on": [
+    "wp:Etymology/p3/s6",
+    "wp:Etymology/p3/s7"
+   ],
+   "why": "a fourth fun fact; the sentences are Humboldt’s own words inside the article, a long quotation that a page should not lean on"
+  },
+  {
+   "say": "Its kin are the nightjars, in whose order it used to be placed; they eat insects and it eats fruit, and it now has an order to itself.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "left out for length; the last line of Its names says that genus, family and order hold this one species"
+  },
+  {
+   "say": "It spreads seeds efficiently, and is perhaps the most important spreader of large seeds where it lives.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s5"
+   ],
+   "why": "left out for length; the line on the seeds that pile up in caves stands"
+  },
+  {
+   "say": "Before they fledge the young get very fat: about a third heavier than a grown bird.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the ruler of weights shows the same thing with its figures"
+  },
+  {
+   "say": "The fossil bird of Wyoming, Prefica nivea, was probably no hoverer and no cave-dweller; plants of the families the oilbird feeds on were found in the same rocks.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "left out for length; the fun fact keeps where the fossils came from"
+  },
+  {
+   "say": "Birds that roosted in caves were very active all night, those in the forest far less; the researchers supposed that each place has its costs.",
+   "on": [
+    "wp:Biology/p2/s1",
+    "wp:Biology/p2/s2"
+   ],
+   "why": "left out for length; a hypothesis, and the fun fact has the finding"
+  },
+  {
+   "say": "The screams may also be heard at dusk, as the birds get ready to leave a cave.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A 1921 book reports Stolzmann: sixty shots fired at random into the roof of a cave brought down only eleven birds; birds shot in the evening had empty crops, and others shot within half an hour had seven and eleven fruits in theirs.",
+   "on": [
+    "voice2",
+    "range1"
+   ],
+   "why": "the page tells the rest of what the book reports of Stolzmann; two lines about shooting add little that a child of ten should repeat"
+  },
+  {
+   "say": "A 1921 book: to get the nest, a friend of its writer had to come at the caves in a boat from the sea, and sent him fruit-stones with which the floor of the cave was strewn.",
+   "on": [
+    "nest3"
+   ],
+   "why": "left out for length; the nest and the stones are told from the same book"
+  },
+  {
+   "say": "A 1921 book: like “the latter birds” it is crepuscular and comes out to feed at night.",
+   "on": [
+    "food1"
+   ],
+   "why": "the passage as held does not say which birds “the latter” are, and the lead already has the book’s “strictly a bird of the night”"
+  },
+  {
+   "say": "The article gives the eye an f-number of 1.07 and the retina 1,000,000 rods “per mm”.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "an f-number means nothing to a child, and the second figure’s unit is plainly cut short; the fun fact says both things in words"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book (the book’s own figure of the nest is not set), so the page has no hero and opens with its lead; no picture file was opened.",
+  "The book’s names: it introduces the bird in running text as “the Guacharo, or Oil-bird”, and prints the scientific name as Steatornis cariepensis, with an e more than today’s caripensis. The older name is told once, in the small line of the lead, where the page first quotes the book; the old spelling of the scientific name is not shown.",
+  "What the book reports of others: much of its account is Stolzmann’s (in Peru) and what Dr. Bevan Rake sent from Trinidad. The lines say “reports Stolzmann” or “draws on Stolzmann” where the passage does; the old birds throwing up the stones is told as the book’s own sentence, which stands in a passage that quotes his account.",
+  "The nest: the article calls it a heap of droppings, the 1921 book “mud-built” and a hard structure shaped like a cheese. Both are shown, each as its source’s; nothing in hand settles what the nest is made of.",
+  "The book’s “the Indians” (who light the caves and make the oil) is told as “people”: the article’s own word for them is “local Indigenous people”, and a line of ours may leave out.",
+  "The book’s one measure, “fifty or sixty feet up” for the nests, stands in a line in the book’s own words, with “some 15 to 18 metres” after it in ours (50 ft is 15.2 m, 60 ft is 18.3 m). It is no figure and no row of a ruler.",
+  "The egg: the sentence gives an average of 41.2 by 33.2 millimetres and does not say which is the length; the rows are named the larger and the smaller measure.",
+  "The bird’s size: the sentence gives 40 to 49 cm for the bird as a whole and does not use the word length; a second reader doubted “Its length” for it, so the row is named “Its size”.",
+  "The clutch: the article’s 2 to 4 eggs is the figure. Wikidata’s “litter size” of 2.8 has a fraction and is not shown; its 33 days on the eggs cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown. The game card’s egg limit is not a clutch.",
+  "The wingspan: the article has 95 cm, the game card 101 cm (not shown: a page shows only the card’s nest).",
+  "The weight of a chick: one sentence gives up to 600 grams, another says the young weigh about a third more than a grown bird. A third more than 350 to 475 g is some 470 to 630 g, so the two agree roughly; the ruler shows the figure with a unit.",
+  "The status: Wikidata gives Least Concern from the Red List’s edition 2021.3. The article’s one sentence on the status gives the same status and the year 2021; because it names a year it stands as the second line of the status tile (S3), though it differs in nothing. No other sentence speaks of a status.",
+  "The numbers: the estimate of 20,000 to 50,000 is of mature individuals, for the whole species; the 15,000 or more of the Guácharo Cave is hedged three times in its sentence (some estimates, may, or more), and the row’s name keeps all three. The two rows are different counts (grown birds; all birds of one cave) and the page does not set one against the other in words.",
+  "The map, the book’s fills: “principally known as an inhabitant of the island of Trinidad” fills Trinidad (main part), the smallest area that holds the name. The book’s other land is Peru (“the observations made by Dr. Stolzmann in Peru”): it was first drawn as a fill of the book’s, and the second reader of round 601 doubted it, since the book implies and does not plainly say that the bird is found there. So Peru is filled for Wikipedia’s sentence, which names it outright, and the line under the legend says that the book tells of observations there.",
+  "The map, the sentence’s fills: one sentence of the article lists the lands of the range in a “from … to …” form (Guyana with Trinidad and Tobago first; then six lands). Each is filled whole by the clause “named”: the sentence names every one as a place of the bird, and the lands lie side by side. Tobago is filled for it beside the book’s Trinidad; the article’s opening names Trinidad alone. Brazil and Bolivia are filled whole though the bird is surely not found all over them: no sentence names a part (one names a national park of Bolivia as the southern end and says the bird is reported in Brazil).",
+  "Ecuador is filled whole, the Galápagos with it: the guide takes a land’s main part only where the source names the far parts by themselves, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe.",
+  "Not filled: South America as a whole (the opening speaks of its northern areas, and a sentence names the lands); Aruba, Panama and Costa Rica, where one sentence calls the bird a rare vagrant (a hedge; the fact itself went to the candidates, so no line of the page names them); Wyoming and France, named for fossils of the family.",
+  "The rulings of 7 Dec 2026: none of the three decides a fill on this map. The book’s two lands are both named by the article, so no far land rests on the book alone; no land of Europe is a place of the living bird; none of the ruled words stands in the sources. The row “rare is not a straggler” does not reach Aruba, Panama and Costa Rica: their sentence says vagrant.",
+  "The food picture: the build holds no picture of a palm fruit or a laurel fruit; a cherry stands for “fruits” (a pair a reader has held before, as a stand-in) and the line under it says so.",
+  "Roosting: the article says in three places how often the bird roosts in caves (often, in the line on its needs; a third of its nights; one night in three for birds that are not breeding). The Habitat line keeps “often” from its own sentence and the fun fact gives the one night in three, as of birds that were not breeding.",
+  "Length: 58 statements and about 1,350 words on the face (the legend of a map with four places, four rulers and the fixed lines are counted). Twenty-three further facts were weighed and stand under candidates."
+ ]
+}

@@ -6,6 +6,7 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters, filtersFrame, showList, languageName, pickLanguage, PARTS_OF_A_PAGE, firstPage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
+import { roomForALateCredit } from './credit-room'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
 
@@ -49,9 +50,11 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of
+// A plate was found for the Willow Tit and is held back (scripts/plates/decisions.json): the page of
 // its scan says that the plate shows another bird than the card's. It keeps its silhouette.
-const EMU = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
+// (The Emu's plate was this example until its record had the note that lets a credit name the other bird;
+// it is held back for another thing, its ground, and would do here as well.)
+const WILLOW_TIT = { id: 445, scientific: 'Poecile montanus', names: { en: 'Willow Tit', de: 'Weidenmeise' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -253,9 +256,9 @@ const LIST_ABOUT = [
     + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
     + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
-    + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '
-    + 'with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.',
+    + 'where the file carries a recent copyright notice, where its page says that the plate shows another bird, '
+    + 'where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its '
+    + 'painted scene whole, or where a painted scene is not removed yet.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
@@ -690,12 +693,12 @@ for (const language of ['en', 'de'] as const) {
       await expect(dialog).toHaveCount(0)
 
       // A bird whose plate is held back: as a bird without one. Nothing of the plate is asked for.
-      const emu = await find(page, EMU.scientific)
-      await expect(emu.locator('.title')).toHaveText(EMU.names[language])
-      await expect(art(emu)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${EMU.id}\\.webp`))
-      await expect(emu.locator('.beak')).toHaveCount(0)
-      await emu.click()
-      await expect(dialog.locator('app-bird-card .title')).toHaveText(EMU.names[language])
+      const tit = await find(page, WILLOW_TIT.scientific)
+      await expect(tit.locator('.title')).toHaveText(WILLOW_TIT.names[language])
+      await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WILLOW_TIT.id}\\.webp`))
+      await expect(tit.locator('.beak')).toHaveCount(0)
+      await tit.click()
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(WILLOW_TIT.names[language])
       await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
@@ -717,7 +720,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none')
         .not.toContain(String(BOOBY.id))
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
-        .not.toContain(String(EMU.id))
+        .not.toContain(String(WILLOW_TIT.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
@@ -1324,6 +1327,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      // Each page here is shown at its limit, three seconds after it is opened: it waits for the
+      // credit that the test holds back.
+      test.setTimeout(90_000)
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(watchThePage)
@@ -1373,6 +1379,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 // The room held for a credit is the height of the longest one, so no credit may be taller: it
 // would push down what is under the column after all. The longest credits, in every language
 // that has words for them, in the plate's column, at the least window that has it and at a wide one.
+// A page holds that room where it has to be shown before its credit comes, and one that is shown with
+// its credit holds none under a plate that something follows (credits-gap.spec.ts): the room is read
+// as such a page holds it (credit-room.ts).
 //
 // A test a language: none is long, and a red one names its language. A language's first card is
 // loaded from its address. The page then goes on to each next card the way Back and Forward do,
@@ -1408,13 +1417,14 @@ for (const language of WORDED) {
             await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
           }
           const column = COLUMNS[window][2]
-          const room = await credit(dialog).evaluate(caption => ({
-            held: parseFloat(getComputedStyle(caption).minHeight),
+          const lateRoom = await roomForALateCredit(page)
+          const room = await credit(dialog).evaluate((caption, held) => ({
+            held,
             taken: caption.getBoundingClientRect().height,
             lines: Math.max(...[...caption.children].map(line => line.getBoundingClientRect().bottom))
               - caption.getBoundingClientRect().top,
             column: caption.getBoundingClientRect().width,
-          }))
+          }), lateRoom)
           expect(room.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
           expect(room.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
           if (room.taken > room.held + 0.5 || room.lines > room.held + 0.5)
@@ -2063,7 +2073,8 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
-  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${EMU.names.en}$`) }) })).toHaveCount(0)
+  const held = page.locator('.bird', { hasText: new RegExp(`^${WILLOW_TIT.names.en}$`) })
+  await expect(dialog.locator('li').filter({ has: held })).toHaveCount(0)
 
   // Every row: the bird, who made the plate and when, the source by name with a link to the scan's
   // own page that opens in a new tab, and the ground. The link's text and address are the file's.

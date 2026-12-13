@@ -171,6 +171,15 @@ each with its label,
 and the power in words as the last of them,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
+`src/app/page-plate/credit-wait.spec.ts` holds what a page that waits for the credit of its plate is told,
+with that stand-in pack and a clock of the spec's own:
+at once for a card without a plate and for a credit that is here,
+when the credit comes,
+a file that cannot be fetched as an answer and the next card waiting for a file asked for anew,
+files that do not answer given up at the page's limit and no later card held for them,
+the limit counted from when a page first waited,
+the file of boxes waited for as well,
+and the wait's clock ending with the page that waited.
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
 the rule for its height,
 where the picture lies in it,
@@ -633,6 +642,12 @@ and the frame's six words following the language.
 to handing the part both answers once both are known,
 to waiting for a map no longer than the page's own three seconds,
 and to a map that stands alone at the end of the sheet of a bird without the part.
+It holds the page to waiting for the credit of its card's plate before it shows itself,
+to counting a file of credits that cannot be fetched as an answer,
+to showing itself at its limit without the credit and saying so (`credit-late`),
+also once the credit is there,
+to holding no later card of a visit for files that have had their time,
+and to saying of each card anew whether its credit was late.
 Its specs of the part go by a list of their own of the birds that have it, with one bird in it, as the specs of the two forms do, so none of them changes when a bird gets its page.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
@@ -1761,6 +1776,38 @@ a name in the note on a maker's line that was not read for certain;
 and a year that is not known on a ground that rests on the year,
 beside a year and without its note.
 It holds the import's check of the credits file to failing on a credit that has lost a note of its record.
+It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
+each in its form,
+which passes with the name in its credit,
+the two kinds of a file of Wikimedia Commons on changed copies of files of the pack.
+It holds the import to refusing such a note with nothing quoted from a fetched page,
+with the list of another species,
+with a list or a book that does not have the name the plate letters,
+with words that give another scientific name,
+with a category of another bird,
+with a page that is no page its kind names,
+with a line or a sentence typed into it,
+with one reading,
+with a name the record does not quote as read on the plate,
+beside `printedName` and beside `another-bird`,
+and a leaf of a book that letters no name without the note that says so.
+It runs `check-fetched.py` on a folder it makes with such notes:
+quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
+and so is a quoted category that the made-up file page is not filed under,
+or has only among its hidden categories,
+while a category that has no page of its own is taken by the name its link shows,
+and so are words that a note quotes as the page's own where the made-up page has them only as a category or as the title of a page that uses the file.
+It holds a file found by the bird's name whose page gives only another name to the two steps of before or to a `name-tie-list` note,
+a plate from a book that prints neither name of its card to a line under `species` or to such a note,
+and a file that only a category ties and that letters another name to saying so,
+with the three files from before the note typed.
+It reads every list of the folder's README that names plates with a fault that stays,
+and fails on a plate without its fault's sentence,
+on a count that is not the list's,
+on a list that does not say when it was answered,
+on a bird that is not the card's,
+on a plate named twice,
+on a plate whose record pins no edit and on one without its row of the table of edited plates.
 It runs the import on a plate of the pack from a book whose edit takes the background away,
 with a row of the list of painted scenes that is made up for its leaf:
 which passes with the edit's words in its credit and no word for a scene that the cut left out,
@@ -1932,7 +1979,7 @@ the service worker's lists to naming no file of the part,
 and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
-And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds the room that a page which was shown before its plate's credit came keeps for that credit above the part to the room of the plate's narrowest column, to the pixel.
 And it holds every place of this file that says that room in pixels,
 for a bird's page and for a hummingbird's,
 to the two numbers of the page's stylesheet,
@@ -2267,7 +2314,7 @@ the select's closed field showing each pack's name whole at 1280,
 390 and 320px;
 nothing in the page moving when the credit arrives after the page is drawn,
 at six widths,
-and the room held for it being enough for the longest credits in every language;
+and the room that a page holds for a credit that is late being enough for the longest credits in every language;
 on a phone the page's plate put in only when its place comes into view,
 with one request for its file,
 the card's,
@@ -2380,7 +2427,8 @@ each of the three for a visitor who chose nothing and for one who chose the silh
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
 for a visitor who chose the silhouettes and on a first visit,
-and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird;
+and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird,
+each on a page that showed itself without its credit when its limit had run out;
 on a first visit,
 at 1280,
 1000 and 390px,
@@ -2398,6 +2446,38 @@ the longest credit of a plate that was edited after the cut and of one whose pai
 in the language's words,
 with nothing wider than the plate's column,
 nothing cut and nothing over another thing.
+`e2e/credits-gap.spec.ts` holds what stands under the credit of a plate on a page that goes on under its plate (see "A bird's page"),
+on pages it finds in the files the build ships:
+the first card that has a plate and the part about the bird,
+the credits that say the most and the least,
+an edited plate,
+a scan under a licence,
+a plate whose painted scene was left out,
+hummingbirds,
+a bird whose map of recorded sightings stands alone under its plate,
+and five spread over the cards that have both.
+Under a credit that is there when the page is shown no room is left empty:
+the gap from the end of the credit to what follows the plate,
+or from 860px from the lower of the two columns' ends,
+is the ordinary distance to a pixel,
+which the test measures with no room held,
+on both screens and with the window made 375,
+320,
+1440,
+1000,
+860,
+859 and 761px wide,
+and in German.
+A page waits for its credit: with the file of credits held back and everything else there the page is still held back, and no frame shows a plate's place without its credit.
+A credit that comes after its page has shown itself at its limit comes into the room that was held from the first frame shown,
+and nothing under the plate moves,
+at every width the bird pages' test walks.
+Files that do not answer hold the first page for its limit and no page after it, each such page with the plate's place empty over the room, and the page opened once the credits are here holds none.
+The next card opened from a page has its credit when it is shown.
+A file that cannot be fetched gives the plate's place up before the page is shown.
+No credit of a plate with a map alone under it is taller than the room a page holds for a credit that is late.
+And a page that ends with its plate keeps the room of the plate's column from 860px and holds none below it.
+`e2e/credit-room.ts` reads the room of a late credit from an open page, for the tests that hold a credit to it.
 `e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
 each on a first visit:
 the mark,
@@ -2624,6 +2704,7 @@ or does not tell it where the bird has one;
 on the page of a card that has a historical plate it also holds the frame of the plate to its bird (in the middle,
 up to the margin,
 and no taller than the bird takes) and the credit to the room the page keeps for it,
+where it keeps one,
 and it fails on a plate on the page of a card that has none and on a card of such a page that is not painted with its plate,
 which a visitor who has chosen nothing is shown there as well;
 then,
@@ -2681,7 +2762,7 @@ the card on its page,
 the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
-that the room held for a credit is enough with that line;
+that the room a page holds for a credit that is late is enough with that line;
 that the page of a plate that was edited after the cut draws the larger picture of its edit on a phone with three device pixels,
 asked for once and not before the plate is in view,
 and the card's picture alone with one device pixel,
@@ -2734,7 +2815,7 @@ a handler or a link that runs one,
 which is refused whole;
 which fonts the part alone asks for;
 that a bird without the part and without a map of sightings asks for nothing of it;
-that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
+that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives after the page has shown itself without it,
 on every bird that has the part and a plate,
 read from the two files the build ships;
 that nothing of the part is drawn while its page is held back;
@@ -4090,6 +4171,7 @@ with two more shards over 8 and sixty-six under 3,
 which no run of the workflow had timed when it was reckoned.
 The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
 With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 655 birds it is about a fiftieth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -4131,6 +4213,7 @@ With 630 birds one machine took 16 minutes over the file on 12 Dec 2026,
 less than the 20 and a half with 568:
 the two were not measured under the same load,
 and no run of the workflow has timed the job with 630.
+With 655 birds one machine took 16 minutes over the file on 13 Dec 2026, and no run of the workflow has timed the job with 655.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -6758,11 +6841,12 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column,
-  381px on a bird's page and 182px on a hummingbird's,
-  and below 860px,
-  where the plate follows the fan art,
-  on a page that goes on with the part about the bird.
+  The room of the plate's credit is held in that column, 381px on a bird's page and 182px on a hummingbird's, on a page that ends with its plate.
+  A page that goes on under its plate,
+  with the part about the bird or with the bird's map alone,
+  holds that room,
+  in the column and below 860px,
+  only where it had to be shown before the credit came (see "A bird's page").
 - **The headings.**
   The card's name is the `h1`, the two containers' names are `h2`, the parts of the container "Card" are `h3` and a ruling's own heading is `h4`.
   The fan art and the way to propose a page keep the `h2` they had, under the container's.
@@ -6959,13 +7043,14 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   That is some way down the page, under everything the card says.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
-    A file that fails at once, as it does without a connection, takes the place away before the page is shown.
+    The page waits for the second step before it shows itself, for as long as it waits for anything (below), so a page is first seen with its credit.
+    A file that fails at once, as it does without a connection, takes the place away before the page is shown, and so does one that fails within the page's three seconds.
     One that fails once the page is shown takes it away in sight:
     from 860px the fan art,
     which stood beside the plate's column,
     has the container's whole width,
     and at no width does anything above the plate move.
-    The place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The place cannot be kept for a credit that never comes.
     The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
@@ -7016,7 +7101,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (453 of the 585; see "The larger picture" under "The historical plates"):
+    where the plate has one (468 of the 601; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -7105,11 +7190,53 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     which would be a second picture to lay and to take away.
     The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
     after the words the credit always had;
-    where the plate has a column of its own the room held for the credit is enough for it,
-    and in a narrower window the plate is the last part of a page that has no part about the bird.
+    where a page holds the credit's room the room is enough for it,
+    and on a page that holds none what follows the plate stands lower by the line.
+    The pack has no such picture,
+    so no page shows it:
+    with one,
+    a larger picture that does not arrive,
+    or a screen that changes,
+    takes the line away,
+    and what follows the plate on a page that was shown with its credit then moves up by the line.
     **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
-  - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
-    That column is often taller than the parts beside it, and the credit arrives after the page is drawn, so without the room the part about the bird under them moved down when it came.
+  - **A page that is shown with its credit holds no room under it where something follows the plate,
+    and a page that had to be shown without it holds the room of the longest credit** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
+    Something follows the plate on a page that has the part about the bird,
+    and on the page of a bird whose map of recorded sightings stands alone:
+    from 860px under the row of the plate's column,
+    which is often taller than the parts beside it,
+    and below 860px right under the plate.
+    The credit is in a file that is asked for with the first plate of a visit,
+    so on a card's own address it arrives after the page is drawn,
+    and what follows the plate moved down as far as the credit is tall when it came.
+    Until 13 December 2026 every such page held the room of the longest credit under its plate, and under every shorter credit the rest of that room was empty paper above what follows.
+    Measured on that day on each of the 492 pages that have a plate and the part,
+    in English:
+    114 to 258px of it on a phone 390px wide,
+    where the ordinary distance from the credit's last line to the part is 24px,
+    and more than a pixel of it on 478 of them at 1280px (asked on 13 December 2026).
+    **The page waits for the credit now**, as it waits for its symbols and its fonts, within the same three seconds (`holdUntilWhole()`, which asks `PagePlates.settled()`).
+    A page that is shown with its credit holds no room: what follows the plate begins 24px under the credit's last line, or from 860px under the fan art where that ends lower.
+    One rule of the page's stylesheet gives the room up, at every width, and outweighs the rules that hold it.
+    **A page that had to be shown before its credit came says so** (`creditLate` in the component, the class `credit-late` on the page): the files had not answered within the page's limit.
+    It holds the room from the frame it is shown in and goes on holding it once the credit is there,
+    for as long as it shows that card,
+    so nothing under the plate moves when the credit comes;
+    under a shorter credit the rest of the room is empty,
+    as it was on every page.
+    The next card that the page goes on to is asked anew.
+    **Files that do not answer are waited for by the first page that waits,
+    for that page's own limit,
+    and by no page after it** (`CREDIT_WITHIN` of `PagePlates`, counted from when a page first waited for those requests):
+    each such page is shown at once,
+    with the plate's place empty over the room.
+    A file that cannot be fetched is an answer, and the next card waits for a file that is asked for anew.
+    The wait has a clock of its own, which ends with the page that waited.
+    **A page that ends with its plate is as it was**: from 860px its column holds the room, and below 860px it holds none.
+    That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
+    From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
+    `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
     The room is the height of the longest credit in any language: 381px on a bird's page and 182px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
@@ -7163,11 +7290,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
     which is 195 and 213px of today's),
-    and that much paper stays empty under it;
+    and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
     Below 860px the plate comes after the fan art, and on a page that ends there no room is held.
-    A page that goes on with the bird side holds a bird's room there too, at every width (see "The bird side of a bird's page").
+    A page that goes on under its plate and had to be shown before its credit came holds a bird's room there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     for a plate whose painted scene was left out,
@@ -7251,6 +7378,13 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   when the language file has arrived (the page tells it by the card's id).
   A page that is still held back goes on waiting, now for the symbols and the faces its translated words ask for, within the limit it began with.
   A page that is already shown is not taken away for it: its words change where they stand, and what moves then moves in sight, as everything did before pages were held back.
+  **What follows a plate moves then by what the plate's credit grows in the language.**
+  A page that is shown with its credit holds no room under it (the plate, above), and until 13 December 2026 the room took such a credit's growth up.
+  Measured on that day on the Acorn Woodpecker's page in German,
+  with the language file held back until the English page was shown:
+  at 1280px the part about the bird moved down by 56.5px where it had stood still,
+  and at 320px by 62.3px where it had moved by the 24.6px of the words above the plate.
+  No test holds a page to a language file that comes late under its plate.
   The page does not wait for the language file itself.
   That is left open:
   it would be one more thing to wait for within the same limit,
@@ -7277,6 +7411,17 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   counted from when the request went out and not from when a page began to wait.
   The first page of such a visit is held for its three seconds and the pages after it are not held for the file at all.
   The request goes on, and the part shows what it brings when it comes (see "The Fan art part of a bird's page").
+  **The page waits for the credit of its card's plate as well**,
+  where the card has a plate (`PagePlates.settled()`):
+  a page that is shown with its credit holds no room for it,
+  and what follows the plate stands right under the credit (the plate, above).
+  The credit is in a file that is asked for with the first plate of a visit,
+  with the file of the plates' boxes,
+  so every card after that has it at once,
+  and a file that cannot be fetched is an answer too.
+  Files that do not answer are waited for by the first page that waits and by no page after it,
+  as the players' file is (`CREDIT_WITHIN`, which `bird-card-detail.component.spec.ts` holds to the page's three seconds):
+  such a page is shown with the room of the longest credit held under its plate.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **What is under a closed fold is waited for too.**
   On a phone the related rulings are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
@@ -7359,7 +7504,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 616 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 640 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7522,8 +7667,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 630 birds it is 27.6 kB,
-  and the first load is 2.5 kB more than it was at 568 birds (0.9 kB gzipped),
+  at 655 birds it is 28.7 kB,
+  and the first load is 1.0 kB more than it was at 630 birds (0.3 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -7747,7 +7892,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 630 birds of 12 December 2026,
+  For all 655 birds of 13 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -7757,7 +7902,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 630 birds as with 568: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 655 birds as with 630: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -7779,24 +7924,32 @@ The pages come in batches, and nothing here is written for a number of them: a t
   It is the last part of the sheet, so nothing moves for it.
   **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
   `e2e/bird-side.spec.ts` holds both orders on three birds, and with the historical plates chosen on the one of them that has a plate.
-- **Under a plate, the room of the plate's credit is held.**
+- **Under a plate, the part stands right under the plate's credit, and does not move when a credit comes.**
   A bird's plate stands above the part at every width, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
-  From 860px the plate has a column of its own in the container "Bird", and that column holds the credit's room on every page.
+  The page waits for the credit before it shows itself,
+  and a page that is shown with its credit holds no room under it:
+  the part begins 24px under the credit's last line,
+  or from 860px under the fan art where that ends lower.
+  A page that had to be shown before its credit came holds the credit's room, so that the part does not move when the credit comes.
+  From 860px the plate has a column of its own in the container "Bird", and that column holds the room.
   Below 860px the plate follows the fan art,
   and there a container that goes on with the part (`.with-plate .bird-box:has(> .bird-side) > .hero`) holds the credit's room as well:
   the room the plate's column has for a bird's page.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
   A hummingbird's page that has the part holds the same room below 860px, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
-  `e2e/bird-side.spec.ts` holds the credit back,
+  `e2e/bird-side.spec.ts` holds the credit back until the page has shown itself without it,
   lets it go and requires every part of the sheet to begin where it began:
   for every bird at the widths of each layout in English,
   and in every other language for one bird of every twenty on a screen 320px wide,
-  where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
+  where the test then goes on to the other birds of its twenty,
+  whose credit is there with the page,
+  and holds each of those pages to holding no room and each credit to the room that the loaded page held before its credit came.
   The visitor of those tests has the plates stored as their choice,
   so their cards are painted as the cards of a visitor who chose nothing;
   `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose the silhouettes,
   on every sixth of those birds.
+  `e2e/credits-gap.spec.ts` holds the page that is shown with its credit.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -8053,15 +8206,15 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-616 of them are birds that have the part "The bird":
-the page of 615 has the frame in the Range section,
+640 of them are birds that have the part "The bird":
+the page of 639 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and one,
 whose Range draws no map,
 ends its part with the map alone.
-The other 111 have no part, and their page ends with the map alone.
+The other 87 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
-14 of the 20 have the part: 13 show their range map alone, as before, and one shows no map; the pages of the other 6 are what they were.
+15 of the 20 have the part: 14 show their range map alone, as before, and one shows no map; the pages of the other 5 are what they were.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
@@ -8300,7 +8453,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 630 birds is 9.9 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 655 birds is 10.2 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -12963,17 +13116,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-585 public-domain plates from old bird books (548 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-16.2 MB,
+601 public-domain plates from old bird books (564 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+16.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 585 of the 747 bird and hummingbird cards (78.3%).
-453 of the 585 plates have a larger picture for a card's page as well,
+a plate for 601 of the 747 bird and hummingbird cards (80.5%).
+468 of the 601 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-34.6 MB,
+35.3 MB,
 which no list names and only that page asks for ("The larger picture" below).
-480 are files of Wikimedia Commons and 105 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-The scans of 38 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 15 plates have a record and are held back ("A plate can be held back" below).
+488 are files of Wikimedia Commons and 113 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+The scans of 39 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+Another 14 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -13037,10 +13190,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (209 kB, 20 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (216 kB, 20 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (45 of the 585 show no work,
+  artist · work · year (45 of the 601 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -13076,7 +13229,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 335 of the 585),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 349 of the 601),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -13202,7 +13355,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
   Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
   which nobody checked by hand:
-  it calls 119 of the 395 plates it read opposite to the printed card and 121 unclear,
+  it calls 119 of the 396 plates it read opposite to the printed card and 122 unclear,
   the survey itself calls these calls noisy,
   and a look at 56 plates found at least 4 read the wrong way,
   in both directions.
@@ -13375,13 +13528,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   400 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 91 were found later by the bird's name,
+  The other 99 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
   so each of those records quotes under `read.name` the words of its own file page that give the card's scientific name (a file can be named after an older one,
   *Conurus monachus* for the Monk Parakeet),
   and the test fails on one that does not.
+  One of them is a file that the survey itself had picked and graded below what the pack takes,
+  that of the Black-Necked Grebe (card 499):
+  its picture was cut on 12 December 2026,
+  it came through an edit after the cut,
+  and its record is held to the same rules as the files found by the bird's name.
   One page gives its bird an older name and nothing else:
   the Golden-Headed Manakin's (card 627),
   a print of the *Iconographia Zoologica* whose page says *Pipra erythrocephala* where the card says *Ceratopipra erythrocephala*.
@@ -13477,7 +13635,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Southern Rough-Winged Swallow's (card 681),
   the Iberian Magpie's (card 514),
   the Andean Cock-of-the-Rock's (card 603),
-  the Sulu Hornbill's (card 470) and the Strange-Tailed Tyrant's (card 687).
+  the Sulu Hornbill's (card 470),
+  the Strange-Tailed Tyrant's (card 687) and the Many-Colored Fruit-Dove's (card 312).
   The Moltoni's Warbler's page names C. J. Temminck,
   the author of its book,
   in its Author field;
@@ -13503,7 +13662,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an illustrator,
   in its structured data.
   The plate itself prints "Keulemans lith" and names nobody else as having drawn it, so the credit names John Gerrard Keulemans.
-  27 of the birds the review left out have a record after all,
+  31 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive or,
   for the Black Vulture (card 32) and the Crimson Topaz (card 2032),
@@ -13511,6 +13670,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `again` in that file names each with why the reason for the drop does not hold for it,
   or that it does and the plate is held back,
   and the test fails on a dropped bird with a record that is not there.
+  A bird whose dropped file was never the card's record can have a record of another file of Wikimedia Commons as well (answered on 12 December 2026):
+  its line under `drop` then names the dropped file,
+  under `file`,
+  and the test fails on a record of that file,
+  on a line that names no file and on a card of the first import that comes this way.
+  The Black-Necked Stilt's plate (card 39) is the first that came in so.
 - **A plate from a book at the Internet Archive** has the same record, read from other files.
   The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
@@ -13531,11 +13696,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (60 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (65 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 39 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 44 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
-  and a second book for fifteen cards).
+  and a second book for nineteen cards).
   Cassin's Finch's plate (65) prints no name of a bird,
   only its number and `Fig. I`:
   the list of illustrations gives that figure as *Carpodacus cassinii*,
@@ -13544,10 +13709,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The fifteen are cards 305,
-  395 and 466 and the twelve whose plate the British Museum's *Catalogue of the Birds* enters by book,
-  volume and plate number (55, 70, 98, 119, 138, 316, 385, 660, 665, 673, 693 and 708).
-  Seven of the twelve stand there under the card's scientific name.
+  The nineteen are cards 151,
+  305,
+  395,
+  466 and 479 and the fourteen whose plate the British Museum's *Catalogue of the Birds* enters by book,
+  volume and plate number (55, 70, 98, 119, 138, 316, 385, 442, 491, 660, 665, 673, 693 and 708).
+  Nine of the fourteen stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Yellow-Headed Caracara's (708),
   whose plate in Spix is lettered *Milvago ochrocephalus*,
@@ -13573,8 +13740,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test takes a page of Wikispecies for that and for nothing else: quoted for a bird's name, with a note, by a plate whose line says that its tie rests on it.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
-  One plate from a book says `review` instead, the California Scrub-Jay's (card 583), which stands on the ground `died-by-1955`.
-  `evidence.read` says where the name of its painter and the two years of that ground were read.
+  Two plates from books say `review` instead, the California Scrub-Jay's (card 583) and the Northern Bobwhite's (card 174), which stand on the ground `died-by-1955`.
+  `evidence.read` says where the names of their painters and the two years of that ground were read.
   What the record states about rights is `pageSays.licence` with the field it stands in.
   Where it gives no such statement,
   `pageSays.rights` says what it does hold:
@@ -13607,7 +13774,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; fourteen plates have it.
+  It asks for one year that was read, not a span and not "c."; fifteen plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
   One of the fourteen is a file of Wikimedia Commons,
   the Bananaquit's (card 606):
@@ -13706,11 +13873,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `scenes` in `decisions.json` has a row for each,
   by its card and its leaf,
   with its state:
-  13 are in the pack with the scene left out (`in`, with the batch),
-  5 were cut with the scene left out and are not in the pack yet (`waits`, with what is to be looked at on the cut first and the settings it was cut with),
+  15 are in the pack with the scene left out (`in`, with the batch),
+  4 were cut with the scene left out and are not in the pack yet (`waits`, with what is to be looked at on the cut first and the settings it was cut with),
   12 were not cut because the bird has a plate already,
   28 because of what was known of the plate before any cutting (the name was read on no picture, several species, a bird that is not whole on the plate, no ground or no credit that could be written),
-  and 32 were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,
+  and 31 were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,
   each with what was seen.
   One of the 12 was cut all the same:
   the Ruddy Turnstone's leaf of *The Birds of Australia* waited already cut,
@@ -13739,7 +13906,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   among what is kept,
   a mark of the print (a figure number of the caption, the painter's initials, a signature) or a piece of the scene that the wash step left (birds of a far flock, a streak of far water).
   Such a rectangle can lie a pixel or two from the bird and is never over a part of it, and where it crosses ground that is kept it leaves a straight edge.
-  What the rectangles of a cut hold is said plate by plate, in the plate's row of `scenes` while it waits and in the folder's README once it is in the pack; three plates of the pack have one today.
+  What the rectangles of a cut hold is said plate by plate, in the plate's row of `scenes` while it waits and in the folder's README once it is in the pack; four plates of the pack have one today.
   A pixel of the scan is kept or it is not, with the soft edge every cut has: none is redrawn or recoloured, and no model is in it.
   What is left is the bird with its perch or the patch of ground it stands on.
   **Such a plate is not the plate as it was printed, so it says so.**
@@ -13798,7 +13965,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   For every plate whose record says `scene`,
   `cut-plate.py --check` scales the scan itself the same way and requires every pixel of the card that is kept whole to have exactly the scan's colour (`kept_as_scanned()`).
   A pixel at an edge of what was kept is a mix of kept and left-out pixels by its nature and is not compared.
-  For the 13 such plates of the pack, 324,765 of the 583,148 pixels the cards draw are kept whole (55.7%; from 19.1% to 73.7% a plate), and none of them differs.
+  For the 14 such plates of the pack, 374,552 of the 648,746 pixels the cards draw are kept whole (57.7%; from 19.1% to 75.9% a plate), and none of them differs.
   For three of them the card draws an edit of that cut (the Plains-Wanderer's, card 325, the Purple Heron's, card 415, and the California Scrub-Jay's, card 583):
   the measure is of the cutter's own cut,
   which the record pins under `picture`,
@@ -13853,13 +14020,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  453 of the 585 plates have a larger picture: 453 from the scan's own pixels and none enlarged by an upscaler.
-  132 keep the card's picture:
+  468 of the 601 plates have a larger picture: 468 from the scan's own pixels and none enlarged by an upscaler.
+  133 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
   and 117 that were edited after the cut and have no larger picture of their edit.
+  One had a larger picture that was taken out of the pack again when it was looked at (card 174:
+  the folder's README,
+  "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 34.6 MB, 76 kB a plate and 220 kB at the most.
+  Together they are 35.3 MB, 75 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -13871,7 +14041,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     A plate has one only where it is at least a quarter wider than the bird is in the card's picture (`WORTH`).
     A plate whose painted scene the cutter left out is cut with the same settings for both files,
     so its larger picture leaves the scene out too:
-    the ten such plates of the pack that were not edited after the cut have one.
+    ten of the 11 such plates of the pack that were not edited after the cut have one;
+    the Northern Bobwhite's plate (card 174) had one that was taken out of the pack again when it was looked at (the folder's README,
+    "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
     The California Scrub-Jay's (card 583), the Plains-Wanderer's (card 325) and the Purple Heron's (card 415) were edited after the cut as well, and their larger pictures are those of their edits.
   - **A plate that was edited after the cut has the larger picture of its edit, where a look passed it.**
     What its card shows is the edit's picture (`edit.picture`), and the cutter's cut-out alone is the plate as it was before the edit: with its painted scene, its frame or the hard edge of its perch.
@@ -13890,9 +14062,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    97 of the 214 plates that were edited after the cut have the larger picture of their edit.
+    112 of the 229 plates that were edited after the cut have the larger picture of their edit.
     14 have a scan that gives none worth its file.
-    **Each of the other 200 was looked at before it came in**,
+    **Each of the other 215 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -13901,6 +14073,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     along the prompt boxes,
     at the seams between two masks and at every foot,
     by a reader who had not made it (a fresh run of a language model that was given the pictures and the questions and nothing else).
+    Two of them (cards 151 and 220) were looked at so on 12 December 2026,
+    the day they came in,
+    after they had come in (the folder's README, "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
     One with a fault that shows on white at that size is not in the pack,
     also where the card's picture has the same fault smaller:
     the look kept 103 out,
@@ -14048,7 +14223,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   CC0,
   and the GNU Free Documentation License only to require its quote;
   no other licence that asks for credit.
-  The 38 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
+  The 39 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
   **Whose work, and whom to name.**
   `licence.of` is `"picture"` for a person's own picture and left out for a scan.
@@ -14115,7 +14290,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so a ShareAlike record holds `licence.freer`,
   one line on which freer pictures of the bird were looked at and why none was taken,
   and is refused without it.
-  For the 38 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  For the 39 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
   **The licence's line** is one of four sentences,
   `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
@@ -14144,9 +14319,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  Three of them are edited after the cut,
+  Four of them are edited after the cut,
   the White-Tipped Dove's (card 706),
-  the Andean Cock-of-the-Rock's (card 603) and the Blue-Grey Tanager's (card 612),
+  the Andean Cock-of-the-Rock's (card 603),
+  the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
   No plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
@@ -14200,7 +14376,23 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   of the one plate told under "The plate that was edited on 12 December 2026: card 321" in the folder's README;
   one file page and one rendition on 12 December,
   of the one file whose picture was made on 12 December,
-  the Black-Crowned Night-Heron's),
+  the Black-Crowned Night-Heron's;
+  one file page on 11 December and one rendition on 11 December,
+  of the two plates whose pictures were cut on 12 December,
+  and on 12 December the Pied-Billed Grebe's file page,
+  and on 12 December the Pied-Billed Grebe's rendition;
+  one file page on 9 December,
+  of the one plate whose picture was cut on 12 December,
+  and on 5 December the Daurian Jackdaw's file itself;
+  two file pages on 11 December and one rendition on 11 December,
+  of the two plates whose pictures were cut on 12 December;
+  two file pages on 12 December,
+  of the two plates whose pictures were cut on 12 December,
+  whose other one file is of 4 December,
+  and on 11 December the Black-Necked Grebe's rendition;
+  one file page on 11 December,
+  of the one plate whose picture was cut by 12 December,
+  and on 9 December the Black-Necked Stilt's rendition),
   each once (the pictures of the first 400 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -14220,12 +14412,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and that of the one plate told under "The plate that was edited on 12 December 2026: card 321" on 11 December,
   and that of one more file,
   the Black-Crowned Night-Heron's,
-  on 12 December),
+  on 12 December,
+  and those of the two files that follow on 12 December,
+  and those of the one file that follows on 12 December,
+  and those of the two files that follow on 12 December,
+  and those of the two files that follow on 12 December,
+  and those of the one file that follows by 12 December),
   the leaves and records of the books at the Internet Archive from 4 to 12 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   one on the 10th (the record of the book that the Iberian Magpie's plate is from),
-  and ten on the 11th (the leaves of eight plates, and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from),
-  and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate, and the leaf of the Tropical Kingbird's plate and the record of the book that the Great Indian Bustard's plate is from),
+  and fourteen on the 11th (the leaves of twelve plates, and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from),
+  and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate,
+  and the leaf of the Tropical Kingbird's plate and the record of the book that the Great Indian Bustard's plate is from,
+  and the leaf of the Qupanuaq's plate),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -14246,14 +14445,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  15 are held back:
-  4 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
+  14 are held back:
+  3 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   1 whose file carries a copyright notice in its embedded data (one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
-  1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,
-  card 312,
-  under CC BY 2.0:
-  it was found by the bird's name,
-  and its record was written while the pack could credit no licence),
   2 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
@@ -14264,13 +14458,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the plate prints one title over both figures and no word at either,
   and the scan's right edge cuts the lower figure's tail and wing),
   1 whose cut loses a pale bird with the paper,
-  2 whose bird cannot be taken out of its painted scene whole,
-  and 4 held to be looked at again.
-  The two that are held back for their painted scene are plates from books that had a record before the painted scenes were gone through:
+  1 whose bird cannot be taken out of its painted scene whole,
+  and 6 held to be looked at again.
+  The Emu's record has the note that lets a credit name the other bird (`another-bird`),
+  and its plate is held back for a second thing,
+  which its line says after the page's words:
+  the print letters two makers,
+  the one who drew it and the one who put it on stone,
+  and the record stands on the `artist` ground with the year of the first alone.
+  The one that is held back for its painted scene is a plate from books that had a record before the painted scenes were gone through:
   the plain cut,
   which the record pins,
   keeps the scene as a block,
-  and with the scene left out a part of the bird is lost on both of them (see "A painted scene is left out, and the credit says so" above).
+  and with the scene left out a part of the bird is lost (see "A painted scene is left out, and the credit says so" above).
   **The sentence names a reason while a plate is held back for it, and no longer.**
   `test/plates.test.mjs` looks for it with a clause for each reason that holds a plate back today and for no other,
   and holds the paragraph of numbers and the list of the reasons in the folder's README in the same way.
@@ -14361,6 +14561,44 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the credit says "year not known" where the year stands,
   the note names what was read,
   and the plate stands on a ground that does not rest on its year (`artist` or `cc0`) or on a licence alone.
+  **A credit says how a name is tied** (answered on 12 December 2026).
+  Where a plate letters another name than its card's,
+  a note of the record can say what ties that name to the card's bird,
+  with every piece quoted from a fetched page,
+  and the note's kind names what the tie rests on.
+  `name-tie-list`: the page that Wikispecies has for the card's bird lists the name the plate letters.
+  `name-tie-page`: words of the file's own page, in a field that is no category, give the card's scientific name.
+  `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that the plate's page files it under the card's bird.
+  `name-tie-book`: a text of the plate's own book gives the name the plate letters and the card's scientific name.
+  `name-tie-unlettered`:
+  the leaf of a book letters no name;
+  the note has the name its own book gives the bird,
+  quoted from a text of that book,
+  and that name in the words of the page Wikispecies has for the card's bird.
+  Each note has the name, which the credit prints, and two readings: of the plate's lettering of the name, or for a leaf without lettering what each of two readers found on it.
+  The credit says in one sentence which name the plate letters, or that it letters none, and what ties the name (the five `NOTE_NAME_TIE_` constants of `plates.service.ts`).
+  The import refuses a tie with nothing quoted from a fetched page,
+  a tie to the list of another species or to another scientific name than the card's,
+  a page that is not the one the kind names,
+  anything in the note beyond its name,
+  its readings and its quotes,
+  a name the record does not quote as read on the plate,
+  and such a note beside `printedName`,
+  `nameOfAnother` or `another-bird`.
+  `check-fetched.py` refuses quoted words that the fetched page does not hold, and a quoted category that the fetched page is not filed under.
+  It also refuses words that a `name-tie-page` note quotes as the page's own where the fetched page has them only among its categories or as the title of a page that uses the file.
+  The ways a name was tied before stand:
+  the words of a file's own page,
+  the two steps that end at `scripts/species/wikidata.json`,
+  the line under `species` for a plate from a book,
+  `printedName` and `nameOfAnother`.
+  A file that comes in after the rule,
+  that only a category ties and that letters another name has the note `name-tie-category`;
+  `test/plates.test.mjs` types the three files of the pack that came in before it (cards 256, 459 and 612).
+  No plate came in with these kinds themselves: the plates whose record has such a note came in later, and the folder's README names each where it tells of its batch.
+  **A plate can come in as it was shown, with a fault that stays** (answered on 11 December 2026 for seven plates and on 12 December 2026 for those that were shown then).
+  To the import and to the tool it is a plate like any other: its record pins its edit, its picture is made again byte for byte, and no check of a picture asks less of it.
+  The folder's README names each such plate in a list under a line that counts them and says when it was answered, with the fault that stays, and `test/plates.test.mjs` holds every such list to that.
   A credit names the one the plate prints as its maker:
   where a record quotes a line of the print that says who made it with a word such as del.,
   pinx.,
@@ -14380,7 +14618,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  126 plates of that kind have had their scene taken away since (the American White Pelican's,
+  132 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -14471,6 +14709,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which had a painted scene,
   and the Savannah Sparrow's,
   a file of the first import,
+  which had no painted scene either,
+  and one of the first import that was held back until the answers of 11 December 2026,
+  the Peregrine Falcon's,
+  which had a painted scene,
+  and one whose picture was cut on 12 December 2026,
+  the Daurian Jackdaw's,
+  which had a painted scene,
+  and one whose picture was cut on 12 December 2026,
+  the Shiny Cowbird's,
+  which had no painted scene either,
+  and two whose pictures were cut on 12 December 2026,
+  the Black-Necked Grebe's and the Squacco Heron's,
+  one of which had no painted scene either,
+  and one whose picture was cut by 12 December 2026,
+  the Black-Necked Stilt's,
   which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
@@ -14486,7 +14739,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
   and that table names every plate that was edited.
-  So have thirteen plates from books,
+  So have fourteen plates from books,
   the Red-Breasted Merganser's,
   the Common Goldeneye's,
   the Tundra Swan's,
@@ -14498,7 +14751,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Northern Gannet's,
   the Purple Gallinule's,
   the Black Rail's,
-  the Plain Chachalaca's and the Clay-Colored Thrush's,
+  the Plain Chachalaca's,
+  the Clay-Colored Thrush's and the Snowy Albatross's,
   and a painted landscape and a block of painted water were taken away from two more,
   the Greater Roadrunner's and the Great Cormorant's.
   Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
@@ -14517,8 +14771,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the whole bird,
   no frame,
   caption or plate number,
-  no painted scene behind the bird,
+  no block of painted scene behind the bird,
   and a cut edge of ground or perch that fades.
+  A painted scene that has to stay, or the water a swimming bird sits on, stays inside an oval that fades to nothing at its rim (answered on 12 December 2026).
   Which plates are edited is in the records (a record with an `edit`) and in the table of the folder's README; no test types the whole list.
   The first six are:
   the Acorn Woodpecker's (card 2) and the Asian Koel's (359),
@@ -14543,7 +14798,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `recut` (the cutter again, with a box or other numbers),
     `remove-frame` (cut from a box just inside a drawn frame),
     `remove-background` (what lies outside the bird's mask and a perch's is made clear;
-    a soft patch of ground may be kept under the feet) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
+    a soft patch of ground may be kept under the feet,
+    or a scene inside an oval) and `fade` (a straight cut edge fades to nothing over 28 pixels of the card,
     or over a wider way on an edge where 28 does not give what the rules ask for,
     or over fewer where the faded thing is narrower than that and the record says so:
     the plate's row of the table in the folder's README then names the width,
@@ -14571,7 +14827,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    Three licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean Cock-of-the-Rock's (card 603) and the Blue-Grey Tanager's (card 612).
+    Four licensed plates of the pack are edited,
+    the White-Tipped Dove's (card 706),
+    the Andean Cock-of-the-Rock's (card 603),
+    the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
@@ -14593,7 +14852,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     and of the seams between two masks.
     A picture that is sent back is mended once; sent back a second time, the plate is held back.
     A plate that is held back for a painted scene or a pale bird may come in this way.
-    A swimming bird may not: it has no underside, and the owner's word on such cuts is "fully remove sky somehow or avoid" (rule 7 of `RULES.md`).
+    So may a swimming bird, since 12 December 2026: it keeps the water it sits on inside an oval.
+    Until then such a plate was held: it has no underside, and the owner's word on such cuts is "fully remove sky somehow or avoid" (rule 7 of `RULES.md`).
   - **After an edit:**
     the larger picture of the edit (`plate_style.py large`: made, looked at, and pinned or taken out; see "The larger picture" above),
     the import,
@@ -14650,6 +14910,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plates.test.mjs` holds it there,
   by name,
   for as long as its record names those two on this ground.
+  **The ground counts everyone a plate prints as its maker, and a record can leave one of them out.**
+  The Emu's print (card 286) letters two at its lower left,
+  the one who drew it and the one who put it on stone:
+  "J.G Keulemans, del" and "H. Grönvold, lith.",
+  as they were read on the fetched rendition,
+  enlarged.
+  Its record quotes neither line: it names the one whom the page's Author field gives, with his year, 1912, and stands on this ground.
+  The import reads the record and no print and takes it.
+  So the plate is held back, with its record as it is, and `test/plates.test.mjs` holds it there, by name, for as long as its record stands on this ground and quotes no line of the print for its makers.
   **A record that says its page names one artist was once taken at its word.**
   The King Vulture's (card 641) and the Crimson Topaz's (card 2032) said so,
   and the Artist field of each page names two people,

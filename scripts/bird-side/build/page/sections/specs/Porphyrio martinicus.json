@@ -1,0 +1,811 @@
+{
+ "bird": "Porphyrio martinicus",
+ "slug": "purple-gallinule",
+ "name": "Purple Gallinule",
+ "sources": {
+  "wikipedia": "American_purple_gallinule",
+  "wikidata": "Q27074644",
+  "wikidata_status": "Q81901597"
+ },
+ "why": [
+  "The lead is the walk on floating plants: the article explains it by the long toes, and the 1840s book is at its best where its writer watches the bird do it. The page has no picture, because the packet names no figure of the book.",
+  "The article is short (38 sentences), so the few words of Wikipedia’s that the page may show go to figures: two rulers (the length against the wings; the weight with the averages of male and female) and the clutch. The book stands beside the article where its writer saw the bird himself: the nest, the chicks, the running and diving, the voice. The map is the book’s six states, with four places from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Walking on floating plants",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Long toes spread this bird’s weight over a wide patch. That helps it walk out onto plants that float on the water.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1840s book calls it surprising how lightly and easily the bird walks on floating plants: the water is scarcely disturbed.",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The book pictures it gliding over the leaves that cover a lake, helped by its lengthened toes. It also says the bird often lands on low branches over the water and walks along them lightly and gracefully.",
+      "on": [
+       "nest2",
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The way its toes are arranged also helps it cling to the stems of plants.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "26–37",
+         "unit": "cm",
+         "as": "26–37 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "50–61",
+         "unit": "cm",
+         "as": "50–61 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "weight",
+         "fig": "141–305",
+         "unit": "g",
+         "as": "141–305 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "257",
+         "unit": "g",
+         "as": "257 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "215",
+         "unit": "g",
+         "as": "215 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Males are a little larger than females."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is purple-blue, and in good light its feathers shine green and turquoise.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A grown bird’s forehead carries a pale blue shield, which joins a bill of red and yellow. Its legs and feet are bright yellow.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A young bird is light brown, touched with green-bronze on back and wings. Its legs and feet are brown.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the freshwater marsh, where plants stand thick.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1840s book says that in summer the birds move with their broods to prairies or large savannahs beside the bayous or lakes where they bred. They stay there, in grass that is generally thick and tall, until early September, when heat and drought have dried the plants up.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "As winter comes near, the book says, they all leave the savannahs for the close neighbourhood of ponds, bayous or rivers, where experience makes them shy, watchful and cunning.",
+      "on": [
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits” and a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike, and it feeds on the ground.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Among its foods are leaves, seeds and fruits of plants that grow in water or on land, and animals such as insects and their larvae, spiders, snails, earthworms, frogs and fish.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is also known to take eggs and young from other kinds of bird, the jacana for one.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–10",
+        "unit": "eggs",
+        "as": "between five and ten eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1840s book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "from five to seven, rarely more",
+         "to": "from five to seven, rarely more"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest floats. It lies in thick plants along the shallow edges of lakes and rivers and the shores of marshes.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1840s book says the nest is generally among rushes: the birds gather many of them, fasten them two or three feet up, and set the nest there. It is flattish, made of the most delicate rushes, and about fifteen inches across in all.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: pale pink or buff, with spots of purple and brown.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "An 1840s book says the chicks are quite black at first and covered with down, and fully fledged by the first of June.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In flight its legs hang down, and it usually goes only a short way.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1840s book says it runs with great speed and dives just as well, often making off under water with nothing but its bill above.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Courting takes place when mates that were apart wander near each other. Both then give their main display together: each stands bent a little forward, its neck stretched out and its wings held nearly at a right angle to its body.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1840s book likens its notes to the delicate whistling of the Blue-winged Teal. At one period, it says, the calls are heard almost without a break all night, and by day any musical or striking noise draws them out.",
+      "on": [
+       "nest5",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "in the Floridas",
+       "to": "in the Floridas"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "a constant resident in the United States",
+       "to": "at all seasons"
+      }
+     },
+     {
+      "area": "US-AL",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "the lower parts of Alabama",
+       "to": "the lower parts of Alabama"
+      }
+     },
+     {
+      "area": "US-LA",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "range1",
+       "from": "in Lower Louisiana",
+       "to": "in Lower Louisiana"
+      }
+     },
+     {
+      "area": "US-TX",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "as far as Texas, where it breeds",
+       "to": "as far as Texas, where it breeds"
+      }
+     },
+     {
+      "area": "US-GA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat2",
+       "from": "The southern portions of Georgia",
+       "to": "furnished with it"
+      }
+     },
+     {
+      "area": "US-SC",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "habitat2",
+       "from": "in South Carolina it is rare",
+       "to": "in South Carolina it is rare"
+      },
+      "why": {
+       "id": "map7w",
+       "say": "the book calls the bird rare in South Carolina; by a ruling of the map’s owner of 7 Dec 2026 a land that a book calls rare for a bird is filled, since rare is not a straggler",
+       "on": [
+        "habitat2"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Beyond the Carolinas eastward",
+       "to": "accidental straggler"
+      },
+      "why": "beyond that limit the book knows the bird only as a straggler, and “the Carolinas” stand here as the limit"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "ascends the Mississippi beyond Memphis",
+       "to": "the mouths of the great river"
+      },
+      "why": "a river, with two towns on it as limits; the Mississippi is here the river, not the state of that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range7",
+       "from": "from Texas to South Carolina",
+       "to": "Up the Mississippi to Memphis"
+      },
+      "why": "the two ends of a stretch (“from … to …”), a state where only stragglers are seen, and a river up to a town"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida, Alabama, Louisiana, Texas and Georgia are each filled whole, though the book speaks of the lower parts of Alabama and of Louisiana and of southern Georgia. South Carolina is filled too, though the book calls the bird rare there: by a ruling of the map’s owner, rare is not a straggler. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range1",
+     "habitat2",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-america",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "parts of Central America"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "coast of Mexico"
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "In the United States, six states are filled from a book of the 1840s, South Carolina among them, where the book calls the bird rare; the other lands are filled for sentences of Wikipedia’s. Mexico is filled whole for its two coasts, and Central America whole for parts of it. South America, where a line below has the bird on migration, is not drawn. Of the Americas, named in the first line below, only these lands are filled. The far places where single birds have strayed, named in the last line below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map6",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "map7"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This is a bird of the Americas. In the breeding season the United States has it in its south-eastern states.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It stays all year in the Caribbean, in southern Florida, on the Gulf and Pacific coasts of Mexico, and in some parts of Central America.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Outside the breeding season, parts of Central America have it further inland. On migration it can be found in South America too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Among the rails, this species is the one most given to straying. Single birds have been recorded as far off as Iceland and Labrador to the north, Tierra del Fuego to the south, the Galápagos Islands and California to the west, and Portugal, Great Britain and Cape Verde to the east. An 1840s book says it not seldom alights on ships at sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "range9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1840s book says that people in Louisiana thought little of its flesh. It also says the bird is easily kept alive on bread soaked in milk: the writer knew several that stayed in good health for years on that food.",
+      "on": [
+       "voice4",
+       "food4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "South Africa’s Cape Province has recorded this bird of the Americas twenty-one times; most of those birds were juveniles.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A pair defends its nest and territory, and its young stay on there to help care for their brothers and sisters.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The writer of an 1840s book says he had a thousand times more pleasure watching this bird flirt its tail on the broad leaves of the water-lily than sitting in the corner of a crowded room.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is a rail, of the family Rallidae, and belongs to the order Gruiformes: a name that means “crane-like”. Cranes and crakes are in that order too.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Locally it has another name: yellow-legged gallinule. The species part of its scientific name means “of Martinique”.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1840s book heads its account “Purple Gallinule”, and says that in Louisiana the bird is called Rale Bleu.",
+      "on": [
+       "H:s",
+       "voice4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 257 g and a grown female at 215 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "the article gives the same two weights and says they are averages, which Wikidata does not; they stand on the ruler as the article’s"
+  },
+  {
+   "say": "An 1840s book: where it breeds or feeds its flight is slow and short, seldom more than thirty or forty yards, with the legs hanging down; on a long journey it flies high and straight, flapping all the way.",
+   "on": [
+    "food3"
+   ],
+   "why": "the article’s line on the flight says as much in fewer words; the page ran long"
+  },
+  {
+   "say": "An 1840s book: whenever it is disturbed, or drawn by something striking, it jerks its tail very quickly, over and over.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the page ran long; the tail has its place in the third fun fact"
+  },
+  {
+   "say": "An 1840s book calls the eggs light greyish-yellow, spotted with blackish-brown, and very like those of the Common Gallinule.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s colours stand on the face; the difference is told in the doubts"
+  },
+  {
+   "say": "An 1840s book: they seldom move from place to place, or travel at all, except by night; in secluded parts they feed by day, on land and on the water.",
+   "on": [
+    "habitat5"
+   ],
+   "why": "the page ran long; Habitat keeps the moves of summer and winter"
+  },
+  {
+   "say": "An 1840s book found it abundant on every secluded bayou and small lake between Natchez and the mouths of the Mississippi.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a stretch of a river that the map cannot draw; it is listed in “About this map”"
+  },
+  {
+   "say": "An 1840s book saw it arrive in Louisiana from the south in May 1837.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "one observation of one spring; the first line of Range has the breeding season from the article"
+  },
+  {
+   "say": "In dim light the bright feathers of a grown bird may seem dusky or brownish; the colour of the shield on its forehead still tells it from the common gallinule.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "Size and look has its four tiles"
+  },
+  {
+   "say": "A bird between young and grown is brown-bronze, has purple feathers on its chest, and a pale bill and shield.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "Size and look has its four tiles; the page tells the young bird and the grown one"
+  },
+  {
+   "say": "Now and then a stray gets north to Canada.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the last line of Range has the fuller list of far places, Labrador among them"
+  },
+  {
+   "say": "A breeding ground in South Africa is held to be very unlikely, since most of the birds recorded there were juveniles.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the fun fact keeps the count and the juveniles; with the conclusion it was too long"
+  },
+  {
+   "say": "Either sex can show the courtship display, and it is done standing.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the line on courting already says that both display together"
+  },
+  {
+   "say": "The pair is monogamous.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "a hard word for a reader of ten; the fun fact says “a pair”"
+  },
+  {
+   "say": "It is a kind of swamphen.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "Its names gives rail, family and order; one more name of a group would need explaining"
+  },
+  {
+   "say": "An 1840s book gives a male as “13½, 21½”.",
+   "on": [
+    "size6"
+   ],
+   "why": "the passage names neither what was measured nor a unit, and the page does not guess"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “American purple gallinule”, the revision of 27 November 2026: no sentence names a threat or says whether its numbers rise or fall. Wikidata: nothing on either beside the status. Audubon, 1840–44, vol. 5, pp. 128–131: it says that the bird’s flesh was not much esteemed in Louisiana, and names no threat."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: walking on floating plants is taken as what the bird is known for; both sources dwell on it. The article’s word for how the toes are set (anisodactyl) is not explained there, so the page says only that their arrangement helps the bird cling to stems.",
+  "The nest: the article has a floating nest among thick plants at the shallow edge of the water; the 1840s book has it set two or three feet up, on rushes fastened together. Both are shown, the article’s first.",
+  "The clutch: the article has five to ten eggs, the 1840s book five to seven, rarely more. Both are shown, the book’s under the article’s.",
+  "Egg colour: the article has pale pink or buff, spotted purple and brown; the 1840s book light greyish-yellow, spotted blackish-brown. The article’s stands on the face, the book’s among the candidates.",
+  "All year or summer: the 1840s book calls the bird a constant resident of the southern United States, met at all seasons; the article has it in the south-eastern states in the breeding season, and resident in southern Florida. The first lines of Range follow the article. On the map “All year” is drawn for Florida alone, where the two agree; Texas is “Breeds”, as the book says of it outright; Alabama, Louisiana and Georgia are plain “Lives”. So the map states no season that the newer source speaks against.",
+  "The weights: the averages of male and female (257 g and 215 g) are the article’s. Its sentence marks them as averages in words the generator does not know as hedges, so the hedge stands in the names of the two rows. Wikidata has the same two figures (its source: Locomotor mechanisms of birds) and does not say they are averages; they are not shown.",
+  "Not shown from Wikidata: a wingspan of 52.5 cm and 19 days on the eggs, which both cite the Handbook of the Birds of the World, a work this site links and never copies; and the range map image, a file of someone else’s that names no source. The game card’s wingspan of 56 cm is not shown either; it lies inside the article’s span.",
+  "The book’s measure: “Male, 13½, 21½.” names neither what was measured nor a unit. By the custom of that book these would be the length and the spread of the wings in inches (about 34 and 55 cm, both inside the article’s spans), but the passage does not say so, and the page shows neither.",
+  "The voice: the passage on the calls at night begins “At this period” and does not say which period; the page says “at one period”. The article has no sentence on the voice.",
+  "The map, the United States: the book’s first words name the United States and say at once that the bird is peculiar to its southern districts. The whole land is not filled, nor the set’s region “South”, which reaches well beyond the states the book names; five states are filled, each for words that name it, and the line under the map says so. The book’s words on the United States stood at first in the list of places not drawn, and a second reader passed the reason. After South Carolina came out, that reason said more of what the map draws than was still true; three rewordings were each doubted (one for a claim about the map that the reader could not see, one for calling the words no name of an area, one for leaving out a word of the book), so the entry was dropped. The article’s south-eastern states are a part that no area of the set names.",
+  "The map, Texas and Louisiana: the book writes “as far as Texas, where it breeds”, and goes on to Louisiana. By the guide a name after “as far as” is an end of a range; the page fills Texas because the book says of the land itself that the bird breeds there, and the second reader passed it. For Louisiana the reader doubted that the same words say the bird nests there, so Louisiana is plain “Lives”, for the book’s own words on Lower Louisiana.",
+  "The map, South Carolina: the book calls the bird rare there. By a ruling of 7 Dec 2026 a land that a book calls rare for the bird is filled (rare is not a straggler). The fill was tried once; the second reader, who is not given that ruling, doubted it, and it was taken out. The words are listed as not drawn, and the line under the map says that they fill nothing. The Carolinas as a limit, Massachusetts with its stragglers, and the Mississippi with its two towns are listed as not drawn too.",
+  "The map, the sentences: Mexico is filled whole for its Gulf coast and its Pacific coast, and Central America whole for parts of it (clause “part”); the Caribbean as named. The set’s area “Central America” takes in Mexico, which is filled for its own words anyway. South America was tried as “Lives” for the one sentence that has the bird there, on migration; the second reader doubted that a sentence with “can”, about birds on passage, carries the fill, and it was taken out. The line under the map says that South America is not drawn.",
+  "The map, not filled: Canada, California, the Galápagos Islands, Iceland, Labrador, Tierra del Fuego, Great Britain, Portugal, Cape Verde and South Africa are named for strays and single records. Martinique is named only for what the scientific name means, not as a place of the bird. The Americas as a whole are filled only in the lands that the book or a sentence names.",
+  "Food pictures: seeds, fruits (a cherry as stand-in) and insects (a beetle as stand-in), all pairs a reader has held before. For frogs, fish, snails and spiders the build has no picture read for this page; they are said in a line.",
+  "Conservation: neither the article nor the book names a threat or says how the numbers go; a note in the sources says so. The part is titled “Conservation and people”, because its one line is about people: what they thought of the bird as food, and that it could be kept.",
+  "No sentence of the article stands in quotation marks as the words of another work; the two glosses in quotation marks (for the order’s name and for the scientific name) are the article’s own.",
+  "Length: 60 statements and about 1,250 words on the face. The map’s legend, its two lines, two rulers and the status take a good part of them; what was cut for length is among the candidates.",
+  "The words of the map’s places (the builder’s note, after the checker): the page as first written showed 41 words in rows of five or more that the article has too, where at most 35 may stand for an article of 718 words. Twenty-five of them are the first five words of the book’s passage on where the bird stays, which the article’s opening happens to share and which five boxes show. Mexico’s place therefore shows three words of its sentence and no longer six, and Central America’s place stands before it, so that the two do not make a row of the sentence between them. The fills, their kinds and their clauses are as the writer made them.",
+  "South Carolina is filled again for the book’s “in South Carolina it is rare”, with a ground line that names the ruling of 7 Dec 2026 on a land a book calls rare. The small line on the strutting and bowing birds went out to keep the page at 60 statements."
+ ]
+}

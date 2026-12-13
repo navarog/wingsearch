@@ -119,6 +119,13 @@ px" are pixels of the 446 by 684 picture.
                     its rim. It shows only what the cutter's cut shows there: never the scan's
                     paper. No wider than the birds together, no taller than a quarter of their
                     height (the ground check).
+                    "ground": {"box": [x0, y0, x1, y1], "kind": "oval"}: the same ellipse, drawn
+                    the same way, for a painted scene that stays behind the bird or for the
+                    water a swimming bird sits on. In the place of a patch's two limits the
+                    ground check holds it as an oval: it is the record's one ground, its box
+                    lies inside the cutter's window, the picture is clear on its rim, no side
+                    of what the cut shows crosses it in a straight line where it still shows,
+                    and it lowers no pixel of a bird (RULES.md, rule 3 and the table of checks).
   fade              "edge": "bottom" | "top" | "left" | "right": the side of the picture's content
                     that ends in a straight cut. "width" (card px): the opacity goes from nothing
                     at the edge to full at this distance, smoothly. "span": [a, b] (px along the
@@ -192,6 +199,15 @@ BIRD_SIDE_RANGE = (0.33, 0.94)  # the bird's longer side, as a share of the art 
 REST_MAX = 7.0          # what shows beside the bird (perch, leaves, ground), as a multiple of the bird's own area
 GROUND_HEIGHT_MAX = 0.25  # a ground patch's height, as a share of the birds' height
 GROUND_WIDTH_MAX = 1.0    # a ground patch's width, as a share of the birds' width together
+OVAL = "oval"             # a ground's "kind": a scene, or the water a swimming bird sits on, kept inside an ellipse
+OVAL_RIM_MAX = 3          # levels of opacity: on the oval's rim, and just outside it, the picture is clear
+OVAL_SHOWS = 0.05         # the oval's own opacity above which it shows: a straight step of what it shows counts from here
+OVAL_TILT_MAX = 15        # degrees from level or from upright: a straight step of what an oval shows is followed along its line up to this tilt
+OVAL_LINE_RUN_MAX = 80    # card px: along such a line the step counts as a side of the scene from a longer run than this (a level or upright one from HARD_RUN_MAX)
+OVAL_LINE_SOFT = 3        # card px: along such a line the picture goes from opaque to nothing within this (a slanted edge is a pixel softer than a level one)
+OVAL_LINE_BAND = 1.5      # card px: an edge keeps to a line while it lies within this of it
+OVAL_LINE_HOLE = 2        # card px: a hole of up to this length in an edge along a line is bridged
+OVAL_BIRD_STEP = 3        # levels of opacity: a bird's pixel that the edit made clearer by more than this is lowered
 OPACITY_STEP = 3        # levels of opacity: the picture's and the record's differ where they are further apart than this
 OPACITY_OFF_MAX = 0.002   # share of the picture's pixels whose opacity is not the record's
 PAINT_BIAS_MAX = 0.5    # nothing painted: mean signed difference of colour times opacity, per channel, over the half-clear pixels
@@ -358,7 +374,12 @@ def edit(record, scan, folder):
                 soft = soft * np.maximum(near, bird.astype(np.float32))
             ground = np.zeros((h, w), np.float32)
             if op.get("ground"):
+                if op["ground"].get("kind") not in (None, OVAL):
+                    sys.exit(f"{op['ground']['kind']}: not a kind of ground")
                 gx0, gy0, gx1, gy1 = op["ground"]["box"]
+                if not (gx0 < gx1 and gy0 < gy1):
+                    # written backwards, a box would read as no width and no height at all, under every limit
+                    sys.exit(f"{op['ground']['box']}: a ground's box has a width and a height")
                 yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
                 cx, cy = (gx0 + gx1) / 2 - ox, (gy0 + gy1) / 2 - oy
                 r = np.sqrt(((xx - cx) / ((gx1 - gx0) / 2)) ** 2 + ((yy - cy) / ((gy1 - gy0) / 2)) ** 2)
@@ -556,10 +577,10 @@ def longest_run(flags):
     return best
 
 
-def hard_runs(alpha, bird=None):
-    """Per side, the longest straight run (card px), in one row or column of the picture, along
-    which it goes from opaque to nothing within two pixels: a hard cut. The bird's own outline
-    does not count."""
+def hard_steps(alpha, bird=None):
+    """Per side, where the picture goes from opaque to nothing within two pixels going out to that
+    side: a hard cut. Each is laid so that its rows run along the side. The bird's own outline does
+    not count."""
     opaque = alpha >= 200
     if bird is not None:
         opaque = opaque & ~(bird >= 0.5)
@@ -570,7 +591,65 @@ def hard_runs(alpha, bird=None):
         step = np.zeros_like(o)
         step[:-1] |= o[:-1] & c[1:]
         step[:-2] |= o[:-2] & c[2:]
-        out[side] = longest_run(step)
+        out[side] = step
+    return out
+
+
+def hard_runs(alpha, bird=None):
+    """Per side, the longest straight run (card px), in one row or column of the picture, along
+    which it goes from opaque to nothing within two pixels: a hard cut. The bird's own outline
+    does not count."""
+    return {side: longest_run(step) for side, step in hard_steps(alpha, bird).items()}
+
+
+def edge_traces(alpha, bird=None):
+    """Per side, the edge where the picture goes from opaque to nothing within OVAL_LINE_SOFT pixels
+    going out to that side, one pixel deep: the last opaque pixel of each such crossing. Laid as
+    hard_steps lays its steps, with the rows along the side. The bird's own outline does not count."""
+    opaque = alpha >= 200
+    if bird is not None:
+        opaque = opaque & ~(bird >= 0.5)
+    clear = alpha <= 40
+    out = {}
+    for side, (o, c) in {"bottom": (opaque, clear), "top": (opaque[::-1], clear[::-1]),
+                         "right": (opaque.T, clear.T), "left": (opaque.T[::-1], clear.T[::-1])}.items():
+        trace = np.zeros_like(o)
+        trace[:-1] = o[:-1] & ~o[1:]
+        near = np.zeros_like(o)
+        for k in range(1, OVAL_LINE_SOFT + 1):
+            near[:-k] |= c[k:]
+        out[side] = trace & near
+    return out
+
+
+def straight_runs(alpha, bird=None):
+    """As hard_runs, for a side that need not lie level or upright: per side, the longest stretch
+    (card px, counted along the row or column) over which the picture's edge keeps to one straight
+    line, a line that is tilted by up to OVAL_TILT_MAX degrees. The edge is edge_traces' (a slanted
+    edge crosses from one row to the next, and is a pixel softer there than a level one). It keeps
+    to a line while it lies within OVAL_LINE_BAND px of it, and a hole of up to OVAL_LINE_HOLE px in
+    it is bridged. The lines tried lie so close (a pixel of rise more in 140, a quarter of a pixel
+    apart) that a straight side is followed whole for 140 px and more. Never less than hard_runs
+    says."""
+    spacing, per_px = 1.0 / 140, 4
+    most = int(np.floor(np.tan(np.radians(OVAL_TILT_MAX)) / spacing))
+    deep = int(round(OVAL_LINE_BAND * per_px))
+    out = hard_runs(alpha, bird)
+    for side, trace in edge_traces(alpha, bird).items():
+        rows, cols = np.nonzero(trace)
+        if not len(rows):
+            continue
+        wide = trace.shape[1] + OVAL_LINE_HOLE + 2
+        for rise in range(-most, most + 1):
+            # how far each pixel of the edge lies from the line through the picture's middle, in quarter pixels
+            off = np.floor((rows - rise * spacing * (cols - trace.shape[1] / 2.0)) * per_px).astype(np.int64)
+            off -= off.min()
+            # one number for every (line, column) in which the edge lies: a run is a stretch of numbers that follow each other
+            held = np.unique(((off[:, None] + np.arange(deep)[None, :]) * wide + cols[:, None]).ravel())
+            breaks = np.flatnonzero(np.diff(held) > 1 + OVAL_LINE_HOLE)
+            first = np.concatenate(([0], breaks + 1))
+            last = np.concatenate((breaks, [len(held) - 1]))
+            out[side] = max(out[side], int((held[last] - held[first]).max()) + 1)
     return out
 
 
@@ -775,10 +854,16 @@ def nothing_painted(picture, expected, encode=webp):
     return out
 
 
+def grounds_of(record, oval):
+    """The grounds a record's removed backgrounds keep: the ovals, or the patches (a ground that names no kind)."""
+    return [op["ground"] for op in record.get("ops", []) if op["op"] == "remove-background" and op.get("ground")
+            and (op["ground"].get("kind") == OVAL) == oval]
+
+
 def ground_patches(record, state):
     """A ground patch against the birds it lies under: its box's width over theirs together, its
     height over theirs (scan px, the bird's mask as it was made)."""
-    boxes = [op["ground"]["box"] for op in record.get("ops", []) if op["op"] == "remove-background" and op.get("ground")]
+    boxes = [ground["box"] for ground in grounds_of(record, oval=False)]
     ys, xs = np.nonzero(state["bird_as_made"])
     if not boxes or len(ys) == 0:
         return None
@@ -787,6 +872,76 @@ def ground_patches(record, state):
     height = max((b[3] - b[1]) / bh for b in boxes)
     return {"width_to_birds": round(float(width), 2), "height_to_birds": round(float(height), 2),
             "ok": bool(width <= GROUND_WIDTH_MAX and height <= GROUND_HEIGHT_MAX)}
+
+
+def oval_on_card(ground, state):
+    """An oval as the record states it, on the card: for every pixel of the card r, its distance from
+    the middle of the oval's box in units of the box's half width and half height (1 on the ellipse),
+    the oval's own opacity there (1 in its middle, nothing from its rim on), and the shorter half
+    axis in card px. Worked out here from the box, and not taken from what the operation drew."""
+    gx0, gy0, gx1, gy1 = ground["box"]
+    ox, oy = state["base"]["origin"]
+    x0, y0, x1, y1 = state["box"]
+    _, (nw, nh), (left, top) = fit(state["box"])
+    kx, ky = nw / (x1 - x0), nh / (y1 - y0)
+    # the middle of a pixel of the cutter's window lies where the middle of its part of the card's picture lies
+    cx, cy = left + ((gx0 + gx1) / 2 - ox + 0.5 - x0) * kx - 0.5, top + ((gy0 + gy1) / 2 - oy + 0.5 - y0) * ky - 0.5
+    ax, ay = (gx1 - gx0) / 2 * kx, (gy1 - gy0) / 2 * ky
+    yy, xx = np.mgrid[0:CARD_H, 0:CARD_W].astype(np.float32)
+    r = np.sqrt(((xx - cx) / ax) ** 2 + ((yy - cy) / ay) ** 2)
+    return r, smoothstep((1.0 - r) / 0.6), float(min(ax, ay))
+
+
+def ground_oval(record, state, alpha, bird, placed, core):
+    """An oval ("kind": "oval"): a scene, or the water a swimming bird sits on, kept inside an ellipse
+    that is solid in its middle and clear at its rim. It is held in the place of a patch's two limits:
+      - it is the record's one ground;
+      - its box lies inside the cutter's window, so that no side of the scan cuts the ellipse;
+      - on its rim, and just outside it, the picture is clear, but where the bird's own mask crosses
+        the rim (a perch is no exception: it ends inside the oval, or fades with it);
+      - under it the picture goes nowhere from showing to clear along a straight run: where a side of
+        what the cut shows crosses the oval, the oval's own opacity is next to nothing there (a
+        twentieth at the most). Measured as a hard run is, on the picture's opacity over the oval's
+        own: in one row or column against HARD_RUN_MAX, as a level or upright side lies, and along
+        one straight line of any tilt up to OVAL_TILT_MAX degrees (straight_runs) against
+        OVAL_LINE_RUN_MAX, which is longer, because what a scene draws against bare paper (a
+        mound's outline, a branch, a leaf) runs nearly straight for a stretch too;
+      - it lowers no pixel of a bird: a bird lies in its solid middle or is kept by its own mask.
+    `alpha` is the picture's opacity, `bird` the bird's mask on the card, `placed` the cut's opacity
+    on the card and `core` the bird's core there (as the whole-bird check takes them)."""
+    ovals = grounds_of(record, oval=True)
+    if not ovals:
+        return None
+    ox, oy = state["base"]["origin"]
+    h, w = state["alpha"].shape
+    window = [int(ox), int(oy), int(ox + w), int(oy + h)]
+    inside = all(b[0] >= window[0] and b[1] >= window[1] and b[2] <= window[2] and b[3] <= window[3]
+                 for b in (ground["box"] for ground in ovals))
+    beside = ndimage.binary_dilation(bird >= 0.5, iterations=3)
+    rim, shows = 0, np.zeros((CARD_H, CARD_W), np.float32)
+    for ground in ovals:
+        r, own, least = oval_on_card(ground, state)
+        ring = (r >= 1.0 - min(1.0 / least, 0.02)) & (r <= 1.0 + 2.0 / least) & ~beside
+        rim = max(rim, int(alpha[ring].max()) if ring.any() else 0)
+        shows = np.maximum(shows, own)
+    for ground in grounds_of(record, oval=False):
+        shows = np.maximum(shows, oval_on_card(ground, state)[1])
+    # what the cut shows under the oval: the picture's opacity over the oval's own. Where the oval
+    # shows nothing it is neither opaque nor clear, so no run is counted there.
+    under = np.where(shows > OVAL_SHOWS, np.clip(alpha.astype(np.float32) / np.maximum(shows, 1e-6), 0, 255), 128.0)
+    runs, lines = hard_runs(under, bird), straight_runs(under, bird)
+    lowered = int(((alpha.astype(np.float32) < placed - OVAL_BIRD_STEP) & core).sum())
+    ys, xs = np.nonzero(state["bird_as_made"])
+    out = {"kind": OVAL, "grounds": len(ovals) + len(grounds_of(record, oval=False)), "box": list(ovals[0]["box"]),
+           "window": window, "inside_the_window": bool(inside)}
+    if len(ys):
+        bw, bh = xs.max() + 1 - xs.min(), ys.max() + 1 - ys.min()
+        out.update({"width_to_birds": round(float(max((g["box"][2] - g["box"][0]) / bw for g in ovals)), 2),
+                    "height_to_birds": round(float(max((g["box"][3] - g["box"][1]) / bh for g in ovals)), 2)})
+    out.update({"rim": rim, "cut_by_a_side": runs, "cut_along_a_line": lines, "birds_lowered": lowered,
+                "ok": bool(out["grounds"] == 1 and inside and rim <= OVAL_RIM_MAX and max(runs.values()) <= HARD_RUN_MAX
+                           and max(lines.values()) <= OVAL_LINE_RUN_MAX and lowered == 0)})
+    return out
 
 
 def halo(state, colours):
@@ -888,9 +1043,9 @@ def measure(record, scan, folder, picture=None):
         out["size"] = {"bird_side": round(float(side), 3), "range": list(BIRD_SIDE_RANGE),
                        "rest_to_bird": round(rest, 2), "rest_max": REST_MAX,
                        "ok": bool(BIRD_SIDE_RANGE[0] <= side <= BIRD_SIDE_RANGE[1] and rest <= REST_MAX)}
-        patches = ground_patches(record, state)
-        if patches:
-            out["ground"] = patches
+        kept = ground_oval(record, state, alpha, bird, placed, core) or ground_patches(record, state)
+        if kept:
+            out["ground"] = kept
 
     # 2. the bird's colours are the scan file's. The scan is scaled the picture's own way and under
     # the record's opacity: an encoder mixes colour across a rim, so a reference with other neighbours

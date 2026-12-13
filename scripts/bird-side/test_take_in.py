@@ -32,6 +32,9 @@ on that folder and on changed copies of it:
   a folder of sources        at the hand-over's top, with a pinned article in it: refused, exit 2;
   a batch's table            of the lines under the maps, at the hand-over's top: left where it is, nothing to
                              change, exit 0;
+  a list of words            that a hand-over's own tools read beside the build's tools (not-on-a-page.txt, and
+                             since the sixth build not-in-a-note.txt): each left where it is, nothing to change,
+                             exit 0;
   a later bird's book        a volume of one changed, a new volume and a new book: exit 1, each listed among the
                              files of the build;
   no list of ties            or none of the two files it is made from, of its tool, of the checker's changed copies
@@ -390,6 +393,20 @@ def cases(given):
     shutil.rmtree(folder)
     yield ('the table of the lines under the maps at the top of a hand-over: left where it is, and nothing changes',
            code == 0 and 'Nothing to change.' in said, said)
+
+    # ---- the lists of words that a hand-over's own tools read, beside the build's tools
+    lists = ('build/tools/not-on-a-page.txt', 'build/tools/not-in-a-note.txt')
+    folder = copy_of(given)
+    passed = []
+    for rel in lists:
+        write(folder, rel, '# words that a tool of the hand-over looks for; a pattern a line\n')
+        code, said = take_in(folder)
+        os.remove(os.path.join(folder, *rel.split('/')))
+        if not (code == 0 and 'Nothing to change.' in said):
+            passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
+    shutil.rmtree(folder)
+    yield ('a list of words that a hand-over’s own tools read, beside the build’s tools (%s): each left where it is, and nothing changes'
+           % ', '.join(rel.rsplit('/', 1)[1] for rel in lists), not passed, '\n'.join(passed))
 
     # ---- what the generator and the checker read of a later bird's book
     inside = 'build/tools/in'

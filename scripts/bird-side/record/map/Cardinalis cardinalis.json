@@ -1,0 +1,83 @@
+{
+ "bird": "Cardinalis cardinalis",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "BMU",
+   "kind": "all-year",
+   "words": "resident in the Bermudas",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "Ontario, Quebec, New Brunswick and Nova Scotia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-QC",
+   "kind": "lives",
+   "words": "Ontario, Quebec, New Brunswick and Nova Scotia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NB",
+   "kind": "lives",
+   "words": "Ontario, Quebec, New Brunswick and Nova Scotia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "lives",
+   "words": "Ontario, Quebec, New Brunswick and Nova Scotia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Belize, and Guatemala",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize, and Guatemala",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "seldom N. to the Connecticut Valley; lower Hudson Valley, and Great Lakes region, and only casually further N.; W. to the Great Plains",
+   "why": "limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, by two river valleys, a region of lakes and the plains",
+   "fact": "nd1"
+  },
+  {
+   "words": "along the Mexican border shading into other varieties",
+   "why": "a border and not a land; the book says that there the bird shades into other varieties",
+   "fact": "nd2"
+  },
+  {
+   "words": "resident and abundant from the Middle States southward",
+   "why": "a limit and a direction (“from … southward”), and no area of the map’s set is named the Middle States",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,1089 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male of this very small bird has a remarkably long song: he strings tinkling trills together, one after another, for several seconds.",
+   "key_sha256": "d0c1dcd8dd81ae300cc13432083493bf3f035014b0a889e93da9a10b27da7a48",
+   "note": "The grounds say \"very small insectivorous […] that the male has […]\". Leaving out \"complex\" adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Vocal_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9–10 cm",
+   "key_sha256": "b89b5779a3331ddfe90b57cf0a11132f82c3eff27f8822de9f880af3e82f6417",
+   "note": "\"It is 9 […] ... in length\" gives the same figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 10 g",
+   "key_sha256": "29963e76376f712aaf360c0745b6f08889836d5dc1d8615149070caaa8eeb638",
+   "note": "\"It weighs around […]\": the line's \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male may sing from a low perch in full view, and the effort makes his whole body quiver. The song may come in any season of the year, but it is noticed most in spring.",
+   "key_sha256": "f65ea48d16fea0fd2d2840cdc68919ff543a17650c5c5a242183868d823a41b3",
+   "note": "\"the male may […]\" and \"may be heard […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s8",
+    "wp:Vocal_behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it often perch on some upright spray or stone, close to a person, and pour out its “sprightly warbling song”.",
+   "key_sha256": "2ab002fef076616e7d95e5304d40d1f3307f0053b439d0d911579ae383c1c440",
+   "note": "Gould's 1873 book says \"frequently perching in his immediate presence on some upright spray or stone, and pouring forth its sprightly warbling song\". Source kind and year match the grounds.",
+   "rests_on": [
+    "voice1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 13–17 cm",
+   "key_sha256": "627bb2dcdf537bf4899fe63791484952ceec0352a41ecb2b778e85bfdd42fb80",
+   "note": "\"has a wingspan […]\": the line gives the wingspan, not the wing, with the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually holds its short tail cocked up. Its wings are rounded, its body plump and sturdy.",
+   "key_sha256": "d303fa4d77e060bae4f64bb86db7b5d1b0759147d1b0bb573f575d1ed605622a",
+   "note": "\"a plump, sturdy […]\". \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is rufous brown and its underside greyer. Faint bars of darker grey and brown mark it, the wings and tail too.",
+   "key_sha256": "3abcc79d987d61c16313fa5b271ec5c954893a45e1c3b205a6cfb20e8232c711",
+   "note": "\"rufous brown above […]\". \"Faint\" fairly renders \"indistinctly\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike.",
+   "key_sha256": "a3b6eeec4b1ec6ff64ff7123acaa2fa2e7393342a522ea62f4f06534ae55fa8b",
+   "note": "\"The sexes are alike.\"",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book notes one outward difference: the female is somewhat smaller.",
+   "key_sha256": "ecffa3f6d189a3a95aebe73691ac4c72cfad2d64fa5a8f4ee0cc4e9fe133f150",
+   "note": "Gould's 1873 book says \"The only difference in the outward appearance of the sexes is the somewhat smaller size of the female\". The line keeps \"somewhat\" and the year.",
+   "rests_on": [
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its home in a great variety of places. Typically that is any ground with bushes and low cover, farmed or wild: reed beds, woods, plantations, thickets, hedgerows, gardens.",
+   "key_sha256": "d14631fb7a843b60be37ef39cc8bb46aa0e8e3281cc6c819b7dee846e13d253c",
+   "note": "Matches 'a great variety […]', and the list from gardens to reed beds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in more open places: among clumps of gorse or brambles, on rough pasture and moorland, on slopes strewn with boulders, on sea cliffs and rocky coasts.",
+   "key_sha256": "64d9f6beb889d66e0f950257cd478f427bcf7167fa6d9e55644eb185e8d14c0e",
+   "note": "Matches 'more open locations […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mouse-like, it is easily lost from sight while it hunts for food. Yet it turns up everywhere, from the edge of the sea to the top of the highest moors.",
+   "key_sha256": "f50a5fedac4b58eda04e5fb253162567c36f95c17e0450e63faa7727ce410db0",
+   "note": "Matches 'mouse-like, easily […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is insects: chiefly the larvae of moths and butterflies, and also aphids and the larvae of beetles, flies and caddisflies.",
+   "key_sha256": "9945d431b8a435eb61fa0ab6ca39304a4b68e33a9d39147ddf9f9325aaeec890",
+   "note": "'Insects form the […]'. The line keeps 'chiefly' and drops only the named moth families.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats spiders as well, and takes some seeds.",
+   "key_sha256": "f6bf2e48597920c8e3925ca555d4b8afb005b8e939c907772c5cca451ff17886",
+   "note": "'Other food items […]'. The line keeps the hedge 'some'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it an insect-eater that lives on the creatures found in gaps in bark; spiders and their eggs, it says, are no small part of these.",
+   "key_sha256": "4d6551464bfd8661c75015c3806ef460f1394b37583c3a36c576105c6eaefa04",
+   "note": "Gould's 1873 book says 'both are insect-eaters… the stationary Wren on those frequenting interstices in the bark, of which spiders and their eggs form no inconsiderable part'. The line names the right kind of source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–15 days",
+   "key_sha256": "fc0245227cf9c90b57f4778b5070922ba1818e3b2a57aedb00e01c91066c7fbb",
+   "note": "'The female alone […]'. The figure, unit and span match, and the figure is the incubation time.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "cock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his territory a male builds several nests, called “cock nests”. None is lined until a female picks one to use; she then lines it generously with feathers.",
+   "key_sha256": "7fa9a6ce02503666c9038b8178bb46327a79e51019b71fe01c0763cbca1af229",
+   "note": "'builds several nests […]' and 'lines the nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "cock1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book finds the cock-nests less neatly built than the nest the eggs are sat on, and seldom lined with finer materials or feathers.",
+   "key_sha256": "8a1c050f558f226b8d6d1c94a19fbf26fcbc301fbb7e53c80bf0509f2e061a7c",
+   "note": "Gould's 1873 book: the cock-nests 'are less neatly constructed than those in which the act of incubation is performed… being seldom lined with finer materials or feathers'. The line keeps 'seldom'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a neat dome with its entrance at the side, made of dead leaves, lichen, moss and grass: whatever can be had nearby. Often it sits in a hole of a wall or of a tree trunk, or in a cracked rock.",
+   "key_sha256": "7ec4549bbf1f5314cdec481813e44fb2765ad2e74e39688607d0dcb575885b8f",
+   "note": "'neatly-domed nest […]' and 'often tucked into […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, speckled with reddish brown in varying amounts, mostly at the broad end. Only the female sits on them.",
+   "key_sha256": "21d72deb7fa3c57777ca1e49ac993d52cc8888974ba06d8ed7895de7dfb7fc44",
+   "note": "The line matches \"white with variable […]\" and \"The female alone […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge after about 16 days, and two broods are usual.",
+   "key_sha256": "fb0c8bc389ff8c5a8b2887804f217127d7e92523be1b787437da4ea116e2e9c9",
+   "note": "The line matches \"after they have […]\" and \"There are usually […]\"; both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is always busy, forever on the move after insects, out in the open or in thick growth. It moves in quick jerks and probes into crevices.",
+   "key_sha256": "3229cedcefcc7f4f8620bd3c6f7b9326fa10412298c34c567e884910edcf9a28",
+   "note": "\"ever-active bird […]\" and \"moves with quick […]\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the most part it keeps near the ground, though it sometimes goes higher, into the canopy.",
+   "key_sha256": "e234451e68155d5f7bfbb8183b4341402c44f5acddba596ebb68d90957a70ece",
+   "note": "\"It sometimes moves […]\" carries the line, and the hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it can keep up a long flight: ringed birds show that wrens can readily cross the North Sea, which is over 500 km wide.",
+   "key_sha256": "718bd0acc4822ec1812122ad17fc39cb935a4c94b2269f2c36a82caab192711f",
+   "note": "\"capable of lengthy […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often spends the night in old nests, snug holes and other dark hideaways. In strong weather, wrens roost together in small groups to protect themselves.",
+   "key_sha256": "7cd5ca76a38a28baa71299926b16ca7c53823c975805b73627fd3766b86ff898",
+   "note": "\"During winter nights […]\" and \"In case of […] ... to protect themselves\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Northern Africa is filled whole, Egypt and Sudan with it, for the “North Africa” of a book of 1873. Europe, with Iceland and the Faroe Islands, is filled for a word of Wikipedia’s: the book says its wren does not visit Iceland. India and the Himalayas, which the book gives to other birds, are not drawn.",
+   "key_sha256": "7bbd3ee9521c5d8e833863c5c11d323d04ca48c852fb99c250672dc8ec1724d7",
+   "note": "The grounds show the map filling Northern Africa and Europe and leaving India and the Himalayas undrawn, under a book of 1873. They do not show that the map's Northern Africa holds Egypt and Sudan, or that its Europe holds Iceland and the Faroe Islands, so those words of the line are not carried.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Subspecies/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only wren of the Old World. It lives in Europe, in Africa (the Maghreb), and in a belt of Asia that runs from Afghanistan and the north of Iran as far as Japan.",
+   "key_sha256": "5c2ac0aa6e158b424ba4290e4ea18490c2987296f45e26ea25bfce5769da4eff",
+   "note": "\"the only member […])\" and \"a belt of […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of its range, and above all the north-east, it migrates; in the west and the south it stays where it is.",
+   "key_sha256": "117aa47ba8840e13a24e08c724f653ac616990e0c65116e33b52240e150a252f",
+   "note": "\"migratory in the […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One form of the wren breeds in Europe and, in Western Asia, eastwards to Syria. Other forms replace it on Iceland, the Faroe Islands, Cyprus and other islands; still others live in southern Russia and in eastern Asia, as far as Japan.",
+   "key_sha256": "931bec54b0bfc3b828476e4b559e539c7eb1c572ab322daa50f90854f03ce1d8",
+   "note": "\"nominate subspecies breeds […] ... Cyprus\" and \"southern Russia and […]\" carry the line. Leaving out the mainland areas of the replacing forms is no fault, since the line does not say only islands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says its Common Wren inhabits all parts of Europe and also visits North Africa, but visits neither Iceland nor India.",
+   "key_sha256": "bc1998dad4313f31db5e6ed9f45daafecc05d7050cb3699022dc17f08866943c",
+   "note": "Gould: 'the Common Wren inhabits all parts of Europe, but does not visit Iceland' and 'Our bird also visits North Africa, but not India'. He cites Yarrell and Morris for the Iceland point, but he states it as fact.",
+   "rests_on": [
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its place, says the book, India has two other birds of the Himalayas, T. Nipalensis and T. punctatus. Wikipedia’s article, though, counts the wren of Iceland as a form of this same bird.",
+   "key_sha256": "3160f0d590801edc37ba179edb011c1e0dbd5051f6ae10324613ec4c1663dfd4",
+   "note": "Gould says its place 'being filled by the T. Nipalensis and T. punctatus of the Himalayas'. The article names 'N. t. islandicus […]' as a subspecies.",
+   "rests_on": [
+    "range4",
+    "wp:Subspecies/p3/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three things lie behind that status: its range is extremely large, its numbers are going up, and worldwide its population is large.",
+   "key_sha256": "39e8f342f37eb6976f22da9fd03f8b10c2a6aaf73ab38d4d72ead860428bee0c",
+   "note": "The grounds give 'extremely large range […]' as the reasons for 'Least Concern'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wrens that breed in Europe are estimated at between 32.7 and 56.5 million pairs.",
+   "key_sha256": "58adbfa0155e687cfc2d2f3bfe5252674a786362cd8635c112dbac2495b3dd90",
+   "note": "'The breeding population […]'. The hedge 'estimated' and the figures are kept.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book passes on a count from the notes of a Mr. Weir: in the course of a single day, the young birds were fed no less than 278 times.",
+   "key_sha256": "857343b64698362da79d68d5b3d82c9a711e43d80c06415565f5fb0dccc91e97",
+   "note": "The young were fed 'during the course of a single day, amounting to no less than 278', and Gould refers readers to 'the notes communicated by Mr. Weir'.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male wren can have two or more mates at once, each with eggs or chicks in a nest in his territory. One male was recorded with four.",
+   "key_sha256": "fd0243529d3560d4cb02ae6373c90290d1037f6e027ad9e5e16db4e09a4486c4",
+   "note": "'a male can […]'. An active nest has 'eggs or nestlings', and 'A male has […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female prefers to mate with a male that has built many nests.",
+   "key_sha256": "c744e77f6a931b99c49fa4d848d536141f7994ac4c09dc6b91b456a61623fd1d",
+   "note": "'she preferentially mates […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The farthest that a ringed wren has been found from its ringing place is 1,524 km: ringed at Rossitten in Kaliningrad, Russia, it turned up in England, at Bosham in West Sussex.",
+   "key_sha256": "1034129e5f9bb39873adfc0287784f99d256c5deef07bf479770e849b068c225",
+   "note": "'The longest distance […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 as Motacilla troglodytes. The second word comes from an Ancient Greek word meaning “cave-dweller”.",
+   "key_sha256": "86c943414b5538c0da34e54778a4d8bbb34a5c6335346a97facf3daaf46c7272",
+   "note": "Linnaeus described it 'in 1758 ... under the binomial […]', and 'The specific epithet […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book finds the name Troglodytes not unfitting, since the wren goes into holes and caverns and the hollow stems of decayed trees.",
+   "key_sha256": "08e2db93c8b58aad4b58a500f2550ae146e9284bd26d9bde3a8c981de496764c",
+   "note": "Gould: the wren is given to 'frequent holes and caverns, hollow stems of decayed trees', so 'the generic appellation of Troglodytes ... is not inappropriate'. The line leaves out his point about roosting domes, which is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account Troglodytes europæus, the Common Wren. In the English-speaking parts of Europe people commonly call it just the wren.",
+   "key_sha256": "ea9221921ce71e8588ab1192e448d2571098cedd4be73d3e0a22ee4833ae7cc0",
+   "note": "Gould 1873 heads it \"TROGLODYTES EUROPÆUS. Common Wren.\", and the article says \"In Anglophone Europe […].\"",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article names it Nannus troglodytes. With two North American wrens it once stood in the genus Troglodytes; in 2026 AviList and the American Ornithological Society recognised Nannus as a genus.",
+   "key_sha256": "5f80010176aed7b9ff91dc39e191543143b49de9a4cb4024fa092e9f42e4260f",
+   "note": "The article names it Nannus troglodytes and says the three species \"were […]\". It also says \"Nannus was recognized […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its German name, Zaunkönig, means “king of the fence”; its Dutch name, winterkoning, means “winter king”.",
+   "key_sha256": "bdb45a8278876d1e8817d0526e2d252e5284280e9592e657253ecb282b98909a",
+   "note": "The grounds give \"Zaunkönig (king of […])\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s5",
+    "wp:Relationship_with_humans/p1/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The caterpillars are named among the food of the young; of seeds the article says only that some are taken.",
+   "key_sha256": "04b7b6526c882f7047741560a2b2dac66ad895a5c0d4d4aec5348349a1d92bb4",
+   "note": "The beetle picture is marked a stand-in for insects. The young are […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “inhabits all parts of Europe, but does not visit Iceland”, and the map does not draw it: the book’s Europe leaves out Iceland, and the map’s set has Europe only whole, with Iceland; Europe is filled here for a word of Wikipedia’s.",
+   "key_sha256": "537d88bea3ffbfd37fb1e952a935644e933811a82ee6635d976e48bfcbae95cf",
+   "note": "The book says \"inhabits all parts of Europe, but does not visit Iceland\", and the map lists Europe under Lives for Wikipedia's \"occurs in Europe\". That the map's set holds Europe only whole, with Iceland, is not shown in the grounds but is not against them.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “but not India, its place in that part of the world being filled by the T. Nipalensis and T. punctatus of the Himalayas”, and the map does not draw it: the book says its wren is missing from India, and it gives the Himalayas, a range of mountains, to two other wrens.",
+   "key_sha256": "2189c2137b93d2409d11a02f9d37252e9bcdac4fe8851fd7121822d6904db054",
+   "note": "The book says \"but not India, its place ... being filled by the T. Nipalensis and T. punctatus of the Himalayas\", so India is a place the bird is missing from and the Himalayas are a range given to other wrens.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1873 fills Northern Africa; words of Wikipedia’s fill the rest. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia, from Mongolia and China to Japan, for the east of a belt of Asia. Western Asia and Syria are not filled: one form breeds in a part of that region, as far as Syria, which would stand apart from the other fills.",
+   "key_sha256": "3e48103203677058fdc5cac68045197ed79b77a5b36c2ad27cbe73b12e17a920",
+   "note": "Most of the note matches its grounds, among them \"visits North Africa\", \"northern Iran\", \"eastern Asia to Japan\" and \"breeds in Western […]\". But \"from Mongolia and China\" names lands that no ground gives as part of Eastern Asia, so it is unclear whether the grounds carry it.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “visits North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "507ee6f0d6dae7d172df71a34ec53ff836c6ad27950e78535755816293921990",
+   "note": "The book says \"Our bird also visits North Africa\", which names the area by the same name and says the bird is found there. The book likely means only the northwest, which the rule allows for a whole-area fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "70bc20154caf21775319161e8850fa841461cc2f0312e5bf21d1e30b6a0080e9",
+   "note": "The sentence says \"The Eurasian wren […]\", with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cyprus” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cyprus”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "efc08a10e597c806dcf3514cee7837e4597719efe7772e23d3e67d73c968f96e",
+   "note": "The sentence says \"It is replaced […] ... Crete and Cyprus\", so a subspecies of the bird lives in Cyprus and the bird is found there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9fa20e197ea1fb140a733ca09f36907a616fbf4f5160660b37bd035f5aa7643",
+   "note": "\"Other subspecies also […]\" names eastern Asia without a hedge as a place where the species (through its subspecies) occurs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b47021360e3806c998df4a09818357f5d753f73029a88d9e41744f558fadbb6e",
+   "note": "\"a belt of […]\" names Afghanistan, unhedged, as part of the belt where the wren occurs.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Iran”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "e3dfe1a43e1501199dfa6e9d26e0912ef504db3524ff16762c1487e0762f9dc4",
+   "note": "The sentence says only \"northern Iran\", an end point of the belt. Filling all of Iran as \"Lives\" may claim more than the words carry.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7202360e77fec743ec5654e98d549e53c073c5435e05a1e15c7f828ce1aae51d",
+   "note": "The sentence states only \"Least Concern\" on […] and gives no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tiny singer",
+   "key_sha256": "c9d27d60f5a9d1362fd21a8e48ce70fba0c9ae4e497b0d96d8f4987aa6062494",
+   "note": "\"a very small […]\" carry \"The tiny singer\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Vocal_behaviour/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Vocal_behaviour/p1/s8",
+    "wp:Vocal_behaviour/p1/s7",
+    "voice1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "72f24fc16124519e01db80e6b7e0ebf4d2975b64ece8e4e0ff49e833f5dbb008",
+   "note": "\"It is 9 […] ... in length\" matches the row name over 9–10 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "97e965ef8eff483e0fa823e8e98763642cda6fec801fdcdc5193fb655d2a57b0",
+   "note": "What stands under the title covers size (wingspan, smaller female) and look (plumage, shape, sexes alike). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s5",
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1d65668f8133db34d274c20a6978885c77c24f66402376f36404126984e01983",
+   "note": "\"A clutch of […]\" matches the name.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "f2f0134fae7615ec9445180b0d88434dc466a4b5e0c591d4f5d029ead2cb4d43",
+   "note": "The quotation is from John Gould, The Birds of Great Britain, vol. 2, 1873, which is a book of 1873.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "\"The game card: nest: wild.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most common call, in Wikipedia’s words",
+   "key_sha256": "10bb8f9872bd4db9734787bf1385f5b865ee29bc660142cf0201df5f49ad6214",
+   "note": "The words under it, a sharp, repeated […]\", are quoted from Wikipedia's sentence \"The most common […]'\", so the label holds.",
+   "rests_on": [
+    "wp:Vocal_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "367fffc5a2c015c8ffc6c628e56de72f1be22209cbfda351367683645460e41b",
+   "note": "Everything under the title is behaviour (foraging, moving near the ground, migration flight, winter roosting) or voice (the \"tic-tic-tic\" call), so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Vocal_behaviour/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b2598bc71a807f90ea15ef30643cec7a150f48716ca360d8cc3c3bf3668491b7",
+   "note": "What stands under the title is about range: where it occurs, breeds and visits, where it is missing (India, Iceland per the 1873 book), and where it is migratory or sedentary. \"Where it lives\" claims nothing beyond these.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "range3",
+    "range4",
+    "range3",
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Subspecies/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "range3",
+    "range4",
+    "range4",
+    "wp:Subspecies/p3/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for the “North Africa” of a book of 1873. Europe is filled for a word of Wikipedia’s, whose article has forms of this wren on Iceland and on the Faroe Islands too; the book says its wren does not visit Iceland. India and the Himalayas, which the book gives to other birds, are not drawn.",
+   "key_sha256": "2621bcd915f9cd9ad68aff165a678760af7a7de70ac683865b09afea3265d98f",
+   "note": "The book says the bird \"also visits North Africa\" and \"does not visit Iceland\", and that India's place is \"filled by the T. Nipalensis and T. punctatus of the Himalayas\". Wikipedia places \"N. t. islandicus […]\", and the legend shows India and the Himalayas as named but not drawn.",
+   "rests_on": [
+    "range3",
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Subspecies/p3/s3"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1873 fills Northern Africa; words of Wikipedia’s fill the rest. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. Western Asia and Syria are not filled: one form breeds in a part of that region, as far as Syria, which would stand apart from the other fills.",
+   "key_sha256": "0a7d28d734af6c136d85d26d973b88fb1c1cd60a70e40112e77944779a7fd9fb",
+   "note": "The legend matches: Northern Africa is filled for the book's \"visits North Africa\", Iran for \"northern Iran\", and Eastern Asia for \"eastern Asia to Japan\", while the page's line says only \"(the Maghreb)\". \"Breeds in Western […]\" carries the part-region reading; the reason for leaving it unfilled explains the page and claims nothing of the bird.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d2990ec1069c8bde738525ac33f3efb63a2f6f20ee201c8fb1e2a3b0e3d9edc8",
+   "note": "\"The Eurasian wren occurs ... including a belt […]\" says the bird occurs in a part of Iran. By the stated clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "16caf4757cbe3f3985eccbbe1ceedc4056c281c43dbc259f8cb1c043fe2ca02e",
+   "note": "Everything under the title concerns where the bird occurs, breeds, migrates or is missing (\"occurs in Europe […]\", \"migratory in the northern ... parts of its range\"). \"Where it lives\" claims nothing beyond that.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "range3",
+    "range4",
+    "range3",
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Subspecies/p3/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "range3",
+    "range4",
+    "range4",
+    "wp:Subspecies/p3/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "A book of 1873 fills Northern Africa; words of Wikipedia’s fill the rest. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. Western Asia is not filled: one form breeds in a part of it only, eastwards as far as Syria. Syria is not filled either: it is the end of that part, and it would stand apart from the other fills.",
+   "key_sha256": "ef5478b6869c8933fec271209c95bacab743eafc20da0e0bdc227603df21b464",
+   "note": "Each claim matches its grounds: Gould 1873 ('Our bird also visits North Africa') for Northern Africa, the article's 'Maghreb', 'northern Iran', 'eastern Asia to Japan', and the nominate form that 'breeds in Western […]'. The note only says the book fills Northern Africa, not that the book says the bird lives there.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "A book of 1873 fills Northern Africa; words of Wikipedia’s fill the rest. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. The rest of Asia is not drawn: the article gives the wren a belt of Asia, not the whole of it. Western Asia is not filled: one form breeds in a part of it only, eastwards as far as Syria. Syria is not filled either: it is the end of that part, and it would stand apart from the other fills.",
+   "key_sha256": "1c4f8d9487322b3e9880c6b871decf635c9cddfdccf0a0a0139d9b96b49e31d9",
+   "note": "Gould 1873 says 'Our bird also visits North Africa', and the Wikipedia lines name Europe, Cyprus, 'eastern Asia to Japan', and 'a belt of […]', matching the fills and the hedges the note gives. 'Breeds in Western […]' carries the claim of only part of Western Asia; the line about Syria standing apart explains how the page draws, not a claim about the bird.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "630",
+   "verdict": "doubt",
+   "line": "A book of 1873 fills Northern Africa; words of Wikipedia’s fill the rest: Europe, Cyprus, Afghanistan, Iran and Eastern Asia. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. Beyond these lands Asia is not drawn: the article gives the wren a belt of Asia, not the whole of it. Western Asia is not filled: one form breeds in a part of it only, eastwards as far as Syria. Syria is not filled either: it is the end of that part, and it would stand apart from the other fills.",
+   "key_sha256": "c6b8f6340299b2c982657c316888ac039b60a6a115b95d19d0de44637072f724",
+   "note": "Most of the note matches its grounds: Gould's \"visits North Africa\", the Wikipedia belt \"from northern Iran […]\", Cyprus, and \"eastern Asia […]\". But the grounds do not carry the reasoning on Syria: \"breeds in Western […]\" can be read to include Syria, and \"it would stand apart from the other fills\" rests on nothing given. The book's \"visits\" is also a thin warrant for filling Northern Africa whole as a place where the bird lives.",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Troglodytes troglodytes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "632",
+   "verdict": "true",
+   "line": "A book of 1873 fills Northern Africa, which its bird “visits”; words of Wikipedia’s fill the rest: Europe, Cyprus, Afghanistan, Iran and Eastern Asia. Each land is filled whole: Northern Africa, though the first line below says only the Maghreb; Iran for its north; Eastern Asia for forms that live in eastern Asia, as far as Japan. Beyond these lands Asia is not drawn: the article gives the wren a belt of Asia, not the whole of it. Western Asia, where one form breeds eastwards to Syria, is not filled, and neither is Syria.",
+   "key_sha256": "8aa2a4b030c954d725430f995c50e68be66041bbec93ec96d07762bcd8a67004",
+   "note": "Each claim matches the grounds. Gould 1873 says \"Our bird also visits North Africa\". The map's Lives list (Northern Africa, Europe, Cyprus, Eastern Asia, Afghanistan, Iran) rests on the article's \"belt of Asia […]\", \"Cyprus\" and \"eastern Asia […]\", and it leaves out Western Asia and Syria, where \"It also breeds […]\".",
+   "rests_on": [
+    "range4",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  }
+ ]
+}

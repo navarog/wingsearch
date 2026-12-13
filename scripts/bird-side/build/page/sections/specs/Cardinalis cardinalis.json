@@ -1,0 +1,869 @@
+{
+ "bird": "Cardinalis cardinalis",
+ "slug": "northern-cardinal",
+ "name": "Northern Cardinal",
+ "sources": {
+  "wikipedia": "Northern_cardinal",
+  "wikidata": "Q726389"
+ },
+ "why": [
+  "The cardinal is known for the male’s red, and its name comes from that red. So the lead is the colour: the male, the female, and where the red comes from, with the words a 1903 book has for it.",
+  "The article has a figure for the length, the wings, the weight and each step of nesting, so those stand as figures. No figure of the book is set for this bird, so the page opens with its lead. The map is filled from the 1903 book for the United States and Bermuda, and from sentences of the article for four provinces of Canada and for Mexico."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s red",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male is brilliant red, with a black mask on his face that runs down to his upper chest.",
+      "on": [
+       "wp:Plumage/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book has the grown male “Rich red, usually vermilion, sometimes rosy”, with a “jet-black mask on face”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The female is fawn-coloured, mostly greyish brown, with a slight red tint on her crest, wings and tail.",
+      "on": [
+       "wp:Plumage/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The male’s red comes from carotenoids, pigments in his food. A male fed on yellow pigments alone turns a pale red.",
+      "on": [
+       "wp:Plumage/p2/s1",
+       "wp:Plumage/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "21–23.5",
+        "unit": "cm",
+        "as": "21–23.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "25–31",
+        "unit": "cm",
+        "as": "25–31 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "33.6–65",
+        "unit": "g",
+        "as": "33.6–65 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Until autumn a young bird, male or female, is coloured much like a grown female; then it moults and grows adult feathers.",
+      "on": [
+       "wp:Plumage/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in woods and gardens, in shrubby country and in wetlands.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book finds it in “thickets, tangle, and undergrowth of all kinds”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "All through its range it is found in neighbourhoods where people live.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “fruits”, a beetle for “insects”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Fruits, grains and weed seeds in an adult’s food",
+       "stat": {
+        "id": "share",
+        "fig": "90",
+        "unit": "%",
+        "as": "up to 90%",
+        "on": [
+         "wp:Diet/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds on the ground, hopping along among trees or bushes to find food.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It also eats snails and insects, such as grasshoppers, cicadas and beetles. Its young get almost nothing but insects.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "usually three or four eggs",
+        "on": [
+         "wp:Eggs/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12 or 13 days",
+        "on": [
+         "wp:Eggs/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "10–11",
+        "unit": "days",
+        "as": "10 or 11 days",
+        "on": [
+         "wp:Eggs/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, tinged with brown, blue or green. Blotches of brown, grey or lavender mark them, most thickly round the bigger end.",
+      "on": [
+       "wp:Eggs/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup, built mostly by the female. She hides it well in a low tree or a dense shrub, 1 to 3 m above the ground.",
+      "on": [
+       "wp:Nests/p1/s2",
+       "wp:Nests/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is “built loosely of bark-strips, twigs, leaves, and grasses”, in “a bush, vine, or low thick tree”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The male looks after each brood and feeds it while the female sits on the next clutch.",
+      "on": [
+       "wp:Eggs/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male marks his territory with song: a whistle, loud and clear, from a treetop or some other high perch. He chases off other males that come in.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Territoriality/p1/s2",
+       "wp:Territoriality/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Male and female both sing: clear, whistled patterns that they repeat several times and then vary.",
+      "on": [
+       "wp:Songs/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book speaks of its “brilliant vocal powers” and “rich rolling whistling notes”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cold1",
+      "say": "In winter a cardinal fluffs up its down feathers to hold warm air against its body. In the cold it shivers to make heat.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      }
+     },
+     {
+      "area": "BMU",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "resident in the Bermudas",
+       "to": "resident in the Bermudas"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "seldom N. to the Connecticut Valley",
+       "to": "W. to the Great Plains"
+      },
+      "why": "limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, by two river valleys, a region of lakes and the plains"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "along the Mexican border shading into other varieties",
+       "to": "along the Mexican border shading into other varieties"
+      },
+      "why": "a border and not a land; the book says that there the bird shades into other varieties"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "resident and abundant from the Middle States southward",
+       "to": "resident and abundant from the Middle States southward"
+      },
+      "why": "a limit and a direction (“from … southward”), and no area of the map’s set is named the Middle States"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern U. S.” the main part of the United States is filled whole, the west too, though the book ends the range at the Great Plains. “About this map” lists the limits the book names.",
+    "on": [
+     "habitat1",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-ON",
+      "CA-QC",
+      "CA-NB",
+      "CA-NS"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ontario, Quebec, New Brunswick and Nova Scotia"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "GTM",
+      "BLZ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Belize, and Guatemala"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States and Bermuda are filled from a book of 1903, which means only the east of the United States. Four provinces of Canada and Mexico are filled whole for sentences of Wikipedia’s; the article names only the south of the provinces, and has the range run through Mexico as far as the Isthmus of Tehuantepec. Guatemala and Belize are filled whole too: one sentence of the article names the two lands, another only their north. Hawaii, where the bird was introduced, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is numerous in the east of the United States, from Maine (its southern half) to Minnesota and to the border of Texas with Mexico. It also lives in New Mexico and in the south of Arizona and of California.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Canada it lives in the south of Nova Scotia, New Brunswick, Quebec and Ontario.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Southward it lives through Mexico as far as the Isthmus of Tehuantepec, and in the north of Guatemala and of Belize.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3",
+      "say": "People introduced it to Bermuda, in 1700, and in 1929 to Hawaii, where it is found on all the major islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "A 1903 book says it came seldom as far north as the Connecticut Valley.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The world holds some 100 million cardinals, and their populations appear to be stable or growing.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s3",
+       "wp:Relationship_with_humans/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People once prized cardinals as pets. A United States law of 1918 protects the bird and banned its sale as a cage bird.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s1",
+       "wp:Relationship_with_humans/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A 1903 book calls the Cardinal “a favorite cage-bird”.",
+      "on": [
+       "cage"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male may mistake his own image in a shiny surface for a male that is invading, and he will fight it without letting up.",
+      "on": [
+       "wp:Territoriality/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Seven states of the United States have it as their state bird. No other species has so many.",
+      "on": [
+       "wp:U.S._state_bird/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A few rare cardinals are yellow in beak and feathers: they lack the enzyme that turns carotenoids into red pigments. Their face mask is still black.",
+      "on": [
+       "wp:Plumage/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758. Its first scientific name was Loxia cardinalis; today Loxia holds nothing but crossbills.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The name comes from the Roman Catholic Church, whose cardinals wear red robes and red caps. “Northern”: no other known cardinal species lives so far north.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The first English name a 1903 book gives it is “Cardinal Grosbeak”. Among the others it lists are Cardinal Redbird and Virginia Nightingale.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its author calls the doubled name Cardinalis cardinalis a “miserable tautonymy”, which the rules oblige him to use.",
+      "on": [
+       "name"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "In 1929 Forbush still called it a rare bird in New England; by 1955 Griscom reported it “pushing northward”, and since 1960 its numbers in Massachusetts have grown fast.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; the 1903 book’s northern limit beside today’s range says the same in fewer words"
+  },
+  {
+   "say": "A 1903 book goes on after the Connecticut Valley: “lower Hudson Valley, and Great Lakes region, and only casually further N.”.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a second reader doubted whether the book’s “seldom” reaches these places too; the words stand in the box “About this map”"
+  },
+  {
+   "say": "More feeding by people in their backyards has widened the bird’s range.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the count and the trend"
+  },
+  {
+   "say": "A population cut off from the rest lives on Mexico’s Pacific slope, between Jalisco and Oaxaca.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; both states lie inside the filled Mexico"
+  },
+  {
+   "say": "As a rule it is the female that sits on the eggs; the male does so seldom, and briefly.",
+   "on": [
+    "wp:Eggs/p2/s3",
+    "wp:Eggs/p2/s4"
+   ],
+   "why": "the page ran long; Nesting keeps what the male does meanwhile"
+  },
+  {
+   "say": "A chick’s beak is greyish black at hatching and turns orange-red only with the adult feathers. A 1903 book: “at an early age, bill dark”.",
+   "on": [
+    "wp:lead/p2/s4",
+    "young"
+   ],
+   "why": "the page ran long; Size and look keeps the line on the young bird’s colours"
+  },
+  {
+   "say": "Both sexes have a raised crest and a bright coral-coloured beak, strong and shaped like a cone.",
+   "on": [
+    "wp:Plumage/p1/s5",
+    "wp:Plumage/p1/s6"
+   ],
+   "why": "the page ran long; the lead keeps to the colours of male and female"
+  },
+  {
+   "say": "A 1903 book: the female is “Ashy-brown”, “with traces of red”, and “rather less” than the male.",
+   "on": [
+    "hen"
+   ],
+   "why": "the article’s line on the female stands in the lead, and the book’s words for the male beside it"
+  },
+  {
+   "say": "The male is a little bigger than the female, on average.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "no figure for either sex; Size and look has its figures and a ruler"
+  },
+  {
+   "say": "An adult weighs 44.8 g on average.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the span of the weight stands as the figure"
+  },
+  {
+   "say": "The oldest wild cardinal that researchers had banded reached fifteen years and nine months at the least; a captive one reached 28.5 years.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a record of age is not surprising by itself, and the first figure has two units"
+  },
+  {
+   "say": "It will drink maple sap at holes that sapsuckers have made; other common foods are sunflower seeds, oats and corn, and the bark and blossoms of elms.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "a good fact; three fun facts are on the page and Food has four tiles"
+  },
+  {
+   "say": "It can let its body temperature drop by 1.7 to 3.3 °C when it must, to get through the cold.",
+   "on": [
+    "wp:Behavior/p1/s5"
+   ],
+   "why": "the page ran long; the line on winter keeps to the feathers and the shivering"
+  },
+  {
+   "say": "The female crushes twigs in her beak until they bend; turning round and round, she shapes them about her body and pushes them into place with her feet.",
+   "on": [
+    "wp:Nests/p1/s4"
+   ],
+   "why": "a good fact; Nesting has four tiles"
+  },
+  {
+   "say": "In a year two or three broods are raised, or even four; a 1903 book has two or three broods “reared in the South”.",
+   "on": [
+    "wp:Eggs/p2/s7",
+    "nest2"
+   ],
+   "why": "the page ran long; the opening of the article counts two to four clutches a year, told in the doubts"
+  },
+  {
+   "say": "A 1903 book finds the eggs “profusely marked with browns, from reddish to dark chocolate”, and measures them “1.00–1.10 × 0.70–0.80”.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s colours stand on the face; the book names no unit for the measure"
+  },
+  {
+   "say": "An egg is about 26 mm long and 19 mm across.",
+   "on": [
+    "wp:Eggs/p1/s4"
+   ],
+   "why": "two numbers in one figure; Nesting has three figures"
+  },
+  {
+   "say": "Its alarm call is a short metallic chip, often given when a predator comes near the nest.",
+   "on": [
+    "wp:Songs/p2/s1",
+    "wp:Songs/p2/s2"
+   ],
+   "why": "the page ran long; Behaviour and voice keeps the song"
+  },
+  {
+   "say": "In courtship the male feeds the female seed, beak to beak; a pair that has mated often goes about together.",
+   "on": [
+    "wp:lead/p3/s3",
+    "wp:Territoriality/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Studies of DNA in two populations found that 9 to 35 in a hundred nestlings had another father than the mate of their mother.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "hard to tell a child of ten in one line"
+  },
+  {
+   "say": "In the United States it is against the law to take, kill or keep a cardinal; the fine can reach 15,000 dollars, and prison six months.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s3"
+   ],
+   "why": "the line on the law of 1918 says the main thing"
+  },
+  {
+   "say": "A passenger train that runs from Chicago to Washington DC carries the bird’s name too, because all six states on its way have the cardinal for their state bird.",
+   "on": [
+    "wp:U.S._state_bird/p1/s3"
+   ],
+   "why": "about people more than about the bird; the fun fact on the seven states says the main thing"
+  },
+  {
+   "say": "In 1838 the name became Cardinalis virginianus; only in 1983 was the scientific name set as Cardinalis cardinalis and the English one as “northern cardinal”, to keep it apart from other birds called cardinals.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "Its names has three tiles and the book’s own word on the change of name"
+  },
+  {
+   "say": "Hawks, falcons, shrikes, eagles and owls prey on it; snakes, jays, crows, squirrels, chipmunks and cats take its eggs and chicks.",
+   "on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2"
+   ],
+   "why": "a list of names; the page ran long"
+  },
+  {
+   "say": "Wikidata gives a length of 8.5 inch, from a field guide of 2011.",
+   "on": [
+    "wd:P2043"
+   ],
+   "why": "in inches, and a page is metric only; it lies inside the article’s span, which stands on the face"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s Description has 21–23.5 cm, its opening 21–23 cm. The page shows the Description’s span; the 1903 book’s male (8.00–9.00 inches, 20.3–22.9 cm) is behind the “i”. Wikidata’s 8.5 inch is not shown (inches).",
+  "The wings: the article’s 25–31 cm stands on the face; the book’s extent of the male (11.00–12.00 inches, 27.9–30.5 cm) lies inside it and is behind the “i”. The card prints 30.",
+  "The female’s colour: the article’s opening calls her a reddish olive, its part on plumage fawn with greyish-brown tones; the 1903 book says “Ashy-brown”. The page follows the part on plumage.",
+  "The clutch: one sentence has three or four eggs as the usual number and one to five as the ends; two others have three or four. The figure keeps “usually”.",
+  "Broods: the article’s part on eggs has two or three in a year, four at the most; its opening has two to four clutches; the 1903 book two or three in the South. None is on the face (among the candidates).",
+  "The food of the young: one sentence has them fed on insects almost entirely, another mainly. The page keeps the first, with its hedge.",
+  "The article gives the bird’s range as 5,800,000 km, a length for an area; the figure is not shown.",
+  "The book’s measure of the eggs (1.00–1.10 × 0.70–0.80) names no unit and is not shown.",
+  "The map, the United States: the book’s “Eastern U. S.” is drawn as the main part of the United States, whole, by the ruling of 7 Dec 2026 on words of sources (the table’s row “Western U. S.”: the United States; “Eastern U. S.” is of the same kind). No ground was added to the fill: the words name the land plainly. The book means the east, southerly, west to the Great Plains; the line under the legend says so.",
+  "The map, Bermuda: the book’s “resident in the Bermudas” fills Bermuda as “All year” by the rule of names. The ruling on a far land that only an old book names does not apply: the article names Bermuda too, as a place where the bird was introduced in 1700. Both are on the page.",
+  "The map, Hawaii: not filled. The article names it only as a land where the bird was introduced, far from the rest of the range; by the rule of the named lands a land named for a cut-off population is not filled. The line under the map says so.",
+  "The map, Canada: the article names the south of four provinces, and the map’s set has each of them, so the provinces are filled (clause “part”, each whole) and not Canada whole; the opening’s “southeastern Canada” fills nothing by itself.",
+  "The map, Mexico: one sentence has the range run across Mexico as far as the Isthmus of Tehuantepec; the opening names Mexico alone. Mexico is filled whole by the clause “named”, and the second reader passed it.",
+  "The map, Guatemala and Belize: filled whole, “Lives”, by the clause “named”, for the article’s opening, which names the two lands after Mexico with no part and no hedge; another sentence names only their north, a part the map’s set does not have. Its history: a fill of both by the clause “part”, for that other sentence, was doubted in round 601 (the sentence carries only the north of each land) and taken out with no rewording. The review found that too early, and that the opening sentence had not been tried. The fill rests on the opening. The line under the map says which sentence names what.",
+  "The map, the cut-off population of Mexico’s Pacific slope (Jalisco to Oaxaca) fills nothing of its own and is not told on the face (among the candidates); both states lie inside the filled Mexico.",
+  "The map, the states of the United States that the article names (Maine, Minnesota, Texas, New Mexico, Arizona, California) lie inside the book’s fill and are not named again.",
+  "The map, “along the Mexican border shading into other varieties”: the book counts the birds of the south-west (and of Florida) apart, as varieties; the article counts the bird through Mexico. Mexico is filled for the article’s sentence, not for the book.",
+  "The map, “the Middle States”: the book’s “resident and abundant from the Middle States southward” is a limit with a name no area has; it is listed as not drawn and stands nowhere on the face.",
+  "The book’s northern limit: “seldom N. to the Connecticut Valley; lower Hudson Valley, and Great Lakes region, and only casually further N.”. A first wording of the Range’s line on the book said “seldom” of all three places; a second reader (round 601) doubted that the word reaches past the semicolon, so the line now names the Connecticut Valley alone.",
+  "The line under the map: its second wording said of Guatemala and Belize only that the article names their north, and nothing of Mexico’s limit; a second reader (round 602) doubted it. Its third wording, read true in round 603, said that the range runs through Mexico as far as the Isthmus of Tehuantepec and that the two lands were not filled. It says that they are filled whole, for the opening, and that another sentence names only their north.",
+  "Length: 56 statements and about 1,010 words on the face, a little over the guide’s 900 to 1,000 for a page with a map; the map with its legend and its two lines takes about 190 of them. The cuts made for length are among the candidates.",
+  "The lead’s title: first “The red bird”; a second reader doubted it, since the female under it is fawn. It is now “The male’s red”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article was found that speaks of a Red List status.",
+  "The year of Hawaii: the opening says the bird has lived on every major island of Hawaii from 1929, the year it was introduced, in one breath with Bermuda; another sentence gives 1700 for Bermuda, so the page reads 1929 as Hawaii’s year.",
+  "The phrases of the song: the article writes four of them out inside quotation marks, with footnotes to other works; the page shows none of them. How the song sounds is told in the lines of the part on behaviour and voice.",
+  "The stress mark in the book’s heading (C. cardina'lis) is the book’s own; the page quotes only the English names of the heading.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the length in inches, and “diel cycle: diurnality”, whose source is given only as an item number."
+ ]
+}

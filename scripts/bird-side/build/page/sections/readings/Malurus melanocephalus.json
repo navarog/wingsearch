@@ -1,0 +1,724 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in breeding dress is black on head, body and tail, with brown wings and a bright red back.",
+   "key_sha256": "c09de4a026ebae43cbe9514ede7405727b6175a9a82b3e32943f8eb207f050eb",
+   "note": "The grounds say 'a black head […]' and 'black head and body', which carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brownish above and paler below. At other times the male, too, is brown above, and white below.",
+   "key_sha256": "132c9eafa7ee7f4a0894d85c991b375eed71619950e5e9f3109cf4678c869f98",
+   "note": "The grounds say 'brownish upperparts and […]' for the female and 'At other times […]' for the male.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has the New South Wales birds it calls the Black-headed Wren often perch on a stem of the most prominent grasses, showing the richly coloured back and singing a simple song.",
+   "key_sha256": "d702d491c442c8d35dfa42e914c792be0c791b54b4060acc806e0bcd315a2658",
+   "note": "Gould 1848 says 'frequently perches on a stem of the most prominent grasses, where it displays its richly-coloured back, and pours forth its simple song'. He knew the bird only from 'New South Wales', so naming those birds stays within his words.",
+   "rests_on": [
+    "voice2",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the mating season a male may puff up the red feathers of his back and shoulders until they cover part of his wings: a puffball display.",
+   "key_sha256": "f6f9594a30f00875903e56b623dc70ec23ecdab97921b9d861d8a9b7a8b4d28d",
+   "note": "The grounds say 'During the mating season' and 'It may fluff […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s1",
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird measures: 11.5 cm",
+   "key_sha256": "8c292da5637fef5c9c43d6c7fcbe8fd745944f1119cf805f4f926283dbc8fa77",
+   "note": "The sentence says the bird 'measures 11.5 centimetres'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail alone: about 6 cm",
+   "key_sha256": "5e60fefdb6eda89bb4500117724f8d7a5c0eabbefdec167fcd163996be747949",
+   "note": "The sentence says 'The tail is […]', and the line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 5–10 g",
+   "key_sha256": "90d5fd9787e0fb8c0b2cc90148f091b3ae90ac5784eb7a939bf9f3992cefa08f",
+   "note": "The sentence says the bird 'weighs 5–10 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, on average: 8.6 mm",
+   "key_sha256": "be0cbd05d857f4501b59426f2f637dd99152646a756d3e96f2ceac9cc3c4cced",
+   "note": "The sentence says 'Averaging 8.6 mm […]', which matches 'on average: 8.6 mm'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "small",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the smallest bird of its genus, Malurus.",
+   "key_sha256": "bbcb173da7a78abd8b93217c7a6874ce87258a52a05289e32daadbc2352d8db9",
+   "note": "The sentence calls it 'The smallest member […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers heath and savannah, above all where tall grasses and low shrubs give cover.",
+   "key_sha256": "4c649a0513268251de964ec216c19e98a899215437f36377e98a310dcf350812",
+   "note": "The sentence says 'The preferred habitat […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It avoids dry country. To the south, the white-winged fairywren takes its place.",
+   "key_sha256": "a550cbdaf282fea88c5e87680fb5930631215c9b550b4fe95cbfecf5d7a15753",
+   "note": "The source says it 'avoids arid habitats […]'. The line restates this plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the New South Wales birds it knew as the Black-headed Wren “a local species”, confined to grassy ravines and gullies.",
+   "key_sha256": "01f6c77f4fa310770897317edbc577b14a8df2511ca65b37eb79195ac9f6e136",
+   "note": "Gould 1848 says 'It is a local species ... confined to grassy ravines and gullies', and that he never saw the Black-headed Wren from any locality other than New South Wales. The book and year match the grounds.",
+   "rests_on": [
+    "habitat1",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly insects, and a wide variety of them: moths, wasps, cicadas, grasshoppers, bugs, and beetles such as weevils.",
+   "key_sha256": "a72cc6512a8a57644eafd4a3f7bd595df3851d6cf7a5ae1dbe4ebba49d165e82",
+   "note": "The source says it 'mainly eats insects' and eats 'a wide variety […]'. Every item the line lists is in the source.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats spiders and insects’ eggs and larvae; seeds and other plant matter make only a very small part of its food.",
+   "key_sha256": "6e504d80ab6e4cee9d9de32e09108e77b4dbf10e7747f15162749068acaa8b02",
+   "note": "The source says 'Insect larvae and […]' and seeds and plant material 'make […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts insects among fallen leaves, in shrubs and at the water’s edge; its main times are morning and late afternoon.",
+   "key_sha256": "e84335fb24154eebfef5da40fd3f9d42649a594e1524b5c829f9bf53a1745efe",
+   "note": "The source names 'leaf litter, shrubbery […]' is fairly rendered as its main times.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time the eggs are sat on: 2 weeks",
+   "key_sha256": "565b7e0e6074b98d8255773c101265618a579e1cbafb81f9b299182f8946f17a",
+   "note": "The source says 'The eggs are […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, a ball of dried grasses, is hidden in a grass tussock or low shrub and usually lined with finer grasses and hair.",
+   "key_sha256": "c6bfa708cf3cf1711e8e35e76b41c6d4723464004b964f58daf4dcffb9780fc9",
+   "note": "The source says the nest is 'Concealed in grass […]', is 'spherical', 'constructed of dried […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book knew the New South Wales birds he calls the Black-headed Wren were breeding around him, yet the nest “completely baffled” his efforts to find it.",
+   "key_sha256": "1a5cf026f935df2e276a2ee4227bff0c6e261f039f8bf89aac58afb6f464b08b",
+   "note": "Gould 1848 writes 'although I knew they were breeding around me ... it completely baffled my efforts at finding it'. The New South Wales locality is also in his account.",
+   "rests_on": [
+    "nest2",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, spotted with reddish brown; the female alone sits on them. Mating time runs from August to February.",
+   "key_sha256": "6dbb572f8d52807367e2a901f8e1a0cd794eaa7ed6d34b91b3d30b58618c23bf",
+   "note": "The source gives 'white with reddish […]', 'incubated ... by the female alone' and 'The mating season […]'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p3/s6",
+    "wp:Courtship_and_breeding/p3/s7",
+    "wp:Courtship_and_breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hops, taking off and landing on both feet at once. Its flights, in dips and rises, generally go 20 or 30 m at most.",
+   "key_sha256": "713f579ff04b9ca8b99e5dfdbcf6112e6317b658bd79c47b4e40f6bee2d8466a",
+   "note": "The source says 'usual form of […]' and that birds 'generally fly […]'. The hedges and figures are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls the flight of the New South Wales birds it knew as the Black-headed Wren “feeble”, but their powers of running and creeping “very considerable”.",
+   "key_sha256": "a651a0541e9a4521e31886f429c12d12f7f0d7edebaa7b89800f89d8a597e343",
+   "note": "The 1848 Gould book says \"flight of this species is feeble and not protracted\" and \"powers of running and creeping are very considerable\". It also says he never saw the Black-headed Wren from any locality other than New South Wales.",
+   "rests_on": [
+    "habits2",
+    "H:s",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "song",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual song is a reel: an opening note, then short bits of song repeated, soft at first, shrill at the end.",
+   "key_sha256": "0c3521cf2e286012d639f44e0683e696741bd612525d913d2babbc673f621ccd",
+   "note": "The ground has \"typical song… a reel made […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "group",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of its range a pair or small group defends a territory all year.",
+   "key_sha256": "69875d1196a42b162f1e890edc265567e0f570b88febe6bd011407a6166e6107",
+   "note": "The ground has \"pairs or small […]\". The line keeps the \"in parts of its range\" limit.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "group-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group is a pair and one or more helpers, grown young that help raise the chicks; yet helpers have been reported only now and then.",
+   "key_sha256": "4fea64b68a8232a9d8ae2e7ed40b3a522ed7c79720928116373cf630fe046689",
+   "note": "The ground has \"a socially monogamous […]\" and \"helper birds have […]\".",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book calls the bird “a local species”. The south-east of Australia, its writer’s belief, and the valleys under the Liverpool range are not drawn.",
+   "key_sha256": "482ec2ebf895ded4d01d40ae686cedef8449d629ddfaeae9a027ead119a8a0a5",
+   "note": "The legend shows Lives: New South Wales from the book's words, and the book says \"It is a local species\". The map's text lists the south-eastern portion belief and \"the valleys under the Liverpool range\" as named in the book, not drawn.",
+   "rests_on": [
+    "habits1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in Australia, by rivers and the sea: from Cape Keraudren in the north of Western Australia, across the north, and down the east coast to New South Wales’s Hunter River.",
+   "key_sha256": "4e048884a65095f8e94f801996dbf965010346eb7583509f6fed3b3f4d42ecfa",
+   "note": "The grounds have \"endemic to Australia… along rivers and […] north, and \"all the way […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feral cats, red foxes, goannas and rodents may prey on adults and young, as may native birds such as crows, ravens and butcherbirds.",
+   "key_sha256": "6900097a1772b97141acaa8ee0eccb8a7ce92b1a9dd3a2178827fbb5fc08cd4b",
+   "note": "The ground has \"Adults and their […]… butcherbird species… crows and ravens\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a fire it retreats to cover that resists burning.",
+   "key_sha256": "590f5cd95cf6199a961c4e2361cc217f75414e561b3fdadd6b199db41c7780e0",
+   "note": "The ground has \"will retreat to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male picks petals, and sometimes seeds, that are red, and holds them out to another bird.",
+   "key_sha256": "c4d73ce836a316c9b422928e443828a8588612149b2be4ac28e72d5c394e1fdd",
+   "note": "The ground has \"It also picks […]\", where \"it\" refers back to the male in the preceding sentence.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s1",
+    "wp:Courtship_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nine times in ten a female is shown them, which seems to be courtship; otherwise another male is, seemingly as aggression.",
+   "key_sha256": "0a4ee727bf642634b603c97379b4a896645ebd27257ccad44b2bd382c1b9476c",
+   "note": "The ground has \"Ninety percent of […]\" and \"remaining ten percent… to another male […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s5",
+    "wp:Courtship_and_breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To distract a predator from a nest with young, a grown bird may do the “rodent-run”: it runs fast, head and tail low, wings out, feathers fluffed, calling in alarm.",
+   "key_sha256": "00006a91e44ea51e465dbc7463946acacd7b9b67d7182935db5518422f40c3d8",
+   "note": "The grounds say \"Both the male […]\", with head, neck and tail lowered, wings out, feathers fluffed, running rapidly and giving a continuous alarm call. The line keeps the \"may\" and only leaves out the neck.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once a male has paired, his bill grows darker within three weeks.",
+   "key_sha256": "a29dce145ddbff4bbf52844d180b494eae10c2af1fbfa1b4c698f9affeab3bbf",
+   "note": "The line matches \"After the male […].\"",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham described it in 1801 as Muscicapa melanocephala, a black-headed flycatcher, naming his bird, a male in part moult, for its black head.",
+   "key_sha256": "d0e62cd06b21b31e28e266029bc549860b18bc529f0c7ba3c8b9213e3df8c171",
+   "note": "The grounds say Latham described it in 1801 \"as […])\", from \"a male in […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book heads its account “Black-headed Wren”, and also gives the name “Scarlet-backed Warbler”, citing Lewin.",
+   "key_sha256": "2bf5c087e3cb2ccec7c4aca8cd8ce9258dd677351f0bc4eb2fe7b553c23dc702",
+   "note": "Gould's 1848 Birds of Australia vol. 3 heads the account \"MALURUS MELANOCEPHALUS... Black-headed Wren\" and gives \"Scarlet-backed Warbler, Lewin, Birds of New Holl.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no kin of the true wrens; its family is the Australasian wrens, Maluridae.",
+   "key_sha256": "dd2951838e244b2ff609ef7a38e94fd7f80e6e3e9377ec05172588c79fb64f79",
+   "note": "The grounds say \"unrelated to the […]\" and place it \"in the Australasian […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of its two subspecies, the northern is short-tailed with a redder back; the eastern has an orange back and a longer tail.",
+   "key_sha256": "a391ac43233f13d145d6f2fcface5f6d9ffa6ebd3a72d21aa3f12d74f5c25ece",
+   "note": "The grounds say the nominate form of eastern Australia […]\".",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Red-backed fairywren”, the revision of 5 December 2026: no sentence, list, table, caption or box gives one. John Gould, The Birds of Australia, vol. 3, 1848: none in the heading and the eleven passages held. Wikidata, item Q420379, as it stood on 14 November 2026: none.",
+   "key_sha256": "06d8f8b675cd33f0d869b7e33b412d08181eb387149d8e27d9cbdfd37edd1350",
+   "note": "The article gives only a length (11.5 cm), a weight, the tail (6 cm), the bill, nest sizes and egg sizes; no wingspan stands in any sentence, list, caption or box. Wikidata has no P2050, and the book has the heading plus eleven passages, none with a wingspan."
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "fe217959852fe6a00ac02e9a163161fb9f735a8a6cc4c7a108afadde99b83aff",
+   "note": "The page word is \"insects\" and the picture is a scarab beetle, judged a \"stand-in\". The article says it \"mainly eats insects\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat”, and the map does not draw it: a belief the writer was led to, not a place he had seen the bird from.",
+   "key_sha256": "af662759faabd91c799e810efa14da8aa2b1c603b3d7a9f48f6599429dd72fd2",
+   "note": "Gould writes \"I am consequently led to believe that the south-eastern portion of Australia is its peculiar and limited habitat\". This is an inference from his never having seen it outside New South Wales, so the note's reason holds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valleys under the Liverpool range”, and the map does not draw it: valleys told by a range of mountains, not a land.",
+   "key_sha256": "9ec219c068eb767e2c6f0ef3fc61a78013bcf4b7454cf53e30db52d4eceece3f",
+   "note": "The words are \"in the valleys under the Liverpool range\": valleys placed by a mountain range, not a land of the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; Queensland, whole, for a sentence of Wikipedia’s on nests in its southeast. Australia is not filled as a whole: the book’s one state stands, and one sentence adds another. Western Australia is not filled: a sentence names only its north, as one end of the range. The book’s “south-eastern portion of Australia”, its writer’s belief, and “the Liverpool range” are not drawn.",
+   "key_sha256": "b7eb2db6aafb9ee00941230a3919a169c7ff55affb49370566411f8a3f046914",
+   "note": "The note matches the map and its grounds. The book names New South Wales; the nest sentence names \"southeast Queensland\"; \"Cape Keraudren in […]\" is given as one end of the range. The book's \"I am consequently led to believe … south-eastern portion of Australia\" and \"the valleys under the Liverpool range\" are listed as not drawn.",
+   "rests_on": [
+    "habits1",
+    "wp:Courtship_and_breeding/p3/s4",
+    "habits1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5144182a4a12b7a5104e7c6367f62541dd360bd63e246684fc310242a12b0a5",
+   "note": "Gould writes \"I have never seen the Black-headed Wren from any other locality than New South Wales\", which says the bird is found there. That carries \"Lives\" for New South Wales; that he may have seen only a part of the state is no fault under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeast Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ab5583d1cc579fb40633cde117473915634fb3109ccf7360228906818cc019f5",
+   "note": "The sentence speaks of nest sizes: \"Nests examined in […]\". It names the place only in passing and does not state that the bird lives there. It also covers only the southeast, while the whole state is filled.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s red back",
+   "key_sha256": "f546bc3fefc63c5f0f02d0752f332703979403217d971f885f7be749e185430e",
+   "note": "The grounds stress the male's \"brightly coloured red […] \"striking red back\". Gould has it display \"its richly-coloured back\", and the article has the puffball display of the red back feathers. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "voice2",
+    "H:s",
+    "habits1",
+    "wp:Courtship_and_breeding/p1/s1",
+    "wp:Courtship_and_breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "105342d9dcdab99663b6507585f4cf2a36a7c5325c9c91e854ffca4ac658d29b",
+   "note": "The figure is \"three to four\", from \"in clutches of […]\"; the name fits it.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book calls the bird “a local species”. The south-east of Australia, its writer’s belief, and the valleys under the Liverpool range are not drawn.",
+   "key_sha256": "93e841b6c77b0e0c9b8cca6a18b400d8e41ffcae325726c3beb93cc47abb86db",
+   "note": "Gould says \"I have never seen the Black-headed Wren from any other locality than New South Wales\", which carries Lives for the whole state, and he does call it \"a local species\". The map grounds list the south-eastern portion, his belief and \"the valleys under the Liverpool range\" as named but not drawn.",
+   "rests_on": [
+    "habits1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; Queensland, whole, for a sentence of Wikipedia’s that puts a hybrid zone of the bird’s forms in its north. Australia is not filled as a whole: the book’s one state stands, and one sentence adds another. Western Australia is not filled: a sentence names only its north, as one end of the range. The book’s “south-eastern portion of Australia”, its writer’s belief, and “the Liverpool range” are not drawn.",
+   "key_sha256": "9f7667206ae9e963f6010102666b2004a3c4f488d5d12bd0e2778d058d98aa72",
+   "note": "Each part matches the grounds: NSW from the 1848 book, and Queensland from the sentence on \"a broad hybrid […]\". The range sentence names only \"northern Western Australia\" as its start (\"from Cape Keraudren\"), and the map grounds list the south-eastern portion and Liverpool range as not drawn. The note accurately says why Queensland is filled; whether that fill is right is judged under map-2.",
+   "rests_on": [
+    "habits1",
+    "wp:Subspecies/p1/s1",
+    "habits1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "96d1e7406649a364406d7409c5a593f06356abcdf0aa4f6095c4d3ded9f2ed08",
+   "note": "The sentence is about classification and names North Queensland as the place of \"a broad hybrid zone\" from which pyrrhonotus comes. It does not plainly say the bird lives there, so it may be a mention in passing. No rule in the grounds lets a part named by Wikipedia fill the whole land as a book's part does.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the book calls the bird “a local species”. The south-east of Australia, its writer’s belief, and the valleys under the Liverpool range are not drawn.",
+   "key_sha256": "ea176092505161e94a467fb3a9568b814c3365117ffd36809688c37da22f2503",
+   "note": "The book says \"It is a local species\", and the map's rule lists Lives: New South Wales. It also lists the \"south-eastern portion of Australia\" belief and \"the valleys under the Liverpool range\" as named in the book, not drawn, as the line says.",
+   "rests_on": [
+    "habits1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Malurus melanocephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1848 and shows New South Wales alone: one end of the range that the line below describes. Australia is not filled as a whole: the book’s one state stands, and the line below gives the bird the north and the east coast. Western Australia is not filled: a sentence names only its north, as one end of the range. The book’s “south-eastern portion of Australia”, its writer’s belief, and “the Liverpool range” are not drawn.",
+   "key_sha256": "6fe1c9ec4289cdc18b879704f69ac723d103107a4d79313c6bc23dff9580a0b7",
+   "note": "The map rests on Gould's 1848 book and fills only New South Wales. The Wikipedia line runs \"from Cape Keraudren […]\" across the north and \"down the east coast ... to the Hunter […]\", so New South Wales is one end, Western Australia is named only for its north, and the book's belief and \"the valleys under the Liverpool range\" stand among the things not drawn.",
+   "rests_on": [
+    "habits1",
+    "habits1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

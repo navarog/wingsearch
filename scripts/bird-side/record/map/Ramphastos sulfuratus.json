@@ -1,0 +1,18 @@
+{
+ "bird": "Ramphastos sulfuratus",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "the southern provinces of Mexico",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "brought to this country from Jamaica, where it was in all probability received from the adjacent continent",
+   "why": "the passage says only that one bird was brought from Jamaica, where it had probably been received from the mainland: not a place where the bird lives; “the adjacent continent” is no name of a land",
+   "fact": "nd1"
+  }
+ ]
+}

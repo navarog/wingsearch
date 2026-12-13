@@ -1,0 +1,754 @@
+{
+ "bird": "Sylvia curruca",
+ "slug": "lesser-whitethroat",
+ "name": "Lesser Whitethroat",
+ "sources": {
+  "wikipedia": "Lesser_whitethroat",
+  "wikidata": "Q110257504"
+ },
+ "why": [
+  "The article’s opening tells the bird by its look, and the one mark in it that a child can spot is the darker patch across the eyes, which the article likens to a bandit’s mask. So the lead is the mask, with the two things that tell this bird from the common whitethroat and the likeness of male and female.",
+  "The article is short (30 sentences, most of them on the bird’s kin), so the 1899 book carries much of the page: the measures on the ruler, the nest and the eggs, the song as it was written down then, the months of coming and going, and the map. The page has no picture, because the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bandit mask",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A small bird with a grey back, a white throat and whitish underparts. Its head is grey too, and a darker patch lies across the eyes like a bandit’s mask.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Next to the common whitethroat it is a little smaller. That bird has chestnut wings and a head and face of one even colour; this one has neither.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female are almost identical to look at. In many other sylviid warblers they are not.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of a grown male",
+        "stat": {
+         "id": "len",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "His wing, to the longest primary’s tip",
+        "stat": {
+         "id": "wing",
+         "number": "number2"
+        }
+       },
+       {
+        "label": "Wings spread",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "wd": "P2050"
+        }
+       }
+      ],
+      "note": "The first two are an 1899 book’s measures of a grown male; the third is Wikidata’s figure."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book describes a grown male: the crown smoke-grey, the back brownish-grey, and the underparts white with a faint rosy tinge that fades into buff on the flanks.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The bill is blackish, the legs are short, stout and slate-coloured, and the iris of the eye is white, the book goes on.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The same book says the wing has none of the rufous, or reddish, edgings that are so easy to see on the larger species.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in fairly open country and on farmed land that has big bushes to nest in and some trees.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book finds its nest often in brambles or in small bushes.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s1",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is an 1899 book’s word; “berries” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater, as most “warblers” are, and it will take soft fruit as well, berries among it.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book gives its food as insects and their larvae, with fruit when it is in season.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "3 to 7 eggs",
+        "on": [
+         "wp:lead/p3/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "5–6 eggs",
+         "to": "5–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest goes into a low shrub or into brambles.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book calls the nest a shallow structure of dried grasses, lined with hair.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid in May, says an 1899 book: creamy-white, blotched with brown, and with grey under-spots.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its song, and when it comes and goes",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is a fast, rattling run of calls that sound like tet or che. The common whitethroat’s song is a scolding one, and quite different.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book says the male’s song has been written down as “sip, sip, sip”, is often heard in sultry weather, and goes on very late into the summer.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "The alarm note, in the same book, is “check, check”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "trav1",
+      "say": "An 1899 book has it reach England at about the same time as its congener (a bird of the same genus), or a trifle later. It generally leaves in the latter part of September.",
+      "on": [
+       "range1",
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "trav1b",
+      "say": "By way of exception, the book says, birds have been caught as late as November.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "it is found in summer over the greater part of temperate Europe",
+       "to": "it is found in summer over the greater part of temperate Europe"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "range3",
+       "from": "In Scandinavia the Lesser Whitethroat breeds up to about 65°",
+       "to": "In Scandinavia the Lesser Whitethroat breeds up to about 65°"
+      },
+      "why": {
+       "id": "map6w",
+       "say": "the book has the bird breed in Scandinavia, up to about 65°; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+       "on": [
+        "range3"
+       ]
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "it arrives in England",
+       "to": "it arrives in England"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nest1",
+       "from": "it nests in Somerset and Devon",
+       "to": "it nests in Somerset and Devon"
+      }
+     },
+     {
+      "area": "sub-northern-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "range6",
+       "from": "Northern and Central Africa",
+       "to": "Northern and Central Africa"
+      }
+     },
+     {
+      "area": "IRN",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range6",
+       "from": "Persia",
+       "to": "Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range6",
+       "from": "Central Africa",
+       "to": "Central Africa"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range6",
+       "from": "Arabia",
+       "to": "Arabia"
+      },
+      "why": "an old name for a whole peninsula, not the name of one area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range6",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the book’s Palestine is an old region, not one area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "in Transylvania",
+       "to": "in Transylvania"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "I recently saw an individual in the Western Pyrenees",
+       "to": "about Valencia and Murcia"
+      },
+      "why": "one bird seen in a range of mountains, a few in winter to one side of a town, and birds on migration about two more places; no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest1",
+       "from": "it only visits Cornwall on migration",
+       "to": "it only visits Cornwall on migration"
+      },
+      "why": "the book has the bird there only on migration, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest3",
+       "from": "to the northern counties and in the outlying islands it is at most a rare visitor",
+       "to": "to the northern counties and in the outlying islands it is at most a rare visitor"
+      },
+      "why": "the book has it there as a rare visitor at most, and names no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says less: the greater part of temperate Europe, with the bird rare in the south-west. England is listed under “Breeds” for the book’s words “it arrives in England”; the book also says that it nests in Somerset and Devon and only visits Cornwall on migration. For the book’s “Scandinavia”, where it has the bird breed up to about 65°, Norway (its main part) and Sweden stand under “Breeds”, by a ruling of the map’s owner. “About this map” lists what the book names and the map does not draw: Arabia and Palestine among the rest.",
+    "on": [
+     "range3",
+     "range4",
+     "range1",
+     "nest1",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IND",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "India"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899; India is added for a sentence of Wikipedia’s. Norway and Sweden stand under “Breeds” for the book’s “Scandinavia”; the rest of Europe is filled for the book’s summer range. For the winter the book names Northern Africa, which is filled; the second line below puts the African winter to the south of the Sahara and names Arabia: no area is filled for those words. Europe’s south-west, which the first line below leaves out, lies inside the filled Europe.",
+    "of": [
+     "map1",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "map6"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the temperate parts of Europe, though not in the south-west, and in the west and the middle of the Palearctic region.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a strong migrant. Winter finds it in India, in Arabia, and in Africa just to the south of the Sahara.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book on British birds calls it tolerably abundant in the southern, eastern and midland counties, and rarer in the west.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In Scotland, it says, the bird was seldom met with in one county and better known in part of another; to the northern counties and the outlying islands it was at most a rare visitor.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is common, and it is widespread.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Going by their names, people commonly assumed that this bird and the common whitethroat were closely related. Scientists who studied the question have known for quite some time that the two are not particularly close.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Two other birds are its closest kin: one is Hume’s whitethroat, the other is known as the small whitethroat.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The idea was put forward that the last ice age split the two whitethroats: their ancestor was forced into two pockets of Europe, one south-east and one south-west, and when the ice sheets drew back the two supposedly no longer knew each other as one species.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It rather appears that this bird’s group parted from its closest living relatives longer ago than was assumed, and that what parted them was not ice piling up in Europe but the Arabian region turning dry.",
+      "on": [
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its liking for hazel and thorn hedges earned it a name in Lancashire, an 1899 book says: the “Hazel-Linnet”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it formally in 1758, in his Systema Naturae (the tenth edition). He named it Motacilla curruca.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word curruca is Latin. The Roman poet Juvenal mentions a bird of that name, and it has not been identified.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Conrad Gessner, a naturalist from Switzerland, had used the word for this bird in 1555.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Lesser Whitethroat”. As that name implies, it says, this is a smaller bird than its congener.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A bird that spent a winter at a bird observatory in Sweden differed in its mtDNA from every known form of the group.",
+   "on": [
+    "wp:Taxonomy/p7/s1"
+   ],
+   "why": "needs mtDNA and the forms of the group explained; not for a child of ten"
+  },
+  {
+   "say": "Six subspecies are accepted today, and across Central Europe and Asia one shades into the next.",
+   "on": [
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "needs “subspecies” explained, and the sentence ends in a list that this page does not cite"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place his bird came from; in 1909 Ernst Hartert narrowed that to Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a point of naming practice, not a place of the bird; Its names has three tiles on the name itself"
+  },
+  {
+   "say": "The group it belongs to has been divided into three species, and a fourth may be distinct too.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the first fun fact already names its two nearest kin; more would need “species complex” explained"
+  },
+  {
+   "say": "Its nearest kin seem more related to a set of birds that look quite unlike them, found from the south of the group’s range into Africa.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "a list of other birds; the second fun fact tells what follows from it"
+  },
+  {
+   "say": "An 1899 book measures the eggs at ·65 by ·5 of an inch.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a measure in decimals of an inch that the passage holds only inside a quotation; the line on the eggs keeps to colour and month"
+  },
+  {
+   "say": "An 1899 book: the outer tail feathers are greyish brown with white outer webs.",
+   "on": [
+    "size2"
+   ],
+   "why": "the look has three lines already"
+  },
+  {
+   "say": "An 1899 book: a well-known summer visitor to Cheshire and Lancashire, generally distributed in Yorkshire, local in the Lake district, very rare in Durham.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "a list of English counties; the line on Britain keeps to the book’s summary"
+  },
+  {
+   "say": "An 1899 book: it breeds regularly in Brecon, and its nest has been taken near Cardigan Bay.",
+   "on": [
+    "nest1"
+   ],
+   "why": "two places in Wales that the map’s set does not have; left out for length"
+  },
+  {
+   "say": "An 1899 book: very local in Italy, more abundant eastward, and in Transylvania far more numerous than its relative.",
+   "on": [
+    "range5"
+   ],
+   "why": "left out for length; Transylvania is listed in the box of the map as not drawn"
+  },
+  {
+   "say": "An 1899 book gives the winter lands of its typical bird as Northern and Central Africa, Arabia, Palestine and Persia.",
+   "on": [
+    "range6"
+   ],
+   "why": "the legend and the box of the map show each of these words already"
+  },
+  {
+   "say": "An 1899 book finds it decidedly less widely spread in the British Islands than its congener.",
+   "on": [
+    "range1"
+   ],
+   "why": "a comparison with another bird of 1899; Conservation keeps to what the article says of today"
+  },
+  {
+   "say": "Wikidata gives its daily rhythm as diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, and the word is no word for a child of ten"
+  },
+  {
+   "say": "It is a small perching bird, a warbler of the Old World.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead says small, and “Old World” and “passerine” would both need explaining"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Lesser whitethroat”, the revision of 18 November 2026: nothing in it gives a weight. Wikidata, item Q110257504, as it stood on 21 November 2026: no mass. Saunders, 1899, pp. 43–44: none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Lesser whitethroat”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q110257504, as it stood on 21 November 2026: nothing on either beside the status. Saunders, 1899, pp. 43–44: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The length: the article gives none. The ruler shows the 1899 book’s grown male (5·25 inches, 13.3 cm) and his wing to the tip of the longest primary (2·6 inches, 6.6 cm), which is one wing and not the spread of both.",
+  "The wingspan: the article gives none. Wikidata’s 18 cm (its reference is a page of the British Trust for Ornithology’s BirdFacts, given as a link) stands on the ruler as Wikidata’s; the card prints 18 too, and only the card’s nest is shown.",
+  "The clutch: Wikipedia has 3 to 7 eggs, the 1899 book “5–6 eggs”, which lies inside it; both are shown. Wikidata’s “litter size” is 4.6, by its look a mean, and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 11 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "The song: the article writes its notes as tet or che, the 1899 book as sip, sip, sip. Both are told, each as its source’s.",
+  "The winter lands: the article has India, Arabia and the part of Africa that begins where the Sahara ends in the south; the 1899 book has Northern and Central Africa, Arabia, Palestine and Persia. The second range line tells the article’s; the map shows the book’s Northern Africa and Persia and the article’s India, and the line under the map says where they differ.",
+  "The map, Europe: the book’s words are “the greater part of temperate Europe”, with the bird rare in the south-west. By the rule of names the continent is filled whole, as “Lives” (the book says “found in summer”, not that it nests all over). Iceland, the Faroe Islands, the far north and the south-west lie inside the fill; the line under the legend and the line under the map say so of the south-west, which both sources leave out, and of the rest they say nothing, since neither source names those lands. The table of 7 Dec 2026 has a row for “Throughout Europe … abundant in summer” (Europe); these words are near it and not the same.",
+  "The map, Scandinavia: the table of 7 Dec 2026 draws the word as Norway’s main part and Sweden, and the page drew it so in round 601, as “Breeds”, for the book’s words on breeding there up to about 65°. The second reader, who is given the rule of names and not the ruling (the build’s list of ruled words does not hold the word and is frozen), read both areas false. So the fill came out and the book’s words are listed as not drawn; Norway and Sweden stay inside the filled Europe as “Lives”. No sentence of the article names either as a place of the bird outright, so nothing is filled from a sentence in their stead. The requests file and the hand-back ask that the list gain the word.",
+  "The map, England: filled as “Breeds” for the book’s arrival in England, with the legend’s word resting on its nesting in Somerset and Devon. Cornwall, where the book has it only on migration, and the counties of the north lie inside the fill. Scotland and Wales are not drawn apart: the book’s Scotland is a few counties and a rare visitor further north, its Wales two places the set does not have.",
+  "The map, Africa: the set has an area named “Northern Africa”, and the book says the bird winters in “Northern and Central Africa”; filled by the rule of names as “Winters”. “Central Africa” is not drawn (the set’s “Middle Africa” is another name and reaches far south). The article puts the African winter south of the Sahara, so the fill lies north of what the article says; the line under the map says so. Ruling 2 of 7 Dec 2026 (a far land that only an old book names) was not applied: Africa is a continent the article names for the winter.",
+  "The map, Arabia: both the book and the article name it as a winter land. No area of the set has the name, and the peninsula holds seven of the set’s countries; it is listed as not drawn. Persia is drawn as Iran, an older name of the same land; Palestine is not drawn (ruled on 7 Dec 2026).",
+  "The map, Persia and ruling C of 7 Dec 2026: one sentence of the article says that Hume’s whitethroat has been divided from this bird, and a list of forms in the article, which this page does not cite, gives Iran in that form’s range while still counting the form among this bird’s subspecies. The book’s words are about what it calls its typical bird in winter, not about the birds that nest in Persia, and no sentence of the article says that the bird of Iran is counted apart. So the ruling was not applied and the fill stands; it is put to the builder as a decision.",
+  "The map, India: filled as “Winters” for the article’s sentence that names it outright (clause “named”; the “south” that stands before it in the sentence is said of the Sahara). Sweden is not filled for the article: one sentence names it for where the first described bird came from, another for a single wintering bird.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so status_read is empty; the article’s box, which this page does not cite, names the same status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the “litter size” with a fraction, and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "“Palearctic” in the first range line and “sylviid” in the lead are the article’s words; the page cannot explain either from its sources and keeps them as names.",
+  "“Congener” is the 1899 book’s word; the page glosses it once as a bird of the same genus. The book does not name that bird in the passages held.",
+  "Food pictures: “insects” under the beetle (a stand-in) and “berries” under the raspberry are pairs a reader has held. The book’s larvae and fruit are told in a line.",
+  "The lead: the mask is taken as what the bird is known for; that it is the smaller of two whitethroats stands in the lead’s second line and under Its names.",
+  "The line under the legend was worded three times. A reader would not have it say that England’s “Breeds” rests on the nesting in Somerset and Devon, because the legend as that reader is given it shows only the words of the fill; the line now says what is listed and what the book says, and gives no reason.",
+  "Length: 60 statements and about 1,120 words on the face. The map takes 15 of the statements (four fills of the book with one ground of a legend’s word, eight entries of places not drawn, the line under the legend, one place from a sentence), and the Range about 400 words with its legend and its two lines. Fourteen further facts stand under candidates.",
+  "The fill that a row of the table of 7 Dec 2026 carries stands again, with a ground line that names the ruling: Norway (main part) and Sweden, under “Breeds”, for the book’s “Scandinavia”. The small line on the sitting female went out to keep the page at 60 statements."
+ ]
+}

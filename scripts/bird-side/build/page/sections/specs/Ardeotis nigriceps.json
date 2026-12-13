@@ -1,0 +1,878 @@
+{
+ "bird": "Ardeotis nigriceps",
+ "slug": "great-indian-bustard",
+ "name": "Great Indian Bustard",
+ "sources": {
+  "wikipedia": "Great_Indian_bustard",
+  "wikidata": "Q864359"
+ },
+ "why": [
+  "The lead is the bird’s weight: Wikipedia counts it with the heaviest birds that fly, and the 1831 book calls it one of the largest of its genus. The page has no picture: the book’s account has no figure among its text.",
+  "Where the sources give numbers they are drawn: the two estimates of the birds left, 2011 against 2018, stand on one ruler under Conservation, and the share of the old range that is lost stands under Range. The map is filled from Wikipedia’s sentences alone, state by state, because the 1831 book names a range of mountains and a country that no area of the map’s set has."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A heavyweight that flies",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the birds that can fly, this is one of the heaviest. It is big, holds its body level and stands on long, bare legs.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall it stands",
+       "stat": {
+        "id": "tall",
+        "fig": "1",
+        "unit": "m",
+        "as": "about 1 m",
+        "on": [
+         "wp:Description/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Among the bustards, only the great bustard and the Kori bustard are bigger. Where it is native, no other land bird is as large.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1831 book calls it a magnificent bird, one of the largest and finest of its genus.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "You cannot mistake it: a black cap stands out against its pale neck and head. The brownish body carries a black patch with white spots.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The male’s colour is a deep, sandy buff, and in the breeding season he wears a black band across the breast.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The female is smaller, by nearly one third, an 1831 book says. The white of her neck and head is not pure, and her breast band is only a trace, is broken, or is missing.",
+      "on": [
+       "wp:Description/p1/s6",
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "An 1831 book describes it: top of the head and crest jet black, neck white, rich brown above with small zigzag bars of black, and a large black band across the chest.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "len1",
+      "say": "An 1831 book gives the body’s length in Latin, from bill tip to tail tip. It comes to four feet:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "len1q",
+      "word": "size1",
+      "from": "ped. 4",
+      "to": "ped. 4"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in dry and half-dry grassland, in open country with thorny scrub, and in tall grass with fields here and there.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "It keeps away from irrigated land.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "An 1831 book has it from an observer’s accounts that the species lives in flocks of many birds, in wide and open country.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a snake for “reptiles”. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals. Insects are what it likes best, beetles among them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Grass seeds, berries, rodents and reptiles are on its menu too. The bustards of Rajasthan also hunt Indian spiny-tailed lizards.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "On farmland it takes crops such as millets, the pods of legumes and groundnuts that lie uncovered.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single egg",
+        "on": [
+         "wp:Behaviour_and_ecology/p4/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is only a scrape on the ground, with no lining.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1831 book says it appears to sit on its egg on the naked earth; the egg is oval and olive brown, with dim spots of a darker shade.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The female alone sits on the egg and cares for the young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s8"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "She may fly in zigzags with dangling legs, a show meant to distract.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "It breeds in the months from March to September.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To court a female, the male blows up a pouch in his throat until a big, wobbly bag seems to hang from his neck.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1831 book notes that the male has a throat pouch.",
+      "on": [
+       "look3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far his booming call may be heard",
+       "stat": {
+        "id": "call",
+        "fig": "500",
+        "unit": "m",
+        "as": "nearly 500m",
+        "on": [
+         "wp:Behaviour_and_ecology/p4/s6"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the breeding season it keeps to itself. In winter it gathers in small flocks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Males fighting over territory may strut side by side, leap at one another legs first, and come down to lock the rival’s head under their neck.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "IN-GJ",
+      "IN-KA",
+      "IN-MP",
+      "IN-MH",
+      "IN-RJ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "Rajasthan",
+      "to": "Gujarat"
+     }
+    },
+    {
+     "area": "IN-AP",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Andhra Pradesh"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "eastern Pakistan"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Pakistan is filled whole, though its sentence names only the east. Andhra Pradesh is filled whole for a sentence that speaks of isolated pockets there.",
+    "on": [
+     "wp:Distribution_and_habitat/p3/s3",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Six states of India are filled whole, though the bird is left only in scattered pockets of them (first line below); India itself is not filled whole. Pakistan is filled whole for its east, named among the chief breeding grounds. The 1831 book’s high lands of the Himalaya and country of the Mahrattas are not drawn.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It used to be found widely across Pakistan and India. Today it is left only in scattered pockets, in Rajasthan, Gujarat, Maharashtra, Madhya Pradesh, Karnataka and Andhra Pradesh.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of its old range it is gone from",
+       "stat": {
+        "id": "gone",
+        "fig": "90",
+        "unit": "%",
+        "as": "90%",
+        "on": [
+         "wp:Threats/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1831 book had its specimen from the high lands of the Himalaya, and says Lieutenant-Colonel Sykes saw the bird in plenty in “the country of the Mahrattas”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Since 2011 the Red List has counted it as Critically Endangered.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated in 2011",
+        "stat": {
+         "id": "pop-2011",
+         "fig": "250",
+         "unit": "birds",
+         "as": "an estimated 250 individuals",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Estimated in 2018: as few as",
+        "other": true,
+        "stat": {
+         "id": "pop-2018",
+         "fig": "150",
+         "unit": "birds",
+         "as": "as few as 150 individuals",
+         "on": [
+          "wp:lead/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Hunting and the loss of its habitat are the main threats. In the past people hunted it heavily, for its meat and for sport.",
+      "on": [
+       "wp:Threats/p1/s3",
+       "wp:Threats/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Today, roads and power lines in the desert are a threat too: they lead to deaths by collision.",
+      "on": [
+       "wp:Threats/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Indian law protects it: the Wild Life (Protection) Act of 1972.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Nine chicks were successfully incubated in 2020, a world record. Two breeding centres saw eight chicks hatch in March and April of 2025.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This bustard was once a candidate to be India’s national bird, strongly backed by the Indian bird expert Salim Ali.",
+      "on": [
+       "wp:In_culture/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It lost to the Indian peafowl; at least one reason was the risk of a misspelling.",
+      "on": [
+       "wp:In_culture/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is said that a hen in danger carries her young chicks under a wing.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Hunters found this wary bird hard to get near: they had to stalk it with care, sometimes with covered bullock carts.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Then came the Jeep, and chasing the birds down in their open, half-desert home became extremely easy.",
+      "on": [
+       "wp:In_culture/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In parts of Maharashtra it is called hoom, a name that comes from its low, booming call.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Some other regions call it Gaganbher or Gurayin, because others of its calls resemble thunder or a tiger’s roar.",
+      "on": [
+       "wp:In_culture/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1831 book heads its account Otis nigriceps; today’s scientific name is Ardeotis nigriceps. The bird is also called the Indian bustard.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The insects it prefers are mainly Orthoptera; the beetles it takes include Mylabris species.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ],
+   "why": "the article gives only the scientific names, which the page cannot explain from its sources"
+  },
+  {
+   "say": "The berries it eats are largely of two genera, Ziziphus and Eruca.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "scientific names again; the line on its food keeps to berries"
+  },
+  {
+   "say": "Where there is water it drinks, and sometimes it sits down to do so.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "Dust baths are often recorded of young birds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "A male mates with more than one female, and the way the birds pair is thought to be a lek whose males stand far apart.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ],
+   "why": "needs words a child of ten does not know (polygamous, lek)"
+  },
+  {
+   "say": "It moves about locally, in ways that are poorly known; the flocks scatter once the monsoon is over.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A displaying male holds his tail cocked up over his body and shows his fluffy white feathers.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s4",
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "the page ran long; the line on the display keeps to the throat pouch"
+  },
+  {
+   "say": "Other animals are a danger to the eggs and may destroy them, hoofed animals and crows above all.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s9"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "In India it was once a common bird of shrubland and dry grassland.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long; the first line of the range says that it used to be found widely"
+  },
+  {
+   "say": "Its chief known breeding grounds are the centre and west of India and the east of Pakistan.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the page ran long; the legend shows the states, and the line under the map says why Pakistan is filled"
+  },
+  {
+   "say": "In the past it was found in twelve states of India.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "a list of states; the figure of 90 % says how much of the old range is lost"
+  },
+  {
+   "say": "A survey of September 2013 found a few birds in the Cholistan Desert of Pakistan, and some populations move into Pakistan, where they are hunted hard.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Threats/p1/s8"
+   ],
+   "why": "one survey and one desert; the line on the breeding grounds names the east of Pakistan"
+  },
+  {
+   "say": "Some still live in a national park in the desert close to Jaisalmer and on grasslands by the coast of Kutch; several sanctuaries are named for it.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "a list of parks and districts, none of them an area of the map; the states stand in the legend"
+  },
+  {
+   "say": "In parts of Rajasthan canals brought water and farming to the dry land, and the bird disappeared from there.",
+   "on": [
+    "wp:Threats/p1/s5",
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long; Habitat says that it keeps away from irrigated land"
+  },
+  {
+   "say": "Fields of solar panels planned for desert and grassland are one more threat to its habitat.",
+   "on": [
+    "wp:Threats/p1/s7"
+   ],
+   "why": "a plan, said with “may”; Conservation has four tiles"
+  },
+  {
+   "say": "In 2013 the state of Rajasthan began “Project Great Indian Bustard”, which fences off breeding grounds.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the page ran long; the line on the chicks shows what the breeding work brought"
+  },
+  {
+   "say": "In 2024 a chick hatched after a female was given the sperm of a male that lived 200 km away.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "hard to tell a child of ten in one line"
+  },
+  {
+   "say": "A centre for releasing birds was opened at Naliya in Kutch in September 2026, and a male chick was confirmed there that October.",
+   "on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p3/s1"
+   ],
+   "why": "news of single events; the line on the chicks keeps to the two counts"
+  },
+  {
+   "say": "Sykes wrote that it was common in the Deccan, where one “gentleman” had killed a thousand of them; a later writer thought the number might be too high.",
+   "on": [
+    "wp:In_culture/p1/s4",
+    "wp:In_culture/p1/s5"
+   ],
+   "why": "a hunting tale that the article itself doubts; the 1831 book’s words on Sykes stand under the map"
+  },
+  {
+   "say": "An 1831 book says that in the country of the Mahrattas it was counted one of the greatest delicacies of the table; the article has British soldiers in India thinking it a delicacy too.",
+   "on": [
+    "range1",
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "the page ran long; Conservation says that it was hunted for its meat"
+  },
+  {
+   "say": "The emperor Babur praised the meat of a bird he called the Kharchal.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "the sentence does not say which bird the name means"
+  },
+  {
+   "say": "Bhil people are claimed to have caught females by lighting twigs round the nest.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "a claim, and a cruel one; not for this page"
+  },
+  {
+   "say": "In some parts of India’s north it is hookna, after its alarm call, a sharp bark.",
+   "on": [
+    "wp:In_culture/p3/s2"
+   ],
+   "why": "the page ran long; Its names keeps two of the names that come from calls"
+  },
+  {
+   "say": "A stop-motion film of 2026, The Godawan, tells the story of the species; over 5,200 pieces of pottery went into it.",
+   "on": [
+    "wp:In_culture/p5/s1",
+    "wp:In_culture/p5/s2"
+   ],
+   "why": "about a film, not about the bird"
+  },
+  {
+   "say": "Its genes vary little, which points to a fall in numbers tens of thousands of years ago.",
+   "on": [
+    "wp:Evolution/p1/s1",
+    "wp:Evolution/p1/s2"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "Very pale birds, nearly albino, have been reported.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "the look has four tiles already"
+  },
+  {
+   "say": "An 1831 book: the outer wing-coverts are black with a few white spots, the under side is white, the bill and legs are yellowish.",
+   "on": [
+    "look2"
+   ],
+   "why": "the book’s description on the face is long already"
+  },
+  {
+   "say": "An 1831 book says the male’s throat pouch is one that Otis tarda has too.",
+   "on": [
+    "look3"
+   ],
+   "why": "the book does not say which bird that name means; the page keeps to the pouch"
+  },
+  {
+   "say": "At one blackbuck sanctuary, plantations of eucalyptus that grew tall made the grassland beside them worse for bustards.",
+   "on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s2",
+    "wp:Threats/p2/s3"
+   ],
+   "why": "one place; Conservation has four tiles"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a box of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Great Indian bustard”, the revision of 5 December 2026: a box under the heading “Measurements”, in its section Description, has a row for the weight of the male and of the female; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Gould (the descriptions by N. A. Vigors), 1831, the bird’s account: no weight. Wikidata, item Q864359, revision 2538999165: one mass, 145 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Great Indian bustard”, the revision of 5 December 2026: no sentence, list, table or caption gives one; its box of measurements has a row “Wing” (614–762 mm for the male), the length of one wing and not the spread of both. Wikidata, item Q864359, revision 2538999165: no wingspan. Gould (the descriptions by N. A. Vigors), 1831, the bird’s account: the length of the body alone, in a line of Latin."
+  }
+ ],
+ "doubts": [
+  "The weight: the lead rests on the article’s sentence that counts the bird with the heaviest that fly. The article gives the weights themselves only in a box of measurements, which a page does not cite; so the lead has a height and no weight.",
+  "How many are left: the opening gives an estimate of 250 for 2011 and of as few as 150 for 2018; the part on threats gives perhaps fewer than 250 for 2008. The ruler shows the two of the opening, which stand in one sentence.",
+  "Where it lives today: one sentence names six states and speaks of isolated pockets (Andhra Pradesh is among the six); another names five states and leaves Andhra Pradesh out. The map fills the five for the plain sentence (clause “named”) and Andhra Pradesh for the other (clause “part”); the first line of the range gives the six names. A first wording of that line said “six Indian states” and that the pockets of Rajasthan are shared with Pakistan; a second reader doubted both (the words in brackets after Rajasthan may belong to the whole list), so the line now names the six and leaves the brackets out.",
+  "The map, Pakistan: filled whole as “Lives” for the sentence that names the east of Pakistan among the chief breeding grounds (clause “part”). The sentence speaks of breeding; the page draws “Lives” and not “Breeds”, because the same sentence names India only by its centre and west, and a map with Pakistan alone under “Breeds” would look as if the bird nested there and not in India.",
+  "The map, India: filled in six states and not whole, since the sentences name the states. The centre and west of India, named for breeding, are not drawn: the map’s set has regions called Central and West, but it groups the states in its own way (its Central holds Rajasthan, Uttar Pradesh and Uttarakhand), and a fill of them would mark states that the article gives only for the past.",
+  "The map, the book: the 1831 book names the high lands of the Himalaya (where its specimen came from) and the country of the Mahrattas. Neither is an area of the map’s set; both are told in the last line of the Range, and the line under the map says that they are not drawn. At first they stood in the box “About this map” as well, each with its reason; the build’s checker lets no box of a map that no book fills speak of a book, so those entries were taken out. A second reader asked whether the country of the Mahrattas is an older name of Maharashtra. The page does not take it so: the book names the country of a people and does not say that it is the land of today’s state. Maharashtra is filled all the same, for a sentence of the article.",
+  "The states the article gives only for the past (Punjab, Haryana, Uttar Pradesh, Chhattisgarh, Odisha, Tamil Nadu) are not filled, and no line of the page names them.",
+  "The size: the article gives the height twice, as about one metre. The 1831 book gives a length, from bill tip to tail tip, in Latin: “ped. 4”, read here as four feet. Height and length are two measures; the page shows both and converts nothing.",
+  "The female: the 1831 book says she resembles the male in plumage; the article says the white of her neck and head is not pure and her breast band is faint, broken or missing. The page gives the article’s account of her look and takes from the book only how much smaller she is.",
+  "The 1831 book has the flocks in open country from “this diligent and accomplished observer”. By the book’s other passage this is probably Sykes, but the passage does not name him; the page says “an observer”.",
+  "The 1831 book has the bird in flocks of many; the article has it alone in the breeding season and in small flocks in winter. Both stand on the page, each with its source.",
+  "The clutch: the article’s single egg stands on the face. Wikidata’s “litter size” of 1 (from a paper on clutch sizes) agrees and is not shown beside it.",
+  "Not used from Wikidata: the mass of 145 gram, which is marked as a birth weight; the incubation of 27 days, whose source is the Handbook of the Birds of the World, a work this site links and never copies; the range map image, which has no source of its own.",
+  "The status: Wikidata’s Critically Endangered is of the Red List’s edition 2021.3. The article gives the same status with a year, 2011, as the start of the listing; that stands as the status tile’s second line.",
+  "Orthoptera, Mylabris, Ziziphus and Eruca are named in the article without a plain word for them; the page leaves them out (candidates) and does not explain them from knowledge of its own. “Irrigated land” is kept as the article has it.",
+  "The lead is the weight and the size. That the bird is nearly lost is as well known; it stands under Conservation with its numbers.",
+  "Length: 57 statements (59 before the book’s two places were taken out of the map’s box) and 1,013 words on the face, 13 over the aim of 1,000; the map with its legend and its two lines takes 190 of them. The cuts made for length are among the candidates (the breeding grounds, the twelve states of the past, the hookna name, the eggs’ enemies)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "the same status as Wikidata’s (critically endangered); the sentence names no year"
+  },
+  {
+   "on": "wp:Threats/p1/s2",
+   "why": "no status: the sentence says how much of the old range is lost and gives an estimate of the birds for 2008"
+  },
+  {
+   "on": "wp:Behaviour_and_ecology/p4/s9",
+   "why": "no status: the sentence speaks of the eggs and of the animals that may destroy them"
+  },
+  {
+   "on": "wp:Threats/p1/s9",
+   "why": "the same status word, said of the bird in Pakistan; no other Red List status and no year"
+  }
+ ]
+}
