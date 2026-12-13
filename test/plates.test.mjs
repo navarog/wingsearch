@@ -324,6 +324,12 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // now another print, a file of Wikimedia Commons whose history lists one version; the file of the first import is
 // under "drop", and "again" says which print is the card's.
 //
+// A fourth was taken off on 13 Dec 2026: the Laughing Kookaburra (card 303), whose file of the first import was held back
+// because it was changed after the scan was made ("Cropped and colour-corrected from BHL original", in the field "Other
+// versions" of its page). The card's plate is now another print, plate 663 of the Planches enluminées, a file of Wikimedia
+// Commons whose history lists one version; the file of the first import is under "drop", and "again" says which print is
+// the card's.
+//
 // The hash was renewed in the same way for each: with the former line of each card that left put back in its place,
 // the 403 lines still give the first hash.
 //
@@ -336,7 +342,7 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
 189 190 192 194 195 196 197 200 201 202 203 205 206 207 209 212 215 216 217 218 221 224 225 229 231 234 236 239 240
 242 243 244 245 246 247 248 249 251 254 255 257 258 259 261 262 265 267 268 269 271 272 274 275 276 277 279 280 284
-286 287 291 297 298 300 302 303 308 309 310 311 314 318 319 320 324 327 328 333 334 336 339 341 347 348 349 350 351
+286 287 291 297 298 300 302 308 309 310 311 314 318 319 320 324 327 328 333 334 336 339 341 347 348 349 350 351
 353 357 358 359 360 362 363 364 365 366 367 368 369 370 371 373 374 375 376 377 378 379 380 382 383 384 386 387 388
 389 390 391 392 394 396 397 398 399 400 417 422 424 425 426 428 429 430 434 438 440 441 444 449 450 451 453 454 461
 463 464 467 471 472 473 474 475 476 480 482 486 487 488 489 492 493 494 496 497 502 503 504 506 507 509 510 511 512
@@ -344,8 +350,8 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = 'de81706887001b6e5ce8b10adbd2719fc387f89cdaa06c9e4e0bc7799e2a31f1'
-const FIRST_IMPORT_COUNTS = { plates: 400, good: 163, usable: 237, bytes: 12567906 }
+const FIRST_IMPORT_KEPT_SHA256 = '5210e43eb6c9778774517f1b321a45ba77d80072e0e0ee6cb4762e4fec1a59ca'
+const FIRST_IMPORT_COUNTS = { plates: 399, good: 162, usable: 237, bytes: 12539794 }
 // The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
 // the numbers of the list with them.
 const LEFT_THE_FIRST_IMPORT = [{
@@ -379,6 +385,22 @@ const LEFT_THE_FIRST_IMPORT = [{
         printedFaces: 'R',
         bytes: 32096,
         sha256: '14dc536cd6293c2fa9e89f0945613eedc3efb0dc5a1c35c6455a2c3969cfc152',
+    },
+}, {
+    id: '303',
+    after: '302',
+    kept: {
+        bird: 'Laughing Kookaburra',
+        scientific: 'Dacelo novaeguineae',
+        file: 'Dacelo gigantea (D. novaeguineae), Leach, 1815.jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:Dacelo_gigantea_(D._novaeguineae),_Leach,_1815.jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/1/12/Dacelo_gigantea_%28D._novaeguineae%29%2C_Leach%2C_1815.jpg',
+        grade: 'good',
+        speciesCheck: 'yes',
+        plateFaces: 'L',
+        printedFaces: 'L',
+        bytes: 28112,
+        sha256: '6fcf44a95272c85523aee6e675748fba77b3d84493e53ab5afc38e361e503800',
     },
 }, {
     id: '2032',
@@ -568,7 +590,8 @@ const CUT_ON_12_DECEMBER_CARDS_403_407_414_427 = ['403', '407', '414', '427']
 const CUT_ON_12_DECEMBER_CARDS_285_329_342 = ['285', '329', '342']
 // And the files that came into the pack on 13 Dec 2026, whose pictures were cut on 10 and 12 Dec 2026: they are held with the files found by the
 // bird's name, their file pages are of 9 and 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
-const CAME_ON_13_DECEMBER = ['457', '571']
+// One of them, the Laughing Kookaburra's (card 303), is the print that took the place of the card's file of the first import on that day.
+const CAME_ON_13_DECEMBER = ['303', '457', '571']
 // And the files whose pictures were cut by 12 Dec 2026: they are held with the files found by the bird's name, their
 // file pages are of 11 Dec 2026, and the rows the fetch table has of them are held one by one in the test of the typed numbers.
 const CUT_BY_12_DECEMBER_CARDS_39 = ['39']
@@ -866,7 +889,6 @@ const SAID_TO_BE_CHANGED = {
     113: ['light levels, colour balance', 'file history'],
     186: ['clean edges', 'file history'],
     302: ['I\'ve retouched the image a little.', 'file history'],
-    303: ['Cropped and colour-corrected from BHL original', 'Other versions'],
     309: ['Vlek verwijderd', 'file history'],
     318: ['colors and contrasts', 'file history'],
     322: ['higher resolution, color, brightness', 'file history'],
@@ -916,7 +938,7 @@ test('a file whose page says that it was changed after the scan was made is held
     // The words of one card in the record of another, other words than the page's, and the right words in the wrong place.
     assert.match(changedProblems(quoting(first, ...SAID_TO_BE_CHANGED[second]), without(first)).join('\n'), new RegExp(`^${first} .*"pageSays\\.changed" is not what the page says of the change`))
     assert.match(changedProblems(quoting(first, 'sharpened', 'file history'), without(first)).join('\n'), /"pageSays\.changed" is not what the page says of the change/)
-    assert.match(changedProblems(quoting('303', SAID_TO_BE_CHANGED[303][0], 'file history'), without('303')).join('\n'), /^303 .*"pageSays\.changed" is not what the page says of the change/)
+    assert.match(changedProblems(quoting(second, SAID_TO_BE_CHANGED[second][0], 'Other versions'), without(second)).join('\n'), new RegExp(`^${second} .*"pageSays\\.changed" is not what the page says of the change`))
     // A held line that quotes other words than the page's, and one for another reason, with nothing quoted.
     assert.match(changedProblems(unquoted, { ...heldThen, [first]: { ...heldThen[first], words: 'sharpened' } }).join('\n'), /is neither held back with those words nor does its record quote them/)
     assert.match(changedProblems(unquoted, { ...without(first), [first]: { bird: everything[first].bird, why: 'The cut loses the bird. For this test.', seen: 'for this test' } }).join('\n'),
@@ -4474,7 +4496,8 @@ test('where nothing says that a plate shows the female alone, the record says th
 // else, the author of the plate's book for one, is refused. Where the line could not be read for certain the record
 // quotes no line and has this note: the pieces of the line that each of two readers read for certain, which hold the
 // print's words for who did what and no name, and the words of the page that name the one the credit gives, with
-// what the page says that one is. Built on a made-up record: the one plate that needs it, card 303's, is held back.
+// what the page says that one is. Built on a made-up record. The file card 303 had from the first import needed the note and
+// was held back; since 13 Dec 2026 the card's plate is another print, whose maker's name both readings give.
 test('a credit names the one the plate prints as its maker, or says that the print\'s line could not be read for certain and whom the page names', needsPython, async () => {
     await onTheMadeUpPlate(async ({ tried, refused }) => {
         const run = await tried(withNote('maker-unsure'))
@@ -4513,8 +4536,9 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         const inOtherWords = await tried(plate => { author(plate); plate.read.artist[0].words = 'Drawn from Nature & on Stone by Ann Example' })
         assert.equal(inOtherWords.code, 0, inOtherWords.stderr)
     })
-    // On the pack's own records the rule holds: the import passes them (above). Card 303's plate stays held back.
-    assert.ok('303' in held, 'card 303\'s plate is shown once more before it enters: its line under "held" stays')
+    // On the pack's own records the rule holds: the import passes them (above). Card 303's plate is another print now, which
+    // letters its maker so that the name was read: it is in the pack, with no line under "held" and without the note.
+    assert.ok(!('303' in held), 'card 303\'s plate is another print since 13 December 2026, whose maker\'s name was read: it has no line under "held"')
     assert.equal(noteOf(everything['303'], 'maker-unsure'), undefined)
 })
 
@@ -6141,10 +6165,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !CAME_ON_13_DECEMBER.includes(row.card_id) && !CUT_ON_12_DECEMBER_CARDS_285_329_342.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_403_407_414_427.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_420_421.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_250.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_38.includes(row.card_id) && (!CUT_BY_12_DECEMBER_CARDS_39.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_230_499.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_610_677.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARDS_455.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_60.includes(row.card_id) && (!CUT_ON_12_DECEMBER_CARD_37.includes(row.card_id) && (!CUT_ON_10_DECEMBER_CARDS_354_562_649.includes(row.card_id) && (!CUT_ON_12_DECEMBER_FROM_CARD_465.includes(row.card_id) && (!CUT_ON_11_DECEMBER.includes(row.card_id) && (!CUT_ON_10_DECEMBER_WITH_A_NAMED_FAULT.includes(row.card_id) && (!row.log_time_utc.startsWith('2026-12-04T')) && !EDITED_ON_11_AND_12_DECEMBER.includes(row.card_id)))) && !EDITED_ON_12_DECEMBER.includes(row.card_id)))))))))))))
     // The files of the plates that came into the pack on 13 Dec 2026 are held here, each row with its day, and are kept out of the
-    // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of 4 Dec 2026.
+    // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of 4 Dec 2026 or, the Laughing Kookaburra's, of 9 Dec 2026.
     const fetchedForThePlatesOf13December = commonsFiles.filter(row => CAME_ON_13_DECEMBER.includes(row.card_id))
     assert.deepEqual(fetchedForThePlatesOf13December.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Whooper Swan, page', '2026-12-11: Giant Fish Owl, page'],
+        ['2026-12-04: Giant Fish Owl, rendition', '2026-12-04: Whooper Swan, rendition', '2026-12-09: Laughing Kookaburra, rendition', '2026-12-09: Whooper Swan, page',
+            '2026-12-11: Giant Fish Owl, page', '2026-12-11: Laughing Kookaburra, page'],
         'the files of the plates that came into the pack on 13 December: these are the rows the fetch table has of them, each with its day')
     // The files of the plates whose pictures were cut on 12 Dec 2026 are held here, each row with its day, and are kept out of the
     // rows above: their file pages are of 9 and 11 Dec 2026, and a rendition is of that day or of the day this list gives.
