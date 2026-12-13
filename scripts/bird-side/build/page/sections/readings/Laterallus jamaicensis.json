@@ -1,0 +1,975 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This rail is the size of a mouse. Marshes and wetlands are its common home, yet it is rarely seen.",
+   "key_sha256": "4108c172e71d8a7857b74b243551e948ebcbc14fcee1175d891a053da5879dee",
+   "note": "The grounds say \"mouse-sized\", \"commonly found in […]\" and \"rarely seen\". The line keeps all three and leaves out the Americas, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No rail of North America is smaller than the eastern black rail.",
+   "key_sha256": "c475a97b8713cc08f599a77daf968eb233afff9466bc7a0c9c06055ea9b439fb",
+   "note": "\"The eastern Black […]\" carries \"no rail of North America is smaller\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, typically: 10–15 cm",
+   "key_sha256": "a50dc704f79998ea6e70c72781255b0859242bc4b4858dc106a11113931407cf",
+   "note": "The ground gives \"typically ... are 10–15 […]\". The number, unit, span and hedge all match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, typically: 22–28 cm",
+   "key_sha256": "8122174ddbe8c437939869cd6ed2f79f48267989564a5591e6649117bfe9aaef",
+   "note": "The ground gives \"typically ... have a wingspan […]\". It is the wingspan, with the same span and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book by John James Audubon calls it the Least Water Rail. All he knew of “this pretty little species” came from Titian Peale, who wrote him a letter in 1836.",
+   "key_sha256": "6cbf4eab6e0919200fe6520245d9ec2c54d4229a3611ca49368a16a10e586d39",
+   "note": "The grounds give \"LEAST WATER RAIL\" in Audubon's Birds of America, vol. 5, 1840–44. They also say \"My knowledge of this pretty little species is altogether derived from Titian Peale\", from a letter of \"October, 1836\".",
+   "rests_on": [
+    "H:s",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 29–35 g",
+   "key_sha256": "47e38d4b72cac036452d88c46c3492763bf6c527f55c39915920886d499d6f23",
+   "note": "The ground's \"typically weigh 29 […]\" is rendered as \"usually 29–35 g\". The hedge is kept and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "shape",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern black rail, as described, is like a small chicken: bill and wings short, legs strong.",
+   "key_sha256": "f307522a476b207aac247cc57d5f625917d09959b4923e03d7709c8671b73197",
+   "note": "The ground says \"is described to […]\". The line keeps \"as described\", and \"legs\" is a plain word for \"lower extremities\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are dark grey or black, speckled white on the lower parts of wings and tail feathers.",
+   "key_sha256": "fd2f767b5e287ff9649761b6c2dc263a68defe3d91998ab8d72c89ddb3558f74",
+   "note": "The ground says \"Adults sport dark […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill and legs are usually dark.",
+   "key_sha256": "1fa21288f3097d49392f0aafd2fadadf20d164a44d816ab3612f5ce43c9394af",
+   "note": "The ground says \"typically dark in color\", and the line keeps the hedge as \"usually\". Leaving out the Junín rail exception is an omission, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book: bill black, eyes red, feet “bright yellowish-green”, the back of the neck dark chestnut.",
+   "key_sha256": "ed9a80b8787b63589c55b0a218a0329061a77bfe7d613e33df7198d79b56e5b6",
+   "note": "The grounds give \"Bill black. Iris red. Feet bright yellowish-green\" and \"The hind neck ... dark chestnut\" from Audubon's 1840–44 volume. \"An 1840s book\" fits that date.",
+   "rests_on": [
+    "size5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has fewer white marks and brown eyes, which slowly turn red at around three months old.",
+   "key_sha256": "2a7da41ea5a56c606c11364f860c8b423073805a8ef634f884bd95d4697e4b13",
+   "note": "Grounds: \"noticeably less white […].\" The line keeps the 'around' hedge.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "young-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1840s book: a chick still in down is “black all over”, with a bright yellow bill marked with black.",
+   "key_sha256": "3b6368d7815da31249f35bfda4d3696a02db3c52775c87968c0a3cf8b30065fe",
+   "note": "Grounds: \"the young is black all over; the bill bright yellow, with the point of the upper mandible, and a band across the middle of the lower, black.\" The book is Audubon's, vol. 5, dated 1840–44, so '1840s book' is right.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually lives in salt marshes by the coast, but some freshwater marshes have it too.",
+   "key_sha256": "6236c6b3b65b1484fbe3f9886558716708380c3bc41e07b4676708811644c2e1",
+   "note": "Grounds: \"usually in coastal […].\" Both the 'usually' and 'some' hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book has it “From Louisiana to New Jersey, in fresh-water meadows and marshes, difficult of access”.",
+   "key_sha256": "97dacb39b6ecd6edbc5eaa2872d75b71c7da0943284b1b71aafef982578b02d1",
+   "note": "The quotation matches the words of Audubon's book exactly, and the book is dated 1840–44.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "High marsh suits it best: wide stretches of grass with open patches of salt panne. There it stays hidden among the plants most of the time.",
+   "key_sha256": "ea38a71d9353ca8b56f7e94e1c0148398a90fe935d446e6cda4593e2de81ed52",
+   "note": "Grounds: \"most suitable habitat... are high marshes\", \"large stretches of […]\" and \"spends most of […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s9",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps to the drier parts, but picks spots next to low marsh that spring tides flood now and then: there it can find mud-living animals without backbones.",
+   "key_sha256": "bf05e427eb21268671f1237c1d1640291b109ca39338fc2a3b7e27bdab3603ce",
+   "note": "Grounds: \"stays in the […]\" and \"can find mud […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dry parts keep its nests safe from flooding at high tide.",
+   "key_sha256": "ab07254ceb51fc13e42cffe0379afc623de878904220a6bdbfaff86d965b81ed",
+   "note": "Grounds: \"The dry areas […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is said to take what it can get. Records name insects of different types, commonly water beetles, and also snails, spiders and small crustaceans.",
+   "key_sha256": "8f253e39786a76914e99334e74e5ab47d909ded5d032d8abbfeef8cc1e924662",
+   "note": "Grounds: \"generalized as an […]\" and \"spiders, snails, and […].\" The hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it turns more to plants, notably bulrush seeds and the seeds of other marsh plants.",
+   "key_sha256": "5ce8f2366b386c27aa41ec92ddc52bf29be709fcab4fca55343dc31bb66beb15",
+   "note": "Grounds: \"During the winter […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds in the shallow parts of a marsh, walking along the plants and picking prey from water, ground or plants.",
+   "key_sha256": "398be905b5ca4e6e94b8243117656702624f52205d19a7c2a7ba86372cea5e6a",
+   "note": "Grounds: \"typically forages in […].\" 'Usually' keeps the sense of 'typically'.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–20 days",
+   "key_sha256": "564248f595ebf5cf14baf08a72aad99e6d44c118a79207663a65285ebef30c83",
+   "note": "The ground says \"for 16 to […]\" of incubation; the figure, unit and span match, and \"sat on\" is a plain word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, among dense swampy plants or flooded grass: a bowl loosely woven of plants.",
+   "key_sha256": "3bb4c23fb322c2a7df97869c36ab18754e825e6449cd2b05455ec50d42034399",
+   "note": "The grounds say the nests are \"placed on […]\" and are \"bowl-shaped […]\"; the line adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are creamy white with reddish-brown specks, roundish, and around 23 by 17 mm.",
+   "key_sha256": "9dbabdae000378ebe36e8315cbe4a140630a2d1507ceac9391bca5843eb0cf96",
+   "note": "The grounds say \"creamy white speckled […]\" and \"roundish and measure […]\"; the hedge \"around\" is kept and the clutch size is only left out.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, in turns of roughly an hour, and both care for the young.",
+   "key_sha256": "f73071e84051c85ea486493968f6eb637912315b57a7aa83db38194088f1ade8",
+   "note": "The grounds say \"incubated by both […]\" and that the pair \"share duties taking […]\"; \"roughly\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls mostly at night. The calling peaks in early May, in the month’s first two weeks, as do courting and breeding.",
+   "key_sha256": "24b30f280a8ceb80d77feec4cc6a53f54a1a416f4d75cc3f1ba11fdc4df66750",
+   "note": "The grounds say \"primarily uttered during […]\" (kept as \"mostly\") and \"peak of vocalization […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female may call coo-coo-coo.",
+   "key_sha256": "4b17c4b0b142a0fd367de9a4433c197796a744044e46b6d4da4a05aa84468ee4",
+   "note": "The ground says \"Females may give […]\"; the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males are extremely territorial: they stake out their grounds from late winter on, through spring. Some sing day and night, others mainly at night.",
+   "key_sha256": "aae9d3248c2b9e8de333a839c524a4d8bef156dae3364bac246fbaab97729f1f",
+   "note": "The grounds say \"extremely territorial and […]\" and \"some males will sing ... day and night […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being so small, it is easy prey for owls, northern harriers, great egrets and great blue herons.",
+   "key_sha256": "f952aa5a63f2291aae8277e22b8d78a471197e5d0142f315e36b83d69568c7c8",
+   "note": "The ground says \"Due to their […]\"; the line keeps the same four predators.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snakes, cats, foxes and raccoons have preyed on its eggs.",
+   "key_sha256": "eec0a4ff3cebe12ddae184de9d49d269a75fd0181e966649b1362496b4f8500e",
+   "note": "The ground says \"Their eggs however […]\"; the line keeps the same four and the same tense.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the four states is filled whole, though the sentences tell only of populations in them.",
+   "key_sha256": "eaa0361cab818e6600573bf24a331cf7b407fa4ae255f43f40e19bfcaaa35045",
+   "note": "The legend shows Florida and California filled as Lives and South Carolina and Louisiana as Breeds. The sentences speak only of \"largest populations\" and of breeding populations \"rediscovered\" or \"discovered\" there, so the line's caveat is accurate.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in scattered places: in North America, in South America and in the Caribbean.",
+   "key_sha256": "7c559fa4ae1410ab77de975e39d51111361f91786e54c3cb87622da70cd2ce46",
+   "note": "The grounds say 'found in scattered […]'. The line leaves out the habitat, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida and California are home to North America’s biggest populations.",
+   "key_sha256": "75d31c9bc480f59983656971d167591e8bf42f8645d90449ef3200a34b6118ab",
+   "note": "The grounds say 'The largest populations […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South Carolina a breeding population was found again in 2015, by camera traps. In 2023 such cameras found Louisiana’s first-ever breeding population.",
+   "key_sha256": "249f828071cb74413f4e873a83e464f2328ed6c54eafc3ec3c555becb7b32398",
+   "note": "The grounds say 'In 2015 ... rediscovered using camera traps' in South Carolina and 'In 2023, the […] ... in Louisiana ... using motion-activated […]'. Leaving out 'state biologists' is allowed.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "State of the Birds, in 2025, put this rail among its “Red Alert Tipping Point” birds.",
+   "key_sha256": "dff3019aba35d7cb84d3a8d55299b5f71657f27d7c155d29e18ff9101489ae2b",
+   "note": "The grounds say 'The 2025 State […].'",
+   "rests_on": [
+    "wp:Threats/p1/s7"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "pop-rl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds, Red List estimate: 10,000–50,000 birds",
+   "key_sha256": "884aef7b0ff15cd52e842280628653f7186434c6f0d2046728df0f02a85a42f5",
+   "note": "The grounds give an IUCN Red List estimate 'between 10,000 – 50,000 […]'. 'Grown birds' fairly renders 'mature individuals', and the span is the same.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "pop-br",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding birds worldwide, another estimate: about 52,000 birds",
+   "key_sha256": "908bab9eb60bafab47e4425865658ac8c3c34d80141743b24b2c391b52e94574",
+   "note": "The grounds say 'It is estimated […]'. The line keeps the hedge as 'about' and calls it an estimate.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its populations are shrinking. Eight main threats face the eastern black rail, among them the breaking up of its home, climate change, pollution, disease and disturbance by people.",
+   "key_sha256": "1a944d4e3c46329edccf74a9f38ac3e65d3623d56ca39b7615539d9134a1a462",
+   "note": "The grounds give 'decreasing populations' and '8 main threats […]'. The line's examples match: 'habitat fragmentation' as breaking up of its home, 'climate change', 'environmental contaminants' as pollution, 'disease' and 'human disturbance'.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1780s, more than half of the United States’ wetlands have been destroyed; those this rail depends on were drained to build and to farm.",
+   "key_sha256": "2104d01bc476ed476306fdcb59f730da9e67aa46520a6d4c9b010b84f8da755b",
+   "note": "The grounds say 'Over half of […]' and that the wetlands the Black Rail […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hard to watch, and little studied: one of the least-studied marsh birds of North America.",
+   "key_sha256": "5eb0c95303baf806b8c1b130351de36c0b486e3293f19ea79a0b4e2aa4321fa9",
+   "note": "The grounds say 'secretive and hard […]' and 'one of the […]\"', and they speak of a 'lack of scientific studies'.",
+   "rests_on": [
+    "wp:Threats/p2/s1",
+    "wp:Threats/p2/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fossils and genes suggest its roots go back roughly 3.3 to 3.5 million years, to when its genus first shows up.",
+   "key_sha256": "2c305d398528ecdf1b62cde1dc7c7c3c8f63741c95922a6ec0c63a672e214553",
+   "note": "The grounds say 'Estimates from fossil […] ... starts to appear'. The line keeps the hedge as 'suggest' and 'roughly'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A draft plan of the United States’ Fish and Wildlife Service, of August 2025, reckons it would take 60 years and $433 million to stop the eastern black rail dying out.",
+   "key_sha256": "5c73e26266b77d560dd9bca9b5db047f18e91a736b825f1d1a8ec9795fa7bad9",
+   "note": "The grounds say 'In August 2025 ... released a draft […]' that 'estimated that it […]'. The line's 'reckons' keeps the hedge of 'estimated'.",
+   "rests_on": [
+    "wp:Threats/p1/s9",
+    "wp:Threats/p1/s10"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1840s book tells of a letter from Dr J. Trudeau, whose father shot “a considerable number of these Rails” near New Orleans in one winter.",
+   "key_sha256": "89da98366bd5b374f2c4c0913e0d506ea3253e7f608d5aa78b4868d79b6cd835",
+   "note": "The book (vol. 5, 1840–44) says 'a letter from my friend J. Trudeau, M. D.' and that 'his father shot a considerable number of these Rails last winter in the vicinity of New Orleans'. 'One winter' is a fair plain rendering of 'last winter'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789, as Rallus jamaicensis.",
+   "key_sha256": "ac0e4df408530dac362d8994e914648bff897db29e13bfb4de2d5d32c8138a2a",
+   "note": "The grounds say 'formally described in […]' and that he 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gmelin went by the “Least water hen” described in 1760 by George Edwards, an English naturalist. Edwards had a preserved bird brought from Jamaica to London; hence jamaicensis.",
+   "key_sha256": "6c8e15dcb9c48430a789a4c5f3d2120d6f93b83db3184b3ede53c0973acfded7",
+   "note": "The grounds say 'Edwards had obtained […]'. 'Edwards had a preserved bird brought' can be read as saying Edwards caused it to be brought, which the grounds do not say. The rest is carried: 'Least water hen', 1760, English naturalist, and the epithet from 'Jamaica', the […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Laterallus, introduced by George Robert Gray in 1855; twelve other small crakes and rails share it.",
+   "key_sha256": "497d24b3246098580b3827fe4386c66ec62f8bd15536e2134147d9d19792b4c1",
+   "note": "The grounds say 'placed with 12 […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five subspecies are recognised. The brown Junín rail has been thought a species in its own right rather than a subspecies.",
+   "key_sha256": "0074a8290ea2a256a38389eb6e5cf2b89024b774aeae01f6ad0bb2af2c5d8d87",
+   "note": "The grounds say 'There are five […]' and that the Junín rail 'has been thought […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "8a7cef85943f68b0063682109bba808a429899fe34e8eba5922f288e4311d461",
+   "note": "The picture under 'beetles' is the flying-beetle icon, 'held against the word: stand-in'. The note says it stands for 'beetles', the word on the page.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Louisiana to New Jersey”, and the map does not draw it: the two ends of a stretch (“From … to …”), which are limits: the book does not name the lands between them.",
+   "key_sha256": "e4310a303014bb875d17cc6bcf43b2e1ec8b5ebffd495f922bcffb2893f3c45c",
+   "note": "The book says 'From Louisiana to New Jersey, in fresh-water meadows and marshes'. These are the two ends of a stretch, and the lands between them are not named.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the vicinity of New Orleans”, and the map does not draw it: a town, and no area of the map’s set has its name; the book tells of birds shot near it in one winter.",
+   "key_sha256": "a6ce28f89e8d324ef43e10cf4153ecab6323b174cb032372886f60f174cb1f0f",
+   "note": "The book says 'shot a considerable number of these Rails last winter in the vicinity of New Orleans'. New Orleans is a town, and the note rightly says the book tells of birds shot near it in one winter. The map's set is not given here, but a town is not plausibly among its areas.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of North America and of the United States, only these four states are filled. South America and the Caribbean stay plain: the first line below has the bird in scattered places there, and does not say which. New Jersey, one end of an 1840s book’s “From Louisiana to New Jersey”, stays plain too; so does Jamaica, named under Its names.",
+   "key_sha256": "18920147767e931b2022fea5c931554ebf8eefc77d3bfe4492f0caefecdb1271",
+   "note": "The map's rule lists 'Lives: Florida, California. Breeds: South Carolina, Louisiana', all from Wikipedia sentences. The book's 'From Louisiana to New Jersey' is 'named in the book, not drawn'. 'Found in scattered […]' names no particular lands there, and Jamaica appears only as the type locality.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "habitat1",
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Exact counts are hard: the bird keeps to itself and the data are scattered.",
+   "key_sha256": "3d05a2fb2fad52bb593a7f17fdeee08d8ad0641095ac4ea9d9efad3c036447d0",
+   "note": "The ground says \"getting exact estimates […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Florida” and “California” are filled and listed under “Lives”, for these words of Wikipedia’s: “Florida and California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f1dd9496fb9d320d5992200cab1cd6d92c963a81f19af91564f5d4d28a3b23b7",
+   "note": "\"The largest populations […]\" names both lands as places where the bird lives, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South Carolina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d49bfbae91644ab6f022145e76004dfa4761d87eea57045b62edc49db04828e",
+   "note": "\"a breeding population […]\" carries the Breeds fill for South Carolina.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Louisiana” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Louisiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ef831ba96da3e4bf080d5d1a05ec454ecb010999aacd180738c6766c1c13c5bc",
+   "note": "\"the first-ever […]\" carries the Breeds fill for Louisiana.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1cff951c529b928503d434fe950ba91a79a27cd6d9e7d0cb32147c2661b5250e",
+   "note": "The sentence states only \"listed as endangered\" under the IUCN […] and gives no year. So it states no other status and no newer year than Wikidata's.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1840s book",
+   "key_sha256": "f45376a453b302869d582a6f8be30a0280a4fc00451b98ce7ea64a8d45dbe791",
+   "note": "The row stands over \"Length to end of tail 6 inches\" from Audubon's Birds of America, vol. 5, 1840–44. That is a length from a book of the 1840s.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rail the size of a mouse",
+   "key_sha256": "34da513c866d8770db6ab1d5161a54e78d0c12758c8a0889acef656fe915dc26",
+   "note": "The article calls the bird \"a mouse-sized […]\", which carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2",
+    "number2",
+    "wp:Description/p1/s2",
+    "H:s",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "38732ae603ae973cc89833648a83015a47e71fe1f2f9e3daebf26ced976a068a",
+   "note": "Under the title stand the weight (\"typically weigh 29 […]\") and descriptions of plumage, bill, legs and young. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size5",
+    "size6",
+    "wp:Description/p1/s5",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "dca5904bed8e0284fd6d00265595711ca02759b3a2c0805c5bcdd6bc8d3c86b0",
+   "note": "The figure is from \"The clutch of […] ... eggs\". The figure itself keeps the hedge \"usually\", and the name claims no more than the eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How males call in North America, in Wikipedia’s words",
+   "key_sha256": "4dbb78463336a2bef1312e90c9e4e373b123b3cc32eced4d91b73769658c8dc0",
+   "note": "The sentence reads \"In North America […]\"; the label's \"How males call in North America\" claims no more than that, and the hedge \"presumably\" stays in the words shown under it.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Gmelin went by the “Least water hen” described in 1760 by George Edwards, an English naturalist. Edwards had got hold of a preserved bird that had come to London from Jamaica; hence jamaicensis.",
+   "key_sha256": "c34701c2ab1f229855b9d1d8efc62ffd9d0e11e0eafb3436da1547bf22c80435",
+   "note": "Each claim is carried by the grounds: \"described and illustrated […]\", and \"jamaicensis is from […]\". Dropping Patrick Browne and the book's title is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of North America and of the United States, only these four states are filled. South America and the Caribbean stay plain: the first line below has the bird in scattered places there, and does not say which. New Jersey, one end of an 1840s book’s “From Louisiana to New Jersey”, stays plain too; so does Jamaica, named under Its names.",
+   "key_sha256": "80cf8ed738097d2c902dcdee9a93f89e5711ef53b6136686de5c6f0f8a86e271",
+   "note": "The map's rule lists only Florida and California (Lives) and South Carolina and Louisiana (Breeds), and the book's \"From Louisiana to New Jersey\" is under \"Named in the book, not drawn\". The scattered-places sentence names no land in South America or the Caribbean, and Jamaica appears only as the type locality. The picture covers only the main part of the United States, so those regions lie mostly outside it; 'stay plain' still holds, since they are not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "habitat1",
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Each of the four states is filled whole, though the sentences tell only of populations in them.",
+   "key_sha256": "784f5942c3d7b6f6ba4f1474fef876ba8f5ee4d357dcb28463842299b00e8e99",
+   "note": "The map fills Florida and California under Lives and South Carolina and Louisiana under Breeds. The sentences speak only of \"the largest populations … reside in Florida […]\" and of \"a breeding population\" in South Carolina and in Louisiana, so the line rightly says that whole states are filled though the sentences tell only of populations in them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Of North America and of the United States, only these four states are filled. South America and the Caribbean stay plain: the first line below has the bird in scattered places there, and does not say which. New Jersey, one end of an 1840s book’s “From Louisiana to New Jersey”, stays plain too; so does Jamaica, named under Its names.",
+   "key_sha256": "58f92c405dbd54d033055de21f3c08c54e5c2ab02efd21c727f8989c8f56bc04",
+   "note": "The map fills only Florida, California, South Carolina and Louisiana, each from a Wikipedia sentence. The first page line has \"scattered places\" in South America and the Caribbean without naming which. Audubon's vol. 5 (1840–44) says \"From Louisiana to New Jersey\", and New Jersey is not filled. Jamaica appears only in the line on Gmelin, Edwards and the epithet jamaicensis and is not filled; the grounds do not show that this line stands under a heading \"Its names\", but its content is the origin of the name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s13",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s1",
+    "habitat1",
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "High marsh suits it best: wide stretches of grass with open patches of salt panne, ground that is usually dry for most of the year. There it stays hidden among the plants most of the time.",
+   "key_sha256": "fc7f7f8a176f4b1cd97b876fba07e797aea8c826afbef5bc583059d80f890c2f",
+   "note": "Every part of the line has a ground. 'most suitable habitat … are high marshes' carries 'suits it best'; 'large stretches of […]' carries the description; 'typically dry for […]' carries 'usually dry for most of the year', with the hedge kept; 'spends most of […]' carries the last sentence. The line leaves out the periodic flooding, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s9",
+    "wp:Distribution_and_habitat/p1/s10",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "call1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "In North America a male has a call that is easy to tell from others. Or he growls, an angry sound that is presumably about his territory.",
+   "key_sha256": "6c3c4aca9abf968a89b51ac51edc22b51538409a5bcba97c537724385940ff76",
+   "note": "The grounds say \"males have a […]\". The line keeps the place (North America) and the hedge \"presumably\", and uses plainer words for \"distinctive\" and \"aggressive\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Laterallus jamaicensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "A female may call too.",
+   "key_sha256": "645841bc11f34a35cea4750ddc5b6de558e107991afa33f2125373619a504025",
+   "note": "The grounds say \"Females may give […]\". The line keeps the hedge \"may\" and only leaves out the sound of the call.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  }
+ ]
+}

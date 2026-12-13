@@ -1,0 +1,1102 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This swift flies fast and rarely comes down, except to roost.",
+   "key_sha256": "4802d4010d06b7102519a79c4d60a79b9e02426441ec30e497469d0488bfda5b",
+   "note": "The source says \"rapid fliers who […]\", and the line keeps the \"rarely\" and the exception.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of its flight: usually 10–100 m",
+   "key_sha256": "9891ae8a1b0167528643140fbb69a5962daf474b67c523645fcf73a1965b4c40",
+   "note": "The source says \"usually fly 10 […]\". The figure, unit, span and hedge all match.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "crev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of a colony’s cliff cracks: usually 6–50 m",
+   "key_sha256": "c65543b1711083fd2bee673317a04df06b5d71e129c45e5ddf62de25738cc689",
+   "note": "The source says \"protected cliff crevices […]\" where colonies form. \"Usually\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a large and beautiful swift, a high-flier of almost incredible speed.",
+   "key_sha256": "5146f628c6a94a68084ca161120ef9f3de2773b720ba68492663ec18075e928e",
+   "note": "Coues, Key to North American Birds, 1903, says \"a large and beautiful Swift — a high-flier of almost incredible velocity\". The kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 15–18 cm",
+   "key_sha256": "8e74f546d8db6a750b76b9d3d1c3a217a5ed865c9c399c36cff1ace6c2a53d1e",
+   "note": "The source says \"Adults are generally […]\". The figure, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 35.5 cm",
+   "key_sha256": "9b0568bdbe8b9611d00d7462b5e16eba23f455787be8714cb9c7b83ccc99b6bc",
+   "note": "The source says \"has a wingspan […]\", which is the same figure for the same measure.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 28–36 g",
+   "key_sha256": "0a88f44b71e64b0216aca44f63f7f143ad5653970d704b51030e9e016334f705",
+   "note": "The source says \"Adult swifts weigh […]\", and the line gives the same range.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly black and white: a white throat, chin, breast and belly, and blackish-brown or black wings and back.",
+   "key_sha256": "4f51a29a1fcee18a458d04bac8f22808edff379add72f12ee10eb3d18be2c50e",
+   "note": "The sources say \"primarily black and white\", \"back and wings […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are the same size, and their feathers do not tell them apart.",
+   "key_sha256": "c7395e4756570c34561513f0eaa970eee97f13fea6e397e8c9b992eb5f987ff9",
+   "note": "The sources say \"Sexes cannot be […]\" and \"no difference in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It roosts in canyons, bluffs and cliffs, and on things people build, such as bridges, overpasses and quarry walls.",
+   "key_sha256": "6d5279d65913c6099c7e73cce2c7bd432dca71fc41659e7cc774f1d51ea57aba",
+   "note": "The source says \"roost in cliffs […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In wild places a colony may hold as many as 400 to 500 birds, in sheltered cracks of a cliff.",
+   "key_sha256": "c246136d38ac81ba9e74616b67db57f6cea98754709d7e4b81e37face76bf650",
+   "note": "Grounds: 'In natural settings […]'. The line keeps 'as many as' and leaves out only the height.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it nesting in the most inaccessible cliffs, sometimes by thousands.",
+   "key_sha256": "aed0636a1c30a87d197c5d6d61a52c56ef5e83735585bdb7c113c199b309b844",
+   "note": "Coues, Key to North American Birds, 1903: 'nesting in the most inaccessible cliffs, sometimes by thousands'. The source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds in flight over meadows, farm fields and open ground along the edges of hills and ridges.",
+   "key_sha256": "b0e9436f46bfc275e4a0bec4dd26097a1d72698128186d2159e37d38b968db4e",
+   "note": "Grounds: 'While foraging... found flying over […].' The line matches.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bees, flies, beetles and true bugs together make up most of its food, as studies of stomach contents found.",
+   "key_sha256": "5cc44bb7a1420d6db19274746f37371255e1b2f914232e093b99e195d1474a1b",
+   "note": "Grounds: 'Stomach content analysis […] diet. 'Most of its food' matches 'a majority'.",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches insects in the air, and often hunts where air rises along the edge of a canyon, of foothills or of mountains.",
+   "key_sha256": "33508346a62d4cf8691f54a8f3c70bcdecc313df0ca50a31074cfcc41dc5845d",
+   "note": "Grounds: 'aerial insectivores who […]'. 'Often' keeps the hedge of 'frequently'.",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gets most of its water from its food, but it can also skim a pond to drink.",
+   "key_sha256": "631ab29541243714b3a49fa99dba23991333ba53109564c637a8814991aa0a0b",
+   "note": "Grounds: 'derive most of […].' The line keeps 'most' and 'can'.",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 24 days",
+   "key_sha256": "2984d011714eb0fc307d67782648190f836a6776be62b907d4c1ff28add46158",
+   "note": "Grounds: 'The incubation period […]'. The figure, unit and hedge match, and the name 'days on the eggs' fits incubation.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feathers and bits of plants, stuck together with saliva, make the nest. It sits on a rocky cliff face or on something people have built.",
+   "key_sha256": "95e7e04814459e378be6260dd30279103fe582ad1cb4532d62b136618a2433c1",
+   "note": "Grounds: 'nests made of […].' The line matches.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a saucer-like nest, set far inside holes and cracks of rock, usually at a great height.",
+   "key_sha256": "40505318ec2965e3b84f9a6ecd82fa44fe3f2d2048354341356e2913d7366268",
+   "note": "Coues 1903: 'placed far in holes and crevices of rocks or indurated earths, usually at a great height; it is a saucer-like structure'. Leaving out 'indurated earths' is an omission only.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and matte. Laying takes 4 to 6 days, and sitting on them generally begins only when the last one is laid.",
+   "key_sha256": "28f51ade3a8ab78743e02614789a577e870543c10c3ff582c7bfb5fbb11e63af",
+   "note": "Grounds: 'white matte eggs […].' The line keeps 'generally' and drops only the egg count.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick at hatching: about 2 g",
+   "key_sha256": "3865c1e4268926680f82a5cdcefcca963da5017219d553342729ec5d539a0693",
+   "note": "\"weighing approximately 2 […]\" matches \"about 2 g\" at hatching, with the hedge kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "By fledging it may weigh: up […] g",
+   "key_sha256": "4abd46dd88f314866df7275aa35faf96f9cf34f297e40a248da4425e217eddb3",
+   "note": "\"by the time […]\" matches the figure, its name and both hedges (\"may\", \"up to\").",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually leaves the roost in the morning, then flies and feeds all day, till evening or late afternoon.",
+   "key_sha256": "550027e118360da7cb9173223663547ccc4af8a09ca94b6e00af8f0f0ad854e5",
+   "note": "\"usually leave their […]\" is kept, \"usually\" included.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a social bird. Often a group is seen roosting together, or hunting flying insects together.",
+   "key_sha256": "bc0f7522e55e6dce3df938a6d13e3da2f6217e6d61a2909c3a59e5bc2646740f",
+   "note": "\"Swifts are social […]\" is carried, with \"often\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the air it makes sounds that are described as a staccato chattering. It may also give a sharp call of one or two notes, or a shrill, long “scree”.",
+   "key_sha256": "9301a78e09c6da0ceb15e19a3c0e9a2095934f46df01e4accf748b3f90e0366a",
+   "note": "\"staccato chattering\", \"may also make […]'\" are rendered faithfully, \"may\" kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "pred2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it detects a predator, it is known to drop quickly and to fly on only just above the plants.",
+   "key_sha256": "714159ec2ad3f88e9b0030fa92780d6fc690ecc2352b13e6605cf1263baf6537",
+   "note": "\"known to quickly […]\" matches \"drop quickly and fly on only just above the plants\".",
+   "rests_on": [
+    "wp:Diet_and_predators/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book’s “Lower California” is drawn as the two states of Baja California, each filled whole. Its “Western U. S.” is not filled as one land; six single states are, for sentences of Wikipedia’s. “About this map” lists the book’s words that are not drawn.",
+   "key_sha256": "d68cee32cabc0b9fb498be8893b20c817a07dcea8b1101678abad0cb7678a25c",
+   "note": "The legend fills Baja California and Baja California Sur for \"occurs in Lower California\". Six single US states (California, Arizona, New Mexico, Texas, Colorado, Wyoming) are filled for Wikipedia's words, and the map lists \"Named in the book, not drawn: Western U. S. ...\". But the grounds never show a part of the page called \"About this map\", so that name is not carried.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to the west of North America, and reaches south as far as western Honduras.",
+   "key_sha256": "f9ed2a5cc59265bcc6ba2c0c021912145d7f0c7320f573972f3b15aad5a1d05a",
+   "note": "\"native to western […]\" carries the line; dropping \"cordilleran\" only leaves a detail out.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in parts of California, Arizona, New Mexico and Texas, and in central Mexico.",
+   "key_sha256": "233e3d65371006c4bfc6ece948c62b45c75f18e81bc595dc4901d78c8ab5c61d",
+   "note": "\"year-round residents […]\" is carried by \"parts of\"; the Sierra Madre is left out, which is no fault.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Migrating swifts breed northwards from New Mexico and Arizona to the south of British Columbia, and eastwards from central California to Wyoming and eastern Colorado.",
+   "key_sha256": "8cde545007a7b9dbc39cf65698d8ab9eb9948af77bea253a0efda0145a16ef1d",
+   "note": "\"Migratory breeding populations […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fall in numbers across North America, 1966–1998: 2.8%",
+   "key_sha256": "46ffbef1a4159f3a387090e43510de4ce971586428e50b83b8e765160470f023",
+   "note": "The ground says 'declined by 2.8 […]' 'Across North America'. The number, the span and the place all match the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That fall is considered significant. It could be linked to roosting and nesting places lost to quarrying, mining and the pulling down of older buildings, and to less food because of pesticides.",
+   "key_sha256": "35416806acd6f07017dc3ce978c1237ccb73066466d4aa9fa63a31f69588d2f1",
+   "note": "The ground says 'considered to be […]' and 'could be related […]'. The line keeps the hedge 'could'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet most populations appear stable, and in certain areas the numbers appear to be going up.",
+   "key_sha256": "2942e2e85eeeb2f9e37118819c5c51a45d4974cab2cb6fefdbda3c197725a476",
+   "note": "The ground says 'in certain areas […]'. The line keeps both uses of 'appear'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can take a bath without landing: it has sometimes been seen hitting the water with its underside as it flies, and preening afterwards in the air.",
+   "key_sha256": "67f1829350e9e6c67f6ecd7ce2b223a074c9c2195ac3e3a800d394666ce2ee1f",
+   "note": "The ground says 'While in flight […]'. The line keeps 'sometimes', and 'without landing' restates 'in flight'.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to follow harvesting machines, to catch the insects they stir up.",
+   "key_sha256": "6be99659db5b52243934182a60ccbc281daeceb1650c31e8b05324c86eea2f83",
+   "note": "The ground says 'are known to […]'. The line says the same.",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before two birds pair up, they may show off with glides and with plunging falls.",
+   "key_sha256": "6bc70e9026e453b4202ac013ee8f311a96bed9472b86249eaf786349f53d5ffb",
+   "note": "The ground says 'may perform gliding […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the White-throated Rock Swift.",
+   "key_sha256": "ab514562b00bc7b62c4649f196d806b65359215176fbfbdc1a08f196d236e5e1",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, which gives 'White-throated Rock Swift'. The source is a book and the year is 1903, as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book writes the species name saxatilis and explains it: Latin for rock-inhabiting, from saxum, a rock.",
+   "key_sha256": "4f17090872287d091f4dc31a62eff8355eb6822a87068d9f83a4d66a9141a4a9",
+   "note": "The book gives '(Lat. saxatilis, rock-inhabiting; saxum, a rock.)'. The heading writes it 'saxa'tilis' with a stress mark, but the spelling is still saxatilis.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia writes its scientific name Aeronautes saxatalis. Its genus, Aeronautes, holds just two more species: the white-tipped swift and the Andean swift.",
+   "key_sha256": "43e2845dff0abe4702edbe08b6cd03043a5c7d6c3308937c5db00853f7fde495",
+   "note": "The article writes 'Aeronautes saxatalis' and says 'Aeronautes includes only […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are measured from the ground up.",
+   "key_sha256": "b91fb7650d20ceea85a106c69a5cbca564496fa63e83c6180149b35eb7ef9636",
+   "note": "Both sentences measure 'above the ground': the flight height '10–100 meters […] the cliff crevices '6–50 meters […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "3cb86c27b48e1d02b1b631e9e117f94de395a0815ff861e735d6cf2d170c5a99",
+   "note": "The word \"beetles\" is the Wikipedia sentence's own word. The picture is described as an Egyptian scarab and judged a \"stand-in\", which the line says.",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s3",
+    "wp:Diet_and_predators/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the time it fledges, a young swift may weigh more than a grown bird.",
+   "key_sha256": "92a5f96b0f18706929a52afb66964d0a61189cb07959625f832480e66984f9eb",
+   "note": "Fledglings \"may weigh up […]\" and adults weigh \"between 28 […]\". So a young swift may outweigh a grown bird, and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Description/p2/s2",
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Western U. S., Rocky Mts. to the Pacific”, and the map does not draw it: a region of the United States named as a whole; the map does not fill the whole land for it, only single states, which the legend lists.",
+   "key_sha256": "1c6ba9adcd9349608f6ee13098704508d0eb05f50138ef084ea3aa002ca27778",
+   "note": "\"Western U. S., Rocky Mts. to the Pacific\" names a region as a whole. The map fills only single states, which its legend lists.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter to Guatemala”, and the map does not draw it: a limit (“S. … to”): the book says how far south the bird goes in winter; Guatemala is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "f2bcb85e9f9ef932f14131b5583190a92955c29693a19ecc695dff6cdf19e986",
+   "note": "\"S. in winter to Guatemala\" is a southern limit. Guatemala is filled from Wikipedia's wintering sentence, which names \"El Salvador, Guatemala, Honduras\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Montana and Idaho; E. to W. Texas and eastern foothills of the mountains, as the Black Hills of S. Dakota”, and the map does not draw it: limits (“N. to”, “E. to”): the book says how far north and how far east the bird goes; of these states Texas is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "6aa49d8c6178318b43f8fe7ba0da63b92c6260757c26a6ef1d0cc392a1254ad8",
+   "note": "\"N. to\" and \"E. to\" are limits. Texas is filled from Wikipedia's \"western Texas\" year-round sentence, and Montana, Idaho and South Dakota are not on the map.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident on and near our southern border”, and the map does not draw it: a border, not a land; no area of the map’s set has that name.",
+   "key_sha256": "28b0b284e603083e4b81005e9079629b2ee3b19bb9f15d9713e328e5b49a910c",
+   "note": "\"resident on and near our southern border\" names a border, not an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on some of the islands”, and the map does not draw it: the book does not say which islands; no area of the map’s set has that name.",
+   "key_sha256": "7a37adf59fadecb076b03da84ff4554bb3ef74e14b446cc7ec0e262d70ee8bc3",
+   "note": "\"on some of the islands\" names no particular islands.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.”, and the map does not draw it: the book says the bird was not yet known from there.",
+   "key_sha256": "5c4c39a5b459b673a0ff8ce4514170bf4de440a134c3715c6dc2712d4120a4a8",
+   "note": "The book says \"not yet known to occur in Oregon, Washington, or anywhere N. of the U. S.\", which the line restates.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Baja California is filled from a book of 1903, the other lands from sentences of Wikipedia’s. The United States is filled in six states only, each whole; Mexico in Baja California and Chiapas only. Central Mexico, where the bird stays all year, is not drawn; nor is British Columbia, an end of the range that would stand apart; nor is North America as a whole.",
+   "key_sha256": "22739075c2b39468407da80d4a07efb8c08925b63a9ab0214b530b52895deddd",
+   "note": "The map lists \"Lives: Baja California, Baja California Sur\", so Mexico is filled in Baja California Sur as well. The line's \"Mexico in Baja California and Chiapas only\" holds only if \"Baja California\" is read as the whole peninsula; the six US states and the rest of the line match the grounds.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a46432571a977e5f12359af1ca71bc19d04e0497c3653720951bc638e17f2800",
+   "note": "\"occurs in Lower California\": Lower California is the older name of the Baja peninsula, which includes the state of Baja California, and \"occurs\" fits \"Lives\". The book's name covers Baja California Sur as well.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “occurs in Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c796932cdb5acd53a8d10728bcbd2bee284692d4e9178c88d359a53df60d794d",
+   "note": "The book says 'occurs in Lower California', meaning the peninsula, which includes Baja California Sur. The book means more than this one state, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “California”, “Arizona”, “New Mexico” and “Texas” are filled and listed under “All year”, for these words of Wikipedia’s: “California, southern Arizona, southern New Mexico, western Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b00e16357aa8dd1d194e1c1adfd31da0b18558340720ecf8ee16c22a8a0cbb65",
+   "note": "'year-round residents […]' names parts of each land as all-year range. Under the rule a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colorado” and “Wyoming” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Colorado and Wyoming”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "97ae1a84829b3c121887b120987610667c5da35d5deaf93a7e596a990765fb20",
+   "note": "'Migratory breeding populations […]' puts the breeding range into both lands, not merely up to their border.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “El Salvador”, “Guatemala” and “Honduras” are filled and listed under “Winters”, for these words of Wikipedia’s: “El Salvador, Guatemala, Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5a52a6090c5b1b388cff4048c1eb0bcad43441d032a76c3005a867704141b42f",
+   "note": "'non-breeding wintering […]' says the bird winters in each of the three lands, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chiapas” is filled and listed under “Winters”, for these words of Wikipedia’s: “Chiapas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b162e3da45204923cf7d6a97245106d18902b9cbe0cd9641b5a3bbe213e333f5",
+   "note": "'wintering populations can […] … in … the Mexican state […]' says the bird winters there.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fast flier that seldom lands",
+   "key_sha256": "bcc19d17e85247d9a5c149e9f9c478bbe0681f1d7786a874f08b47d5fe5ee948",
+   "note": "'rapid fliers who […]' and the book's 'almost incredible velocity' carry 'a fast flier that seldom lands'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Habitat/p1/s2",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "8643134a7be58acc62e8dc2f596ba400ca8e947a1934e5ab352282377913feab",
+   "note": "The figure beneath it is Wikidata's: 'wingspan: 0.326 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "62d355abc7d474d7a35d6cf6d843a6c07494a3bb0d3adc40b0477dfd5d0a47c5",
+   "note": "The figure is 'generally 15–18 […]', which is the bird's length.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "3c2fdd5eff58958e3101f48b27511bf1c38230e1f7e07f39a8b1524ee556f803",
+   "note": "The figure is 'a wingspan of […]', which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "07f288ceb2d1474a993c34a49f3e9439558e9ab0bfb7576d7d4c436ec73838d5",
+   "note": "The part holds length, wingspan and weight (size) and the colours of the plumage (look), so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "wd:P2050",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b35199aebfb383f51493edcbd36481de7b028bd21bfa0187917578e5019674b3",
+   "note": "The sentence says \"An average of […]\", which is the clutch. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "cb895532975e77c08291450d23be618b68ff160f9edaca99104bd8c2cdefdbd9",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, so it is a book of 1903. The line names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird",
+   "key_sha256": "03e9c8483b7b434c8e1b7591a2ad10ea0f594642ce15ca527b1251131b4bb24f",
+   "note": "The sentence says \"Adult swifts weigh […]\", and \"a grown bird\" means an adult. The name fits the figure.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the label leads into.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3d11b2229396616880217f59fa26c91c17b1f32155d0b2be538d0b69db1e975e",
+   "note": "The lines under the title are on roosting, flying, social habits, calls and escape from predators. These are behaviour and voice, and each line keeps its source's hedges (\"usually\", \"often\", \"may\", \"are known to\").",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Diet_and_predators/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s “Lower California” is drawn as the two states of Baja California, each filled whole. Its “Western U. S.” is not filled as one land; six single states are, for sentences of Wikipedia’s. The limits the book gives to the north, the east and the south are not drawn.",
+   "key_sha256": "539f1b034820bf534ef81278ffebb431117df076ea4c6c70e38f663685106e0f",
+   "note": "The map lists Lives: Baja California, Baja California Sur from the book's \"occurs in Lower California\". The six states California, Arizona, New Mexico, Texas, Colorado and Wyoming are filled from Wikipedia's sentences. The book's limits \"N. to Montana and Idaho\", \"E. to W. Texas…\" and \"S. in winter to Guatemala\" stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Baja California and Baja California Sur are filled from a book of 1903, the other lands from sentences of Wikipedia’s. The United States is filled in six states only, each whole; Mexico in those two states and in Chiapas only. Central Mexico, where the bird stays all year, is not drawn; nor is British Columbia, an end of the range that would stand apart; nor is North America as a whole.",
+   "key_sha256": "d23f048b6cd964377bd5660f34b4543638c9566d58b3b562011a70d75c63fd60",
+   "note": "The grounds date the book to 1903 (Coues, Key, vol. 2), and the map fills only the six US states, the two Baja states and Chiapas in Mexico. \"central Mexico\" (year-round residents), \"southern British Columbia\" (breeding) and \"western North America\" stand in the sentences but are not among the map's filled areas.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It catches insects in the air, often where air rises along the edge of a canyon, of foothills or of mountains.",
+   "key_sha256": "a652f5c4e1ea2b3c06644ef3c319bba34ba6d224f0759eb3419dcfac55818899",
+   "note": "The grounds say \"aerial insectivores who […]\". \"Often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It gets most of its water from its food, but can also skim a pond to drink.",
+   "key_sha256": "35c6553663abce36e0a267630549118a3574b5c39246a75dd570e2887dd9268d",
+   "note": "The grounds say \"derive most of […]\". The line keeps \"most\" and \"can\".",
+   "rests_on": [
+    "wp:Diet_and_predators/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Feathers and bits of plants, stuck together with saliva, make the nest. It sits on a rocky cliff face or on something people built.",
+   "key_sha256": "59575ea54080a68d6b9c46c830d64a72dd595f513d26d72bf260c03320edcecd",
+   "note": "The grounds say \"nests made of […]\". Leaving out \"once a pair […]\" is no fault.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The eggs are white and matte, laid over 4 to 6 days. Sitting on them generally begins only when the last one is laid.",
+   "key_sha256": "c369c0b81d3865a80db6629335650db3ceb0a7c412136c318fe914dcaa53b39b",
+   "note": "The grounds say \"white matte eggs […]\". The line keeps \"generally\" and drops the average clutch, which it may.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "pred2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "When it detects a predator, it is known to drop quickly and to fly on just above the plants.",
+   "key_sha256": "9b84726b7fe3e7637d7405552bf727d86e6790dcbcef2336b5f5e8078981f7a5",
+   "note": "The grounds say \"swifts are known […]\" when predators are detected. The line follows them closely.",
+   "rests_on": [
+    "wp:Diet_and_predators/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book’s “Lower California” is drawn as the two states of Baja California, each filled whole. Its “Western U. S.” is not filled as one land; six single states are, for sentences of Wikipedia’s. The book’s limits are not drawn.",
+   "key_sha256": "2d64e3b4c00b7653b90474170697b8bd73aedf58c4dde9d0cd2e8d90712379fd",
+   "note": "The legend has Lives for \"occurs in Lower California\" filling Baja California and Baja California Sur. The six US states filled (California, Arizona, New Mexico, Texas, Colorado, Wyoming) all rest on Wikipedia's words, and the book's limits are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It is native to the west of North America, and reaches south to western Honduras.",
+   "key_sha256": "91f5bd46beecabbddf2960a9a836f42b7ab7700fd2962bf0026e674a0c369e4c",
+   "note": "The grounds say \"native to western […]\". Dropping \"cordilleran\" only leaves a detail out.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Yet most populations appear stable, and in certain areas numbers appear to be rising.",
+   "key_sha256": "af763127822eee056440352ed88329b92992324752e849a17726e0eb5b278bd4",
+   "note": "The grounds say \"in certain areas […]\". The line keeps both uses of \"appear\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It can bathe without landing: it has sometimes been seen hitting the water with its underside as it flies, then preening in the air.",
+   "key_sha256": "43f5cb4ea036b2b7ac5cf5e327c23ae99a02641b1f5105d489e62d0eb8533fe2",
+   "note": "The grounds say \"While in flight […]\". \"Without landing\" restates \"in flight\", and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Baja California and Baja California Sur are filled from a book of 1903, the other lands from sentences of Wikipedia’s. The United States is filled in six states only; Mexico in those two states and in Chiapas only. Central Mexico, where the bird stays all year, is not drawn; nor is British Columbia, an end of the range that would stand apart; nor is North America as a whole.",
+   "key_sha256": "7cfefd9c21f9c196dd7387aaf821ceee7f9fd487e2f5413aa77709405d8c5b15",
+   "note": "The map fills Baja California and Baja California Sur from the 1903 Coues book and six US states plus Chiapas from Wikipedia. \"Central Mexico\" (year-round residents) and \"southern British Columbia\" (a northern limit of breeding) stand in the sentences but are not drawn.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "bf0775d02050c8d24df415200cc6fb1c8e40e3a39086c80acab260608dc103d5",
+   "note": "The title fits what stands under it: behaviour (leaving roosts, flying and foraging […], roosting socially, dropping low when predators are detected) and voice (\"staccato chattering\", one- or two […], drawn-out \"scree\"). It claims nothing more than these grounds.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Diet_and_predators/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "5001",
+   "verdict": "true",
+   "line": "In the air it makes sounds described as a quick string of short, clipped notes. It may also give a sharp call of one or two notes, or a shrill, long-drawn one.",
+   "key_sha256": "f428a0cf5632bde221db5726ef10460dfddf142f95217303676d4c952b93970f",
+   "note": "The source says the sounds made in the air are \"described as […] the line keeps that \"described as\". The rest matches \"may also make […]\", with its \"may\" kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aeronautes saxatalis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "5001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "bab065c0324a86cbe0c849cc6aafd0d901db6c9a2c90d3d67339eea1513f3d74",
+   "note": "The lines under this title cover roosting and daily flight, social roosting and foraging, calls in the air, and the response to predators. So \"Behaviour and voice\" claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Behavior/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Diet_and_predators/p2/s2"
+   ]
+  }
+ ]
+}

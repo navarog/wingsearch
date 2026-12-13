@@ -1,0 +1,60 @@
+{
+ "bird": "Chauna torquata",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Southern Brazil",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "map2"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "Uruguay",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "La Plata",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the Plata district",
+   "why": "a district; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "south to the neighbourhood of Bahia Blanca",
+   "why": "a limit (“south to”): the book says how far south the bird ranges; and no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the pampas south of Buenos Ayres city",
+   "why": "plains told by a direction from a city; no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}
