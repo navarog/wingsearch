@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { roomForALateCredit } from './credit-room'
 import { test, expect, PARTS_OF_A_PAGE } from './fixtures'
 import { goOnTo, resizeTo, shows } from './open-page'
 
@@ -459,6 +460,43 @@ test('a file of credits that cannot be fetched gives the plate’s place up befo
     await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
     expect((await plateFrames(page)).filter(frame => !frame.held && frame.plate), 'frames that show a plate’s place').toEqual([])
   })
+
+// ---- the room is enough ----
+
+// The room a page holds when it has to be shown before its credit comes is the height of the longest credit, so no
+// credit may be taller: it would push down what follows the plate after all. e2e/bird-side.spec.ts holds every
+// credit of a bird that has the part to that room, at every width and in every language. These are the other pages
+// that go on under their plate: the birds whose map of recorded sightings stands alone there. Each is opened with
+// its credit, and the credit's lines are held to the room the page would hold without it (credit-room.ts), where a
+// credit is narrowest: in the plate's own column, at 860px, and on a screen 320px wide.
+const MAPS_ALONE = CARDS.filter(card => hasPlate(card) && !hasPart(card) && card.scientific in SEEN)
+const MAPS_A_TEST = 30
+for (let first = 0; first < MAPS_ALONE.length; first += MAPS_A_TEST) {
+  const cards = MAPS_ALONE.slice(first, first + MAPS_A_TEST)
+  test(`no credit of a plate with a map alone under it is taller than the room a page holds for a credit that is late (${cards[0].name} to ${cards.at(-1).name})`,
+    async ({ page, isMobile }) => {
+      test.skip(isMobile, 'one screen: the window is made a phone’s width and the width of the plate’s column in turn')
+      test.setTimeout(30_000 + cards.length * 3_000)
+      const found: string[] = []
+      for (const [n, card] of cards.entries()) {
+        if (n) await goOnTo(page, card.id, { plate: true })
+        else {
+          await page.goto(`card/${card.id}`)
+          await shows(page, card.id, { plate: true })
+        }
+        await follows(page)
+        for (const [width, height] of [[860, 800], [320, 640]]) {
+          await resizeTo(page, width, height)
+          const { lines, room, gap } = await atRest(page)
+          const held = await roomForALateCredit(page)
+          if (held !== roomAt(width, card.hummingbird)) found.push(`${card.name} at ${width}px: a room of ${held}px for a credit that is late`)
+          if (lines > held + 0.5) found.push(`${card.name} at ${width}px: a credit ${lines}px tall, where a page that is shown without it holds ${held}px`)
+          if (room !== 0 || gap === null) found.push(`${card.name} at ${width}px: a room of ${room}px under a credit the page was shown with`)
+        }
+      }
+      expect(found).toEqual([])
+    })
+}
 
 // ---- a page that ends with its plate ----
 

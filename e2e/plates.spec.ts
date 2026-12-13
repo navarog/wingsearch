@@ -1325,6 +1325,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      // Each page here is shown at its limit, three seconds after it is opened: it waits for the
+      // credit that the test holds back.
+      test.setTimeout(90_000)
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(watchThePage)

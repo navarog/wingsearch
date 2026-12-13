@@ -1384,8 +1384,10 @@ The Acorn Woodpecker's page goes on with the part about the bird itself, which m
 With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
 That test looks up a bird whose page does not go on with the part about the bird itself: that part puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
 After the fan art such a page has the bird's historical plate, where the site has one, for every visitor.
-The plate's credit arrives after the page is drawn and its picture when its place comes into view,
-which [display-and-plate.spec.ts](display-and-plate.spec.ts) and [plates.spec.ts](plates.spec.ts) hold:
+The page waits for the plate's credit before it shows itself,
+and the plate's picture comes when its place comes into view,
+which [credits-gap.spec.ts](credits-gap.spec.ts),
+[display-and-plate.spec.ts](display-and-plate.spec.ts) and [plates.spec.ts](plates.spec.ts) hold:
 so the tests of this file take a page as shown once the plate's credit is there,
 and compare the plate's frame and not its picture.
 The page must not be shown before the players' file has answered;
@@ -2517,7 +2519,9 @@ On a build that draws the toggle the field is held to sharing its line with the 
 
 On a card's own address, with the language file held back until the credit is on screen, the credit's words follow it, on a plate whose page names a library and on one whose page names nobody.
 With the file of credits held back instead,
-the page must hold the plate's place with no picture in it,
+the page shows itself at its limit,
+three seconds after it is opened,
+and must hold the plate's place with no picture in it,
 and when the credit arrives nothing in the page may move:
 the parts of the sheet are measured before and after,
 and the browser's own layout-shift entries must be none,
@@ -2528,12 +2532,14 @@ at 390,
 1424 and 1920px.
 From 860px the plate has a column of its own,
 in the page's container "Bird",
-and the page holds the room of the longest credit there,
+and a page that was shown before its credit came holds the room of the longest credit there,
 so the longest credits are opened in every language that has words for them,
 in that column,
 which is 320px wide,
 at 860px and at 1424px of window,
 and none may be taller than that room.
+The pages of that test are shown with their credits and most of them hold no room,
+so the test reads the room as a page that was shown before its credit came holds it ([credit-room.ts](credit-room.ts)).
 That is a test a language.
 Its first card is loaded from the card's address,
 the page then goes on to each next card the way Back and Forward do,
@@ -2784,6 +2790,52 @@ and that the room held for a credit is enough for the longest one,
 which is an edited plate's,
 is in [plates.spec.ts](plates.spec.ts),
 on the Acorn Woodpecker's plate.
+
+[credits-gap.spec.ts](credits-gap.spec.ts) is about what stands under the credit of a plate on a page that goes on under its plate:
+with the part about the bird,
+or with the bird's map of recorded sightings alone.
+It names no bird.
+It finds its pages in the files the build ships:
+the first card that has a plate and the part,
+the credits that say the most and the least,
+an edited plate,
+a scan under a licence,
+a plate whose painted scene was left out,
+a plate with a second species,
+hummingbirds,
+a bird whose map stands alone under its plate,
+and five spread over the cards that have both.
+The gap is measured from the lower edge of the credit's last drawn line to the top of what follows the plate, and from 860px from the lower of the two columns' ends, the fan art's and the plate's.
+The ordinary distance is the same measure with no room held, which the test takes by setting the room to nothing on the open page and reading again.
+Under a credit that is there when the page is shown the gap must be that distance to a pixel,
+and the credit's box no taller than its lines:
+on the phone at 390,
+375 and 320px,
+on the desktop at 1280,
+1440,
+1000,
+860,
+859 and 761px,
+and in German.
+With the file of credits held back and everything else there, the page must still be held back, and no frame may show a plate's place without its credit before the page's limit.
+With the file held back past the limit,
+the page shows itself with the plate's place empty over the room,
+says so (`credit-late`),
+and when the credit comes every part of the sheet must begin where it began,
+with no layout shift,
+at each of those widths.
+With files that never answer the first page must be held for its limit and the next pages must not, each with the room held; once the credits are here the page that is opened must hold none.
+The next card opened from a page must have its credit when it is shown.
+A file that cannot be fetched must give the plate's place up before the page is shown.
+The credit of every plate that has a map alone under it must be no taller than the room of a late page, thirty cards a test, because no other test opens those pages for it.
+And a page that ends with its plate must hold the room of the plate's column from 860px and none below it.
+[credit-room.ts](credit-room.ts) is what a test reads the room of a late credit with:
+it marks the open page as one that was shown before its credit came,
+reads the room and takes the mark off,
+or leaves the mark on for a test that needs the page laid out that way.
+A test that holds a credit to "the room the page holds for it" on a page that is shown with its credit reads the room that way,
+or it holds the credit to nothing:
+such a page holds no room where something follows the plate.
 
 [display-and-plate.spec.ts](display-and-plate.spec.ts) is about the plate of a bird's page and the "Bird display" list, by who the visitor is.
 The page of a card the site has a plate for shows the plate to every visitor, and the list says how the cards are painted and nothing else.
@@ -3234,6 +3286,12 @@ every element must have the same box,
 and the bird's own box must be the same within a twentieth of a pixel;
 on the page of an upscaled plate the one difference is the credit's line "Upscaled for Wingsearch" and what stands under it in the credit.
 Both are read on one screen, because two screens with different device pixels also differ by where a browser puts a symbol of the card on its pixels.
+The page of that test,
+and of the test of a larger picture that does not arrive,
+is laid out as a page that was shown before its credit came ([credit-room.ts](credit-room.ts)),
+which holds the credit's room:
+a page that is shown with its credit holds none where something follows the plate,
+and there the line of an upscaled plate moves what follows by a line when it goes.
 With the larger picture held back, nothing in the page may move when it arrives.
 With the request for the larger picture refused,
 as on a visit without a connection,
@@ -3283,6 +3341,7 @@ which is worked out from where the picture lies,
 inside its sheet,
 and the credit's link to the scan's page under the frame on the same sheet.
 The plate with its credit has to say that no sheet ends in it, and under `print` no room may be held under the credit.
+The test reads that on a page that it has laid out as one that was shown before its credit came, which holds a room on a screen.
 The reader reads the PDFs a browser writes and refuses a file it cannot read.
 A screen that changes under an open page:
 a page opened with one device pixel is given two,
@@ -3297,7 +3356,9 @@ the card on its page,
 the list of credits and the daily puzzle must ask for the card's pictures only,
 and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
 On a first visit that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
-The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in the plate's column at 860px and at 1424px of window.
+The room that a page which was shown before its credit came holds for it must be enough for every credit with that line,
+in English and for the tallest ones in each other language,
+in the plate's column at 860px and at 1424px of window.
 Which plates a language opens is found in English,
 so a language is no test of its own:
 a test is the English pass and then four languages at the most,
@@ -4714,7 +4775,9 @@ A file with a script, a handler or a `javascript:` link planted in it must be re
 The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused) but the three files of its signs,
 and the browser must have drawn every sign of the part with a font of the site's;
 the test adds a snowman to a statement to see that look find a font of the device.
-With the historical plates chosen and the file of credits held back until the page is drawn,
+With the historical plates chosen and the file of credits held back until the page has shown itself without it,
+which it does at its limit,
+three seconds after it is opened,
 every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
 and in every language on a screen 320px wide,
@@ -4729,12 +4792,10 @@ The credit arrives at one of the widths,
 which is another from bird to bird,
 so that every width has birds whose credit arrives there ([open-page.ts](open-page.ts) says what was measured before the test took that road).
 Such a test loads the page of one of its birds with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
-The file is fetched once a visit,
-so the page then goes on to every other bird of the test with the credit there,
-and holds each to what decides whether anything would have moved:
-the room is the one the loaded page held before its credit came,
-the credit's lines end inside it,
-and the credit's box is exactly as tall as it.
+The file is fetched once a visit, so the page then goes on to every other bird of the test with the credit there.
+Such a page is shown with its credit and must hold no room under it.
+It is held to what decides whether anything would have moved had its credit been late: the credit's lines are no taller than the room the loaded page held before its credit came.
+On the loaded page the credit's lines end inside that room and the credit's box is exactly as tall as it.
 So in another language the arrival itself is watched for one bird of every twenty, where it was watched for every bird until the test was a load a language.
 The credit must be inside the room the page held for it, and below 860px that room must be the room the plate's column has from 860px, with the credit no narrower than it is on a screen 320px wide.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.

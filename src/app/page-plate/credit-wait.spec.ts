@@ -18,8 +18,14 @@ const STAND_IN: PlatePack = {
 }
 const FRAMED: PlatePack = { ...STAND_IN, boxes: 'stand-in/plate-boxes.json', frames: 'PP' }
 const CREDITS = { plates: {
-  2: { artist: 'A. Painter', year: '1850', source: 'Wikimedia Commons', page: 'https://commons.wikimedia.org/wiki/File:Stand-in.jpg', ground: 'artist' },
-  2000: { artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons', page: 'https://commons.wikimedia.org/wiki/File:Stand-in_2.jpg', ground: 'before-1870' },
+  2: {
+    artist: 'A. Painter', year: '1850', source: 'Wikimedia Commons',
+    page: 'https://commons.wikimedia.org/wiki/File:Stand-in.jpg', ground: 'artist',
+  },
+  2000: {
+    artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons',
+    page: 'https://commons.wikimedia.org/wiki/File:Stand-in_2.jpg', ground: 'before-1870',
+  },
 } }
 const BOXES = { boxes: { 2: [10, 10, 300, 300], 2000: [20, 20, 200, 300] } }
 
@@ -78,7 +84,8 @@ describe('the wait for the credit of a card\'s plate', () => {
     http.expectNone(() => true)
   })
 
-  it('counts a file that cannot be fetched as an answer: the plate\'s place is given up, and the next card waits for a file asked for anew', () => {
+  it('counts a file that cannot be fetched as an answer: the plate\'s place is given up, '
+    + 'and the next card waits for a file asked for anew', () => {
     const first = wait(2)
     http.expectOne('stand-in/plates.json').flush('', { status: 503, statusText: 'Service Unavailable' })
     expect(first.told).toEqual([true])
