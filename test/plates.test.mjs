@@ -2271,14 +2271,20 @@ test('the guide says of every plate that was not taken with its batch and came i
     assert.match(told, /the sentence says that the Plains-Wanderer's plate came into the pack later, and it did not/)
     assert.match(told, /the Plains-Wanderer's plate is in the list and its bird got a record later that is held back, and the sentence does not say so/)
     assert.match(told, /"three of them" came into the pack later, and 2 did/)
-    // The same for a plate of each of the two other sentences that name plates that came in: the California
-    // Scrub-Jay's, which a later change brought in, and the Masked Lapwing's, one of the second list's eight.
-    for (const [id, bird, count, fewer] of [['583', 'California Scrub-Jay', 'three', 2], ['313', 'Masked Lapwing', 'eight', 7]]) {
-        assert.ok(id in everything && !(id in held), `this part of the test is about a plate of the pack: card ${id}`)
+    // The same for the first plate that each sentence names as one that came in, whichever plates those are: the
+    // trial reads them from the guide and types no card, so it holds while one of them is itself out for a look.
+    const firstNamed = [...guide.matchAll(/\*\*What was not taken\.\*\*((?:[^\n]+\n)+)\n((?:- the [^\n]+\n)+)/g)].flatMap(([, head, list]) => {
+        const said = head.replace(/\s+/g, ' ').match(/\((\w+) of them, the (.+?)'s(?=,| and)[^()]*?, came into the pack later/)
+        const item = said && [...list.matchAll(/^- the ([^(\n]+?) \(card (\d+)\)/gm)].find(([, bird]) => bird === said[2])
+        return item ? [{ id: item[2], bird: said[2], count: said[1] }] : []
+    })
+    assert.ok(firstNamed.length >= 2, 'at least two of the guide\'s lists name plates that came into the pack later')
+    for (const { id, bird, count } of firstNamed) {
+        assert.ok(id in everything, `card ${id} has a record`)
         assert.deepEqual(notTakenProblems(guide, everything, { ...held, [id]: { bird, why: 'The plate is to be looked at again. Its edit.' } }), [])
         const out = notTakenProblems(guide, everything, { ...held, [id]: { bird, why: 'The cut loses the bird.' } }).join('\n')
         assert.match(out, new RegExp(`the sentence says that the ${bird}'s plate came into the pack later, and it did not`))
-        assert.match(out, new RegExp(`"${count} of them" came into the pack later, and ${fewer} did`))
+        assert.match(out, new RegExp(`"${count} of them" came into the pack later, and ${IN_WORDS.indexOf(count) - 1} did`))
     }
     // The Black-Crowned Night-Heron's record (card 37) is of another print than the one its list names, and is held
     // back to be looked at again: the sentence as it once stood said that the plate came into the pack.
