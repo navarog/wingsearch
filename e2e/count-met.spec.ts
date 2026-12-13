@@ -829,7 +829,7 @@ test.describe('a card that is open over Birdle says nothing of its bird', () => 
     await place.getByRole('button', { name: 'Close', exact: true }).click()
     await expect(place).toHaveCount(0)
     await closeCard(page)
-    await page.locator('.daily a.back').click()
+    await cardsDoor(page).click()
     await searchBox(page).fill(name)
     await expect(tiles(page)).toHaveCount(1)
     await tiles(page).first().click()
