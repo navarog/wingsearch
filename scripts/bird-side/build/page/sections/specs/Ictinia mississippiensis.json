@@ -1,0 +1,847 @@
+{
+ "bird": "Ictinia mississippiensis",
+ "slug": "mississippi-kite",
+ "name": "Mississippi Kite",
+ "sources": {
+  "wikipedia": "Mississippi_kite",
+  "wikidata": "Q1262840"
+ },
+ "why": [
+  "The article opens with how this kite flies: narrow wings, a graceful flight, a bird that often looks as if it floated. So the lead is its flight, with its length set against its spread wings on one ruler and an 1893 book’s word on how high it climbs; the page has no picture, because the packet names no figure of the book.",
+  "The book is a report of 1893 on hawks and owls and what they eat. It stands beside the article where its writer tells what he knew at first hand (the food, the nest, the flocks, a bird he wounded), and its measures stand in its own inches. The map takes the United States and Mexico from the book’s words and six lands from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A graceful flier",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird of prey is small, with narrow, pointed wings. It flies gracefully, and often seems to float on the air.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, about",
+        "stat": {
+         "id": "len",
+         "fig": "30–37",
+         "unit": "cm",
+         "as": "30 to 37 cm",
+         "on": [
+          "wp:Physical_description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread, about",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "90",
+         "unit": "cm",
+         "as": "90 cm",
+         "on": [
+          "wp:Physical_description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1893 book says it often rises so high that it can barely be seen.",
+      "on": [
+       "habits4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "stat": {
+         "id": "w",
+         "fig": "214–388",
+         "unit": "g",
+         "as": "between 214 and 388 grams",
+         "on": [
+          "wp:Physical_description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown male, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are greyish blue, with a very light grey head and a pale belly. This kite’s eyes are bright red.",
+      "on": [
+       "wp:Physical_description/p1/s2",
+       "wp:Physical_description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sizebook",
+      "say": "In an 1893 book it is 13 to 15.50 inches long, and 35 to 37 inches in “extent”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1893 book says it is seen most often at the edges of woods near water, and is fond of half-cleared ground where dead trees still stand.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Over the last 75 years it has come to nest in hedgerows and shelterbelts too, beside open forest and savanna, and commonly in towns in the west of the south-central states.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "small snakes",
+        "to": "small snakes"
+       }
+      }
+     ],
+     "tiles_note": "A jumping insect stands for “crickets”, a scarab beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats large insects and other invertebrates, caught in flight: in season cicadas, grasshoppers, locusts and crickets, and other insects that harm crops.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is also known to catch small mammals, reptiles, amphibians and passerine birds.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1893 book says it was never known to molest birds or mammals, except to drive larger ones from near its nest.",
+      "on": [
+       "food10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It usually starts from a low perch, and eats its prey in flight once caught.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually lay two white eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1893 book:",
+        "stat": {
+         "id": "clutch-book",
+         "quote": "nest3",
+         "from": "usually two or three in number",
+         "to": "usually two or three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "30–32",
+        "unit": "days",
+        "as": "30 to 32 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "30–34",
+        "unit": "days",
+        "as": "30 to 34 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in colonies. The twig nest rests in a tree that sheds its leaves, such as an elm, an oak or a mesquite.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1893 book says it does up its old nest, or one another bird has left, and more rarely builds a new one.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg is usually about 3.8 cm long, and white to pale bluish. Rarely a clutch has one egg, or three.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It guards its nest by diving at what it takes for a threat, people included, though at fewer than 20% of nests.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1893 book calls it as sociable as any kite: flocks of twenty or more may often be seen circling over a favourite hunting ground.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the southern United States",
+       "to": "the southern United States"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "pass on to Mexico during October",
+       "to": "return again in the latter part of April"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "from Guatemala north",
+       "to": "from Guatemala north"
+      },
+      "why": "an end of the range (“from …”): the name tells where the range begins in the south"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "east of the Rocky Mountains",
+       "to": "east of the Rocky Mountains"
+      },
+      "why": "a limit (“east of …”), told by a range of mountains: it says how far west the bird goes in the United States"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "occurring regularly as far north as Georgia",
+       "to": "casually to Iowa and Wisconsin"
+      },
+      "why": "the first four names are a limit: they tell how far north the bird occurs regularly (“as far north as …”); to Iowa and Wisconsin it comes casually, not regularly"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (its main part) and Mexico are filled whole, though the book speaks of the southern United States and of eastern Mexico. Guatemala, where its range begins, is not filled; nothing else the book names is drawn by itself.",
+    "on": [
+     "habitat1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ARG",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_migration/p2/s1",
+      "from": "northern Argentina"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_migration/p2/s1",
+      "from": "southern Brazil"
+     }
+    },
+    {
+     "area": [
+      "CRI",
+      "BLZ",
+      "SLV"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range_and_migration/p2/s2",
+      "from": "Belize, Costa Rica, El Salvador"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Range_and_migration/p2/s2",
+      "from": "Panamá"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole for an 1893 book’s words “the southern United States”, and Mexico, as a winter land, for its words on the birds that “pass on to Mexico during October”. Panama, El Salvador, Costa Rica and Belize are filled for one sentence of Wikipedia’s; Argentina and Brazil, as winter lands, for another, which names the north of the one and the south of the other. South America is not filled beyond these two, the only lands of it that the sentence names. Guatemala is not filled: the book names it as the end from which its range runs north.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its summer breeding grounds are the central and southern parts of the United States.",
+      "on": [
+       "wp:Range_and_migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters in South America’s subtropical and temperate parts, mostly the south of Brazil and the north of Argentina.",
+      "on": [
+       "wp:Range_and_migration/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers fell in the middle of the 1900s. Now they are rising, and its range is growing.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A law, the 1918 Migratory Bird Treaty Act, protects these birds, their nests and their eggs.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Only about half of all broods succeed. Eggs and chicks may be lost to storms, high winds or predators.",
+      "on": [
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On migration, as many as 10,000 birds may be seen in one group, for instance at Fuerte Esperanza in Argentina.",
+      "on": [
+       "wp:Range_and_migration/p2/s3",
+       "wp:Range_and_migration/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A migrating group is normally 20 to 30 birds.",
+      "on": [
+       "wp:Range_and_migration/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It breeds with more success among people than in the country: towns typically have fewer tree-climbing predators.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A bird that the writer of an 1893 book once wounded threw itself on its back, crest erect and eyes flashing: “the very picture of rage”.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Alexander Wilson, a Scottish ornithologist, first named and described it, in 1811.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "He called it Falco mississippiensis; the two words mean “falcon” and “from the Mississippi River”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "it says only that the bird is no endangered species, which is no other Red List status than Wikidata’s least concern; its one year, 1918, is the year of an Act that protects the bird, not of a listing"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Each bird keeps to one mate; pairs form before the birds reach their breeding sites, or soon after.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "true of very many birds; left out for length"
+  },
+  {
+   "say": "It rarely puts on a courtship display; birds have been watched keeping rivals from their mate.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Early in the 21st century its breeding range seems to have grown: near Newmarket in New Hampshire a pair bred and reared chicks in 2008, and in Ohio a pair had been watched breeding one year earlier.",
+   "on": [
+    "wp:Range_and_migration/p1/s3",
+    "wp:Range_and_migration/p1/s4"
+   ],
+   "why": "the line on its numbers, under Conservation, already says that its range is growing; both states lie in the United States, which the map fills; left out for length"
+  },
+  {
+   "say": "Birds are recorded regularly from Southern California across to the south of New England.",
+   "on": [
+    "wp:Range_and_migration/p1/s3"
+   ],
+   "why": "left out for length; the two ends lie in the United States, which the map fills"
+  },
+  {
+   "say": "Its northernmost record named is at Canso, in Nova Scotia.",
+   "on": [
+    "wp:Range_and_migration/p1/s5"
+   ],
+   "why": "one far record and no part of the range: the map does not fill Nova Scotia for it, and a line that named it would name one more land the map leaves out"
+  },
+  {
+   "say": "The south of the Great Plains is counted as a stronghold.",
+   "on": [
+    "wp:Range_and_migration/p1/s1"
+   ],
+   "why": "a region the map cannot draw; left out for length"
+  },
+  {
+   "say": "Shelterbelts, which are like hedgerows and usually planted in grassland, have let its range grow westward.",
+   "on": [
+    "wp:Range_and_migration/p1/s6"
+   ],
+   "why": "Habitat already has the hedgerows and shelterbelts; left out for length"
+  },
+  {
+   "say": "It has also been found in Mexico, Belize, El Salvador, Costa Rica and Panama.",
+   "on": [
+    "wp:Range_and_migration/p2/s2"
+   ],
+   "why": "the map’s legend shows these lands under the sentence’s own names; said again in a line it only made the part longer"
+  },
+  {
+   "say": "An 1893 book has the greater part pass on to Mexico in October and come back late in April, while a few stay in the southern United States all winter.",
+   "on": [
+    "range2"
+   ],
+   "why": "the legend shows the book’s own words for Mexico; a line that said them again only made the part longer"
+  },
+  {
+   "say": "On average it lives 8 years.",
+   "on": [
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "an average, given without saying of which birds; left out for length"
+  },
+  {
+   "say": "Both parents sit on the eggs and look after the young; a pair has a single clutch in a year.",
+   "on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1893 book puts the nest usually in the tops of the tallest trees, among the smaller branches, hidden by the leaves; the article has most nests under 6 m up, except in elms and cottonwoods, and usually near water.",
+   "on": [
+    "nest2",
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the two sources do not agree on the height (see doubts); Nesting has its four tiles"
+  },
+  {
+   "say": "The writer of the 1893 book once took a young bird in southern Louisiana at the end of May that had nearly a grown bird’s plumage; so, he reasons, some eggs must be laid much earlier than the middle of May.",
+   "on": [
+    "nest3"
+   ],
+   "why": "one man’s single bird and his own reasoning; left out for length"
+  },
+  {
+   "say": "Herds of livestock stir up insects, and it often patrols around them to catch these.",
+   "on": [
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "People count it as natural pest control; in some farming areas it can lower the need for chemical pesticides.",
+   "on": [
+    "wp:Ecological_role/p1/s1",
+    "wp:Ecological_role/p1/s2"
+   ],
+   "why": "the first line of Food already says that it eats insects that harm crops"
+  },
+  {
+   "say": "An 1893 book lists its food as insects such as the larger beetles, grasshoppers and locusts, and lizards, small snakes and frogs.",
+   "on": [
+    "food1"
+   ],
+   "why": "two of the book’s words stand under the food pictures; the list agrees with the article’s, and the part has its four tiles"
+  },
+  {
+   "say": "Its red eyes give it excellent sight for finding prey while it flies; an 1893 book marvels at the distance from which its keen eyes can make out a comparatively small insect.",
+   "on": [
+    "wp:Physical_description/p1/s3",
+    "food4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The best thing is to keep 50 yards or more from a nest; closer in, a hat on the head or hands waved about should stop the bird from touching a person, though it will still dive.",
+   "on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ],
+   "why": "advice to people more than a fact about the bird; the distance is given in yards alone, so it cannot stand as a figure"
+  },
+  {
+   "say": "Where it roosts in busy parts of town, on golf courses or at schools, the protection of its nests can make it a nuisance.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The law of 1918 keeps the birds, their nests (in use or empty) and their eggs from being moved or meddled with by anyone who lacks the proper permits.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the line on the law says that it protects birds, nests and eggs; the details were left out for length"
+  },
+  {
+   "say": "The predators named are owls, raccoons, opossums and mustelids; in towns few climb trees, apart from cats and raccoons.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1893 book says that, soaring high, it flies very like a turkey buzzard; the two are often seen together, and the kite then looks like a miniature of the other.",
+   "on": [
+    "habits5"
+   ],
+   "why": "a fourth fun fact; left out for length"
+  },
+  {
+   "say": "An 1893 book calls its flight as varied and graceful as the Swallow-tailed Kite’s, and long protracted.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the lead keeps the height it climbs to, from the same passage"
+  },
+  {
+   "say": "An 1893 book says it is said to be morose and irritable in captivity, and very hard to tame.",
+   "on": [
+    "habits2"
+   ],
+   "why": "hearsay in the book itself (“it is said”); the wounded bird of the same passage stands as a fun fact"
+  },
+  {
+   "say": "An 1893 book gives the wing as 10.60 to 12.30 inches and the tail as 6 to 7 inches.",
+   "on": [
+    "size1"
+   ],
+   "why": "the length and the extent are enough"
+  },
+  {
+   "say": "Wikidata has a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the same as the article’s usual two; the 1893 book’s words stand under the figure instead, because they differ"
+  },
+  {
+   "say": "Wikidata has a weight of 27 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article has no weight at hatching to set beside it"
+  },
+  {
+   "say": "The English name is Wilson’s too. He had first seen the bird in the Mississippi Territory, and its forked tail and long, pointed wings suggested a kind of kite to him.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the line on the scientific name already has the Mississippi River; left out for length"
+  },
+  {
+   "say": "The genus Ictinia goes back to a work of 1816 by Louis Pierre Vieillot; its name comes from iktinos, the Greek for kite.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It belongs to the family Accipitridae, and is placed today in the tribe Buteonini of the subfamily Buteoninae.",
+   "on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "not worth a child’s while"
+  },
+  {
+   "say": "An 1893 book heads its account “Mississippi Kite” and “Ictinia mississippiensis”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same two names as the card’s; nothing to tell"
+  },
+  {
+   "say": "Several are commonly seen circling over one place.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the 1893 book’s flocks of twenty or more say it with a number"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book’s part. The range passage (habitat1) names the southern United States east of the Rocky Mountains: the United States is filled, whole, for the words “the southern United States”, which hold the land’s own name. Words of this kind (a region of the United States named as a whole) follow the row “Western U. S.” of the rulings of 7 Dec 2026: drawn as the United States. The area is the main part (su-USB): the book’s south-east lies in it, it is the smaller of the two areas that hold the name, and the same book’s words fill it on the Broad-winged Hawk’s page. I was not sure here: the guide’s sentence on a land that the set has twice gives the whole land (with Alaska and Hawaii) where the book names no far part by itself.",
+  "Mexico is filled as “Winters” for the book’s words that the greater part pass on to Mexico in October and return late in April (range2): a season where the source gives one. The range passage also has the bird distributed through eastern Mexico, without a season; the line under the legend says that the book speaks of eastern Mexico. I was not sure whether “Lives” on those other words would be the better fill; the map shows the season.",
+  "Guatemala is not drawn for the book: it stands after “from” as the end where the range begins (“from Guatemala north through …”), and by the guide a limit of a range is no place of its own. No sentence of the article names Guatemala. So the map has a gap between Mexico and Belize on one side and El Salvador on the other, and the line under the map says so. I was not sure here: the book does say that the bird’s range begins there, and Guatemala is a neighbour of lands the map fills.",
+  "Georgia, southern Illinois, Indian Territory and Kansas stand after “as far north as” (ends of the regular range), and Iowa and Wisconsin after “casually to” (a straggler’s lands): none is drawn by itself. Indian Territory is no area of the map’s set. “East of the Rocky Mountains” is a limit told by a range of mountains.",
+  "The map, the article’s part. One sentence puts the winter in subtropical and temperate South America, mostly the north of Argentina and the south of Brazil: Argentina and Brazil are filled whole as “Winters” by the clause “part” (ruling 4 of 7 Dec 2026; southern Brazil was filled whole for Swainson’s Hawk). South America is not filled as a continent: the sentence names two of its lands, and “where a sentence names parts, fill the parts”. I was not sure whether the continent should be filled whole by the clause “part” instead, as on the Broad-winged Hawk’s page, whose sentence names no land of South America.",
+  "Another sentence says the bird is also known from five lands of Mexico and Central America. Four are filled as “Lives” by the clause “named”: Belize, Costa Rica and El Salvador as one place, Panama as another. “Known from” was taken as no hedge. The fifth, Mexico, is already filled for the book as “Winters”, and the generator lets no sentence paint over a fill of the book’s. Honduras and Nicaragua, which no source names, stay plain.",
+  "The United States in the article: one sentence gives the summer breeding territory as its central and southern parts, which would be “Breeds”; the book’s fill (“Lives”) stands, since a sentence does not paint over a book’s fill. Another sentence names eight states for frequent sightings, and others name Southern California, New England, New Hampshire and Ohio: all lie inside the book’s fill, so nothing is added. By the ruling on parts, the article alone would fill those states and not the land whole; here the land is filled whole for the book’s words under the rule of names. I was not sure which goes first.",
+  "Nova Scotia is not filled and not named on the page: the article gives one record there as the farthest north (a hedge, and an end that would stand apart). The line is under candidates.",
+  "Winter: the 1893 book sends most birds to Mexico; the article to South America. Both stand on the map as “Winters”, each marked with its source, and the line in Range gives the article’s.",
+  "Length and wings: Wikipedia has about 30 to 37 cm and a wingspan of approximately 90 cm; the 1893 book 13 to 15.50 inches and an “extent” of 35 to 37 inches; the game card 79 cm. Wikidata’s wingspan of 79 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown. The book’s measures stand in a line in the book’s own inches.",
+  "The hedges of the length and the wingspan (“about”, “approximately”) stand in the sentence before the figures in inches and feet, too far from the metric figures to be part of “as”; they are kept in the names of the two rows (“How long, about”, “Wings spread, about”).",
+  "Weight: Wikipedia’s span of 214 to 388 g and Wikidata’s 245 g for a grown male and 311 g for a grown female stand on one ruler. Wikidata’s 27 g, marked as a birth weight, is under candidates.",
+  "The clutch: the article has two eggs as the usual clutch, and one or three as rare; the 1893 book usually two or three; Wikidata 2. The article’s is the figure, the book’s words stand under it, and the line on the eggs gives the article’s “rarely”.",
+  "Food: the article says the bird is known to take small vertebrates, passerine birds and small mammals among them; the 1893 book says it was never known to molest birds or mammals. Both are shown, the book’s under the article’s.",
+  "The nest’s height: the 1893 book puts the nest usually in the tops of the tallest trees; the article has most nests under 6 m up, except in elms and cottonwoods. Neither is shown (Nesting has its four tiles); both are under candidates.",
+  "S3: one sentence of the article says that the bird is no endangered species and names an Act of 1918. It states no other Red List status and no year of a listing: named in status_read. The line on the law under Conservation rests on it and names no status.",
+  "Food pictures: all three pairs were read before. The cricket and the beetle are stand-ins and are named under the pictures; “crickets” is Wikipedia’s word, “beetles” and “small snakes” are the 1893 book’s.",
+  "Figures said in lines: the egg’s length (its hedges stand before the figure in inches) and the share of broods that succeed (said as “about half” for about 50 percent).",
+  "Length: the surplus was put under candidates before the first round (32 facts weighed and not shown). The page has 50 statements and some 915 words on the face, of which the map’s legend and its two lines are some 245 and the fixed lines of the two rulers and of the status some 80."
+ ]
+}

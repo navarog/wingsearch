@@ -1,0 +1,812 @@
+{
+ "bird": "Nucifraga columbiana",
+ "slug": "clarks-nutcracker",
+ "name": "Clark's Nutcracker",
+ "sources": {
+  "wikipedia": "Clark%27s_nutcracker",
+  "wikidata": "Q1142785"
+ },
+ "why": [
+  "The lead is the hidden seeds: the article’s opening and the longest part of its text are about the bird burying pine seeds and finding them again by memory, and the game card says the same in one line. The numbers of that story (how many seeds, how many in one store, how long it remembers) stand there.",
+  "Male and female are set side by side on one ruler of weight, from Wikidata; the clutch and the days of sitting are large figures. What the bird does for the whitebark pine stands under Conservation, since the article tells the tree’s decline there and nothing of a threat to the bird itself. The map is filled from the 1903 book’s named states and, for one sentence of Wikipedia’s, at the four ends of the range. The page opens with the 1903 book’s own cut of the bird (Fig. 331, p. 491), which was set by eye: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf547",
+  "alt": "An old black-and-white engraving: a pale bird with a long pointed bill and dark wings with a white patch, perched on the top of a broken stump and seen from the side.",
+  "credit": "From Coues, 1903, vol. 1, p. 491. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hidden seeds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Pine nuts are its main food. In late summer and in fall it buries seeds in the ground. When winter and spring come, it gets them back by memory.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In one season a single bird can hide up to 98,000 seeds. How many depends on the crop of cones and on the kind of tree.",
+      "on": [
+       "wp:Food/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A store is usually in the ground and holds 1 to 15 seeds, 3 or 4 on average.",
+      "on": [
+       "wp:Food/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It can find a store again after",
+       "stat": {
+        "id": "mem",
+        "fig": "9",
+        "unit": "months",
+        "as": "up to nine months",
+        "on": [
+         "wp:Food/p2/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Every Clark’s nutcracker has a pouch under its tongue. It can hold about 50 to 150 seeds, more or fewer by their size, and makes it easier to carry seeds from store to store.",
+      "on": [
+       "wp:Food/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s: one for a grown male, one for a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is roughly as big as a jay. The nutcrackers of its genus that live in Europe and Asia are slightly bigger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size-book",
+      "say": "A 1903 book gives its “extent” as 22.00, its wing as 7.00 to 8.00 and its tail as 4.00 to 5.00. It names no unit there.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grey feathers cover its head, back and belly. The wings are black, with white tips on the feathers called secondaries. In flight the tail is easy to tell: black feathers in the middle, white ones on both sides of them.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is black, long and pointed. The shape is specialised for one job: taking the scales off pine cones.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How high up, mainly",
+       "stat": {
+        "id": "alt",
+        "fig": "900–3,900",
+        "unit": "m",
+        "as": "900–3,900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives mainly in mountains, in forests of conifers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book places it in the “coniferous belt of the West” and has it sometimes gathering by thousands in the pine woods there, roving in search of food.",
+      "on": [
+       "habits1",
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It does not usually migrate. But with the seasons it changes its height: higher up in summer, when it breeds, and lower down in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Some populations stay high up all year, if their stores of food are big enough.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Pine seeds matter most to it as food. Chief among them are the large seeds of two white pines of cold, high places: the whitebark pine and the limber pine.",
+      "on": [
+       "wp:Food/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Few conifers that are not pines have seeds it eats regularly; the Douglas fir is one. When it moves to lower ground it also makes much use of pinyon pine seeds.",
+      "on": [
+       "wp:Food/p1/s3",
+       "wp:Food/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Like other corvids it takes what it can get. Its food also includes many kinds of insects, rodents, amphibians, nestlings and eggs, and carrion.",
+      "on": [
+       "wp:Food/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "Two to six eggs",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "Eggs 2–3",
+         "to": "Eggs 2–3"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "approximately 18 days",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "The young fledge after",
+       "stat": {
+        "id": "fledge",
+        "fig": "3–4",
+        "unit": "weeks",
+        "as": "between 3–4 weeks",
+        "on": [
+         "wp:Nesting/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests in early spring, in a pine or in a conifer of another kind.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A 1903 book finds the nest usually on a level bough, not very high up. Comparatively few nests were known by then, it says: they had been taken in Colorado and Oregon, with eggs in April and May.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Male and female both sit on the eggs, and both develop brood patches. Still, the female spends significantly more time sitting than the male does.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book describes the eggs as light greyish green, speckled and blotched with brown and lilac.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "All through the winter it depends heavily on what it fetches from its stores. It will dig a store up even from under heavy snow.",
+      "on": [
+       "wp:Food/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "For its stores it favours steep mountain slopes that face south: there the snow melts earliest.",
+      "on": [
+       "wp:Food/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Short-term memory tests with pictures show that its memory for what it sees is nothing special, while its memory for places is especially good. The skill it uses to get its stores back appears to have evolved for just that.",
+      "on": [
+       "wp:Food/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Corvids, of which this bird is one, typically have no songs. But they make from eight to thirteen calls, which vary.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-CO",
+       "US-OR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "nests thus far known have been taken in Colorado and Oregon",
+       "to": "nests thus far known have been taken in Colorado and Oregon"
+      }
+     },
+     {
+      "area": [
+       "US-SD",
+       "US-WY",
+       "US-MT",
+       "US-ID"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the Black Hills of S. Dakota",
+       "to": "the Salmon River region of Idaho"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "Coniferous belt of the West",
+       "to": "Coniferous belt of the West"
+      },
+      "why": "a belt of forest in a region told by a direction, not a land; the book names no land here"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "N. to northern Alaska",
+       "to": "as the Black Hills of S. Dakota"
+      },
+      "why": "limits (“N. to”, “S. to”, “W. to”, “E. … to”): the book says how far the range reaches each way, not that the bird lives all through Alaska, Mexico or Lower California; the Coast Ranges, the Rocky Mountains and the Black Hills are mountains and hills, not lands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habits1",
+       "from": "casually to Kansas, Nebraska, Missouri, and Arkansas",
+       "to": "casually to Kansas, Nebraska, Missouri, and Arkansas"
+      },
+      "why": "the book says it comes there only casually: a straggler, not a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "from Arizona",
+       "to": "from Arizona"
+      },
+      "why": "the start of a stretch (“from … to”). The words leave open whether the writer saw the bird in Arizona itself or names it only as where the stretch begins"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Colorado and Oregon are filled whole: the 1903 book says the comparatively few nests known by then were taken there. South Dakota, Wyoming, Montana and Idaho are filled whole too, as states where the book’s writer saw the bird, though he names only the Black Hills in South Dakota, the Yellowstone Park in Wyoming, the Bitter Root valley in Montana and the Salmon River region in Idaho. Arizona, where his row of places begins (“from Arizona to”), is not filled. The book’s own range, a belt of forest in “the West” with limits each way, fills no land.",
+    "on": [
+     "nest1",
+     "habits1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-BC",
+      "CA-AB",
+      "US-NM"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "British Columbia",
+      "to": "central New Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Six states of the United States are filled from a 1903 book. For a sentence of Wikipedia’s, which the first line below rests on too, three more lands are filled as ends of the range: British Columbia, Alberta and New Mexico, each whole, though the sentence names the west of Alberta and the middle of New Mexico. Baja California, the fourth end in that sentence’s row, would stand apart from the other fills and is left plain. Lands between the fills that no source in hand names are left plain as well, so the map shows less than the range. Nuevo León, Alaska, Ontario and Pennsylvania, which the lines below name for a cut-off population, for wandering birds and for strays, are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is in western North America, in the mountains. In the north the range begins in British Columbia and the west of Alberta; in the south it ends in Baja California and the middle of New Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A small population lives cut off from the rest in north-eastern Mexico: on Cerro Potosí, a peak 3,700 m high, in Nuevo León.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In years when the pines bear very few seeds it may leave its usual range. Then it may go as far as Alaska in the north and the Great Plains in the east. Strays have turned up as far to the east as Ontario and Pennsylvania.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book has its range reach north to northern Alaska, inside the Arctic Circle, and has the bird come casually to Kansas, Nebraska, Missouri and Arkansas.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is the main spreader of the whitebark pine’s seeds. Surplus seeds stay in its stores; they may be able to sprout and become new trees.",
+      "on": [
+       "wp:Whitebark_pine_mutualism/p1/s1",
+       "wp:Food/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The whitebark pine is declining all over its range. The causes: white pine blister rust, which infects the trees, widespread outbreaks of the mountain pine beetle, and what suppressing fires has done in the long term.",
+      "on": [
+       "wp:Whitebark_pine_mutualism/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Should the whitebark pine die out, the bird will lose an important food. It may then no longer be seen where that tree is the main source of seeds, as in Glacier National Park.",
+      "on": [
+       "wp:Whitebark_pine_mutualism/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When William Clark first described the bird, he mistook it for a woodpecker.",
+      "on": [
+       "wp:Etymology_and_history/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The writer of a 1903 book saw something in its flight and its other actions that reminds one of a woodpecker.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It regularly hides more seeds than it actually needs. That is its insurance against animals that steal seeds, squirrels for example, and against times when other food is scarce.",
+      "on": [
+       "wp:Food/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In rare cases it may attack grown birds and eat them.",
+      "on": [
+       "wp:Food/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name means, word for word, “nutcracker of the Columbia”. William Clark first observed the bird in 1805 beside the Salmon River, which flows into the Columbia River.",
+      "on": [
+       "wp:Etymology_and_history/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives the day and the place of the discovery: 22 August 1805, near the site of Salmon City, Idaho.",
+      "on": [
+       "found1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another name for it is Clark’s crow.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In built-up places they will also eat human food left unattended, and some people know them as “camp robbers”.",
+      "on": [
+       "wp:Food/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book’s writer had more than once known it to be mistaken for the Rocky Mountain Jay. That, he thinks, is probably why it shares that bird’s names “Moose-bird”, “Meat-bird” and “Camp-robber”.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Clark wrote that the bird fed on pine burrs and was about as big as a robin, with white bill and tail, black wings and light brown elsewhere.",
+   "on": [
+    "wp:Etymology_and_history/p1/s1",
+    "wp:Etymology_and_history/p1/s2"
+   ],
+   "why": "his words are a quotation inside the article and partly wrong about the bird; the mistake itself is the fun fact"
+  },
+  {
+   "say": "In 1806 Meriwether Lewis wrote a fuller description, from specimens taken in Idaho, by the Clearwater River.",
+   "on": [
+    "wp:Etymology_and_history/p2/s2"
+   ],
+   "why": "history of the description; Its names has four tiles"
+  },
+  {
+   "say": "Alexander Wilson got a skin from the expedition and made an engraving from it for his American Ornithology.",
+   "on": [
+    "wp:Etymology_and_history/p2/s3"
+   ],
+   "why": "about a book and its picture, not about the bird"
+  },
+  {
+   "say": "A 1903 book calls it a remarkable bird, wild, restless and noisy.",
+   "on": [
+    "food1"
+   ],
+   "why": "Behaviour and voice has four tiles; the same passage’s flocks of thousands stand under Habitat"
+  },
+  {
+   "say": "A 1903 book calls it abundant and imperfectly gregarious, and the only American representative of the European Nutcracker.",
+   "on": [
+    "habits1"
+   ],
+   "why": "“imperfectly gregarious” is hard for a child of ten; the article names three nutcrackers of Europe and Asia today, not one"
+  },
+  {
+   "say": "A 1903 book: the eggs measure 1.35 × 0.90 and look lighter than is usual in the family; the marks lie mostly about the larger end, but often evenly all over.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the book names no unit; the colour of the eggs is told in the small line under the sitting"
+  },
+  {
+   "say": "A 1903 book has it breed in alpine and northerly places.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on mountains and conifer forest says as much"
+  },
+  {
+   "say": "A 1903 book: tarsus 1.35, bill averaging 1.67, feet from 1.25 to 1.75.",
+   "on": [
+    "size1"
+   ],
+   "why": "small measures without a unit; three of the book’s measures stand under Size and look"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "one number from a paper on clutch sizes; it lies inside the article’s span, which stands as the figure, with the 1903 book’s words under it"
+  },
+  {
+   "say": "A sentence of the article names the three nutcrackers of Eurasia: northern, southern and Kashmir.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "names of other birds; the line on its size says only that they are slightly bigger"
+  },
+  {
+   "say": "The game card gives a wingspan of 61 cm and the foods seed and wild.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows only the nest from the card"
+  },
+  {
+   "say": "It eats seeds of other pines of the heights too: ponderosa, western white, bristlecone and foxtail pine among them.",
+   "on": [
+    "wp:Food/p1/s2"
+   ],
+   "why": "a list of trees; the page passed 60 statements and Food keeps the two main pines"
+  },
+  {
+   "say": "At bird feeders in back yards it takes peanuts, and suet too.",
+   "on": [
+    "wp:Food/p3/s3"
+   ],
+   "why": "the page passed 60 statements; Its names tells of the food it takes from people"
+  },
+  {
+   "say": "A 1903 book: the nest has sticks as its base, with bark strips, grasses and other fibres matted together on them.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page passed 60 statements; the same passage’s place of the nest and its two states are told"
+  },
+  {
+   "say": "There are clicking or crackling calls as well, likely used for bonding in a pair.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "the page had passed 60 statements; the calls are told in the line on how many calls the bird has"
+  },
+  {
+   "say": "Bringing the pine back needs the bird: it has to stay in those forests and hide more seeds than it uses.",
+   "on": [
+    "wp:Whitebark_pine_mutualism/p1/s3"
+   ],
+   "why": "the page passed 60 statements; the line before it says that seeds left in a store may become trees"
+  },
+  {
+   "say": "A 1903 book heads its account with both names, Clark’s Crow and Clark’s Nutcracker.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s line gives the second name already"
+  },
+  {
+   "say": "Wilson first put it among the crows, in Corvus; later in the 1800s it had a genus of its own, Picicorvus; in 1894 Ridgway proposed Nucifraga again, where Audubon had it by 1840.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "three changes of genus are hard for a child of ten, and the page passed 60 statements"
+  },
+  {
+   "say": "The birds of Cerro Potosí are strongly tied to the Potosi pinyon, a pine found only in that area.",
+   "on": [
+    "wp:Food/p1/s5"
+   ],
+   "why": "the page passed 60 statements; Range keeps the place and its height"
+  },
+  {
+   "say": "A rat under the article’s word “rodents” and a frog under “amphibians” as food pictures beside the seeds.",
+   "on": [
+    "wp:Food/p3/s1"
+   ],
+   "why": "small parts of the food, each named once in a list; beside the one picture of seeds they would look like main foods. They stand in the line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article has two to six eggs, the 1903 book 2–3, Wikidata’s “litter size” 3. The article’s span stands as the figure, the book’s words under it; Wikidata’s number is among the candidates.",
+  "How far north: the 1903 book gives northern Alaska, inside the Arctic Circle, as the northern limit of the range. The article has the range begin in British Columbia and Alberta and names Alaska only for years when the pines fail and the bird leaves its usual range. Both are shown, one under the other, in the last line of Range.",
+  "The length: neither the article nor the book’s passages give one. The article only compares the bird with a jay. No note says so in the sources of the page, since a length is no kind of note the build knows.",
+  "The wingspan: the article gives none. The 1903 book’s “extent 22.00” stands in a line in the book’s own figures; the passage names no unit (in inches it would be about 56 cm). The card prints 61 cm; a page shows only the nest from the card.",
+  "The weights are Wikidata’s, each with its own reference (a paper on avian body sizes): 137 g for a grown male, 123 g for a grown female. The article gives no weight.",
+  "The calls: the article’s sentence on the eight to thirteen calls says “they” right after a sentence about corvids in general. The line keeps to that and says it of corvids, of which the bird is one.",
+  "The seeds as figures: 98,000 seeds in a season, 50 to 150 in the pouch and 1 to 15 in a store could not stand as large figures or on a ruler, because “seeds” is no unit word of the build. They are told in lines.",
+  "The map, the book’s own range: the book’s words for the range are a belt of forest in “the West” with four limits (north to northern Alaska, south to Mexico and Lower California, west to the Coast Ranges, east to the foot-hills of the Rocky Mountains, as the Black Hills). None fills a land by the rule of names. The table of 7 Dec draws “Western U. S.” as the United States; “the West” names no land and I was not sure it is of that kind, so the guide’s rule was followed and the words are listed as not drawn. A first reason added that the map’s set has an area called West for the United States; a second reader in round 601 could not check that, and the reason now keeps to the book’s words.",
+  "The map, the book’s fills: Colorado and Oregon are filled as “Breeds” for the book’s words that the comparatively few nests then known were taken there. South Dakota, Wyoming, Montana and Idaho are filled as “Lives” for the row of places where the book’s writer saw the bird, each for one district (the Black Hills, the Yellowstone Park, the Bitter Root valley, the Salmon River region). The five states of that row were first left unfilled, as the ends of a stretch and as lands named for one district, which the guide keeps plain and the ruling of 7 Dec allows for a part that is small beside its land. Second readers in round 601 doubted both reasons: the writer saw the bird in each named place, and the rule of names fills a land whole also where the book means a part. So the row was filled in round 602. The readers took the four states named with a district and doubted Arizona, which stands only as the start of the stretch (“from Arizona to”): it is listed as not drawn. A reader in round 603 then doubted a reason that called it a limit and nothing more; the reason now says that the words leave it open. South Dakota is the weakest of the four: the Black Hills are a small corner of it, and the book’s own range gives them as the eastern limit.",
+  "The map, Wikipedia’s fills (S1): the sentence on the range names four ends. British Columbia and Alberta touch Idaho and Montana, and New Mexico touches Colorado: the three are filled as “Lives” by the clause “end”, each whole, though the sentence names the west of Alberta and the middle of New Mexico. Baja California touches no filled land since Arizona is left plain (with Arizona filled, in round 602, it was filled too and a reader took it); as an end that would stand apart it is not filled. The legend shows the sentence’s row of four names as one place and lists three lands under it: the record of round 602 keeps the item of the first fill with the whole row in it, and the checker lets a reading hold only such words of the article as the page shows as Wikipedia’s. Two places with shorter words were tried and the checker was red on that item. Not filled either: Nuevo León (a small population cut off from the rest); Alaska (a hedge: the bird may travel there in poor years); Ontario and Pennsylvania (vagrants); Idaho’s second naming, in a sentence about the specimens of 1806. Washington, California, Nevada and Utah, which lie between the fills, are named by no source in hand and stay plain.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article names no status of the bird.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The book puts the bird under a genus name that it shortens to “P.” in the heading; the article says the bird had a genus of its own, Picicorvus, during the later half of the 1800s. The page tells the article’s story and does not say which genus the 1903 book uses, since the heading in hand does not spell it out."
+ ],
+ "status_read": []
+}

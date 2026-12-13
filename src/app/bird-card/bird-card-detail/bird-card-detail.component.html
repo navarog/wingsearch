@@ -5,6 +5,7 @@
      page's fonts are here, so that the page is seen once, as it will stay (`holdUntilWhole()` in the
      component). The bar is not held back: "Back" is there with it. -->
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
+  [class.credit-late]="creditLate()"
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. A bird's page has the
        pair "Card" and "Bird" in its bar, which lead to its two containers. -->

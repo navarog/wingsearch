@@ -1,0 +1,1052 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird of prey is small, with narrow, pointed wings. It flies gracefully, and often seems to float on the air.",
+   "key_sha256": "76d47fb95279935ad7b611b503f775b2c29f285a876543545ab1e83b48f1c28b",
+   "note": "Grounds: \"a small bird […]\", \"narrow, pointed wings\" and \"graceful in flight […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, about: 30–37 cm",
+   "key_sha256": "e91e7e05435a6efd9088a289ee155a6c99ba62612e10d913f5e7014de38098a0",
+   "note": "Grounds: \"measures about 12 […]\"; the number, unit, span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, about: 90 cm",
+   "key_sha256": "9dcc9f88d8452c5e3f68338b11941ac182321cfc8afb6e079d05c19129eee8f8",
+   "note": "Grounds: \"a wingspan of […])\"; \"about\" renders \"approximately\", and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book says it often rises so high that it can barely be seen.",
+   "key_sha256": "92d6e49b6266a44cf37d984a9601350415beb4bdaeaa07fc265d31a711881543",
+   "note": "Fisher 1893: \"the bird often ascends to so great a height as to be barely visible\"; the year, the kind of source and the hedge \"often\" are right.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 214–388 g",
+   "key_sha256": "ef16ce7ead393e663eb8d956dd48fc71ac0f943cf5891618d9404ba0d6f47d2a",
+   "note": "Grounds: \"weighs between 214 […]\"; the figure matches.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Grown birds are greyish blue, with a very light grey head, a pale belly and bright red eyes.",
+   "key_sha256": "e92c573f65c2771d5f39c03326fe23e5a1a2fd94ab7aedee459e4047e983ff02",
+   "note": "The plumage is said of \"Adult Mississippi kites\", but the red eyes are said of \"The species\". The line gives the red eyes to grown birds, and the grounds do not clearly limit them to adults.",
+   "rests_on": [
+    "wp:Physical_description/p1/s2",
+    "wp:Physical_description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "sizebook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1893 book it is 13 to 15.50 inches long, and 35 to 37 inches in “extent”.",
+   "key_sha256": "e74467c2c1707c9a55fea8d527d803ab94ef1ca093eb70b60e4970b10744fbf6",
+   "note": "Fisher 1893: \"Length: 13 to 15.50 inches ... extent, 35 to 37 inches\"; this matches.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book says it is seen most often at the edges of woods near water, and is fond of half-cleared ground where dead trees still stand.",
+   "key_sha256": "c9d9cfab080a4f5427bd62682257e1637af8848ac231b6585116f0154cc08c2d",
+   "note": "Fisher 1893: \"observed most frequently around the border of woods in the vicinity of water, and is particularly fond of half-cleared ground where dead trees still stand\"; this matches.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the last 75 years it has come to nest in hedgerows and shelterbelts too, beside open forest and savanna, and commonly in towns in the west of the south-central states.",
+   "key_sha256": "640a95404c2b01c0f85ce30dcbabf44b4907d5865172e7b56b74a3b0133bf275",
+   "note": "Grounds: \"For the past […]\"; \"towns\" is a plain word for \"urban areas\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats large insects and other invertebrates, caught in flight: in season cicadas, grasshoppers, locusts and crickets, and other insects that harm crops.",
+   "key_sha256": "8bd8330da372fd15575701b2b7748b54d8d114239673ce93b7cf3d07e69aa475",
+   "note": "Grounds: \"consists mostly of […]\"; the hedges \"mostly\" and \"seasonally\" are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also known to catch small mammals, reptiles, amphibians and passerine birds.",
+   "key_sha256": "b4344d2659c13485d0b6fe473872ee1613ab26aacfa9bc30a448b4dd982295fa",
+   "note": "The grounds say it \"has also been […]\". The line keeps the same list and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book says it was never known to molest birds or mammals, except to drive larger ones from near its nest.",
+   "key_sha256": "329c0c81b809c222bb1ecc6304c92f08cb9a4cdb4439156672bc3a943e847b16",
+   "note": "Fisher 1893, p. 24, says it \"never has been known to molest birds or mammals, except to drive the larger species away from the vicinity of its nest\". The source kind and year are right.",
+   "rests_on": [
+    "food10"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually starts from a low perch, and eats its prey in flight once caught.",
+   "key_sha256": "2ab365356364098e5194c4ad4a150e822a6ec78e69d486c8e1de52b528a21f92",
+   "note": "The grounds say \"usually hunt from […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "58ba5e1f354bdb167132d671816179f4ad84e59cda38b88d0ecffcae087374ce",
+   "note": "The grounds say \"usually lay two […])\". The figure and its hedge match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 30–32 days",
+   "key_sha256": "e85416a050b4a8985e6f246fcf08d4f4246b7afcc5601c821053dc37cf576dd2",
+   "note": "The grounds say \"takes 30 to […]\". The span and the name match.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest: 30–34 days",
+   "key_sha256": "af54992ea6ad7bc1dbf7e5ce4701696ca161e328cbe9665172a580b0495f5f96",
+   "note": "The grounds say \"The young birds […]\". That is the time spent in the nest, so the name fits.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in colonies. The twig nest rests in a tree that sheds its leaves, such as an elm, an oak or a mesquite.",
+   "key_sha256": "4ea034a60998288a9d246944eeec5bc532a210dddbee41281613dcfe7fd5166e",
+   "note": "The grounds say \"nest in colonies\" and \"twig-constructed nests […], ... oak or mesquite\". \"Such as\" claims no more than that list.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book says it does up its old nest, or one another bird has left, and more rarely builds a new one.",
+   "key_sha256": "77cbfac1d1cdfe5f3b0976f7c455da00dbbd022399299830e8c2a84f05b725a3",
+   "note": "Fisher 1893 says it \"begins to remodel its old nest or the deserted nest of some other bird, and more rarely ... builds a new one\". The line leaves out \"when these are not available\", which is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is usually about 3.8 cm long, and white to pale bluish. Rarely a clutch has one egg, or three.",
+   "key_sha256": "e7110e57e8447ef31d658ec17b8174da7632bd10581cdb02571f96a159605ee1",
+   "note": "The grounds say \"white to pale […]\" and \"rarely one or three\". The hedges \"usually\", \"about\" and \"rarely\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It guards its nest by diving at what it takes for a threat, people included, though at fewer than 20% of nests.",
+   "key_sha256": "07a296d1930343a4295d6ad92b4dca3b69544b296d1477a801651d26a8125173",
+   "note": "The grounds say \"diving at perceived […]\". The line matches.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book calls it as sociable as any kite: flocks of twenty or more may often be seen circling over a favourite hunting ground.",
+   "key_sha256": "5c1e38536fd9892d5072eaa9a61e8939c629572418ad3d16a66ffd6c53c6eace",
+   "note": "The 1893 book says 'fully as gregarious as any of the other Kites, and often times may be seen in flocks of twenty or more circling over a favorite hunting ground'. The source kind, the year and the hedge 'often … may' all match.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (its main part) and Mexico are filled whole, though the book speaks of the southern United States and of eastern Mexico. Guatemala, where its range begins, is not filled; nothing else the book names is drawn by itself.",
+   "key_sha256": "68b657cead29a1467460a4b0e2d577a769ac583725bd3973e69b570edf9001c1",
+   "note": "The legend fills the United States (main part) under Lives from 'the southern United States' and fills Mexico under Winters from 'pass on to Mexico'. Guatemala ('from Guatemala north') is listed among the names not drawn, so the line describes the map correctly and flags the wider fill.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its summer breeding grounds are the central and southern parts of the United States.",
+   "key_sha256": "cd89b881f7023d5b7577b01209ae8dd0f7c5013c5d507666dcd0afece7169c7b",
+   "note": "The grounds say 'The summer breeding territory … is in the […]'.",
+   "rests_on": [
+    "wp:Range_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters in South America’s subtropical and temperate parts, mostly the south of Brazil and the north of Argentina.",
+   "key_sha256": "e753fcd0cd7a44c534b0819decb7c5be616399e2767d866482763abcffc58219",
+   "note": "The grounds say 'migrates to subtropical […]'. The hedge 'mostly' is kept.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers fell in the middle of the 1900s. Now they are rising, and its range is growing.",
+   "key_sha256": "85413bb5a365a021873b7e8c5eed1468c25b1f2d3a2c4c563d119d5d3f5f1d23",
+   "note": "The grounds say 'was in-decline […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A law of 1918, called Migratory Bird Treaty Act, protects the birds, their nests and their eggs.",
+   "key_sha256": "02690dcb3b88ca1d638e057d06b55815e385a496f33d61039b9bd38238584d3e",
+   "note": "The grounds say 'protected under the […]'. The line only leaves out the detail about permits.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only about half of all broods succeed. Eggs and chicks may be lost to storms, high winds or predators.",
+   "key_sha256": "f01c9360fb22384ba73b611ae537bc33c5a406b48a204ca7e8b313f287ab65e7",
+   "note": "The grounds say 'Only about 50 […]' and 'eggs and chicks […]'. The hedges 'about' and 'may' are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration, as many as 10,000 birds may be seen in one group, for instance at Fuerte Esperanza in Argentina.",
+   "key_sha256": "e3a3b9adb3c7710bef3ecf1bb049d103d31e046fd20e614d411be5b9b0a27334",
+   "note": "The grounds say 'groups of up […]'. 'As many as' and 'may' keep the hedge.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3",
+    "wp:Range_and_migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A migrating group is normally 20 to 30 birds.",
+   "key_sha256": "38aca4ca27e45cde296876e265e15412b28a388ce513ae78d76630ff2cb5f79e",
+   "note": "The grounds say 'Migration normally occurs […]'.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds with more success among people than in the country: towns typically have fewer tree-climbing predators.",
+   "key_sha256": "8d2e95d04f6746d090ca45f2f4bf2dff79be1af6d06ee09a4032d9e503de66f5",
+   "note": "The grounds say 'typically fewer arboreal […]'. 'Typically' is kept; leaving out the cats and raccoons is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that the writer of an 1893 book once wounded threw itself on its back, crest erect and eyes flashing: “the very picture of rage”.",
+   "key_sha256": "2d68172fbe21223e3696f0b556485cb0e2ee651c56a657d2216c5da9d817fe61",
+   "note": "The grounds say \"A specimen which the writer once wounded was the very picture of rage as with flashing eyes and erect crest it threw itself on its back\", and the source is Fisher's 1893 book.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alexander Wilson, a Scottish ornithologist, first named and described it, in 1811.",
+   "key_sha256": "b3db1fc6ca27262fed96512c2c104ab1c94d0703a1b745391e41af036e2de19f",
+   "note": "The grounds say \"first named and […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He called it Falco mississippiensis; the two words mean “falcon” and “from the Mississippi River”.",
+   "key_sha256": "52feb0cef5dd2a62f360de3f7ac4056289a1350284d97122818868ec784303ee",
+   "note": "The grounds say \"Falco means 'falcon […]\"; the line only leaves out \"in the United States\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name is his too. He had first seen the bird in the Mississippi Territory.",
+   "key_sha256": "a6bd85642af06a0b82c2afd964120ca419bb427fa890f01de8ae3606d3642771",
+   "note": "The grounds say \"Wilson also gave […]\" and \"He had first […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A jumping insect stands for “crickets”, a scarab beetle for “beetles”.",
+   "key_sha256": "065cd531c93e0ba9ff71ac8c4c4acca03e1e6047a3a5ecb209ff144b858b89f6",
+   "note": "The readers saw a long-bodied insect \"with big folded back legs for jumping\" under \"crickets\", and a beetle that \"looks like an Egyptian scarab\" under \"beetles\". Both are stand-ins, as the line says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Guatemala north”, and the map does not draw it: an end of the range (“from …”): the name tells where the range begins in the south.",
+   "key_sha256": "faa077d467b266cc7fd503090919289a22dea1d308709678ab18e266f58a7a93",
+   "note": "The book has \"distributed from Guatemala north\", which is the southern end of the range as it gives it, not a place filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “east of the Rocky Mountains”, and the map does not draw it: a limit (“east of …”), told by a range of mountains: it says how far west the bird goes in the United States.",
+   "key_sha256": "3e9dc437d5a63f9c1fa08ea60dd4a3b715685ce8557fe9aea7192b67b1f492c3",
+   "note": "The book has \"the southern United States east of the Rocky Mountains\", which is a limit set by a mountain range, so it is fairly read as the western bound in the US.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas, and casually to Iowa and Wisconsin”, and the map does not draw it: the first four names are a limit: they tell how far north the bird occurs regularly (“as far north as …”); to Iowa and Wisconsin it comes casually, not regularly.",
+   "key_sha256": "ec9f96c3bb6cfc6e71de3a84b142e8aa6b6a60ea79b53ab9581e8c0f41c5f0ba",
+   "note": "The book has \"occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas, and casually to Iowa and Wisconsin\", which is a northern limit plus casual occurrence, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for an 1893 book’s words “the southern United States”, and Mexico, as a winter land, for its words on the birds that “pass on to Mexico during October”. Panama, El Salvador, Costa Rica and Belize are filled for one sentence of Wikipedia’s; Argentina and Brazil, as winter lands, for another, which names the north of the one and the south of the other. South America is not filled beyond these two, the only lands of it that the sentence names. Guatemala is not filled: the book names it as the end from which its range runs north.",
+   "key_sha256": "a10901965b90810932f4b134f1825b2b702628317a785cd189fd587058de21d7",
+   "note": "The note matches its grounds. The book's \"the southern United States\" and \"pass on to Mexico during October\" carry the US and Mexico fills, and \"also known from […]\" carries the four Central American fills. \"Mostly to northern […]\" carries the winter fills, and Guatemala is named only as the end in \"from Guatemala north\".",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "habitat1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d8e3160142c5dbec24202c557160e006c104b1c474d383053f4edf4d6f3bb96",
+   "note": "The book says the bird \"is distributed ... through ... the southern United States\", so it is found there, which fits \"Lives\". The book means only the southern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “pass on to Mexico during October, and return again in the latter part of April”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5f0a48b4ea30f0d4c47f844a5ea1f773b3c8a84a0e329fd8a366d36c9027ffc4",
+   "note": "The book says 'A few remain in the southern United States all winter, but the greater part pass on to Mexico during October, and return again in the latter part of April', so it has them spending the winter in Mexico. The book does not say which part of Mexico; the rule allows filling the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Winters”, for these words of Wikipedia’s: “northern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0cc643328ea9bdb28a46226381bfca8c673d2be55e8696aca8b61bb204894ddc",
+   "note": "The sentence says the kite 'migrates to ... South America for […]', which names Argentina as a wintering land. 'Mostly' qualifies the share of birds, not whether Argentina holds them, and the stated rule lets a part fill the whole.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4e97be02d448cbd7d311321a6699d651bfda4297fe4e7658969c9892af269b07",
+   "note": "The sentence says it migrates 'for the winter […] ... southern Brazil', which names Brazil as a wintering land. The stated rule lets a part fill the whole.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Costa Rica” and “El Salvador” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belize, Costa Rica […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cafda37b39ff51d12fb515fadd256e2099688896273f30fd6d0cbe07faa6442b",
+   "note": "'They are also […]' names these lands without a hedge as places where the bird is found, which is what 'Lives' means. 'Known from' carries no season, which suits 'Lives'.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panamá”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7ce4d6116df9a8b38d4debc7aff81a441d110dc961ca90c1adc2048da6ba7954",
+   "note": "'They are also […] ... Panamá' names Panama, with no hedge, as a place where the bird is found.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e75b6871eb2325aa3116c3cc733e78d2283ab84445373e5b6954a4891c29c4a9",
+   "note": "The sentence says only 'not an endangered species' and gives protection under the Migratory […]. That is a US law, not a Red List status, and the sentence states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A graceful flier",
+   "key_sha256": "48a3983b61e5bf4f664e12d5d178f6cc4c89e6c6d65048c3d7429a2c81852ada",
+   "note": "The grounds say it is 'graceful in flight […]', and the 1893 book calls its flight 'varied and graceful'. The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Physical_description/p1/s1",
+    "wp:Physical_description/p1/s1",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on Wikidata",
+   "key_sha256": "20aba31fb443bed0123e29638f10f36c2a4feddab1268ca2704219daf2b9b822",
+   "note": "The Wikidata statement gives 245 gram, marked 'male organism' and 'adult weight', which matches 'a grown male, on Wikidata'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on Wikidata",
+   "key_sha256": "bb19970aa078d0ee160a2fd6c144e7ba14cefe43b983c5a885dae94cd446fd56",
+   "note": "The Wikidata statement gives 311 gram, marked 'female organism' and 'adult weight', which matches 'a grown female, on Wikidata'.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "629e4445c416597f2c49c2e0e3e399e8da0adeae24435bd4a27b3d5f10573c23",
+   "note": "What stands under the title is weights, length and extent, and the adults' plumage and eye colour. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Physical_description/p1/s2",
+    "wp:Physical_description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1893 book:",
+   "key_sha256": "83b532afb52daaf4ed53bab6bf627fd9d57519fe2f645211e2acb6eb9ac58724",
+   "note": "The grounds cite A. K. Fisher, The Hawks and Owls of the United States, 1893, a book, and the quoted words \"usually two or three in number\" stand in it, so \"An 1893 book:\" names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under \"On the game card, the nest is:\", which claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Grown birds are greyish blue, with a very light grey head and a pale belly. This kite’s eyes are bright red.",
+   "key_sha256": "e07cf5c4ebbf9c1e9caeb894364c7d682318ca8801b277d05c26c8845a60f87f",
+   "note": "The grounds say \"Adult Mississippi kites […]\" and \"bright red eyes\". The line says the same in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Physical_description/p1/s2",
+    "wp:Physical_description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "72ecb53a92ea1d060d12f45ad0b6d282e57acedd6d99c00563b5e4ad7ff6c038",
+   "note": "Under the title stand weights (214–388 g, 245 g male, 311 g female), the plumage and eye colour, and the 1893 book's length and \"extent\". All of these are size or look, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Physical_description/p1/s2",
+    "wp:Physical_description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The United States (its main part) and Mexico are filled whole, though the book speaks of the southern United States and of eastern Mexico. Guatemala, where its range begins, is not filled; nothing else the book names is drawn by itself.",
+   "key_sha256": "56f2eab4153815d4251e943c9020a31cf70e45a2bc65b5d8ab397d13bff5cfb0",
+   "note": "The legend and map grounds show the United States (main part) under Lives for \"the southern United States\" and Mexico under Winters for \"pass on to Mexico during October\". Guatemala appears only in the not-drawn list (\"from Guatemala north\"), and no other place the book names is filled.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for an 1893 book’s words “the southern United States”, and Mexico, as a winter land, for its words on the birds that “pass on to Mexico during October”. Panama, El Salvador, Costa Rica and Belize are filled for one sentence of Wikipedia’s; Argentina and Brazil, as winter lands, for another, which names the north of the one and the south of the other. South America is not filled beyond these two, the only lands of it that the sentence names. Guatemala is not filled: the book names it as the end from which its range runs north.",
+   "key_sha256": "970db84ed115dbc2f0df0c2218165a633006d4fc1f4676a5eab11fd8a978dc05",
+   "note": "Each fill matches the grounds: the US for \"the southern United States\", Mexico for \"pass on to Mexico during October\", the four Central American lands for \"They are also […]\", and Argentina and Brazil for \"mostly to northern […]\". Guatemala is rightly unfilled, since the book names it only as the point the range runs north from.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "habitat1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Costa Rica”, “Belize” and “El Salvador” are filled and listed under “Lives”, for these words of Wikipedia’s: “Belize, Costa Rica, El Salvador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e89929d0d53a282811555d3ce62740d339665d82b4e3b9db087e558633bb4ed3",
+   "note": "\"They are also […]...\" names these lands as places of the bird, with no hedge and no cut-off population. That carries the Lives fill under the stated clause.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "A law, the 1918 Migratory Bird Treaty Act, protects these birds, their nests and their eggs.",
+   "key_sha256": "4530b108608aa06336364a070cc22b9016e836380cef98e6846ce17bb8e8bdbd",
+   "note": "The grounds say it 'is protected […]'. The line only leaves out the detail about moving or tampering without permits, which is not a fault.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book says it often rises so high that it can barely be seen.",
+   "key_sha256": "b041f9ca8178b5cc2e54b6694c88d963210c76cbc1f651df8bbc3235e4048b46",
+   "note": "The 1893 book says \"the bird often ascends to so great a height as to be barely visible\". The line keeps \"often\"; the year and kind of source match.",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "sizebook",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "In an 1893 book it is 13 to 15.50 inches long, and 35 to 37 inches in “extent”.",
+   "key_sha256": "99974e0c087eb19ceea7a3300732641e72b6e35c9f721614e8e39d2e2fe73027",
+   "note": "\"Length: 13 to 15.50 inches ... extent, 35 to 37 inches\": the numbers, units and spans are given as in the book, and \"extent\" is quoted rather than recast as wingspan.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book says it is seen most often at the edges of woods near water, and is fond of half-cleared ground where dead trees still stand.",
+   "key_sha256": "e082c47b31cf843e038123fc6479b3e3f08eee030e8f027e41376b125dab5ef1",
+   "note": "The book says \"observed most frequently around the border of woods in the vicinity of water\" and \"particularly fond of half-cleared ground where dead trees still stand\". The line keeps the hedge \"most often\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book says it was never known to molest birds or mammals, except to drive larger ones from near its nest.",
+   "key_sha256": "c733f82691f356a172678ffa0bf5296b0c0a4820fbece47493044535f331894a",
+   "note": "The book says \"never has been known to molest birds or mammals, except to drive the larger species away from the vicinity of its nest\". The line says the same in plainer words.",
+   "rests_on": [
+    "food10"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book says it does up its old nest, or one another bird has left, and more rarely builds a new one.",
+   "key_sha256": "063f514c70e01267a4ecc69e2f6ef31b66a59950ad659b6d6c7b8c79c395b00b",
+   "note": "The book says \"remodel its old nest or the deserted nest of some other bird, and more rarely ... it builds a new one\". \"More rarely\" is kept; the line only drops the condition \"when these are not available\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book calls it as sociable as any kite: flocks of twenty or more may often be seen circling over a favourite hunting ground.",
+   "key_sha256": "1efb687671a0a4bbf1a08f2592a3e4885edbd8145bf7d366392f6bf514f20d48",
+   "note": "The book says \"fully as gregarious as any of the other Kites, and often times may be seen in flocks of twenty or more circling over a favorite hunting ground\". \"Sociable\" is a plain word for gregarious, and \"often\" and \"may\" are kept.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The United States (its main part) and Mexico are filled whole, though the book speaks of the southern United States and of eastern Mexico. Guatemala, where its range begins, is not filled; nothing else the book names is drawn by itself.",
+   "key_sha256": "c78a89a861c287a22c0519357ef4009e2e96c6dffea19ea03789d39c9b91e129",
+   "note": "The legend fills United States (main part) under Lives and Mexico under Winters. The book names \"the southern United States\" and \"eastern Mexico\" (and \"Mexico\" in its winter sentence). Guatemala, given as \"from Guatemala north\", is listed as not drawn, and the states the book names are not drawn by themselves; this agrees with T1, T4, T5 and T12.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A bird that the writer of an 1893 book once wounded threw itself on its back, crest erect and eyes flashing: “the very picture of rage”.",
+   "key_sha256": "736ad6a3c001ab8c89adefcefd025dbb02603b40801ee53f28e97045552fcaaa",
+   "note": "The book says \"A specimen which the writer once wounded was the very picture of rage as with flashing eyes and erect crest it threw itself on its back\". The line matches.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A jumping insect stands for “crickets”, a scarab beetle for “beetles”.",
+   "key_sha256": "2b2ab6d570ec9590614456c41eb5d1c83a839e5cb2d02e865090c7e93101c010",
+   "note": "The reader who saw the cricket picture described an insect \"with big folded back legs for jumping\", and the beetle picture as looking \"like an Egyptian scarab\". The line says each picture stands for its word, which agrees with the \"stand-in\" judgement.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “from Guatemala north”, and the map does not draw it: an end of the range (“from …”): the name tells where the range begins in the south.",
+   "key_sha256": "212532b6f9c0f467076970cd262e78f22e6431d0a2d965be9ce0a57b9aa89d39",
+   "note": "The book says \"distributed from Guatemala north\", which gives the southern end of the range. The map lists this as named in the book and not drawn, as T1 allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “east of the Rocky Mountains”, and the map does not draw it: a limit (“east of …”), told by a range of mountains: it says how far west the bird goes in the United States.",
+   "key_sha256": "1d27bd26311e2e6f005e05f7a7d38b0524ef038de7a73fb9ed9e8da6a00cc42f",
+   "note": "The book's \"southern United States east of the Rocky Mountains\" marks a western bound told by a range of mountains. It is not a place of the bird, and the map does not draw it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The book names “occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas, and casually to Iowa and Wisconsin”, and the map does not draw it: the first four names are a limit: they tell how far north the bird occurs regularly (“as far north as …”); to Iowa and Wisconsin it comes casually, not regularly.",
+   "key_sha256": "313a1a1b72cfc763db7a38aa99e5ed2bd67896f923f51c993def6e62e6924e5f",
+   "note": "\"Occurring regularly as far north as Georgia, southern Illinois, Indian Territory, and Kansas\" is a northern limit, and \"casually to Iowa and Wisconsin\" marks those two as casual. The line reports both correctly, and none of it is drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "4003",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole for an 1893 book’s words “the southern United States”, and Mexico, as a winter land, for its words on the birds that “pass on to Mexico during October”. Panama, El Salvador, Costa Rica and Belize are filled for one sentence of Wikipedia’s; Argentina and Brazil, as winter lands, for another, which names the north of the one and the south of the other. South America is not filled beyond these two, the only lands of it that the sentence names. Guatemala is not filled: the book names it as the end from which its range runs north.",
+   "key_sha256": "932b04af547fa6388802bbbbc14b4519b8a0edcec8132168895e3849d382b4ce",
+   "note": "The line matches the map's legend: the US main part is filled for \"the southern United States\" and Mexico for \"pass on to Mexico during October\". The four Central American lands are filled for \"also known from …\", and Argentina and Brazil for \"mostly to northern […]\", filled whole as T4/T11 allow; Guatemala is a starting limit (\"from Guatemala north\") and is rightly left unfilled.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "habitat1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s1",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s2",
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4003",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern United States”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f1e4ae23a078fbead2097ea589add2db562445908e595d61a5f659a20960853",
+   "note": "The book says the bird \"is distributed … through … the southern United States\", so it lives there. Under T4/T5 the named land is filled whole, and per T12 the fill covers the main part only, without Alaska and Hawaii.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "4003",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “pass on to Mexico during October, and return again in the latter part of April”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "34835d3cd21a502398dc36155df5424dd3917e3bfb2ce21ab284567e3074fff9",
+   "note": "\"A few remain in the southern United States all winter, but the greater part pass on to Mexico during October, and return again in the latter part of April\" has the birds spend October to April, the winter, in Mexico. This is more than the limit of a journey, and the book also names eastern Mexico in the range, so the area is rightly filled under Winters.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "A graceful flier",
+   "key_sha256": "40042f174490d26026f7f09d7f24b52b13c5a66a489f37a48f6ef6dc662d0a4c",
+   "note": "The title rests on \"graceful in flight […]\" and on the 1893 book's \"flight is as varied and graceful\"; it claims nothing more than these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Physical_description/p1/s1",
+    "wp:Physical_description/p1/s1",
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "319ac7a8e16853df72f4942b217670929b5a378e83c05a83d479c461a87475f3",
+   "note": "What stands under the title is weights, lengths, wingspan or \"extent\", plumage and eye colour. \"Size and look\" fits these and claims no more.",
+   "rests_on": [
+    "wp:Physical_description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Physical_description/p1/s2",
+    "wp:Physical_description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ictinia mississippiensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "4003",
+   "verdict": "true",
+   "line": "An 1893 book:",
+   "key_sha256": "c1302948907e1580ecbd42d9bde596d53661d08b2c36e8defa81d5fdaec644bc",
+   "note": "The quotation \"usually two or three in number\" comes from A. K. Fisher, 1893, p. 24, which is a book of that year, so the label names the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  }
+ ]
+}

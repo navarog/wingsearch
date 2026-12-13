@@ -1,0 +1,922 @@
+{
+ "bird": "Antigone canadensis",
+ "slug": "sandhill-crane",
+ "name": "Sandhill Crane",
+ "sources": {
+  "wikipedia": "Sandhill_crane",
+  "wikidata": "Q503804"
+ },
+ "why": [
+  "The lead is the flocks: the article opens with the river valley in Nebraska where up to 450,000 cranes of one subspecies pass in a year, and it tells of winter flocks of over 10,000. A child can picture that at once. The page has no picture, because the packet names no figure of the book.",
+  "Where the article gives numbers they are shown: the height, the wings and the weight as figures, male and female on one ruler of weights. The 1903 book stands where it knows something of its own: the coiled windpipe, the reddish nestlings, the two eggs, its old names and its words on where the bird was common. The map is filled from the article’s sentences."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The great flocks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Every year up to 450,000 lesser sandhill cranes migrate through one valley: that of the central Platte River, in Nebraska. No stopover area matters more to this kind of sandhill crane.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Lesser sandhill cranes through that valley, a year",
+       "stat": {
+        "id": "platte",
+        "fig": "450,000",
+        "unit": "birds",
+        "as": "up to 450,000 of these birds",
+        "on": [
+         "wp:lead/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where they spend the winter they flock together too, more than 10,000 to a flock.",
+      "on": [
+       "wp:Description/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Typical height",
+       "stat": {
+        "id": "tall",
+        "fig": "80–136",
+        "unit": "cm",
+        "as": "around 80 to 136 cm",
+        "on": [
+         "wp:Description/p3/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.65–2.30",
+        "unit": "m",
+        "as": "typically 1.65 to 2.30 m",
+        "on": [
+         "wp:Description/p5/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "2.7–6.7",
+        "unit": "kg",
+        "as": "2.7 to 6.7 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight, all subspecies"
+       },
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "4.57",
+         "unit": "kg",
+         "as": "4.57 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "4.02",
+         "unit": "kg",
+         "as": "4.02 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look alike. A grown bird is grey all over, with a red forehead, white cheeks and a long, dark, pointed bill.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird is reddish brown above and grey below. It has no red forehead, so young and parents can be told apart even when they stand equally tall.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book calls the nestlings “quite reddish”.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The water’s edge is where these cranes are known to come often: the margins of bodies of water.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the Florida peninsula they live in freshwater wetlands, on open prairies and in pastures.",
+      "on": [
+       "wp:Subspecies_and_evolution/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s6",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s6",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Sandhill cranes eat mainly plants, but they take many kinds of food, depending on what is to be had.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A feeding crane often holds its bill down at the ground and roots about for seeds and other food.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "They readily eat farm crops as well: sorghum, cottonseed, wheat and corn, for example.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The northern races have the most varied food, breeding birds above all. Berries, insects, snails, small mammals, reptiles and amphibians are all eaten.",
+      "on": [
+       "wp:Diet/p1/s5",
+       "wp:Diet/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s6",
+        "from": "one to three (usually two)"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs (2)",
+         "to": "Eggs (2)"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds of a pair build the nest, out of plant material from round about.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It usually lies in a marsh, a bog or a swale; now and then on dry land.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and dull brown, with reddish marks. Father and mother both sit on them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A chick comes out of the egg downy and with open eyes. Before a day is over it is able to leave its nest.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its call is a loud trumpeting, like an “r” rolled in the throat. The cranes call often, and can be heard from far off.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "A 1903 book says that in a grown bird about 8 inches of windpipe lie coiled away inside the breastbone.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "duet1",
+      "say": "A mated pair calls “in unison”: the two stand close together and call a complicated duet, in time with each other.",
+      "on": [
+       "wp:Description/p4/s2",
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "duet1b",
+      "say": "For each call of the male, the female gives two.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "soar1",
+      "say": "Their large wings make them very skilled at soaring, in the style of hawks and eagles. On thermals, rising columns of air, they can stay up for many hours with only a flap now and then.",
+      "on": [
+       "wp:Description/p5/s1",
+       "wp:Description/p5/s2",
+       "wp:Description/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "defend1",
+      "say": "A crane defends itself and its young: it jumps and kicks at an attacker from the air. Towards a dog, a fox or a coyote it moves forward, wings open and bill pointed, often hissing.",
+      "on": [
+       "wp:Predators/p2/s1",
+       "wp:Predators/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Temperate North America",
+       "to": "Temperate North America"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has the bird in temperate North America; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Temperate North America” is drawn as Canada and the United States (main part)",
+       "on": [
+        "range1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "rare or irregular in the East except Florida and Georgia, abundant in the West and some of South",
+       "to": "rare or irregular in the East except Florida and Georgia, abundant in the West and some of South"
+      },
+      "why": "parts of the continent told by directions; Florida and Georgia, which the book sets apart, are filled for a sentence of Wikipedia’s"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Temperate North America” Canada and the United States (its main part) are filled whole, by a ruling of the map’s owner, though the book calls the bird rare or irregular in the East and abundant in the West. Florida and Georgia stand under “All year”, with Cuba, and Mexico is filled as a land the birds migrate to: each for a sentence of Wikipedia’s.",
+    "on": [
+     "range1",
+     "wp:Subspecies_and_evolution/p2/s1",
+     "wp:Subspecies_and_evolution/p2/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Subspecies_and_evolution/p2/s3",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "US-FL",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Subspecies_and_evolution/p2/s1",
+      "from": "Florida"
+     }
+    },
+    {
+     "area": "US-GA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Subspecies_and_evolution/p2/s1",
+      "from": "Georgia"
+     }
+    },
+    {
+     "area": "CUB",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Subspecies_and_evolution/p2/s1",
+      "from": "Cuba"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada and the main part of the United States are filled from a book of 1903, for its words “Temperate North America” (the small line below). Florida, Georgia, Cuba and Mexico are filled for sentences of Wikipedia’s. The Gulf Coast and the south-west of the United States, named in the lines below, and upstate New York, in the last line, lie inside the filled land and are not marked on their own. The far north-east of Siberia, named in the first line below, is not drawn.",
+    "of": [
+     "map1",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "North America is its home, and so is the far north-east of Siberia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it in temperate North America: abundant in the West, and rare or irregular in the East except in Florida and Georgia.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Three subspecies stay where they are all year: one on the United States’ Gulf Coast, one in Florida and Georgia, and one in Cuba.",
+      "on": [
+       "wp:Subspecies_and_evolution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "For the winter sandhill cranes go south. The northern populations migrate to Mexico and the south-west of the United States.",
+      "on": [
+       "wp:Description/p6/s1",
+       "wp:Subspecies_and_evolution/p2/s2",
+       "wp:Subspecies_and_evolution/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "From the early 2000s on it has spread northward, both where it breeds and where it winters; upstate New York is one place it has reached.",
+      "on": [
+       "wp:Mainland_North_America/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "East of the river Mississippi the 1930s saw sandhill cranes generally wiped out. Their numbers came back: by an estimate, 98,000 lived in that region in 2018.",
+      "on": [
+       "wp:Mainland_North_America/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "At first the greater sandhill crane was hit hardest: probably under 1,000 birds were left by 1940. Since then its numbers have grown greatly, to nearly 100,000.",
+      "on": [
+       "wp:Mainland_North_America/p1/s5",
+       "wp:Mainland_North_America/p1/s6",
+       "wp:Mainland_North_America/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Some migrating populations are under threat from snow geese, which since the 1990s have eaten the waste corn the cranes too rely on before migrating. Hunting is a threat as well.",
+      "on": [
+       "wp:Mainland_North_America/p2/s1",
+       "wp:Mainland_North_America/p2/s2",
+       "wp:Mainland_North_America/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cuba1",
+      "say": "The sandhill crane of Cuba, a subspecies, is less rare than people once believed. It is still threatened, but its numbers are going up.",
+      "on": [
+       "wp:Cuba/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "cuba1b",
+      "say": "Later reviews put the Cuban birds at around 700 in 2017.",
+      "on": [
+       "wp:Cuba/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Among birds alive today, the sandhill crane’s fossil history is one of the longest. The oldest fossil that is surely a sandhill crane goes back 2.5 million years.",
+      "on": [
+       "wp:Fossil_record/p1/s1",
+       "wp:Fossil_record/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People think the Mothman legend began with sandhill cranes seen away from their migration. The human-like creature was reportedly sighted in West Virginia in 1966 and 1967.",
+      "on": [
+       "wp:Vagrancy/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "People have tried sandhill cranes as foster parents, to bring up whooping cranes. It did not work: the fostered birds imprinted on them, and afterwards tried, without success, to find mates among sandhill cranes.",
+      "on": [
+       "wp:Mainland_North_America/p7/s1",
+       "wp:Mainland_North_America/p7/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “sandhill” points to the country it lives in. The Platte River, for one, lies at the edge of the Sandhills of Nebraska, on America’s Great Plains.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Edwards, a British naturalist, pictured and described it in 1750. He worked from a preserved bird, which James Isham had brought to London from Canada’s Hudson Bay area.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The word canadensis in its scientific name is modern Latin for “from Canada”.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book names it the Southern Brown or Sand-hill Crane, and the Common Brown or Sand-hill Crane.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Mainland_North_America/p1/s2",
+   "why": "says the species is not counted as threatened, which agrees with Wikidata’s Least Concern; it names no list and no year"
+  },
+  {
+   "on": "wp:Mainland_North_America/p1/s1",
+   "why": "tells where the bird was gone in the 1930s and how many were back in 2018: no Red List status and no year of one; the first line of the part tells it"
+  },
+  {
+   "on": "wp:Predators/p1/s1",
+   "why": "speaks of danger from predators, not of a status"
+  },
+  {
+   "on": "wp:Breeding/p3/s1",
+   "why": "the status it names is the whooping crane’s, not this bird’s"
+  },
+  {
+   "on": "wp:Mainland_North_America/p5/s2",
+   "why": "names a recovery plan for one subspecies, the Mississippi sandhill crane: not a Red List status of the species, and no year"
+  },
+  {
+   "on": "wp:In_popular_culture/p1/s1",
+   "why": "names a set of postage stamps of 2023 that showed one subspecies: not a Red List status of the species"
+  },
+  {
+   "on": "wp:Subspecies_and_evolution/p4/s1",
+   "why": "a listing of the Florida subspecies as easily confused with another crane: a list of the United States, of a subspecies, not the Red List"
+  },
+  {
+   "on": "wp:Subspecies_and_evolution/p4/s3",
+   "why": "says which subspecies stand on a list of endangered ones today: subspecies alone, and the sentence does not name the Red List or a year"
+  },
+  {
+   "on": "wp:Cuba/p1/s1",
+   "why": "calls the Cuban subspecies threatened still: a subspecies alone, no list named and no year; a line of the part tells it as the subspecies’"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Through the year they usually live as pairs or as families; on migration and in winter, cranes that are not related join up in “survival groups” that feed and roost together.",
+   "on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps to the big flocks"
+  },
+  {
+   "say": "While breeding, the birds’ feathers are usually badly worn and stained, so that they look almost ochre.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the page ran long; the look has two lines already"
+  },
+  {
+   "say": "A flying crane keeps its long neck straight and lets its legs, long and dark, trail behind.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the line on soaring is the better flight fact"
+  },
+  {
+   "say": "Wikipedia also says, in a sentence of its own, that the wingspan is 200 cm; Wikidata has 2.1 metre, from a conservation plan for a bird area in Canada.",
+   "on": [
+    "wp:Description/p3/s4",
+    "wd:P2050"
+   ],
+   "why": "both lie inside the usual span of 1.65 to 2.30 m, which stands as the figure"
+  },
+  {
+   "say": "A female of the smallest subspecies averages 3.46 kg, with a length of 94 cm and wings of 1.6 m; a male of the subspecies tabida 5 kg, 119 cm and 2.12 m.",
+   "on": [
+    "wp:Subspecies_and_evolution/p1/s2",
+    "wp:Subspecies_and_evolution/p1/s3"
+   ],
+   "why": "the rows would need the Latin names of two subspecies; the ruler of male and female says how much the birds differ"
+  },
+  {
+   "say": "A 1903 book gives the length as averaging about 44 inches and the spread of the wings as 80.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage writes one of its measures with a small-figure fraction that the page’s fonts do not hold; the measures agree with the article’s spans"
+  },
+  {
+   "say": "A 1903 book calls the grown bird’s plumage “plumbeous-gray, never whitening”.",
+   "on": [
+    "look1"
+   ],
+   "why": "a hard word for a child of ten; the article’s line says grey"
+  },
+  {
+   "say": "A 1903 book says the windpipe of this bird is coiled for 8 inches, against about 27 in another crane, which it calls americana.",
+   "on": [
+    "size3"
+   ],
+   "why": "the passage names the other crane only by a Latin word; the 8 inches stand under the call"
+  },
+  {
+   "say": "A 1903 book could not tell its eggs from those of another crane by colour, shell or size.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage names the other crane only by a Latin name"
+  },
+  {
+   "say": "The cranes of Cuba live in grasslands and savannas, dry or flooded for part of the year, and in wetlands near them.",
+   "on": [
+    "wp:Cuba/p1/s5"
+   ],
+   "why": "the page ran long; Habitat keeps two lines"
+  },
+  {
+   "say": "There is one brood a year; in populations that migrate the first eggs usually come in April or in May.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "The chicks are brooded by their parents for three weeks at most; at 9 or 10 months they are on their own, and they pair up at two to seven years of age.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "If an attacker on the ground does not give up, the crane kicks and stabs with its bill; the article adds that it can kill a coyote so.",
+   "on": [
+    "wp:Predators/p2/s4",
+    "wp:Predators/p2/s5"
+   ],
+   "why": "too grim for a child of ten; the line on defence stops before it"
+  },
+  {
+   "say": "Ravens, crows, gulls, foxes, coyotes and raccoons eat eggs and young cranes; eagles and bobcats can hunt cranes of any age.",
+   "on": [
+    "wp:Predators/p1/s2",
+    "wp:Predators/p1/s4"
+   ],
+   "why": "a list of enemies; the line on how a crane defends itself is the livelier one"
+  },
+  {
+   "say": "Now and then a sandhill crane reaches Europe as a stray, and rare strays are known from Japan, South Korea and China.",
+   "on": [
+    "wp:Vagrancy/p1/s1",
+    "wp:Subspecies_and_evolution/p2/s4"
+   ],
+   "why": "the page ran long; Range has its three lines under the map"
+  },
+  {
+   "say": "17 states allow the hunting of sandhill cranes; in Nebraska, alone among the Central Flyway’s states, it is against the law.",
+   "on": [
+    "wp:Predators/p1/s7",
+    "wp:Mainland_North_America/p2/s5"
+   ],
+   "why": "the page ran long; the line on threats names hunting"
+  },
+  {
+   "say": "The lesser sandhill crane, with about 400,000 birds across the continent, is the most plentiful of living cranes.",
+   "on": [
+    "wp:Mainland_North_America/p1/s7"
+   ],
+   "why": "the opening of the article has up to 450,000 of the same subspecies passing through one valley in a year; the two numbers side by side would puzzle a reader, and the page shows the valley’s"
+  },
+  {
+   "say": "Of the Mississippi sandhill crane there were about 25 breeding pairs in 2013; nine in ten cranes of its refuge were raised in captivity.",
+   "on": [
+    "wp:Mainland_North_America/p4/s2",
+    "wp:Mainland_North_America/p4/s3"
+   ],
+   "why": "the page ran long; Conservation has its four tiles"
+  },
+  {
+   "say": "Until the 1990s the Cuban birds were believed to number about 300, on very little information; surveys of 1994 to 2002 gave about 525.",
+   "on": [
+    "wp:Cuba/p1/s2",
+    "wp:Cuba/p1/s3"
+   ],
+   "why": "the two sentences do not name the Cuban bird themselves, so a ruler of then and now could not name its rows; the figure of 2017 stands in a line"
+  },
+  {
+   "say": "A crane fossil from Nebraska, 10 million years old, is said to be this species, but it may be of an ancient relative or ancestor.",
+   "on": [
+    "wp:Fossil_record/p1/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps the fossil that is sure"
+  },
+  {
+   "say": "The first bird ever hatched from an egg fertilised with sperm that had been frozen was a Mississippi sandhill crane.",
+   "on": [
+    "wp:Mainland_North_America/p5/s1"
+   ],
+   "why": "needs too much explaining for a child of ten"
+  },
+  {
+   "say": "In 1758 Carl Linnaeus placed it in one genus with herons and other cranes.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "Its names keeps to the English name, the first picture of the bird and the meaning of canadensis"
+  },
+  {
+   "say": "For 10 to 12 months the young cranes keep company with father and mother.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; and the sentence before it has the young on their own at 9 or 10 months"
+  },
+  {
+   "say": "One such place is the Bosque del Apache refuge in New Mexico. Each November the yearly Sandhill Crane Festival takes place there.",
+   "on": [
+    "wp:Description/p6/s3",
+    "wp:Description/p6/s4"
+   ],
+   "why": "the page ran long; about a festival more than about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The numbers of the lesser sandhill crane: the opening has up to 450,000 of them passing through the Platte valley in a year, another sentence gives about 400,000 for the whole continent. The page shows the first, as what the bird is known for, and keeps the second among the candidates.",
+  "The wingspan: the article gives it three ways (1.65–2.30 m as the usual span; 200 cm in a sentence of its own; 1.6 m and 2.12 m as averages of two subspecies). Wikidata has 2.1 metre, the game card 196 cm, the 1903 book an extent of 80 (inches). The usual span stands as the figure; the others lie inside it or at its lower end and are not shown.",
+  "The weight: the article’s 2.7–6.7 kg is a range across the subspecies, and its averages (4.57 kg for males, 4.02 kg for females) are given without saying of which birds; the rows of the ruler are named as the sentence names them.",
+  "The 1903 book (Coues) heads this account “Southern Brown or Sand-hill Crane”, and its passages on size and on eggs speak of a smaller crane as another bird. Its measures and its words on range are of the birds under this heading. The page uses the book for the nestlings’ colour, the windpipe, the clutch, its English names and one line on where the bird was common.",
+  "The book’s measures (passage size1) are not shown: the passage holds a small-figure fraction, and its figures are given without units for all but the length.",
+  "The clutch: the article has 1 to 3, usually 2; the 1903 book has 2. Both are shown.",
+  "How long the young stay: one sentence has them on their own at 9 or 10 months, the next has them with their parents for 10 to 12 months. The page shows neither; both are among the candidates.",
+  "The map, the book: the 1903 book’s range is “Temperate North America”, with Florida and Georgia named in the East. A first map filled Canada and the main part of the United States for those words; the second reader read both places false (the words name a continent, not the two lands), so no place rests on the book. Its words stand in a small line under the map.",
+  "The map, the United States: a second map filled its main part for the article’s sentence on the northern populations, which names the contiguous U.S.; the second reader doubted it, because that sentence speaks of fragmented remains there. The article names states of the map’s set as places of the bird, so the land is filled in those parts only: Nebraska (clause “part”: the sentence on the bird’s name gives the Platte River, at the edge of that state’s Sandhills, as its habitat; a first try rested on the sentence about the stopover, and the second reader doubted that a stopover is a place where the bird lives), New York (the range has spread into its upstate part; clause “part”), Florida and Georgia (“All year”, for the resident subspecies; clause “named”).",
+  "The map, Canada: filled as “Lives” for the same sentence, which has a large population reach from Canada to Beringia (clause “end”); it joins the filled New York. Alaska is not filled: no sentence names it.",
+  "The map, Cuba: marked “All year” for the sentence on the three resident subspecies (clause “named”). It is an island population of a few hundred birds; a reader may rule that it is a cut-off population and take the fill out. The Gulf Coast, the third home that sentence names, is no area of the map’s set.",
+  "The map, Mexico: filled as “Lives” (clause “named”) for the sentence that has the northern populations migrate there; the sentence itself does not say “winter”, so the legend’s word is not “Winters”. The south-west of the United States, named beside it, is no area of the map’s set.",
+  "The map, not added: the far north-east of Siberia (a small part of Russia in Asia; the line under the map names it); Wisconsin and Indiana (a rebound), Arizona (one winter count at one wildlife area) and New Mexico (one refuge): left out to keep the map to about six areas; Oregon, California, Texas, Oklahoma, Wyoming and the Dakotas (named in passing, for predators and for hunting law); New Brunswick (reports of sightings); China, South Korea, Japan, Taiwan and Europe (vagrants).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status and no year; it says the species is not counted as threatened, and speaks of listings of subspecies, each named in status_read.",
+  "Food pictures: “seeds” under the wheat, “berries” under the raspberry and “insects” under the beetle (a stand-in) were all read before. Corn, which the article names as a food that matters before migration, has no picture and stands in a line.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s) and the wingspan of 2.1 metre (inside the article’s span).",
+  "Length: 60 statements and about 1,180 words on the face, above the guide’s aim; the legend of seven places, the status with its fixed lines and one ruler are counted in. The cuts made to stay at 60 statements stand among the candidates.",
+  "The fill that a row of the table of 7 Dec 2026 carries stands again, with a ground line that names the ruling: Canada and the United States (main part) for the book’s “Temperate North America”. The fills of Canada, New York and Nebraska for sentences of the article went out: they lie inside the book’s fill and say the same of those lands (“Lives”). Florida and Georgia keep “All year” for their sentence."
+ ]
+}

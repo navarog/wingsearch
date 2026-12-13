@@ -11,7 +11,9 @@
 take-in.py wrote and nothing else, and says of every bird's page:
 
   the files     every file take-in.py wrote has the SHA-256 it was written with, and its folders hold no other file;
-  the page      the pieces of a page (pieces.py) give the page that was handed over, byte for byte;
+  the page      the pieces of a page (pieces.py) give the page that was handed over, byte for byte; its own style is
+                the build's style sheets, one after the other, and after them the one rule the build's generator
+                gives a page whose title has a long word, where the card's name has one, and nothing else;
   the texts     every text of the page stands in an element that says what it is; every statement has its line of
                 the record and every line its statement, word for word; so has every other text, and every title
                 and name; a fixed word is on the approved list;
@@ -20,7 +22,9 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 map that rests on a sentence of Wikipedia's;
   the sources   a line of a book is the proved passage, and exact words stand in it; a line of Wikipedia's keeps the
                 revision, the place and the hash of its sentence and none of its words, and its box names both; the
-                status is Wikidata's, with what it means; what the card prints is what the site's card data says;
+                status is Wikidata's, with what it means, or, where Wikidata gives the bird none with a reference,
+                the page says so in the build's fixed words, in the one tile the build writes for it, and states
+                none; what the card prints is what the site's card data says;
                 a line of an open data set is made by one of the build's fixed patterns that a second reader read
                 true, stands in the part of its fact, writes out no person, and has in brackets the fixed sum;
   the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
@@ -30,9 +34,10 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 list beside it, and says once, in the map's place, that a land for the map was looked for and not
                 found;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
-                file of its own, and no element or attribute but those the pages are made of; a map's own style
-                sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
-                the map's place;
+                file of its own, and no element or attribute but those the pages are made of; an address that
+                carries its own content is looked for in every tag, attribute and style, and not in the words
+                between the tags, which a visitor is shown as words; a map's own style sheet has no rule that
+                begins anywhere but at a map, and sets nothing but a fill, a stroke and the map's place;
   the order     the parts stand in the one order, and the bird is a card of the site.
 
 Then it runs the build's own tests that need no pinned source: of the map's rule, of the page's maps (on the pages
@@ -87,6 +92,25 @@ READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are 
 # section holds the part's heading and one fixed line, and the part has no name in the row of names at the page's top.
 NOT_WRITTEN = re.compile(r'\sdata-unwritten="[a-z]+"')
 
+# A page that shows no status (Wikidata gives the bird none with a reference): its tile as the build's generator writes
+# it (page/sections.py, no_status), which is the small title, the note that none was found, the line that says where it
+# was looked for and the link to the item as it stood; and the “i” that the generator gives every note of what was not
+# found (page/make.py, info). Each `%s` is a place the generator fills. test_check.py holds both to the generator's lines,
+# and the three fixed words below to what the generator fills the places with: the tile's small title, the words of its
+# link and the letter of an “i”.
+NO_STATUS_TILE = '<div class="sx-tile sx-status" data-status="none">%s<p class="sx-means">%s</p><p class="whose">%s <a href="%s" data-label>%s</a></p></div>'
+THE_I_OF_A_NOTE = '<span class="tie">\u00a0<button type="button" class="i" popovertarget="%s" aria-label="%s"><span aria-hidden="true" data-label>%s</span></button></span>'
+THE_STATUS_TITLE, SEE_THE_ITEM, THE_I = 'Red List status', 'See the item on Wikidata', 'i'
+# The class of the status's tile. A page has one element of it, counted as a browser's reader finds them (elements_of).
+THE_STATUS_CLASS = 'sx-status'
+# How an “i” and its box are named: by these words and the first words of what they belong to, seven at the most, with
+# “…” after them where there are more (page/make.py, info; name_of_an_i below, which test_check.py holds to that line).
+WHERE_THIS_IS_FROM = 'Where this is from: '
+NAMED_BY_ITS_FIRST = 7
+# An item of Wikidata's as it stood: the address the build links (the item's permalink), as it stands in a page's markup.
+AN_ITEM_AS_IT_STOOD = r'https://www\.wikidata\.org/w/index\.php\?title=(Q\d+)&amp;oldid=\d+'
+A_DAY = r'\d{1,2} [A-Z][a-z]+ \d{4}'
+
 # The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
 # framework's own cleaner, so this list is the gate: anything else stops the check.
 TAGS = {'a', 'b', 'blockquote', 'button', 'circle', 'div', 'figcaption', 'figure', 'footer', 'g', 'h2', 'i', 'img', 'li', 'main',
@@ -106,9 +130,19 @@ MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9
 MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
 MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
 A_RULE = re.compile(r'([^{}]*)\{([^{}]*)\}')
-NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'(?<![A-Za-z])data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
+NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
                    r'textarea|foreignobject|math|template|frame|audio|video|source|animate|set)\b', r'@import', r'expression\s*\(', r'url\s*\(',
                    r'<\?', r'<!\[', r'<!doctype')
+# An address that carries its own content (“data:”). The same letters are a plain word of a sentence (“the following
+# data: …” in a passage of a book), and what stands between the tags a visitor is shown as words: the app reads a part
+# into nodes and puts the nodes into its page, and never hands the markup to anything as HTML again
+# (src/app/bird-side/bird-side-markup.ts). So it is looked for where a browser can take it for an address, and no
+# longer in those words: in the value of every attribute, as a browser's reader gives it; in every style; and, where
+# the reader below found none, wherever it is written inside a tag, which is where the markup has it when the reader
+# takes for words something that is written as a tag. What is written as a tag runs from a “<” to the “>” that closes
+# it, and a “>” inside a quoted value closes nothing; where no “>” closes it, it runs to the end of the markup.
+OWN_CONTENT = re.compile(r'(?<![A-Za-z])data\s*:', re.I)
+WRITTEN_AS_A_TAG = re.compile(r'''<(?:"[^"]*"|'[^']*'|[^>"'])*(?:["'].*)?''', re.S)
 MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
 
 
@@ -141,6 +175,7 @@ class Markup(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.bad, self.ids, self.opens, self.fragments, self.stack, self.styles = [], [], [], [], [], []
+        self.own_content = []                             # where an address that carries its own content can stand, and does
         self.in_style = False
 
     def handle_starttag(self, tag, attrs):
@@ -152,6 +187,9 @@ class Markup(HTMLParser):
                 self.bad.append('a <style> that is not the map’s own')
         for name, value in attrs:
             value = value or ''
+            at = OWN_CONTENT.search(value)
+            if at:
+                self.own_content.append('%s="%s' % (name, value[max(0, at.start() - 20):at.end() + 30]))
             if name.startswith('on'):
                 self.bad.append('a handler: %s="%s"' % (name, value[:40]))
             elif not (name in ATTRIBUTES or re.fullmatch(r'data-[a-z-]+', name)):
@@ -248,6 +286,12 @@ def markup_problems(part, boxes):
     reader = Markup()
     reader.feed(both)
     reader.close()
+    carried = reader.own_content + ['%s” in a style: “%s' % (at.group(0), style[max(0, at.start() - 20):at.end() + 30])
+                                    for style in reader.styles for at in [OWN_CONTENT.search(style)] if at]
+    if not carried:
+        inside = next((tag.group(0)[:at.end() + 30] for tag in WRITTEN_AS_A_TAG.finditer(both) for at in [OWN_CONTENT.search(tag.group(0))] if at), None)
+        carried = [inside[-60:].replace('\n', ' ')] if inside else []
+    bad += ['the markup holds “%s”' % held for held in carried]
     bad += reader.bad
     twice = sorted({i for i in reader.ids if reader.ids.count(i) > 1})
     if twice:
@@ -260,6 +304,36 @@ def markup_problems(part, boxes):
     for style in reader.styles:
         bad += map_style_problems(style)
     return bad
+
+
+def as_pattern(form, *places):
+    """A line of the generator's as a pattern: its own letters, and a pattern in the place of each `%s`."""
+    letters = form.split('%s')
+    if len(letters) != len(places) + 1:
+        raise ValueError('the line has %d places, and %d patterns were given for them' % (len(letters) - 1, len(places)))
+    return ''.join(re.escape(own) + place for own, place in zip(letters, places + ('',)))
+
+
+def name_of_an_i(shown):
+    """How the build's generator names the “i” of a statement, and its box, by the statement's words (page/make.py, info)."""
+    words = shown.split()
+    return WHERE_THIS_IS_FROM + ' '.join(words[:NAMED_BY_ITS_FIRST]) + ('…' if len(words) > NAMED_BY_ITS_FIRST else '')
+
+
+def elements_of(markup, name):
+    """The opening tags of the elements of a class in a piece of markup, each as it is written, as a browser's reader
+    of HTML finds them: in whichever order and quotes the classes are written, and whatever else the tag holds."""
+    found = []
+
+    class Reader(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            if any(name in (value or '').lower().split() for key, value in attrs if key == 'class'):
+                found.append(self.get_starttag_text())
+
+    reader = Reader(convert_charrefs=True)
+    reader.feed(markup)
+    reader.close()
+    return found
 
 
 def fits(line, present):
@@ -559,13 +633,23 @@ class Check:
                     self.dataset(who, of_it, part, wrong)
             elif kind != 'none':
                 wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
+        # The status is Wikidata's: one line of the record, read from Wikidata. Or the page shows none: where Wikidata's
+        # item gives the bird no status with a reference, the record has, in the place of that line, one line in the
+        # build's fixed words that none was found (no_status below). A page has the one or the other.
         status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
-        if len(status) != 1 or status[0]['source_kind'] != 'wikidata':
-            wrong('source', 'not one status, read from Wikidata')
+        none = [r for r in facts if r['kind'] == 'none' and r['shown'] == sections.NO_STATUS]
+        if none and status:
+            wrong('source', 'a status, read from Wikidata, and a line in the build’s words that Wikidata gives none: a page shows the one or the other')
+        elif none:
+            self.no_status(slug, p, part, boxes, facts, none, wrong)
+        elif len(status) != 1 or status[0]['source_kind'] != 'wikidata':
+            wrong('source', 'not one status, read from Wikidata, and no line in the build’s words that Wikidata gives none with a reference')
         else:
             word = status[0]['shown']
             means = sections.STATUS_MEANS.get(word.lower())
             page_labels = [t for _, t in p.of('data-label')]
+            if html.escape(sections.NO_STATUS) in part or sections.NO_STATUS_FROM in page_labels or '<div class="sx-tile sx-status" data-status="none">' in part:
+                wrong('source', 'the page says that Wikidata gives no status with a reference, and its record has the status “%s”' % word)
             if means is None or means not in page_labels:
                 wrong('source', 'the page does not say what the status “%s” means, in the build’s words' % word)
             if sections.STATUS_FROM not in page_labels:
@@ -616,6 +700,84 @@ class Check:
             wrong('card', '%s is no card of the site' % name)
         elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
             wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
+        # The page's own style is the build's style sheets, one after the other. After them the build's generator gives
+        # a page whose title has a long word one rule, so that the title fits a narrow screen (page/sections.py,
+        # title_rule), and the way in keeps that rule in the page's skeleton. The check holds the skeleton to it: the
+        # rule the generator gives this card's name, where it gives one, and nothing where it gives none.
+        elif self.own_style(slug) != sections.title_rule(card['Common name']):
+            wrong('style', 'the page’s own style is not the build’s style sheets, one after the other, with the build’s rule for a long word in the '
+                          'title after them where the card’s name has such a word (%s), and with nothing else' % card['Common name'])
+
+    def own_style(self, slug):
+        """What a page's own style holds after the build's style sheets, as the skeleton keeps it; None where the style
+        is not the sheets, one after the other, first."""
+        head = self.repo.text('%s/pages/%s.html' % (pieces.RECORD, slug)).split('<body>\n')[0]
+        styles = re.findall(r'<style>(.*?)</style>', head, re.S)
+        own = re.fullmatch(r'(?:\{\{css:[^}]+\}\})+(.*)', styles[1], re.S) if len(styles) == 2 else None
+        return own.group(1) if own else None
+
+    def no_status(self, slug, p, part, boxes, facts, none, wrong):
+        """A page that shows no status. Where Wikidata's item gives the bird none with a reference, the build writes no
+        status: the Conservation part says so, as a thing looked for and not found, in fixed words of the build's, in a
+        tile of its own (page/sections.py, no_status). The pinned item is not here: that it has no such statement is
+        held where the sources are, by the build's checker. What that checker holds of such a page is held here, from
+        the page and its record and in the build's own names: the record has one line that none was found, in the
+        Conservation part, and its note names the item and the day in the build's words; the page has one element of
+        the status's class, in its part and its boxes together, which is the tile marked “none” in its Conservation
+        part, written as the generator writes it and holding nothing else: the small title, the build's two fixed
+        lines, the “i” named as the generator names it, and the link to that item as it stood; a box says what the
+        record says was read for it; the page nowhere says what a status means, where one was read or of which year
+        it is; and no line of the page's own states a status. Every other page without a status is a page that lost
+        its status."""
+        sections, E = self.sections, html.escape
+        row = none[0]
+        if len(none) != 1 or row['part'] != 'conservation' or row['source_kind'] != 'none':
+            wrong('source', 'no status: not one line of the record, in the Conservation part, that none was found')
+        looked = row['note'].partition('read for it: ')[2]
+        read_in = [m.group(1) for m in (re.fullmatch(as_pattern(words, r'(Q\d+)', A_DAY), looked) for words in sections.NO_STATUS_LOOKED.values()) if m]
+        item = read_in[0] if read_in and row['note'].startswith('nothing was found; read for it: ') else None
+        if item is None:
+            wrong('source', 'no status: the line %s of the record does not say in the build’s words what was read for one (Wikidata’s item and the day)' % row['fact'])
+        elif (row['fact'], self.first.norm(looked)) not in p.of('data-looked'):
+            wrong('source', 'no status: no box of the page says what the line %s of the record says was read for it' % row['fact'])
+        # One tile of the status: every element of the status's class is counted, however its tag is written, so that
+        # no second tile stands beside the one that is read below, marked or not, in the part or in a box.
+        opens = NO_STATUS_TILE.split('%s')[0]
+        conservation = re.search(r'<section class="part[^"]*" id="conservation"[^>]*>(.*?)</section>', part, re.S)
+        if elements_of(part + boxes, THE_STATUS_CLASS) != [opens] or part.count(opens) != 1 or not conservation or opens not in conservation.group(1):
+            wrong('source', 'no status: the page has not one tile of the status, marked “none”, in its Conservation part')
+        else:
+            at = part.index(opens)
+            tile = part[at:part.find('</div>', at) + len('</div>')]
+            link = re.search(r'<a href="%s" data-label>' % AN_ITEM_AS_IT_STOOD, tile)
+            fine = True
+            if 'data-fact="%s">%s</span>' % (row['fact'], E(sections.NO_STATUS)) not in tile:
+                fine = False
+                wrong('source', 'no status: the tile does not say in the build’s words that Wikidata gives none (%s)' % row['fact'])
+            if 'data-label>%s</span>' % E(sections.NO_STATUS_FROM) not in tile:
+                fine = False
+                wrong('source', 'no status: the tile does not say that it was looked for on Wikidata alone')
+            if item and (link is None or link.group(1) != item):
+                fine = False
+                wrong('source', 'no status: the tile does not link the item the record says was read (%s), as it stood' % item)
+            # ... and the tile is those lines as the generator writes them, and nothing beside them: its small title,
+            # the note with its “i”, which is named as the generator names it by the note's words, the second line and
+            # the link. Only the item's address is the page's own.
+            the_i = THE_I_OF_A_NOTE % ('p-%s-%s' % (slug, row['fact']), E(name_of_an_i(sections.NO_STATUS)), THE_I)
+            written = re.compile(as_pattern(
+                NO_STATUS_TILE, re.escape('<p class="kicker" data-label>%s</p>' % E(THE_STATUS_TITLE)),
+                re.escape('<span class="st" data-fact="%s">%s</span>%s' % (row['fact'], E(sections.NO_STATUS), the_i)),
+                re.escape('<span data-label>%s</span>' % E(sections.NO_STATUS_FROM)), AN_ITEM_AS_IT_STOOD, re.escape(E(SEE_THE_ITEM)))).match(part, at)
+            if fine and not written:
+                wrong('source', 'no status: the tile is not written as the build writes it: its small title, the note with its “i”, the line that it was '
+                                'looked for on Wikidata alone and the link to the item, and nothing else')
+        of_a_status = set(sections.STATUS_MEANS.values()) | {sections.STATUS_FROM, getattr(sections, 'STATUS_READ_NOTE', None), getattr(sections, 'STATUS_ALSO', None)}
+        if ([t for _, t in p.of('data-label') if t in of_a_status] or any(key.startswith('wd:P141') for _, key, _ in p.marked)
+                or any(tie['value'].startswith('wd:P141') for tie in p.ties)):
+            wrong('source', 'no status: the page says what a status means, where one was read or of which year it is, and shows none')
+        for r in facts:
+            if r['kind'] == 'say' and sections.STATUS_SENTENCE.search(r['shown']):
+                wrong('source', 'no status: the line %s of the page states a status, and Wikidata gives none with a reference' % r['fact'])
 
     def dataset(self, who, lines, part, wrong):
         """A statement that rests on a row of an open data set, held from its lines of the record and from the page
