@@ -104,6 +104,20 @@ function loadsOf(page: Page): { count: number } {
   return loads
 }
 
+/**
+ * How often the page asked for a document. A page that loads itself anew while its first document is
+ * still being read is counted here and not by `loadsOf`: that document is never ready, so the
+ * browser says of one document that it is. The stories that hold a page to making no load of its own
+ * at its start count both.
+ */
+function documentsOf(page: Page): { count: number } {
+  const documents = { count: 0 }
+  page.on('request', request => {
+    if (request.isNavigationRequest() && request.frame() === page.mainFrame()) documents.count++
+  })
+  return documents
+}
+
 /** The files of the worker's own lists that it has yet to fetch. */
 const missing = (page: Page, files: string[]) => page.evaluate(async files => {
   const kept = new Set<string>()
@@ -636,9 +650,11 @@ test.describe('a new version of the site', () => {
 
   test('G: a first visit is one load: the page loads nothing anew, and keeps nothing in the tab', async ({ page, versions }) => {
     const loads = loadsOf(page)
+    const documents = documentsOf(page)
     await onDevice(page, versions)
     // The worker looks for a new version by itself some seconds after it has had something to do.
     await page.waitForTimeout(7000)
+    expect(documents.count, 'documents the page asked for: the visit\'s one').toBe(1)
     expect(loads.count, 'loads of the page').toBe(1)
     expect(await kept(page), 'the tab\'s storage').toEqual({})
     await shows(page, versions.first)
@@ -649,6 +665,7 @@ test.describe('a new version of the site', () => {
 
     test('G: the page has its stamp, asks for no manifest, loads nothing anew and throws nothing', async ({ page, host, versions }) => {
       await page.clock.install()
+      const documents = documentsOf(page)
       await page.goto('./')
       await expect(stampLine(page)).toHaveText(`Version ${versions.first.stamp}`)
       const loads = loadsOf(page)
@@ -656,6 +673,7 @@ test.describe('a new version of the site', () => {
       await page.clock.fastForward('31:00')
       await front(page)
       await page.waitForTimeout(1500)
+      expect(documents.count, 'documents the page asked for: the visit\'s one').toBe(1)
       expect(loads.count, 'loads of the page of its own').toBe(0)
       expect(host.requests.filter(request => /ngsw/.test(request.path)).map(request => request.path), 'requests for the worker or its manifest').toEqual([])
       expect(await kept(page), 'the tab\'s storage').toEqual({})

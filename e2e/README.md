@@ -5941,6 +5941,9 @@ a first visit,
 which is one load and keeps nothing in the tab;
 and the worker blocked,
 where the page asks for no manifest and loads nothing.
+Those two count the documents the page asks for beside its loads:
+a page that loads itself anew while its first document is still being read never says that that document is ready,
+so a load of that kind is seen only by the document it asks for.
 It runs on both screens and takes about two minutes on four workers.
 **A test that lets the worker register sees one request for the worker's manifest after a page's start where a worker controls the page.**
 The page loads itself anew only where the host has another build than the worker, which with the suite's one build is never.
