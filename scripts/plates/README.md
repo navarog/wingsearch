@@ -1475,9 +1475,10 @@ softened", in that order. It reads no mask and no scan. A plate under a licence 
 credit may be edited like any other since 9 December 2026 ("A licence that asks for credit",
 above): the site then says what was done in the licence's own line, "Adapted (cut to the card,
 background removed, edges softened) from …", and draws no separate line "Edited for Wingsearch".
-Five licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
+Six licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
 Cock-of-the-Rock's (card 603), the Blue-Grey Tanager's (card 612), the Many-Colored
-Fruit-Dove's (card 312) and the Plumbeous Redstart's (card 414). What changes a colour
+Fruit-Dove's (card 312), the Plumbeous Redstart's (card 414) and the Grassland Sparrow's (card
+628). What changes a colour
 (`levels`) is refused for a licensed plate as for every other.
 
 ```bash
