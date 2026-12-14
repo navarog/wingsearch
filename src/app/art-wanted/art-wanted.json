@@ -31,8 +31,7 @@
     696,
     697,
     698,
-    704,
-    2005
+    704
   ],
   "birds": {
     "52": "Bronzed Cowbird",
@@ -65,7 +64,6 @@
     "696": "Turquoise-Browed Motmot",
     "697": "Ultramarine Grosbeak",
     "698": "Vampire Ground-Finch",
-    "704": "White-Browed Tit-Spinetail",
-    "2005": "Short-Tailed Woodstar"
+    "704": "White-Browed Tit-Spinetail"
   }
 }
