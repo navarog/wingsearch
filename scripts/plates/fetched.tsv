@@ -1334,3 +1334,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 469	page	https://commons.wikimedia.org/wiki/File:Aquila_nipalensis_nipalensis_Hardwicke.jpg	2026-12-09T21:12:57Z	104291	c4aee02c5641b817cfb9a74a370c4578a406e714b35ff9a0bf9c48e5b6497866
 469	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Aquila_nipalensis_nipalensis_Hardwicke.jpg/960px-Aquila_nipalensis_nipalensis_Hardwicke.jpg	2026-12-04T17:04:15Z	296254	d12684f70d2cb680aa80c8c7fb8418ea5e023669635e791b093d5737d1128450
 317	rendition	https://ia803208.us.archive.org/BookReader/BookReaderImages.php?id=birdsAustraliav4Goul&itemPath=%2F35%2Fitems%2FbirdsAustraliav4Goul&server=ia803208.us.archive.org&page=n315_w960.jpg	2026-12-04T17:37:45Z	707581	bb7cfc5df344f57339531c1adf28b5e17ccd653d69ecf47d5a98480ca13e866a
+674	page	https://commons.wikimedia.org/wiki/File:Red_Curlew.jpg	2026-12-12T02:15:25Z	102608	4c04e64fb5347fa1a9c5838f64d7faaaf8bfe4b3b7682c2b80702ab759a3aa49
+674	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Red_Curlew.jpg/960px-Red_Curlew.jpg	2026-12-12T02:15:30Z	215166	18eeda73cb8fd25fdfe2ca77776fd9134ca4dc6d4c7349a4f0b7c4c018856fcc

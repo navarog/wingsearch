@@ -1562,8 +1562,8 @@ describe('historical plates', () => {
       expect(text(el.querySelector('figcaption'))).not.toMatch(/Licence|Adapted|CC BY/)
     })
 
-    // No plate of the pack rests on a licence alone, or is under a ShareAlike licence, so this one
-    // is made up. It has no ground, and nothing is printed in a ground's place.
+    // A made-up plate that rests on a licence alone, under a ShareAlike licence, so that the spec holds
+    // whatever the pack has. It has no ground, and nothing is printed in a ground's place.
     it('credits a plate that rests on a licence alone, and names the licence its picture is offered under', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: SHARED_ALIKE } }, false)
