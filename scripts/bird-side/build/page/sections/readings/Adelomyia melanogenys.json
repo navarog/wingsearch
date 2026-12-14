@@ -1,0 +1,854 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "This hummingbird has a genus all to itself: Adelomyia holds no other species.",
+   "key_sha256": "697a941639c0c804453a976dd90924d933bdeaaa6144bc2aebaa8199005ee248",
+   "note": "The ground says \"It is the […].\" The line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Evidence suggests that the birds living on one side of the Andes differ in their genes from those on the other side.",
+   "key_sha256": "2bdf72a06359d6e3271322416c6e1dc8f1644bcd996539192a33af865887e396",
+   "note": "The line keeps the hedge \"evidence suggests\" and the claim \"populations on either […]\". It only leaves out the stated reason.",
+   "rests_on": [
+    "wp:Systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How it is related to other hummingbirds is uncertain, and more study is needed.",
+   "key_sha256": "d430cc5a9a96d1f0c8cd43834e14140a54a89b74b0a7b885a7a68b9a1d193ced",
+   "note": "This matches \"Relationships with other […].\"",
+   "rests_on": [
+    "wp:Systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "People have described eight subspecies of it, going by the colours of the plumage and by where the birds live.",
+   "key_sha256": "4f560b55f63836245609a4ddeb49d4a52c3a617bf0ef34f65ed57df3dc75d2aa",
+   "note": "This matches \"Based on plumage […]\". The line uses plainer words.",
+   "rests_on": [
+    "wp:Systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A recent study found six branches in its family tree. Their limits lie at clear barriers in the land and do not match the limits of the subspecies recognised today.",
+   "key_sha256": "c9360ae998508974b3dcbc984d81c0891d3acea29ba4b88d0b63bec41bde59ac",
+   "note": "The ground says \"A recent study... recovered six monophyletic […].\" \"Six branches in its family tree\" is a plain rendering of the six monophyletic clades.",
+   "rests_on": [
+    "wp:Systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long an adult is: about 8 cm",
+   "key_sha256": "94b85e9c2ea6f3b4fd377e4e1ae2cf748b02261c679c2bd1a81789442f6ce398",
+   "note": "The ground says \"Adults measure approximately […]... in length\". The line keeps the hedge, the number, the unit and what the figure measures.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its upper side shines green and bronze. Underneath it is pale, with specks of bronze and green.",
+   "key_sha256": "a4624bf9b7c22487ffc25846aa5eb312d06857204e28d7359d047b68804057ca",
+   "note": "This matches \"The upper plumage […]\" and \"The underside is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A black patch marks the cheek under its eye, and over it runs a white stripe.",
+   "key_sha256": "1bf2bdd8bfd4feb100c02c9d75171555173a553300400997ee323f7866fd29a7",
+   "note": "This matches \"a black cheek […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "look3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male and a female look alike and cannot be told apart.",
+   "key_sha256": "fa531b973b78771817ca9c6b253f555999e0ca6c4797b957e95f0c7e1a1887be",
+   "note": "This matches \"a monomorphic species […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives in cloud forests on mountains.",
+   "key_sha256": "035399959cd2bdf24bb6007e18c2bf9d70542559d80ff862458c29ff7e5a7096",
+   "note": "This matches \"It inhabits Neotropical […]\". The line only leaves out the elevations and countries.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How high up it lives: 1,000–2,500 m",
+   "key_sha256": "f50f53b5a352cc0ef93b832ac3554dbfd2a033fde27ce20abf8dc0a82cd615f3",
+   "note": "The sentence gives 'at elevations of […] the line has the same span, unit and meaning.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "e-low",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Ecuador’s subtropical forests: 1,400 m",
+   "key_sha256": "5ff71eda1748fda7b9a19ea4a92c263d9651541987d60baeb16b69f1b5d94f05",
+   "note": "The sentence gives 'from subtropical forests […])' for its range in Ecuador, and the line names the same figure for Ecuador's subtropical forests.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "e-high",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Ecuador’s cloud forests: 3,000 m",
+   "key_sha256": "548b88c06e51ca5ba2eae90fe107afb2e75c3101bff54a4159776bf7844b0cad",
+   "note": "The sentence gives 'to cloud forests […])' for Ecuador, and the line matches it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "e-coast",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The Chongón Colonche forest: 600 m",
+   "key_sha256": "825e780335bc35f8ed1d41c54a3640209a2fc357643f828a22b60825eb6f6f6c",
+   "note": "The sentence gives 'the Chongón Colonche […])', and the figure and its name match.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It drinks nectar from flowers, often close to the ground.",
+   "key_sha256": "60352306ac60d115a92c33eda1cc88762a7ab6595473b6adb40f85a4d0c64a22",
+   "note": "The sentence says 'feed on the […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It feeds either at flowers with short tubes, or from holes at a long-tubed flower’s base.",
+   "key_sha256": "c767c4e304771b55d1d06b937bf205392e57187c0f4bec00e16ca20ea141562b",
+   "note": "The sentence says 'either from short […]', and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "food3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Like other hummingbirds, it likely eats insects as well, for extra nutrients.",
+   "key_sha256": "a0394577eb5f27207b92e21fe4cc66c9f0ef63e2a79e213710a24661527ee75e",
+   "note": "The sentence says 'Like other hummingbird […]'. The line keeps the hedge 'likely'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Small insects that get caught on the nest, or inside it, may be collected as well.",
+   "key_sha256": "6a0eaf2da67b44f72f61f84f9ad43844ea5fe04fe0aabbf7a244b75bc8943b36",
+   "note": "The sentence says 'may also collect […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "food4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It does not join others to feed, not even at a tree in flower.",
+   "key_sha256": "a24fb98f225a660406af0b82cf45ba601a3b19ca0e2868da521a3f1e682c0b63",
+   "note": "The sentence says 'does not gather […]', and the line matches it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "db9ca53517b37e5e02bcbbdf52df01819928955138f91250bb4663994e130fa3",
+   "note": "The sentence says 'A clutch consists […]', which matches 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 17–20 days",
+   "key_sha256": "19c043eea5690973742b76e519428558531aaf92368171163ecb40da22ae552b",
+   "note": "The ground says \"approximately 17–20 days\" for incubation. The line keeps the hedge as \"about\" and the span is the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "brood",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Brooding the hatchlings: 7–8 days",
+   "key_sha256": "9e23edd333db70bf01606e0d6892d2694e8413f9daaa4ac98f1c2aff5e35f108",
+   "note": "The ground says \"brooding hatchlings for […]\", which is the same figure and the same thing.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The eggs are white. Two measurements are given: 12.4 by 8.7 mm, and 12.6 by 8.6 mm.",
+   "key_sha256": "0408c27d6a8e506e2acda402d5bf8590cc8fa88b47592b1b033a20a2ce26c8a8",
+   "note": "The ground says \"two white eggs\" and gives the measurements \"12.4 mm × 8.7 […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "It is the female that incubates and that feeds the nestlings.",
+   "key_sha256": "e8a12d62235905fb960f92eb7a966a5296bdb60931250cf18bfa4dddca6e2c39",
+   "note": "The ground says only \"Female speckled hummingbirds […].\" The phrasing \"It is the female that…\" implies only the female does so, and this sentence alone does not carry that.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Moss and cobweb make up the nest, a bulky cup with a lining of plant fibre.",
+   "key_sha256": "8f8021799b7d46670bedec8d11b9d151fa0658dbde96ddaebc21f0cd91670203",
+   "note": "The ground says \"a bulky cup […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Nest-building has been seen on mossy trunks or on ridges of rock, at the mouths of caves, 1 to 3 m up.",
+   "key_sha256": "d5db6eb141e6aa98e7996ede03f41d6257cf37570c9075a3d74f3a0694eaec37",
+   "note": "The ground says nest construction was \"observed on moss […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives alone. These birds do not live in flocks, and do not migrate in flocks either.",
+   "key_sha256": "95074f76bc422f192fbb3000dbe063e11f212724374cc6929b36cca64b4769bb",
+   "note": "The grounds say \"a solitary species\" and \"neither live nor […]\". The line restates both.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "No pair bond ties a male to a female. The species is mainly sedentary: it mostly stays where it is.",
+   "key_sha256": "3869dccd295483553c1c8494f304ad2b466b989f3dfe69d97f907622a0e74cc3",
+   "note": "The ground says \"no pair bond […]\" and \"a mainly sedentary species\". The line keeps the hedge with \"mainly\" and \"mostly\".",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Even so, some birds may move to lower ground once the breeding time is over.",
+   "key_sha256": "58f35d29f506f52991a717f3e27bb9496b7f6c7725b0bbc72c8837f5ed42e8fa",
+   "note": "The ground says \"individuals may disperse […]\". The line keeps the hedge with \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The male has no share in building the nest or in brooding the young. After mating he and the female part.",
+   "key_sha256": "4956584cbf5f6db7e7c8beaf6d0340be4a5948a044b28bf56ce0c8d5ca521ea3",
+   "note": "The ground says males \"do not […]\". The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Females, like males, may take more than one partner.",
+   "key_sha256": "2b75191a98634573e2fdac905d864789cae2a99942c88ca3789f0182bfcc06e0",
+   "note": "The grounds say \"both males and […]\", and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "While the eggs are being incubated, its spells of brooding are shorter than those of most hummingbirds.",
+   "key_sha256": "3933bada8074447053380c9d9219ff80687629c18992b7d10621127c879e3b1c",
+   "note": "This restates \"broods for shorter […]\" without adding anything.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "All six countries are filled whole, though the sentence places the bird in their Andes and, besides, in some cut-off mountain forests of western Ecuador and Venezuela.",
+   "key_sha256": "d355b92fb4b3a5a9c75225b5a4f821cd53995e3fd54158f1c767e0815a188432",
+   "note": "The legend fills Venezuela, Colombia, Ecuador, Peru, Bolivia and Argentina whole, and T12 shows Ecuador's area holds its main part and the Galapagos. The sentence's words are \"the Andes of …\" and \"some isolated montane […]\", so the line describes the map and the sentence correctly and agrees with ruling T4 (fill a named land whole).",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its home is the Andes of six countries: Venezuela, Colombia, Ecuador, Peru, Bolivia and Argentina.",
+   "key_sha256": "3ac1abc633c3af02f4e4fa557dd10f0b0948ad1b4b27550c20cd082bb48f1679",
+   "note": "The sentence says the bird \"is confined to […]\". Leaving out the isolated forests is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Some cut-off mountain forests of western Ecuador and Venezuela have it too. It lives nowhere else.",
+   "key_sha256": "d1393f2d47287be56c317c67759d819327852aa7a6560f453a90b9e426faf5a0",
+   "note": "\"As well as […]\" supports the first sentence, and \"is confined to\" supports \"lives nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Ecuador it lives on both sides of the Andes: on the slopes that face east and on those that face west.",
+   "key_sha256": "d862ce73d739bd7e71df8f4683a462e0f114e9122c3014071a30c941069d8990",
+   "note": "This matches \"ranges across both […]\" in Ecuador.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "About 130 km from the Andes, in the Chongón Colonche cordillera, lives a population cut off from the others.",
+   "key_sha256": "d67c82d4f38666fc64f708fa232c8ac4c900b2862295b073baa6582b0aec308e",
+   "note": "This matches \"one isolated population […]\", with \"ca.\" kept as \"About\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "At moderate heights in the Andes this hummingbird is very common.",
+   "key_sha256": "1b8fec2bfce77ac06f4ef5a2d79997fd3771589c78fc422eae6a635d36a77367",
+   "note": "This matches \"A very common […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Pairs on each square kilometre in the Andes above Cali, Colombia: at least: 10 […]",
+   "key_sha256": "8681560ba44527bf8d288cba45dc394ee1f5563e9aeabb0e3ce6dbb161b21b5a",
+   "note": "The figure, unit, place and hedge all match \"densities of at […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "When the brooding is over, the adult stops going into the nest. It perches close by instead until the young fledge, perhaps to watch for predators.",
+   "key_sha256": "76bb1a914b1d6b3e684652faac1934ff9c1a4c074154b80083cd2c4ed09800fe",
+   "note": "This matches \"After brooding and […]\", with \"potentially\" kept as \"perhaps\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "That is odd, since a bird perched outside a nest may give its place away to predators.",
+   "key_sha256": "b83f03ad30363404ce3627356e0967d909ebab0f2224d1c46dfdd25445e3da23",
+   "note": "\"This behavior is […]\" is said plainly, and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "To keep clear of competition it often travels several kilometres, so its visits to the nest are fewer.",
+   "key_sha256": "f34e5bc2ee8151fcf4769072c4a1ba9684e607c5d3b8aa8c485b2ce33322d9c7",
+   "note": "\"often travel several […]\" is kept with its \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Nests of this bird can be found at any time of the year.",
+   "key_sha256": "241bb51af59f276d4dcf79b7a05fb146a0e01d39695afda5de2f5a1309ce6ab8",
+   "note": "\"Nests can be […]\" is said in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Speckled hummingbird”, the revision of 7 June 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q503619, as it stood on 6 September 2026: its one mass, 0.4 gram, is marked as a birth weight and is shown as that under Size and look.",
+   "key_sha256": "922f3a066f9da1adef9bcff72d49a8e1defedc2dfeba5dd7bdb894af8ef1c877",
+   "note": "No sentence, list, table, caption or box entry of the article gives a weight. Wikidata's one mass, P2067 0.4 gram, is marked \"birth weight\", as the line says."
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Speckled hummingbird”, the revision of 7 June 2026: no sentence, list, table or caption gives one. Wikidata, item Q503619, as it stood on 6 September 2026: no wingspan.",
+   "key_sha256": "5bae9877dbfbc1b0b00c0585297267420b8db39b2a9318d1f9649a8631e24580",
+   "note": "No part of the article gives a wingspan, and the Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Ecuador’s two rows are the ends of the bird’s range in height there, from subtropical forest up to cloud forest. The last row is the forest of one cut-off population. Not every row fits inside the span of the first.",
+   "key_sha256": "6949f586d40e7e74b93febfd9564af91c8cbd259b5199fcc04d9ad92d4ec92fc",
+   "note": "The Ecuador rows are \"from subtropical forests […])\", and 600 m is the \"one isolated population\" of Chongón Colonche. 3,000 m and 600 m both fall outside 1,000–2,500 m, so not every row fits the first span.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The map is filled only from one sentence of Wikipedia’s. Each of the six countries it names is filled whole, though the sentence places the bird in the Andes of these countries; the Andes are a mountain range and no area of the map. So the map shows more land than the lines below tell of. The cut-off forests of western Ecuador and Venezuela and the Chongón Colonche cordillera, named in those lines, have no fill of their own.",
+   "key_sha256": "d1ec991b352b2b0715d09e378ee42bbc244bcaff242ee8cd1c2e33ebe7373c15",
+   "note": "The map lists the six countries under Lives from the one sentence \"confined to the […] …\", each filled whole as T4/T11 allow, so it shows more land than the lines tell of. The isolated forests and Chongón Colonche have no fill of their own; T12 shows Ecuador's fill also holds the Galápagos, which \"filled whole\" covers.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b200e3cf740702069aee810903f44c1c9b5c545ea8bb66f95636d0ab14674cc2",
+   "note": "\"confined to the […] … Venezuela\" and \"isolated montane forests in … Venezuela\" name parts of the land where the bird lives. T11 lets a named part fill the land whole.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9e7db241f2f33f0bb18ab059c17b345b90da190fc30021b9b51b0a32eef10eb8",
+   "note": "\"confined to the […] … Colombia\" names a part where the bird lives, and by T11 a named part fills the land whole under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "529006c579e8272b5fea2f5aad5aca389812301a93a8e35b9411086cfcc5743f",
+   "note": "\"the Andes of … Ecuador\" and \"isolated montane forests […]\" are parts where the bird lives, filled whole by T4/T11. The fill also takes in the Galápagos, which the sentence does not name.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b86634210c4464874c4890512025a701420ee0d16cdd674f737523c374dad448",
+   "note": "The sentence says the bird 'inhabits' cloud forests and is 'confined […] … Peru'. That names a part of Peru as a place where it lives, and T4 and T10 let a writer fill a named land whole for a named part.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d662435b2dc7a85def812c1a420a04be4bce91292e9ef0168254b33df7c9f7ef",
+   "note": "'confined to the […] …' names the Bolivian Andes as where it lives. Filling Bolivia whole under 'Lives' follows T4 and T10.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4eb1a3f136e21168ad6d5c6fc5c229f2f9133d277d2de67db52973def5eda603",
+   "note": "'the Andes of Argentina' is named as a place where the bird lives. Filling Argentina whole for that part follows T4 and T10, which allow a whole fill for a named part.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d6a7459497e0a8643f4d5b3346f5930481d7156765dc766b3f3af70e6bf62cbf",
+   "note": "The sentence 'Not globally threatened […])' states only Least Concern and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Alone in its genus",
+   "key_sha256": "844df58c820336e167501e453da93e3756f562a9f97737186f585c36ea9f69a1",
+   "note": "'It is the […]' carries 'Alone in its genus'. The title claims nothing about the other statements beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Systematics/p1/s1",
+    "wp:Systematics/p1/s2",
+    "wp:Systematics/p2/s1",
+    "wp:Systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Bill and tail are counted in.",
+   "key_sha256": "c81baf7292420beeca8b6d23cc111213cb09dfbb937a104e0bb7f44b196934a1",
+   "note": "'in length (from […])' says that bill and tail are counted in the 8 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "120329d9989238895fb5859cb5a8fe07d964f24dd093e3d4fd71b7a4333bad7d",
+   "note": "Wikidata gives the mass 0.4 gram, marked with the role 'birth weight', so the name 'Its weight at birth' is what the ground says the figure is.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata’s figure, marked there as a birth weight.",
+   "key_sha256": "b2e5491a380514dbdf733027e31c4e7d7d4467d51039710e7c59f04e93c638d6",
+   "note": "The figure is Wikidata's ('mass: 0.4 gram'), and Wikidata marks it with the role 'birth weight'.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a0c8fb3c19ec755a11d29a7852b0968ec2773713f474e5fb69c46dff6197ba76",
+   "note": "The part holds a length, a weight, the plumage, the cheek patch and the likeness of the sexes. 'Size and look' covers these and claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its cloud forests",
+   "key_sha256": "48ee8d9e8c52400e56277c07a6d84c0845ce33bf83715a3eaafec3fcb4241695",
+   "note": "'inhabits Neotropical montane […]' carries a row named for its cloud forests beside that elevation span.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "94fda28ed8395cafbb2b7f323a459ba76c0578b0842c0a9649f01306a4fce732",
+   "note": "Wikidata's item Q503619 gives 'litter size: 2', with a named source, so the line 'Wikidata has:' standing over '2' is true. It claims nothing more.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Incubating the eggs",
+   "key_sha256": "189e989fdd6e24007d1096338216e47e9e4ebd25ad9e37ea086878e71bf78174",
+   "note": "The row title fits 'The incubation period […]', and the figure keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "There it is particularly abundant.",
+   "key_sha256": "fe6ec43697c8faefe838bca7a44ec5d47acbbaf0f327fb05aa4afc2f4700e458",
+   "note": "The source says 'Particularly abundant in […]', and 'There' refers to the place named in the figure's title. The line adds nothing.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Adelomyia melanogenys",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "8003",
+   "verdict": "true",
+   "line": "The female incubates the eggs and feeds the nestlings.",
+   "key_sha256": "24f262709013698666fb6ff2e3dbecfae0baad5d854277de035f49f2cef02b44",
+   "note": "The grounds say \"Female speckled hummingbirds […]\"; the line says the same in plainer words, and adding \"the eggs\" as the object of incubating adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  }
+ ]
+}

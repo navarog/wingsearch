@@ -1,0 +1,647 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the middle of its white chest this dove has a bright red patch: its “bleeding heart”.",
+   "key_sha256": "557b0a5fdac207a9bff6960508b57bf1e36afc0fb0f2f6fc91e63a911fcbf1f6",
+   "note": "The grounds say it has a […]' and a 'bright red \"bleeding […]'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Faint pink around it looks like blood stains that are fading.",
+   "key_sha256": "a7ffc658d2ae776a471af47c6ffc50f395bc3782e083767a7ecb4234c2175a1b",
+   "note": "The grounds say 'a surrounding faint […]'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "No other bleeding-heart shows the “blood” so strongly. A reddish tint runs on down its belly, which makes it look still more like a blood stain.",
+   "key_sha256": "93c9413ba63ac1ab29a45e61a1c9606956cbbf66307ba39e401169b6db26c85a",
+   "note": "The grounds say 'the species in […]' and 'a reddish hue […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The red patch of the Mindanao bleeding-heart is larger, though.",
+   "key_sha256": "2bdd7e32de32571cc3c7e68e9d2a923017798a7fafa37b888ead01175c3169cf",
+   "note": "The grounds say 'the Mindanao bleeding […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A male’s red patch tends to stand out more; a female’s is slightly duller.",
+   "key_sha256": "369cd2256972a122b3447b8f5fa844c02866b99c6043c991ebea1420ff5acf81",
+   "note": "The grounds say 'males tend to […]'. The line keeps the hedge 'tends to'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a ground dove of middle size. Its legs are long, its tail is short and its body is round.",
+   "key_sha256": "becdcf395aeca8afeb7693dada8b4d50986a7373852b8a06347611e135cedef5",
+   "note": "The grounds say 'a medium-sized […]' and 'a round body […]'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s1",
+    "wp:Description_and_taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A male tends to be bigger than a female.",
+   "key_sha256": "5d81546b39a6d13c236c8aa029a7eedfb9eb376274bb16d7ddcfaa7eb1b75c9b",
+   "note": "The grounds say 'males tend to […]'. The line keeps 'tends to'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its upper side is slate grey. But it shimmers: as the light changes, it can look bottle-green, royal blue or purple.",
+   "key_sha256": "8b41299981f966967e0cdd4a2ee16e6964d522f997a2782fcabca1d0f494c6e7",
+   "note": "The grounds say 'slate grey in […]'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "look3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It has black bands on its wings. The underside of the wings is buff or chestnut.",
+   "key_sha256": "b61bbb48d8f316017ae4b66639d7e6557e3075cbe067ab12d06f80c073a93795",
+   "note": "The grounds say 'On their wings […]'. The line leaves out the belly, which is allowed.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The throat is white, like the chest.",
+   "key_sha256": "98aa2407a2cddba368a0dd3004d36e46a3e7c2060a2231264330079a35480ca8",
+   "note": "The grounds say 'It has a […]'.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its home is the forest: old forest that was never cleared (primary) or forest that has grown back (secondary).",
+   "key_sha256": "555bb9f7fc88d40e2319a3b4052cfd325285c9f13d851af3466938d7980c6499",
+   "note": "The grounds say \"lives in primary […]\". The glosses for primary and secondary are plain words for those terms and add no new fact.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How high above the sea it lives: up to 1,400 m",
+   "key_sha256": "c908125767c1c40d4565e49446727e0c00dd525e88e338ce4bce2e929267a91a",
+   "note": "The grounds say \"can be found […]\". The number, the unit and the \"up to\" are all kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "89064fcd07aaf8db483c44b6fd9d7d26feb79543284a6d4c09902c5feb509a99",
+   "note": "The grounds say \"they usually lay […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In this it stands apart from the other bleeding-hearts: two eggs at a time is its usual number.",
+   "key_sha256": "c7ad719d0fe8dbfa385c1acb67ce894e56e8ccec465bf1ca4d8add026b4f999a",
+   "note": "The grounds say \"Unlike the other […]\". Both the contrast and the hedge are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The months when it has been recorded to nest are May and June.",
+   "key_sha256": "b7c5dfb58fb2a11c5027bc1671a4126bd39c58bd1b12d34774a2ee71aec55542",
+   "note": "The grounds say \"It has been […]\". The line keeps \"recorded\" and adds no other month.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a shy, secretive bird, and very quiet.",
+   "key_sha256": "b8648746bd311445275d0fdeb0c066b5f1ef4a7954fbb4b62805c3e8f97f6db3",
+   "note": "The grounds say \"They are shy […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It rarely leaves the ground, except when it nests.",
+   "key_sha256": "31352c9f7b8b1da202a73d2c6aa411e71fe2d6ea54e20fe9c36976ff9596e049",
+   "note": "The grounds say \"rarely leave the […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "call1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "People describe its call as one sad coo, said over and over. The coo lasts 1 to 2 seconds, and it rises and falls.",
+   "key_sha256": "00a6b3895fa3d4f8231ae26f300c9ff82b9142805e10521a3e0192bd4efbf9ae",
+   "note": "The grounds say \"described as a […]\". Every part is kept.",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "call2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It has a display call too, of 5 and 3 notes, given in a gruff voice.",
+   "key_sha256": "227be7b1235bfb217c91ca737b3a41c3d9a28330a2e631535276dac051eed0b9",
+   "note": "The grounds say \"a 5 and […]\".",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nomap",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Not shown: a map. No sentence of the article says in which land the bird lives. Singapore is named only for its zoo, which sent birds back, and the Philippines only through a law that protects the bird. Read for it: Wikipedia, “Luzon bleeding-heart”, the revision of 11 September 2026: no sentence names a country, state, province or island of the map’s set as a place where the bird lives. One sentence names Singapore, for a zoo that sent ten birds back; one names a law of the Philippines. The islands of the three subspecies (Luzon, the Polillo Islands, Catanduanes) stand in a list, which this page does not cite, and none of them is an area of the set.",
+   "key_sha256": "34f5aa2077aab2f711ffb9273763b85e1c18ed92c24418a574408cd9fd08d3ba",
+   "note": "No sentence names an area of the set as a place of the bird. Singapore stands only in \"Singapore Zoo sent […]\" and the Philippines only in \"Philippine Law RA 9147\". The protected parks and the subspecies list (Luzon, Polillo Islands, Catanduanes) name no area of the set. I could not check from the grounds the line's claim that the page does not cite that list."
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It lives in a handful of protected areas, among them Mount Makiling, the Quezon Protected Landscape and the Bulusan Volcano Natural Park.",
+   "key_sha256": "daf217e46e1821447494f4d6dc5526b4a86eb1abdbbd8942683e8153d93560a1",
+   "note": "The grounds say \"It occurs in […] …\" and name Mount Makiling, Quezon Protected Landscape and Bulusan Volcano Natural Park. \"A handful\" matches \"a few\", and \"among them\" keeps it from being a full list.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Subspecies recognised: 3 subspecies",
+   "key_sha256": "5ecc0234029328331a580e3a5d57449d7c942a3dc3c87a4de64cfa61ecac95d1",
+   "note": "\"Three subspecies are recognized\" gives the same figure and name.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In captivity it is widely kept, and it is bred there too.",
+   "key_sha256": "36f0414d624659889d115bc45e2f9f7c9a0c014df969608ac31f9f73c095de55",
+   "note": "Matches \"widely kept and […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How pure the captive birds are is not known: the subspecies may have been crossed with each other.",
+   "key_sha256": "8d09c70447edf14c3e97fe10104fad476d43f9759d0a7b7e69dd3d4132378557",
+   "note": "\"Genetic purity of […]\": the line keeps the hedge with \"may\". \"Crossed\" is read as interbred, and the line does not say people crossed them on purpose.",
+   "rests_on": [
+    "wp:Conservation_status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its habitat is being destroyed: by illegal logging, by mining, and by slash-and-burn clearing that turns it into farmland.",
+   "key_sha256": "1c46ecddbc55472944e5f16a4e3f992fce5d44a8c0d6dd63b3a3f3496ef8718d",
+   "note": "\"Destruction of its […]\": the same three causes.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its numbers are going down.",
+   "key_sha256": "1cb3b866216782b902d829c26ba69d37f36e531ea88e1ab1bce4e098a5876f22",
+   "note": "\"With the population […]\" (the IUCN assessment) carries \"numbers are going down\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is hunted for meat and for the pet trade. Its handsome plumage makes it a bird that is trapped heavily for the illegal trade in wildlife.",
+   "key_sha256": "839256acd5a5d2d81c427b523ad2d2663380e3b6a5582c1d271116de318a6359",
+   "note": "\"Hunting for the […]\" and \"Its attractive plummage […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Often it is caught by accident too, in snares that hunters set for red junglefowl and rails.",
+   "key_sha256": "bafed0ee772ea3e303edaf36152c6d89abd03421491954b9cdfa73c8b9776722",
+   "note": "\"Also often bycatch […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A law of the Philippines, RA 9147, forbids anyone to hunt, catch or keep these doves.",
+   "key_sha256": "2bae070a2d026c956453db02302acdef700a77e3cfcef2d383988539aa9dd01d",
+   "note": "\"It is illegal […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Even in protected areas it is still poorly guarded from hunters and from the loss of habitat, and these threats go on.",
+   "key_sha256": "92d9e6438d97e1f5cc2528cdfa2dfc8ed2641821867a9b03d725cbcc5229a49d",
+   "note": "\"Actual protection from […]\": \"poorly guarded\" is a plain word for \"lax\".",
+   "rests_on": [
+    "wp:Conservation_status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An older name for it was paloma de punalada. That means ‘stabbed pigeon’.",
+   "key_sha256": "b52bdc64d68ec130b961af246cb0e627bb8b0a1439f03028436eba97cd9c9f99",
+   "note": "The ground says \"It was also […]'\", which carries an older name with that meaning.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Nowadays the shorter punalada is the more usual name.",
+   "key_sha256": "b87181c0261ac6cb7f91ce46a451e82cc60e12965b93ab82510fa693e3c1e896",
+   "note": "The ground says it \"is nowadays more […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Singapore Zoo sent 10 of these doves back in 2020. They were to be set free in the wild one day.",
+   "key_sha256": "1703c9b81838d60e6e6c7ed5859e778af99ea94a0bf81a409626a4f049d848c6",
+   "note": "The ground says \"In 2020, Singapore […]\"; \"one day\" keeps the hedge of \"eventually\".",
+   "rests_on": [
+    "wp:Conservation_status/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The place was unknown, and as late as 2024 there was no news of whether the plan went ahead.",
+   "key_sha256": "61967990a28217a55fe63b530b8735b4910fa6f1cf1338347dea40c1bb6a1662",
+   "note": "The grounds say \"in an unknown location\" and \"As of 2024 […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p4/s2",
+    "wp:Conservation_status/p4/s3"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "People also call it the bleeding-heart pigeon or the bleeding-heart dove. Another name is punay.",
+   "key_sha256": "cf04381431ec51cb9e1e047207bb55b911d0fb82957252f4da2f2c68df78fd77",
+   "note": "The lead sentence names \"bleeding-heart dove […]\" as other names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Bleeding-hearts get their name from the red patch they wear on the chest.",
+   "key_sha256": "ed4532e0243614496437e02d660613961f6332f68476b3cba5afb6b349cc6b5c",
+   "note": "The ground says the genus is \"known as 'bleeding […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its scientific name is Gallicolumba luzonica. Gallicolumba is the genus it belongs to; it is a kind of ground dove.",
+   "key_sha256": "d2c92b72c094b31999035e9bf4664f817bfb877fc80dca2aad062d76fea676d7",
+   "note": "The ground says \"(Gallicolumba luzonica) is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Luzon bleeding-heart”, the revision of 11 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1049295, as it stood on 31 October 2026: no wingspan.",
+   "key_sha256": "9f24417825192d48126440a57ad7d88c7ec37192f93c06cf483e23eefe534350",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata item has no P2050 statement, only status, litter size, incubation, mass and endemism."
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A curled maggot stands for “grubs”.",
+   "key_sha256": "cb04dea3d3425b5451614093e782e089c77907d1e39086374b72c4d913cd1ee8",
+   "note": "The picture under \"grubs\" is lorc/maggot, which the reader saw as a curled grub and which was judged a stand-in. The note calls it a curled maggot standing for \"grubs\", from \"They eat seeds […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5a18cca1a1216ea55694de7ed0a95386ee8114bb8410e491baef174142b4b208",
+   "note": "The sentence states only \"near-threatened\", with no year, so it gives no other Red List status and no newer year than Wikidata's 2021.3.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The bleeding heart",
+   "key_sha256": "96eefa6b477207d93711a176e7e949c4f03259c7deee59133957f376dc43340a",
+   "note": "The title stands over lines about the bright red \"bleeding heart\" patch on the chest, which the article calls its most distinctive part and the source of the name \"bleeding-hearts\".",
+   "rests_on": [
+    "wp:Description_and_taxonomy/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description_and_taxonomy/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description_and_taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "e4561dc220f6de63495a7cb2940d997b1336a73f4cf43249e43f476087eaa032",
+   "note": "\"How heavy\" names a mass figure: Wikidata gives \"mass: 196 gram\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for a grown bird.",
+   "key_sha256": "092928ed245e2829f6a76ee4e96dd7ee09e30888304bbbf6a53b6fe3d4ceeb7c",
+   "note": "Wikidata marks the 196 gram mass with the role \"adult weight\", so \"Wikidata's figure, for a grown bird\" holds.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "55a578e2ddda139edfac6fe0d59a773de6dad8848fbfbf3229ef5d36c566f1ff",
+   "note": "The part holds weight, body size and shape, plumage colours and the dimorphism in size, all fitting \"Size and look\".",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description_and_taxonomy/p1/s1",
+    "wp:Description_and_taxonomy/p2/s2",
+    "wp:Description_and_taxonomy/p2/s1",
+    "wp:Description_and_taxonomy/p1/s2",
+    "wp:Description_and_taxonomy/p1/s3",
+    "wp:Description_and_taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Home and food",
+   "key_sha256": "7fbbd9355aeed9257f28ba760381005011f3bbed157698efcb4397fdd71bb51e",
+   "note": "The part holds habitat (\"primary or secondary forests\", altitude up to 1,400 m) and diet (\"seeds, berries and grubs\"), fitting \"Home and food\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "602379b2918cc0f561dcdb17af21ed3baf4c643b2b02c851538502bbe3ba2f60",
+   "note": "The figure 2 is Wikidata's \"litter size: 2\", so \"Wikidata has:\" correctly names the source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gallicolumba luzonica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e4e1b505681bde66215584c3c58f0c26db4887cd6ecf5f4f2bc15f3e12e17e04",
+   "note": "The part holds shy, secretive and quiet behaviour, rarely leaving the ground, and the descriptions of the call and display call, fitting \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description_and_taxonomy/p3/s1",
+    "wp:Description_and_taxonomy/p3/s2"
+   ]
+  }
+ ]
+}

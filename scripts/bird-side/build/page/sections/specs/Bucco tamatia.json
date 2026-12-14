@@ -1,0 +1,718 @@
+{
+ "bird": "Bucco tamatia",
+ "slug": "spotted-puffbird",
+ "name": "Spotted Puffbird",
+ "sources": {
+  "wikipedia": "Spotted_puffbird",
+  "wikidata": "Q1276054",
+  "wikidata_status": "Q28107354"
+ },
+ "why": [
+  "The lead is the spots. The card calls the bird spotted, an 1882 book calls it speckled, and the article’s description puts black spots and scales on a whitish underside; its three subspecies differ in how heavy the spotting is.",
+  "The article is short and the book’s passages are few, so the page is short too. Where a source gives numbers they are drawn: two heights on one ruler, the clutch. How many notes the song has is told in a line, in plain words. The map is the 1882 book’s for French Guiana, Guyana and Pará, with six lands added for one sentence of Wikipedia’s. The bird has no picture: the leaves of its passages hold no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The spots",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its underside is spotted: black spots and scales on the whitish breast and flanks, small black spots on the white belly.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1882 book calls it the Speckled Puff-bird.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Through the eye runs a blackish band. Under the band is a white stripe that goes on round the nape, the back of the neck, and under the stripe a black patch.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "There are three subspecies. Two of them have heavier spotting than the third, which is known as the nominate.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18",
+        "unit": "cm",
+        "as": "about 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "33–42",
+        "unit": "g",
+        "as": "33 to 42 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The throat is rufous, a reddish brown, and the chin is white.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, the bird is dark brown, tail included. There are some buffy scallops on its wings and upperparts, and some of the tail feathers’ edges are buffy.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A bright red eye, a black bill, and feet that are dark grey or greenish.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "An 1882 book has Natterer’s description: bill black in both sexes, iris carmine, feet olive-grey.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of fairly open country. Among them are várzea and igapó forests, savanna woodland, gallery forest and secondary forest that has matured.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Deep inside dense forest it is seldom found.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Yet an 1882 book reports that Schomburgk found it in the deepest woods of British Guiana.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest ground, in general",
+        "stat": {
+         "id": "elev",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "1,400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "In Venezuela, usually below",
+        "other": true,
+        "stat": {
+         "id": "elev-ven",
+         "fig": "700",
+         "unit": "m",
+         "as": "below 700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Heights above the sea. In general its range starts at sea level."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/elderberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The berries it eats are mistletoe berries. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Many kinds of insects are on its menu, and so are other invertebrates (animals without a backbone), spiders and scorpions for example. It also eats small lizards and the berries of mistletoe.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually looks for food from a low perch, darting out to pluck its prey off leaves or bark.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is two eggs. They are laid in a chamber that has been dug into a termite nest up in a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "When it breeds depends on the part of its range. In general the season lies between March and September.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "notes1",
+      "say": "A string of 10 to 20 notes makes up its song.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The song is a row of soft whistles, about two every second.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It begins weak and hesitant. Then come a few notes that are lower and slower, and it ends with about four inflected whistles.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Dawn is the usual time for this song. Sometimes it is sung as a duet.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "During a dispute the bird makes other whistles too: faint and wheezy ones.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-GUF",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the French colony of Cayenne",
+       "to": "the French colony of Cayenne"
+      }
+     },
+     {
+      "area": "GUY",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "British Guiana",
+       "to": "British Guiana"
+      }
+     },
+     {
+      "area": "BR-PA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat4",
+       "from": "near Para",
+       "to": "near Para"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat3",
+       "from": "From Guiana",
+       "to": "Lower Amazonia"
+      },
+      "why": "a stretch told by its two ends, both of them wide regions; no single area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat4",
+       "from": "on the Capim river",
+       "to": "on the Rio Negro"
+      },
+      "why": "two rivers, not lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “French colony of Cayenne” is drawn as French Guiana and its “British Guiana” as Guyana. Pará is filled whole, though the book says only “near Para”. The book also names Guiana, Lower Amazonia and two rivers, which are not drawn.",
+    "on": [
+     "range2",
+     "habitat1",
+     "habitat4",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SUR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Suriname"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "French Guiana, Guyana and Pará are filled from a book of 1882; the other six lands for one sentence of Wikipedia’s. Of Brazil only Pará is filled, though the lines below place the bird in more of Brazil: north of the Amazon River, in the west, and beyond the Tapajós River in the east. Colombia, Ecuador, Peru and Bolivia are filled whole, though the lines on the subspecies name only parts of them: the east and south-east of Colombia, the east of Ecuador, the north-east of Peru and of Bolivia.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in nine lands: Brazil, Bolivia, Peru, Ecuador, Colombia, Venezuela, Guyana, Suriname and French Guiana.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The range of the nominate subspecies begins in eastern Colombia. It runs east from there: through Venezuela, through the Guianas, and on into Brazil, where it reaches south to the Amazon River’s north bank.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A second subspecies lives from south-eastern Colombia down through the east of Ecuador, north-eastern Peru and the west of Brazil to north-eastern Bolivia. The third lives in Amazonian Brazil, on the eastern side of the Tapajós River.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1882 book says that Mr. Wallace met with it near Para, on the Capim river and on the Rio Negro.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book says that from Guiana it reaches far into the forests of Lower Amazonia.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. Nobody has put a number on its population, which is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In most places where it lives, people think it uncommon. But a bird so easily overlooked might be more abundant.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Several protected areas are home to it.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes it follows swarms of army ants.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Tamatia, the second word of its scientific name, is Tupi: in that language it was the bird’s local name.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "A German naturalist, Georg Marcgrave, wrote the name down in 1648, in the Latin text of his Historia Naturalis Brasiliae.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name, Bucco tamatia, dates from 1788. Johann Friedrich Gmelin, a German naturalist, coined it when he placed the bird in the genus Bucco, with the other puffbirds.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1882 book also says Gmelin called the species Bucco tamatia; its author kept on using that name.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1780 a Frenchman, the Comte de Buffon, gave a description and a picture of it under the name “Le Tamatia”. His specimen came from Cayenne in French Guiana, where it had been collected.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1882 book says the birds that Buffon and Levaillant described were received from the French colony of Cayenne.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its family, the Bucconidae, holds the puffbirds, the nunlets and the nunbirds. The sooty-capped puffbird is a close relative.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the nominate subspecies the forehead is pale rufous, and on the dark brown crown that colour shows as spots.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page stood at over 60 statements; Size and look keeps the throat, the upper side, the eye, the bill and the feet"
+  },
+  {
+   "say": "One subspecies has a much paler throat and a brighter forehead than the nominate; another is larger, yet has a smaller bill.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "details of single subspecies; the lead keeps to what they tell of the spotting"
+  },
+  {
+   "say": "Two later writers built their own descriptions on Marcgrave’s: Willughby (1678) and Ray (1713).",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "two more names and years; Its names and the fun fact tell the story of the name without them"
+  },
+  {
+   "say": "An 1882 book says that birds from Cayenne, of that country’s well-known “make”, are often met with in collections.",
+   "on": [
+    "range2"
+   ],
+   "why": "about the collections of the 1800s, and the word “make” would need explaining to a child"
+  },
+  {
+   "say": "The article writes out the four whistles that end the song.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "they would be Wikipedia’s own words; the page may show 34 of those and spends them on its figures, the food words and the map’s legend"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spotted puffbird”, the revision of 20 June 2024: no sentence gives one, and neither does a list, a caption or the box. Wikidata, item Q1276054, as it stood on 4 December 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Dense forest: the article has the bird seldom deep inside dense forest; the 1882 book has Schomburgk finding it in the deepest woods of British Guiana. Both are shown, the book’s as the smaller line under the article’s (Habitat).",
+  "The eye and the feet: the article gives a bright red eye and dark grey or greenish feet; the 1882 book gives Natterer’s words, iris carmine and feet olive-grey. They agree in substance, and both are shown.",
+  "The description: the article’s second sentence on the look names the nominate subspecies, and the sentences after it name no form. The page takes those later sentences (face, upper side, underside, bill, eye, feet) as said of the bird. The forehead and crown, given for the nominate by name, are among the candidates.",
+  "The clutch: the article gives two eggs; Wikidata’s item of the card (Q1276054) gives “litter size: 2”, from a paper on clutch sizes. They agree. The article’s figure stands on the face and Wikidata’s right under it, which is allowed until the owner rules otherwise. The status is read in item Q28107354; the page’s fixed words say the rest.",
+  "The song: the line with the 10 to 20 calls them the notes of the song, as its sentence does. Whether the few lower notes and the closing whistles are counted among the 10 to 20 the sentence does not make plain, so the line says no more than that. The closing whistles as the article writes them out are not shown.",
+  "The heights: the article hedges both figures (in general; in Venezuela, usually below). Each hedge stands in the name of its row, because in the sentence it stands too far before its figure to be part of the figure’s own words.",
+  "The map, the book’s three fills: French Guiana for “the French colony of Cayenne” (the birds two writers described were received from there, which the page takes as the book saying the bird is found there); Guyana for “British Guiana”; Pará for “near Para”. In the book’s day Para was the name of a city and of the province around it; the page fills the state, the only area of the set that holds the name, and a part fills the whole area by the rule of names.",
+  "The map, named in the book and not drawn: the book’s sentence that runs from Guiana to Lower Amazonia is read as a stretch told by its two ends. Guiana could also be read as one name for three areas of the set (Guyana, Suriname, French Guiana); it is not filled for these words, since they tell where a stretch begins. All three are filled all the same: two for the book’s own names of them, Suriname for the article. The Capim and the Rio Negro are rivers.",
+  "The map, Brazil: the article’s opening names Brazil as a land; its fuller account names Brazil north of the Amazon, the west of Brazil and Amazonian Brazil beyond the Tapajós, none of them a state of the set. The book names Pará, a part that the set has. By the rule of 6 Dec 2026 a land of which a source names parts that the set has is filled in those parts and not whole, and the generator refuses a fill of Brazil that would paint over the book’s Pará. So of Brazil the map shows Pará alone, far less than the lines under it say; the line under the map says so. By the ruling of 7 Dec 2026 a map that shows less than the page’s words is no fault.",
+  "The map, the six lands from the article: Suriname, Venezuela, Colombia, Ecuador, Peru and Bolivia are filled for the opening’s sentence, which names each as a land (clause “named”). The fuller account names only parts of four of them, and the set has none of those parts: the east and south-east of Colombia, the east of Ecuador, the north-east of Peru and of Bolivia. Each is filled whole, and the line under the map says that only parts are meant. Six areas, the guide’s “about six”.",
+  "Ecuador: the set has the land whole and as its main part. The ruling of 7 Dec 2026 on main parts is of lands of Europe and was not widened; by the guide the whole land is filled, since no source names the far islands by themselves. The whole land takes in the Galápagos Islands, where no source places the bird; they lie outside the map’s frame (84° W to 30° W), so the picture does not show them filled. A case for the owner.",
+  "No row of the table of 7 Dec 2026 on old books’ words and neither of its two map questions decided a fill here: the book names no land far from those the article names, and no land of Europe.",
+  "The book’s bird may be narrower than today’s: the article lists a subspecies that the book’s own author first named in 1856, and by the notes of the one who chose the passages the account that follows this one in the 1882 book is headed with that name, as a bird of its own (not read by the writer: it is no passage of the packet). Nothing on the page turns on it: every place the book names lies where the article has the bird, so no fill rests on a bird counted apart today.",
+  "The tie: the page writes nothing of the bird’s other names. Two things are left unused for that reason: the article’s sentence on a second genus that some have put the bird in (Taxonomy, paragraph 2, sentence 1), and the end of the book’s passage on the name, which speaks of a different genus.",
+  "The wingspan: neither the article nor the item has one, and the book’s kept passages give no measure at all. The card prints 30 cm; a page shows only the card’s nest.",
+  "Food pictures: a beetle stands for insects, and a picture of berries stands under the article’s word for the mistletoe’s berries; both pairs were read before. Spiders, scorpions and lizards have no picture in the build and are said in a line.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and names no year, so nothing stands beside it.",
+  "The lead: the spots are taken as what the bird is known for, by its names on the card and in the book. The nest inside a termite nest, the most striking thing the article tells, stands under Nesting, which needs it.",
+  "Plain words for three terms of the article are the page’s own: the back of the neck for the nape, a reddish brown for rufous, animals without a backbone for invertebrates. The second readers passed each in round 3211.",
+  "The 1882 book’s first page of the account carries no number; the page cites the heading as “unnumbered page”, which is the build’s doing.",
+  "Not used from Wikidata: the range map image, which has no source and is a file of someone else’s.",
+  "Behaviour holds only what the article tells of the song and the other whistles, and is titled “Its voice”; how the bird hunts stands under Food, and the army ants among the fun facts.",
+  "Length: 59 statements and about 1,040 words on the face, above the guide’s aim; the map with its legend and its lines takes about 320 of them. Wikipedia’s own words: 22 of the 34 the page may show (two figures of the size, two heights, the clutch, two food words, six names in the legend); the notes of the song are told in a line of the page’s own and are no longer among them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,862 @@
+{
+ "bird": "Picoides pubescens",
+ "slug": "downy-woodpecker",
+ "name": "Downy Woodpecker",
+ "sources": {
+  "wikipedia": "Downy_woodpecker",
+  "wikidata": "Q27074911"
+ },
+ "why": [
+  "The lead is its size: the article opens by calling it the smallest woodpecker of North America, and the 1911 book says as much of the United States. The packet names no figure of the book, so the page opens with its lead and a ruler of the bird against its spread wings.",
+  "The book is a study of what woodpeckers eat, made from 723 stomachs of this bird, so Food carries the book’s shares in the book’s own words (its passages hold no figure that the build can draw). Where the article gives numbers they are drawn: the bird against its bill, a chick’s first weights against the bird’s own, the nest hole. The article has no part on conservation, so the status stands with what the sources say of dead trees and of the bird’s use to people."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest woodpecker in North America",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No woodpecker in North America is smaller than the downy.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "14–18",
+         "unit": "cm",
+         "as": "14 to 18 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "25–31",
+         "unit": "cm",
+         "as": "25 to 31 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Its plumage pattern is virtually the hairy woodpecker’s, though that bird is larger. But the downy has black spots on the white feathers of its tail, and a bill shorter than its head.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "say": "For all their likeness, the two are not very close relatives.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1911 book calls it the smallest of its family in the United States, and to the ordinary observer just a miniature of the hairy.",
+      "on": [
+       "habitat1",
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "1–1.8",
+         "unit": "cm",
+         "as": "bill 1–1.8 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s weight",
+        "stat": {
+         "id": "weight",
+         "fig": "20–33",
+         "unit": "g",
+         "as": "20 to 33 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A chick at hatching",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "fig": "1.6",
+         "unit": "g",
+         "as": "about 1.6 grams",
+         "on": [
+          "wp:Reproduction/p2/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A chick after its first day",
+        "other": true,
+        "stat": {
+         "id": "day1",
+         "fig": "3.2",
+         "unit": "g",
+         "as": "around 3.2 grams",
+         "on": [
+          "wp:Reproduction/p2/s5"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above and on the wings it is mainly black, with white spots on the wings. Back, throat and belly are white. There is a white bar over the eye and a second under it.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The back of a grown male’s head is marked with a red patch; a young male shows a red cap instead.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "By its 17th or 18th day a chick looks fully grown.",
+      "on": [
+       "wp:Reproduction/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of forested country, mainly where the trees are deciduous.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting it prefers plenty of light. That leads it to favour trees whose leaves are broader, like ashes, birches and poplars, or the edges of a forest and openings in it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Especially in winter, a suburban backyard with mature trees is often a place to find one, eating shelled peanuts and suet from mesh bird feeders.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "word": "size1",
+        "from": "Ants",
+        "to": "Ants"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Ants” is a 1911 book’s word; the other three words are Wikipedia’s."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Animal matter in its food",
+       "stat": {
+        "id": "animal",
+        "word": "food6",
+        "from": "76.05 per cent",
+        "to": "76.05 per cent"
+       },
+       "whose": "From 723 stomachs, in a 1911 book."
+      },
+      {
+       "kicker": "Vegetable matter in its food",
+       "stat": {
+        "id": "plant",
+        "word": "food6",
+        "from": "23.95 per cent",
+        "to": "23.95 per cent"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food; it eats seeds and berries too. It looks for food on trees: in summer it picks at the surface of the bark, in winter it digs deeper.",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the 1911 book’s count beetles were the largest item of the food, at 21.55 per cent. Ants made 21.36 per cent, and were taken more regularly than anything else. Caterpillars made 16.50 per cent.",
+      "on": [
+       "food8",
+       "size1",
+       "food24"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Among its plant food the book lists acorns and other mast, fruit, and the seeds of the poison Rhuses.",
+      "on": [
+       "food42",
+       "food41",
+       "food40"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically lays four or five white eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "about 12 days",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How high up a new hole is made",
+       "stat": {
+        "id": "height",
+        "fig": "2.4–15.3",
+        "unit": "m",
+        "as": "roughly 2.4 to 15.3 m",
+        "on": [
+         "wp:Reproduction/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Width of the nest hole, normally",
+        "stat": {
+         "id": "hole-w",
+         "fig": "12–15",
+         "unit": "cm",
+         "as": "12 to 15 cm wide",
+         "on": [
+          "wp:Reproduction/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Its depth, normally",
+        "other": true,
+        "stat": {
+         "id": "hole-d",
+         "fig": "20–30",
+         "unit": "cm",
+         "as": "about 20 to 30 cm deep",
+         "on": [
+          "wp:Reproduction/p1/s4"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a hole that the pair digs out itself, in a dead limb or a dead tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Making it takes about two to three weeks. The nest tends to be close to soft snags, whose wood is softer.",
+      "on": [
+       "wp:Reproduction/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. A female can lay as many as seven.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "While awake, the two birds take turns on the eggs, 15 minutes at a time. At night it is typically the male that rests on them.",
+      "on": [
+       "wp:Reproduction/p2/s2",
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It drums, as other woodpeckers do: the sound comes from its beak pecking into a tree. The drumming is slower than in other North American species.",
+      "on": [
+       "wp:Vocalization/p1/s3",
+       "wp:Vocalization/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It has a number of calls, and one of them is short. Its rattle call, a short burst, has a sound like that of a ball bouncing.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A 1911 book calls it a quieter bird, and probably the least wary and suspicious of its family. Busy looking for food, it takes little notice of people who come near.",
+      "on": [
+       "habits2",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Often, the book says, the first sign of it is a gentle tapping on a dead branch only a few yards away.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The same book: when the summer visitors have gone south, it has a habit of joining a mixed company of titmice, creepers and nuthatches.",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "In winter it roosts in holes in trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "north into British America",
+       "to": "north into British America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "as far as Alaska",
+       "to": "as far as Alaska"
+      },
+      "why": "a limit (“as far as”): the book says how far the range reaches, and these words of its own fill nothing"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Canada is filled whole for the book’s “British America”. The United States is filled whole too, Alaska and Hawaii with it, for words of Wikipedia’s. The book names Alaska only as how far the range reaches.",
+    "on": [
+     "range1",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "USA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Canada is filled from a book of 1911, the United States for a sentence of Wikipedia’s. Both are filled whole: Alaska and Hawaii with the United States, and the deserts and the tundra that the first line below leaves out are not taken out.",
+    "of": [
+     "map2",
+     "mapw1",
+     "nd1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives across most of Canada and the United States, but not in the south-western deserts or on the northern tundra.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Mostly it stays in one area all year. Birds of the north may migrate farther south, and birds of the mountains may move down to lower ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1911 book says that it does not migrate.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Heartwood is often softer when a tree is dead or decayed. Studies find that where a forest has more dead trees, it has more downy woodpecker habitat.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A 1911 study of its food calls it one of the most useful species. It calls the charge disproved that the bird harms trees by eating the inner bark.",
+      "on": [
+       "food43",
+       "food44"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The European corn borer, a moth that is invasive, costs US farming over a billion dollars a year. The downy is a natural predator of it.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1911 book found the remains of at least four hellgramites in one stomach. These larvae of the dobson, a large water insect, are usually found under stones in the beds of streams.",
+      "on": [
+       "food35"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "How a woodpecker could get hold of them, the book calls a mystery.",
+      "on": [
+       "food35"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When a new nest hole has to be made, the male pecks at it for roughly half the daylight hours, 20 minutes at a time.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its moult lasts two months. The two strongest feathers, the central ones, are kept until last, so that the bird can go on climbing.",
+      "on": [
+       "wp:Reproduction/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The pubescens of its scientific name is a Latin word. It means “downy”, or “pubescent”.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The English naturalist Mark Catesby described the bird, and pictured it on a hand-coloured plate, in a book that came out between 1729 and 1732.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Carl Linnaeus, a naturalist from Sweden, cited Catesby’s book in 1766 and coined a scientific name for the bird, Picus pubescens.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Elsewhere, though, many species are smaller, the piculets above all.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "read true in the first round, then cut for length: the page stood at 60 statements, and the piculets are a name a child of ten does not know"
+  },
+  {
+   "say": "Wikidata gives a weight of 28 gram, marked as an adult’s.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside Wikipedia’s 20 to 33 g, which stands on the ruler, and the item does not say whether it is a mean"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 30.8.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "the item page has no words for the unit of the value, so the build refuses to show it; in centimetres it would lie inside Wikipedia’s 25 to 31 cm"
+  },
+  {
+   "say": "The wing chord measures 8.5–10 cm, the tail 4–6 cm and the tarsus 1.1–1.7 cm.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures for people who handle birds; the ruler keeps the bill, by which the downy is told from the hairy woodpecker"
+  },
+  {
+   "say": "Roughly as long as its head: that is the bill of the hairy woodpecker.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "cut for length; the lead keeps the downy’s own bill"
+  },
+  {
+   "say": "The hairy woodpecker’s rattle is shorter, with the same amplitude.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "said of the other bird"
+  },
+  {
+   "say": "The drumming sounds like four taps.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "words in brackets in the article; it is not clear what they are said of, so they are left out"
+  },
+  {
+   "say": "A bird breeds from the first season in which it can, close to its birthplace, and in each year after that; possibly it goes back to nest holes of earlier years.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "cut for length; Nesting has its four tiles"
+  },
+  {
+   "say": "The nest hole lies in soft heartwood; harder sapwood around it shields the nest from weather and predators.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "cut for length, and heartwood and sapwood would both need explaining"
+  },
+  {
+   "say": "Young birds: a male’s crown is tinted red, a female’s striped or dotted with white; after the summer moult the crowns are jet black.",
+   "on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s2"
+   ],
+   "why": "the look has the young male’s red cap already; cut for length"
+  },
+  {
+   "say": "Grown birds start their moult before the young do, while the young are still in the nest; in September, at its end, a slight yellow tinge shows in the plumage.",
+   "on": [
+    "wp:Reproduction/p3/s4",
+    "wp:Reproduction/p3/s5",
+    "wp:Reproduction/p3/s6"
+   ],
+   "why": "cut for length; the fun fact keeps the feathers that are replaced last"
+  },
+  {
+   "say": "The two look-alikes use food of rather different sizes and hardly compete, which may have to do with their likeness; why they came to look alike is not known with confidence.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "a guess that the article itself hedges twice; hard for a child of ten"
+  },
+  {
+   "say": "Linnaeus gave North America as the place the bird came from; today that is narrowed to South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a matter of how a name is fixed, not of where the bird lives; it is no place of the map"
+  },
+  {
+   "say": "The article counts seven subspecies.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "the list after that sentence is a list and is not cited; the count alone tells a child little"
+  },
+  {
+   "say": "A 1911 book: wood-boring larvae were found in 289 stomachs, about 40 per cent of all, and ten stomachs held nothing else; the downy pecks wood much less than the hairy.",
+   "on": [
+    "food8"
+   ],
+   "why": "cut for length; and the passage’s “a little less than 14 per cent” can be read of all the food or of the beetles alone, so the page gives only the share of the beetles"
+  },
+  {
+   "say": "A 1911 book: the stomachs came from 33 States, the District of Columbia and Canada, spread quite regularly over the twelve months.",
+   "on": [
+    "food6"
+   ],
+   "why": "where the birds of the study were collected, not a statement of the range; the small line under the figures says how many stomachs there were"
+  },
+  {
+   "say": "A 1911 book: spiders, millepeds, pseudoscorpions, sowbugs and a few snails make 4.09 per cent of the food.",
+   "on": [
+    "food38"
+   ],
+   "why": "small items; cut for length"
+  },
+  {
+   "say": "A 1911 book: many of the caterpillars are wood-borers dug out of the wood, and the greatest interest attaches to the codling moth, the worst pest of the apple orchard.",
+   "on": [
+    "food24"
+   ],
+   "why": "the passage as held does not say outright that the downy eats the codling moth"
+  },
+  {
+   "say": "A 1911 book: seeds of the poison Rhuses were found in 86 stomachs; they sprout freely once a bird has passed them, so that birds probably spread these plants best of all. That is the book’s only complaint against the downy.",
+   "on": [
+    "food41",
+    "food43"
+   ],
+   "why": "cut for length; the plants are named among the plant food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Downy woodpecker”, the revision of 18 November 2026: no sentence names a threat to the bird or says whether its numbers rise or fall; one says only that the hard outer wood of the tree protects the nest from the elements and from predators. Wikidata, item Q27074911, as it stood on 4 December 2026: nothing on either. Beal, 1911, pp. 17–22: a study of the bird’s food, which names no threat to it."
+  }
+ ],
+ "doubts": [
+  "The smallest: the article says the smallest woodpecker of North America, the 1911 book the smallest of its family in the United States. They do not disagree; both are shown, each as its source’s.",
+  "Migration: the 1911 book says the bird does not migrate; the article has it mostly resident, with northern birds that may go south and mountain birds that may go lower. Both stand in Range, the article’s on the face and the book’s in the small line under it. The map marks both lands “Lives” and no more.",
+  "The map, the United States: a first fill rested on the book’s words that the bird is the smallest of its family “in the United States”; the second reader doubted that those words plainly say the bird is found there, and the fill came out. The book’s range sentence says “practically the whole country”, which holds no name of a land. So the United States is filled for the article’s sentence that names it outright (clause “named”), whole, as the guide says of a land that a sentence names only as a land: Alaska and Hawaii are filled with it. The first fill was of the main part and marked “All year”; the sentence that names the land carries “Lives” only.",
+  "The map, Canada: filled for the book’s “British America”, read as an older name of the same land (the second reader read it true). A first build marked it “All year” for the book’s words on migration; it is “Lives” now, so that the two lands do not carry two words of the legend for one and the same range.",
+  "The map, Alaska: the book names it after “as far as”, which the guide counts as a limit, so the book’s words fill nothing; Alaska is filled all the same, as a part of the United States, for the article’s sentence. The box “About this map” lists the book’s words as not drawn for the book.",
+  "The map, the deserts and the tundra: the article leaves the south-western deserts and the northern tundra out of the range. Neither is an area of the map’s set; both lie inside the filled lands and are not taken out. The line under the map says so.",
+  "Weight and wingspan: Wikipedia’s 20 to 33 g and 25 to 31 cm stand on the rulers. Wikidata’s 28 gram (an adult’s, from a paper on body sizes) lies inside the span and is not shown. Wikidata’s wingspan of 30.8 has a unit for which the pinned item page has no words; the build refuses such a value, though the packet marks the statement as one that may be shown. The game card prints 30 cm.",
+  "The clutch: the article says typically four or five, and up to seven. The figure is the usual clutch with its hedge; the line under it has the seven.",
+  "The status: no sentence of the article speaks of a status (its box does, and a box is not cited), so the status tile has no second line and status_read is empty.",
+  "Threats: no source in hand names a threat to the bird or a trend of its numbers. A note of the kind “threats” says so in the Sources; it names the one sentence that speaks of predators, as something the nest is sheltered from.",
+  "The book’s figures: the data holds its passages as quotations and no figure of its own, so the two shares of animal and vegetable matter stand as the book’s own words under a name, and the other shares stand in lines. The book says its 723 stomachs probably represent fairly the average food of a year; the page gives the shares as the book’s count.",
+  "The book says “the hairy” and never “the hairy woodpecker” in the passages held; the lines that rest on the book say “the hairy”, those that rest on the article “the hairy woodpecker”.",
+  "The book’s words “hellgramites”, “dobson” and “the poison Rhuses” are kept as the book has them; the page does not turn them into today’s names, which no source in hand gives.",
+  "The young male: the article’s Description gives him a red cap, its part on reproduction a crown tinted red. The page takes the first and keeps the second among the candidates.",
+  "No sentence of the article stands in quotation marks as the words of another work; none was left out for that.",
+  "Food pictures: the four pairs (a beetle for “insects”, an ant for “Ants”, grain for “seeds”, a raspberry for “berries”) were all read before; the page asks for no new reading of a picture.",
+  "Length: 60 statements and about 1,200 words on the face, above the 500 to 800 aimed at. Four rulers, three tiles of figures, the status with its fixed lines and the map with its legend and two lines make up a good part of it. What was cut for length is among the candidates.",
+  "The small line beh3b now says “the book says”: what only the book of 1911 has stands as the book’s."
+ ]
+}

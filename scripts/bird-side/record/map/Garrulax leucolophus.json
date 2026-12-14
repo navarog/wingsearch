@@ -1,0 +1,76 @@
+{
+ "bird": "Garrulax leucolophus",
+ "fills": [
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

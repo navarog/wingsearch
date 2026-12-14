@@ -1,0 +1,748 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A hummingbird. In breeding plumage the male has a glittering violet throat, and long feathers of iridescent ultramarine at each side of his neck.",
+   "key_sha256": "281e22ce6b5d0c7fd8c57771354afcf28823ef30e43f3a0f799e407bb1d1cf76",
+   "note": "The grounds call it a hummingbird and say of males in breeding plumage that 'The throat is […]'. They also say 'elongated feathers on […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1888–89 has the middle of its throat a rich metallic purplish crimson, with a row of long feathers of rich deep metallic blue on each side.",
+   "key_sha256": "9588c6c33e5c890c493e252deeb794ade4deff7510f24fcc4d9f89caf8bde7f2",
+   "note": "Sclater and Hudson, Argentine Ornithology, 1888–89, says 'centre of throat rich metallic purplish crimson, on each side of which is a series of elongated feathers of a rich deep metallic blue'. The line matches the source's kind, year and words.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length: 12.6–13 cm",
+   "key_sha256": "ef5d0e68727ba8f6af940821c9041d3b1c5a6aa2ef6da70702e2b91aacda660a",
+   "note": "The sentence says it 'is 12.6 to […] ... long'. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How heavy: 5–6.5 g",
+   "key_sha256": "9ab2deae0ec7c2141fa03c0be65358d1fc7d7503072abd4707eb6b48934a9a30",
+   "note": "The sentence says it 'weighs 5 to […]'. Number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "look-bill",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Male and female alike have a long black bill that curves downward. Each has a small spot of white behind the eye.",
+   "key_sha256": "9c3d2f8c15a131dc0f600c7dc9c373ce0e71e42eb0fb9752fcecc18d47f92add",
+   "note": "The grounds say 'Both sexes of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "look-tail",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The tail is forked in both sexes, though less deeply in the female.",
+   "key_sha256": "f6c26f8894651ca4c3eb70b6ef1b5e9a92a578e8227ea546e8f96482c39da2f9",
+   "note": "The grounds say 'Both have a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male in breeding plumage has emerald green on his upper back, nape and crown. His other upperparts shine coppery green, and his underparts are iridescent ultramarine.",
+   "key_sha256": "2fc5f1192f155fbff5dbf9f9e5757435c2849938450fbcad1509487e8ebe3eb2",
+   "note": "The grounds give 'emerald green crown […]' and 'The underparts ... are iridescent ultramarine'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The female is coppery green above and grey on throat and underparts. A white line runs down the middle of her belly, and her flanks have green spots.",
+   "key_sha256": "a1f7e1dfb7eb8b6c5cd76a016993128729deb8c4843e4cce69f9b4f87149352e",
+   "note": "The grounds say 'Females have coppery […]' and the 'throat and […]'.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "look-nb",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male out of breeding plumage is greyish below, like a female.",
+   "key_sha256": "095e30dd9504719e3cfebff452bc936c854e90132646078700f5ee0bd66d7104",
+   "note": "The grounds say 'Non-breeding males […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives in open country, such as grassland, cerrado and the edges of forest.",
+   "key_sha256": "d84b6c9f4078ef91d35260ea121dc4afa0d0a7b25b6d9723aabd5616150e6581",
+   "note": "The grounds say 'It inhabits open […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina says it is occasionally seen in “the riverain wood”.",
+   "key_sha256": "88b796ddffa02fe2f7d5f9a988b114be9f58a2000561e6ce3bb21bd5209872dc",
+   "note": "The grounds read \"It is occasionally seen in the riverain wood\" in Sclater and Hudson, Argentine Ornithology, 1888–89. The hedge \"occasionally\", the kind of source and the year all match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its food is nectar, taken from flowering plants of many different kinds.",
+   "key_sha256": "a04ff6f0ca813f8074005fb66f4d9e59afcb8b74b6711677e134b4c1b4fbc3dc",
+   "note": "The grounds read \"feeds on nectar […]\"; \"many different kinds\" is a plain rewording. Insects are covered by a separate line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Besides nectar it eats small insects, which it catches by hawking.",
+   "key_sha256": "911ef9a1340a10c442e3a85334f9c9b9857c0797586beb3d063ea1b0672618c2",
+   "note": "The grounds read \"In addition to […]\", which the line follows exactly.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "food-h",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "When it forages, it is typically 2 to 8 m above the ground.",
+   "key_sha256": "e3c5a59ca08c20ccb64576c6d7ffb266b95b949eeae89a3ac043aa3932e390b2",
+   "note": "The grounds read \"typically forages between […]\"; the hedge \"typically\" and the span are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A flowering vine, Dolichandra cynanchoides, counts this bird among its major pollinators.",
+   "key_sha256": "0fa8cb0527481c677185832148f0cdaefd8c74717577f32a69ec90848f719fb6",
+   "note": "The grounds read \"one of the […]\"; the line restates this without adding anything.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "food3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it may generally be found hovering over the flowers of the Ceiba-tree, a species of Erythrina.",
+   "key_sha256": "c61997ad9f0c9554f75d1596761904b185427eca551f26381822f46a47a28ca4",
+   "note": "The grounds read \"may generally be found hovering over the flowers of the Ceiba-tree — a species of Erythrina\" in the 1888–89 book. The hedge \"may generally\" and the year are kept.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "7954aabba4a31c53a1cd7bcddf22fc5ee330d94f3942d3a10d89b1654671dea3",
+   "note": "The grounds read \"the clutch of […]\", which matches 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15–16 days",
+   "key_sha256": "2f4fcf945649abf663f66e70e2687af5c4e2ec86aa7aff89997d9a18f9ff6d1f",
+   "note": "The grounds read \"The female incubates […]\", which matches 15–16 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 20–25 days",
+   "key_sha256": "f97705df791fba5f410eb19b9ee5363b7c5269d27a3f0ca444897bebd7f11518",
+   "note": "The grounds read \"fledging occurs 20 […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its nest is a cup made of soft fibres and covered with lichen.",
+   "key_sha256": "7d929fd72e97f00bc02053b2eb07d23fd02ef0afba3d960507a663c5b01d68fb",
+   "note": "The grounds read \"a cup nest […]\"; leaving out the nest height is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "nest-h",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The usual place for it is 3 to 6 m above the ground.",
+   "key_sha256": "7fa86e7cacbee390282d89d92ca9fd904a5da4afe974b1c52b9ee219fb2e3f25",
+   "note": "\"typically sited 3 […]\": \"the usual place\" keeps the hedge \"typically\", and the figures and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The female sits on the eggs.",
+   "key_sha256": "c2fe34c9648f72247266d4e73e8d3912710be1d7a2e4f186c9df56f9b9df1cd9",
+   "note": "\"The female incubates […]\" carries \"The female sits on the eggs.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "season",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The birds breed between November and March.",
+   "key_sha256": "45eda74c8425f9e3059e204939763a5ae8a8efb942df86003e07d359973c101d",
+   "note": "\"breeding season spans […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Males defend patches of flowers.",
+   "key_sha256": "e53ceff25ca35e2a5641c30916a13417716d55cf4f22e4b77d061c2c7ddb48ee",
+   "note": "\"Males defend flower patches.\" is said again in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its movements are poorly known.",
+   "key_sha256": "2a1eca5b7d3ff45732d43380a2d3865a87dfc0f1a8e8860201f8085fe1d78d26",
+   "note": "\"movement pattern is […]\" carries \"Its movements are poorly known.\"",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The records from beyond the core of its range, and some at that core’s edges, might point to some migration or dispersal after breeding.",
+   "key_sha256": "7154ef21c2286c1716028ac536373238a6fee77124a87b75ef3d1ef7abac8226",
+   "note": "\"records out of […]\": the hedges \"some\" and \"might\" are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Brazil is filled whole, though the book names only its south (“S. Brazil”). The vicinity of Buenos Ayres, which the book names for summer visits, is not drawn by itself.",
+   "key_sha256": "9ddad5abcd69510e42e7c1c71dfb30360742605ff3a41ef353bc956fc48c03fd",
+   "note": "The book says \"Hab. S. Brazil\" and the legend fills Brazil, which is filled whole as T4, T5 and T11 allow, and the line says so. The map lists \"the vicinity of Buenos Ayres\" as named in the book and not drawn, and the book names it for visits \"in the summer months\"; under T10 a part the map cannot draw stays unfilled.",
+   "rests_on": [
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The core of its range is the east of Bolivia, the south of Brazil, Paraguay, and the north of both Argentina and Uruguay.",
+   "key_sha256": "c07dc6357a3d4e5dcb4b0540234f15315163e7cbdb29b6cca28cd90c97ffbe02",
+   "note": "\"eastern Bolivia, southern […]\" is given faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It has been documented in Peru and in Colombia as well. Ecuador has a single sight record, and that one is undocumented.",
+   "key_sha256": "2fe3e2abbc9ad10bc4743bf2b0517b52ce9ff910cc432ffb1d8e8ef99095317d",
+   "note": "\"also been documented […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A book of 1888–89 has it, on the word of a Mr. Durnford, as the rarest of the three hummingbirds that visit the vicinity of Buenos Ayres in the summer months. Further to the north, the book adds, it would seem to be more abundant.",
+   "key_sha256": "c2dc34ac8d2fbfe1b292a04f92d46bee598a5b45adee8bd237ee2a86d000e44e",
+   "note": "The book is Sclater and Hudson's of 1888–89. \"Mr. Durnford tells us this is the rarest\" of the three that visit Buenos Ayres \"in the summer months\", and \"Further to the north this species would seem to be more abundant\" keeps its hedge \"would seem\".",
+   "rests_on": [
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The size of its population is not known; it is believed to be shrinking.",
+   "key_sha256": "86ad27431809304818c85dbdb5e30f0a768195effdb8c005f675fa73284ea26b",
+   "note": "The source says \"its population size […]\". The line keeps both points and the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "No immediate threat to it has been found.",
+   "key_sha256": "316270089de69396500cb0df1d64927dd5ad44fe978a5869f8e91cde8c4a97b7",
+   "note": "The source says \"No immediate threats […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its range is large. Depending on the part, the bird is thought anything from rare to locally common. It lives in some protected areas.",
+   "key_sha256": "aa5b7f5142dfac3a4917cbfa0558196c3a4606508b9fa1b36972347952f8c170",
+   "note": "The source says \"considered rare to […]\". The line keeps \"considered\" (as \"thought\"), \"locally\" and \"some\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It does not seem to have a song of the usual kind.",
+   "key_sha256": "a91328a2dc441f878821a6a940026d92fcb1d10f995e2e7fcb2f4ab22cf82b4a",
+   "note": "The source says \"does not appear […]\". The line keeps the hedge with \"does not seem\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It does have a call: a clear whistle that drops in pitch.",
+   "key_sha256": "8a7ec41ea23a01935580f72a5062a4a8aa95adfe0ff4ad0b24798781a3b9a2ad",
+   "note": "The source says \"a descending, pure […]. \"A clear whistle that drops in pitch\" is a plain rendering of that.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1888–89 the green of its crown changes with the light: to aquamarine in some lights, to bluish green or golden green in others.",
+   "key_sha256": "f85511adc7999ff1aec34b63395b3d7a230ccab17845661a9360aaa213c32934",
+   "note": "The book of 1888–89 says the crown is \"changing in some lights to aquamarine, in others to bluish green, and in others to golden green\". The line matches it, and the book and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In a book of 1888–89 its account is headed Calliperidia furcifera (Shaw), and its English name there is “Angela Humming-bird”.",
+   "key_sha256": "30cb8df9a7c7283b3529f553885da2e26016dd5f54a2ac83d84a46ba1f9793cd",
+   "note": "The heading reads \"235. CALLIPERIDIA FURCIFERA (Shaw). (ANGELA HUMMING-BIRD.)\" in Sclater and Hudson, 1888–89.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its scientific name is Heliomaster furcifer. Among hummingbirds it belongs to the “mountain gems”, the tribe Lampornithini.",
+   "key_sha256": "bbfedcfa02b10fc7d4e5e38ab49b272e74a0aee1c57de95f63fe7ceeaf36c09d",
+   "note": "The source says \"Heliomaster furcifer ... a species of […]\". Leaving out the subfamily is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue-tufted starthroat”, the revision of 17 October 2026: no sentence, list or caption gives one. Wikidata, item Q591388, as it stood on 25 September 2026: no wingspan. Sclater and Hudson, 1888–89, pp. 5–6: the folded wing only (“wing 2·3”).",
+   "key_sha256": "d0cb1c7b25d86248c44e4062fd9f465ca564bc7178a0962854a7ca13f72b2845",
+   "note": "No sentence, list or box line of the article gives a wingspan. Wikidata has no P2050 statement. The book gives only \"wing 2·3\", on passages of pp. 5–6."
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “the vicinity of Buenos Ayres”, and the map does not draw it: the surroundings of a single place, told on Mr. Durnford’s word; the passage does not say in which land the place lies.",
+   "key_sha256": "1fc3db582994d8f308cef3f45450670c003df40615aac5dafd6f3d7198961d95",
+   "note": "The passage says \"visit the vicinity of Buenos Ayres ... Mr. Durnford tells us\" and names no land. Leaving the surroundings of one place undrawn, with the words under the map, agrees with T10 and T1.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “Further to the north”, and the map does not draw it: a direction; the book names no land with it.",
+   "key_sha256": "c490b2aa52ffbb6416f9768a6b3666507b198921e0f1233eda82550786a90ffc",
+   "note": "The book's words \"Further to the north this species would seem to be more abundant\" give only a direction and name no land, so leaving them undrawn is right and the line says so correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; Bolivia, Uruguay, Colombia and Peru for sentences of Wikipedia’s. Each is filled whole, though the book names only the south of Brazil, and the article only the east of Bolivia and the north of Uruguay and of Argentina. Colombia and Peru are filled as lands the article lists for the bird; the lines below leave them out of the core of its range and say it has been documented there. Ecuador, with one undocumented sighting, is not filled. The vicinity of Buenos Ayres, named in the book, is not drawn.",
+   "key_sha256": "f1bdf6f8cbe081564f2fe5aa17775c7b11bbc8451af2523525dce0687c045967",
+   "note": "The book gives \"S. Brazil, Paraguay, and Argentina\"; the article gives a core of \"eastern Bolivia … northern Argentina, and […]\" and \"also been documented […]\", with \"one undocumented sight […]\". The map lists exactly the lands the line names and leaves Buenos Ayres undrawn; filling whole for a named part is allowed by T4 and T11.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. S. Brazil”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "45f2e43ef2a5c4e53a54312d281dfdb8400062e5644ca37bfdd918b50f78d005",
+   "note": "\"Hab. S. Brazil\" names Brazil as a place where the bird is found. Filling the whole land for the southern part is allowed by the page's rule and by T11.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7c09a5f329965351c34894dc35a9767858eef36e0dbc7c1210717777620ad9f",
+   "note": "\"Hab. … Paraguay\" says the bird is found in Paraguay.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e709fff2c9fefaf5fc2b468453451c0fd969b6874945e5c3163434cd960e0822",
+   "note": "\"Hab. … and Argentina\" says the bird is found in Argentina.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "75d95acc142a85cbf9288fa861a60c4efe5d6f97d494920128eb7c84e8f2f626",
+   "note": "\"The core of the … range is eastern Bolivia\" names part of Bolivia as range. Filling it whole is allowed by T11 (a writer fills the land whole for a named part).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Uruguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "715a30a50693213c454ac41b14f6ff7a88b480945a4f3970327b0aa6fedd2cb4",
+   "note": "\"northern Uruguay\" is named as part of the core range. Filling it whole is allowed by T11.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "269fc238f61f9b1394731f49a549f3b942172b03c8fe7efc654434678d60ac37",
+   "note": "\"It is found in … Colombia\" names the land without a hedge; the hedge \"possibly\" falls on Ecuador only.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9352f74492f55ef6137259bfeb505a51f6978adb272214b4577d20cc41f6b2a4",
+   "note": "\"It is found in … Peru\" names the land without a hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "21c8f3aee1f1d44304fffa5c4575f9c4066e228cc753a62140ff9d7cc943df2f",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it adds no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Whole length, in a book of 1888–89",
+   "key_sha256": "ea8a1a0268dc23ab0b7d113baccc3a625a2cf43861c60801557e43f67f47cd4f",
+   "note": "The 1888–89 book (Sclater and Hudson, Argentine Ornithology) gives 'whole length 5·2 inches', which is 13.2 cm as the page shows.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A violet throat between blue feathers",
+   "key_sha256": "cf3787e8237a6bec224ae22f8b198ddfce7324953e1e4187fe27c4a715b23911",
+   "note": "Wikipedia says the throat is […]' and the 'elongated feathers on […]', so the throat lies between blue feathers. The text under the title confines this to the breeding male.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata has, as adult weight:",
+   "key_sha256": "0a269249e3c33e26bc965ac8810a4d826ef975ff09aa5e18ad0cf91ba86d2b88",
+   "note": "Wikidata gives 'mass: 5.4 gram' with the role 'adult weight', which matches the label and the 5.4 g figure.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1e702637bca33a4042f5ad0439b666a52b7fb6764fa482b9cfb1e17acccdd605",
+   "note": "The part holds weights (5–6.5 g; 5.4 g) and descriptions of bill, eye spot, tail and plumage, all from the grounds. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Heliomaster furcifer",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "d2f2bef44b91f06265e636a6b3d375545fde60dc95bfba64dfa41fde875696e4",
+   "note": "Wikidata gives 'litter size: 2', sourced to a study of avian clutch size. The label 'Wikidata has:' claims only that.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  }
+ ]
+}

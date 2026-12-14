@@ -1,0 +1,704 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "What marks the male is his pair of outer tail feathers. Their bare shafts cross each other, and each ends in a large purplish-black racquet, or “spatule”.",
+   "key_sha256": "ceb69612a4bb08354544fa31cdb860ec69b65cc23886788da35d50f0aebfd67f",
+   "note": "Matches \"two outer tail […]'\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male’s length, tail included: 15–17 cm",
+   "key_sha256": "6283210b1687b691c6490bbf89a84053eb899d21cebc69bf398f1efceebf68a8",
+   "note": "\"The male ... is 15 to […] ... long including its ... tail\": same figure, unit and span, and rightly named as the length with the tail.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "tail-m",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "His tail alone: 11–13 cm",
+   "key_sha256": "33abcbb479859d74a79ebb5b736461663f2b5dc2f28663d51b5d69d9429df616",
+   "note": "\"including its 11 […] ... tail\" is said of the male's tail: same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A female’s length: 9–10 cm",
+   "key_sha256": "b91b27aa47978b39f0553b2e8acf16f5ed87b1d5ec67e1e401fbb688f7d32da5",
+   "note": "\"Females are 9 […] ... long\": same figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "tail-f",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Her tail: 5–7 cm",
+   "key_sha256": "94dd980c999a15ece3ca09dfc9a6eb037cd34f1b3a957d574d87e01c1b48f618",
+   "note": "\"with a 5 […] ... tail\" is said of females: same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says the adult male has only four tail feathers, where females and young males have ten.",
+   "key_sha256": "5903d1360b17275791c429e1636d4ea889f6193569d6c99a59e6ea627f8d5d2a",
+   "note": "The grounds show Sharpe's book of 1921: \"in the females and young males ten tail-feathers are present ... but the adult male has only four\".",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Male and female alike have a black bill, bent slightly downward, and a spot of white behind the eye.",
+   "key_sha256": "c293f2b1b97b5e9cfc84e3e22bfc848e6350843064250b107ca412cabfc0a33b",
+   "note": "\"Both sexes have […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Above, the male is mostly green; his crest is blue. His throat patch, the gorget, is a glossy blue-green. The rest of him below is white, and a black line runs down the middle.",
+   "key_sha256": "5fc0dffa306563956e5afee376b55b911964b14c7c8546be6d2a5a792efc45ab",
+   "note": "\"mostly green upperparts […]\". Leaving out the brownish hindneck is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The female is green above as well, but has no crest and no gorget. She is white below, without the male’s black line.",
+   "key_sha256": "dff6e8adcc825b80b909ef265d3a04fa56559e98a494f598b2da9a886eff86e8",
+   "note": "\"also green above […]\" and \"underparts are white […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its home is mountain scrubland, secondary forest, and mature forest along its edges.",
+   "key_sha256": "f08afc2764fc0a9b23c2609d5a1d108a7cc50a709149cedef30099fb9bd4c6a5",
+   "note": "\"inhabits the edges […]\". The line takes the natural reading, with \"edges\" applying to mature forest, and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It has a liking for thorny Rubus thickets with alder.",
+   "key_sha256": "0c2088b9442a5d017e79544115fae6f0b3573b095943888ce16e09684d83885d",
+   "note": "The line restates \"partial to thickets […])\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How high it ranges, unconfirmed reports aside: 2,100–2,900 m",
+   "key_sha256": "157258bf24b7783f18cd855ed400d1a05e562189f242652e63a59694faaf5342",
+   "note": "The figure, the unit and the span are \"between 2,100 and […]\". The name keeps the source's setting aside of \"unconfirmed reports both […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives in its range the whole year through.",
+   "key_sha256": "2009d55f7ba3ab05804a29de94f56600a2787137e2680e897610d34815a9eb08",
+   "note": "This is \"a year […]\" in plainer words.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It finds its food by “trap-lining”: it goes the rounds of a set of flowering plants, and perches there to feed.",
+   "key_sha256": "aaace426d4453830359ed12fb3d4a7bed1a0eb05af49470129a5e905244c8d67",
+   "note": "This matches \"forages by trap […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most often it is seen feeding at Bomarea formosissima, a lily with red flowers. It has been watched feeding in five or more other kinds of flowering plant.",
+   "key_sha256": "5d8e1b18c0f52e0128b6bdd65d1e39408abbba8dcef4088d092f29e0885b4160",
+   "note": "\"Most often seen […])\" is kept. \"Five or more\" is the same as \"at least five […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "doubt",
+   "line": "The other kinds of hummingbird that share its range dominate it.",
+   "key_sha256": "2b9a64b4c04147b454ef9df9c730f01077893c0b3d55079459f957cb741c98ce",
+   "note": "The source says \"dominated by other […]\". \"The other kinds\" can be read as all the hummingbirds of its range, which the source does not clearly say.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "food4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says the traveller Stolzmann saw one drinking the water of a brook, at a little cascade it had sought out.",
+   "key_sha256": "c65b286753390657cdb2943996c9566a1ba1b0f282d3c4db8c64df451b9e58c6",
+   "note": "Sharpe's 1921 book says \"Stolzmann has seen one ... drinking the water of a brook, in which it had sought out a little cascade\", and p. 92 calls him a traveller. The book and the year are right.",
+   "rests_on": [
+    "habits8",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "season",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "When it breeds is little known. December to February seems to be the season, though it may stretch from October into May.",
+   "key_sha256": "bc38ae240dd5464ebb95799e9c5272d261d534d298183453b96a9bcc37c6029b",
+   "note": "Both hedges are kept: \"Little is known\" and \"appears to be […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says that in November a female was seen collecting moss for her nest.",
+   "key_sha256": "0c32be18b109c918748995daf8d5c5b988e3c31b544d9b75c3427b7e0225d58a",
+   "note": "Sharpe's 1921 book says \"In November a female was seen collecting moss for its nest\". The book and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Males come together at leks and put on a display in the air.",
+   "key_sha256": "28e0236927c9a9545c1ac6fcc8be99c16c87557e0cafc0a29bc3590742607b73",
+   "note": "This matches \"Males gather at […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says adult birds showing off the tail would sometimes hold its outer feathers so that the two rackets stood above the bird’s head.",
+   "key_sha256": "c6f93ada211aaebb3fa0e5794c037c48901e7e0349bf79311a3dd5ca2f8b9a7b",
+   "note": "The 1921 Sharpe book says adults showing off the tail \"would sometimes give an extraordinary position to the outer tail-feathers, so that the two rackets would range themselves above the bird's head\". The line keeps the \"sometimes\" and the year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In his display in the air the male keeps giving a high note that buzzes and rings like metal. Among the bird’s calls are a pleasant note that slides upward in pitch and a harsher one.",
+   "key_sha256": "38c63ea3cbf60e2ae6ac7096cdf4c175dc7c53fa9a30eae7bbae931a98514049",
+   "note": "\"a repeated high […]\" during the \"aerial display\" is rendered faithfully. \"an upslurred high […]'\" match the pleasant upward note and the harsher one.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Peru is filled whole, though the sentence names only northern Peru. Chachapoyas and South America, which the book names, are not drawn.",
+   "key_sha256": "882d894b8adf800972e618acc8aa0185a7e02ef8e591900478a3bc9993d6773b",
+   "note": "The legend and map fill Peru for \"northern Peru\", which the line says plainly; T4 and T11 allow a land to be filled whole for a named part. The book names Chachapoyas as the discovery place and South America only in passing, and neither is a drawn place of the map.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives nowhere but in one small area of the Andes, in the north of Peru.",
+   "key_sha256": "154102c65557c6e34571f94152c7bf111dbf057e3e0e2cdab18f394927307099",
+   "note": "\"found only in […]\" carries \"nowhere but in one small area of the Andes, in the north of Peru\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most of the records are from Amazonas Department, in the Utcubamba River’s valley. A few come from San Martín Department, further to the east.",
+   "key_sha256": "a08854e8b8af5cdf02722d82635682b1f70b1588e21bf0fd8595f3a22e28b315",
+   "note": "\"Most records are […]\" is matched, and the hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says it was first discovered at Chachapoyas in Upper Amazonia, and that in 1880 the Polish traveller Stolzmann revisited that town and rediscovered the species.",
+   "key_sha256": "2d80c3f62378ceed89d6b895d94ee60cb5e6d3109f46558ecbec6048e12e1e78",
+   "note": "Both points stand in the 1921 Sharpe book, p. 92: \"first discovered at Chachapoyas in Upper Amazonia\", and that \"In 1880... the celebrated Polish traveller Stolzmann revisited the town of Chachapoyas... and succeeded in rediscovering the species\".",
+   "rests_on": [
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The IUCN rated the bird Vulnerable in 1994 and Endangered in 2000, and in 2023 lowered it to Near Threatened. The opening sentence, though, calls it an endangered species.",
+   "key_sha256": "c3854a67e84520128ab6f8568b33966d381d6e41cef535d6d36c1ee9ae12c081",
+   "note": "The grounds say \"in 1994 rated […]\", and the opening sentence calls it \"an endangered species\". Leaving out the original \"Threatened\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Mature birds, thought to be fewer than: 1,000 birds",
+   "key_sha256": "9fac01cc8801853d398733e6dd2eb7424fbc44b379336bf970812fac6af1ac44",
+   "note": "\"population is thought […]\" gives the same number, unit and hedge, and the name says what the figure is.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Deforestation runs rampant where it lives. Because the bird prefers edges and scrubby places, the harm to it may be somewhat less.",
+   "key_sha256": "784ecbd6b62201314702183d039ed24e2176bb660e6814f608e81db4892f32a8",
+   "note": "\"Deforestation is rampant […]\" is matched, and the hedge \"may somewhat\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The heart of a male is held to be an aphrodisiac, so the males are hunted for use in traditional medicine.",
+   "key_sha256": "e3c0c3a0404128d6a4b2eda661e1dd58ebf50035170326f436bb9edecc15c23d",
+   "note": "\"Males are hunted […]\" is matched.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An easement for conservation, made with the Pomacochas Community, is to protect about 100 acres of the bird’s habitat. Over 30,000 saplings have been planted there, of native bushes and trees.",
+   "key_sha256": "d4a5b0d262ad0f4b9b402b055661659ad4950a2e368500c0cb6b333ae70ac4d1",
+   "note": "The grounds say an easement with the […] is 'to protect and […]', and that 'Over 30,000 saplings […].' The hedge 'about' is kept, and leaving out the year is no fault.",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book tells that Mr. Gould offered a large sum to travellers bound for South America if they brought him this bird. Up to his death in 1881, it says, he never got one.",
+   "key_sha256": "78111f04071b3b79dc861e09a2152df9dd0d2fd90a3a9bcc5c7fd61b54dca373",
+   "note": "The 1921 Sharpe passage says Gould 'offered a large sum to travellers about to visit South America' for specimens, and 'up to the time of his death in 1881 he had never succeeded in obtaining an example'. The line matches this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book holds that the wonderful tail is nothing more than ornament: the rackets, it says, are rather a hindrance to the bird’s flight, not a help, as Gould had supposed.",
+   "key_sha256": "8fe602fbd450f9820fd637915258d360e8f48daa54959ff4d2c09898454c466d",
+   "note": "Sharpe 1921, p. 99: the tail is 'nothing more than ornamentation' and the rackets are 'rather a hindrance to the bird's flight, and not an assistance, as was supposed by Gould'. The line keeps 'rather'.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It has been on television: the PBS series Nature has featured it, and so have three BBC series: Life, Natural World and The Americas.",
+   "key_sha256": "a5f757c143f35cb5729d176e0da0d9cfdd0c8897c6b9220c52db4487911df9d7",
+   "note": "The sentence names the PBS series Nature and […]. The line names the same series in a different order.",
+   "rests_on": [
+    "wp:In_popular_media/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book calls it the “Racket-tailed Humming-bird”. It well deserves its name mirabilis, or wonderful, the book says, for it is certainly one of the most extraordinary birds in existence.",
+   "key_sha256": "189ce1b88b5af19f8ec76bf7ef14c67f84e5e6bf25593e18b855b5705b48a612",
+   "note": "Sharpe 1921, p. 92 heads the account 'Racket-tailed Humming-bird' and says it 'well deserves its specific name of mirabilis or wonderful, for it is certainly one of the most extraordinary birds in existence.'",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is a hummingbird of the group called the “brilliants”. Taxonomic systems the world over gave its genus no other member, as of early 2022.",
+   "key_sha256": "820f61b091a929a8fa56abb9acfb963ecb7bbd4ee378d0a5e4c522da70313529",
+   "note": "The lead places it 'in the \"brilliants\"'. The taxonomy sentence says it is 'currently (early […]'; the line keeps the date.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption speaks of eggs. Wikidata, item Q544000, as it stood on 7 September 2026: no clutch size. Sharpe, 1921, pp. 92, 98–99: no eggs in the passages held.",
+   "key_sha256": "e7ec20336795142e68c2b8d2bdb1175baea0c6654b07dbbc742d0ca2d56a59a8",
+   "note": "No sentence, box row, caption or list item of the article speaks of eggs, and the Wikidata item has no P7725. Sharpe's nest1 passage speaks of moss collected for a nest, not of eggs."
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption gives one. Wikidata, item Q544000, as it stood on 7 September 2026: no mass. Sharpe, 1921, pp. 92, 98–99: none in the passages held.",
+   "key_sha256": "d51772bd46db252f41a5b95a574059c381387bbb2541fc9c9b9d7e9773844fdd",
+   "note": "The article gives lengths only, with no mass in its box or elsewhere. The Wikidata item has no P2067, and no Sharpe passage gives a weight."
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption gives one. Wikidata, item Q544000, as it stood on 7 September 2026: no wingspan. Sharpe, 1921, pp. 92, 98–99: none in the passages held.",
+   "key_sha256": "c1c117f24ae6a775b4e7d7221edebe0859ca8a45136245ea58d30c93362a7427",
+   "note": "No wingspan stands anywhere in the article, the Wikidata item has no P2050, and the Sharpe passages give none."
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Most of a male’s length is his tail.",
+   "key_sha256": "bcdd80d545c5401528c8b30407831fe0b10793eaa41bc94efb5d91c22e0cd7c1",
+   "note": "The male is 15–17 cm long 'including its […] tail'. Even at the extremes (11 of 17 cm) the tail is more than half the length.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The map is filled from a sentence of Wikipedia’s alone: Peru, whole, though the sentence names only northern Peru. The Andes, the Utcubamba valley and the departments of Amazonas and San Martín, named below, are not drawn by themselves; the land is filled whole. Nothing is filled from the 1921 book: Chachapoyas, a town, and Upper Amazonia, its region, are not drawn; South America, which the book names only as where travellers were going, is not filled.",
+   "key_sha256": "9a821e83ba7fbd2f7ece7fe899d4592f83599c0d9110dc58335047637ea31f58",
+   "note": "The map rests only on \"It is endemic […]\", and the line says it fills Peru whole although the sentence names only northern Peru, as T4 and T11 allow. The book's \"Chachapoyas in Upper Amazonia\" and \"travellers about to visit South America\" are described rightly as a town, its region and a destination, and none is filled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4fadc375bde7905505e68fdd5326bb02700682b728b4930f42d3a0a5d4e1307a",
+   "note": "\"Endemic to northern Peru\" says the bird lives in a part of Peru. Under T11 a writer may fill the land whole for a named part the map cannot draw, so filling Peru under \"Lives\" is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The racket tail",
+   "key_sha256": "c32364539f7493340e7ecf5076952e6fd3b074c30d4060118f65746cef07c290",
+   "note": "Under the title stand the male's outer tail feathers ending in \"large purplish […]\", the tail lengths, and the 1921 book on the number of tail feathers. The title names the tail feature the section is about and claims nothing beyond it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "a3493fe3896721ea3f7c3889e7102d7f08e72736b2dcc1b0f426cd601f9a4b6d",
+   "note": "Under the title stand descriptions of the bill, plumage, crest and gorget of both sexes. \"How it looks\" fits them and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Reports from higher up and from lower down are unconfirmed.",
+   "key_sha256": "6539d7f19b0444b1de20813582e00a1180bbc59972625c4a30af568b021429bd",
+   "note": "The source has \"though there are […]\" beside 2,100–2,900 m. The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Food and drink",
+   "key_sha256": "a1168a09e8a3f9230130684075a9478a4643e0c8ebb46a6e3f6c907867bb178e",
+   "note": "Under the title stand foraging by trap-lining and feeding at Bomarea, plus the 1921 book's Stolzmann \"drinking the water of a brook\". Both food and drink are covered.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "habits8",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Display and voice",
+   "key_sha256": "bff33f13a19b302466826d5cdd99bf995b9195f8b3b6abde082d4923650a2ba0",
+   "note": "Under the title stand leks and the aerial display, the book's tail-showing posture, and the calls \"tzzz\", \"tswee\" and \"tsik\". \"Display and voice\" fits them.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "range2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "8003",
+   "verdict": "true",
+   "line": "Other kinds of hummingbird living in the same range dominate it.",
+   "key_sha256": "57deadf8fcf2778148217fe9ff1b13208f428d48098918836bdde0c6a8b6239d",
+   "note": "The ground says \"It is dominated […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8003",
+   "verdict": "true",
+   "line": "Food and drink",
+   "key_sha256": "9f6b1997511f70813981b0bc16b35e2750ef1c76f86c477cbc2ee54243f0711e",
+   "note": "The lines under the title are on foraging by trap-lining, the flowers it feeds at, other hummingbirds dominating it, and Stolzmann seeing one drink at a brook, so \"Food and drink\" claims nothing beyond them. The dominance line is less about food, but the title adds nothing false.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "habits8",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8004",
+   "verdict": "true",
+   "line": "In his display in the air the male keeps giving a high sound that buzzes and rings like metal. Among the bird’s calls are a pleasant one that slides upward in pitch and a harsher one.",
+   "key_sha256": "3a9c7aeac9c2bd4d299b58e4895489a46fe3844a0596ddeef4945481001600b1",
+   "note": "'repeated high-pitched […]' during 'its aerial display' is carried by 'keeps giving a high sound that buzzes and rings like metal'. 'Upslurred high-pitched […]' are fairly put as a pleasant upward-sliding call and a harsher one.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loddigesia mirabilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8004",
+   "verdict": "true",
+   "line": "Display and voice",
+   "key_sha256": "9f5836f49d80f760f16cf4270723a4a8468b3a053e16a88ca477d873f8cbc851",
+   "note": "The lines under the title speak of the lek and aerial display, the 1921 book's tail display, and the male's display note and the calls. 'Display and voice' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "range2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

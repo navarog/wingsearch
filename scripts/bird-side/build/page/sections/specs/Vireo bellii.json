@@ -192,7 +192,9 @@
   {
    "part": "habitat",
    "title": "Habitat and song",
-   "with": ["behaviour"],
+   "with": [
+    "behaviour"
+   ],
    "tiles": [
     {
      "line": {
@@ -425,7 +427,7 @@
      },
      "also": {
       "id": "status-wp",
-      "say": "The least Bell’s vireo, a subspecies of southern California, is endangered; the United States’ Fish and Wildlife Service listed it in 1986.",
+      "say": "The least Bell’s vireo, a subspecies of southern California, is endangered; the Fish and Wildlife Service of the United States listed it in 1986.",
       "on": [
        "wp:lead/p3/s1",
        "wp:California_subspecies/p1/s5"

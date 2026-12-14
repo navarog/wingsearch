@@ -1,0 +1,986 @@
+{
+ "bird": "Antigone antigone",
+ "slug": "sarus-crane",
+ "name": "Sarus Crane",
+ "sources": {
+  "wikipedia": "Sarus_crane",
+  "wikidata": "Q28114126",
+  "wikidata_status": "Q333166"
+ },
+ "why": [
+  "The article opens with the bird’s height: no flying bird is taller. So the lead is the height, with the usual height set against the spread wings on one ruler. The weights follow as a second ruler (the whole range, and the two sexes in Australia), the counts of grown birds as a third.",
+  "The bird’s book is a 1909 manual of Philippine birds, and what it describes are the cranes of Luzon, which the article says are gone. The page says so once, with a hedge, beside the book’s first words (the weight of one female), and every later word of the book is told as of Luzon: a feeding pair, a nest, a local name. The map is filled for the book’s “Burma” and for six lands that sentences name; the Philippines stay plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tallest bird that flies",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird that flies today stands taller than a sarus crane.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall",
+       "stat": {
+        "id": "tall",
+        "fig": "1.8",
+        "unit": "m",
+        "as": "up to 1.8 m",
+        "on": [
+         "wp:lead/p1/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Usual height",
+        "stat": {
+         "id": "h-usual",
+         "fig": "115–167",
+         "unit": "cm",
+         "as": "typically from 115 to 167 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Wings, tip to tip",
+        "other": true,
+        "stat": {
+         "id": "span",
+         "fig": "220–250",
+         "unit": "cm",
+         "as": "from 220 to 250 cm",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is grey, with bare red skin on its head and upper neck: easy to tell from the other cranes of its region.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight, across the whole range",
+        "stat": {
+         "id": "w-all",
+         "fig": "5–12",
+         "unit": "kg",
+         "as": "from 5 to 12 kg",
+         "on": [
+          "wp:Description/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Males in Australia, average weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "6.68",
+         "unit": "kg",
+         "as": "6.68 kg",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Females in Australia, average weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "5.25",
+         "unit": "kg",
+         "as": "5.25 kg",
+         "on": [
+          "wp:Description/p3/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk1",
+      "say": "A 1909 book on Philippine birds describes the cranes of Luzon, first described by science in 1895. They were common there until the twentieth century, but the cranes of the Philippines are thought to have died out late in the 1960s.",
+      "on": [
+       "range1",
+       "wp:Distribution_and_habitat/p3/s11",
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s10",
+       "wp:Conservation_status/p4/s4",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bk2",
+      "say": "That book weighed one grown female, taken on Luzon in a September:",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "bk2q",
+      "quote": "size5",
+      "from": "Weight, 5 kilos.",
+      "to": "Weight, 5 kilos."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In South Asia its home is the open wetland. In south-east Asia it lives in forests that flood for a season, in Australia among eucalyptus woodland and grassland. In India it also nests among flooded rice fields.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The 1909 book’s writer, who found the cranes abundant near Cabanatuan on Luzon, watched them in September 1908:",
+      "on": [
+       "range1",
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab2q",
+      "quote": "food1",
+      "from": "they were feeding in pairs",
+      "to": "a grassy plain."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike: seeds, water plants, frogs, crustaceans and insects, grasshoppers above all. From farmed crops it takes seeds and grain, peanuts and rice for example.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Courtship_and_breeding/p4/s3",
+        "from": "one or two eggs",
+        "to": "three or four)"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "31",
+        "unit": "days",
+        "as": "about 31 days",
+        "on": [
+         "wp:Courtship_and_breeding/p4/s3"
+        ],
+        "q": "about"
+       },
+       "whose": "The range is 26 to 35 days; both parents sit."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "In shallow water the pair heaps up mud, straw, rushes and rooted grass until the nest stands out of the water like a small island.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s7",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A nest may be over 2 m wide and almost 1 m high.",
+      "on": [
+       "wp:Courtship_and_breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestbk",
+      "say": "The 1909 book, which found its cranes abundant near Cabanatuan on Luzon, tells of one nest, from which two rotten eggs were taken:",
+      "on": [
+       "range1",
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "nestbkq",
+      "quote": "nest2",
+      "from": "a nest which consisted",
+      "to": "circular form."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for a long time and keeps a territory, where the two show off with leaps, loud trumpeting and moves like a dance.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The loud trumpet call is made by a long windpipe that lies in coils in the region of the breastbone. Paired birds often trumpet together, in a duet.",
+      "on": [
+       "wp:Courtship_and_breeding/p1/s1",
+       "wp:Courtship_and_breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Most sarus cranes do not migrate, though some populations travel short distances. Cranes that are not breeding live in flocks.",
+      "on": [
+       "wp:Ecology_and_behaviour/p1/s1",
+       "wp:Ecology_and_behaviour/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Burma",
+       "to": "Burma"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "Luzon",
+       "to": "Luzon"
+      },
+      "why": "an island: the map’s set has no area of that name, only the country it belongs to"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Cochin China",
+       "to": "Cochin China"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Malay Peninsula",
+       "to": "Malay Peninsula"
+      },
+      "why": "a peninsula; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "the vicinity of Cabanatuan",
+       "to": "Luzon"
+      },
+      "why": "a place and a province on Luzon; no area of the map’s set has one of these names"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "the Candaba Swamp in central Luzon",
+       "to": "northern Luzon"
+      },
+      "why": "a swamp and two parts of Luzon; no area of the map’s set has one of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book the map fills Myanmar, whole, for its word “Burma”. The book’s Luzon, Cochin China and Malay Peninsula are not drawn; “About this map” lists them.",
+    "on": [
+     "range2",
+     "range1",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IN-UP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p3/s2",
+      "from": "Uttar Pradesh"
+     }
+    },
+    {
+     "area": "IN-GJ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Ecology_and_behaviour/p1/s4",
+      "from": "Gujarat"
+     }
+    },
+    {
+     "area": "IN-RJ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Ecology_and_behaviour/p1/s4",
+      "from": "Rajasthan"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "KHM",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Mortality_factors/p2/s4",
+      "from": "Cambodia"
+     }
+    },
+    {
+     "area": "AU-QLD",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p7/s3",
+      "from": "Queensland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Myanmar is filled for a 1909 book’s word “Burma”, the other places for sentences of Wikipedia’s. Each is filled whole, though the sentences mean only the dry parts of Rajasthan and Gujarat, the lowlands of Nepal’s west and centre, and northern Queensland. Of India, the Indian subcontinent, South Asia, south-east Asia and Australia only these places are filled. Left plain: the Philippines with Luzon, and Malaysia, where the crane has died out; Pakistan, where it was last seen in the late 1980s.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw7",
+     "which",
+     "rng1",
+     "rng2",
+     "hab1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives on the Indian subcontinent and in south-east Asia, in parts of both, and in the north-east of Australia. India has the biggest population that is known, in the state of Uttar Pradesh.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s6",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It has been wiped out in Malaysia and in the Philippines. In Pakistan, where it used to turn up now and then, it was last seen in the late 1980s.",
+      "on": [
+       "wp:Conservation_status/p6/s1",
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grown birds in all, 2025 estimate",
+        "stat": {
+         "id": "n-all",
+         "fig": "16,000",
+         "unit": "birds",
+         "as": "16,000 mature individuals",
+         "on": [
+          "wp:Conservation_status/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "South Asia: expected, about",
+        "stat": {
+         "id": "n-sa",
+         "fig": "10,500",
+         "unit": "birds",
+         "as": "circa 10,500 individuals",
+         "on": [
+          "wp:Conservation_status/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Australia: grown birds, likely",
+        "other": true,
+        "stat": {
+         "id": "n-au",
+         "fig": "3,000–5,000",
+         "unit": "birds",
+         "as": "3,000 – 5,000 mature individuals",
+         "on": [
+          "wp:Conservation_status/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wetlands turned into farmland, and farmland into built-up land, are major causes of lost habitat and of a long decline in numbers.",
+      "on": [
+       "wp:Conservation_status/p2/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In India the sarus crane stands for a faithful marriage. In parts of Gujarat it is the custom to take a newly married couple to look at a pair.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:In_culture/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A zoologist who in 1906 found the cranes abundant in the north of Luzon noted that by August they shed their long wing feathers and can rise only a few feet. Hunters on horseback then went after them with lassos.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s10",
+       "wp:Distribution_and_habitat/p3/s12",
+       "wp:Distribution_and_habitat/p3/s13"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Rarely, a pair lets a third crane into its territory. The three then call in time together: a “triet”.",
+      "on": [
+       "wp:Ecology_and_behaviour/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Sarus” comes from the bird’s Hindi name, sāras; that word goes back to Sanskrit sarasa, “lake bird”. British soldiers who hunted the cranes in colonial India bent the name into “serious”, or even “cyrus”.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2",
+       "wp:Taxonomy/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In the Philippines people knew their crane for centuries as tipol, tipul or tibol. The 1909 book, which calls it Sharpe’s crane, gives the first of these names for Luzon:",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2",
+       "range1",
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3q",
+      "quote": "name1"
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "India’s cranes are the largest, and their males can stand about 180 cm tall; Australia’s birds tend to be smaller.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p3/s1"
+   ],
+   "why": "the lead gives the greatest height once, as the article’s opening has it; a second greatest height beside it would only repeat it"
+  },
+  {
+   "say": "Male and female have the same plumage; the males are larger on average.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the ruler of the two sexes in Australia shows it with numbers"
+  },
+  {
+   "say": "A flying crane holds its long neck straight out and trails its pink legs; the black tips of the wings show.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps the colours by which it is told from other cranes"
+  },
+  {
+   "say": "A young bird has a feathered, brown-grey head and a yellowish base to its bill.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The 1909 book gives nine measures of its one female from Luzon, among them the length and the “extent”.",
+   "on": [
+    "size1",
+    "unit"
+   ],
+   "why": "the list carries no unit beside its numbers (the preface says all measurements are metric), and the page cannot say from its sources what “extent” is; her weight, which the book gives in kilos, is shown"
+  },
+  {
+   "say": "The 1909 book’s female had rose-pink legs, a yellow eye, and a bill that was mostly a pale dirty green.",
+   "on": [
+    "size5"
+   ],
+   "why": "one bird of a population that is gone; the colours that the article gives stand in the lead"
+  },
+  {
+   "say": "The 1909 book measured two eggs.",
+   "on": [
+    "nest5",
+    "unit"
+   ],
+   "why": "two pairs of numbers without a unit beside them"
+  },
+  {
+   "say": "Eggs are chalky white; their weight is about 240 grams. The 1909 book, which found its cranes on Luzon, has the eggs white with a few lavender spots and many small pits.",
+   "on": [
+    "wp:Courtship_and_breeding/p4/s4",
+    "nest3",
+    "range1"
+   ],
+   "why": "the page ran long: it was a line of Nesting, read true, and was cut at the end; Nesting keeps the clutch, the days, the two nests and the card"
+  },
+  {
+   "say": "It looks for food in fields or in shallow water, usually less than 30 cm deep, and often pushes its long bill into the mud.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the page ran long: it was a line of Food, read true, and was cut at the end; Food keeps what the bird eats"
+  },
+  {
+   "say": "Farmers in India tend to think well of the crane, though many believe it harms their crops; that has helped it to survive on farmland.",
+   "on": [
+    "wp:Conservation_status/p2/s7",
+    "wp:Conservation_status/p2/s8"
+   ],
+   "why": "the page ran long: it was a line of Conservation, read true, and was cut at the end; Conservation keeps the status, the numbers and the loss of wetlands"
+  },
+  {
+   "say": "The “antigone” in its scientific name is from Greek myth: Antigone, a princess of Troy, was changed into a stork. Linnaeus, who chose the word, seems to have mixed her up with Gerana, who was changed into a crane.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "the page ran long: it was a line of Its names, read true, and was cut at the end; that part keeps where “sarus” comes from and the name Luzon had for its cranes"
+  },
+  {
+   "say": "Fish it eats perhaps only in captivity. Now and then it takes on water snakes, and in rare cases it may eat birds’ eggs and turtle eggs.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Food keeps the usual fare"
+  },
+  {
+   "say": "An alarmed parent gives a low call, written korr-rr, at which the chicks freeze.",
+   "on": [
+    "wp:Courtship_and_breeding/p4/s11"
+   ],
+   "why": "the page ran long; it was the last line cut from Behaviour"
+  },
+  {
+   "say": "For a few days the parents feed the chicks; after that the chicks feed themselves and follow their parents, with whom they stay until the next breeding season.",
+   "on": [
+    "wp:Courtship_and_breeding/p4/s10",
+    "wp:Courtship_and_breeding/p4/s12"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A pair often mends its nest and uses it again, through up to five breeding seasons.",
+   "on": [
+    "wp:Courtship_and_breeding/p4/s2"
+   ],
+   "why": "the page ran long; the nest’s size stands"
+  },
+  {
+   "say": "In India the main breeding time is the monsoon, July to October.",
+   "on": [
+    "wp:Courtship_and_breeding/p1/s5"
+   ],
+   "why": "true of India; the page ran long"
+  },
+  {
+   "say": "About three pairs in ten that breed raise chicks in a given year.",
+   "on": [
+    "wp:Courtship_and_breeding/p4/s7"
+   ],
+   "why": "one of several figures of breeding success that the article gives for different places; none is shown"
+  },
+  {
+   "say": "The largest flocks known had up to 430 birds, in Keoladeo National Park.",
+   "on": [
+    "wp:Ecology_and_behaviour/p2/s6"
+   ],
+   "why": "the page ran long; Behaviour says that birds which are not breeding live in flocks"
+  },
+  {
+   "say": "In Myanmar, more than 150 breeding pairs were found in the delta of the Ayeyarwadi.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "the page ran long; Myanmar is on the map"
+  },
+  {
+   "say": "In Thailand the crane may be extinct; in 2011, 24 cranes bred in captivity were set free there.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long, and the line under the map would have to name one more land that is left plain"
+  },
+  {
+   "say": "South-east Asia is estimated to hold only 400 to 600 grown birds.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "another sentence gives 500 to 1,500 for south-east Asia and says that estimate should be raised; the ruler keeps the three figures that no other sentence puts in doubt in this way"
+  },
+  {
+   "say": "In captivity a sarus crane has reached 42 years.",
+   "on": [
+    "wp:Mortality_factors/p4/s1"
+   ],
+   "why": "a record by itself is no fun fact; the page ran long"
+  },
+  {
+   "say": "Power lines kill some grown birds that fly into them, and poisoned seed has killed some by accident.",
+   "on": [
+    "wp:Mortality_factors/p4/s3",
+    "wp:Mortality_factors/p4/s4"
+   ],
+   "why": "the page ran long; Conservation keeps the loss of wetlands"
+  },
+  {
+   "say": "In India, its stronghold, the crane is revered by tradition and lives on farmland close to people.",
+   "on": [
+    "wp:lead/p3/s3"
+   ],
+   "why": "the page ran long; the custom of Gujarat stands among the fun facts"
+  },
+  {
+   "say": "Legend has the poet Valmiki curse a hunter who killed a sarus crane, and then write the Ramayana.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "a legend about a poet; the fun fact on marriage is a custom that the article tells as kept today"
+  },
+  {
+   "say": "The emperor Jehangir bred them in captivity in the early 1600s and noted 34 days on the eggs.",
+   "on": [
+    "wp:In_culture/p3/s2"
+   ],
+   "why": "three fun facts are the most a page holds"
+  },
+  {
+   "say": "In 1743 George Edwards drew it from a live bird and called it “The Greater Indian Crane”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps two names that are more telling"
+  },
+  {
+   "say": "Science described the Philippine cranes first in 1895 and wrongly put them with the cranes of south-east Asia; a study of 2020 found one Luzon bird nearer to Australia’s.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s22"
+   ],
+   "why": "needs “subspecies” explained; the page says only whose cranes the book describes"
+  },
+  {
+   "say": "In June 2025 a meeting in Manila looked at bringing the crane back to the Philippines, with Queensland’s birds as the best fit.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s26",
+    "wp:Distribution_and_habitat/p3/s27"
+   ],
+   "why": "a plan, not yet a fact about the bird; the page ran long"
+  },
+  {
+   "say": "In Australia it can be mistaken for the brolga, whose red is on the head alone; the two sometimes pair, and their young are called sarolgas.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Courtship_and_breeding/p5/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It breeds in Himachal Pradesh, close to a dam called Pong, and a small number winter in Punjab.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Ecology_and_behaviour/p1/s2"
+   ],
+   "why": "two states the map does not fill (a small part of one, a small wintering group in the other); a line on them would need both named under the map"
+  },
+  {
+   "say": "In Assam and West Bengal it is rare, and Bihar has lost it.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the map is kept to the lands of the main populations; told in the doubts as an open case of the map"
+  },
+  {
+   "say": "The 1909 book found the cranes abundant around Cabanatuan on Luzon, and says Worcester found them abundant in northern Luzon.",
+   "on": [
+    "range1",
+    "habitat1"
+   ],
+   "why": "the page ran long; the book’s places stand in the box “About this map”"
+  },
+  {
+   "say": "It rests in shallow water, which may keep some predators of the ground away.",
+   "on": [
+    "wp:Ecology_and_behaviour/p4/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An Indian propeller plane with 14 seats, the Saras, bears its name; Uttar Pradesh made it its state bird in 2013.",
+   "on": [
+    "wp:In_culture/p6/s1",
+    "wp:In_culture/p6/s2"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Native Australians told it from the brolga and had a name for it that speaks of a crane dipping its head in blood.",
+   "on": [
+    "wp:Taxonomy/p2/s8"
+   ],
+   "why": "Its names has its tiles; the name itself would have to stand as Wikipedia’s own words"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The height: the article’s opening gives up to 1.8 m; its description gives 115 to 167 cm as the typical height, and around 180 cm as the most that males of India reach. The lead shows the first, the ruler the typical height; the third is among the candidates.",
+  "The weight: 5 to 12 kg over the whole range. The article also gives 6.8 to 7.8 kg for the birds of India’s form, a mean of 8.4 kg for five grown birds of the south-east Asian form, and the means of the two sexes in Australia (their span: 5.0 to 6.9 kg). The ruler shows the whole range and the two Australian means. The 1909 book’s one female from Luzon weighed 5 kilos, the low end of the article’s span; it stands as the book’s words.",
+  "The wingspan: the article has 220 to 250 cm; the card prints 250. The 1909 book’s “extent, 2,200” for its one female has no unit beside it (its preface: all measurements metric) and is not shown; nor can the page say from its sources that “extent” is the spread of the wings.",
+  "The book: McGregor’s manual of 1909 heads its account with the English name Sharpe’s Crane, under a scientific name of the manual’s own, which the page does not write; the heading is not cited, and the English name is told as the book’s on the passage that uses it. The passages are of the cranes of Luzon: the feeding pairs, the nest and the eggs are McGregor’s own of 1908, and the female was taken in a province of Luzon in a September. The passages on the nest and the eggs name no place, so the page says that the book’s cranes were those of Luzon and rests that on the passage that names Luzon. The article itself names McGregor’s record of 1909, which ties the book to the Philippine cranes.",
+  "Are the Philippine cranes gone? Two sentences of the article say so outright (extinct by the late 1960s; wiped out in two countries, the Philippines one of them), two hedge it (likely extinct; perhaps extinct by now), and it lists three verdicts of 1991, 2000 and 2016 that grow firmer. The page says “are thought to have died out late in the 1960s”, on the sentence that gives the time and on the one that says likely extinct; “wiped out” stands on the other outright sentence.",
+  "The nest: the article has a platform piled up in shallow water, over 2 m wide; the 1909 book tells of a little grass laid in a ring on the ground. Both are shown, the book’s as of Luzon. The card prints “ground”.",
+  "The eggs: chalky white in the article; white with a few lavender spots in the 1909 book. The line that told both was cut when the page ran long and is among the candidates. The book’s measures of two eggs have no unit beside them and are not shown.",
+  "Days on the eggs: about 31, with a range of 26 to 35. The article also reports an emperor’s note of 34 days, inside that range; not shown.",
+  "The numbers: 16,000 grown birds in all (2025), about 10,500 expected for South Asia, 3,000 to 5,000 likely for Australia. Elsewhere the article says Australia has more than 5,000 birds (not only grown ones), and gives south-east Asia 400 to 600 grown birds in one sentence and 500 to 1,500 in another, which it says should be raised. The ruler shows the first three; the two for south-east Asia are not shown.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3; the article says vulnerable too and names no year. Six more sentences are found by the word for a bird wiped out in one land; they speak of countries or of the Philippine cranes alone and are named in status_read.",
+  "Wikidata: beside the status, the only statement the reader tool knows is a range map image without a source. It is not shown, and the page shows no figure of Wikidata’s.",
+  "The map, the book: the manual’s range line names Luzon, Burma, Cochin China and the Malay Peninsula. Burma is an older name of Myanmar, which the article names for the bird too (a population there, over 150 pairs): filled whole as “Lives” by the rule of names. Luzon is an island and no area of the set (the set has the Philippines); it is not drawn, and the article says the bird is gone from the Philippines, so no sentence fills that country either. Cochin China is no area of the set (the writer takes it for an old name of the south of today’s Vietnam; no source of the page says so): not drawn for the book. The Malay Peninsula is no area either (the set has Malaysia, the country), and the article says the bird is gone from Malaysia.",
+  "The map, the sentences: six lands are filled for sentences that name them as places of the bird today: Uttar Pradesh (where the biggest known population is; named), Gujarat and Rajasthan (cranes that turn up in new places, mainly in the dry parts of these two states; a part), Nepal (the lowland plains of its west and centre; a part), Cambodia (nests watched there from 2009 to 2011; breeds, named), Queensland (breeding pairs in its north; breeds, a part). India and Australia are filled in these parts only, by the ruling of 6 Dec 2026 on parts and whole lands.",
+  "The map, left plain: Vietnam (one sentence names it, for the southern population of south-east Asia, in the past tense; it was filled as “Lives” at first, a second reader of round 601 would not carry it for that tense, and the place was taken out), the Philippines and Malaysia (wiped out), Thailand (perhaps extinct; birds set free again), Pakistan (last seen in the late 1980s), China (only its south, and only as a land the range once reached), Bihar (no longer found), Kashmir (old records). Not filled though a sentence names the bird there today: Himachal Pradesh (some high places such as by one dam: a small part of the state), Punjab (a small number in winter, whose origin is unclear: a small group apart), West Bengal and Assam (rare). The last two are an open case: a ruling of 7 Dec 2026 fills a land that a book calls rare for the bird, and here the word is the article’s; the map is kept to the lands of the main populations, and no line of the page names these four states.",
+  "The food pictures: a beetle stands in for the insects (a pair already read); the frog under “frogs” is a new pair that a reader of pictures has yet to hold against its word. The build has no picture for crustaceans or water plants; the line says them.",
+  "The lasso hunt is the article’s, from a zoologist’s notes of 1906 on northern Luzon. The 1909 book’s passages name the same man for cranes found abundant in northern Luzon; they say nothing of the hunt.",
+  "The lead: the height is taken as what the bird is known for; in India it is as well known as a sign of a faithful marriage, which stands among the fun facts.",
+  "The Antigone of the name: the article tells a Greek myth behind the word; the line on it was cut when the page ran long and is among the candidates. The page writes no scientific name but the card’s own, in the page’s head.",
+  "The length: the page stood at 58 statements and 1,104 words on the face when its readings were done. Four lines that had been read true (the eggs, how it looks for food, the farmers of India, the myth behind the name) were then moved to the candidates, to come near the length the guide names for a page with a map and rulers. The line under the map then took in one more name that a line of the page uses for the lands of India and its neighbours, and was read again."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s4",
+   "why": "says the bird is gone from many parts of its old range; it names no Red List status and no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s19",
+   "why": "one author’s verdict of 1991 on the cranes of the Philippines alone, not a Red List status of the species"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s20",
+   "why": "one author’s verdict of 2000 on the cranes of the Philippines alone, not a Red List status of the species"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s21",
+   "why": "a checklist’s verdict of 2016 on the cranes of the Philippines alone, not a Red List status of the species"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s32",
+   "why": "about a marsh on Luzon and a town council; it says the cranes are gone from there and names no Red List status"
+  },
+  {
+   "on": "wp:Conservation_status/p5/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p6/s1",
+   "why": "says the bird is gone from two countries; it names no Red List status of the species and no year"
+  }
+ ]
+}

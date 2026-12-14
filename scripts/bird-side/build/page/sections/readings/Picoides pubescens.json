@@ -1,0 +1,872 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Picoides pubescens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "No woodpecker in North America is smaller than the downy.",
+   "key_sha256": "080531f30854f882cf317ab760e1377b1f2db8dd512908d53216409385d2dec4",
+   "note": "The grounds say \"the smallest in […]\" and \"the smallest of […]\"; the line says the same thing in other words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length: 14–18 cm",
+   "key_sha256": "67202a11eb7583434adafa6bfb2e94d19e95d1b7e2bf301ab8e5fe60f4ac68e3",
+   "note": "The grounds give \"total length … ranges from […]\"; the figure, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "span",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its wings, spread: 25–31 cm",
+   "key_sha256": "f6525cfb06b5bf715a57869c7f575e19d45487b3034da3da08740cf736bc7747",
+   "note": "The grounds give \"the wingspan from […]\", and \"Its wings, spread\" names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its plumage pattern is virtually the hairy woodpecker’s, though that bird is larger. But the downy has black spots on the white feathers of its tail, and a bill shorter than its head.",
+   "key_sha256": "0d99f727a57d5e872bf2e15b50a79764a8cb8a2b8fc3e76a8a2dfa11b68bdc18",
+   "note": "The grounds say \"virtually identical in […]\"; the line keeps \"virtually\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For all their likeness, the two are not very close relatives.",
+   "key_sha256": "f162c100f1766d84db94f21aa4692ce5ab722f64187749a4c145dc2aae5a27e4",
+   "note": "The grounds say \"Despite their close […] line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1911 book calls it the smallest of its family in the United States, and to the ordinary observer just a miniature of the hairy.",
+   "key_sha256": "7d42d70a16066188480be6a88912f5a1cdedd5a78e9f8bbb9abd35ea680b484a",
+   "note": "Beal's 1911 book says it is \"the smallest member of the family in the United States\" and that \"To the ordinary observer it is but a miniature edition of the hairy\"; the source kind and year match.",
+   "rests_on": [
+    "habitat1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its bill: 1–1.8 cm",
+   "key_sha256": "0a554168ea66d870bac3c027e34c82ae23aa22f01277a972d3f1a159c13a7faa",
+   "note": "The standard measurements give \"bill 1–1.8 cm\"; the figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The bird’s weight: 20–33 g",
+   "key_sha256": "64fed7d00d8eaf9214748d2902095258b3d3f76b4b2d705fe7d517f7fd03a64f",
+   "note": "The grounds say \"Body mass ranges […]\"; the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A chick at hatching: about 1.6 g",
+   "key_sha256": "0de63130704eada8e97dae53554b7b1746719ce5b15e8e136e21584334bf087d",
+   "note": "The grounds say \"When the eggs […]\"; the figure and the hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "day1",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A chick after its first day: about 3.2 g",
+   "key_sha256": "1ba2e4ca2a01ec0069a11f3802f599abf5087983e3f8bcdf4bd61d9c8a5715bf",
+   "note": "The grounds say the weight rises \"to around 3.2 […]\"; the line keeps the hedge as \"about\" and keeps the time.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Above and on the wings it is mainly black, with white spots on the wings. Back, throat and belly are white. There is a white bar over the eye and a second under it.",
+   "key_sha256": "e950900f4deba7463103c82c663a0b3b1a6c8bc24134f87e30e951a404dbc954",
+   "note": "Matches 'mainly black on […]' and 'One white bar […].'",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The back of a grown male’s head is marked with a red patch; a young male shows a red cap instead.",
+   "key_sha256": "01bc066960ca214ad5fdaae13ce373054ca4929cca2836bd15f39c7b9001a569",
+   "note": "Matches 'The adult male […].'",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "By its 17th or 18th day a chick looks fully grown.",
+   "key_sha256": "d002fd96e4b459b3cae94d8659bfa8ba865ee67cf4c188a8effd5bd17acc84f3",
+   "note": "Matches 'They appear fully […]'. 'They' plainly refers to the young.",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is a bird of forested country, mainly where the trees are deciduous.",
+   "key_sha256": "23ffa73293f94ac08dd457eca5b6471f56d884a7ac724f86b3693c34bee51f7d",
+   "note": "Matches 'native to forested […]'. Leaving out 'of North America' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "For nesting it prefers plenty of light. That leads it to favour trees whose leaves are broader, like ashes, birches and poplars, or the edges of a forest and openings in it.",
+   "key_sha256": "963bfaabdd6e0e4ecbadc4145e94704e899182532795b800975ce756b182a324",
+   "note": "Matches 'prefer to nest […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Especially in winter, a suburban backyard with mature trees is often a place to find one, eating shelled peanuts and suet from mesh bird feeders.",
+   "key_sha256": "737d15b57eaf3084736c519b375b167c0daa639814b8480d5643c9336431aa64",
+   "note": "Keeps 'In winter, especially' and 'can often be found', and matches 'suburban backyards with […]', 'suet and shelled peanuts' and 'mesh birdfeeders'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Insects are its main food; it eats seeds and berries too. It looks for food on trees: in summer it picks at the surface of the bark, in winter it digs deeper.",
+   "key_sha256": "328fc2ba81a5bafe55e72a369863c05d3866d5647ac03521fba0f953b47f55fd",
+   "note": "Matches 'mainly eat insects […]' and 'picking the bark […].'",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In the 1911 book’s count beetles were the largest item of the food, at 21.55 per cent. Ants made 21.36 per cent, and were taken more regularly than anything else. Caterpillars made 16.50 per cent.",
+   "key_sha256": "e9e075b394ad33669cc1663b299d6a40f0c3438908bc3fb074e69bdeb30c39fe",
+   "note": "Beal 1911 gives 'Beetles … 21.55 per cent, and are the largest item', 'Ants … 21.36 per cent … taken more regularly than any other element' and 'Caterpillars … 16.50 per cent'. The source kind and year are right.",
+   "rests_on": [
+    "food8",
+    "size1",
+    "food24"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Among its plant food the book lists acorns and other mast, fruit, and the seeds of the poison Rhuses.",
+   "key_sha256": "0da97f9afced6b3da3b5f8597806583cf180edf4603398c4d60c0a94bb113298",
+   "note": "Beal 1911 names 'Mast, i. e., acorns, beechnuts…', 'Fruit was eaten to the extent of 5.85 per cent' and 'The poison Rhuses … These seeds were found in 86 stomachs'.",
+   "rests_on": [
+    "food42",
+    "food41",
+    "food40"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "f2b6a79637b7b1c107b36e79b7afe1a0d5192bca0a1acaa128c9ddbd2d22a51d",
+   "note": "'typically lays four […]' is fairly given as 'usually 4–5 eggs'. The 'up to seven' is left out, which is not a fault.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12 days",
+   "key_sha256": "49470ac855d3fd5c60c832127fd25fb6674cb638876966c70617ee73ca94c9fe",
+   "note": "The line keeps the figure and its hedge from \"This incubation period […].\"",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "height",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How high up a new hole is made: about 2.4–15.3 m",
+   "key_sha256": "eadc85b31fe950bce814b1b5cdd82645922b439a27b9c07bd3ff7c8a2178fe89",
+   "note": "\"roughly 2.4 to […] … above the ground\" is said of a cavity created where there is no existing hole. \"about\" fairly keeps \"roughly\", and the unit and span match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hole-w",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Width of the nest hole, normally: 12–15 cm",
+   "key_sha256": "e2d37f1048657b0c763526f196458e4c9cef95f33f6a375ee29b0dec7293a5cf",
+   "note": "\"normally measures 12 […]\": the figure, the unit and the hedge \"normally\" all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "hole-d",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its depth, normally: about 20–30 cm",
+   "key_sha256": "5854bc0b45e028478ea045bc8dd806b59adb1c924192ab50d76db6b55f723b77",
+   "note": "\"normally measures … about 20 to […]\": both hedges are kept, and the figure is said of the depth.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is a hole that the pair digs out itself, in a dead limb or a dead tree.",
+   "key_sha256": "68718acfed3af3cc21bd7c4ac4d7b10b449cc1e6cf8fbeb23df21c27d41bec2b",
+   "note": "\"nest in a […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Making it takes about two to three weeks. The nest tends to be close to soft snags, whose wood is softer.",
+   "key_sha256": "6a74419a368eaace4d48681a94d9fff0a607c027ce63ce7ec5b525722eb27cc8",
+   "note": "\"takes about 2 […]\": the hedges are kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The eggs are white. A female can lay as many as seven.",
+   "key_sha256": "5999ddec6ad723b06287708803edf99665e104bb7fad87174a0324088240bec2",
+   "note": "\"typically lays four […]\". \"As many as seven\" matches \"up to seven\"; leaving out the typical number is no fault.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "While awake, the two birds take turns on the eggs, 15 minutes at a time. At night it is typically the male that rests on them.",
+   "key_sha256": "f27a32aa4000b4ed0e6353ca58684abb3ef84d08c86196309ed281389d3ecc33",
+   "note": "\"During waking hours […]\" and \"At night, the […]\". The hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It drums, as other woodpeckers do: the sound comes from its beak pecking into a tree. The drumming is slower than in other North American species.",
+   "key_sha256": "5340f51642d0e94e36d1464634348c68d5eb8c2c889773f770dca09a83e39e97",
+   "note": "\"Like other woodpeckers […]\" and \"Its drums are […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It has a number of calls, and one of them is short. Its rattle call, a short burst, has a sound like that of a ball bouncing.",
+   "key_sha256": "0d502e7bbebad1e93a6b40e95490309a452eb4fb45c83412364b93737b386b4b",
+   "note": "\"gives a number […]\" and \"The rattle call […]\" carry the line.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1911 book calls it a quieter bird, and probably the least wary and suspicious of its family. Busy looking for food, it takes little notice of people who come near.",
+   "key_sha256": "10e9f5b208dbe8cda842e5699e6181135873a7c4e8dfe40464cd57f87ddc8b25",
+   "note": "The book says \"a quieter bird and probably the least wary and suspicious member of the family\" and \"When busy in search of food, it pays little attention to human intruders\". The line keeps the hedge \"probably\" and the 1911 date.",
+   "rests_on": [
+    "habits2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Often, the book says, the first sign of it is a gentle tapping on a dead branch only a few yards away.",
+   "key_sha256": "17f4a63399336bf80940b7838753f3b88515ea256059c49d26468387e007a68c",
+   "note": "The book says \"often the first intimation of its presence is a gentle tapping on a dead branch or knot only a few yards away\". The line keeps \"often\" and only leaves out \"or knot\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The same book: when the summer visitors have gone south, it has a habit of joining a mixed company of titmice, creepers and nuthatches.",
+   "key_sha256": "7ed68beef45af9c4cdd34f0812669294a2950c0e949bb2f0657f67d196c9c926",
+   "note": "The book says \"After the summer visitors have gone southward, the downy has a habit of associating with a mixed company of titmice, creepers, nuthatches\". Leaving out \"sometimes a few kinglets\" is an allowed omission.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In winter it roosts in holes in trees.",
+   "key_sha256": "ff43f74ce0b6f11b45f05a59314983d5c3ebb42ebc4fae6c35c0f3730e91e729",
+   "note": "The grounds say \"In the winter […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Canada is filled whole for the book’s “British America”. The United States is filled whole too, Alaska and Hawaii with it, for words of Wikipedia’s. The book names Alaska only as how far the range reaches.",
+   "key_sha256": "f4148de1b3ff07909308c830fdbe7ce31484a59a0082e21f76d9b26246cd347e",
+   "note": "The legend gives Canada under Lives for the book's \"north into British America\" and the United States for Wikipedia's \"United States\". T12 shows the United States area holds Alaska and Hawaii, filled whole as T4 and T5 rule. The book's \"as far as Alaska\" is a range limit, and the map lists it as named but not drawn, so the line's account of the map is correct.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives across most of Canada and the United States, but not in the south-western deserts or on the northern tundra.",
+   "key_sha256": "8480d4bd7eab1e9b67ff97fd37b0028680b7287edf247ad857a4a75b2b13752c",
+   "note": "The grounds say \"most of the […]\". The line keeps \"most\" and both exceptions.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Mostly it stays in one area all year. Birds of the north may migrate farther south, and birds of the mountains may move down to lower ground.",
+   "key_sha256": "8672bdb71b5d79a00e27afc64e7ff478c9da8c737863546ac136a69d204d2564",
+   "note": "The grounds say \"Mostly permanent residents […]\". The line keeps \"mostly\" and both uses of \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1911 book says that it does not migrate.",
+   "key_sha256": "67c94eba9543da818e7afd4d36800ae6d157e2aeba58f3c5eb2a56e469ca3ed5",
+   "note": "The 1911 book says \"Like the hairy, it does not migrate\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Heartwood is often softer when a tree is dead or decayed. Studies find that where a forest has more dead trees, it has more downy woodpecker habitat.",
+   "key_sha256": "b54cd3595d3628e002ab143ac03f2b953f6384438ef0184242f225cc93ac2ae7",
+   "note": "The grounds say \"Heartwood is often […]\" and \"the number of […]\". The line restates that correlation and keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1911 study of its food calls it one of the most useful species. It calls the charge disproved that the bird harms trees by eating the inner bark.",
+   "key_sha256": "159f48a2339418682a42b47115687eddd1da03618645487b2963ee0b41dfec48",
+   "note": "The 1911 food study says the bird is \"one of our most useful species\" and \"The charge sometimes made that the downy injures trees by eating the inner bark is disproved.\" The line states both faithfully.",
+   "rests_on": [
+    "food43",
+    "food44"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "con3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The European corn borer, a moth that is invasive, costs US farming over a billion dollars a year. The downy is a natural predator of it.",
+   "key_sha256": "94f97cc29bdbcb72346952edcf0613975c087e4069094af196860be1e7372cfc",
+   "note": "The grounds say \"a natural predator […]\". \"Over a billion dollars a year\" keeps that figure.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A 1911 book found the remains of at least four hellgramites in one stomach. These larvae of the dobson, a large water insect, are usually found under stones in the beds of streams.",
+   "key_sha256": "7d8c6e05d696e463e96f89b6df99398ea4a6be6eac47150eabb4b58e818e987c",
+   "note": "Beal 1911 says \"1 stomach of the downy contained the remains of at least 4 of the larvæ\" and that hellgramites \"are usually found under stones in the beds of streams\". The dobson is \"a large aquatic insect\", so the hedges \"at least\" and \"usually\" are kept.",
+   "rests_on": [
+    "food35"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How a woodpecker could get hold of them, the book calls a mystery.",
+   "key_sha256": "8018cfe3a29b5a05716bee065f87ec21dc5524ad7c4978555b64c95d829a12f9",
+   "note": "Beal 1911 says \"How a woodpecker could obtain these creatures is a mystery\".",
+   "rests_on": [
+    "food35"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When a new nest hole has to be made, the male pecks at it for roughly half the daylight hours, 20 minutes at a time.",
+   "key_sha256": "65a921868c3971709b8de1b41fbcdca0559985238423ea25c083564b7edb6f4e",
+   "note": "The grounds say \"Barring the presence […]\". The hedge \"roughly\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its moult lasts two months. The two strongest feathers, the central ones, are kept until last, so that the bird can go on climbing.",
+   "key_sha256": "18ae806c0ff0705daa48b1e98ae51fa075e736c09b22f0c3c5083404297b94b3",
+   "note": "The grounds say the moult culminates \"with replacement of […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The pubescens of its scientific name is a Latin word. It means “downy”, or “pubescent”.",
+   "key_sha256": "500c988f2c6eb916e3aa12804655dbe3d095ee0bf2acd2782d4ee2ec14f0dcb7",
+   "note": "The grounds say \"pubescens is the […]\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The English naturalist Mark Catesby described the bird, and pictured it on a hand-coloured plate, in a book that came out between 1729 and 1732.",
+   "key_sha256": "2a9271c172ef606b966e324d64fb23182e44ca1cf2f19fc6b2c2279172ed4a75",
+   "note": "The grounds say \"described and illustrated […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, cited Catesby’s book in 1766 and coined a scientific name for the bird, Picus pubescens.",
+   "key_sha256": "6f47c22259dc17887c41c8a80778c01f36b70d974e501007d45c3b1d4209b172",
+   "note": "The grounds say \"in 1766, Swedish […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Downy woodpecker”, the revision of 18 November 2026: no sentence names a threat to the bird or says whether its numbers rise or fall; one says only that the hard outer wood of the tree protects the nest from the elements and from predators. Wikidata, item Q27074911, as it stood on 4 December 2026: nothing on either. Beal, 1911, pp. 17–22: a study of the bird’s food, which names no threat to it.",
+   "key_sha256": "866a9f1d4eab758e24b4c7a90e9d847bbd96f7b5d80849eee3cd6147e1ca1790",
+   "note": "No sentence, list, caption or box row of the article names a threat or a population trend. The box gives only \"Least Concern (IUCN 3.1)\", and Behaviour/p1/s4 speaks only of the sapwood protecting the nest \"from the elements […]\", as the line says. Wikidata has only status, mass, wingspan and a map, and the Beal passages give no threat; the \"complaint\" there is against the bird."
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Ants” is a 1911 book’s word; the other three words are Wikipedia’s.",
+   "key_sha256": "f3eb8e4c30c3c0858bff8b4a925bd4c40a7d9abd99b2e8747df038fd9f77dbc2",
+   "note": "\"Ants\" comes from Beal 1911 p. 19, and \"insects\", \"seeds\" and \"berries\" from Wikipedia's Diet/p1/s2. The beetle picture is judged a stand-in for \"insects\", which the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "size1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “as far as Alaska”, and the map does not draw it: a limit (“as far as”): the book says how far the range reaches, and these words of its own fill nothing.",
+   "key_sha256": "66bf13703763f5665f0b6de8cfbea06d27c80bfcf082e46dc77d6fb5401e5fb1",
+   "note": "The book gives \"as far as Alaska\" as how far the range reaches. A limit is not drawn under the rules, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Canada is filled from a book of 1911, the United States for a sentence of Wikipedia’s. Both are filled whole: Alaska and Hawaii with the United States, and the deserts and the tundra that the first line below leaves out are not taken out.",
+   "key_sha256": "e9a0f0dabbc117b3bfdc8be89d84639a25b851b9d39d746969f2722ee3829e1a",
+   "note": "The map lists Canada (for the book's \"British America\") and the United States (for Wikipedia's sentence) under Lives. T12 shows Alaska and Hawaii inside the filled US area, and T4/T5 rule that a named land is filled whole, so the deserts and tundra are not taken out.",
+   "rests_on": [
+    "range1",
+    "wp:lead/p1/s3",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “north into British America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eeb5bd3c42c816a6bb99239a3a52778e7222c13f2e089392cb3a8ef8ac8a9042",
+   "note": "\"extends north into British America\" says the bird is found within British America, an older name for the land north of the US, now Canada. The book means only a part of it, which is no fault under the rule. T7 does not apply, since Wikipedia also names Canada.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” is filled and listed under “Lives”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5eaaec76266e644d191643d1a796a8635f31a55da233736a1edce96f106972cb",
+   "note": "\"Downy woodpeckers primarily […]\" names the land as a place where the bird lives. \"Primarily\" hedges the habitat, not the land, and T4/T5 allow the whole land to be filled.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The smallest woodpecker in North America",
+   "key_sha256": "681d72771b9a863613fa47cd6c528d203b1ce2980f9579f53f1488d6e732f4d0",
+   "note": "\"a species of […]\" and \"the smallest of […]\" carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Taxonomy/p3/s1",
+    "habitat1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "35b6722ac8c90c57eb0eefc707a31131148729d90f38341583d609eacc475af9",
+   "note": "\"The total length […]\": the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b6f3b3f572f47f30ccabe82dc63074b98436d8ef8df1aa79c03694c0f0b3643b",
+   "note": "The part gives measurements, body mass, chick weights and plumage, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Reproduction/p2/s5",
+    "wp:Reproduction/p2/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Animal matter in its food",
+   "key_sha256": "726508dbd65635ea9618f4aac25448c9ebf7cf689de6a06888e57fe6df778af8",
+   "note": "\"76.05 per cent of animal matter\" in the average annual food.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "From 723 stomachs, in a 1911 book.",
+   "key_sha256": "81fb2a65690c712aedb63c82eca646176688fc2d8ef55a991b19ac45ef168afc",
+   "note": "\"723 stomachs were examined\", from Beal's book of 1911.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Vegetable matter in its food",
+   "key_sha256": "236031568962e12827dac2d8e9845c1794d8a3dc6ff0ac0b5b032adb9c737628",
+   "note": "\"23.95 per cent of vegetable\" matter in the food.",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label only introduces that value, claiming nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a7f48b8e561ca5dff1b41f2269675efe0ca589e33960fea0f16c9f153c1309c3",
+   "note": "What stands under the title is drumming, calls (pik, rattle), wariness, tapping, joining mixed flocks and winter roosting. All of it is behaviour or voice, so the title claims nothing beyond it.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "habits2",
+    "food1",
+    "food1",
+    "food2",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Picoides pubescens",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "78a43ce071a10dc52d96e47ef64df1c1eff6b779d9ec539c1e173c59298814a1",
+   "note": "Under the title are the Red List status (least concern), dead trees and habitat, the 1911 judgement of its usefulness and the bark charge, and its predation on the European corn borer. These are conservation matters and matters of the bird's use to people, so the title fits.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "food43",
+    "food44",
+    "wp:Diet/p1/s3"
+   ]
+  }
+ ]
+}

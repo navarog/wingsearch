@@ -1,0 +1,679 @@
+{
+ "bird": "Adelomyia melanogenys",
+ "slug": "speckled-hummingbird",
+ "name": "Speckled Hummingbird",
+ "sources": {
+  "wikipedia": "Speckled_hummingbird",
+  "wikidata": "Q503619"
+ },
+ "why": [
+  "What the article tells of this hummingbird right after its name is that its genus holds no second species, and its part on kinship goes on from there: genes that differ across the Andes, eight subspecies, six branches. So the lead is the genus of one, with what is known of the differences inside it.",
+  "The bird has no book and no picture: the page rests on a short article, on three statements of the item (the status, a clutch, a weight at birth) and on the card’s nest. The article allows 33 of Wikipedia’s own words; they go to the figures first (length, heights, clutch, days, pairs) and then to the six countries of the map, and the rest (the eggs’ measures, the height of the nests, the distance from the Andes) is said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Alone in its genus",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird has a genus all to itself: Adelomyia holds no other species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Evidence suggests that the birds living on one side of the Andes differ in their genes from those on the other side.",
+      "on": [
+       "wp:Systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "How it is related to other hummingbirds is uncertain, and more study is needed.",
+      "on": [
+       "wp:Systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People have described eight subspecies of it, going by the colours of the plumage and by where the birds live.",
+      "on": [
+       "wp:Systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A recent study found six branches in its family tree. Their limits lie at clear barriers in the land and do not match the limits of the subspecies recognised today.",
+      "on": [
+       "wp:Systematics/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long an adult is",
+       "stat": {
+        "id": "len",
+        "fig": "8",
+        "unit": "cm",
+        "as": "approximately 8 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       },
+       "whose": "Bill and tail are counted in."
+      },
+      {
+       "kicker": "Its weight at birth",
+       "stat": {
+        "id": "w-birth",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, marked there as a birth weight."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side shines green and bronze. Underneath it is pale, with specks of bronze and green.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A black patch marks the cheek under its eye, and over it runs a white stripe.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A male and a female look alike and cannot be told apart.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in cloud forests on mountains.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "elev",
+        "fig": "1,000–2,500",
+        "unit": "m",
+        "as": "1,000–2,500 meters",
+        "on": [
+         "wp:lead/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its cloud forests",
+        "of": "elev"
+       },
+       {
+        "label": "Ecuador’s subtropical forests",
+        "stat": {
+         "id": "e-low",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "1400 m",
+         "on": [
+          "wp:lead/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Ecuador’s cloud forests",
+        "stat": {
+         "id": "e-high",
+         "fig": "3,000",
+         "unit": "m",
+         "as": "3000 m",
+         "on": [
+          "wp:lead/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "The Chongón Colonche forest",
+        "other": true,
+        "stat": {
+         "id": "e-coast",
+         "fig": "600",
+         "unit": "m",
+         "as": "600 m",
+         "on": [
+          "wp:lead/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "Ecuador’s two rows are the ends of the bird’s range in height there, from subtropical forest up to cloud forest. The last row is the forest of one cut-off population. Not every row fits inside the span of the first."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar from flowers, often close to the ground.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds either at flowers with short tubes, or from holes at a long-tubed flower’s base.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Like other hummingbirds, it likely eats insects as well, for extra nutrients.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Small insects that get caught on the nest, or inside it, may be collected as well.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "It does not join others to feed, not even at a tree in flower.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–20",
+        "unit": "days",
+        "as": "approximately 17–20 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Incubating the eggs",
+        "of": "incub"
+       },
+       {
+        "label": "Brooding the hatchlings",
+        "other": true,
+        "stat": {
+         "id": "brood",
+         "fig": "7–8",
+         "unit": "days",
+         "as": "7–8 days",
+         "on": [
+          "wp:Breeding/p2/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. Two measurements are given: 12.4 by 8.7 mm, and 12.6 by 8.6 mm.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "The female incubates the eggs and feeds the nestlings.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Moss and cobweb make up the nest, a bulky cup with a lining of plant fibre.",
+      "on": [
+       "wp:Breeding/p2/s9"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "Nest-building has been seen on mossy trunks or on ridges of rock, at the mouths of caves, 1 to 3 m up.",
+      "on": [
+       "wp:Breeding/p2/s10"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It lives alone. These birds do not live in flocks, and do not migrate in flocks either.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "No pair bond ties a male to a female. The species is mainly sedentary: it mostly stays where it is.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Even so, some birds may move to lower ground once the breeding time is over.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The male has no share in building the nest or in brooding the young. After mating he and the female part.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Females, like males, may take more than one partner.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "While the eggs are being incubated, its spells of brooding are shorter than those of most hummingbirds.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All six countries are filled whole, though the sentence places the bird in their Andes and, besides, in some cut-off mountain forests of western Ecuador and Venezuela.",
+    "on": [
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only from one sentence of Wikipedia’s. Each of the six countries it names is filled whole, though the sentence places the bird in the Andes of these countries; the Andes are a mountain range and no area of the map. So the map shows more land than the lines below tell of. The cut-off forests of western Ecuador and Venezuela and the Chongón Colonche cordillera, named in those lines, have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the Andes of six countries: Venezuela, Colombia, Ecuador, Peru, Bolivia and Argentina.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Some cut-off mountain forests of western Ecuador and Venezuela have it too. It lives nowhere else.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Ecuador it lives on both sides of the Andes: on the slopes that face east and on those that face west.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "About 130 km from the Andes, in the Chongón Colonche cordillera, lives a population cut off from the others.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "At moderate heights in the Andes this hummingbird is very common.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs on each square kilometre in the Andes above Cali, Colombia: at least",
+       "stat": {
+        "id": "dens",
+        "fig": "10–12",
+        "unit": "pairs",
+        "as": "10–12 pairs/km²",
+        "on": [
+         "wp:Conservation_status/p1/s3"
+        ]
+       },
+       "whose": "There it is particularly abundant."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When the brooding is over, the adult stops going into the nest. It perches close by instead until the young fledge, perhaps to watch for predators.",
+      "on": [
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "That is odd, since a bird perched outside a nest may give its place away to predators.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To keep clear of competition it often travels several kilometres, so its visits to the nest are fewer.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nests of this bird can be found at any time of the year.",
+      "on": [
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Between the groups the study found, the genes differ by 5.8 to 8.2 per cent, across distances of thousands of kilometres and of less than fifty.",
+   "on": [
+    "wp:Systematics/p2/s3"
+   ],
+   "why": "too hard for a child of ten, and the sentence leaves open which share belongs to which distance"
+  },
+  {
+   "say": "The build of its body goes more with how varied the surroundings are than with barriers and isolation.",
+   "on": [
+    "wp:Systematics/p2/s4"
+   ],
+   "why": "a finding in the words of a study; the lead already has four lines on the bird’s kinship"
+  },
+  {
+   "say": "Each of the eight subspecies has a Latin name of its own; the sentence lists all eight.",
+   "on": [
+    "wp:Systematics/p2/s1"
+   ],
+   "why": "a list of eight Latin names tells a child nothing; the lead gives their number"
+  },
+  {
+   "say": "The cut-off population of the Chongón Colonche cordillera lives in evergreen mountain forest near the coast.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "the forest’s height stands on the ruler of Habitat and the population in a line of Range; a third telling would be one too many"
+  },
+  {
+   "say": "It lives in montane cloud forest of the Neotropics.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "“Neotropical” needs explaining, and the grounds explain no such word; Habitat says cloud forests on mountains and Range names the countries"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia, “Speckled hummingbird”, the revision of 7 June 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q503619, as it stood on 6 September 2026: its one mass, 0.4 gram, is marked as a birth weight and is shown as that under Size and look."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Speckled hummingbird”, the revision of 7 June 2026: no sentence, list, table or caption gives one. Wikidata, item Q503619, as it stood on 6 September 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The heights do not sit easily together: the opening gives 1,000 to 2,500 m for the bird’s cloud forests, the next sentence 1400 m to 3000 m for Ecuador, and a third 600 m for the forest of one cut-off population. All four figures stand on one ruler, each under its own name, and the line under it says that not every row fits inside the first.",
+  "The Chongón Colonche cordillera: its sentence names no country (the sentence before it is about Ecuador). The page names none either.",
+  "Who broods: one sentence says the female incubates and feeds the nestlings; the sentences on the days after hatching and on perching near the nest say “the adult”. The page says “the adult” where the article does.",
+  "Sedentary, and yet on the move: the article calls the species mainly sedentary, says that birds may go lower after breeding and that they often travel several kilometres. Each stands on the page with its own hedge.",
+  "Wikidata’s days on the eggs (17) cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the article’s 17 to 20 days are. Wikidata’s clutch of 2 has a reference of its own, agrees with the article, and stands under the article’s figure.",
+  "Wikidata’s mass of 0.4 gram is marked as a birth weight and has a reference of its own: it is shown under Size and look, named as Wikidata’s and as a birth weight. No source in hand gives the weight of a grown bird.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in one sentence and names no year.",
+  "The map rests on one sentence, which places the bird in the Andes of six countries. All six are filled whole as “lives”, each by the clause “part”: Venezuela, Colombia, Ecuador, Peru, Bolivia, Argentina. The Andes are a mountain range that the set does not have, so every fill is wider than the range; Argentina’s is the widest. That ruling of 7 Dec 2026 which lets a writer leave a land plain where the named part is small was not used: the sentence does not say how much of any country its Andes are.",
+  "Ecuador is filled as the whole land (ECU), which in the map’s set holds the Galapagos Islands too; the set also has Ecuador’s main part (su-ECD). The guide asks for the whole land where no sentence names a far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, and the case is named in the hand-back.",
+  "Named and not drawn as places of their own: the cut-off mountain forests of western Ecuador and of Venezuela (cut-off populations; both countries are filled for their Andes), the Chongón Colonche cordillera (a mountain range, a cut-off population, no area of the set), Cali in Colombia (a city; Colombia is filled), the Andes themselves (no area of the set).",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and the insects are told with a hedge; both are said in lines.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup of moss.",
+  "“Six branches in its family tree” is this page’s plain wording for the six clades of the study."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

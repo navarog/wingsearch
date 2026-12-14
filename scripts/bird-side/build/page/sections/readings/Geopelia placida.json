@@ -1,0 +1,691 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Geopelia placida",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The peaceful dove is a fairly small pigeon with high-pitched calls.",
+   "key_sha256": "faf2049919d78e521057bb68f6eaf123361b481c2be5d65a77a095e8279a22ab",
+   "note": "'relatively small pigeon' supports 'fairly small pigeon', and 'Calls ... are high-pitched' supports the calls.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book describes its double note as slowly repeated and monotonous. Doves that have been disturbed and have flown to a tree utter it on landing, the book says.",
+   "key_sha256": "681d18662aca31231d87b02d58c361e6341d59ed5e29acea42912bcff36948a0",
+   "note": "Gould 1865 says that when disturbed they 'generally fly off to the nearest tree; on alighting they ... utter their slowly-repeated and monotonous double note'. The line speaks only of birds that have flown, so the lost 'generally' adds nothing. The source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "At other times, the book says, they coo very faintly, as the other birds of their family do.",
+   "key_sha256": "f1a1301d3dc538aa22f42c4e7c40894a921b960482227bfcdfa1e3b23fc23bb4",
+   "note": "'at other times they coo very faintly, after the manner of the other members of the family' is rendered faithfully.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Its length: 19–21 cm",
+   "key_sha256": "08776d3fe85971b20eb58b4f63acf868d2fa0f15f23553862414a207d1411504",
+   "note": "'varies in length […]' gives the same number, unit and span, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The breast is pink-grey; the wings are grey-brown and chequered.",
+   "key_sha256": "97f463b42ba234b93ef00e87dd7eed44b65907b484dde4242f5760bafb2d2800",
+   "note": "'a pink-grey […]' says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "doubt",
+   "line": "Fine black lines circle its neck and nape, then go on down the back.",
+   "key_sha256": "2bab0758c5a7a3219eafaa6fd4cbf9b09e7ed692f516d18e8055c1146757574a",
+   "note": "The source says the striations 'appear around the […]'. 'Circle its neck and nape' can be read as lines that ring the neck, which the grounds do not clearly say.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It has a greyish-white eye inside a ring of blue-grey. The ring narrows and joins the bill.",
+   "key_sha256": "977265805642b2e702cbc6b899c4f3936889a2d8b23f152eacded182d0538079",
+   "note": "'eye is greyish […]' supports the line, with 'tapers off' read as 'narrows'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Young birds are paler, less striped, and have a duller ring round the eye.",
+   "key_sha256": "03618dc5252c557542da55fdd5253880f9083908dcee8ac6f768e53931ad19f4",
+   "note": "'juveniles are paler […]' and 'a duller eye ring' support the line.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look4",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Its nape is striped like a bar-shouldered dove’s. But the peaceful dove has stripes on its throat as well, and its nape is grey-brown, not vivid copper.",
+   "key_sha256": "ec5646bd365e3064d1544e5a075a008f56b30a2a1c90ddec27023d968155b7a8",
+   "note": "Both points of the grounds are carried: the striated nape like the bar-shouldered dove's, the throat striations it lacks, and 'grey-brown ... compared to the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book says it is nearly one-third less than a dove it calls G. tranquilla, yet coloured so exactly the same that it gives no description.",
+   "key_sha256": "efa6ed954fbec600786864df59ae3fc41e5583f5b6c882d134b36a7c1a8e1d6c",
+   "note": "Gould 1865: 'nearly one-third less than the G. tranquilla, but is so precisely the same in colouring that a description of it is quite unnecessary'. The hedge 'nearly' is kept, and the source kind and year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It is a common sight in streets and gardens.",
+   "key_sha256": "360f43a842363a57f9ecd4d072ca8f8c234c1303fd6beb7e7404bf898d2357fc",
+   "note": "\"found commonly in […]\" carries \"a common sight in streets and gardens\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It is also found in scrubland and woodland, along watercourses, in railway yards and at the edge of rainforest.",
+   "key_sha256": "29919b7ec3c81b93ad496c8fa97e194274ee72d956fc6405d47a7fc1be6e5f67",
+   "note": "The grounds list scrublands, woodlands, watercourses […] the edge of rainforests. The line gives the same places in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book says its favourite haunts are moist meadows or the grassy banks of small streams.",
+   "key_sha256": "e0317189c327aed073230655a5473944f4fde2e3489a104a38da21caddf7fe8e",
+   "note": "Gould's Handbook, 1865, says \"its favourite haunts being moist meadows or the grassy banks of small streams\". The book speaks of the bird as found over the Cobourg Peninsula, but the haunts are said of \"this bird\" itself.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "When it is not on the ground feeding, look for it in the trees, where it roosts.",
+   "key_sha256": "9f3b06f9cb40a2e7719c031e1c90632f45c3bb3d2221ef7f3ec29928990e09e7",
+   "note": "\"When not found […]\" matches the line; \"look for it\" keeps the sense of \"can be found\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It finds its food on the ground.",
+   "key_sha256": "64354f6494f6e99d35c87b41fa046162966d01fab7332d29acbf3156936e8b1e",
+   "note": "\"They feed off […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book names grass-seeds as its principal food.",
+   "key_sha256": "f0bc0449235e627665e1a2cbbf09cabafac17cff2ad2bd345ee69a681ad52f15",
+   "note": "The 1865 book (Gould's Handbook) says \"grass-seeds its principal food\", and the line keeps \"principal\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "64b12f27a713dc3d944a3dc8e96f094ceb49513437bf1f792ed2fd536fc92ea2",
+   "note": "\"Two white eggs […]\" gives a clutch of 2 eggs, with no hedge to keep.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The eggs are white.",
+   "key_sha256": "8775f993016be876b740310b2ef17a99d620b10f2bbd4986a28407e78bb452f9",
+   "note": "\"Two white eggs […]\" says the eggs are white.",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The nest is built in a tree, on a branch that grows level.",
+   "key_sha256": "1cd273f8f9c06e555de102dd8881652215677ec00cf868ad93dc6a0166764cc0",
+   "note": "\"Nests are built […]\"; \"a branch that grows level\" is a plainer word for horizontal.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "In the south of Australia it breeds from October to January.",
+   "key_sha256": "b5f2699471527c644a0d6135b4172e663813fc9bcce442688a432eec2c7c6bcd",
+   "note": "\"Breeding occurs from […]\" matches the line, which leaves out the northern months.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "breed1b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "In the north of Australia the months are March to June.",
+   "key_sha256": "24df1c35d88df530f860f036b2f8e7e1210abc4390b65d47e5d69980987a6863",
+   "note": "The grounds say \"from March to […]\", and the line gives the same months for the north.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It goes about in pairs, in groups and in flocks.",
+   "key_sha256": "6d2bf0ec042c21cd638bc8fbce3f9c372e4b2941e6fbdfd0c013ebe45d19114b",
+   "note": "The grounds say \"found in pairs […]\", which the line restates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "When such a flock is disturbed, the book says, it generally flies off to the nearest tree.",
+   "key_sha256": "c7ffd0d911ded9abea555e2873008f468ad7027a7859ba37a372dda1aa5c6a71",
+   "note": "Gould (1865) says flocks \"when disturbed, generally fly off to the nearest tree\". The line keeps \"generally\" and rightly calls its source a book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It flies fast, with a wave-like motion.",
+   "key_sha256": "123af9450761b7a779c7acf7efeb98b755a106643200053281dd70026f4b3ceb",
+   "note": "\"Rapid, undulating motion\" is put plainly as fast and wave-like.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "which",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The main part of Australia is filled whole, though its sentence leaves out the south of Victoria and the south-west of Australia. Tasmania, which the sentence leaves out too, is not filled.",
+   "key_sha256": "862448ffada4e52493b177e40f2da686b8099bd82bc2c95b4464fceb32953e8f",
+   "note": "The legend fills Australia (main part) whole, and T12 says Tasmania is a separate area that is not filled. The sentence excludes \"Tasmania, southern Victoria […]\", so the line describes the map and its sentence correctly; T4 and T5 allow a named land to be filled whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Australia and New Guinea are its native lands.",
+   "key_sha256": "2850b4dd75b74aa7528b03c902fcfce20297aa827b006d28c5c5613399079dea",
+   "note": "The grounds say \"native to Australia […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "In Australia it is found everywhere but in Tasmania, in the south of Victoria and in the south-west.",
+   "key_sha256": "051573bf9125cca517db401163d30bb59a20436ea5f64d1c6d38d34f54119487",
+   "note": "The grounds say \"all over Australia […]\", and the line gives the same exceptions.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The article places it in Papua as well: mainly in the south of that island, but the Aru Islands and a few sites in its north have it too.",
+   "key_sha256": "c1de889f8b3f61a241819dbb96a098084efa02c6a269f84959b2d60727db3167",
+   "note": "The grounds say \"mainly found in […]\". The line keeps the hedge \"mainly\" and \"a few sites\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book found it plentiful and evenly spread over every part of the Cobourg Peninsula and the islands near it.",
+   "key_sha256": "7b998aaca53b1dc2dc1937d6af16d05afde95626f0961e1614c78314d2a24246",
+   "note": "Gould (1865) says \"abundantly and equally distributed over all parts of the Cobourg Peninsula and the neighbouring islands\". The line gives the right kind of source and year and the same sense.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Its range is getting smaller. The article gives the cause: it has to compete with the spotted turtle dove, an introduced bird.",
+   "key_sha256": "6bc69996446202277b312f181b03966bced816e72c16e4d4fe0a1f459e4d3b9d",
+   "note": "The grounds say the \"range is reducing […]\", which the line restates with its cause.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "It is called the peaceful dove, but when it is breeding it is very aggressive towards other birds.",
+   "key_sha256": "d153b0909d33cec8add7410f000b87aa17cb74342e3e15ed64c3615e968e2d02",
+   "note": "The grounds say \"The doves are […],\" and the name is \"peaceful dove\".",
+   "rests_on": [
+    "wp:Nesting/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book saw that these doves, on landing, jerk their tails very upright.",
+   "key_sha256": "4cf8b9bb83716747f5f6c1e36dc8aa63c7841c7a700fef4368ab3751b64ccd53",
+   "note": "Gould 1865 says \"on alighting they jerk the tail very erect\"; the \"usually\" and \"generally\" in the passage belong to the flocks and to the flight to the tree, not to the tail.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Its wings make a noise when it is flying.",
+   "key_sha256": "8aaac7e9c86c397ec3e4711337d661a74fee6ed0efe4e963993a04e0cf078bf6",
+   "note": "The grounds say \"The wings make […]\"; the line only leaves out the kind of noise.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Placid Dove”; in the text it also writes “Placid Ground-Dove”.",
+   "key_sha256": "46b5c8ac44208323a0dba694ccf1143e4006249e30982b14aa3fe6f19daa5927",
+   "note": "The 1865 heading reads \"GEOPELIA PLACIDA, Gould. Placid Dove.\" and the text reads \"The Placid Ground-Dove is nearly one-third less...\".",
+   "rests_on": [
+    "H:s",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "The book already uses the scientific name Geopelia placida, as Wikipedia does.",
+   "key_sha256": "20c7095de4c45601ce11cc1de86934c1e9d4e7d90d82f3a25ee509f14d51b77a",
+   "note": "The book's heading has \"GEOPELIA PLACIDA\" and Wikipedia has \"Geopelia placida\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Two doves are its close relatives: the barred dove, which lives in eastern Indonesia, and south-east Asia’s zebra dove.",
+   "key_sha256": "b58f5d4c40a028fde0c0e75825d5ba2dc6b99b22d253d18091daa399f6a0a3b4",
+   "note": "The grounds say \"closely related to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Until recently, science treated all three as one species. Its scientific name was Geopelia striata, and in English it was the peaceful dove or the zebra dove.",
+   "key_sha256": "f779a68d7e0bdf8071ea92c1b06688b539876fcc4fa93888fdc8d91507a609eb",
+   "note": "The grounds say \"Until recently, the […]\"; the line's \"Its\" refers to that single species.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Peaceful dove”, the revision of 25 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q650277, as it stood on 30 November 2026: no mass. Gould, 1865, vol. 2, p. 145, the passages held for this bird: none.",
+   "key_sha256": "77eb55675b1f1149c08e58ea438ab3c685a359be8d1c65efadecf8aa8bc894d9",
+   "note": "No part of the article gives a mass, and Wikidata has only P141, P7770 and P7725. Gould's \"nearly one-third less than the G. tranquilla\" compares size and gives no weight."
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Peaceful dove”, the revision of 25 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q650277, as it stood on 30 November 2026: no wingspan. Gould, 1865, vol. 2, p. 145, the passages held for this bird: none.",
+   "key_sha256": "ea08a69b12f76e65b23eb3a0d13b5b483fa891413a83203584fb9d995488a698",
+   "note": "The article gives only a length of 19 to 21 cm, Wikidata has no P2050, and the book passages give no wingspan."
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11001",
+   "verdict": "true",
+   "line": "“Grass-seeds” is an 1865 book’s word.",
+   "key_sha256": "f23014c7cf93404157ce18fd5d2b750d79f2a90244c495ebccb3c97c2ecb780f",
+   "note": "Gould 1865 writes \"grass-seeds its principal food\", so \"grass-seeds\" is the book's word.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11001",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s; nothing is filled for the 1865 book’s words. The main part of Australia is filled whole, though the bird is missing from the south of Victoria and from the south-west. Tasmania, where it is missing too, is left plain. Not drawn: New Guinea, for which the map has no area of that name; Papua, which its sentence calls an island (the map’s area of that name is a province); and the Aru Islands. The book’s Cobourg Peninsula and the islands near it have no fill of their own. South-east Asia and eastern Indonesia are named under Its names as the homes of two related doves, not as places of this bird.",
+   "key_sha256": "c7197c4017e621616c207a6a9cde0fcdfa3ea38a852b7a43fe7e668aab54b3cb",
+   "note": "The line agrees with the sentence 'all over Australia […]', with T12 (Tasmania is its own unfilled area) and with 'In Papua ... the island'. But no ground or told piece gives the map's set of areas, so the claims that the map has no 'New Guinea' area and that its 'Papua' area is a province cannot be checked.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "food1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11001",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "456d6f6fff1d246870b5c922d4ae45761351c09d276a68b61a0780518fb35972",
+   "note": "'They can be […]' names the land as a place of the bird with no hedge. The exceptions are parts the map draws as Tasmania (left unfilled, T12) or cannot draw, so filling the main part whole follows T4 and T5.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "886fa3283ed36328cd77c70d361af55a94b86a2cabec93fa531d11f38711a1af",
+   "note": "What stands under the title is about the calls: 'high-pitched \"doodle-doo\"...', Gould's 'slowly-repeated and monotonous double note' and 'coo very faintly'. 'Its voice' claims nothing more than that, though one line also mentions size.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "93ac9ff6db8ae47c0d0601541de87e210592318e133c6b2f5916c6a13d2fd21a",
+   "note": "Under the title are the length of 19 to 21 cm and the plumage, eye, juvenile and comparison lines, all about size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "11001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "11001",
+   "verdict": "true",
+   "line": "A usual flock, in an 1865 book",
+   "key_sha256": "02754f33bfd46b6ca0e36ec7b55fb0cf5eafc4811054645f55c653be48b0622e",
+   "note": "Gould 1865: 'usually met with in flocks of from twenty to fifty in number'. 'A usual flock' keeps the hedge, and the source kind and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "11002",
+   "verdict": "true",
+   "line": "Fine black lines mark its neck and nape, then go on down the back.",
+   "key_sha256": "9110690dd5b495e3d0bc123aec3ca557959c2670659b49c6474d2d505f603eca",
+   "note": "\"Thin striations of […]\" carries the line exactly, in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11002",
+   "verdict": "doubt",
+   "line": "The map is filled for one sentence of Wikipedia’s; nothing is filled for the 1865 book’s words. The main part of Australia is filled whole, though the bird is missing from the south of Victoria and from the south-west. Tasmania, where it is missing too, is left plain. Not drawn: New Guinea; Papua, which its sentence calls an island; and the Aru Islands. The book’s Cobourg Peninsula and the islands near it have no fill of their own. South-east Asia and eastern Indonesia are named under Its names as the homes of two related doves, not as places of this bird.",
+   "key_sha256": "458665f5be9d21924e53a880b22fed24322f6fcc31c61813bcfcd67027f268bc",
+   "note": "The map statements hold: Australia's main part is filled whole under T11 although the sentence excepts southern Victoria and the south-west. Tasmania is left plain (T12), New Guinea, Papua and the Aru Islands are not drawn, and Cobourg Peninsula falls inside the Australia fill. But the grounds do not show that the related-doves sentence stands under a heading \"Its names\", so that placement cannot be checked.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "food1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5a0809d541bf0358e06de5c31cdf6c054b4f87640fec8c8a26f6d0b786a6dd19",
+   "note": "The title stands over the length (19–21 cm), the breast, wing, neck and eye colouring, the paler juveniles, the comparison with the bar-shouldered dove, and the 1865 book's size and colour remark. All of these are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Geopelia placida",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11003",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s; nothing is filled for the 1865 book’s words. The main part of Australia is filled whole, though the bird is missing from the south of Victoria and from the south-west. Tasmania, where it is missing too, is left plain. Not drawn: New Guinea; Papua, which its sentence calls an island; and the Aru Islands. The book’s Cobourg Peninsula and the islands near it have no fill of their own. South-east Asia and eastern Indonesia are named on this page as the homes of two related doves, not as places of this bird.",
+   "key_sha256": "b2c3625e57753c96ff216ed64418f1b412cb1f86b0ee719ca6148bd3fbf5ba11",
+   "note": "The map fills only 'Australia (main part)' and leaves Tasmania unfilled (T12), which matches 'all over Australia […]'. Leaving southern Victoria and the south-west inside the whole fill is allowed by T4/T10/T11, and the line says so. New Guinea, Papua (which the sentence calls 'the island') and the Aru Islands are indeed not drawn, which T1/T8 allow when the line says it. The Cobourg Peninsula has no fill of its own, and south-east Asia and eastern Indonesia are named only for the zebra dove and the barred dove, as the line states.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "food1",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}
