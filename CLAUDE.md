@@ -16888,6 +16888,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its page names it Sturnella militaris,
   and the page of Wikispecies for the card's Leistes militaris lists that name and says that it was sometimes used for Leistes defilippii,
   which the credit says after the name the print letters.
+  Three more plates carry the note `maker-line-unread` since 14 December 2026,
+  the Canvasback's (card 61),
+  the Ring-Billed Gull's (card 208) and the Roseate Spoonbill's (card 210):
+  each print has two small lines under its picture's lower corners that could not be read on the scan its plate was cut from,
+  so each credit names the author its page gives and says so.
+  A fourth plate carries that note since that day,
+  the Limpkin's (card 643),
+  which came into the pack with it:
+  neither of two readings read the two small lines under its picture's lower corners letter for letter.
   **More kinds of note were answered on 14 December 2026**, each for something a visitor has to be told of a plate that no kind could say.
   `maker-not-lettered`:
   two readings,
@@ -16911,9 +16920,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and where the quoted words call the file a photograph,
   because a photograph is no plate,
   whatever a note says;
-  the import knows that word as "photo" or "foto" and the words made of them,
-  and as the Russian "фото",
-  and a word for a photograph in another language is for whoever writes the record.
+  the import knows that word as "photo" or "foto" standing as a word of its own,
+  also with an "s",
+  as a word that begins with one of the two and goes straight on with "graph" or "graf",
+  and as a Russian word that begins with "фото";
+  it does not know such a word behind other letters ("gefotografeerd", "abfotografiert"),
+  the Dutch "fotograaf" or a short form ("Photogr.", "fot."),
+  and it refuses a note that quotes "photo-engraving",
+  a print's word,
+  because "photo" stands as a word of its own before the hyphen;
+  a word for a photograph that the import does not know is for whoever writes the record.
   Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_LETTERED`,
   its second wording `NOTE_MAKER_NOT_LETTERED_UNSAID` and `NOTE_PICTURE_OF_A_PAINTING` in `plates.service.ts`).
   No plate came in with these two kinds themselves.
