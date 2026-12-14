@@ -2703,6 +2703,14 @@ print whose caption is no name of the card's bird, with a name written by hand o
 page of one other file of Wikimedia Commons sets equal to the card's scientific name
 (`name-tie-other-file`). "How a name is tied", below, has both.
 
+*An older name on a print from a book that only the page of another file ties.* A leaf of a book
+whose print letters a name that is no name of its card, whose own book gives the bird another name
+that is no name of the card either, and for which no text of a book and no page of Wikispecies has
+both names: the page of one other file of Wikimedia Commons gives the book's name as an older name
+of the bird and the card's scientific name as its name today (`name-tie-book-other-file`; its sentence
+has a second wording for a page that spells the book's name with one letter more or less at its
+end). "How a name is tied", below, has it.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2735,6 +2743,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
 | `maker-lettered-not-named` | it letters, in a line two readers read alike, somebody who had a hand in it, whom no fetched page names and the credit does not name | the line as each of two readings gives it, what its word says that one did (`did`), and the page's words for the one the credit names, as the record quotes them for its artist | "The print letters "…" for its …. No page that was read names that one, and the credit names the one the page of this plate gives.", with the line as it was read and what its word says that one did |
 | `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
+| `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3291,10 +3300,79 @@ page of the other file a `file` row, each without a card, with its address, the 
 request, its size and its SHA-256, like every row. `test/plates.test.mjs` takes a `category` row
 only for a page of a category of Wikimedia Commons that a note `name-tie-page-name` quotes, and a
 `file` row only for a file page of Wikimedia Commons that is no plate's own and that a note
-`name-tie-other-file` quotes; it fails on such a note whose other page is no row of the kind its
-kind names. A file found by the bird's name whose record has a note of either kind has no line
+`name-tie-other-file` or a note `name-tie-book-other-file` (below) quotes; it fails on such a note
+whose other page is no row of the kind its kind names. A file found by the bird's name whose record has a note of either kind has no line
 under `species` in `decisions.json`: the note says the tie, and the test holds the file to it. No
 plate came in with the two kinds themselves.
+
+**`name-tie-book-other-file`: an older name on a print from a book that only the page of another file
+ties** (answered on 14 December 2026). The two kinds above are for a file of Wikimedia Commons,
+whose own page is quoted. A leaf of a book at the Internet Archive has no such page, and three
+things can be so of it at once: its print letters a name that is no name of its card; its own book
+gives the bird another name in its text, which is no name of the card either; and no text that is
+a `book` or a `species` row of the fetch table has both that name and the card's, so that neither
+`name-tie-book`, nor `name-tie-list`, nor a line under `species` can say the tie. Nobody reviewed
+such a leaf's name by hand, so every step that ties the plate to its card's bird is quoted from a
+fetched page that is a row of the fetch table, and none is inferred:
+
+```json
+"notes": [{ "kind": "name-tie-book-other-file", "name": "Havells Tern",
+            "readings": ["Havells Tern", "Havells Tern"],
+            "book": "Sterna Havelli", "older": "Sterna havellii",
+            "quotes": [{ "in": "https://ia801408.us.archive.org/12/items/birdsofamericafr07audu/birdsofamericafr07audu_hocr_searchtext.txt.gz",
+                         "words": "Tern, Sterna Havelli, Aud. Orn. Biog., vol. v. p. 122." },
+                       { "in": "https://commons.wikimedia.org/wiki/File:Sterna_havellii_-_1820-1860_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ17900316.tif",
+                         "field": "Old Latin name", "words": "Sterna havellii" },
+                       { "in": "https://commons.wikimedia.org/wiki/File:Sterna_havellii_-_1820-1860_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ17900316.tif",
+                         "field": "New Latin name", "words": "Sterna forsteri" }] }]
+```
+
+`name` is the name the print letters, which the credit prints. `readings` are that name as each of
+two readers read it on the print: the two are the same, letter for letter, and hold the name, and
+the record quotes the name under `read.name`, marked `"on": "plate"`. `book` is the name the
+plate's own book gives the bird, a genus and one or two more words, held as a whole name by words
+quoted from a text of that book (`in`: its address, a `book` row). The words quoted from the page
+of ONE other file of Wikimedia Commons are the words of fields of that page, each with the page's
+address (`in`) and its field (`field`): they hold the book's name, as a whole name, and the card's
+scientific name.
+
+**The spelling.** The book's name and the other page's older name are the same letter for letter,
+capitals aside, or they differ in one thing alone: one ends in a single "i" where the other ends
+in "ii", the ending of a name made from a person's name, which old books write both ways. The
+note then holds the page's spelling as it stands (`older`), and the credit's sentence, in a second
+wording, gives both and says that they differ by one letter at the end. Any other difference is
+refused: two names that differ by another letter are two names, and the tie is then no tie. A
+name that is only the beginning of a longer word of the page is not that name either. The import
+has the comparison once (`spelled()` and `holds_name()`).
+
+The credit's sentence says the three, the lettered name, the book's name and what the other page
+gives, and that the tie rests on that one page. It does not say that the two files show the same
+plate, and it does not say that the print's own title was found in a list: no fetched page says
+either. That the page's older name is the card's bird stays a judgement of the page quoted,
+written down in the note.
+
+The import refuses the note beside a note of another kind that says how a name is tied, beside
+`race-not-told`, `printedName`, `nameOfAnother` or `another-bird`; on a record that is no leaf of
+a book; with one reading or two that differ, with a name that the readings or the record's quote
+of the plate do not hold; where the print's lettering or the book's quoted words hold the card's
+scientific or English name (the book then ties the plate itself: `name-tie-book`); without words
+of a text of the plate's own book, or with words that do not hold the book's name; with a book's
+name that is not a genus and one or two more words; with words of more than one other page, of
+the plate's own leaf, of its book's page or of a page that is no file page of Wikimedia Commons;
+with words of the other page that name no field; where the words of the other page lack the
+card's scientific name, or hold no whole name that is the book's by the rule of the spelling;
+with the page's spelling given where the two names are alike; and with anything else in it.
+`check-fetched.py` finds the book's words in the fetched text, and holds each quoted field of the
+other page to the table of information on the fetched page of that file: the field is a row of
+that table, with the quoted words as its value. The tie rests on which field holds which name, so
+words that stand elsewhere on that page are not enough.
+
+The page of the other file is a `file` row of the fetch table, without a card, as for
+`name-tie-other-file`. `test/plates.test.mjs` takes the note in the place of a line under
+`species` for a plate from a book that prints neither name of its card ("A plate from a book at
+the Internet Archive", above), and fails on a quote of a page that is no row of the table. The
+two wordings of the sentence are rows of the translators' sheets that no language has translated.
+No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

@@ -99,6 +99,11 @@ pages of categories it goes by, and each is held to the list at the foot of the 
 A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named",
 answered on 14 December 2026) says that no fetched page names that one: the plate's own fetched page
 is read for the name, and a page that has it is named.
+A note on an older name of a print from a book that the page of another file ties
+("name-tie-book-other-file", answered on 14 December 2026) quotes fields of that other page, and words
+that stand somewhere on the page are not enough for it either: each quoted field has to be a row of
+the table of information on the fetched page of that file, with the quoted words as its value. The
+tie rests on which field holds which name.
 The other kind of a file's own page says that the page's own words give the plate the card's
 scientific name ("name-tie-page"), and for that kind the words the note quotes from a field of the
 page have to stand on the fetched page outside its categories and outside its two lists of the
@@ -224,6 +229,19 @@ def other_versions(raw):
     field = page[label.end():]
     end = re.search(r'(?is)</tr\s*>', field)
     return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', field[:end.start()] if end else field))
+
+
+def info_fields(raw):
+    """The rows of the table of information on a file page of Wikimedia Commons that a template of the page names
+    itself ("Old Latin name", "New Latin name"): the field's name and its value, each with single spaces."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    # The cell that names a field has the class "fileinfo-paramfield", and the field's own cell follows it in its row.
+    rows = re.findall(r'(?is)<td\b[^>]*\bclass="[^"]*\bfileinfo-paramfield\b[^"]*"[^>]*>(.*?)</td\s*>\s*<td\b[^>]*>(.*?)</td\s*>\s*</tr\s*>',
+                      raw.decode('utf-8', 'replace'))
+    # A field's name is followed by a marker of the site's that is not shown ("InfoField").
+    words = lambda cell: ' '.join(html.unescape(re.sub(r'(?s)<[^>]*>', ' ', re.sub(r'(?is)<div\b[^>]*display:\s*none[^>]*>.*?</div\s*>', ' ', cell))).split())
+    return [(words(name), words(value)) for name, value in rows]
 
 
 # A row of a file's embedded data that speaks of a copyright, as the import reads it (COPYRIGHT_ROW there): by its name or by its value.
@@ -456,6 +474,30 @@ def main():
                                     f'titles of the pages that use the file, or not at all: the note says that the page\'s own words give the card\'s scientific name; where only a '
                                     f'category of the page gives it, the note is "name-tie-category" ({record["fetched"]["page"]["address"]})')
 
+    # A note on an older name of a print from a book that the page of another file ties ("name-tie-book-other-file",
+    # answered on 14 December 2026) quotes fields of that page: each is a row of the table of information on the fetched
+    # page of the other file, and the quoted words are that field's value. Words that stand elsewhere on the page do not
+    # say which name the page gives as the older one and which as today's.
+    of_fields = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-book-other-file':
+                continue
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or 'in' not in entry or 'field' not in entry:
+                    continue
+                path = by_address.get(entry['in'])
+                if path is None:
+                    continue    # the missing file, or the page that is no row of the table, is named elsewhere
+                of_fields += 1
+                values = [value for name, value in info_fields(path.read_bytes()) if name == entry['field']]
+                if not values:
+                    problems.append(f'{key} notes (name-tie-book-other-file): the table of information on the fetched page has no field '
+                                    f'{entry["field"]!r}: the note quotes the fields in which the page of the other file gives the two names ({entry["in"]})')
+                elif not any(squash(str(entry.get('words', ''))) == squash(value) for value in values):
+                    problems.append(f'{key} notes (name-tie-book-other-file): the field {entry["field"]!r} of the fetched page holds '
+                                    f'{"; ".join(values)!r} and not {entry.get("words")!r}: the note quotes each field of the other file\'s page as it stands ({entry["in"]})')
+
     # A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named", answered on
     # 14 December 2026) says that no fetched page names that one. The plate's own fetched page is read for the name:
     # the words of the print's line that are none of its words for who did what. A page that has the name is named:
@@ -643,7 +685,8 @@ def main():
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
           + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
-          + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else ''))
+          + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else '')
+          + (f' {of_fields} fields that notes quote from the page of another file for a name\'s tie are fields of the fetched page with those words.' if of_fields else ''))
 
 
 if __name__ == '__main__':

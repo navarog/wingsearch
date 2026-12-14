@@ -27,6 +27,7 @@ import {
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
+  NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -909,6 +910,49 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind of 14 December 2026 for a leaf of a book: an older name that only the page of another file ties.
+      describe('an older name on a print from a book that the page of another file ties', () => {
+        const alike: PlateNote = { kind: 'name-tie-book-other-file', name: 'Wilsons Bittern', book: 'Ardea minor' }
+        const spelled: PlateNote = {
+          kind: 'name-tie-book-other-file', name: 'Havells Tern', book: 'Sterna Havelli', older: 'Sterna havellii',
+        }
+        const told = {
+          alike: 'The plate letters this bird Wilsons Bittern, and its own book names it Ardea minor. The page of another file of '
+            + 'Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s '
+            + 'scientific name; the tie rests on that one page.',
+          spelled: 'The plate letters this bird Havells Tern, and its own book names it Sterna Havelli. The page of another file of '
+            + 'Wikimedia Commons, which volunteers write, gives Sterna havellii, which differs from the book\'s name by one letter at '
+            + 'its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.',
+        }
+
+        it('says the lettered name, the name the book gives, and that one other page ties it', () => {
+          expect(groundFacts(noted(alike), english)).toEqual([told.alike])
+          // It does not say that the two files show one plate, or that the print's own name was found in a list.
+          expect(told.alike).not.toMatch(/same plate|one plate|same print|list/)
+        })
+
+        it('gives both spellings where the page spells the book\'s name with one letter more or less', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          expect(told.spelled).not.toMatch(/same plate|one plate|same print|list/)
+        })
+
+        it('puts the names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', alike))
+            .toEqual(['Das Buch nennt ihn Ardea minor, die Tafel Wilsons Bittern.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Die Tafel nennt ihn {name}.', alike)).toEqual([told.alike])
+          // Each wording is a row of its own, and the second has three places.
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name}.', spelled))
+            .toEqual(['Seite: Sterna havellii; Buch: Sterna Havelli; Tafel: Havells Tern.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Buch: {book}; Tafel: {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name} und {name}.', spelled))
+            .toEqual([told.spelled])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1106,7 +1150,8 @@ describe('historical plates', () => {
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
-          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told']
+          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
+          'name-tie-book-other-file']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

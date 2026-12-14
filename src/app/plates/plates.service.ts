@@ -97,6 +97,11 @@ export interface PlateLicence {
  * the line's word says that one did.
  * `race-not-told`: this card's bird is a race, the print letters the species alone, `name`, and
  * nothing that was read says which race the painted bird is.
+ * `name-tie-book-other-file` (answered on 14 December 2026) is for a leaf of a book: the print
+ * letters `name`, which is no name of this card; its own book names the bird `book`; and the page
+ * of one other file of Wikimedia Commons gives the book's name as an older name of the bird it
+ * names by this card's scientific name. `older` is there where that page spells the book's name
+ * with one letter more or less at its end, and is the page's spelling.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -120,6 +125,7 @@ export type PlateNote =
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
   | { kind: 'race-not-told', name: string }
+  | { kind: 'name-tie-book-other-file', name: string, book: string, older?: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -424,6 +430,20 @@ export const NOTE_MAKER_LETTERED_NOT_NAMED = phrase('The print letters "{line}" 
  */
 // eslint-disable-next-line max-len
 export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
+/**
+ * An older name on a print from a book that only the page of another file ties (answered on
+ * 14 December 2026). The name the print letters goes where the first braces are and the name its
+ * own book gives the bird where the second are. The page of one other file of Wikimedia Commons
+ * gives the book's name as an older name of the bird it names by this card's scientific name, and
+ * the sentence says that the tie rests on that page. It does not say that the two files show one
+ * plate, and not that the print's own name was found in a list: no page says either. A second
+ * wording is for a page that spells the book's name with one letter more or less at its end: the
+ * page's spelling goes where the third braces are.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_OTHER_FILE = phrase('The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -434,9 +454,13 @@ export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {
  * rests on that date. A name that the plate's page gives has a second wording for a tie that goes
  * by categories, and the sentence of a name that another file's page ties has a second place, for
  * the names the plate's own page gives. So has the sentence of a maker whom the print letters and
- * the credit does not name: for what the line's word says that one did.
+ * the credit does not name: for what the line's word says that one did. And so has the sentence
+ * of an older name that the page of another file ties: for the name the plate's own book gives.
+ * Its second wording, for a page that spells that name with one letter more or less, is the one
+ * sentence with a third place, for the page's spelling.
  */
-type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
+type NotePlace = { place: string, fill: string }
+type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
@@ -446,6 +470,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
+  if (note.kind === 'name-tie-book-other-file' && note.older !== undefined)
+    // eslint-disable-next-line max-len
+    return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book }, third: { place: '{older}', fill: note.older } }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -469,6 +496,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'maker-lettered-not-named': return { text: NOTE_MAKER_LETTERED_NOT_NAMED, place: '{line}', fill: note.line, second: { place: '{did}', fill: note.did } }
     case 'race-not-told': return { text: NOTE_RACE_NOT_TOLD, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'name-tie-book-other-file': return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book } }
     default: return null
   }
 }
@@ -703,10 +732,11 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
     else if (!sentence.second)
       facts.push((translated.split(sentence.place).length === 2 ? translated : sentence.text).replace(sentence.place, () => sentence.fill))
     else {
-      // Two places: a translation is used only where it has each of them once.
-      const whole = [sentence.place, sentence.second.place].every(place => translated.split(place).length === 2)
-      facts.push((whole ? translated : sentence.text).replace(sentence.place, () => sentence.fill)
-        .replace(sentence.second.place, () => sentence.second.fill))
+      // Two places, or three: a translation is used only where it has each of them once.
+      const more = sentence.third ? [sentence.second, sentence.third] : [sentence.second]
+      const whole = [sentence.place, ...more.map(next => next.place)].every(place => translated.split(place).length === 2)
+      facts.push(more.reduce((text, next) => text.replace(next.place, () => next.fill),
+        (whole ? translated : sentence.text).replace(sentence.place, () => sentence.fill)))
     }
   }
   return facts

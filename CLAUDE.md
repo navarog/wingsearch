@@ -2135,6 +2135,31 @@ with one reading,
 with a name that the record does not quote as read on the plate,
 beside a note on how a name is tied,
 and with a field that the form does not name or a sentence typed into it.
+It runs the import on the kind of 14 December 2026 for an older name on a print from a book that the page of another file ties,
+on the made-up leaf of a book:
+which passes with the lettered name and the book's name in its credit,
+and with the page's spelling too where that page spells the book's name with a last "i" against "ii",
+either way round,
+and is refused where the other page's words lack the card's scientific name,
+where the two spellings differ by another letter,
+where the page's name only begins as the book's does,
+with the page's spelling given where the two are alike,
+with a book's name of one word,
+beside the note of a tie through the plate's own book and beside the name the plate prints,
+with two readings that differ,
+with a name that the record does not quote as read on the plate,
+where the lettering or the book's words hold a name of the card,
+without words of the plate's own book or with words that lack the book's name,
+with the plate's own leaf,
+its book's page or two pages as the other file's,
+with words of the other page without their field,
+with a sentence typed into it,
+and on a file of Wikimedia Commons.
+It runs `check-fetched.py` on a folder it makes with such a note:
+a field that the fetched page of the other file does not have,
+or has with other words,
+is refused,
+and so are words that the text of the plate's book does not hold.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -16929,6 +16954,42 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside a note on how a name is tied,
   and with anything else in it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for an older name on a print from a book that only the page of another file ties.**
+  `name-tie-book-other-file`:
+  the print letters a name that is no name of the card,
+  which two readings give alike and which the record quotes as read on the plate;
+  the plate's own book gives the bird another name in its text,
+  which is no name of the card either;
+  and the page of one other file of Wikimedia Commons gives the book's name as an older name of the bird and the card's scientific name as its name today;
+  the note has the lettered name,
+  the two readings,
+  the book's name (`book`),
+  held by words quoted from a text of that book,
+  and the two fields of the other file's page,
+  each quoted with the page's address and its field;
+  the credit's sentence says the three and that the tie rests on that one page.
+  It does not say that the two files show the same plate, and not that the print's own title was found in a list: no fetched page says either.
+  **The book's name and the page's older name are the same letter for letter, capitals aside, or differ in one thing alone: one ends in a single "i" where the other ends in "ii".**
+  The note then holds the page's spelling as well (`older`), and the credit's sentence, in a second wording, gives both and says that they differ by one letter at the end.
+  Any other difference is refused: the tie is then no tie.
+  The import refuses the note beside another note on how a name is tied,
+  beside `printedName`,
+  `nameOfAnother` or `another-bird`,
+  on a file of Wikimedia Commons,
+  where the lettering or the book's quoted words hold the card's scientific or English name,
+  where the two readings differ,
+  where the book's name is not a genus and one or two more words,
+  where the quoted words of the other page lack the card's scientific name or a whole name that is the book's by that rule,
+  where words of the other page name no field,
+  and where the other page is the plate's own leaf,
+  its book's page or no file page of Wikimedia Commons.
+  `check-fetched.py` holds each quoted field to the table of information on the fetched page of the other file: the field is a row of it, with the quoted words as its value.
+  The page of the other file is a `file` row of the fetch table without a card,
+  which `test/plates.test.mjs` takes where a note of this kind or a note `name-tie-other-file` quotes it,
+  and the same test takes the note in the place of a line under `species` for a plate from a book that prints neither name of its card.
+  That the page's older name is the card's bird stays a judgement of the page quoted, written down in the note.
+  Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_OTHER_FILE` and its second wording `NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

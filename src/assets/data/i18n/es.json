@@ -16045,6 +16045,12 @@
     },
     "The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page.": {
+      "Translated": null
+    },
+    "The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book's name by one letter at its end, as an older name of the bird it names by this card's scientific name; the tie rests on that one page.": {
+      "Translated": null
     }
   },
   "parameters": {
