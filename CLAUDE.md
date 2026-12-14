@@ -778,9 +778,16 @@ whose rows say the same,
 with every licensed row held to what the file of credits gives it,
 the licence's line in the words of the credit under the plate,
 one link to the text of its licence,
-one more to the text of the licence its picture is offered under exactly where that is another version than its scan's,
+one more to the text of the licence its picture is offered under wherever its credit names one,
 and no other link but the one to its scan's page,
 and that look tried on two made-up rows with one fault each,
+every credit held to a ground that has its words or,
+without a ground,
+to a licence with the address of its text,
+every row of the list held to saying which of the two its plate stands on,
+the ground's own line or the licence's line with the link to the licence's text and no line of a ground,
+the credit under every plate that claims no ground held to the same,
+and that look tried on made-up credits with one fault each,
 the printed beak direction on a card that shows a plate once the card is told to draw it,
 the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
@@ -16458,7 +16465,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   **The list of credits is held to the file of credits by kinds** (answered on 14 December 2026).
   A row of the list has one link to the text of the licence its scan or picture is under.
-  It has one more, to the text of the licence its picture is offered under, exactly where that is another version than its scan's.
+  It has one more, to the text of the licence its picture is offered under, wherever its credit names one.
+  The credit of a picture under a ShareAlike licence does: another version than its scan's, or, for a picture that is offered under the very licence its scan is under, that licence's text a second time.
   Beside them it links its source's page and nothing else.
   `src/app/plates/plates.spec.ts` holds every licensed row to that,
   by the licence's line in the words of the credit under the plate and by each link's name and address,
@@ -16466,7 +16474,31 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the first visit's test of `e2e/plates.spec.ts` counts the list's links to a licence's text the same way.
   Until then both held a licensed row to one link to a licence's text, which was so of every licensed plate while each was under CC BY 2.0.
   No line of the app changed for it.
-  **A plate that rests on a licence alone is not let in by it**: the same spec file holds every plate of the pack to a ground, as it did.
+  A plate that rests on a licence alone was not let in by it: the same spec file held every plate of the pack to a ground.
+  **A row of the list says what its plate stands on: a ground, or, where its record claims none, its licence** (answered on 14 December 2026).
+  `src/app/plates/plates.spec.ts` holds every credit of the pack to a ground that has its words or,
+  without a ground,
+  to a licence with its name,
+  its version and the address of its text;
+  a credit with neither stands on nothing and is refused.
+  It holds every row of the list,
+  and the credit under every plate that claims no ground,
+  to saying it:
+  the ground's own line where the record claims a ground,
+  and where it claims none the licence's line,
+  with the licence's name as the link to its text,
+  and no line of a ground.
+  It tries that look on made-up credits with one fault each:
+  a record with neither a ground nor a licence,
+  a row without the ground its record claims,
+  a row with a ground that its record does not claim or with another ground,
+  and a row,
+  and a credit under a plate,
+  without the licence its record rests on or with another licence.
+  The test of the list in `e2e/plates.spec.ts` holds every row of the build's list the same way, by the build's file of credits.
+  Until then the spec file and that test held every plate to a ground, and a plate that rests on a licence alone was refused by them.
+  No line of the app changed for it: the list and the credit under a plate drew such a credit already.
+  No plate came in with the rule itself.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
   Eight of them are edited after the cut,

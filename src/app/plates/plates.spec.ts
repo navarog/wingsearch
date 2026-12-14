@@ -45,6 +45,36 @@ const BOXES = 'assets/data/plate-boxes.json'
 const credits = PlatesFile.plates as unknown as PlateCredits
 const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
+// What a plate stands on (answered on 14 December 2026): a ground, or, where its record claims none, the licence
+// its scan or picture is under. The plates of a file of credits that stand on nothing, by their birds: no ground,
+// and no licence with its name, its version and the address of its text.
+const birdOf = (id: string): string => initialState.birdCards.find(found => String(found.id) === id)['Common name']
+const standsOnNothing = (file: PlateCredits): string[] => Object.keys(file)
+  .filter(id => !file[id].ground && !(file[id].licence?.name && file[id].licence?.version && file[id].licence?.url))
+  .map(birdOf)
+// And what a credit that is drawn, under a plate or in a row of the list of credits, says its plate stands on,
+// held to the plate's record: the ground's own line where the record claims a ground, and where it claims none
+// the licence's line, with the licence's name as the link to its text, and no line of a ground.
+const standingFaults = (drawn: Element, credit: PlateCredit): string[] => {
+  const said = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+  const grounds = Array.from(drawn.querySelectorAll('.ground')).map(said).filter(line => line.startsWith('Public domain: '))
+  const link = drawn.querySelector<HTMLAnchorElement>('.licence a:not(.offered)')
+  if (!credit.ground && !credit.licence) return ['its record has neither a ground nor a licence']
+  const faults: string[] = []
+  if (credit.ground) {
+    if (!grounds.length) faults.push('it states no ground')
+    else if (grounds.length > 1 || grounds[0] !== groundLine(credit, words => words)) {
+      faults.push('it states another ground than its record\'s')
+    }
+  } else {
+    if (grounds.length) faults.push('it states a ground that its record does not claim')
+    if (!link) faults.push('it names no licence')
+    else if (said(link) !== licenceName(credit.licence) || link.getAttribute('href') !== credit.licence.url) {
+      faults.push('it does not name the licence of its record with the link to its text')
+    }
+  }
+  return faults
+}
 // The line of a plate whose scan is under a licence that asks for credit, as both places print it.
 const LICENSED_LINE = 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.'
 // The key of that line in the translators' sheet: a scan, without a title.
@@ -203,9 +233,22 @@ describe('historical plates', () => {
       expect(groundInEnglish({ ...plate, ground: undefined }, english, () => true)).toBeFalse()
     })
 
-    it('has words for every ground the manifest uses', () => {
-      const used = new Set(Object.values(credits).map(credit => credit.ground))
+    // A plate stands on a ground or, where its record claims none, on a licence (answered on 14 December 2026).
+    // Every ground the manifest uses has its words, each beginning as a ground's line begins, and a credit that
+    // claims no ground names a licence, with its version and the address of its text.
+    it('has words for every ground the manifest uses, and a licence in every credit that claims no ground', () => {
+      const used = new Set(Object.values(credits).filter(credit => credit.ground).map(credit => credit.ground))
+      expect(used.size).toBeGreaterThan(0)
       expect([...used].filter(ground => !GROUND_TEXT[ground])).toEqual([])
+      expect(Object.values(GROUND_TEXT).filter(words => !words.startsWith('Public domain: '))).toEqual([])
+      expect(standsOnNothing(credits)).toEqual([])
+      // The look on made-up credits: one on a ground, one on a licence alone, and two that stand on nothing.
+      const robin = card('American Robin')
+      expect(standsOnNothing({ [robin.id]: DIED_BY_1955 })).toEqual([])
+      expect(standsOnNothing({ [robin.id]: SHARED_ALIKE })).toEqual([])
+      expect(standsOnNothing({ [robin.id]: { ...SHARED_ALIKE, licence: undefined } })).toEqual(['American Robin'])
+      const noAddress: PlateCredit = { ...SHARED_ALIKE, licence: { ...SHARED_ALIKE.licence, url: '' } }
+      expect(standsOnNothing({ [robin.id]: noAddress })).toEqual(['American Robin'])
     })
 
     // The line that names who made the scan is a sentence around a link, so it is handed out in the
@@ -1539,6 +1582,37 @@ describe('historical plates', () => {
       expect(links.map(link => link.className)).toEqual(['', 'offered'])
     })
 
+    // The credit under a plate says what the plate stands on (answered on 14 December 2026): the ground's own
+    // line, or, for a plate whose record claims no ground, the licence, its name the link to its text, and no
+    // line of a ground. Held under every plate of the manifest that claims no ground, and tried on made-up plates.
+    it('names, under every plate that claims no ground, the licence it stands on, with the link to its text', () => {
+      for (const id of Object.keys(credits).filter(key => !credits[key].ground)) {
+        const bird = initialState.birdCards.find(found => String(found.id) === id)
+        expect(standingFaults(show(bird, PlatesFile, false).querySelector('figcaption'), credits[id]))
+          .withContext(bird['Common name']).toEqual([])
+        TestBed.resetTestingModule()
+      }
+      const robin = card('American Robin')
+      const under = (drawn: PlateCredit, record: PlateCredit): string[] => {
+        const faults = standingFaults(show(robin, { plates: { [robin.id]: drawn } }, false).querySelector('figcaption'), record)
+        TestBed.resetTestingModule()
+        return faults
+      }
+      expect(under(SHARED_ALIKE, SHARED_ALIKE)).toEqual([])
+      expect(under(DIED_BY_1955, DIED_BY_1955)).toEqual([])
+      expect(under(SPEAKS_AS_HOLDER, SPEAKS_AS_HOLDER)).toEqual([])
+      // A credit that names no licence under a plate whose record rests on one alone, and one that names another
+      // licence beside a ground that the record does not claim.
+      expect(under({ ...SHARED_ALIKE, licence: undefined }, SHARED_ALIKE)).toEqual(['it names no licence'])
+      expect(under(SPEAKS_AS_HOLDER, SHARED_ALIKE)).toEqual([
+        'it states a ground that its record does not claim',
+        'it does not name the licence of its record with the link to its text',
+      ])
+      // A credit that states no ground under a plate whose record claims one, and a record with neither.
+      expect(under(SHARED_ALIKE, SPEAKS_AS_HOLDER)).toEqual(['it states no ground'])
+      expect(under(DIED_BY_1955, { ...SHARED_ALIKE, licence: undefined })).toEqual(['its record has neither a ground nor a licence'])
+    })
+
     // A person's own picture under an older ShareAlike version, edited after the cut: who made it, its title,
     // the licence it is under, the notice its page carries, what this site did to it, and the licence this
     // site's picture is offered under, which is another one. Each licence's name is the link to its own text.
@@ -2231,8 +2305,8 @@ describe('historical plates', () => {
     // A licensed row, as a file of credits gives it and as the list draws it: its bird, the licence's line in the
     // words of the credit under the plate, the links of that line, each with its licence's own name and address,
     // and how many other links the row has, which is the one to the scan's page. A licensed row has one link to
-    // its licence's text, and a row whose picture is offered under another version than its scan's has one more,
-    // to the text of that version.
+    // its licence's text, and a row whose credit names the licence its picture is offered under has one more,
+    // to the text of that licence: another version than its scan's, or the very licence its scan is under.
     interface LicensedRow { bird: string, line: string, links: { name: string, address: string }[], others: number }
     const owedRows = (file: PlateCredits): LicensedRow[] => Object.keys(file).filter(id => file[id].licence).map(id => {
       const { licence } = file[id]
@@ -2366,10 +2440,58 @@ describe('historical plates', () => {
       expect(links.map(link => link.href)).toEqual([SPEAKS_AS_HOLDER.page, BY_SA_3_TEXT, BY_SA_4.url])
     })
 
-    it('states a ground for every plate', () => {
-      const grounds = rows(open()).map(row => text(row.querySelector('.ground')))
+    // What each row says its plate stands on (answered on 14 December 2026), held to a file of credits: the
+    // ground's own line, or, for a plate whose record claims no ground, the licence's line with the link to the
+    // licence's text, and then no line of a ground. A record with neither stands on nothing, and so does its row.
+    const rowFaults = (all: HTMLElement[], file: PlateCredits): string[] => {
+      const rowOf = new Map(all.map(row => [text(row.querySelector('.bird')), row]))
+      return Object.keys(file).flatMap(id => {
+        const row = rowOf.get(birdOf(id))
+        return (row ? standingFaults(row, file[id]) : ['the list has no row for it']).map(fault => `${birdOf(id)}: ${fault}`)
+      })
+    }
 
-      expect(grounds.filter(ground => !ground.startsWith('Public domain: '))).toEqual([])
+    it('states for every plate what it stands on: its ground, or, where its record claims none, its licence', () => {
+      const all = rows(open())
+
+      expect(rowFaults(all, credits)).toEqual([])
+      // A row whose record claims a ground begins its lines about the ground with that ground, and no other row does.
+      const grounded = Object.values(credits).filter(credit => credit.ground).length
+      expect(grounded).toBeGreaterThan(0)
+      const first = all.map(row => row.querySelector('.ground')).filter(line => line && text(line).startsWith('Public domain: '))
+      expect(first.length).toBe(grounded)
+    })
+
+    // The same look on two made-up rows, one on a licence alone and one on a ground with a licence beside it, and
+    // then with one fault each: the rows as they are drawn, held to a file of credits that says something else.
+    it('finds a row with neither a ground nor a licence, a row without its ground and a row without its licence', () => {
+      const robin = card('American Robin')
+      const crow = card('American Crow')
+      const file: PlateCredits = { [robin.id]: SHARED_ALIKE, [crow.id]: SPEAKS_AS_HOLDER }
+      const drawn = rows(open({}, { plates: file }))
+
+      expect(rowFaults(drawn, file)).toEqual([])
+      // The robin's record has neither a ground nor a licence.
+      const nothing: PlateCredits = { ...file, [robin.id]: { ...SHARED_ALIKE, licence: undefined } }
+      expect(rowFaults(drawn, nothing)).toEqual(['American Robin: its record has neither a ground nor a licence'])
+      // The robin's record claims a ground, and its row states none.
+      const grounded: PlateCredits = { ...file, [robin.id]: { ...SHARED_ALIKE, ground: 'artist', last: 'Ann Example', died: 1890 } }
+      expect(rowFaults(drawn, grounded)).toEqual(['American Robin: it states no ground'])
+      // The crow's record claims no ground and rests on its licence alone, and its row states a ground;
+      // and the crow's record claims another ground than its row states.
+      const alone: PlateCredits = { ...file, [crow.id]: { ...SPEAKS_AS_HOLDER, ground: undefined } }
+      expect(rowFaults(drawn, alone)).toEqual(['American Crow: it states a ground that its record does not claim'])
+      const other: PlateCredits = { ...file, [crow.id]: { ...SPEAKS_AS_HOLDER, ground: 'before-1870' } }
+      expect(rowFaults(drawn, other)).toEqual(['American Crow: it states another ground than its record\'s'])
+      // The robin's record rests on another licence than its row names.
+      const by3 = { ...SHARED_ALIKE.licence, version: '3.0', url: BY_SA_3_TEXT }
+      expect(rowFaults(drawn, { ...file, [robin.id]: { ...SHARED_ALIKE, licence: by3 } }))
+        .toEqual(['American Robin: it does not name the licence of its record with the link to its text'])
+      // A row that is not there, and a row that names no licence, held to a record that rests on one alone.
+      expect(rowFaults(drawn.slice(0, 0), { [crow.id]: SPEAKS_AS_HOLDER })).toEqual(['American Crow: the list has no row for it'])
+      TestBed.resetTestingModule()
+      const bare = rows(open({}, { plates: { [robin.id]: { ...SHARED_ALIKE, licence: undefined } } }))
+      expect(rowFaults(bare, { [robin.id]: SHARED_ALIKE })).toEqual(['American Robin: it names no licence'])
     })
 
     // The second place a licence is credited, in the words of the first: the licence's name as the
@@ -2397,7 +2519,7 @@ describe('historical plates', () => {
       expect(licensed).toBeGreaterThan(0)
       expect(all.filter(found => found.querySelector('.licence')).length).toBe(licensed)
       // By kinds, as the manifest holds them: one link to the licence's text in such a row, beside the one to the
-      // scan's page, and one more in a row whose picture is offered under another version than its scan's. Each
+      // scan's page, and one more in a row whose credit names the licence its picture is offered under. Each
       // link has its licence's own name and address, in the line that the credit under the plate has.
       expect(linkFaults(drawnRows(all), owedRows(credits))).toEqual([])
       expect(byBird(drawnRows(all))).toEqual(byBird(owedRows(credits)))

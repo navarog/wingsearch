@@ -880,8 +880,10 @@ the licence's line of each says what was done.
 
 **The list of credits is held to the file of credits by kinds** (answered on 14 December 2026).
 A row of the list links the text of the licence its scan or picture is under, once, and the text
-of the licence its picture is offered under exactly where that is another version than its
-scan's; beside them it links its source's page and nothing else. The site's spec of the list
+of the licence its picture is offered under wherever its credit names one, which the credit of
+a picture under a ShareAlike licence does: another version than its scan's, or, for a picture
+that is offered under the very licence its scan is under, that licence's text a second time;
+beside them it links its source's page and nothing else. The site's spec of the list
 (`src/app/plates/plates.spec.ts`) reads that from the file of credits, row for row: the licence's
 line in the words of the credit under the plate, and each link by its licence's name and address.
 It tries the look on two made-up rows with one fault each: a second link in a row whose record
@@ -890,9 +892,25 @@ visit (`e2e/plates.spec.ts`) counts the list's links to a licence's text the sam
 both held a licensed row to one link to a licence's text, which was so of every licensed plate
 while each was under CC BY 2.0, and a picture that is offered under a later version of its
 ShareAlike licence was refused by them, whatever its ground. No line of the site changed for it:
-the list drew such a row already. **A plate that rests on a licence alone is not let in by it.**
-The same spec file holds every plate of the pack to a ground, with words for it under the plate
-and in its row of the list, and those lines stand as they were.
+the list drew such a row already. A plate that rests on a licence alone was not let in by it:
+the same spec file held every plate of the pack to a ground, with words for it under the plate
+and in its row of the list.
+
+**A row of the list says what its plate stands on: a ground, or, where its record claims none,
+its licence** (answered on 14 December 2026). The site's spec file holds every credit of the pack
+to a ground that has its words or, without a ground, to a licence with its name, its version and
+the address of its text; a credit with neither stands on nothing and is refused. It holds every
+row of the list, and the credit under every plate that claims no ground, to saying it: the
+ground's own line where the record claims a ground, and where it claims none the licence's line,
+with the licence's name as the link to its text, and no line of a ground. It tries that look on
+made-up credits with one fault each: a record with neither a ground nor a licence, a row without
+the ground its record claims, a row with a ground that its record does not claim or with another
+ground, and a row, and a credit under a plate, without the licence its record rests on or with
+another licence. The browser test of the list (`e2e/plates.spec.ts`) holds every row of the
+build's list the same way, by the build's file of credits. Until then the spec file and that test
+held every plate to a ground, and a plate that rests on a licence alone was refused by them,
+whatever the import and the data tests said of it. No line of the site changed for it: the list
+and the credit under a plate drew such a credit already. No plate came in with the rule itself.
 
 **What the licences ask, and where the credit meets it.** CC BY 2.0, section 4: the address of the
 licence with every copy (the link); the name of the original author and the title of the work
