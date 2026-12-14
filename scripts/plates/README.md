@@ -1800,7 +1800,7 @@ of the books at the Internet Archive found 90 plates of that kind, and `scenes` 
 has a row for each, by its leaf, with what became of it.
 
 <!-- scenes -->
-Of the 90, 17 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
+Of the 90, 18 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with),
 4 were cut with the scene left out and are not in the pack yet (`"state": "waits"`), and
 68 are not shown (`"state": "skipped"`, with `why`):
 
