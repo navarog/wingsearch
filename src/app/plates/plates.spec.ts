@@ -28,7 +28,7 @@ import {
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
-  NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE,
+  NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1037,6 +1037,32 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a name that a second book ties (answered on 14 December 2026).
+      describe('a lettered name that a second book ties', () => {
+        const tied: PlateNote = { kind: 'name-tie-other-book', name: 'Myzantha garrula', older: 'Gracula melanocephala' }
+        const told = 'The plate letters this bird Myzantha garrula. A second book lists this plate under that name, beside the name '
+          + 'Gracula melanocephala, whose second word is the second word of this card\'s scientific name. '
+          + 'This card\'s scientific name as it is written today stands in neither book.'
+
+        it('gives the lettered name and the name of the second book, and says that the card\'s name stands in neither book', () => {
+          expect(groundFacts(noted(tied), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_OTHER_BOOK.match(/\{\w+\}/g)).toEqual(['{name}', '{older}'])
+          // It does not say that the older name is the card's bird, or that a list of names has the lettered one.
+          expect(told).not.toMatch(/older name of|Wikispecies|list of names/)
+        })
+
+        it('puts both names where a language\'s own sentence has their places', () => {
+          const german = 'Ein zweites Buch führt diese Tafel als {name} auf, neben {older}.'
+          expect(groundFacts(noted(tied), words => words === NOTE_NAME_TIE_OTHER_BOOK ? german : words))
+            .toEqual(['Ein zweites Buch führt diese Tafel als Myzantha garrula auf, neben Gracula melanocephala.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Ein zweites Buch führt diese Tafel als {name} auf.'
+          expect(groundFacts(noted(tied), words => words === NOTE_NAME_TIE_OTHER_BOOK ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1235,7 +1261,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

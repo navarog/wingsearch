@@ -2720,6 +2720,12 @@ of the bird and the card's scientific name as its name today (`name-tie-book-oth
 has a second wording for a page that spells the book's name with one letter more or less at its
 end). "How a name is tied", below, has it.
 
+*A name on a print from a book that only a second book ties.* A leaf of a book whose print letters
+a name that is no name of its card today, where the card's scientific name as it is written today
+stands neither in the plate's own book nor in the book that ties it: one other book lists the plate
+by its own work under a heading with the lettered name, beside a name whose species word is the
+card's (`name-tie-other-book`). "How a name is tied", below, has it.
+
 **The card of a race may show a plate of its species** (answered on 13 December 2026), where the
 credit says what is known and what is not. Until then such a plate stayed out: the print letters
 the species alone, and neither the print nor its book says which race was drawn. The kind for it
@@ -2755,6 +2761,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too |
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 | `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
+| `name-tie-other-book` | a leaf of a book that letters a name that is no name of its card today; one other book lists the plate by its own work under a heading with that name, beside a name whose species word is the card's, and the card's scientific name stands in the quoted words of neither book | the name the print letters, as each of two readers read it, alike; the name of the second book whose species word is the card's; and that book's words, quoted from a text of its scan that is a `book` row: the heading with the lettered name, the line that lists the plate's own work under it, and the words that give the other name | "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3481,6 +3488,54 @@ The page of the other file is a `file` row of the fetch table, without a card, a
 the Internet Archive", above), and fails on a quote of a page that is no row of the table. The
 two wordings of the sentence are rows of the translators' sheets that no language has translated.
 No plate came in with the kind itself.
+
+**`name-tie-other-book`: a name on a print from a book that only a second book ties** (answered on
+14 December 2026). A leaf of a book can letter a name that is no name of its card's bird today,
+while neither its own book nor any list that was read has the card's scientific name as it is
+written today. A second book can tie such a name all the same: it has the bird under a heading
+with the lettered name, lists the plate there by its own work, its volume and its number, and
+gives under the same heading a name whose species word is the card's. Nobody reviewed such a tie
+by hand, so each of the three is quoted from a text of that book's scan, which is a `book` row of
+the fetch table:
+
+```json
+"notes": [{ "kind": "name-tie-other-book", "name": "<the name the print letters>",
+            "readings": ["<the lettering, as the first reader read it>", "<the same, as the second read it>"],
+            "older": "<a name of two words under the same heading, whose second word is the card's species word>",
+            "quotes": [{ "in": "<the address of the text of the second book's scan>", "words": "<the heading with the lettered name>" },
+                       { "in": "<the same address>", "words": "<the words that give the name with the card's species word>" },
+                       { "in": "<the same address>", "words": "<the line that lists the plate's own work under the lettered name>" }] }]
+```
+
+`name` is the name the print letters, which the credit prints; `readings` are that name as each
+of two readers read it on the print, the same letter for letter, and the record quotes it under
+`read.name`, marked `"on": "plate"`. `older` is a name of two words whose second word is the
+species word of the card's scientific name, held as a whole name by the quoted words. Every quote
+has the address of the same text (`in`): the note is for ONE other book. Among the quoted words
+are a heading that holds the lettered name, and a line that holds the lettered name and the title
+of the record's work, without its article: the line that lists the plate.
+
+The credit's sentence says what the second book says, the lettered name and the name with the
+card's species word, and that the card's scientific name as it is written today stands in
+neither book. It does not say that the older name is the card's bird, and not that the listed
+plate is this plate: both stay judgements of the words quoted, written down in the note. A plate
+with this note keeps its line under `species` in `decisions.json`, which says what the tie rests
+on as the note does; the note says it in the plate's credit.
+
+The import refuses the note on a record that is no leaf of a book; with one reading or two that
+differ, with a name that the readings or the record's quote of the plate do not hold, and where
+the print's lettering holds a name of the card itself; without `older`, or with an `older` that is
+not a name of two words whose second word is the card's species word; with a quote of the
+plate's own book (what that book says of its plate's name is `name-tie-book`'s), of two other
+texts, or of a page that is no text of a book's scan at the Internet Archive; where the quoted
+words hold the card's scientific name (the tie is then plain); where no quoted words are a
+heading with the lettered name; where no quoted line holds the title of the record's work, or
+that line lacks the lettered name; where no quoted words hold `older` as a whole name; beside
+another note on how a name is tied, beside `race-not-told`, `name-word-unsure`, `printedName` or
+`nameOfAnother`; and with anything else in it. `check-fetched.py` finds the quoted words in the
+fetched text of the second book. `test/plates.test.mjs` fails on such a note whose text is no
+`book` row of the fetch table. The sentence is a row of the translators' sheets that no language
+has translated. No plate came in with the kind itself.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

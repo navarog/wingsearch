@@ -128,6 +128,7 @@ export type PlateNote =
   | { kind: 'name-tie-book-other-file', name: string, book: string, older?: string }
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
+  | { kind: 'name-tie-other-book', name: string, older: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -471,6 +472,16 @@ export const NOTE_AGE_FROM_PLUMAGE =
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_WORD_UNSURE = phrase('The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.')
+/**
+ * A name that a second book ties (answered on 14 December 2026), for a plate from a book: the
+ * print letters a name that is no name of the card's bird today, and one other book lists the
+ * plate by its own work under a heading with that name, beside a name whose species word is the
+ * card's. The lettered name goes where the first braces are and that other name where the second
+ * are. The sentence says what the second book says and that the card's name as it is written
+ * today stands in neither book; it does not say that the older name is the card's bird.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -531,6 +542,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-book-other-file': return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book } }
     case 'age-from-plumage': return { text: NOTE_AGE_FROM_PLUMAGE }
     case 'name-word-unsure': return { text: NOTE_NAME_WORD_UNSURE, place: '{word}', fill: note.word }
+    // eslint-disable-next-line max-len
+    case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
     default: return null
   }
 }

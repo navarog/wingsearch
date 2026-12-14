@@ -15113,6 +15113,9 @@
     },
     "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name.": {
       "Translated": null
+    },
+    "The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book.": {
+      "Translated": null
     }
   },
   "parameters": {
