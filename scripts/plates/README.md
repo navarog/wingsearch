@@ -2747,6 +2747,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-lettered-not-named` | it letters, in a line two readers read alike, somebody who had a hand in it, whom no fetched page names and the credit does not name | the line as each of two readings gives it, what its word says that one did (`did`), and the page's words for the one the credit names, as the record quotes them for its artist | "The print letters "…" for its …. No page that was read names that one, and the credit names the one the page of this plate gives.", with the line as it was read and what its word says that one did |
 | `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
 | `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too |
+| `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2812,6 +2813,34 @@ refuses `shows` with neither the words nor the note, both at once, and the note 
 without `shows`. A page that such a note quotes is a row of the fetch table like any page a
 record quotes, and the note is what reads it: `test/plates.test.mjs` takes the row for read
 where a note's `quotes` name its address, and refuses the note where the table has no such row.
+
+**`age-from-plumage`: a young bird, read from its plumage.**
+
+```json
+"read": { "name": [{ "field": "Description", "words": "<the page's words that name the bird>" },
+                    { "on": "plate", "words": "<the print's lettering>" }] },
+"notes": [{ "kind": "age-from-plumage", "age": "young",
+            "readings": ["<the print's lettering, as the first reader read it>", "<the same, as the second read it>"],
+            "quotes": [{ "field": "Description", "words": "<the page's words that name the bird>" }] }]
+```
+
+It was answered on 12 December 2026 that a plate that shows only the young bird is shown where
+its picture is good and its credit says what it shows. Where the print or its page says the age,
+the record quotes those words and nothing more is needed. This note is for a plate of which
+nothing that was read says it: the print's lettering, which two readers read alike and which the
+record quotes as read on the plate, has no word of an age, and neither have the words in which
+the plate's own page names the card's bird. `age` is one word of the import's list (`AGES`:
+`young`). The credit's one sentence says that the plate shows a young bird, that this was read
+from its plumage, and that neither the plate nor its page says so. **The note names no book and
+no feature of the plumage**: what a book says of the adult's plumage is no quote of the plate's
+page, and the import refuses a quote of another page and anything typed into the note. It also
+refuses the note where a reading or the quoted words hold a word for an age (`AGE_WORDS` in the
+import: adult, young, juvenile, old and their short forms, and the French, Latin, German and
+Dutch words old prints letter, "ad.", "juv.", "jeune", "adulte" among them), where the two
+readings differ, where the record does not quote that lettering as read on the plate, where the
+quoted words do not name the card's bird, and where the age is no word of the list. That the
+plumage is a young bird's stays a judgement of whoever looked at the plate, written down in the
+note; the record has no field `shows` for it.
 
 **`sex-not-told`: the sheet letters a male and a female, and nothing says which the picture shows.**
 

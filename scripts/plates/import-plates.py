@@ -92,7 +92,11 @@ could not be read at all (answered on 13 December 2026): the print has a line wh
 names its maker, and neither of two readers could read a piece of it ("maker-line-unread": where
 the line stands, what each reader made of it, with no name, and whom the page names); and the
 sheet letters a male and a female, and nothing says which of the two the picture shows
-("sex-not-told": the sheet's words for both, as each of two readers read them). The words that a
+("sex-not-told": the sheet's words for both, as each of two readers read them). And one kind says
+what the plate shows where nothing but the plumage tells it (answered on 12 December 2026): the
+plate shows a young bird, and neither the print's lettering nor the plate's own page has a word
+of an age ("age-from-plumage": the age, one word of AGES; the lettering as two readers read it
+alike; and the words of the page that name the bird). The words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
 
@@ -1526,7 +1530,21 @@ RACE_NOT_TOLD = 'race-not-told'
 # NAME_TIES: its sentence gives the lettered name, the book's name and what the one page says, and it does not say
 # that the two files show the same plate or that the print's own title was found in a list.
 NAME_TIE_BOOK_OTHER_FILE = 'name-tie-book-other-file'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE)
+# A bird's age that rests on its plumage alone (answered on 12 December 2026: a plate that shows only the young bird
+# is shown where its picture is good and its credit says what it shows). The note has the age, one word of AGES; the
+# print's lettering as two readings give it alike, with no word of an age in it; and the words of the plate's own
+# page that name the card's bird, with no word of an age either. It names no book and no feature of the plumage:
+# what a book says of the adult is no quote of the plate's page, and the credit says only what the plate shows and
+# that neither the print nor its page says so.
+AGE_FROM_PLUMAGE = 'age-from-plumage'
+AGES = ('young',)
+# The words by which a print or a page says a bird's age: English, and the French, Latin, German and Dutch words and
+# short forms that old plates letter ("ad.", "juv.", "jeune", "adulte"). A reading or quoted words that hold one
+# say the age themselves, and the note is then refused: the age does not rest on the plumage alone.
+AGE_WORDS = ('adult', 'adults', 'ad', 'old', 'young', 'juvenile', 'juveniles', 'juvenal', 'juv', 'immature', 'imm', 'nestling', 'nestlings',
+             'chick', 'chicks', 'fledgling', 'adulte', 'adultes', 'jeune', 'jeunes', 'vieux', 'adultus', 'adulta', 'juvenis', 'junior',
+             'pullus', 'alt', 'altes', 'alter', 'jung', 'junges', 'junger', 'jong', 'oud')
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2195,6 +2213,58 @@ def book_other_file_problems(record, note, kinds):
     return found
 
 
+def age_words(words):
+    """The words for an age that words hold (AGE_WORDS), as whole words, capitals and the marks over letters aside."""
+    return [word for word in re.findall(r'[^\W\d_]+', unmarked(plain(words))) if word in AGE_WORDS]
+
+
+def age_from_plumage_problems(record, note, kinds):
+    """A note on a bird's age that rests on its plumage alone (AGE_FROM_PLUMAGE, answered on 12 December 2026). The
+    note has the age ("age", one word of AGES); the print's lettering as each of two readers read it ("readings"),
+    alike, which the record quotes as read on the plate and which has no word of an age; and words of the plate's own
+    page ("quotes", each with its field) that name the card's bird and have no word of an age either. So the credit
+    says what the plate shows, and that neither the print nor its page says so. A print or a page that says the age
+    itself needs no such note, and a book's words on the plumage are no quote of the plate's page."""
+    kind, found = note['kind'], []
+    scientific, bird = text(record.get('scientific')), text(record.get('bird'))
+    on_the_plate = [text(entry.get('words')) for entries in (record.get('read') or {}).values() if isinstance(entries, list)
+                    for entry in entries if isinstance(entry, dict) and entry.get('on') == 'plate']
+    if note.get('age') not in AGES:
+        found.append(f'"notes" ({kind}): "age", what the plumage shows the bird to be, one of: {", ".join(AGES)}')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the print\'s lettering as each of two readers read it: two readings')
+    elif text(readings[0]) != text(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings of the print\'s lettering differ ({readings[0]!r} and {readings[1]!r}): the note '
+                     f'is for a lettering that two readers read alike')
+    elif age_words(readings[0]):
+        found.append(f'"notes" ({kind}): the print\'s lettering holds {age_words(readings[0])[0]!r}, a word for an age: the print says the '
+                     f'bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')
+    elif not any(lettered(readings[0]) in lettered(words) or lettered(words) in lettered(readings[0]) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): the record quotes no lettering of the plate ("on": "plate") that is the lettering the two '
+                     f'readings give ({readings[0]!r}): the note rests on the lettering the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    if unquoted:
+        pass
+    elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), and of no other '
+                     f'page: a book\'s words on the plumage are not what the note rests on')
+    elif not any(own and lettered(own) in lettered(quote['words']) for quote in quotes for own in (scientific, bird)):
+        found.append(f'"notes" ({kind}): no words quoted from the plate\'s own page name the card\'s bird ({scientific} or {bird}): the '
+                     f'note quotes the words in which the page names the bird, which say nothing of its age')
+    else:
+        aged = [word for quote in quotes for word in age_words(quote['words'])]
+        if aged:
+            found.append(f'"notes" ({kind}): the words quoted from the plate\'s own page hold {aged[0]!r}, a word for an age: the page says '
+                         f'the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')
+    if set(note) - {'kind', 'age', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "age", "readings" and "quotes", and nothing else: no book and no feature of the plumage '
+                     f'is named')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -2589,6 +2659,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == AGE_FROM_PLUMAGE:
+            # The age that the plumage shows, the print's lettering as two readings give it, and the page's words that name the bird.
+            found += age_from_plumage_problems(record, note, kinds)
         elif kind == NAME_TIE_BOOK_OTHER_FILE:
             # The name the print letters, the name its own book gives the bird, and the words of the one other file's page that tie it.
             found += book_other_file_problems(record, note, kinds)
@@ -2647,10 +2720,11 @@ def notes_credit(record):
     letters the species alone gives the name of the species, as the card's own scientific name writes it. An older
     name that the page of another file ties gives the lettered name, the name the plate's own book gives the bird
     and, where that page spells the book's name with a last "i" against "ii", the page's spelling. A name that a list
-    of names ties gives the list's spelling beside the lettered name, where the two differ by that letter."""
+    of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
+    rests on the plumage alone gives the age."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
-             **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name'}
+             **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

@@ -126,6 +126,7 @@ export type PlateNote =
   | { kind: 'maker-lettered-not-named', line: string, did: string }
   | { kind: 'race-not-told', name: string }
   | { kind: 'name-tie-book-other-file', name: string, book: string, older?: string }
+  | { kind: 'age-from-plumage', age: 'young' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -452,6 +453,14 @@ export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {
 export const NOTE_NAME_TIE_BOOK_OTHER_FILE = phrase('The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.')
+/**
+ * A bird's age that rests on its plumage alone (answered on 12 December 2026): the plate shows a
+ * young bird, and neither the print's lettering nor the plate's page has a word of an age. The
+ * sentence says what the plate shows and that nothing says so, and names no book and no feature
+ * of the plumage. It has no place: the one age such a note can give today is the young bird's.
+ */
+export const NOTE_AGE_FROM_PLUMAGE =
+  phrase('The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -510,6 +519,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'race-not-told': return { text: NOTE_RACE_NOT_TOLD, place: '{name}', fill: note.name }
     // eslint-disable-next-line max-len
     case 'name-tie-book-other-file': return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book } }
+    case 'age-from-plumage': return { text: NOTE_AGE_FROM_PLUMAGE }
     default: return null
   }
 }

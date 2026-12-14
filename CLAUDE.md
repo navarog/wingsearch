@@ -2160,6 +2160,22 @@ a field that the fetched page of the other file does not have,
 or has with other words,
 is refused,
 and so are words that the text of the plate's book does not hold.
+It runs the import on the kind for a bird's age that rests on its plumage alone,
+on the made-up leaf of a book:
+which passes with the age in its credit,
+also where the page's words name the bird by its English name alone,
+and is refused with a reading that holds "Adult",
+a short form or a French word for an age,
+with words of the page that hold "juvenile",
+with two readings that differ,
+with one reading,
+with a lettering that the record does not quote as read on the plate,
+with an age that is no word of the list or with none,
+with nothing quoted,
+with words of a book,
+with words of the page that do not name the bird,
+with a feature of the plumage typed into it,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17023,6 +17039,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the same test takes the note in the place of a line under `species` for a plate from a book that prints neither name of its card.
   That the page's older name is the card's bird stays a judgement of the page quoted, written down in the note.
   Its two sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_BOOK_OTHER_FILE` and its second wording `NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One kind says a bird's age where nothing but its plumage tells it** (a plate that shows only the young bird is shown where its picture is good and its credit says what it shows:
+  answered on 12 December 2026).
+  `age-from-plumage`:
+  the plate shows a young bird,
+  and neither the print's lettering nor the plate's own page has a word of an age;
+  the note has the age,
+  one word of the import's list (`AGES`: `young`),
+  the print's lettering as each of two readings gives it,
+  alike,
+  which the record quotes as read on the plate,
+  and the words of the plate's own page that name the card's bird;
+  the credit's sentence says that the plate shows a young bird,
+  that this was read from its plumage,
+  and that neither the plate nor its page says so.
+  It names no book and no feature of the plumage.
+  The import refuses the note where a reading or the quoted words hold a word for an age (`AGE_WORDS`),
+  where the two readings differ,
+  where the record does not quote the lettering as read on the plate,
+  where the words quoted are of another page or do not name the card's bird,
+  where the age is no word of the list,
+  and with anything else in it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AGE_FROM_PLUMAGE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:

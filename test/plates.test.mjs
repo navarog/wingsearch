@@ -214,7 +214,7 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // book's name with a last "i" against "ii", the page's spelling).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file']
+    'maker-lettered-not-named', 'race-not-told', 'name-tie-book-other-file', 'age-from-plumage']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
@@ -247,7 +247,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     // the name of the species on the card of a race: the first two words of the card's scientific name, which the note does not hold
     ...(note.kind === 'race-not-told' ? { name: plate.scientific.split(' ').slice(0, 2).join(' ') } : {}),
     // the name the plate's own book gives the bird, and the other page's spelling of it where the two differ by a last "i"
-    ...(note.kind === 'name-tie-book-other-file' ? { book: note.book, ...(note.older ? { older: note.older } : {}) } : {}) })
+    ...(note.kind === 'name-tie-book-other-file' ? { book: note.book, ...(note.older ? { older: note.older } : {}) } : {}),
+    // the age that the plumage shows, where neither the print nor its page says it
+    ...(note.kind === 'age-from-plumage' ? { age: note.age } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -4006,6 +4008,10 @@ const MADE_UP_NOTES = {
     'name-tie-book-other-file': { kind: 'name-tie-book-other-file', name: 'Wilsons Bittern', readings: ['Wilsons Bittern', 'Wilsons Bittern'], book: 'Ardea minor',
         quotes: [{ in: MADE_UP_BOOK_TEXT, words: 'PLATE 12. Wilson\'s Bittern, Ardea minor, Wils. Am. Orn.' },
             { in: MADE_UP_OTHER_FILE, field: 'Old Latin name', words: 'Ardea minor' }, { in: MADE_UP_OTHER_FILE, field: 'New Latin name', words: 'Botaurus lentiginosus' }] },
+    // A bird's age that rests on its plumage alone: the age, the print's lettering as two readings give it alike, and
+    // the words of the plate's own page that name the bird; neither has a word of an age.
+    'age-from-plumage': { kind: 'age-from-plumage', age: 'young', readings: ['Botaurus lentiginosus.', 'Botaurus lentiginosus.'],
+        quotes: [{ field: 'description', words: 'Plate 12 shows the American Bittern (Botaurus lentiginosus) among reeds' }] },
 }
 // What else the record of a kind holds, beside its note: the record says "shows" where the sex was read from the
 // plumage; it quotes no line of the print where that line was not read for certain, or not read at all, so its artist
@@ -4044,6 +4050,8 @@ const MADE_UP_NOTE_RECORD = {
     'two-years-on-page': () => {},
     // The print letters another name than the card's, and the record quotes it.
     'name-tie-book-other-file': plate => { plate.read.name = [{ on: 'plate', words: 'Wilsons Bittern' }] },
+    // The record quotes the print's lettering as it is: the made-up leaf letters its bird's scientific name.
+    'age-from-plumage': () => {},
 }
 const withNote = (kind, change = () => {}) => plate => {
     MADE_UP_NOTE_RECORD[kind](plate)
@@ -4092,6 +4100,7 @@ const NOTE_SENTENCES = {
     'maker-lettered-not-named': ['NOTE_MAKER_LETTERED_NOT_NAMED', 'The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.'],
     'race-not-told': ['NOTE_RACE_NOT_TOLD', 'The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.'],
     'name-tie-book-other-file': ['NOTE_NAME_TIE_BOOK_OTHER_FILE', 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'],
+    'age-from-plumage': ['NOTE_AGE_FROM_PLUMAGE', 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4848,6 +4857,59 @@ test('a note says that one other page ties the name the plate\'s page gives, or 
             ['the page\'s name on a leaf of a book', plate => { delete plate.read.name; plate.notes = [{ kind: 'name-tie-page-name', name: 'Ardea minor',
                 quotes: [{ field: 'title', words: 'Ardea minor' }, { in: MADE_UP_SPECIES_PAGE, words: 'Ardea minor Wilson, 1814' }, { in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus' }] }] },
                 /"notes" \(name-tie-page-name\): the note is for a file of Wikimedia Commons, whose own page names its bird; a plate from a book is tied by its book \("name-tie-book", "name-tie-unlettered"\) or by a list of names \("name-tie-list"\)/],
+        ])
+    })
+})
+
+// A bird's age that rests on its plumage alone (answered on 12 December 2026: a plate that shows only the young bird is
+// shown where its picture is good and its credit says what it shows). The note has the age, one word of the import's
+// list; the print's lettering as two readings give it alike, which the record quotes as read on the plate; and the
+// words of the plate's own page that name the bird. Neither the lettering nor those words have a word of an age: a
+// print or a page that says the age needs no such note. It names no book and no feature of the plumage. Shown on the
+// made-up leaf of a book, whose record has a description.
+test('a note says that a bird\'s age rests on its plumage alone, where neither the print nor its page has a word of an age', needsPython, async () => {
+    const KIND = 'age-from-plumage'
+    const say = message => new RegExp(`"notes" \\(${KIND}\\): ${message}`)
+    const source = read(script)
+    assert.match(source, /^AGES = \('young',\)$/m, 'the ages a note can give')
+    const ageWords = source.match(/^AGE_WORDS = \(([^)]*)\)$/ms)?.[1].match(/'[^']+'/g).map(word => word.slice(1, -1))
+    for (const word of ['adult', 'ad', 'young', 'juvenile', 'juv', 'old', 'adulte', 'jeune']) assert.ok(ageWords.includes(word), `${word} is no word for an age to the import`)
+    await onTheMadeUpPlate(async ({ tried, refused }) => {
+        // In its form it passes, and the credit has the age.
+        const young = await tried(withNote(KIND))
+        assert.equal(young.code, 0, young.stderr)
+        assert.deepEqual(young.written.credits[MADE_UP_ID].notes, [{ kind: KIND, age: 'young' }])
+        assert.deepEqual(noteCredit(MADE_UP_NOTES[KIND]), young.written.credits[MADE_UP_ID].notes[0])
+        // The words of the page may name the bird by its English name alone.
+        assert.equal((await tried(withNote(KIND, note => { note.quotes[0].words = 'Plate 12: the American Bittern' }))).code, 0)
+        const lettering = words => (note, plate) => { note.readings = [words, words]; plate.read.name = [{ on: 'plate', words }] }
+        await refused([
+            // The print or the page says the age itself.
+            ['a reading with "Adult" in it', withNote(KIND, lettering('Botaurus lentiginosus. Adult.')),
+                say('the print\'s lettering holds \'adult\', a word for an age: the print says the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')],
+            ['a reading with the short word of an old print', withNote(KIND, lettering('BOTAURUS LENTIGINOSUS (juv.)')), say('the print\'s lettering holds \'juv\', a word for an age')],
+            ['a reading with the French word', withNote(KIND, lettering('Le Butor d\'Amérique, jeune.')), say('the print\'s lettering holds \'jeune\', a word for an age')],
+            ['quoted words of the page that hold "juvenile"', withNote(KIND, note => { note.quotes[0].words = 'Plate 12 shows a juvenile American Bittern (Botaurus lentiginosus)' }),
+                say('the words quoted from the plate\'s own page hold \'juvenile\', a word for an age: the page says the bird\'s age itself, and the note is for a plate whose age nothing but the plumage tells')],
+            // Two readings that differ, one reading, and a lettering the record does not quote.
+            ['two readings that differ', withNote(KIND, note => { note.readings[1] = 'Botaurus lentiginosus' }),
+                say('the two readings of the print\'s lettering differ \\(\'Botaurus lentiginosus\\.\' and \'Botaurus lentiginosus\'\\): the note is for a lettering that two readers read alike')],
+            ['one reading', withNote(KIND, note => { note.readings.pop() }), say('"readings", the print\'s lettering as each of two readers read it: two readings')],
+            ['a lettering that the record does not quote as read on the plate', withNote(KIND, note => { note.readings = ['THE BITTERN.', 'THE BITTERN.'] }),
+                say('the record quotes no lettering of the plate \\("on": "plate"\\) that is the lettering the two readings give \\(\'THE BITTERN\\.\'\\)')],
+            // The age is one word of the list.
+            ['an age that is no word of the list', withNote(KIND, note => { note.age = 'old' }), say('"age", what the plumage shows the bird to be, one of: young')],
+            ['no age', withNote(KIND, note => delete note.age), say('"age", what the plumage shows the bird to be, one of: young')],
+            // The words are the page's own, and name the bird.
+            ['nothing quoted', withNote(KIND, note => delete note.quotes), say('"quotes", the words of a fetched page the note rests on')],
+            ['words of a book on the adult\'s plumage', withNote(KIND, note => { note.quotes.push({ in: MADE_UP_BOOK_TEXT, words: 'The adult is almost uniform brown' }) }),
+                say('the words quoted are of the plate\'s own page, each with its field \\("field"\\), and of no other page: a book\'s words on the plumage are not what the note rests on')],
+            ['words of the page that do not name the bird', withNote(KIND, note => { note.quotes[0].words = 'Plate 12 shows a bird among reeds' }),
+                say('no words quoted from the plate\'s own page name the card\'s bird \\(Botaurus lentiginosus or American Bittern\\)')],
+            // No book and no feature of the plumage is named, and the kind stands once.
+            ['a feature of the plumage typed into the note', withNote(KIND, note => { note.figure = 'two pale bands across the closed wing' }),
+                say('the kind, "age", "readings" and "quotes", and nothing else: no book and no feature of the plumage is named')],
+            ['the kind twice in a record', plate => { withNote(KIND)(plate); plate.notes.push(structuredClone(MADE_UP_NOTES[KIND])) }, /"notes": one note of a kind/],
         ])
     })
 })

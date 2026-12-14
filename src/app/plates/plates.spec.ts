@@ -28,6 +28,7 @@ import {
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
+  NOTE_AGE_FROM_PLUMAGE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -988,6 +989,30 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a bird's age that nothing but its plumage tells (answered on 12 December 2026).
+      describe('a bird\'s age that rests on its plumage alone', () => {
+        const young: PlateNote = { kind: 'age-from-plumage', age: 'young' }
+        const told = 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'
+
+        it('says that the plate shows a young bird, and that this was read from its plumage', () => {
+          expect(groundFacts(noted(young), english)).toEqual([told])
+          // It names no book and no feature of the plumage.
+          expect(told).not.toMatch(/book|band|wing|tail|adult/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Die Tafel zeigt einen Jungvogel, was an seinem Gefieder abgelesen wurde.'
+          expect(groundFacts(noted(young), words => words === NOTE_AGE_FROM_PLUMAGE ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const tied: PlateNote = { kind: 'name-tie-page', name: 'Aquilla bifasciata' }
+          expect(groundFacts(noted(tied, young), english)).toEqual([
+            'The plate letters this bird Aquilla bifasciata, and the page of this plate gives it this card\'s scientific name.', told,
+          ])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1186,7 +1211,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file']
+          'name-tie-book-other-file', 'age-from-plumage']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
