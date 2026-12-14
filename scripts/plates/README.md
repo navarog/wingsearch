@@ -2946,7 +2946,9 @@ The note quotes the page's `Source` field and, with its field, what the page say
 the file. It is for a painted picture alone. The import refuses it on a record that names a book
 as the plate's `work` (a plate of a book is no such picture), without the Source, without the
 second quote, where the quoted words call the file a photograph or name who photographed it, and
-with anything else in it. **The hard rule stands before the kind: a photograph is no plate,
+with anything else in it. The import knows that word as "photo" or "foto" and the words made of them
+(photographer, photographic, Fotografie, photographie, fotógrafo) and as the Russian "фото"; a
+photogravure is a print and is none of them. **The hard rule stands before the kind: a photograph is no plate,
 whatever a note says.** The import reads no page, so that a page calls its file a photograph of a
 bird, or names who photographed one, in words the note does not quote is for whoever writes the
 record and for whoever reads the page after them. No plate came in with the kind itself, and the

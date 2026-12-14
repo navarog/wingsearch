@@ -5349,6 +5349,9 @@ test('a credit says that no maker\'s line was found on the picture and whom its 
         const shown = await tried(withPainting())
         assert.equal(shown.code, 0, shown.stderr)
         assert.deepEqual(shown.written.credits[MADE_UP_ID].notes, [{ kind: 'picture-of-a-painting' }])
+        // A photogravure is a print and no photograph: the note is taken with that word in its Source.
+        const gravure = await tried(withPainting(note => { note.quotes[0].words = 'A. Writer: The made-up paintings of shore birds, with photogravure plates. A Made-Up Review, 2009.' }))
+        assert.equal(gravure.code, 0, gravure.stderr)
         assert.equal(shown.written.credits[MADE_UP_ID].work, undefined)
         await refused([
             // And the rule can fail.
@@ -5378,6 +5381,15 @@ test('a credit says that no maker\'s line was found on the picture and whom its 
                 /"notes" \(picture-of-a-painting\): the note also quotes what the page says of the rights in the file, with its field/],
             ['a picture of a painting, whose quoted words call the file a photograph', withPainting(note => { note.quotes[0].words = 'Photograph by A. Writer, 2009' }),
                 /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('Photograph by A\. Writer, 2009'\): the note is for a painted picture alone, and a photograph is no plate, whatever a note says/],
+            // The word in the other languages a file's page is written in, and the word "photographic".
+            ['a picture of a painting, whose quoted words name who photographed it in German', withPainting(note => { note.quotes[0].words = 'Foto: A. Writer, 2009' }),
+                /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('Foto: A\. Writer, 2009'\)/],
+            ['the same in French', withPainting(note => { note.quotes[0].words = 'Photographie de A. Writer' }),
+                /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('Photographie de A\. Writer'\)/],
+            ['the same in Spanish', withPainting(note => { note.quotes[0].words = 'Fotógrafo: A. Writer' }),
+                /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('Fotógrafo: A\. Writer'\)/],
+            ['a picture of a painting, whose quoted words call the file a photographic reproduction', withPainting(note => { note.quotes[1].words = 'a faithful photographic reproduction of a two-dimensional work of art' }),
+                /"notes" \(picture-of-a-painting\): the words quoted call the file a photograph or name who photographed it \('a faithful photographic reproduction of a two-dimensional work of art'\)/],
             ['a sentence typed into the note of a picture of a painting', withPainting(note => { note.sentence = 'It is a reproduction.' }),
                 /"notes" \(picture-of-a-painting\): the kind and "quotes", and nothing else/],
         ])

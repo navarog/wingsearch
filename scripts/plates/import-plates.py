@@ -1554,8 +1554,11 @@ GROUNDS_ON_THE_MAKERS = ('artist', DIED_BY_1955)
 GROUNDS_WITHOUT_THE_YEAR = ('artist', CC0)
 # The words by which a page calls its file a photograph, or names who photographed it. A picture of a painting has
 # its own kind of note; a photograph is no plate, whatever a note says, and that note is refused where the words it
-# quotes hold one of these.
-PHOTOGRAPH = re.compile(r'\bphoto(?:graph(?:s|ed|er|ers|y)?|s)?\b', re.I)
+# quotes hold one of these: "photo" or "foto" and the words made of them with "graph" or "graf" (photograph,
+# photographer, photographic, Fotografie, photographie, fotógrafo), and the Russian "фото". A photogravure is a print
+# and is none of them. The import reads no page: a word for a photograph in a language this does not know, or in words
+# the note does not quote, is for whoever writes the record.
+PHOTOGRAPH = re.compile(r'\b(?:(?:ph|f)ot[oó](?:s|gra(?:ph|f)\w*)?|фото\w*)\b', re.I)
 # The field of a file's page that names where the file comes from.
 SOURCE_FIELD = 'Source'
 # What the date of a credit can be the date of, where it is not shown to be the plate's own, in the credit's words.
