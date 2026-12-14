@@ -375,13 +375,13 @@
      }
     },
     {
-     "wp": {
+     "line": {
       "id": "call",
-      "wpq": "wp:Description/p2/s8",
-      "from": "a harsh",
-      "to": "keeeer"
-     },
-     "lead_in": "Its call in flight, in Wikipedia’s words"
+      "say": "Its call in flight is a harsh cry, like a tern’s.",
+      "on": [
+       "wp:Description/p2/s8"
+      ]
+     }
     },
     {
      "line": {

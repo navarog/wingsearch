@@ -2274,6 +2274,41 @@ an egg out of the card,
 an egg too few and an egg that takes no room.
 A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
 
+[swift-marker.spec.ts](swift-marker.spec.ts) holds the Swift Start marker of a bird's card to its card's lower left corner.
+The marker is the small picture that a card whose data has `Swift Start` draws there.
+It is taken out of the flow, and it is laid out against the card's own box (`.content-wrapper` in the card's stylesheet), so it stands in the card's corner wherever a card is drawn.
+On a card's own page it used to be laid out against what holds the card there, which holds the lines under the card too: it stood under the card, on the links to the species.
+The tests take every card that has the field from the build's card data when they are listed, and name no card for having the marker, a plate or the sign that asks for hand-made art.
+A card's tile is found by a search for the bird's scientific name, which every language has, and by the picture its card is painted with, which is named by the card's number.
+**In the list**, a test a card: the marker lies inside its tile's card, its left and lower edges on the card's to half a pixel, a twentieth of the card high.
+Those tests were green before the marker was laid out against the card's own box, and they are what holds the list.
+**On its own page**,
+a test a card,
+with the page opened by the card's address:
+the same corner,
+the marker as large a share of the card's height as the same card's marker in the list a moment before,
+no box under the card that shares area with the marker (the sign's line, the links' row, a link),
+and each link to the species taking a press at its middle and just inside either end.
+Both go at the project's own size, and the phone project then on a phone 320px wide.
+Three of the cards (one with a plate,
+one without,
+and one of another set where the build has one) are also read on the page that a press on their tile opens and on a page that went on to them from another card (`goOnTo()` of [open-page.ts](open-page.ts)).
+One card is read on the page a ruling's link of another bird leads to, where a bird's own ruling leads to a card with the marker, and the test's title says so where none does.
+A card with the marker that carries the sign that asks for hand-made art is read with the sign's line between its card and the links,
+where the build has such a card,
+and the test's title says so where it has none.
+One card is read in German (`?lang=de`), in the list and on its page.
+For the same three cards the wingspan's symbol must stand at the place of the card on a page that it has in the list's card,
+to a pixel at the page's size:
+the symbol leaned on the same box outside the card,
+one that was as wide as the card,
+so those tests were green before as well.
+One test holds every part of a bird's card that is taken out of the flow to being laid out against a box of the card, in the list and on a page.
+The last test plays the daily puzzle of the first day whose bird has the marker, which it finds by the puzzle's own schedule and the field, and reads the card that the reveal draws.
+The marker stands in that card's corner, a twentieth of the card high, and no part of the card is laid out against a box outside it.
+The reveal's box is of the card's size and a positioned one, so the marker stood in the corner there before; the card's parts were laid out against that box then, and that half of the test was red.
+Its title says so where no bird of the puzzle's first 120 days has the marker.
+
 [room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
 A card's texts are its title,
 its condition,
@@ -2435,6 +2470,148 @@ whose share of cards left the card before,
 and the Photographer on a bird's page at 768px,
 whose explanation ended in its share of cards.
 On the Rangers' tiles at 1000px the condition is 11px where the stylesheet asks for 12px.
+
+[bonus-options.spec.ts](bonus-options.spec.ts) reads the open list of the bonus cards field among the filters,
+a row a bonus card:
+the card's name,
+what it asks for,
+every step of its scoring and its note,
+one under the other.
+[bonus-options.ts](bonus-options.ts) is the measure:
+it reads every row of the open list in the page (`readOptions`),
+each part's box,
+every run of letters and every picture,
+relative to its row,
+and says what is wrong with a row by what its card has to say (`faultsOf`),
+under eight statements.
+(a) No part of a row lies on another,
+and (b) nothing lies outside its row:
+both by `judge()` of [card-texts.ts](card-texts.ts),
+with the row in the card's place and the name,
+the condition,
+the words of each step,
+the number of each step and the note,
+as far as it is shown,
+as its texts;
+a row wider than the list,
+a row that holds more across than it shows and a list that scrolls sideways are of (b) as well.
+(c) A row is as tall as what it holds: no part holds more than it shows, and the room above the name and under the last part is the row's own room and no more.
+(d) The row says its card: the condition, every step of the card's scoring in the data's order, in the language's own steps, with the pictures the step's marks name, each of them drawn, and the note.
+(e) A number stands beside its step's words: on the line of the word next to it, after the words before it, with its feather beside it.
+(f) The name, the condition and the note have the row's whole width.
+The note is whole where it has two lines or fewer and cut after two, by the rule that draws an ellipsis, where it has more; and no other text is cut or made for a cut.
+What a row has to say is read from the card data and the language's file as the site merges them (`cardsIn`): a text the language lacks is the English one.
+**A language that joins `i18n/languages.json` brings its test with it**: the spec makes a test of every language of that list, and names none.
+The windows are 1280x800 and 772x1024 on the desktop and 390x844,
+360x800 and 320x640 on the phone:
+the list is 288px wide beside the filters,
+700px,
+its widest,
+from 772px,
+and 334,
+304 and 272px on the three phones.
+**The list is read at rest** (`listAtRest`): it opens with a movement of its own, and a row that is read during it is smaller than it is.
+**The measure is tried on planted faults**,
+each put into the page as a stylesheet or the row's code would make it,
+and each has to be named by the statement it breaks:
+a row of a fixed height,
+a number over its words and under them,
+a step broken between its words and its number,
+every step but the first taken out,
+a step that is in the row and not drawn,
+a step without a number left out,
+the note cut after one line,
+not cut at all and cut without the rule,
+a cut on the condition,
+a column at the right,
+the scoring pulled up over the condition,
+a name that leaves its row and a row wider than the list.
+**What the measure cannot see**: whether a picture is the right picture beyond its file's name, and whether a text can be read; the test of the states reads the colours.
+**The ellipsis is read from the pixels.**
+An ellipsis is in no tree of the page: the rule that cuts the note draws it.
+Each note is pictured as it is and again,
+where it stands,
+cut plainly at the same height,
+by a style of its own element:
+a note that is cut differs between the two at the end of its second line and nowhere else,
+and a note that is whole is the same picture twice.
+The plain cut is put on one note at a time,
+because a note that stands a sixty-fourth of a pixel lower can have a line of its letters drawn a pixel lower:
+with the plain cut on every note at once,
+two whole notes down the list differed over a whole line.
+A second test opens the own page of each card whose note the list cuts and holds the note there to its whole text, with no rule that cuts it and every line inside the card.
+**The states are read from the page's picture**:
+the ground 8px inside a row's left edge and 12px under its top,
+at rest,
+under the pointer,
+for the active row and for a row that is pressed and held,
+each against the others by the ratios the site had before the row was drawn anew (1.08, 1.27, 1.17 and 1.26 at the least).
+The ring is held to its rule (3px of the look's ink inside the row, only while the keyboard works the field),
+to 3 to 1 on the row's ground,
+and to lying on nothing:
+every letter and picture of every row is further inside the row than the ring is wide.
+Every text of a row is held to 4.5 to 1 on each ground by [contrast.ts](contrast.ts);
+the ground of a pressed row is a layer of Material's over the row,
+so there each text's colour is held against the picture's ground.
+**The keys**:
+the list is opened by the keyboard,
+and after every arrow,
+down to the last row and back to the first,
+the active row is whole in the list's view,
+to a tenth of a pixel;
+then Enter,
+Escape and the cross.
+A second test makes the list 150px low, so that English rows are taller than it: such a row is shown from its top, to a pixel, and a row that fits is whole.
+**A press** on a row's name,
+on its condition,
+on a step of its scoring and on its note each takes the card:
+one chip more,
+the field emptied,
+the card no row of the list,
+and four cards in the address,
+each once.
+Under the published name, with the counter answered by the stand-in, the four presses tell the field's name once and each card once, by its number.
+After a press that takes a card the list is opened again by a press on the field's own input: the middle of the field is a chip's by then.
+**The name of a row for a screen reader** is read from the browser's accessibility tree:
+the card's name,
+with a picture of the name said before it,
+then the condition,
+every step and the note,
+in that order,
+and "point icon" for every feather.
+A condition that is a table is left out of that look: a browser puts no cell of a table into the name of the option it stands in, on the site before as now.
+**The list's room**:
+at each window,
+with the page as a press on the field leaves it,
+with the field brought to the window's foot and with the field brought high into the window,
+under the search row,
+the list lies on neither its field,
+the row with the count of cards,
+the search row nor the filters' foot,
+and inside the window;
+with the field at the window's foot it opens upward,
+and with the field high in the window it opens under the field,
+with the filters' foot in the window under it,
+beside the list too.
+In each of the three places a letter is typed into the field and taken out again:
+the first letter brings the field's cross on a line of its own,
+so the field ends lower and Material places the list again,
+and the list has to keep to its room with the letter and without it,
+as tall with the field emptied as it opened.
+The test waits for the cross, for other rows than before and for a list that stands still: Material places the list a task after its rows have changed.
+The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
+A second test types a text that leaves one row (`anat`, which one card has).
+It brings the field so far above the filters' foot that the row lacks 40px there and fits under the field down to the window's foot,
+which is where Material then puts the list:
+the list has to stand under the field,
+cut to its room,
+and end above the foot,
+when it opens with that row and when the text is typed into the open list.
+It runs at 1280x800 and 1280x600 and at the phone's three sizes: at 772x1024 the field stands 425px above the foot with the page at its top and comes no nearer.
+A last test makes the list 440px tall whatever room it has.
+At 1280x800, where the list opens upward 335px under the row with the count of cards, the look has to name that row.
+On the phone, at 390x844, where the list opens under the field 339px above the filters' foot, it has to name that foot.
+On a busy machine with four workers the test of a language took 2.5 to 5.5 s, the walk with the arrows 9 s, and the test of the planted faults, the longest, 16 s.
 
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
 each from the list and at its own address:
@@ -5726,6 +5903,86 @@ for a file its decoder cannot read as well.
 One is about the build and not the tool: the pack's folder must reach the build without its `.gitkeep`, and the credit file must be there.
 A last test, at both window sizes, measures what a card prints over its bird picture and holds the tool's numbers (`scripts/bird-art/card-window.mjs`) to the build.
 
+[new-version.spec.ts](new-version.spec.ts) is about a visitor whose browser has the site and a new version that is published meanwhile.
+The service worker answers every load from its own store, so such a visitor used to be shown the old page again after a refresh.
+The app asks the worker for a new version by itself now,
+and when the worker has one ready the page loads itself anew:
+once for a version,
+at its own address,
+at once,
+whatever the visitor is doing,
+with no sign and no press.
+The stories let the worker register, and each has a host of its own, which [two-versions.ts](two-versions.ts) gives it.
+`nextVersion` makes a second version of the suite's one build,
+without a second build:
+every script of the page under a new name,
+with the changes a story asks for (another stamp in the foot and one changed line),
+every page that names those scripts,
+and the worker's manifest made anew.
+`versionsHost` serves the build under `/wingsearch/` as GitHub Pages is known to answer (`Cache-Control: max-age=600`, an `ETag`, `Last-Modified`, 304 to a conditional request),
+and serves the second version from the moment a story says `publish`.
+It writes down every request, can hold an answer back (`hold`), can answer a path with a file of the story's own (`answerWith`) and can stop answering (`down`).
+The site is shown under a name that is not local to the worker, `wingsearch.localhost`, where the worker waits before it fetches its lists as it does on the published host.
+**Every story counts the loads of its page**, by the visitor, by the test and by the page itself, and says how many there have to be: a page that loads itself anew a second time fails its story.
+A is the visitor who opens the site anew after a new version was published,
+and the one who refreshes once:
+the page shows the old version,
+the app asks,
+and the page has loaded itself anew and shows the new stamp in its foot,
+with no press.
+B is the tab that is left open:
+nothing is asked before the asking's time,
+which the story moves the page's clock past,
+and after it the page has loaded itself anew once;
+a tab that comes back to the front asks at most once a minute;
+and every open tab takes the version when one of them has asked.
+A real browser lets no test hide a tab,
+so the browser's word that the tab is in front again is sent to the page by hand,
+and a tab that says it is hidden is one whose word for it the story stands in for.
+C is what stands after the load:
+a search text with three filters 6,000 px down the list (the same address, the same number of cards drawn, the first card in view within 4px of where it stood),
+with the tab's note as it was written before the load (every write to the tab's storage is written down through a function the story hands the page),
+which holds how far down the page stood,
+how many cards were drawn and a short number made of the address,
+and neither the address nor a word of it,
+a card's page 700px down (the same card and the same place),
+and Birdle with two guesses (the same day and the same guesses).
+D is that there is no loop.
+On a host whose manifest is another at every request the page loads itself anew once and no second time within five minutes, while the host is looked at again and the tab comes to the front.
+The story moves the page's clock past those minutes: the page then loads itself anew once more at its next asking, and not again in the minutes after that.
+So such a host is pinned as it is: one load of the page's own in five minutes for as long as the tab asks.
+A version that the load did not bring, and a version that is said again, load nothing; for those the worker's word is said to the page by hand, as the worker says it.
+A third version that is published within five minutes of a load of the page's own waits for the visitor's refresh, which is pinned as the price of what holds that host.
+A worker that cannot recover is made by taking out of its store every script that the page fetches only when it is needed,
+the puzzle's among them,
+and publishing a version that no longer has them:
+one load by itself,
+a second without the worker,
+which the story reads from the load's own timing,
+and never a third.
+E is the visitor in the middle of typing:
+the page loads itself anew all the same,
+and after it every letter that was typed before it stands in the search field and in the address,
+and the field has the keyboard again with the caret after the letters.
+The tab's note as it was written before the load says that the field had the keyboard and holds none of the letters.
+A letter that is typed while the page is away is lost, and no story types one then.
+Letters that an input method is still putting together are set through the browser's debugging interface; the form has not heard of them, and they are in the address before the load.
+F is a visit without a connection, before a new version was taken and after: the list opens, no file of the worker's own lists fails, and nothing loads by itself.
+G is the stamp:
+the last line of the foot,
+the build's own minute,
+one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and the worker blocked,
+where the page asks for no manifest and loads nothing.
+Those two count the documents the page asks for beside its loads:
+a page that loads itself anew while its first document is still being read never says that that document is ready,
+so a load of that kind is seen only by the document it asks for.
+It runs on both screens and takes about two minutes on four workers.
+**A test that lets the worker register sees one request for the worker's manifest after a page's start where a worker controls the page.**
+The page loads itself anew only where the host has another build than the worker, which with the suite's one build is never.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 
 ### After a press a test waits, and a late page finds the test that does not
@@ -6342,22 +6599,23 @@ npm run build-pages
 npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
 ```
 
-[visual-diff.mjs](visual-diff.mjs) shoots the same fourteen views in both builds,
+[visual-diff.mjs](visual-diff.mjs) shoots the same views in both builds (`VIEWS` in the script is the list),
 one after the other in one browser,
 and writes `visual-diff/index.html` (base, head and the changed pixels side by side),
 `summary.md` and `summary.json`.
 No baseline images are committed: shots taken on two machines differ in font rasterization before anything has changed.
 
 Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change further down, such as in the footer or the cards below the fold, is not seen.
-"0 of 14 views changed" means those fourteen screens are identical, not that nothing changed.
+A summary that says that none of the views changed means that those screens are identical, not that nothing changed.
 
 The views are made repeatable by a fixed viewport, animations and transitions off, the caret hidden, waiting for the network, fonts and every image, and shooting until two shots in a row agree.
 A view that still differs is shot again, up to three times, and the closest pair is kept, because the fitted text in a card occasionally settles one size smaller.
-Comparing a build with itself reports 0 of 14 views changed.
+Comparing a build with itself reports that none of the views changed.
 Two of the views are the daily puzzle with an empty game, at both sizes: the puzzle is the one of the day the pictures are taken on, in both builds, and the sheet a newcomer is shown is closed first.
+The last two are the open list of the bonus cards field, at both sizes: the filters are shown and the field is pressed, and the list is shot as it opens, its first rows.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the fourteen views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
+None of the views accepts cookies, and both builds are shown at a local address, where the count without cookies is not sent, so a page has no reason to ask another host for anything.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

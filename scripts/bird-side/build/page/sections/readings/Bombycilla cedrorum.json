@@ -916,6 +916,40 @@
     "wp:Digestion/p1/s3",
     "wp:Digestion/p1/s4"
    ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "14001",
+   "verdict": "true",
+   "line": "Its two common calls are whistles, very high in pitch, and buzzy trills that last about half a second.",
+   "key_sha256": "eda55035d9e66c173b5965d393308ad0ee24c06be42733e1b4db89a7bef77db4",
+   "note": "The grounds say 'two common calls ... include very high […]'. The line keeps both calls and the hedge 'about'; leaving out 'see or sree' is no fault.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "14001",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "aed586ad6d1ae59e9f970c753fb9ee44e4bdc5ecda1fb85b37f7e077ea4be1e2",
+   "note": "Under the title stand social habits, flocking, courtship, the two calls and flight speed and altitude. These are all behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2"
+   ]
   }
  ]
 }

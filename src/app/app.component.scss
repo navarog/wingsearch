@@ -70,6 +70,13 @@ app-search ~ * {
             text-wrap: balance;
         }
 
+        // Which version of the site this is: the last line of the foot, small, on a line of its own.
+        .version {
+            display: block;
+            font-size: 13px;
+            line-height: 20px;
+        }
+
         // The footer's links are told by their place in a sentence. The count's link stands after
         // a sentence, so it is underlined as the footer's button is.
         .counted a {

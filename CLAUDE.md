@@ -32,6 +32,7 @@ node scripts/images/share-picture.mjs   # draws the picture a shared link shows,
 node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
 node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
+node tools/site-stamp.mjs          # prints the stamp a build is handed, which the page's foot shows: the day and minute in UTC and the commit (see "How a new version reaches a visitor")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -81,6 +82,47 @@ the two sizes a condition starts from,
 every text with the card as its column,
 the order in which they give way,
 and the least sizes.
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row of the bonus cards field's open list says (see "The suggestions of the bonus cards field"):
+for every bonus card its name,
+its condition,
+every step of its scoring in the data's order,
+each number with its feather,
+and its note,
+whole in the element;
+nothing for a field that is empty;
+how a step is cut into its words and its numbers (a number with the word next to it,
+the number first,
+words alone,
+two numbers in a step,
+a run of letters without a space,
+a picture's mark never parted);
+and each text saying whether it is English.
+`src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
+as plain sums,
+how tall the list may be by the room under its field and above it,
+with something that stays at the window's foot and without,
+no more than the room under the field where Material puts the list there and the room above is the least or more,
+by what the list holds where that is less than the room above,
+and what a row lacks to be whole in the list;
+and the directive on a stand-in for Material's list,
+with a field at the window's foot:
+the room up to the lowest thing it is told of,
+less the gap,
+the least and the tallest,
+nothing for a thing without a height or one that does not end above the field,
+the room under a field that has it,
+down to the highest thing it is told of under the field,
+nothing for such a thing without a height or one that begins under the window,
+the room above the field only where a list that tall does not fit under it,
+and the room under it for a list of one row that fits there,
+the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
+the room given again when the list's rows change,
+once the page is drawn with them,
+by what the list then holds,
+for a list that a text has emptied too and not for one that is not in the page,
+and the list moved by what the row the keyboard came to lacks after Material's own scroll,
+down and up,
+with a row taller than the list shown from its top.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -193,6 +235,43 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/new-version/new-version.service.spec.ts` holds how a new version of the site is taken (see "How a new version reaches a visitor"),
+with the worker,
+the browser and the clock stood in for:
+nothing where the worker is not;
+when the page asks (after its start where a worker controls it,
+with the tab in front again and no more than once a minute,
+out of the browser's store of pages,
+every half hour in front and not while hidden,
+with its timer and its listeners set outside Angular's zone in an app that has one);
+one load of the page's own at the worker's word,
+on a young page and an old one,
+in front and hidden,
+with the keyboard in a field;
+the mark written before the load,
+with a short number made of the page's address in it and never the address,
+with the browser told not to put the page back itself;
+never twice for a version,
+on one page or on the page the load brought,
+never within five minutes of another load of its own,
+a version that came within those minutes taken at the next asking after them,
+two versions that take turns,
+the last twelve versions remembered,
+and no load where the browser refuses or drops the mark;
+a worker that cannot recover,
+the first time,
+the second,
+the third and later than soon after;
+the search field written down as having the keyboard,
+as a yes or a no and never a letter,
+told that the putting together of its letters has ended where the form has not heard of them,
+and a write of the address that is owed made once more;
+and after the load the place used once,
+the list asked for as many cards as it had drawn,
+nothing at another address or after half a minute,
+the keyboard back in the search field with the caret after its text,
+also after a key,
+and neither after a touch.
 `src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
 a step back for a card that was opened on the site,
 the list in the card's place for a card the visit started on,
@@ -804,6 +883,7 @@ the place that the sign under a card opens,
 there and back,
 is no second view of its card,
 and a visit that starts on the place's address is one view of a card.
+It also holds the footer's last line to saying which version the page is, in words and with no control, and the shell to starting the part that takes a new version, once.
 It also holds the shell to drawing the band once:
 above the search form on the list's page,
 and at Birdle's address the same band,
@@ -1521,6 +1601,28 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/new-version.test.mjs` holds how a new version reaches a visitor as far as files show it (see "How a new version reaches a visitor"):
+each command of `package.json` that builds the site hands its build the stamp,
+once,
+and the development server none;
+the source holds no stamp and one file reads the name the build fills in;
+nothing under `.github/` makes a stamp;
+the stamp's form,
+the stamp's commit as the first seven characters of the commit's whole id and never git's own short id,
+and the tool printing it when it is started as a command,
+by a path that has a link in it too,
+and nothing when it is read as a module;
+the one text of the foot's line as a row of every workbook and a key of every language file,
+with its note;
+no file of the app,
+of the tests or of the translators with the words of a sign or its button's name;
+the part's one key in the tab's own storage,
+which the list of what the site keeps on a device names,
+and nothing of the part in a cookie or in the browser's storage;
+one place of the app that loads the page anew,
+and no taking of the worker's update without a load;
+and this guide's part with the key,
+the tool and the tests.
 `test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence out of a translation memory (`scripts/count/retired-lines.mjs`;
 see "The translation memory, and the files built from it"):
 the retired sentences are the count's,
@@ -2321,6 +2423,16 @@ the one that the band draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/site-stamp.test.mjs`,
+part of `npm run test:pages` as well,
+reads the stamp from the build (see "How a new version reaches a visitor"):
+the page's script holds one stamp,
+which names a commit,
+and no other script holds one;
+its minute is no later than the moment the builder wrote the worker's manifest and less than a quarter of an hour before it,
+so a stamp that was written into the source fails from the next build on;
+the name the source reads the stamp by is not left in the script;
+and every page of the build loads that script.
 `tools/card-pages/translations.test.mjs`,
 part of `npm run test:pages` as well,
 holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
@@ -2681,6 +2793,49 @@ a condition longer than any language has and a table taller than any card's,
 each with its ground first,
 and the first of them at one size on a first visit,
 after a reload and from the list.
+`e2e/bonus-options.spec.ts` holds the rows of the bonus cards field's open list (see "The suggestions of the bonus cards field"),
+in every language of `i18n/languages.json`,
+in windows of 1280x800,
+772x1024,
+390x844,
+360x800 and 320x640:
+no part of a row on another,
+nothing outside its row and no row wider than the list,
+a row as tall as what it holds,
+every step of the card's scoring in the row in the data's order,
+each number beside its step's words on their line,
+the name,
+the condition and the note over the row's whole width,
+the note whole where it has two lines or fewer and cut after two where it has more,
+and no other text cut (`e2e/bonus-options.ts` is the measure);
+the measure tried on planted faults,
+each named by the statement it breaks;
+the ellipsis of a note read from the pixels,
+where the note is cut and nowhere else;
+a note that a row cuts whole on its card's own page;
+a row at rest,
+under the pointer,
+active,
+active with the keyboard and pressed,
+each told from the others,
+with the ring whole inside the row and on no text and every text readable on each ground;
+the arrows bringing every row whole into the list's view,
+Enter,
+Escape and the cross;
+a row that is taller than the list shown from its top;
+a press on a row's name,
+condition,
+step and note each taking the card once,
+and what the count is told of it;
+the name of a row for a screen reader;
+and the open list keeping to its room,
+under the row with the count of cards and under the search row where it opens upward,
+and above the filters' foot where it opens under the field,
+as it opens,
+after a typed letter and with the field emptied again,
+a text that leaves one row leaving a list that ends above the filters' foot,
+whether the list opens with that row or the text is typed into the open list,
+with a list that is made taller than its room named.
 `e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
 for each number of eggs from three to six,
 the first two birds of the build's card data that hold that many,
@@ -2692,6 +2847,24 @@ no egg lies over another and none reaches out of the card;
 and its reading is held to made-up boxes with a third egg in a row,
 an egg over another,
 an egg out of the card and an egg too few.
+`e2e/swift-marker.spec.ts` holds the Swift Start marker of a bird's card to the card's lower left corner (see "Under the card is where a line is added" in "A bird's page"):
+for every card that the build's card data marks `Swift Start`,
+in its tile of the list and on its own page,
+at the two usual sizes and on a phone 320px wide,
+the marker inside the card's box with its left and lower edges on the card's,
+on a page as large a share of the card's height as in the list,
+over nothing that stands under the card,
+and each link to the species taking a press at its middle and just inside either end;
+three of those cards on the page their tile opens and on a page that went on to them from another card,
+one on the page a ruling's link leads to,
+a card that carries the sign that asks for hand-made art over neither the sign's line nor the links,
+and one card in German;
+the wingspan's symbol of three cards at the place of the card on a page that it has in the list's card;
+every part of a bird's card that is taken out of the flow to being laid out against a box of the card,
+on a page and in the list;
+and the card that the daily puzzle reveals,
+on the first day whose bird has the marker,
+to the marker in its corner and to the same of its parts.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
@@ -3829,6 +4002,61 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/new-version.spec.ts` holds how a new version reaches a visitor on the build (see "How a new version reaches a visitor"),
+with the worker let in,
+a host of its own for each story and a second and a third version made from the suite's one build (`e2e/two-versions.ts`);
+each story counts the loads of its page and says how many there have to be:
+the site opened anew after a new version was published,
+and one plain refresh,
+each showing the new version by one load of the page's own,
+with the mark in the tab's storage and nothing else;
+a tab that is left open,
+which asks nothing before its time and has loaded itself anew once after it;
+a tab that comes back to the front,
+which asks at most once a minute;
+every open tab taking the version when one has asked,
+a tab that says it is hidden too;
+the list far down a search with three filters at the same address,
+with the same cards drawn and the first card in view within 4px of where it stood,
+and the tab's note as it was written before the load,
+which holds neither the address nor a word of it;
+a card's page that is open,
+the same card at the place its reader was;
+Birdle,
+the same day with the same guesses;
+a host that has another version at every look,
+where the page loads itself anew once and no second time within five minutes,
+once more at its next asking after them,
+and not again in the minutes after that;
+a load that did not bring the new version,
+which is not made again;
+a version said again,
+and a third version within five minutes,
+which waits for the visitor's refresh;
+a worker that cannot recover,
+one load by itself,
+then the site without the worker,
+and never a third;
+typing in the search field,
+where every letter that was typed before the load stands in the field and in the address after it,
+the field has the keyboard again with the caret after the letters,
+and the tab's note as it was written holds none of them;
+letters that an input method is still putting together,
+which are in the address before the load;
+a visit without a connection before a new version was taken and after;
+the stamp as the last line of the foot,
+on one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and with the worker blocked,
+no request for a manifest,
+no load and nothing kept.
+`e2e/two-versions.ts` is that tool:
+a second version of a build as the files a change of the site changes,
+and a host that answers as Pages is known to,
+changes from one version to the next at a moment the test chooses,
+writes down every request,
+can hold an answer back and can stop answering.
 `e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
 at 390px wide in windows 568,
 667,
@@ -4359,7 +4587,7 @@ npm run preview   # then http://localhost:8080/wingsearch/
 
 **Visual comparison.**
 On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
-which screenshots fourteen fixed views in both,
+which screenshots a fixed list of views in both,
 in the same browser,
 and prints the changed-pixel share per view in the job summary,
 with side-by-side images in the `visual-diff` artifact.
@@ -8236,6 +8464,24 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
   and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
+  **No part of the card is laid out against the box that holds the card and the lines under it.**
+  A part of a bird's card that is taken out of the flow,
+  the Swift Start marker in the card's lower left corner and the wingspan's symbol,
+  is laid out against the card's own box (`.content-wrapper` in `bird-card.component.scss`, a positioned box for that),
+  wherever the card is drawn.
+  Until 13 December 2026 no box of the card above those two parts was a positioned one, and such a part was laid out against a box of whatever draws the card.
+  On a card's page that box is `.card-wrapper`, which the library's own rule for a card makes a positioned box.
+  So the marker stood at the wrapper's foot,
+  under the card and on the links to the species,
+  a twentieth of the wrapper's height high:
+  74px under the card's foot at 1280x800 and at 390x844,
+  where it lay on 36px² of the first link,
+  and 106 and 126px under it on the page of a card that carries the sign.
+  It stands in the card's corner now,
+  a twentieth of the card high,
+  as in the list (31.2px on a card 624px high, where it was 34.9px, and 24.6px on a phone 390px wide, where it was 28.3px),
+  and the wingspan's symbol stands where it stood.
+  `e2e/swift-marker.spec.ts` holds it.
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
   on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived,
@@ -9846,9 +10092,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   **The card's box gives it what a tile of the list gives its card** (`.card` in `daily-reveal.component.scss`):
   the shape 28:43,
   a place of its own,
-  against which the card puts its wingspan's symbol,
   and the size and colour of text a card takes from around it where it sets none.
-  Without the last two the symbol stood beside the card and the eggs a few pixels higher than on the list.
+  Without the last two the wingspan's symbol stood beside the card and the eggs a few pixels higher than on the list.
+  The symbol stood there because the card placed it against the nearest positioned box around itself, which it did until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the reveal as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the reveal's box is a positioned box still.
   Below 700px the card is 60% of the screen wide and at most 250px (192px at 320px, 234px at 390px), and from 700px it is 280px, beside the words.
   Its height comes from its width alone, so nothing under it moves while its picture, its symbols and its fonts arrive.
   `e2e/daily-reveal.spec.ts` lays it over the list's card of the same bird at the same size and holds every part to its place, to half a pixel.
@@ -10729,6 +10978,159 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   and no test of the file names how many controls there are,
   so a build with the flag set is held to its own panel by the same tests.
 
+### The suggestions of the bonus cards field
+
+The bonus cards field of the filters opens a list of the bonus cards that are not chosen yet,
+a row a card,
+and a press or Enter on a row chooses its card ([src/app/bonus-card-option/](src/app/bonus-card-option/)).
+**A row is its card, whole, from the top: the name, what the card asks for, every step of its scoring, its note.**
+Each has the row's whole width, and a row is as tall as the four are: no rule gives a row a height.
+Until December 2026 a row was 128px tall, and 148px in a window narrower than 600px, by a rule of the component and two of `src/styles.scss`, which are gone.
+The card's first numbered step stood in a column at the row's right,
+with its number drawn on its words,
+by a negative margin of the number's own size;
+the card's other steps were not drawn;
+and the note ended where the row did,
+with nothing to say so.
+Measured on that site on 13 Dec 2026,
+in the list of 288px beside the filters:
+the number lay on the words on 56 of the 61 cards,
+at every width,
+46 cards had steps the row did not draw,
+13 of the 23 notes were cut,
+and the words of a step were broken on 37 cards.
+
+- **The name** is in the face of a bonus card's name,
+  in capitals,
+  and **the condition** in the text face with its pictures in its lines;
+  a condition that is a table,
+  which two Automa cards have,
+  is drawn as the table.
+- **The scoring is every step of `VP`, in the data's order, side by side** (`scoringSteps()` in the component cuts the line at its semicolons).
+  A step is one block: its words and then its number with the feather, on one line, in the card's own faces.
+  A block that has no room on a line goes to the next line whole.
+  **A number never stands on a line alone**: it is kept on the line of the word next to it (`.keep`), the last word before it or, where the number comes first, the first word after it.
+  So a step that is wider than the row breaks among its words, as any text does, and its number stands beside its last line.
+  In English no step with a number does, in a list from 272px wide; in Japanese the Cartographer's do.
+  A text that is written without spaces is one word to that rule,
+  so of a run of more than twelve letters only the last two stay with the number,
+  or the first two where the number comes first;
+  the mark of a picture counts as one letter and is never parted.
+  A step without a number is its words, which four Automa cards have, and a card without scoring has no scoring line.
+  A language's own steps are drawn as its file has them.
+  **The Dutch Backyard Birder's line has a comma where every other line has a semicolon**,
+  so its row draws one step with two numbers,
+  each kept with its word,
+  where the card itself draws the line up to its first number and nothing after it;
+  the data was left as it is.
+- **The note is the row's one cut: two lines, and an ellipsis where it is longer** (`-webkit-line-clamp`).
+  The element holds the whole note, so a screen reader is told all of it, and the card's own page, one press away, draws it whole.
+  In the list of 288px six English notes are cut, and none in a list from 628px.
+- **How a row is told from the others is what it was**:
+  Material's grounds for the row under the pointer,
+  the active row and a pressed row,
+  and the ring of "Every control of the panel takes the keyboard" on the active row while the keyboard works the field.
+  The ring is drawn 3px inside the row's edge, and a row keeps 12px free above and under its texts, so the ring lies on no letter.
+  The name and the steps are in the card's print ink, `--ws-print-ink`, which is 7.3 to 1 on the ground of a pressed row, the darkest of the four; they were `#666666`, 4.2 to 1 there.
+  Between two rows is a line of `--ws-line`.
+- **What a screen reader is told of a row** is the row's text: the name, the condition, every step, with "point icon" for a feather, and the note.
+  A browser puts no cell of a table into the name of the option the table stands in, so the two Automa cards whose condition is a table are named without it, as they were.
+- **The list is as tall as the window has room beside the field** (`appListRoom`, `OptionListRoomDirective` in `option-list-room.directive.ts`, on the field's `mat-autocomplete`).
+  Material's list is 256px tall wherever its field stands, which showed one row of the old height and part of the next.
+  The directive gives the open list its height when it opens,
+  again when the page or the window is scrolled or resized,
+  and again when the list's rows change:
+  the room under the field,
+  or,
+  where that is less than Material's 256px,
+  the larger of the room under the field and the room above it,
+  440px at the most and 160px at the least (`listRoom()`).
+  Where the list goes, under the field or above it, is still Material's to decide: under where it fits there, and above otherwise.
+  **On either side of the field the room ends 8px before the nearest thing that `appListRoom` names**:
+  above the field the search row and the row with the count of cards,
+  and under it the filters' foot,
+  which stays at the window's lower edge where the filters stand in the list's place and at the sidebar's foot beside the list.
+  A list that opens upward grows upward, and at 1280x800 a taller list lay across the row with the count.
+  A list that opens under the field grows downward, and on a phone a list that reached to the window's lower edge lay across the button that shows the cards.
+  The three are named by their selectors, `app-search .fieldrow`, `app-search .found` and `app-search .dock`, and read when the list opens.
+  The row with the count of cards holds the chips of what is set as well, in one line, so a bonus card that is chosen makes that row no taller; the list goes by the row's foot as it finds it.
+  **To Material the room under a field goes down to the window's lower edge, whatever stays there.**
+  So the list has the room above the field only where a list that tall does not fit under the field by that rule.
+  Where it would fit there, Material would put it under the field, across the filters' foot, so the list has the room under the field.
+  At 1280x800 the list is 327px tall and opens upward,
+  with its top 8px under that row's foot;
+  at 1920x1080 it is 306px,
+  under the field;
+  on a phone 390px wide it is 331px,
+  under the field,
+  and ends 8px above the filters' foot.
+  On the site before, a list of 256px lay 20px across that row in a window 1280x600, and 19px across the filters' foot on a phone of 320x640.
+  **A typed letter changes the room, and the list has its room again.**
+  The first letter brings the field's cross, on a line of its own, so the field ends 31px lower.
+  Material places the list again a task after its rows have changed, under the field's new foot.
+  With the height it had opened with,
+  the list then lay 23px across the filters' foot and 13px across the button that shows the cards,
+  wherever it stood under the field (measured on 13 Dec 2026 on phones from 320x640 to 430x932, at 768x1024 and at 1000x800).
+  The directive hears that the rows have changed (`options.changes` of Material's list) and gives the list its room once the page is drawn with the new rows,
+  which is before Material's task,
+  so Material places a list of the height that fits where it goes.
+  It hears of the rows of a list that is not open as well: a text that finds no card leaves the list in the page, hidden, and Material places it again before it says that it is open.
+  With the field emptied again the list is as tall as it opened.
+  **A list of one row fits where the whole list did not.**
+  Material asks whether what a list shows fits under its field, and a row of 162px fits where a list of 327px does not.
+  So a text that leaves one row can bring the list from above the field to under it, where the room down to the filters' foot can be less than the row.
+  `listRoom()` is told what the list holds (the fourth of its numbers):
+  where that fits under the field by Material's rule,
+  the list has the room under the field and no more,
+  and the row is cut:
+  on a phone of 390x844,
+  with the field's foot 77px above the filters' foot,
+  a row of 122px is shown in a list of 69px,
+  from its top.
+  On the site before, such a list lay across the filters' foot, by up to 67px where it was tried.
+  **Where a window has less than the least on both sides of the field, the list lies on what it is told of.**
+  In a window 1024px wide and 400px tall the list is 160px tall and lies 43px across the filters' foot, where the list of 256px before it ended 77px under the window's lower edge.
+  Where the room above the field is the least or more and Material still puts the list under the field,
+  the list has the room under the field,
+  which can be less than the least,
+  and ends above the filters' foot.
+  On a phone that is held on its side Material lays the list out by a rule of its own,
+  from 8px under the window's top to the field's top,
+  across the search row,
+  as it did before (measured at 844x390, 667x375 and 568x320).
+- **The row the keyboard is on is whole in the list.**
+  Material scrolls the list to the row an arrow key comes to by the row's place and height in whole pixels,
+  and a row that is as tall as its text is seldom a whole number of pixels tall,
+  so the row ended up to a pixel outside the list,
+  with the edge of its ring.
+  The directive moves the list by what the row lacks, once Material has scrolled (`rowLacks()`).
+  **A row that is taller than the list is shown from its top**, where its name is, and so is one that the list has less than a pixel to spare for.
+  Such rows are there:
+  in the list beside the filters the Japanese Cartographer's row is 351px tall,
+  which is more than the list has at 1280x800 and at 1920x1080,
+  and on a phone of 320x640,
+  where the list is 229px tall,
+  four or five rows of every language are taller than the list.
+  In English those are the three Rangers' rows,
+  by 2px,
+  and the Automa's Avid Asian Avian Admirer's,
+  by 8px:
+  each by less than the 12px a row keeps free under its texts,
+  so every text of them is in the list's view.
+  The rest of such a row is reached by scrolling the list.
+- **A text added to a row** is a part of its own under the others, with `appEnglish`.
+  The Karma spec holds a row's parts to the card's four,
+  and the measure of `e2e/bonus-options.ts` reads those four and no other:
+  a fifth part fails the first,
+  and is read by the second only once it is added there.
+  **No rule gives a row or one of its parts a height, and nothing but the note is cut.**
+
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row says,
+`option-list-room.directive.spec.ts` beside it the list's room,
+and `e2e/bonus-options.spec.ts` reads the rows,
+their states,
+the keys and the list's room in a browser.
+
 ### Cookies, consent, and preferences
 
 The site asks no question about cookies and does not use Google Analytics.
@@ -10750,6 +11152,11 @@ A language that an address only names is shown and not kept.
 The `assetPack` cookie holds a display only where it is not the one a first visit is shown, and choosing that one again deletes the cookie (see "The display a visitor starts with").
 The sets are written together when one is switched: the five expansions by the Expansions list, the six promo packs by a pack's button.
 The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
+The tab's own storage holds one entry,
+`wingsearch.new-version`:
+the mark of a page that loaded itself anew,
+for a new version of the site or because its service worker could not recover,
+gone when the tab is closed (see "How a new version reaches a visitor").
 The service worker and its caches are the browser's copy of the site's files (see "What the service worker keeps for a visit without a connection").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
 which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
@@ -13376,6 +13783,182 @@ the lists complete about six seconds after the cards were on screen.
 
 What is left open: the birds of cards a visitor has not seen yet; in Safari none of it was measured.
 
+### How a new version reaches a visitor
+
+The site's service worker answers every load of the page from its own store, so a browser that has the site shows the version it has, and not the one the host has.
+The worker looks for a new version by itself only once it has had nothing to do for five seconds after a load, fetches the new version behind the page, and serves it from the next load on.
+Until December 2026 nothing in the app listened to it.
+So a refresh after a deploy showed the old page, and a refresh within those five seconds started the wait anew.
+That was measured on 13 Dec 2026,
+with two builds at one address under a name that is not local to the worker:
+a visitor who refreshed every five seconds was shown the new version at the fourth refresh in seven runs of nine,
+at the fifth in one and at the seventh in one,
+a visitor who waited ten seconds or more before the next refresh at that refresh,
+and a tab that was left open for ten minutes never.
+[src/app/new-version/](src/app/new-version/) changed that, as asked on 13 December 2026.
+**The page asks the worker for a new version itself, and when the worker has one ready the page loads itself anew: once for a version, at its own address, at once.**
+It shows no sign and asks nothing, whatever the visitor is doing: on a page that was just opened or has been open for an hour, in a tab that is in front or hidden, with the keyboard in a field or not.
+What the visitor had stands after the load, as far as the points below say.
+
+- **When the page asks** (`ask()` of `NewVersion`, which is `SwUpdate.checkForUpdate()`):
+  once after its start,
+  where a worker controls the page;
+  when the tab comes back to the front,
+  also out of the browser's store of pages gone back from,
+  and no more than once in a minute (`ASK_AGAIN_AFTER`);
+  and every half hour while the tab is in front (`ASK_EVERY`).
+  On a first visit no worker controls the page at its start,
+  and the worker that takes control then has just read the newest version itself:
+  the page asks nothing,
+  and the worker is registered when it always was.
+  The timer and the listeners are set outside Angular's zone (`runOutsideAngular`), which on the site as it is built is a plain call.
+  The app runs without a zone of Angular's: a page of the build makes none, though zone.js is among its scripts (asked of a page of the build on 14 Dec 2026).
+  The call is there for an app that has a zone:
+  a timer inside it is work that Angular waits for before it calls an app settled,
+  and Angular registers the worker when the app has settled or thirty seconds after its start,
+  whichever comes first (read in the two packages, Angular 22).
+  The part's spec gives the app a zone and holds the timer and the listeners to being set outside it.
+  Without a connection the worker says that there is no new version, and nothing follows.
+  **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
+  The worker's own look,
+  once it has had nothing to do for five seconds after a load,
+  is as it was,
+  so a page that is loaded under a worker and left alone asks for the manifest twice where it asked once.
+- **What the worker's word does** (`ready()`).
+  `VERSION_READY` is the worker's word that it has fetched a new version whole, so the next load is of that version and of nothing else.
+  The page writes down what the load is for, and loads itself anew (`leave()`, the one `location.reload()` of the app).
+  The worker tells every page it serves, so every open tab of the site does the same when one of them has asked.
+  `activateUpdate()` is never used: a page whose scripts are of one version and whose worker answers with another asks for files that are gone.
+  In the browser tests,
+  on the tests' own host,
+  the new version was on the page about two seconds after the asking or after a visitor's refresh:
+  1.6 to 2.9 s in sixteen runs of the stories on 13 Dec 2026.
+- **Never in a loop.**
+  A page that loads itself anew again and again is the one way this part can hurt a visitor, and three things hold it.
+  The mark is written before the load (`mark()`), and where the browser refuses to keep it the page does not load itself anew at all.
+  A version that the tab has loaded itself anew for is never a reason again (`taken` of the mark, the last `REMEMBERS` versions),
+  whether or not that load brought the version:
+  where it did not,
+  the page stays as it is until a later version or the visitor's own refresh.
+  And the page loads itself anew for no version within five minutes of another load of its own (`ONE_BY_ITSELF_IN`),
+  whatever the version,
+  which is what holds a host whose manifest is another at every look.
+  **Such a host still gets a second load,
+  and a third**:
+  one load of the page's own in five minutes for as long as the tab asks,
+  the first at once and each later one at the page's next asking after those minutes,
+  and never one straight after another.
+  **What the five minutes cost**: a version that is published within five minutes of a load of the page's own is fetched by the worker and not taken by that tab at once.
+  The worker says a version once, so the page keeps it in mind (`waiting`) and takes it the next time it asks after those minutes; a refresh by the visitor shows it before that.
+  A guard by the version alone was not built: on a host that has another version at every look it is a load at every look.
+- **A worker that cannot recover** (`cannotRecover()`, `SwUpdate.unrecoverable`): a file of the version the worker serves this page is neither in its store nor on the host any more.
+  The page loads itself anew once.
+  If it meets the same again within ten minutes (`SAME_TROUBLE`),
+  the worker is taken off with its stores (`takeWorkerOff()`: its registration for the site's folder, and the caches it keeps under that folder's name) and the page is loaded once more,
+  from the host.
+  It never makes a third load by itself: met a third time, nothing happens.
+  The app registers its worker anew at the start after that, as on a first visit.
+- **What stands after the load, and who keeps it.**
+  The address holds the search text,
+  every filter and an open card or place (see "View in the address"),
+  the cookies hold the language,
+  the sets and the display,
+  and the browser's storage holds Birdle's game:
+  a load at the same address brings all of that back,
+  as a refresh always did.
+  **The place in the list is this part's** (`place()`, `bringBack()`).
+  A browser puts a page back where it stood only as far as the page is long when it loads, and the list draws its cards as it is scrolled, so far down the list a plain refresh lost the place.
+  The mark holds how far down the page stood, how many cards the list had drawn and how far down a card's page was.
+  It holds a short number made of the page's address as well (`digest()`, 32 bits in digits and small letters), and not the address, which has the search text and the filters in it.
+  The place is the page's only where the load ended at the same address, and the number is enough to tell that; two addresses can share a number, and the address cannot be read from it.
+  After the load the list is asked for as many cards as it had drawn, a page of the list at a time, and the page and a card's page are put where they stood once they are that long.
+  It looks every twentieth of a second, a hundred and sixty times (`BRINGS_BACK_STEPS`): the list begins anew when a language's file arrives after the page, and a card's page grows as its parts come.
+  The place is given up when the visitor touches the page or presses a key, and it is the page's only for half a minute after the load began (`PLACE_HOLDS`).
+  **Over that load the browser is told not to put the page back itself** (`history.scrollRestoration`, in `leave()`), and is given its say again after it.
+  With both at work the list took a page of cards for the browser's scroll beside the ones this part asked for:
+  measured on a phone 2,000 px down the list,
+  54 cards where there had been 36,
+  at the same place.
+  **The list can still end one page of cards longer than it was,
+  under the window**:
+  where the page is put back within the list's reach of the end of its first cards,
+  the list takes a page for that scroll as well.
+  That was measured on a phone 1,500 px down a search with three filters, 54 cards where there had been 36, with the place and the first card in view as they were.
+  **The search field's letters are in the address before the load** (`searchField()`).
+  The form writes every letter into the address as it is typed, so there is something to do in two cases.
+  A browser holds back the letters that an input method is still putting together,
+  and the form has not heard of them:
+  the field is told that the putting together has ended,
+  which is what hands them to the form,
+  and the form searches for them and writes them.
+  And a write that the browser refused (it limits how often a page may change its address) is made once more.
+  **The search field has the keyboard again after the load where it had it before**, with the caret after its text (`keyboardBack()`): the mark holds a yes or a no, and never a letter.
+  A key that is pressed while the page is away goes nowhere: in the tests' browser the field was without the keyboard for 0.3 to 0.5 s.
+- **What the load loses** is what neither the address, nor a cookie, nor the browser's storage, nor the mark holds.
+  It was measured place by place on 13 Dec 2026, at both sizes.
+  Letters are lost in Birdle's guess field, in the bonus cards field and in the language picker's field, and so are letters that are no number in a field of a typed range.
+  Whatever is open over the page or in it and has no address is closed:
+  the list of plate credits,
+  the note beside a ruling,
+  a box of the part about the bird,
+  an open list of the filters,
+  the language picker,
+  a sheet of Birdle and its question "Give up?",
+  and a fold.
+  The frame of a bird's two maps shows the sightings again, the filters are shown or hidden as a page shows them when it opens, and the open filters stand at their top.
+  The list behind an open card's page is at its top once the card is left, and the keyboard is nowhere unless it was in the search field.
+  None of these is mended, and none of them brings a sign back: a load of the page's own happens at most once for a version.
+- **The mark is one key of the tab's own storage**,
+  `wingsearch.new-version` (`KEPT_KEY`),
+  gone when the tab is closed:
+  the versions the tab loaded itself anew for,
+  by the hashes the worker gives them,
+  what the last such load was for and when,
+  and,
+  used once,
+  the place and whether the search field had the keyboard.
+  The place is three numbers and the short number made of the page's address, and the keyboard is a yes or a no.
+  **It holds no address and no letter of a search, and nothing of it is sent anywhere.**
+  A page writes it for a worker that cannot recover as well, with what the load was for and no version.
+  `e2e/kept-on-device.json` names it, as the one entry of its kind, with the README's sentence for it (see "Cookies, consent, and preferences").
+  `LeftBehind` does not touch it.
+- **The count without cookies is told nothing of it.**
+  No control is pressed, so the list of the controls' names has no name for it.
+  And neither the load nor a worker that cannot recover is told as a thing a page meets:
+  the page that meets either is about to be left,
+  a name that still waits when its page is left is lost,
+  and the count keeps nothing to be sent later.
+  The page that the load brings is a page load like any other, and is counted as one.
+- **The page says which version it is**: the last line of the footer, `Version 2026-12-13 17:24 UTC, be40cd5`, small, in words and with no control.
+  The stamp is the day and minute of the build in UTC and the short id of the commit it was built from, or the time alone where git does not say.
+  `tools/site-stamp.mjs` makes it,
+  and each command of `package.json` that builds the site hands it to the builder (`--define "SITE_STAMP='$(node tools/site-stamp.mjs)'"`),
+  so the workflow needs no change and no file is written into the tree.
+  `src/app/site-stamp.ts` reads it, and a build that was handed none, the development server's and the one the specs run in, says `Version dev`.
+  The text is one row of the translators' sheets, `Version {stamp}`, which `scripts/new-version/add-strings.py` adds from `scripts/new-version/strings.json`; no language has translated it.
+  A stamp in a generated file would have to be written before every build and kept out of every commit,
+  and a stamp in the worker's manifest (`appData`) would be the worker's and not the page's:
+  a page without the worker would have none.
+- **Where the part is alive.**
+  Only where `SwUpdate.isEnabled` says so: a production build in a browser that has service workers.
+  The development server, a spec and a browser without service workers have no asking, no load and no error.
+  The shell starts it (`inject(NewVersion).follow()` in `AppComponent`), and a spec stands in for what it reads of the browser (`VERSION_BROWSER`), or it would load the specs' page anew.
+- **No group of `ngsw-config.json` changed for it.**
+  The worker's word comes when it has fetched the files of its `prefetch` groups that the new version changed, so how soon it comes on a slow line follows those groups.
+- **For a browser test.**
+  A test that lets the worker register (`serviceWorkers: 'allow'`) sees one request for the worker's manifest after a page's start where a worker controls that page,
+  and the page loads itself anew where the host has another build than the worker.
+  The suite serves one build, so no page of it does.
+  `e2e/two-versions.ts` gives a test a second version without a second build (`nextVersion`:
+  every script under a new name,
+  with a change the test asks for,
+  and the manifest made anew) and a host that changes from one to the other at a moment the test chooses (`versionsHost`).
+  `e2e/new-version.spec.ts` holds the stories with it, and counts the loads of each page.
+- **Not checked.**
+  No browser but the tests' Chromium, and no phone.
+  A tab cannot be hidden in a browser test, so the hidden tab is held by the part's spec and, in a browser, with the page's word for it stood in.
+  The line of a visitor's connection was not slowed in the stories.
+
 ### The Fan Art Pack
 
 Not to be confused with the asset packs below.
@@ -13852,7 +14435,11 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   the card's paper (`--ws-print-paper`),
   the card's corners (`--ws-r-card`),
   and a box of its own,
-  against which the card places its wingspan's symbol.
+  against which the card placed its wingspan's symbol until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the list as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the card's place is a positioned box still,
+  for its own edge.
   The card's own wrapper has neither paper nor corners.
   The place is 28 wide for every 43 tall, and the card fills it.
   The card used to be 2px less tall than its tile: in a window 1280px wide it is 200 by 307.14px, where it was 198.33 by 302.56px.
@@ -16304,6 +16891,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `art-wanted/` (the list of the birds for which no free painted plate was found),
+`new-version/` (the one text of the line in the page's foot that says which version the page is),
 `ci/` (what a run of the workflow's browser tests took, from its log),
 `readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,

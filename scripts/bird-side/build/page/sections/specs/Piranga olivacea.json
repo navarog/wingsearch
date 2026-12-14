@@ -422,13 +422,13 @@
    "title": "Behaviour and voice",
    "tiles": [
     {
-     "wp": {
+     "line": {
       "id": "call",
-      "wpq": "wp:Description/p3/s3",
-      "from": "an immediately distinctive",
-      "to": "chip-churr"
-     },
-     "lead_in": "Its call, in Wikipedia’s words"
+      "say": "Its call is distinctive at once. It is very unlike the summer tanager’s call, and unlike the western tanager’s, which is softer and rolled.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
     },
     {
      "line": {

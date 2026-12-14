@@ -960,6 +960,36 @@
     "wp:Behavior/p2/s4",
     "wp:Behavior/p2/s7"
    ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "call",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Its call is distinctive at once. It is very unlike the summer tanager’s call, and unlike the western tanager’s, which is softer and rolled.",
+   "key_sha256": "d6971524f9a9b7beeb22dcb59b6f250e1d24b43dbc1a7d69e267eae1f549e49b",
+   "note": "The grounds say the call is \"immediately distinctive\" and \"very different from\" the summer tanager's call and the western tanager's \"softer, rolled\" call. The line drops only the transcriptions.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Piranga olivacea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d53d810e733d9770e012f0e6a58d11345c2bb2f9fef04d2067080d7492690c55",
+   "note": "Under the title stand the call and the song (voice), and arrival timing and the inability to raise a second brood after disturbance (behaviour). The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s10"
+   ]
   }
  ]
 }
