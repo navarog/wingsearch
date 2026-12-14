@@ -366,7 +366,7 @@
     {
      "line": {
       "id": "beh1",
-      "say": "A male and a female form a pair (they are monogamous) and defend a territory for breeding.",
+      "say": "A male and a female form a pair (the species is monogamous) and defend a territory for breeding.",
       "on": [
        "wp:Breeding/p1/s1"
       ]

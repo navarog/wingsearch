@@ -244,7 +244,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "Both sexes build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
+   "line": "Both sexes build […], the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
    "key_sha256": "1f06dcf74ddfd89c7ecd74274b3d78d7db7baa587f8dc5c07ca9b4da2e4b99a2",
    "note": "'constructed by both […]' matches.",
    "rests_on": [
@@ -1004,6 +1004,20 @@
     "wp:Description/p1/s1",
     "wp:Description/p1/s3",
     "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hirundo rustica",
+   "fact": "nestl",
+   "kind": "say",
+   "round": "13010",
+   "verdict": "true",
+   "line": "Male and female both build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
+   "key_sha256": "1cccc4c899ec2974d057fc3bdd04b4330bac03fd34d69bbc2c104d2770577139",
+   "note": "Grounds: \"constructed by both […].\" The line keeps the hedge \"more often\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
    ]
   }
  ]

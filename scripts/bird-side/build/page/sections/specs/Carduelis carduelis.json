@@ -1,0 +1,830 @@
+{
+ "bird": "Carduelis carduelis",
+ "slug": "european-goldfinch",
+ "name": "European Goldfinch",
+ "sources": {
+  "wikipedia": "European_goldfinch",
+  "wikidata": "Q25418"
+ },
+ "why": [
+  "The article opens with the bird’s colours, and the 1873 book praises its looks before anything else: so the lead is its look, the red face and the yellow bar, with its length and its spread wings on one ruler. The packet names no figure of the book, so the page has no picture.",
+  "John Gould’s book of 1873 stands beside the article where it knows something of its own: the young bird’s head in September, the food of the young, the colour of four eggs, the bird-catchers, the tricks. The map takes Northern Africa, Turkey and Iran from the book’s words; Europe, the west and the centre of Asia and New Zealand from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red face and the yellow bar",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In breeding time the male’s face is red, with black marks round the eyes; the rest of his head is black and white.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Its wings are black, with a broad bar of yellow.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length, average bird",
+        "stat": {
+         "id": "len",
+         "fig": "12–13",
+         "unit": "cm",
+         "as": "The average European goldfinch is 12–13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread, average bird",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "21–25",
+         "unit": "cm",
+         "as": "a wingspan of 21–25 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of an 1873 book called it “the gay gentleman of our smaller birds”.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Weight, average bird",
+       "stat": {
+        "id": "weight",
+        "fig": "14–19",
+        "unit": "g",
+        "as": "weighs 14 to 19 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Seen close up, a male can often be told by his red mask: it is larger and darker, and reaches just behind the eye.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird’s head is plain and its back greyer, but the yellow stripe on the wing gives it away at once.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1873 book says the black of a young bird’s head begins to appear about the middle of September, and the red towards the end of that month.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open lowlands that are partly wooded.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Once breeding is over, an 1873 book says, the birds take to open uplands, commons, barren wastes and any place suited to their favourite thistle, groundsel and plantain.",
+      "on": [
+       "nest2",
+       "food4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Feeders that hold niger seed draw it into back gardens.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "food4",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small seeds are what it likes best, such as sunflower hearts and the seeds of teasels, cornflowers and thistles.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "While it has young to feed, it eats insects too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1873 book says the young are fed with caterpillars and other insects.",
+      "on": [
+       "food4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "typically 4–6 eggs",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "11–13",
+        "unit": "days",
+        "as": "11–13 days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "Hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "13–18",
+        "unit": "days",
+        "as": "13–18 days",
+        "on": [
+         "wp:Breeding/p1/s15"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work alone, and she generally has it done within a week. The male keeps her company but does not help.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Moss and lichen make up the nest; plant down, such as thistles’, lines it, and spider silk ties it to the twigs.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are whitish, speckled with reddish brown; their surface is smooth and a little glossy.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1873 book describes four eggs “of a pale greenish stone-colour”, somewhat faintly blotched with light reddish purple.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In winter goldfinches band together: up to 40 in a flock, now and then more.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s2",
+      "from": "a melodic tickeLIT",
+      "to": "trills and twitters"
+     },
+     "lead_in": "Its call and its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Kept in a cage with canaries, goldfinches tend to lose their own song and call, and take up their cage-mates’ songs.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "sub-northern-africa",
+       "TUR",
+       "IRN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "found in Northern Africa, Asia Minor, and Persia",
+       "to": "found in Northern Africa, Asia Minor, and Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the British Islands, over which the bird is generally distributed",
+       "to": "the British Islands, over which the bird is generally distributed"
+      },
+      "why": "a name for a group of islands, not the name of one land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas",
+       "to": "all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas"
+      },
+      "why": "the Continent, named as a whole, and after it the two ends of a stretch (“from … to …”): three lands at one end, two seas at the other"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "but not in India",
+       "to": "but not in India"
+      },
+      "why": "the book says the bird is not found there"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": [
+      "sub-western-asia",
+      "sub-central-asia"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "western and central Asia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Northern Africa, Turkey and Iran are each filled whole. India, where the book says the bird is not found, is not drawn.",
+    "on": [
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "From a book of 1873 the map fills Northern Africa, Turkey and Iran, for its words “Northern Africa, Asia Minor, and Persia”. For sentences of Wikipedia’s it fills Europe, Western Asia, Central Asia and New Zealand. Australia is not filled: its sentence has the bird in one stretch of it, between Brisbane and the Eyre Peninsula. The United States is not filled: its sentence names one part of it, the west of the Great Lakes region. India is not drawn: the book says the bird is not found there. The book’s British Islands, a group of islands, and its Continent, named as a whole, are not drawn under those names; nor, by themselves, are Norway, Sweden and Russia, which it names as one end of a stretch to the Mediterranean and Black Seas.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw4",
+     "nd1",
+     "nd2",
+     "nd3",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its native lands are Europe, North Africa, and the west and centre of Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Where its range is milder, in the west, it stays all year; from colder areas it migrates.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have carried it to many parts of the world. It now lives in Australia, between Brisbane and the Eyre Peninsula, and all through New Zealand.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the United States it has settled in the west of the Great Lakes region.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 1800s, many thousands of goldfinches were trapped in Great Britain every year, for sale as cage birds.",
+      "on": [
+       "wp:Relationships_with_humans/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1873 book cites Mayhew: 200 persons made their living by catching goldfinches, linnets and other birds.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It can be taught tricks, an 1873 book says: such as drawing up water for itself, lifting the lid of a small box to get at the seeds inside, and playing dead.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Antonio Vivaldi wrote a flute concerto called “Il Gardellino”, in which the flute imitates the goldfinch’s singing.",
+      "on": [
+       "wp:Depictions_in_art/p1/s1",
+       "wp:Depictions_in_art/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Italian painters of the Renaissance often showed it with the Madonna and her Child. Raphael’s Madonna of the Goldfinch, from about 1505–6, is one such picture.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Christian_symbolism/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus gave it its first formal description in 1758, under the name Fringilla carduelis.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carduelis is Latin for ‘goldfinch’. The Latin name goes back to Carduus, a thistle genus.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Gould’s book of 1873 heads its account “Carduelis elegans”, with the English name Goldfinch.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "On the shoulder the male’s feathers are black and the female’s brown; her red face stops at the eye.",
+   "on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ],
+   "why": "left out for length; the male’s larger mask stands in Size and look"
+  },
+  {
+   "say": "The bill is long, pointed and ivory-coloured, and the tail forked; a bird ready to breed has a bill that is pale but dark at the tip, and at other times a darker one.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ],
+   "why": "left out for length, before the first round"
+  },
+  {
+   "say": "Grown birds moult once breeding is done, some from July and some not finished before November; afterwards they look duller for a while.",
+   "on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1873 book’s writer finds the two sexes nearly alike, and the article says the same.",
+   "on": [
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s5"
+   ],
+   "why": "the line on the male’s mask already tells how alike they are"
+  },
+  {
+   "say": "Wikidata has a wingspan of 0.24 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span, which stands on the ruler; the game card’s 23 cm is not shown on a page"
+  },
+  {
+   "say": "The article gives an average size of 17.3 by 13.0 mm and reckons the weight at 1.53 g; Wikidata has 1.53 gram, marked as a birth weight.",
+   "on": [
+    "wp:Breeding/p1/s10",
+    "wd:P2067"
+   ],
+   "why": "the sentence does not itself name the egg, and Wikidata calls the same number a birth weight: not clear enough to show"
+  },
+  {
+   "say": "Wikidata has a litter size of 4.92.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean and is not shown, by the rules"
+  },
+  {
+   "say": "In winter it is a regular guest at feeders.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "left out for length; the niger feeders in gardens stand in Habitat, the winter flocks in Behaviour"
+  },
+  {
+   "say": "Its bill works like tweezers: it is expert at pulling out seeds that are hard to get at.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "left out for length, before the first round"
+  },
+  {
+   "say": "The chicks first get seeds and insects mixed, and less insect food as they grow; both parents feed them.",
+   "on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "left out for length; the book’s caterpillars stand for the food of the young"
+  },
+  {
+   "say": "One goldfinch ate 30 seeds out of a sunflower head within an hour.",
+   "on": [
+    "wp:Feeding/p1/s8"
+   ],
+   "why": "a record of one bird; its sentence names Armenia for that bird alone, a land the map would then have to speak of"
+  },
+  {
+   "say": "Niger seed is small and oily and comes from a plant of Africa; some feeders made for goldfinches have small oval slits.",
+   "on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "about the seed and the feeder, not the bird"
+  },
+  {
+   "say": "The nest is neat and compact, usually several metres up near the tip of a branch that sways, with twigs and leaves to hide it; its deep cup keeps the eggs in when it is windy.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "An 1873 book has the nest in the trees of orchards, gardens and plantations, sometimes among the very topmost branches, and tells of one taken in Berkshire in July 1860 from a lofty branch of a tall sycamore.",
+   "on": [
+    "nest3",
+    "nest4"
+   ],
+   "why": "Nesting has its four tiles; the book’s eggs stand there"
+  },
+  {
+   "say": "The 1873 book passes on Mr. Macgillivray’s description of the nest (moss and lichens outside, plant down and cotton inside) and Mr. Salvin’s of a nest at Djendeli, in the Eastern Atlas, made almost wholly of tamarisk flowers.",
+   "on": [
+    "nest7",
+    "nest8"
+   ],
+   "why": "two men quoted by the book; the article’s account of the nest stands, and the Eastern Atlas is a place the map could not show by itself"
+  },
+  {
+   "say": "The eggs are laid early in the morning, once the nest has stood ready for some days; the female alone sits, fed by the male, and broods the young for their first 7–9 days; after fledging the young are fed for 7–9 days more.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p1/s16"
+   ],
+   "why": "left out for length; the three figures of Nesting carry the times"
+  },
+  {
+   "say": "A pair typically brings up two broods a year, now and then three.",
+   "on": [
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The 1873 book has the birds roam in companies of eight to ten once breeding is over, and sometimes gather in small flocks.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s winter flocks stand in Behaviour; the same passage is used in Habitat"
+  },
+  {
+   "say": "The song has been called a pleasant, silvery twitter.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "the block of Wikipedia’s words gives call and song"
+  },
+  {
+   "say": "People all over the world keep and breed it, for its looks and its song.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s1"
+   ],
+   "why": "left out for length; the canaries stand in Behaviour, the trapping in Conservation"
+  },
+  {
+   "say": "The 1873 book calls the bird stationary in Britain, with great numbers more arriving from the Continent; watchers on the Sussex coast, it says, see them come from the south in March or April, larger and finer than birds bred near London.",
+   "on": [
+    "range2",
+    "habits2"
+   ],
+   "why": "left out for length; the article’s line on staying and migrating stands in Range"
+  },
+  {
+   "say": "The article lists thirteen lands to which the bird was brought in the 1800s; its opening names four.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s2"
+   ],
+   "why": "lands named only as places it was introduced to; the page names the two of which a sentence says where the bird now is, and the United States"
+  },
+  {
+   "say": "One of the first campaigns of the RSPB was against the trade in trapped goldfinches.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s5"
+   ],
+   "why": "left out for length, before the first round"
+  },
+  {
+   "say": "Conservation work tries to curb the trapping of birds, and the loss of the open country the bird lives in.",
+   "on": [
+    "wp:Relationships_with_humans/p1/s6"
+   ],
+   "why": "left out for length, before the first round"
+  },
+  {
+   "say": "Christian art ties the bird, an eater of thistle seed, to the crown of thorns; other painters named are Barocci and Cima da Conegliano, and the bird also goes with Saint Jerome.",
+   "on": [
+    "wp:Christian_symbolism/p1/s1",
+    "wp:Christian_symbolism/p1/s4",
+    "wp:Christian_symbolism/p1/s5",
+    "wp:Christian_symbolism/p1/s8"
+   ],
+   "why": "one fun fact on the paintings is enough"
+  },
+  {
+   "say": "Keats and Patrick Kavanagh put the bird into poems; Donna Tartt’s novel named after a painting of it won a Pulitzer Prize in 2014.",
+   "on": [
+    "wp:Depictions_in_art/p2/s1",
+    "wp:Depictions_in_art/p3/s1",
+    "wp:Depictions_in_art/p5/s1"
+   ],
+   "why": "about books more than about the bird; Vivaldi’s concerto stands for the arts"
+  },
+  {
+   "say": "A part of Berlin, Steglitz, takes its name from the bird, and the surname Goldspink comes from a Scots word for it.",
+   "on": [
+    "wp:Relationships_with_humans/p2/s1",
+    "wp:Relationships_with_humans/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Chaucer was the first to use the English word, in the 14th century’s second half; Conrad Gessner described and pictured the bird in 1555.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "Its names keeps to Linnaeus, the Latin word and the book’s heading"
+  },
+  {
+   "say": "Ten subspecies are accepted now that the grey-headed group is counted as a species of its own, the grey-crowned goldfinch (2023).",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "taxonomy a child would not miss; it matters for the map only in that the book itself keeps its Carduelis caniceps of the Himalayas apart"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The figures of size: the article gives length, wingspan and weight for the average bird. The names over the three figures say “average bird”, and the length’s own words in the box keep the word average; for the other two the word stands too far before the number to be taken into the figure’s words.",
+  "Days on the eggs: the article has 11–13 days, Wikidata 14 days (its source is the British Trust for Ornithology). Both are shown, the article’s as the figure and Wikidata’s under it.",
+  "The clutch: the article’s 4–6 eggs with its hedge is the figure. The 1873 book describes four eggs, which the line on the eggs tells as the book’s; that they were the eggs of the nest taken in 1860 stands in two passages that the page does not join. Wikidata’s 4.92 is a number with a fraction and is not shown.",
+  "The 1.53 g: the article gives it as a calculated weight in a sentence on an average size that does not itself name the egg; Wikidata gives the same number marked as a birth weight. Neither is shown.",
+  "The map, the book’s fill: the words “found in Northern Africa, Asia Minor, and Persia” fill three areas as one place: Northern Africa (the area of that very name), Turkey for Asia Minor and Iran for Persia (older names of the same lands; Asia Minor is the greater part of Turkey, and the whole area is filled). All three lie in or beside regions the article names (North Africa, the west of Asia), so the ruling of 7 Dec 2026 on a far land that only an old book names does not keep them out.",
+  "The map, Europe: the book says the bird inhabits all parts of the Continent, from Norway, Sweden and Russia to two seas, and is generally distributed over the British Islands. None of these words holds the name of an area: the Continent and the British Islands are names of groups, the three lands are one end of a stretch, the seas are no places. They are kept as named and not drawn. Europe is filled instead for the article’s sentence that names it (clause “named”), as is asked where the same land can rest on words that hold the area’s own name. The ruled row “Throughout Europe” would have drawn the same area for the book’s words; I did not try it.",
+  "The map, the west and the centre of Asia: the same sentence of the article names both, and the set has an area for each name; both are filled (clause “named”), as one place of two areas. The generator did not refuse the wider area over the book’s Turkey, because the book’s place holds three areas and is not painted over whole. Had Turkey been a place by itself, the generator would have refused, and Western Asia would have stayed unfilled but for Turkey. I say so in the hand-back.",
+  "The map, the lands people brought the bird to: one sentence says that the bird has spread through New Zealand (filled as “Lives”, clause “named”, though people brought it there) and where it now is in Australia: between a city and a peninsula, neither an area of the set. Australia was first filled whole by the clause “part”; the reader of round 601 doubted that fill (the sentence gives a part, and the page left the United States unfilled for a like part), so the fill was taken out. Australia and the United States (named in one sentence for the west of its Great Lakes region) are now both left unfilled under the ruling on a land’s part, and the line under the map says which part each sentence names. The thirteen lands of the sentence on introductions, and the four of the opening, are named with the word introduced and are not filled; the page does not name them.",
+  "The map, India: the book says the bird is not found there, its place being taken by Carduelis caniceps. Not filled. The article says that this group is now a species of its own, but names no land for it.",
+  "The map, other places of the book: the Sussex coast, London, Berkshire and the Eastern Atlas stand in passages that the page does not use for a place; none is an area of the set, and none is in the list of words not drawn. Armenia stands in one sentence of the article for a single bird and is not named on the page.",
+  "Great Britain is named in the line on trapping; it lies inside the filled Europe, so the line under the map does not speak of it.",
+  "The book’s first person: the passage on the bird’s looks is John Gould’s own (“I have already spoken …”), so the lead says “the writer of an 1873 book”. Mayhew’s 200 bird-catchers are told as what the book cites.",
+  "S3: no sentence of the article speaks of a Red List status, so the status tile has no second line and status_read is empty.",
+  "The RSPB’s campaign and the line on conservation work today were cut for length before the first round; Conservation keeps the status, the trapping and the book’s bird-catchers.",
+  "Length: the first draft had 58 statements and 1,196 words on the face. Before the first round it was cut to 52 statements and 929 words; after round 601 the Australia fill went, and the page has 51 statements and 928 words, a little over the 900 aimed at. The Range has 273 of them (four places in the legend and the two lines of the map). What went stands under candidates."
+ ]
+}

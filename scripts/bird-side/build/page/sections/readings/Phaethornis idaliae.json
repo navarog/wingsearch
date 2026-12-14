@@ -151,7 +151,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "It also eats small arthropods.",
+   "line": "It also eats […].",
    "key_sha256": "d4987116f8c931f9bcac4f2b387542ef07d14e2244cc2180e10e91920e8e7847",
    "note": "Grounds: \"It also consumes […].\"",
    "rests_on": [
@@ -597,6 +597,19 @@
    "note": "The sentence says \"It is 8.4 […] ... long\", so the row name \"Its length\" fits the figure 8.4–9.2 cm and claims nothing more.",
    "rests_on": [
     "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phaethornis idaliae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13015",
+   "verdict": "true",
+   "line": "It eats small arthropods as well.",
+   "key_sha256": "7966e4f60c78db29f08ab07dab779cb2200eb14f12222da170360836eb3d40ab",
+   "note": "The line \"eats small arthropods as well\" restates the source's \"It also consumes […]\" in plainer words and adds no hedge, thing or figure.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
    ]
   }
  ]

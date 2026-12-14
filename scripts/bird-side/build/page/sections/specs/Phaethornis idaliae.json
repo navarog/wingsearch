@@ -153,7 +153,7 @@
     {
      "line": {
       "id": "food2",
-      "say": "It also eats small arthropods.",
+      "say": "It eats small arthropods as well.",
       "on": [
        "wp:Feeding/p1/s2"
       ]

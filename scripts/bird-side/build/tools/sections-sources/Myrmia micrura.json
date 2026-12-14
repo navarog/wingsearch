@@ -1,0 +1,26 @@
+{
+ "bird": "Myrmia micrura",
+ "files": {
+  "sections/wikipedia/Short-tailed_woodstar.html": {
+   "url": "https://en.wikipedia.org/wiki/Short-tailed_woodstar",
+   "fetched": "2026-12-07T20:27:26Z",
+   "bytes": 199258,
+   "sha256": "95c5f52ebe16fc6f4e4cc67f69769563b8a464fa424ecf9b0b4909b52760f4ed",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q678454.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q678454.json",
+   "fetched": "2026-12-05T05:40:26Z",
+   "bytes": 111714,
+   "sha256": "d7fa1b9e9ec5755acb1137530dd71893fc903cdedf38df90ad4aeffb20616c10",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q678454.html": {
+   "url": "https://www.wikidata.org/wiki/Q678454",
+   "fetched": "2026-12-07T20:27:31Z",
+   "bytes": 403940,
+   "sha256": "4748c4285ff0f05902b1a61c6573620aa89565222f848d08a3bbc19c509125cd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

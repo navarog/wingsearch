@@ -245,7 +245,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "Both sexes build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
+   "line": "Both sexes build […], an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
    "key_sha256": "d971e4bcad9e04143322618ed517cadddd863fc6d8cc5550b9a69a2f441c5c0f",
    "note": "The grounds say \"open cup of […]\" and \"lined with feathers […]\".",
    "rests_on": [
@@ -739,6 +739,20 @@
     "wp:Natural_global_range/p1/s2",
     "wp:Natural_global_range/p1/s3",
     "wp:Natural_global_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hirundo neoxena",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13009",
+   "verdict": "true",
+   "line": "The male and the female both build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
+   "key_sha256": "aed70f69a41030ea1e36ce0c72b46befcfc09a9e72b5f49a4464ebea2a296fb2",
+   "note": "The grounds say 'an open cup […]', and 'lined with feathers […]'. The line keeps all of this, and 'for instance' keeps the source's 'such as'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
    ]
   }
  ]
