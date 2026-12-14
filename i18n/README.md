@@ -190,6 +190,7 @@ When a printed card has been read, take the line's entry out of `aligned-with-en
 | The maintainer reviews it and answers in the public issue. It is shown only after it has passed.| What happens after a picture is sent. An `issue` is what GitHub calls the public page that the form opens |
 | Continue on GitHub| The one link of that text that leaves the site, on a button: it opens the form a picture is sent with, on GitHub, in a new tab |
 | You need a GitHub account.| The small line under that button |
+| Version {stamp}| The last line of the page's foot, small: which version of the site the page is. `{stamp}` is the day and minute at which the site was built, in UTC, and a short id of the change it was built from, for instance `2026-12-13 17:24 UTC, be40cd5`. It is filled in after the translation: keep `{stamp}` as it is |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves are not in this file: the workbook has no sheet for them, so there is nothing to fill in. They are shown in English today in every language. The site can show a ruling in another language, from a list of translated rulings that is kept beside the workbooks (see "The translation memory" below); no language has one yet, and where a language gets one, a ruling without a translation in it stays English.
 

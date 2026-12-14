@@ -1086,6 +1086,35 @@
     "wp:Description/p2/s4",
     "size1"
    ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "call",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Its call in flight is a harsh cry, like a tern’s.",
+   "key_sha256": "44cf386d059ab2f08479cf837288194701f91168bd47f5d0519ce02016acfd1c",
+   "note": "The grounds say \"Its flight call […]\". The line says only this, in plainer words, and leaves out the sound itself.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "14002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "efe0aa193e199f45479ed4d827e6c59c1b1ab97126261388b7d5b818557aa6c6",
+   "note": "What stands under the title is short migration, juveniles wandering further from the Arctic, the flight call and other calls such as the \"fox-call\". These are behaviour and voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
   }
  ]
 }

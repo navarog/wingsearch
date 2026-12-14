@@ -1,0 +1,873 @@
+{
+ "bird": "Chordeiles minor",
+ "slug": "common-nighthawk",
+ "name": "Common Nighthawk",
+ "sources": {
+  "wikipedia": "Common_nighthawk",
+  "wikidata": "Q943329"
+ },
+ "why": [
+  "The lead is the booming dive: the 1903 book and Wikipedia both tell of it, it gave the bird the name “bull-bat”, and a child who has heard it once will know the bird again.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the very short bill, and the days of a young bird’s life on one ruler. The life span stands under Conservation, which is titled for it. The map is the 1903 book’s alone; Wikipedia’s winter lands lie inside the book’s South America."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf49",
+  "alt": "An old black-and-white engraving of a bird crouched low on a rock, seen from the side with its head to the right. It has a large dark eye, a very small bill, a white patch on the throat and another on its long pointed wing; a small bird flies far off at the right.",
+  "credit": "From Coues, 1903, vol. 2, p. 569, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The booming dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "To catch a female’s eye, a male nighthawk dives through the air, and a loud boom rings out.",
+      "on": [
+       "wp:Reproduction_and_nesting/p2/s2",
+       "food1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Air makes the boom: it rushes through the primary wing feathers after the wings flex quickly downward in a dive by day. Only males are thought to boom.",
+      "on": [
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1903 tells of its “curious evolutions” in the breeding season: falling through the air with a loud booming sound.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "21–25",
+        "unit": "cm",
+        "as": "21 to 25 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "51–61",
+        "unit": "cm",
+        "as": "51 to 61 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "55–98",
+        "unit": "g",
+        "as": "55 to 98 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "0.5–0.8",
+         "unit": "cm",
+         "as": "0.5 to 0.8 cm",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mouth1",
+      "say": "Its beak is small, yet its mouth is massive: the most remarkable thing about this bird.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is typically dark, in grey, black and brown, with fine patterns that hide it: hard to spot by day.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its long, slender wings carry white patches and reach past its notched tail at rest.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It may turn up in forest, prairie, savannah, desert, scrub and city, from sea level or below it up to 3,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is one of a handful of birds that will live and hunt where forest has burned or been cut clear.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Insects draw it into built-up towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s6",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s6",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts in flight for long spells, high up or over open ground, and likes best the flying insects of twilight.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It has been shown to prefer beetles, wasps, bees and ants. Moths and butterflies are what it eats most; flies it actively avoids.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6",
+       "wp:Food_and_feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It stops hunting when dusk turns to night and starts again as night turns to dawn. It rarely feeds in full darkness, even under a full moon.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Incubation,_hatching_and_young/p1/s2",
+        "from": "two"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "2 eggs",
+         "to": "2 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18",
+        "unit": "days",
+        "as": "approximately 18 days",
+        "on": [
+         "wp:Reproduction_and_nesting/p6/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes no nest. The eggs lie on gravel or bare rock, or sometimes on something alive, such as lichen.",
+      "on": [
+       "wp:Reproduction_and_nesting/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book agrees: no nest; the eggs lie on bare ground or rock in a field or pasture, or on a flat city roof.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are elliptical and strong. Their colour varies, and they are heavily speckled.",
+      "on": [
+       "wp:Incubation,_hatching_and_young/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its first flight",
+        "stat": {
+         "id": "young1",
+         "fig": "18",
+         "unit": "days",
+         "as": "18th day",
+         "on": [
+          "wp:Incubation,_hatching_and_young/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "It joins the flock",
+        "stat": {
+         "id": "young4",
+         "fig": "52",
+         "unit": "days",
+         "as": "day 52",
+         "on": [
+          "wp:Incubation,_hatching_and_young/p4/s4"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Counted in days of a young bird’s life."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The sound that gives it away most is a nasal call, given in flight.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It does not often move about on the ground. It prefers to perch lengthwise along a branch, or on a post, a roof or the ground.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A nighthawk does not easily leave its nest when a predator comes; it likely trusts its colours to hide it.",
+      "on": [
+       "wp:Reproduction_and_nesting/p6/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Nesting on the ground puts eggs and chicks within reach of ground hunters such as opossums, skunks and raccoons.",
+      "on": [
+       "wp:Predators/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book has it breeding “throughout its N. Am. range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "BHS",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "winters beyond, in the Bahamas, Central, and much of South America",
+       "to": "winters beyond, in the Bahamas, Central, and much of South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "The N. limit is reached in Labrador",
+       "to": "farther N. W. to lat. 65°"
+      },
+      "why": "limits: the book says how far north the bird goes; the map draws whole areas and no line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "British Columbia, Washington, Oregon, and California",
+       "to": "British Columbia, Washington, Oregon, and California"
+      },
+      "why": "these four lie inside Canada and the main part of the United States, which are already filled, as “Breeds”"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Central",
+       "to": "Central"
+      },
+      "why": "the book’s one word for Central America, a region of several lands; it names none of those lands here"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, though the book says “much of” it.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1903. Only that book has the Bahamas as a winter land: the lines below name no winter land outside South America. Central America, a winter land in the book too, is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "nd3",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How far it may travel on migration",
+       "stat": {
+        "id": "dist",
+        "fig": "2,500–6,800",
+        "unit": "km",
+        "as": "2,500 to 6,800 kilometres",
+        "on": [
+         "wp:Migration/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests in North America and flies to southern South America for the winter, one of North America’s longer migrations.",
+      "on": [
+       "range1",
+       "wp:Migration/p5/s1",
+       "wp:Migration/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Just where it winters there is poorly known.",
+      "on": [
+       "wp:Migration/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It flies north from the end of February, arriving as late as the middle of June, and south from mid-July to early October.",
+      "on": [
+       "wp:Migration/p1/s4",
+       "wp:Migration/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it lives",
+       "stat": {
+        "id": "life",
+        "fig": "4–5",
+        "unit": "years",
+        "as": "4 to 5 years",
+        "on": [
+         "wp:lead/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In North America its numbers have fallen in general, though they have risen in some other places.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Noted causes of the decline are pesticides, a lack of flat roofs, more predation and lost habitat.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Where it breeds in towns, it is seen on flat gravel roofs. People have laid gravel pads in the corners of rubber roofs to help, and nesting has been seen there.",
+      "on": [
+       "wp:Reproduction_and_nesting/p4/s5",
+       "wp:Status_and_conservation/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nebraska once had the nickname “Bugeater State”, and this bird is likely the reason. Nighthawks are sometimes called “bugeaters” because they eat insects.",
+      "on": [
+       "wp:Names_and_etymology/p3/s1",
+       "wp:Names_and_etymology/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the late 1800s and early 1900s people hunted it for sport and food, and as a supposed predator. One reason: the word “hawk” in its name.",
+      "on": [
+       "wp:History/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A chick may be heard to peep in its egg, in the hours before it hatches.",
+      "on": [
+       "wp:Incubation,_hatching_and_young/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Nighthawk” began as an English local name for another bird, the European nightjar. In the Americas the name is first recorded in 1778, for this bird’s genus and its near relatives.",
+      "on": [
+       "wp:Names_and_etymology/p1/s1",
+       "wp:Names_and_etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Some call it the “bull-bat”: its flight seemed like a bat’s, and the boom its wings make when it pulls out of a dive like a bull’s.",
+      "on": [
+       "wp:Names_and_etymology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book lists five names: Night-hawk, Mosquito-hawk, Bull-bat, Piramidig and Pisk.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Until the early 1800s the whip-poor-will and this bird were taken for one species: people explained the whip-poor-will’s call as the nighthawk’s voice at night.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives its measures without a unit: “Length 9.00 or more; extent about 23.00”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, so the figures tell a child nothing; taken as inches they agree with the article’s, which stand on the face"
+  },
+  {
+   "say": "Its average flight speed is 23.4 km/h.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "the page ran long; the distance of the migration is the figure of its flight that is shown"
+  },
+  {
+   "say": "It has been seen gathering at lights made by people, to hunt the insects the light attracts.",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "the page ran long; Habitat says that insects draw it into towns"
+  },
+  {
+   "say": "On its winter range it was seen to drink in flight, skimming very low over the water.",
+   "on": [
+    "wp:Drinking/p1/s1"
+   ],
+   "why": "one observation; the three fun facts were chosen before it"
+  },
+  {
+   "say": "On the way, birds have been reported passing over Bermuda, Cuba, Florida and other lands of the Caribbean and of middle America.",
+   "on": [
+    "wp:Migration/p2/s1"
+   ],
+   "why": "lands of passage, told as reports; the map draws where it breeds and winters, and Range is full"
+  },
+  {
+   "say": "Ontario’s rating for it is “special concern”.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "a province’s rating; it is named among the status sentences read, and Conservation is full"
+  },
+  {
+   "say": "Of grown birds, only three hunters are confirmed: house cats, great horned owls and golden eagles.",
+   "on": [
+    "wp:Predators/p1/s2"
+   ],
+   "why": "the page ran long; the next sentence of the article adds an attack by a peregrine falcon, so the list is not as closed as it sounds"
+  },
+  {
+   "say": "It was thought unable to go into torpor, though recent evidence suggests that it can.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "needs “torpor” explained, and the article leaves the matter open"
+  },
+  {
+   "say": "By its second day a chick weighs twice as much and can move towards its mother when she calls.",
+   "on": [
+    "wp:Incubation,_hatching_and_young/p2/s6"
+   ],
+   "why": "the page ran long; the ruler of the young bird’s days begins with the first flight"
+  },
+  {
+   "say": "The female picks the place for the eggs and does most of the sitting; the male sits now and then.",
+   "on": [
+    "wp:Reproduction_and_nesting/p6/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Each egg weighs 6–7 g, and the two are laid over one to two days.",
+   "on": [
+    "wp:Incubation,_hatching_and_young/p1/s2"
+   ],
+   "why": "the page ran long; the clutch itself is shown"
+  },
+  {
+   "say": "To defend a nest, a female makes a rasping sound and a male claps his wings together; the young hiss.",
+   "on": [
+    "wp:Vocalization/p2/s1",
+    "wp:Incubation,_hatching_and_young/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Chordeiles, the name of its genus, joins two Ancient Greek words: one for a dance with music, one for evening.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "Over most of northern North America it is the only nighthawk.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "says more about the other nighthawks than about this one"
+  },
+  {
+   "say": "It usually raises one brood in a season, sometimes a second.",
+   "on": [
+    "wp:Reproduction_and_nesting/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Late in the Ice Age it is recorded as widespread across what are now four states and the land between them: California, Texas, Virginia and Wyoming.",
+   "on": [
+    "wp:History/p1/s1"
+   ],
+   "why": "a record of fossils, hard to tell a child in one line; and no place of the bird today"
+  },
+  {
+   "say": "The male guards the nest with dives, hisses, wing-beats or booms; strongly territorial males dive at intruders such as people or raccoons.",
+   "on": [
+    "wp:Reproduction_and_nesting/p6/s4",
+    "wp:Vocalization/p2/s2"
+   ],
+   "why": "the page ran long; the lead keeps to the dive of courtship"
+  },
+  {
+   "say": "A 1903 book says it flies at all times, though it is perhaps most active toward evening and in dull weather.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the article’s account of when it hunts stands on the face, and the doubts tell of the difference"
+  },
+  {
+   "say": "The word “nighthawk” is first found in the 1611 King James Bible.",
+   "on": [
+    "wp:Names_and_etymology/p1/s1"
+   ],
+   "why": "the page ran long; the line keeps the bird the name first meant and the year it came to American birds"
+  },
+  {
+   "say": "A 1903 book has the eggs laid from May to July, mostly in June.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the article gives a wider breeding period, told in the doubts"
+  },
+  {
+   "say": "Missing flat gravel roofs in towns are called an important cause of the decline.",
+   "on": [
+    "wp:Status_and_conservation/p4/s1"
+   ],
+   "why": "the line on the noted causes names the lack of flat roofs already"
+  },
+  {
+   "say": "A young bird flies well by days 25 to 30 and is fully developed between its 45th and 50th day.",
+   "on": [
+    "wp:Incubation,_hatching_and_young/p4/s1",
+    "wp:Incubation,_hatching_and_young/p4/s3"
+   ],
+   "why": "the page ran long; the ruler keeps the first flight and the day it joins the flock"
+  },
+  {
+   "say": "Its first scientific name, of 1771, was Caprimulgus minor; in Latin, “minor” means “smaller”. The 1903 book calls it C. virginianus, “Virginian”.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s5",
+    "H:s"
+   ],
+   "why": "the page ran long; Its names keeps the English names, which a child will meet"
+  },
+  {
+   "say": "It travels in loose flocks, often thousands strong, by night as well as by day; no flock has been seen with a leader.",
+   "on": [
+    "wp:Migration/p1/s2"
+   ],
+   "why": "the page ran long; Range keeps the distance and the months"
+  },
+  {
+   "say": "It lives mainly alone, though males may roost together; a pair nests far from other pairs of its kind.",
+   "on": [
+    "wp:lead/p1/s7",
+    "wp:Reproduction_and_nesting/p5/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "For nesting it prefers edges and habitats at an early stage of regrowth.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the article’s term for such habitats is hard to put plainly without saying more than it does; the line keeps the burned and cut forest"
+  },
+  {
+   "say": "Records support wintering in seven countries of South America, from Ecuador and Peru to Uruguay and Argentina.",
+   "on": [
+    "wp:Migration/p5/s3"
+   ],
+   "why": "a list of lands; all seven lie inside the South America that the map fills, and the page ran long"
+  },
+  {
+   "say": "Calling is reported to peak between 30 and 45 minutes after sunset.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s opening gives 22 to 25 cm, its part on the bird’s look 21 to 25 cm. The page shows the second, from the part that describes the bird. The 1903 book’s “Length 9.00 or more” names no unit; as inches it is 22.9 cm and agrees.",
+  "The wingspan: the article’s 51 to 61 cm stands alone. The book’s “extent about 23.00” would be 58 cm as inches; the card prints 56.",
+  "The weight: the article’s 55 to 98 g stands on the face. Wikidata’s 79.3 gram, marked as an adult’s weight and taken from a paper on bird sizes, lies inside that span and is not shown.",
+  "The clutch: the article and the 1903 book both say two. The article writes the number inside a longer phrase with the egg’s weight, so it stands as Wikipedia’s one word, with the book’s “2 eggs” under it.",
+  "When it is active: the article calls it a bird of twilight or night, says it rarely feeds in full darkness, and elsewhere speaks of hunting by day; the 1903 book has it flying at all times, perhaps most toward evening. The page gives the article’s account of the hunt; the book’s is among the candidates. Wikidata’s “diel cycle: nocturnal” is not shown: its source is given only as an item number.",
+  "The breeding time: the article gives a breeding period from the middle of March to early October, the 1903 book has the eggs laid from May to July. Neither is shown; the book’s months are among the candidates.",
+  "The map, North America: the book’s “Temperate N. Am.” is drawn as Canada and the main part of the United States, each whole, as “Breeds” (the book: it breeds throughout its range there), by the ruling of 7 Dec 2026 on those very words. A second reader, judging by the rule of names alone, refused both fills; the legend now names the ruling beside the book’s words, and both were read true. Labrador and the 65th parallel are limits and not drawn; British Columbia, Washington, Oregon and California lie inside the fills.",
+  "The map, the winter lands: the Bahamas and South America are filled as “Winters” from the 1903 book alone. The article names only southern South America for the winter, and seven countries there; they lie inside the book’s South America, so no sentence adds a fill. Central America, the book’s third winter land, is not filled: a second reader refused the map’s area of that name, which takes in Mexico, and then refused four of its seven countries filled one by one, since the book names none of them. The line under the map says that it is not filled.",
+  "The map, the Bahamas: the article says that a smaller nighthawk of the Antilles was counted as the same species until 1982. It does not say where that bird lives, so the ruling on a book whose species took in birds counted apart today was not applied, and the Bahamas are filled for the book’s words. A reader should know that the book’s winter birds there may have been of that other kind.",
+  "The map, lands of passage: the article’s sentence on the lands the migrants cross is told as reports and names no land as a place where the bird breeds or winters. No fill rests on it, and the page has no line on it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article names no Red List status; its one sentence of a rating is Ontario’s, a province’s, and is named in the status sentences read.",
+  "The picture: the book’s caption says the cut is from Brehm; who drew it is not named. The cut seems to show fine bristles beside the bill, while the article says the bird has none there; the description of the picture leaves them out.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 54 statements and about 1,010 words on the face, just above the guide’s 1,000 for a page with a map and rulers. The map’s legend, with the ruling it names, and the two lines under it take about 130 of them; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "a province’s own rating (Ontario’s), not the Red List’s; the sentence names no year"
+  }
+ ]
+}

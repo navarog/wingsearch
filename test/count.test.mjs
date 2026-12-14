@@ -160,7 +160,7 @@ test('the app holds the strings of scripts/count/strings.json, letter for letter
 })
 
 test('every string is a row of every language file', () => {
-  assert.equal(LANGUAGES.length, 11)
+  assert.equal(LANGUAGES.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English')
   for (const language of LANGUAGES) {
     const missing = Object.keys(strings).filter(text => !(text in other(language)))
     assert.deepEqual(missing, [], `${language} has no row for these; run scripts/count/add-strings.py`)
@@ -451,7 +451,7 @@ test('the README\'s part "What is counted" says what is counted, each sentence o
     if (kind === 'service worker') assert.match(readme, /its service worker, and copies of the site's files in the browser's caches\.$/)
     else assert.ok(named.some(name => new RegExp(fits).test(name)), `the sentence of ${kind} ${fits} names what is kept: ${readme}`)
   }
-  assert.deepEqual([...new Set(KEPT.map(({ kind }) => kind))], ['cookie', 'localStorage', 'service worker', 'cache'], 'the kinds of thing the list has')
+  assert.deepEqual([...new Set(KEPT.map(({ kind }) => kind))], ['cookie', 'localStorage', 'service worker', 'cache', 'sessionStorage'], 'the kinds of thing the list has')
   // A visit without a pick sets no cookie (e2e/kept-on-device.spec.ts and e2e/kept-from-the-pick.spec.ts hold it).
   assert.match(kept, /^\*\*Kept on your device\.\*\* A visit on which you pick nothing sets no cookie\./)
 
@@ -739,7 +739,7 @@ test('a member\'s name is small letters, digits and hyphens after its family\'s 
   for (const family of Object.keys(FAMILIES)) {
     assert.ok(membersOf(family).length > 0, `${family} has members`)
     for (const member of membersOf(family))
-      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : OF_PILLS.includes(family) ? PILL : family === SHOWN_IN ? /^[a-z]{2}$/
+      assert.match(member, OF_CARDS.includes(family) ? /^[1-9][0-9]{0,3}$/ : OF_PILLS.includes(family) ? PILL : family === SHOWN_IN ? /^[a-z]{2}(-[a-z]{2})?$/
         : /^[a-z]+(-[a-z]+)*$/, `${family}-${member}`)
     assert.equal(new Set(membersOf(family)).size, membersOf(family).length, `${family}: two values of the data are said the same way`)
   }

@@ -32,6 +32,7 @@ node scripts/images/share-picture.mjs   # draws the picture a shared link shows,
 node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
 node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
+node tools/site-stamp.mjs          # prints the stamp a build is handed, which the page's foot shows: the day and minute in UTC and the commit (see "How a new version reaches a visitor")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -81,6 +82,47 @@ the two sizes a condition starts from,
 every text with the card as its column,
 the order in which they give way,
 and the least sizes.
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row of the bonus cards field's open list says (see "The suggestions of the bonus cards field"):
+for every bonus card its name,
+its condition,
+every step of its scoring in the data's order,
+each number with its feather,
+and its note,
+whole in the element;
+nothing for a field that is empty;
+how a step is cut into its words and its numbers (a number with the word next to it,
+the number first,
+words alone,
+two numbers in a step,
+a run of letters without a space,
+a picture's mark never parted);
+and each text saying whether it is English.
+`src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
+as plain sums,
+how tall the list may be by the room under its field and above it,
+with something that stays at the window's foot and without,
+no more than the room under the field where Material puts the list there and the room above is the least or more,
+by what the list holds where that is less than the room above,
+and what a row lacks to be whole in the list;
+and the directive on a stand-in for Material's list,
+with a field at the window's foot:
+the room up to the lowest thing it is told of,
+less the gap,
+the least and the tallest,
+nothing for a thing without a height or one that does not end above the field,
+the room under a field that has it,
+down to the highest thing it is told of under the field,
+nothing for such a thing without a height or one that begins under the window,
+the room above the field only where a list that tall does not fit under it,
+and the room under it for a list of one row that fits there,
+the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
+the room given again when the list's rows change,
+once the page is drawn with them,
+by what the list then holds,
+for a list that a text has emptied too and not for one that is not in the page,
+and the list moved by what the row the keyboard came to lacks after Material's own scroll,
+down and up,
+with a row taller than the list shown from its top.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -193,6 +235,43 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/new-version/new-version.service.spec.ts` holds how a new version of the site is taken (see "How a new version reaches a visitor"),
+with the worker,
+the browser and the clock stood in for:
+nothing where the worker is not;
+when the page asks (after its start where a worker controls it,
+with the tab in front again and no more than once a minute,
+out of the browser's store of pages,
+every half hour in front and not while hidden,
+with its timer and its listeners set outside Angular's zone in an app that has one);
+one load of the page's own at the worker's word,
+on a young page and an old one,
+in front and hidden,
+with the keyboard in a field;
+the mark written before the load,
+with a short number made of the page's address in it and never the address,
+with the browser told not to put the page back itself;
+never twice for a version,
+on one page or on the page the load brought,
+never within five minutes of another load of its own,
+a version that came within those minutes taken at the next asking after them,
+two versions that take turns,
+the last twelve versions remembered,
+and no load where the browser refuses or drops the mark;
+a worker that cannot recover,
+the first time,
+the second,
+the third and later than soon after;
+the search field written down as having the keyboard,
+as a yes or a no and never a letter,
+told that the putting together of its letters has ended where the form has not heard of them,
+and a write of the address that is owed made once more;
+and after the load the place used once,
+the list asked for as many cards as it had drawn,
+nothing at another address or after half a minute,
+the keyboard back in the search field with the caret after its text,
+also after a key,
+and neither after a touch.
 `src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
 a step back for a card that was opened on the site,
 the list in the card's place for a card the visit started on,
@@ -450,8 +529,12 @@ It also holds the part about the bird, which is the other way round: the part sa
 which of the site's languages a browser asks for,
 a language that is shown by itself,
 one that is offered and one that is only listed,
+a tag whose first part is a code that a language used to have,
 when the first visit's line is there,
-and what the picker lists and finds.
+what the picker lists and finds,
+and the site's own list:
+every language of it but English is shown,
+offered or only listed as `test/languages-today.json` says.
 It also holds what a page view that opens off the list holds back (`heldBack`):
 on each kind of page,
 for a visitor who never chose,
@@ -800,6 +883,7 @@ the place that the sign under a card opens,
 there and back,
 is no second view of its card,
 and a visit that starts on the place's address is one view of a card.
+It also holds the footer's last line to saying which version the page is, in words and with no control, and the shell to starting the part that takes a new version, once.
 It also holds the shell to drawing the band once:
 above the search form on the list's page,
 and at Birdle's address the same band,
@@ -831,10 +915,21 @@ but for Jost's two `latin` faces,
 whose range is Google's less exactly the two marks U+0304 and U+0308;
 no face of Jost can draw in parts a letter that another face of Jost has whole (see "Fonts are files of the site");
 every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
+every Greek letter of the language files and of the rulings files has a glyph in each family a text is set in,
+which Jost,
+Pangolin and Cardenio Modern have from a face that is Open Sans' Greek file,
+under Open Sans' range and with the family's own weight (see "Fonts are files of the site");
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
 It also holds the fonts of other scripts (see "A script that the text families do not hold has a font of its own"):
 every character of every language's texts has a glyph in a font the site serves for that language,
 and every character of a language's own name in the text families or in the font of the names;
+a character that a row of the interface keeps from its English text and that stands nowhere else in the language's file passes without a glyph,
+because the English page has none for it either (the heart of the footer's line),
+which the test says in a remark and tries on made-up files (a character that is kept,
+one that the translation adds,
+one that is kept in one row and added in another,
+and one that also stands in a card's text,
+in the species links or in the language's name);
 the gate is tried on made-up languages in a folder of temporary files (a letter that the script's file lacks,
 a letter outside its family's range,
 a language whose script has no family,
@@ -1152,6 +1247,7 @@ every text of a committed language file to being a row,
 once,
 with no row more,
 by a count of the test's own;
+a flag that the memory has no line for to being the English card's own and no row;
 a row's English text to the English card;
 what a row says of who wrote its text to the file's mark and to the line of the memory that the builder takes,
 which the test finds by a reading of its own;
@@ -1172,6 +1268,9 @@ a flag,
 a goal,
 a word of the interface,
 a ruling and a heading among them,
+a flag that a bird has from the English card to being in the built file and no row,
+a printed text of a language that a run has gone through to a row on every card that prints its English,
+with a note where it was typed in for another card,
 a text that is not built to being no row,
 what a line's `read`,
 `check` and `mcheck` and the record of aligned lines put into a row,
@@ -1244,10 +1343,24 @@ Which flags a build ships is not that test's: `test/languages.test.mjs` holds th
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
 every code to being one `Intl` has a language for,
-the two old codes to staying readable,
+the old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
-today's state by name (English alone has shipped),
+today's state by name,
+which is written in `test/languages-today.json` (see "The languages today"):
+what a first visit gets in each language,
+and whether a language's built files hold a machine's texts,
+which the built files are held to in both directions,
+with a rulings file for exactly those languages;
+that a language with a machine's texts says how many of its card texts are shown in English exactly where they are more than 2 in 100,
+with the numbers of its built file,
+and the count tried on made-up cards;
+that a language whose every card text is a machine's is not shown by itself,
+and says that it waits for a reader where the list has an edition for it,
+and that a language that is only listed although its count would make it shipped says why,
+both tried on changed copies of the record and on a made-up language;
+that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
+so that it is said in English in every language;
 and that every language has its flag,
 which the picker names by the language's code and every build ships,
 and that no build copies a flag of the folder whose language is not in the list.
@@ -1488,6 +1601,39 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/new-version.test.mjs` holds how a new version reaches a visitor as far as files show it (see "How a new version reaches a visitor"):
+each command of `package.json` that builds the site hands its build the stamp,
+once,
+and the development server none;
+the source holds no stamp and one file reads the name the build fills in;
+nothing under `.github/` makes a stamp;
+the stamp's form,
+the stamp's commit as the first seven characters of the commit's whole id and never git's own short id,
+and the tool printing it when it is started as a command,
+by a path that has a link in it too,
+and nothing when it is read as a module;
+the one text of the foot's line as a row of every workbook and a key of every language file,
+with its note;
+no file of the app,
+of the tests or of the translators with the words of a sign or its button's name;
+the part's one key in the tab's own storage,
+which the list of what the site keeps on a device names,
+and nothing of the part in a cookie or in the browser's storage;
+one place of the app that loads the page anew,
+and no taking of the worker's update without a load;
+and this guide's part with the key,
+the tool and the tests.
+`test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence out of a translation memory (`scripts/count/retired-lines.mjs`;
+see "The translation memory, and the files built from it"):
+the retired sentences are the count's,
+the rows the bird display's script took out of the sheets and the sentences the daily puzzle shows no more,
+read from the script as it writes them,
+no memory of the repository holds such a line,
+and on a memory made for the test the tool names the line with `--check` and writes nothing,
+takes out that line and no other,
+leaves a line of another kind with the same English,
+does not write a memory that holds none,
+and stops at a language that has no memory.
 `test/count.test.mjs` holds the count without cookies as far as files show it:
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
@@ -1529,8 +1675,10 @@ and says of a name nothing that stopped being true when a second name came to sa
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
-and `VP` is a points line only where one was read on a German card (two cards, each with where) and is empty on the other nine,
-which then show the English line;
+and `VP` is the card's printed points line only where one was read on a German card (two cards, each with where);
+on the other nine it is empty,
+and the card then shows the English line,
+or it is a line that the file marks as a machine's or as another card's printed line;
 it tries the check on copies of the file with one fault each,
 and runs `scripts/transform/de-asia-bonus-cards.py`,
 the script that changed the workbook,
@@ -1632,7 +1780,7 @@ and the count's list to the two names,
 each handed over by its own element.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
-with the heading over the card in words translated in all eleven and the tiles saying their labels through the lookup,
+with the heading over the card in words translated in every language and the tiles saying their labels through the lookup,
 no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
 and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
@@ -2290,6 +2438,16 @@ the one that the band draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/site-stamp.test.mjs`,
+part of `npm run test:pages` as well,
+reads the stamp from the build (see "How a new version reaches a visitor"):
+the page's script holds one stamp,
+which names a commit,
+and no other script holds one;
+its minute is no later than the moment the builder wrote the worker's manifest and less than a quarter of an hour before it,
+so a stamp that was written into the source fails from the next build on;
+the name the source reads the stamp by is not left in the script;
+and every page of the build loads that script.
 `tools/card-pages/translations.test.mjs`,
 part of `npm run test:pages` as well,
 holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
@@ -2297,7 +2455,8 @@ the folder `translations` has one for every language of the list but English and
 each is,
 byte for byte,
 what the maker makes of the repository's memories;
-its rows are the texts of the language file this build serves;
+its rows are the texts of the language file this build serves,
+but for a flag that a bird has from the English card;
 the service worker's list names none,
 no group of it reaches one,
 and the worker would not answer a request for one with the page;
@@ -2649,6 +2808,49 @@ a condition longer than any language has and a table taller than any card's,
 each with its ground first,
 and the first of them at one size on a first visit,
 after a reload and from the list.
+`e2e/bonus-options.spec.ts` holds the rows of the bonus cards field's open list (see "The suggestions of the bonus cards field"),
+in every language of `i18n/languages.json`,
+in windows of 1280x800,
+772x1024,
+390x844,
+360x800 and 320x640:
+no part of a row on another,
+nothing outside its row and no row wider than the list,
+a row as tall as what it holds,
+every step of the card's scoring in the row in the data's order,
+each number beside its step's words on their line,
+the name,
+the condition and the note over the row's whole width,
+the note whole where it has two lines or fewer and cut after two where it has more,
+and no other text cut (`e2e/bonus-options.ts` is the measure);
+the measure tried on planted faults,
+each named by the statement it breaks;
+the ellipsis of a note read from the pixels,
+where the note is cut and nowhere else;
+a note that a row cuts whole on its card's own page;
+a row at rest,
+under the pointer,
+active,
+active with the keyboard and pressed,
+each told from the others,
+with the ring whole inside the row and on no text and every text readable on each ground;
+the arrows bringing every row whole into the list's view,
+Enter,
+Escape and the cross;
+a row that is taller than the list shown from its top;
+a press on a row's name,
+condition,
+step and note each taking the card once,
+and what the count is told of it;
+the name of a row for a screen reader;
+and the open list keeping to its room,
+under the row with the count of cards and under the search row where it opens upward,
+and above the filters' foot where it opens under the field,
+as it opens,
+after a typed letter and with the field emptied again,
+a text that leaves one row leaving a list that ends above the filters' foot,
+whether the list opens with that row or the text is typed into the open list,
+with a list that is made taller than its room named.
 `e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
 for each number of eggs from three to six,
 the first two birds of the build's card data that hold that many,
@@ -2660,6 +2862,24 @@ no egg lies over another and none reaches out of the card;
 and its reading is held to made-up boxes with a third egg in a row,
 an egg over another,
 an egg out of the card and an egg too few.
+`e2e/swift-marker.spec.ts` holds the Swift Start marker of a bird's card to the card's lower left corner (see "Under the card is where a line is added" in "A bird's page"):
+for every card that the build's card data marks `Swift Start`,
+in its tile of the list and on its own page,
+at the two usual sizes and on a phone 320px wide,
+the marker inside the card's box with its left and lower edges on the card's,
+on a page as large a share of the card's height as in the list,
+over nothing that stands under the card,
+and each link to the species taking a press at its middle and just inside either end;
+three of those cards on the page their tile opens and on a page that went on to them from another card,
+one on the page a ruling's link leads to,
+a card that carries the sign that asks for hand-made art over neither the sign's line nor the links,
+and one card in German;
+the wingspan's symbol of three cards at the place of the card on a page that it has in the list's card;
+every part of a bird's card that is taken out of the flow to being laid out against a box of the card,
+on a page and in the list;
+and the card that the daily puzzle reveals,
+on the first day whose bird has the marker,
+to the marker in its corner and to the same of its parts.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
@@ -2837,7 +3057,8 @@ On a bird whose page ends with the part about the bird itself it waits for that 
 On a card that has a map of recorded sightings it waits for the map too, and holds a shape in a map to the map, which cuts what reaches out of its box, and the map to the sheet.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
-the two whose points line was read on a German card and one of the nine that show the English line in its place,
+the two whose points line was read on a German card and one of the nine whose line was read on none,
+which shows the line the German file has for it from elsewhere and the English line where the file has none,
 each with those scoring lines and no other,
 the German appendix entry under "Appendix entry" and nothing of the card outside the card.
 `e2e/plate-frame.spec.ts` holds the frame of the page's plate on the build:
@@ -3241,11 +3462,9 @@ no card of the list another size than without,
 no mark cut off and the page no wider than its window.
 `e2e/look-list.spec.ts` holds the list's look on the build (see "The list on the page's ground"):
 the page on a plain ground in the page's ink and on no picture;
-a card's name and the line after the last card standing on the ground itself,
-read from the pixels a browser paints behind them,
-where the bird's picture behind the page's head reached down behind the list until the page had its band (under the first rows at 640x900 and 560x900,
-and in a list of one card at 600x960,
-560x900 and 1024x1366);
+the line after the last card standing on the ground itself,
+read from the pixels a browser paints behind it,
+where the bird's picture behind the page's head reached down behind the list until the page had its band (in a list of one card at 600x960, 560x900 and 1024x1366);
 a card with its edge on that ground and a tile with no fill and no shadow of its own;
 a tile's name,
 its ring for the keyboard,
@@ -3253,17 +3472,17 @@ and Enter and Space opening its card;
 the cards in a row at sixteen widths of window,
 with the gaps of a narrow and of a wide list,
 and at five widths with the class that says the filters stand beside the list;
-the name under a bird's,
-a hummingbird's and a bonus card's tile on a narrow screen and none on a wide one,
+a bird's,
+a hummingbird's and a bonus card's tile named by the name its card prints,
 in English,
 German and Japanese,
-as the name the tile says,
-hidden from a screen reader and part of what a press opens;
+said once to a screen reader,
+with the card's place as the one thing its control holds and nothing under its card;
 an Automa card's name in words;
 the tile of a card that hand-made art is asked for holding its card and nothing else,
 no sign,
 no link and no box of its own,
-with the card's name under the card and without,
+with nothing under the card,
 at eight widths;
 the line over the window's foot that says how many of the cards are shown,
 which takes no press,
@@ -3284,6 +3503,18 @@ the line over the window's foot apart from every control above the list and from
 a press at that line finding the list's own,
 each card of the first row taking a press wherever the window shows it,
 and nothing stored.
+`e2e/tile-is-the-card.spec.ts` holds a tile of the list to being its card (the same section):
+at 390x844,
+520x900 and 1280x800,
+for the birds,
+the hummingbirds and the bonus cards,
+what a press opens being a button named after the card that holds the card's place and nothing else,
+the tile and the control ending where the card ends,
+no element of the tile ending under the card's foot,
+each name once among what a screen reader is told,
+and two rows standing 16px apart under 660px,
+which is wider than the 10px between two cards of a row,
+and 18px beside the filters.
 `e2e/art-wanted.spec.ts` holds the sign that asks for hand-made art on the build (see "The sign that asks for hand-made art"),
 on cards it finds by the list and by the files of the build:
 a bird and a hummingbird of the list that have no plate having no sign in the list,
@@ -3429,7 +3660,7 @@ under its button and going with it where the page is scrolled,
 and going with its button where the filters scroll by themselves beside the list,
 every language's flag loaded in the open picker,
 before its name,
-in a row of one line,
+in a row of one line (the spec names a language whose row takes two),
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
 `e2e/search-row-counts.spec.ts` holds the six counts to the tiles of the first two groups at the head of the filters (see "The filters: tiles, steps, typed ranges and what is set"):
@@ -3533,6 +3764,27 @@ where the bar's edge is two pixels heavier by an outline that no other mode has;
 every text of the puzzle and of its three sheets standing out from its ground,
 the marks of the tiles' states on their bands among them;
 and the band above the puzzle in German and in Japanese at three sizes.
+`e2e/search-field-outline.spec.ts` holds the search field to one outline,
+its pill's (the same section):
+with the caret in the field,
+by the keyboard and by a pointer's press,
+no outline and no shadow on the field itself,
+the pill's edge in the ring's colour with 2px more of it inside the edge,
+and by the pixels of a picture with the caret in the field and one without,
+those 2px two deep on every side of the pill and enough to go round it,
+no pixel that differs by 3 to 1 anywhere else,
+none that differs at all deeper inside the pill,
+where a second line round the field would be,
+and none outside the pill,
+where a glow or a shadow would spread;
+every box of the page's head and the first card where it stood;
+the same with something typed,
+beside the button that clears the field,
+and down the list,
+beside the pill's button to the filters;
+and each of those two buttons with the look's ring of its own,
+and the pill at its plain edge,
+while the keyboard is on the button.
 `e2e/look-filters-frame.spec.ts` holds the search row,
 the row under it and the filters' frame on the build (the same section):
 the field with its name,
@@ -3617,6 +3869,68 @@ and on a first visit at three sizes every control taking its own press;
 a step,
 a pill,
 a field and a chip.
+`e2e/filters-row.spec.ts` holds the chips of what is set to their one line in the row with the count,
+and the list's first row to the line the filters begin on (see "The filters: tiles, steps, typed ranges and what is set"):
+at 1080,
+1280,
+1440 and 1920px of window the row as tall and the first card at one place with no filter,
+with one,
+with eight and with twelve,
+the filters shown and hidden,
+and the first row of cards on the line the filters' box begins on;
+the chips in one line after Reset,
+with Reset whole in the window,
+under nothing and taking a press;
+no tile,
+step,
+pill or field of the filters at another place with twelve chips than with none;
+Tab to each chip,
+which is then whole in view,
+and Enter and Space on a chip handing the keyboard on;
+a chip that the keyboard comes to from down the list lying clear of the search row;
+the wheel moving the rail while more chips stand that way,
+and the page once the rail is at its end;
+an end of the rail fading exactly while more chips stand beyond it,
+by the rail's classes,
+by its mask and by the pixels a browser paints,
+two pixels from either end as well,
+chip by chip;
+no scroll bar;
+in every language of the site,
+with the bonus card of the longest name among the chips,
+one line,
+Reset pressed and the widest chip whole in view under the keyboard;
+at 900px the chips in the row,
+with the first card where it is with none;
+and on phones 390,
+360 and 320px wide no room taken with nothing set,
+one line right under the row with one chip and with eight,
+with the first card at one place for both,
+a tap on each chip,
+a finger that drags the rail sideways and the page up,
+and no chip drawn while the filters stand in the list's place;
+and on paper,
+at the widths of three sheets,
+every chip whole under the row's three things,
+in as many lines as they take,
+with none cut off or faded,
+after a rail that was moved to its end,
+no room taken with nothing set,
+and on a sheet 483px wide and on one 420px wide the longest chip there is with its words whole inside it,
+in English and in Ukrainian.
+`e2e/filter-heads.spec.ts` holds the heads of the filters' groups (the same section):
+the head of "Food cost" with no picture,
+its name once,
+in words that begin at the head's left edge as those of a head that never had a picture do,
+as tall as such a head,
+and its group named by it;
+every group's heading by its words,
+with the game's symbol before "Eggs",
+"Points" and "Wingspan",
+drawn,
+before the word on the word's line and kept from a screen reader,
+and no picture in any other head;
+and each group a section named by its heading.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways;
@@ -3626,13 +3940,16 @@ links with a text,
 with filters and with a language;
 a language that is offered,
 in its own words and in English;
-no line for a browser set to English,
-for a language that is only listed,
-and on the build as it is;
+no line for a browser set to English and for a language that is only listed;
+on the build as it is,
+in a test for every language of the list,
+what `test/languages-today.json` says a first visit gets in it (the language by itself with its line, the English site with the line that offers the language, or the English site and no line);
 every part beside the line taking its own presses on a first visit at three sizes;
 and the list going up by the line and no further when the line goes,
+which from 1080px of window is the line and the 20px the list keeps under it,
 in a window from 850px wide.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+Its list of 72 is made of the twelve languages the site had when the picker was built, as they were listed then, and sixty more, so it is the same list whatever the site's own holds.
 `e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
 with a list of its own in which German has shipped,
 brought the same way,
@@ -3651,13 +3968,43 @@ which is English again;
 a card's address with filters alone and with a search text;
 a choice that is kept and a language the address names on every kind of page;
 a language that is offered;
-the build as it is;
+the build as it is,
+in a test for the first language of the list that a first visit is shown,
+for the first that is offered and for the first that is only listed,
+as `test/languages-today.json` says,
+each English off the list and on the list what a first visit to the list gets;
 the line and everything beside it taking their own presses on a first visit at three sizes,
 and the picker's button its own in the filters once they are open.
 The rules question page is one of those pages only while the site has it (see "The rules question page"):
 without it the tests go over the other pages,
 and one holds a first visit at the address the page had to being a first visit to the list,
 in German with its line.
+`e2e/languages-today.ts` hands the browser tests `test/languages-today.json` and the list of languages:
+a test of the build as it is is made for each language from what the file says of it,
+so that a language that changes its state changes no browser test.
+`e2e/workbook-only.ts` gives a language file of the build as the language's workbook alone has it,
+without the texts the file marks as a machine's,
+other people's or another card's (see "The languages today").
+The tests that show what the site does with a text a language lacks take German and read its file through that,
+so they hold whatever a translation run has added to German:
+`e2e/first-visit.spec.ts`,
+`e2e/english-in-parts.spec.ts`,
+`e2e/daily-languages.spec.ts`,
+`e2e/languages.spec.ts`,
+which takes Turkish that way too,
+and every language file that `e2e/made-up-languages.ts` answers.
+So do the tests that use a language for something else than its translation (`workbooksAlone()` of that file):
+the address that carries a language in `e2e/view-address.spec.ts`,
+`e2e/sentence-search.spec.ts` and `e2e/fan-art-filter.spec.ts`,
+the card links of the rules question page in `e2e/rules-question.spec.ts`,
+the card around the made-up words of `e2e/room-on-a-bonus-card.spec.ts`,
+the language that is picked for its code in `e2e/count-controls.spec.ts`,
+and the language a visitor comes back with in `e2e/returning-visitor.spec.ts`.
+**A test of the build as it is reads the words it expects from the build's language file**,
+and finds a control whose name follows the language by its place:
+the search field is `searchBox` of `e2e/fixtures.ts`,
+which names no language's label,
+and `e2e/keyboard-and-names.spec.ts` holds its English name.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -3670,6 +4017,61 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/new-version.spec.ts` holds how a new version reaches a visitor on the build (see "How a new version reaches a visitor"),
+with the worker let in,
+a host of its own for each story and a second and a third version made from the suite's one build (`e2e/two-versions.ts`);
+each story counts the loads of its page and says how many there have to be:
+the site opened anew after a new version was published,
+and one plain refresh,
+each showing the new version by one load of the page's own,
+with the mark in the tab's storage and nothing else;
+a tab that is left open,
+which asks nothing before its time and has loaded itself anew once after it;
+a tab that comes back to the front,
+which asks at most once a minute;
+every open tab taking the version when one has asked,
+a tab that says it is hidden too;
+the list far down a search with three filters at the same address,
+with the same cards drawn and the first card in view within 4px of where it stood,
+and the tab's note as it was written before the load,
+which holds neither the address nor a word of it;
+a card's page that is open,
+the same card at the place its reader was;
+Birdle,
+the same day with the same guesses;
+a host that has another version at every look,
+where the page loads itself anew once and no second time within five minutes,
+once more at its next asking after them,
+and not again in the minutes after that;
+a load that did not bring the new version,
+which is not made again;
+a version said again,
+and a third version within five minutes,
+which waits for the visitor's refresh;
+a worker that cannot recover,
+one load by itself,
+then the site without the worker,
+and never a third;
+typing in the search field,
+where every letter that was typed before the load stands in the field and in the address after it,
+the field has the keyboard again with the caret after the letters,
+and the tab's note as it was written holds none of them;
+letters that an input method is still putting together,
+which are in the address before the load;
+a visit without a connection before a new version was taken and after;
+the stamp as the last line of the foot,
+on one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and with the worker blocked,
+no request for a manifest,
+no load and nothing kept.
+`e2e/two-versions.ts` is that tool:
+a second version of a build as the files a change of the site changes,
+and a host that answers as Pages is known to,
+changes from one version to the next at a moment the test chooses,
+writes down every request,
+can hold an answer back and can stop answering.
 `e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
 at 390px wide in windows 568,
 667,
@@ -3714,8 +4116,7 @@ a rulings file with a tag that is opened and not closed,
 whose ruling stays English with nothing of the tag on the page;
 and,
 on the build as it is,
-that a language asks for a rulings file exactly when its language file says that it has one,
-which today is no language.
+that a language asks for a rulings file exactly when its language file says that it has one.
 It also holds "English original" and the note of a translated ruling in the four places (see "English original" under a translated ruling):
 the button under each ruling that is shown in translation and under no other,
 the English text it opens and the next ruling's staying closed,
@@ -3757,8 +4158,14 @@ on the page as the browser leaves it and on a page that stands with the mark hal
 the open box closing when the page is scrolled until its mark is under the page's bar,
 and "Back" leaving the card after it;
 no mark on a card that is printed throughout,
-none on a tile,
-and none on the build as it is;
+none on a tile;
+on the build as it is,
+in a test for every language of the list,
+no mark and no footer sentence in a language whose files are its workbook's,
+and in a language whose files hold a machine's texts the mark on a bird's page and in a bonus card's dialog,
+with a row for each text the file names,
+the footer's sentence,
+and no mark on a card that is printed throughout;
 "Show the English text" on a bird's page and in a bonus card's dialog;
 the keyboard,
 the mouse and a finger in both;
@@ -4115,6 +4522,10 @@ in Polish and Ukrainian too),
 `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
 that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
 and that no other language downloads the two files that see to it,
+`e2e/greek-letters.spec.ts` checks that in Greek every Greek letter of the site's texts is drawn from a file the site served,
+in each family a card sets a text in and in each weight and style the site asks for,
+that no text of a bird's page and of a bonus card's dialog is left to a font of the device,
+and that a page in English asks for no Greek file,
 `e2e/script-fonts.spec.ts` checks the fonts of other scripts (an English visit asks for the font files it asked for before there was one,
 on the list and on a card's page;
 the open picker,
@@ -4191,7 +4602,7 @@ npm run preview   # then http://localhost:8080/wingsearch/
 
 **Visual comparison.**
 On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
-which screenshots fourteen fixed views in both,
+which screenshots a fixed list of views in both,
 in the same browser,
 and prints the changed-pixel share per view in the job summary,
 with side-by-side images in the `visual-diff` artifact.
@@ -4401,6 +4812,7 @@ which no run of the workflow had timed when it was reckoned.
 The two runs of 11 Dec 2026 that were read (below) ran that list: the slowest shard's job took 6 min 33 s on the pull request's checks and 7 min 28 s on the push.
 With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 655 birds it is about a fiftieth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 665 birds it is less than a hundredth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -4443,6 +4855,7 @@ less than the 20 and a half with 568:
 the two were not measured under the same load,
 and no run of the workflow has timed the job with 630.
 With 655 birds one machine took 16 minutes over the file on 13 Dec 2026, and no run of the workflow has timed the job with 655.
+With 665 birds one machine took 22 minutes over the file on 13 Dec 2026, and 16 before the tools' tests for three more kinds of page came; no run of the workflow has timed the job with 665.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -4744,7 +5157,11 @@ and the file's note says so;
 one entry was changed with the index,
 `fr:œuf`,
 when `œ` became a letter to it),
-and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall.
+and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall,
+in any language:
+the spec holds the misspellings of each language's names to floors of their own (`FLOORS`),
+because a language's figures follow from its own file,
+which gains names when a translation run goes through the language.
 An exact name match (an English name on a translated site) is shown without the note.
 
 Pagination is manual: `SLICE_WINDOW = 18`.
@@ -5082,6 +5499,9 @@ A click from the keyboard or a screen reader has no press before it and gets the
 The chips stand above the list and across its column, under the row with the count of cards (see "The band, the search row and the filters' frame").
 The form draws them in the box that holds everything above the list (`.below-panel`, the first thing of the form's `section.results`), and the list follows that box in the flow.
 So the first row of cards starts lower by what the chips take, however many lines that is, and goes up again when the sentence is deleted.
+From 1080px of window it starts lower by 20px more:
+the list keeps no room above its first row there while nothing stands above it,
+and its 20px under the chips (see "The band, the search row and the filters' frame").
 Until December 2026 the chips stood in the room that the filter panel kept free under itself,
 with the row of links to Birdle and to the rules question page in that room's foot,
 so that the cards did not move when chips appeared.
@@ -5117,7 +5537,8 @@ it also holds the row beside the open filters in a window from 1080px and out of
 the first door of the band after "Cards" to its own presses with sixteen chips too,
 and,
 when the first chip appears,
-the doors where they were and the first card lower by the row of chips and no further.
+the doors where they were and the first card lower by the row of chips and no further,
+which from 1080px is the row and the 20px the list keeps under it.
 `e2e/sentence-search.spec.ts` holds the row and the list one under the other, with the filters closed and open, at the two usual sizes and at 900px wide.
 `e2e/filters-in-one-step.spec.ts` hides and shows the filters on a first visit,
 at the three wide sizes and on the German site at 1000×800,
@@ -5144,6 +5565,10 @@ What it does not do:
 a sentence about what a power does is still a text search for its words (0.367 on 42 such queries),
 a vague wish (`good early game birds`) is not understood,
 and German and French sentences are no better than before (0.339 → 0.360 on 30).
+Those are the experiment's figures.
+A frozen list follows a language's file in the commit of a translation run that changes what a query of that language finds as text.
+The figures the spec holds for `before` follow it.
+Since German's and French's runs they are 0.323 for all 228 and 0.351 for German and French.
 `forest or wetland birds` shows the birds of both habitats,
 not of either,
 and `fish or rodent eaters` the birds that eat both:
@@ -5163,6 +5588,13 @@ Photographer — match on the bird's *name*,
 so the flag is per-language data:
 every `i18n/*.json` carries its own `Anatomist`/`Cartographer`/`Historian`/`Photographer` value per bird,
 and `translateBirds` overwrites the English one (absent means the bird stops qualifying).
+That holds for every bird the language file has an entry for, and a flag is a cell of the workbook.
+**A bird that the workbook says nothing of has the English card's four flags in the built file** (`entry()` in `scripts/i18n/build.mjs`):
+before a translation run such a bird had no entry and counted by its English name,
+with a run's texts it has an entry,
+and without the rule it would count for none of the four cards.
+A bird of the workbook has the workbook's flags and no other, and a bird without a text and without a flag of the workbook has no entry, as before.
+`test/i18n-files.test.mjs` holds the rule with a made-up language.
 A language change therefore changes *which birds match a bonus filter*, and a text query means something different against the translated index.
 
 Both handlers used to translate the previous result set card by card,
@@ -5337,7 +5769,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   the corpus follows the cards,
   which every language sorts by its own names,
   and a shared link has to show the same rulings whatever the reader's language.
-  `ruling-finder.spec.ts` asks every fixture question in all eleven languages and requires the English page, and asks about each of the 284 cards by its translated name.
+  `ruling-finder.spec.ts` asks every fixture question in every language of its table and requires the English page, and asks about each of the 284 cards by its translated name.
 - **Tried and left out**,
   each because it moved at most two of 154 forum questions:
   counting card names twice,
@@ -5510,7 +5942,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   The rulings are English in the card data, and the search ranks those English texts in every language.
   A result is drawn through `RulingTexts` like every ruling:
   in a language that has a translation of it,
-  which none has yet,
+  which a language has once a translation run has gone through it (see "The languages today"),
   it is shown in that language,
   and otherwise it says that it is English (see "The translation memory, and the files built from it").
   The three example questions are questions to those rulings and are asked as written,
@@ -5548,11 +5980,11 @@ So every ruling, in every place the site shows one, has a small mark after its s
   The words are `NOTE_WORDS` in `ruling-note-words.ts`,
   rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them),
   read through `words()` because a card's page can be drawn before its language file is there.
-  None of the rows the note brought is translated.
+  No workbook has a translation of the rows the note brought.
   `Source`,
   the word before a document's name,
-  is an older row that the plates' credit reads too and that eight languages have translated,
-  so in German such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
+  is an older row that the plates' credit reads too and that eight workbooks have translated,
+  so with the texts of the German workbook alone such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
   **That the texts older than the pipeline are the site's own wording is not something the repository shows**:
   the file arrived whole,
   139 rows,
@@ -5693,7 +6125,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   The sentence is a row of the languages' words (`src/app/language-words.ts`) and not of `NOTE_WORDS`,
   so the template asks for it through `translationLine()` and `translationInEnglish()`:
   `test/ruling-notes.test.mjs` holds every `words()` of the template to the note's own table.
-  A ruling that is shown in English, which is every ruling of the site today, has neither the sentence nor the button.
+  A ruling that is shown in English has neither the sentence nor the button.
   Under such a ruling's text stands "English original" (see that section).
 - **The box of a translated ruling's note lies over none of that ruling** (`around` of `NoteBox`, `ruled()` in the component).
   The mark stands at the end of the ruling's text and "English original" is the line under it.
@@ -5829,8 +6261,20 @@ There is no compile-time locale build.
   `languageCode()` turns `dk` and `jp` into `da` and `ja` wherever a visitor may bring one,
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
-  `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
+  Brazilian Portuguese was `pt` while the site had one Portuguese,
+  and took `pt-BR` so that the Portuguese of Portugal can stand beside it under a code of its own:
+  `pt` in a link or a cookie is read as `pt-BR` in the same way,
+  and so is a browser that asks for Portuguese without a region or with a region the site has no Portuguese of.
+  Its four files were renamed with the code, so what is said below of a renamed file held for it once more.
+  `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the old codes to staying readable.
   Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, its flag, and nothing in the app.
+  Beside them it has a line in `APP_LANGUAGES` of `scripts/species/species-links.py`,
+  with which `--from-record <code>` makes its file of species links from what is committed (see "Species mapping"),
+  a line in `test/languages-today.json`,
+  an import and a line in `src/app/store/i18n.spec.ts`,
+  a row in "The languages today",
+  and its place in the rows of `language-shown-<code>` and of `language-picked-<code>` of the count's table of families,
+  each of which says how many languages the list has and writes their codes out while they are twelve or fewer (see "The count without cookies").
   The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
@@ -5864,8 +6308,10 @@ There is no compile-time locale build.
   The entries are in `Note` now.
   Two of the eleven have the points line their German card prints,
   each read on a German card;
-  the other nine have an empty `VP` and show the English line under their German name and condition,
-  because a line that somebody made up is not a printed one.
+  the other nine have no points line in the workbook,
+  because a line that somebody made up is not a printed one:
+  such a card shows the English line under its German name and condition,
+  or a line that the built file marks as a machine's or as another card's printed line.
   `test/de-asia-bonus-cards.test.mjs` holds the eleven to that and says where the two lines were read,
   and `scripts/transform/de-asia-bonus-cards.py` is how the workbook was changed (a workbook cannot be merged, so it is a script that can be run again).
   The bonus search reads `VP` and not `Note`, so a word that stands only in a card's appendix entry does not find the card.
@@ -5987,7 +6433,7 @@ There is no compile-time locale build.
   `setLanguage` notes on each card which texts the file had (`translated`),
   and the templates ask `[appEnglish]="englishOnly(card, 'Power text')"`.
   A ruling is English unless the language has a translation of it,
-  which none has yet,
+  which a language has once a translation run has gone through it,
   and its element asks `[appEnglish]="rulingTexts.inEnglish(ruling.text)"` (see "The translation memory, and the files built from it").
   Two things cannot carry the mark and are said in English without it:
   a tooltip (Material draws it in a layer of its own that takes a class and nothing else, so it gets the class `words-in-english`, which holds it left to right),
@@ -6030,7 +6476,7 @@ There is no compile-time locale build.
   on what a member of the component that asks the lookup answers,
   whatever the member is called,
   in an element that does not say whether it is English,
-  on a text that has no row in one of the eleven language files,
+  on a text that has no row in one of the language files,
   and on a translation that lost one of its text's places.
   Which members ask the lookup it reads from the component beside the template: a member that uses the field the lookup is injected into, or another such member.
   It holds such an element to saying something of its language, not to saying the right thing; the specs hold that.
@@ -6097,7 +6543,7 @@ There is no compile-time locale build.
   `test/sentence-search-rows.test.mjs` reads the workbooks and the language files and fails on a key that stands twice in an `Other` sheet,
   which a sheet that got those words from two sides would have,
   and on a workbook or a language file that lacks one of the chips' rows.
-  None of the chips' rows is translated in any language today.
+  No workbook has a translation of one of the chips' rows.
 - Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
@@ -6152,7 +6598,7 @@ Two things guard it now:
   `--check` reports drift and exits non-zero; it is idempotent, so a second run is a clean no-op.
   Run it after regenerating card data.
   It is maintainer tooling — like everything in `scripts/`, it never runs in CI.
-- `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the `English name` stored against each id is the name that id actually has in the card data.
+- `src/app/store/i18n.spec.ts` asserts, for every committed language file, that the `English name` stored against each id is the name that id actually has in the card data.
   This is the one thing about these files that no other spec can catch, and it runs in CI, which the script does not.
 
 `English name` is kept in the generated JSON (the builder writes no `Expansion` and no `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
@@ -6173,7 +6619,18 @@ i18n/<code>.xlsx  --import.mjs-->  i18n/tm/<code>.jsonl  --build.mjs-->  src/ass
 `npm run i18n` runs both tools ([scripts/i18n/](scripts/i18n/)); they are plain Node with no package, make no request and call no model.
 The memory has one line for every text, and a line says who wrote it: a printed edition (`official`), people (`community`) or a machine (`machine`).
 That is what the memory is for: the workbooks can only hold printed text and the site's own labels, and a text from anywhere else has no place in them.
-Today every line of the eleven memories is made from a workbook, and no language has a line by a machine.
+A memory that was made from a workbook alone has no other line.
+A language that a translation run has gone through has a machine's lines beside them,
+for the texts its workbook lacks,
+and the first line of its memory names the English the run was made against (`english`).
+"The languages today" says which languages those are.
+**A sentence of the count that was retired after a run was made is taken out of the run's memories by hand**:
+`node scripts/count/retired-lines.mjs` takes the lines of the sentences that `scripts/count/strings.json` lists as retired out of the memories,
+whoever wrote them,
+because the importer takes such a line out only where it was made from a workbook,
+and `test/count.test.mjs` fails on a memory that holds one.
+The same tool takes out the lines of a row that the bird display's script took out of the sheets (`GONE` in `scripts/bird-display/strings.py`), on which `test/bird-display.test.mjs` fails.
+And it takes out the lines of a sentence that the daily puzzle shows no more (`scripts/daily/retired.json`), on which `test/daily-words.test.mjs` fails.
 
 - **The workbook stays the way in for printed text, and the memory follows it.**
   The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
@@ -6194,11 +6651,17 @@ Today every line of the eleven memories is made from a workbook, and no language
   The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own.
   `import.mjs --check` prints for each language how many lines its memory has, how many such texts on how many card fields, and how many lines of a card's own.
   Where a text was typed in for some of the cards that print it and not for the others, the plain line names the cards it was typed for (`on`).
-  **The builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
-  `build.mjs --shared` gives a printed text to every card that prints its English and marks such a field `o`; that would change what today's languages show, and nothing runs it.
+  **In a language whose memory is its workbook's, the builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
+  **In a language that a translation run has gone through, a printed text is given to every card that prints its English**, and such a field is marked `o` on a card it was not typed in for.
+  The run made no line for those cards, because the language has the printed text, and without it they would be English beside cards that print the same words in the language.
+  The builder knows such a language by the first line of its memory, which names the English the run was made against (`sharesPrinted()` in `build.mjs`).
+  `build.mjs --shared` does the same in every language; nothing runs it, and it would change the files of the languages no run has gone through.
 - **A built file says who wrote what is not printed, in a short form.**
   On an entry of `birds` or `bonuses`,
   `m` lists the fields a machine translated and `c` names the people for each field that is theirs (`"c": {"Common name": "Wikidata"}`);
+  `o` lists the fields whose printed text was typed in for another card that prints the same English,
+  which the site reads for nothing:
+  such a text is shown as the printed text it is;
   a row of `other` that a machine translated says `"m": true`.
   A field in none of them is the printed text of that card, and the labels of the site's own pages that the workbook's translators wrote carry no mark either.
   The few points lines whose numbers a script set to the English card's (`i18n/aligned-with-english.json`, see "Internationalization") are the exception:
@@ -6215,7 +6678,7 @@ Today every line of the eleven memories is made from a workbook, and no language
   in this order:
   the printed text that was typed in for the card,
   a line by people,
-  with `--shared` the printed text that was typed in for another card with the same English,
+  where printed texts are shared (above) the printed text that was typed in for another card with the same English,
   a machine's line;
   and of two of one kind the card's own before the plain one.
   An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
@@ -6257,7 +6720,8 @@ no language has one (see "The part's texts in a language").
 **A language's rulings are a memory and a file of their own.**
 The rulings are English in the card data.
 `i18n/tm/<code>.rulings.jsonl` holds a language's translations of them (kinds `ruling`, `ruling.general` and `ruling.heading`), and the builder makes `src/assets/data/rulings/<code>.json` of it.
-No language has one yet, so the folder is not there, and every ruling is shown in English as before.
+A language has one once a translation run has gone through it (see "The languages today"), and the folder is there from the first such language on.
+In every other language each ruling is shown in English, as before.
 
 - **The file holds translations by their English text**: `{"rulings": {"<English text>": {"t": "…", "m": true}}, "headings": {"<English heading>": {…}}}`, with `m` and `c` as in a language file.
   Not by a ruling's id:
@@ -6289,7 +6753,7 @@ No language has one yet, so the folder is not there, and every ruling is shown i
   the parameter `Translated rulings`,
   which the builder writes when the rulings memory builds anything,
   and takes out again when it does not.
-  The site asks for the rulings file of no other language, so in today's eleven no visit makes a request it did not make before.
+  The site asks for the rulings file of no other language, so a visit in a language without one makes no request for it.
 - **A ruling is drawn as the markup it holds, and a link in it is followed** (`applink`, which `ApplinkDirective` also follows to another site).
   The element is drawn with `| safe`,
   and the site has no Content-Security-Policy,
@@ -6327,6 +6791,12 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   The first sheet, "About this file", says in English what the file is, how many of its texts each kind of writer has, that a machine's text may be wrong, and how a correction is sent.
   Then come the sheets of the translators' workbook by their names (Birds, Bonuses, Goals, Other), and Rulings where the language's rulings memory builds any.
   A bird's mark for one of the four bonus cards that go by a bird's name is a row of Birds, a goal's texts are rows though the site reads no goal, and the parameters are settings and no rows.
+  **A mark that a bird has from the English card is no row.**
+  The builder gives a bird that the translators' workbook says nothing of the marks of its English card (see "Why the language handlers re-run the search"):
+  nobody wrote such a mark in the language,
+  no line of the memory holds it,
+  and the builder names no line for it.
+  The maker stops at a mark without a line that is not the English card's own.
   The columns are `Id`, `Card`, `Text`, `English`, `Translation`, `Written by`, `Credit`, `Source`, `Read by a person`, `Note`, `Kind` and `Correction`.
 - **`Written by` is the line of the memory that the builder took.**
   The maker has the builder say which line it took for each text (`lineTaken` in `build.mjs`, which nothing else sets), and stops where a built file's mark and that line say two things.
@@ -6337,11 +6807,15 @@ It is the last step of `build-pages` and of `build-preview`, plain Node with no 
   "written by people",
   which the memory says of the labels of the site's own pages,
   and "machine-made".
-  Today every row says the first or the third: no memory has a line by a machine, or a printed line that is not from a workbook.
+  In a language whose memory is its workbook's every row says the first or the third: such a memory has no line by a machine and no printed line that is not from a workbook.
   `Credit` and `Source` are the line's `by` (with its `licence`) and its `source`, and `Read by a person` is its `read`.
   `Note` says of a line that it is still to be confirmed (`check`),
   that a machine read it a second time (`mcheck`),
   and that a script set its numbers to the English card's (`i18n/aligned-with-english.json`).
+  **The maker builds a language as the builder builds its committed file.**
+  In a language that a translation run has gone through a printed text is given to every card that prints its English (`sharesPrinted()` in `build.mjs`),
+  so such a text is a row on each of those cards,
+  and on a card it was not typed in for the row's `Note` says that it was typed in for another card that prints the same English text.
 - **A text that came with the site's code says so in its `Note`.**
   Two records hold translations that a script writes into the empty cells of the translators' workbooks when a text of the interface is new:
   `scripts/count/strings.json` and `scripts/plates/strings.json` (`BROUGHT` in `sheets.mjs`).
@@ -6492,7 +6966,7 @@ A visitor who does not read English finds the button in the open filters, as the
   The flags are the panel's only pictures.
   **Without a connection the flags are there**:
   `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
-  so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
+  so each visitor's worker fetches the flags a build ships by itself with every version (about half a kilobyte a flag).
   `test/languages.test.mjs` holds every language of the list to its flag file,
   the picker's template to naming a flag by its language's code,
   `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
@@ -6530,15 +7004,11 @@ the browser's languages and the choice;
   `test/languages.test.mjs` fails on a language that would be offered and has no `offer`.
 - **A language that is only listed is neither.**
   It is in the picker, tagged "partly translated", and the site never picks it.
-- **Today English is the one language that has shipped.**
-  The other eleven are `listed`,
-  ten of them with the publisher of their printed edition recorded,
-  so no first visit is shown or offered another language and no visitor sees the line:
-  a browser set to German gets the English site,
-  as before.
+- **What each language is today is written in one place** (see "The languages today").
   `test/languages.test.mjs` holds that state by name, and it changes one language at a time, with the list.
 - **Which language a browser asks for** is `ofBrowser()`:
   a tag is matched whole and then by its first part,
+  a first part that is a code a language used to have (`formerly`) is that language,
   Chinese by its script or its region (Taiwan, Hong Kong and Macao write the traditional script),
   and Norwegian Bokmål and `no` are one.
   The site goes by the first of the browser's languages that it has whole, and English is one of those: a browser that asks for English before German is shown English and no line.
@@ -6550,7 +7020,7 @@ the browser's languages and the choice;
   a choice they keep,
   a pick in this page view,
   or an address that named the language when the page opened.
-  The line is in the flow at every width: the list moves up by it when it goes.
+  The line is in the flow at every width: the list moves up by it when it goes, and from 1080px of window by the 20px it kept under the line.
 - **A page view that opens off the list is English until the list is seen.**
   The line and the picker stand in the list's form: the line above the list, and the picker among the filters, which a visitor in a narrow window opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
@@ -6591,11 +7061,304 @@ the browser's languages and the choice;
   A link that names a language is shown in it, with no line, and changes nothing that is kept.
 - **The count without cookies is never handed an address.**
 
+### The languages today
+
+What each language of the list is today is written in one file, `test/languages-today.json`, and the tests of today's state read it there.
+A language's line says what a first visit gets whose browser asks for the language (`firstVisit`):
+the site in that language with the line that says so (`shown`),
+the English site with the line that offers the language (`offered`),
+or the English site and no line (`english`).
+It says whether the language's built files hold a text that a machine translated (`machineTexts`).
+And it names the letters of the language's texts that a text family of the site has no glyph for, where there are any (`noGlyph`).
+Where a language is only listed although its count of English card texts would make it shipped,
+the line says why (`heldBack`):
+the cards on which one of its texts leaves its box or is cut,
+as they were measured when its texts came in.
+Such a language keeps what stands behind it in the list, its edition or the sentence that offers it.
+**When those cards are whole, `heldBack` goes and the language's state follows its count**, in its line of the list, its line of that file and its row below.
+**A language's count is how many of its card texts are shown in English, and a language is shipped where that is at most 2 in 100.**
+A card text is a text of a card that is not its name and whose English text has a word, and it is shown in English where the language's built file has no text for it.
+A change of an English card text takes a translation run's line of that text out of the built file until the text is translated again,
+and a card text that is new in English has no line of a run until it is translated,
+so a language whose texts a run brought can come to stand past that line.
+Its line then says how many of how many card texts are shown in English, and which they are (`englishTexts`), and the language is only listed, with what stands behind it in the list kept.
+Where its cards hold it back as well, its line keeps its `heldBack`.
+**A language whose every card text is a machine's is not shown by itself** (answered on 13 December 2026).
+Where the list has an edition for such a language, its count alone would show it by itself on the day a translation run has brought every card text.
+So its line says that it stays only listed until a person has read its texts (`untilRead`), and that holds whatever its count is.
+When a person has read them, the list names the reader (`read`), `untilRead` goes, and the language's state follows its count.
+`test/languages.test.mjs` holds the line to the built file and to the list:
+it fails on a language whose every card text is a machine's and that is shown by itself while the list names no reader of its texts,
+on such a language with an edition in the list whose line does not say `untilRead`,
+on an `untilRead` of a language whose built file has a card text that is not a machine's,
+and on an `untilRead` of a language whose reader the list names.
+**A language that is only listed although its count would make it shipped says why**, and the same test fails on one that does not.
+The reason is the cards that hold it back (`heldBack`),
+that it waits for a reader (`untilRead`),
+or that the list has nothing behind it:
+neither an edition nor a reader nor a sentence that offers it,
+so that it cannot be offered.
+`test/languages.test.mjs` holds the two numbers to the built file:
+when the texts have a translation again and at most 2 in 100 are left,
+it fails and says that `englishTexts` can go,
+and the language's state then follows its count.
+It also fails on a language with a machine's texts that is past the line and does not say so: that is how a change of English card texts that takes a shipped language past the line is noticed.
+`test/languages.test.mjs` holds the list of languages and the built files to the file, `test/fonts.test.mjs` the letters, and the Karma specs and the browser tests of today's state are made from it.
+**A language that changes its state changes its line of the list, its line of that file and its row below, and no line of a test.**
+What a language's own commit changes beside them is its place in the tests:
+its import in `src/app/store/i18n.spec.ts`,
+and what the search specs hold of its own file (its floors in `typo-search.spec.ts`,
+its queries in `cards-search.spec.ts` and in the two frozen files of results,
+its number in `ruling-finder.spec.ts`).
+A language's files hold a machine's texts once a translation run has gone through it (see "The translation memory, and the files built from it"):
+its cards then carry the mark of the note on texts that are not printed,
+its footer has the sentence about them,
+and it has a rulings file.
+**Where this guide says of a row or a text that no workbook has it,
+a language whose files are its workbook's shows it in English,
+and a language that a translation run has gone through shows the machine's line of it**,
+unless the row came to the sheets after the run was made.
+English has shipped and is the language the site is written in.
+The other languages, in the order of the list:
+
+- German (`de`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
+- Danish (`da`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate.
+- Spanish (`es`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the names of Black Robin (card 523),
+  Red-Crowned Parakeet (card 536) and Shore Plover (card 538),
+  with the bonus cards' symbols that Spanish prints after a name,
+  take two lines over the cards' native names and leave their name plates.
+- French (`fr`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the names of Long-Tailed Cuckoo (card 527),
+  New Zealand Falcon (card 531),
+  New Zealand Scaup (card 533) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates.
+- Japanese (`ja`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold what its workbook has and nothing else.
+- Lithuanian (`lt`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the names of Fernbird (card 525),
+  New Zealand Dabchick (card 529),
+  New Zealand Falcon (card 531),
+  New Zealand Scaup (card 533),
+  Paradise Shelduck (card 535),
+  Red-Crowned Parakeet (card 536) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates.
+- Dutch (`nl`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
+- Polish (`pl`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate.
+- Brazilian Portuguese (`pt-BR`, which was `pt` while the site had one Portuguese):
+  shipped,
+  with no printed edition and no reader recorded,
+  so a browser that asks for it,
+  or for Portuguese without a region,
+  gets the English site with the line that offers the language,
+  in Portuguese;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+- Turkish (`tr`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  Every one of its card texts is a machine's: its workbook has birds' names of the printed edition and no card text.
+  So it stays only listed until a person has read its texts (`untilRead`), also once its count is within 2 in 100 again.
+- Ukrainian (`uk`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the flavour text of Greater Snow Goose (card 481) is cut at the lower edge of the card's tile on a phone,
+  and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
+  One letter of its texts, ґ, has no glyph in Jost and is drawn by a font of the device.
+- Czech (`cs`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the name of Fernbird (card 525) takes two lines over the card's native name and leaves the name plate.
+- Finnish (`fi`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Hungarian (`hu`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate.
+- Italian (`it`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- European Portuguese (`pt-PT`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`),
+  since appendix entries were reworded or added in English after its texts were made,
+  and it is held back as well:
+  the flavour text of Black Rosy Finch (card 576) is cut at the lower edge of the card's tile on a phone.
+- Serbian (`sr`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Swedish (`sv`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Estonian (`et`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Indonesian (`id`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Latvian (`lv`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Norwegian Bokmål (`nb`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Romanian (`ro`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+- Bulgarian (`bg`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well: the flavour texts of Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone.
+- Greek (`el`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  More than 2 in 100 of its card texts are shown in English as well (`englishTexts`): the appendix entries that were reworded or added in English after its texts were made.
+  It is held back as well: the flavour text of Tree Pipit (card 521) is cut at the lower edge of the card's tile on a phone.
+  Its letters in Jost, Pangolin and Cardenio Modern are drawn by Open Sans' Greek files (see "Fonts are files of the site").
+
 ### The note on a card's texts that are not printed
 
 A language file says of each text that is not a printed edition's who wrote it (`m`, `c`; see "The translation memory, and the files built from it").
 A card's own view tells the reader: one mark, and a box that names each such text ([src/app/translation-note/](src/app/translation-note/)).
-No language file of the site has such a text today, so no card of today's eleven languages has the mark; `i18n.spec.ts` holds each language file to that.
+A language whose files hold a machine's texts has such texts and its cards the mark, and a language whose files are its workbook's has none (see "The languages today").
+`i18n.spec.ts` holds each language file to what `test/languages-today.json` says of its language.
 
 - **`setLanguage` carries the marks onto the card**:
   `m`,
@@ -6728,6 +7491,13 @@ No language file of the site has such a text today, so no card of today's eleven
   the line let the button's two lines reach 5px out of it above and below at 850 and 900px.
   So the line does not shrink (`flex-shrink: 0`), and the rule stays for a line whose button takes two lines again.
   The page's parts each name the site's face themselves, so the note's stylesheet has one variable for the face of its box and of this line.
+  **The button has the class `sheet`, and so has the sheet of a card's page.**
+  So `.card-page .sheet` is one element on the page of a card that is printed throughout, and two on the page of a card with a text that is not printed.
+  A browser test that means the page's sheet on such a card asks for `.card-page article.sheet`.
+  `e2e/map-two-views.spec.ts` and `e2e/bird-side.spec.ts` do, because each opens a bird's page in every language of the site.
+  **A bare `.sheet` asked of the document is not the page's sheet either.**
+  In a language with a machine's text the footer has the button as well, and the footer stands before a card's page in the document.
+  The look at the part's layout that `e2e/bird-side.spec.ts` and `e2e/bird-texts.spec.ts` share (`e2e/part-layout.ts`) measures against the page's sheet, so it asks for the article too.
 - **The footer has a sentence,
   in a language that has a machine's text and in no other** (`app-translation-footer`, `hasMachineText` in `machine-texts.ts`):
   "Card names and texts come from the printed edition where one exists.
@@ -6737,7 +7507,7 @@ No language file of the site has such a text today, so no card of today's eleven
   Material hides an icon from a screen reader unless it is told otherwise, so this one says `aria-hidden="false"`: without it the sentence was read with a hole in it.
   Beside the sentence is the button to the form with the language alone filled in.
   Under the sentence, on a line of its own, is the button to the language's workbook: the sentence keeps its one button.
-  In English and in today's eleven languages the footer is as it was.
+  In English and in a language whose files are its workbook's the footer is as it was.
 
 ### The form for a better translation
 
@@ -6792,7 +7562,7 @@ So under every ruling that is shown in translation there is a line that can be p
   It is a line of text and has no icon.
   Below 600px and on a coarse pointer it is 44px high.
 - **The four places that draw a ruling have it**, under the ruling's text and its marks: `@if (!rulingTexts.inEnglish(ruling.text)) { <app-ruling-original [text]="ruling.text"> }`.
-  A ruling that is shown in English has no such element at all, which is every ruling of the site today.
+  A ruling that is shown in English has no such element at all.
   `test/i18n-files.test.mjs` holds each of the four templates to having it once for every ruling's text it draws.
   **A new place that shows a ruling's text puts it under the text**, as it puts the note beside it.
 - The note beside such a ruling says that the text is a translation, and by whom (see "The note beside a ruling").
@@ -7709,6 +8479,24 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
   and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
+  **No part of the card is laid out against the box that holds the card and the lines under it.**
+  A part of a bird's card that is taken out of the flow,
+  the Swift Start marker in the card's lower left corner and the wingspan's symbol,
+  is laid out against the card's own box (`.content-wrapper` in `bird-card.component.scss`, a positioned box for that),
+  wherever the card is drawn.
+  Until 13 December 2026 no box of the card above those two parts was a positioned one, and such a part was laid out against a box of whatever draws the card.
+  On a card's page that box is `.card-wrapper`, which the library's own rule for a card makes a positioned box.
+  So the marker stood at the wrapper's foot,
+  under the card and on the links to the species,
+  a twentieth of the wrapper's height high:
+  74px under the card's foot at 1280x800 and at 390x844,
+  where it lay on 36px² of the first link,
+  and 106 and 126px under it on the page of a card that carries the sign.
+  It stands in the card's corner now,
+  a twentieth of the card high,
+  as in the list (31.2px on a card 624px high, where it was 34.9px, and 24.6px on a phone 390px wide, where it was 28.3px),
+  and the wingspan's symbol stands where it stood.
+  `e2e/swift-marker.spec.ts` holds it.
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
   on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived,
@@ -7718,7 +8506,10 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   15.5px at 860px,
   where the card beside the rest is at its narrowest,
   the stylesheet's 15 or 16px wherever the line fits,
-  and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
+  and 11px for the longest line there is with the English label (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
+  A language whose own label for the English article is longer has that line set smaller on the narrowest cards,
+  never under the 9px at which the fit stops:
+  `e2e/card-page.spec.ts` names each such language with the size (`SMALLER`) and holds every language's longest line at 320 and at 761px.
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
   one bird has none,
   the Rufous-Naped Wren,
@@ -7746,7 +8537,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 640 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 649 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -7909,8 +8700,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 655 birds it is 28.7 kB,
-  and the first load is 1.0 kB more than it was at 630 birds (0.3 kB gzipped),
+  at 665 birds it is 29.2 kB,
+  and the first load is 0.4 kB more than it was at 655 birds (0.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -7971,7 +8762,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the workbooks are binary and do not merge,
   so after a merge that brings other rows take the other side's workbooks and language files and run it once more).
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
-  None is translated today.
+  No workbook has one translated.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
   The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
   A page's own texts, its titles among them, are no rows.
@@ -8134,7 +8925,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 655 birds of 13 December 2026,
+  For all 665 birds of 13 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -8144,7 +8935,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 655 birds as with 630: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 665 birds as with 655: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -8401,7 +9192,11 @@ On the English site nothing is different: the part's files are the same byte for
   are drawn by Jost and its two `ukrainian` files in a statement and by Amatic SC in a heading;
   `ґ` alone is no letter of Jost's files and is drawn by Open Sans,
   in another shape among its neighbours.
-  **Greek is not on the list**: a statement's Greek letters are drawn by Open Sans, and a heading's by a font of the visitor's device, because neither face for headings has them.
+  **Greek is on the list**: a statement's Greek letters and a heading's are drawn by Open Sans' Greek file, of which Jost and Cardenio Modern each have a face (see "Fonts are files of the site").
+  Every alphabet of the made-up texts is then on the list,
+  so the test's look is held to a script that no face of the site has:
+  two words in Armenian letters (`NO_FACE`),
+  which stand in no made-up text and which a font of the device has to draw.
   `e2e/bird-texts.spec.ts` asks the browser which face drew each letter of the made-up texts,
   fails on a letter of a listed alphabet that the device draws,
   and fails as well when the site's faces have come to draw an alphabet that is not listed,
@@ -8448,15 +9243,15 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-640 of them are birds that have the part "The bird":
-the page of 639 has the frame in the Range section,
+649 of them are birds that have the part "The bird":
+the page of 648 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and one,
 whose Range draws no map,
 ends its part with the map alone.
-The other 87 have no part, and their page ends with the map alone.
+The other 78 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
-15 of the 20 have the part: 14 show their range map alone, as before, and one shows no map; the pages of the other 5 are what they were.
+16 of the 20 have the part: 15 show their range map alone, as before, and one shows no map; the pages of the other 4 are what they were.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
 What is here is the tool that writes the request and draws the maps,
 the one way they come in,
@@ -8695,7 +9490,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 655 birds is 10.2 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 665 birds is 10.4 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -9312,9 +10107,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   **The card's box gives it what a tile of the list gives its card** (`.card` in `daily-reveal.component.scss`):
   the shape 28:43,
   a place of its own,
-  against which the card puts its wingspan's symbol,
   and the size and colour of text a card takes from around it where it sets none.
-  Without the last two the symbol stood beside the card and the eggs a few pixels higher than on the list.
+  Without the last two the wingspan's symbol stood beside the card and the eggs a few pixels higher than on the list.
+  The symbol stood there because the card placed it against the nearest positioned box around itself, which it did until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the reveal as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the reveal's box is a positioned box still.
   Below 700px the card is 60% of the screen wide and at most 250px (192px at 320px, 234px at 390px), and from 700px it is 280px, beside the words.
   Its height comes from its width alone, so nothing under it moves while its picture, its symbols and its fonts arrive.
   `e2e/daily-reveal.spec.ts` lays it over the list's card of the same bird at the same size and holds every part to its place, to half a pixel.
@@ -9345,8 +10143,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The sheets' sentence is about a game and does not name them: the part "What is counted" of the README does, which the footer's line about the count leads to.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
-  none is translated yet,
-  so every language shows English there,
+  no workbook has one translated,
+  so a language whose files are its workbook's shows English there,
   **and each says that it is English** (`lang="en" dir="ltr"`),
   as English does everywhere else on the site (see "Internationalization").
   A template writes `{{ w(words.heading) }}` and puts `[appEnglish]="w.english(words.heading)"` on the same element;
@@ -9423,6 +10221,13 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   A failed fetch shows no links and is retried by the next dialog.
 - **Keyed by `Scientific name`, not `id`,** because ids are positional (see below).
   A card whose scientific name changes loses its links until `scripts/species/species-links.py` is re-run, and `test/species-links.test.mjs` fails until it is.
+- **A language's file is what the committed record gives.**
+  `python3 -I scripts/species/species-links.py --from-record <code>` makes it from the three files beside the script (the matches, Wikidata's titles and the guide's pages),
+  reads no taxonomy and makes no request,
+  and `--check` writes nothing.
+  So a language that joins the site has its file once it has a line in the script's `APP_LANGUAGES`, which names the Wikipedia the language reads.
+  Where the committed titles have none of that Wikipedia, every bird's article is the English one, labelled as English, until `wikidata.json` is refreshed with the edition in the script's `WIKIS`.
+  `test/species-links.test.mjs` holds every language's file to that rule, byte for byte, and writes the rule a second time for a machine without Python.
 - The language comes from `AppState.language`, which `setLanguage`/`resetLanguage` set; it exists only for this.
   The two UI strings are in the `Other` sheet.
 - **A split species is the trap.**
@@ -9510,6 +10315,25 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   Its name is "Search birds and bonus cards", which is also its placeholder, and it is described by the hint under the row, "Name, scientific name or power text."
   (`aria-describedby`).
   While it holds text the pill has a button that clears it, named "Clear", after which the keyboard is in the field.
+  **The field has one outline, its pill's.**
+  The pill has an edge of 3px in the band's edge colour.
+  With the caret in the field the field draws no line of its own:
+  the pill's edge is drawn in the ring's colour,
+  and 2px more of that colour stand inside the edge,
+  as an outline that is drawn inside the pill (`.perch:has(.main-field:focus-visible)` in `filters-frame.scss`).
+  So the edge is 5px where it was 3px,
+  and darker:
+  6.09 to 1 on the band where it was 4.25 to 1,
+  and the 2px it gains are 11.9 to 1 against the pill's fill,
+  which they were (each by the tokens' two colours).
+  It is no glow and no shadow, and no box of the row is another size or stands elsewhere for it.
+  A text field shows the keyboard however the caret came to it, so a pointer's press draws the heavier edge as a key does.
+  Until 13 December 2026 the field drew the look's ring inside its own box, 3px of it, 2px inside, which stood inside the pill's edge as a second line round the words alone.
+  The button that clears the field and the row's button "Filters" keep the look's ring, 3px of it and 2px off.
+  **The two rules stand under `@supports selector(:has(*))`.**
+  A browser without `:has()` (Firefox before 121) cannot be told that the pill holds the caret,
+  so there the field keeps the ring inside its own box and the pill its plain edge,
+  as before (not tried in such a browser).
   **Enter in the field does nothing on a desktop, because the list already follows the typing.**
   Where the main pointer is a finger (`(pointer: coarse)`) the field gives up the focus, which puts an on-screen keyboard away so that the list shows.
   Only the plain Enter does this:
@@ -9542,15 +10366,16 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   by 818px for the field and by 409px for the button,
   from 900px down the list at 1280x800.
   The controls of the filters keep 72px free under themselves in the same way, for the filters' own foot, which stays (below), in the list's place and in the sidebar alike.
-- **The row under the search row** (`.found`) holds three things.
+- **The row under the search row** (`.found`) holds three things, and after them the chips of what is set.
   The button that shows and hides the filters says "Filters" or "Hide filters", with `aria-expanded` and `aria-controls`.
   **The count of cards the list holds is the page's one `h1`**, "{n} cards" or "1 card", told politely to a screen reader when it changes (`aria-live="polite"`, `aria-atomic`).
   The count is the list's birds, hummingbirds and bonus cards; a ruling among them is no card.
   "Reset" is the form's Reset, with the icon font's `filter_alt` after the word, and does and counts what the Reset inside the filters does.
-  What is set stands under the row,
-  at the head of the list's column,
-  and the number of it on the corner of the button that shows the filters (see "The filters: tiles, steps, typed ranges and what is set").
-  The row is as tall and its things as wide with a filter set as without.
+  The number of what is set stands on the corner of the button that shows the filters (see "The filters: tiles, steps, typed ranges and what is set").
+  **The chips of what is set stand in the row, after Reset, in one line whatever their number**: a rail that moves sideways (the same section tells of it).
+  From 700px of window the rail is in the row itself and takes the room that the row's three things leave.
+  In a narrower window no whole chip is sure of room beside the three, so there the rail is one line of its own right under them, as wide as the row, and takes no room while nothing is set.
+  The row's three things are as wide with a filter set as without, Reset never leaves the row, and from 700px the row is as tall.
 - **The filters are a region of the page and no dialog**: an `aside` named "Filters" with that word as its heading (`id="site-filters"`), which nothing holds the Tab key in.
   It is in the page while it is closed too, and not drawn then.
   **Whether the filters are open is kept nowhere**: not in a cookie, not in a store and not in the address.
@@ -9645,6 +10470,18 @@ Birdle's page begins with the same band, with the puzzle under it in the place o
   A press on "Filters" is not needed to see either of them, and in a narrow window they are out of sight only while the filters stand in the list's place.
   **What is added above the list goes into `.below-panel`**, where the form lays one thing under the other, and gets a test of that kind on a first visit.
   The list follows that box as an item of the same column (`.results`), so the margin that the list's grid keeps above its first row lies inside the list's own box (see "The list on the page's ground").
+  **From 1080px of window the list keeps no room above its first row, so the first row of cards begins on the line the filters' box begins on.**
+  It is so with the filters shown and with them hidden, so that hiding or showing them moves no card up or down.
+  The form says it to the list through a custom property,
+  `--above-first-row`,
+  which the list's stylesheet reads for its grid's margin and for where its fill begins,
+  and which is 20px where nothing sets it.
+  **While something stands above the list,
+  the list keeps its 20px under it at every width**:
+  the form's rule is on a `.below-panel` that holds neither the chips of a search read as a sentence nor a first visit's line (`:has()`),
+  because cards that begin right under such a line read as one block with it.
+  The rule begins at the form (`::ng-deep`), because those two are drawn by parts of their own.
+  A browser without `:has()` drops the rule and keeps the 20px at every width (not tried in such a browser).
 - **The order of Tab is the order of the screen**:
   the band's link,
   the doors,
@@ -9781,6 +10618,20 @@ the bonus cards a bird fits,
 the language,
 the expansions and the promo packs.
 Each group is a `section` that its heading names (`aria-labelledby`), and at the heading's end one line says in words what the group has set, or "any" (`span.now`).
+**A heading is the group's name in words,
+and three have a symbol of the game before the word**:
+an egg before "Eggs",
+a feather before "Points" and a pair of wings before "Wingspan",
+each a picture without a letter in it that a screen reader is not told of.
+**A picture that only letters its heading has no place in a head.**
+The head of "Food cost" had one until 13 December 2026,
+the words FOOD COST as a card letters them (`assets/icons/svg/food-cost.svg`),
+before the same words:
+it says its name once now,
+where the heads without a picture have their words,
+and is as tall as they are,
+2.4px lower than it was.
+The file is still the picture of the food cost's chip (`GROUP_PICTURES` in `filter-tiles.ts`).
 After the groups stand the three controls that are no group, each the kind of control it was: the rulings switch, the Fan Art Pack's switch while the site has that filter, and the "Bird display" list.
 Until December 2026 the form was rows of picture buttons, four sliders, a list of expansions and six counts of the list at its head.
 The filters are the ones they were, and the store's rules for them are the ones they were: the same choices give the same list, and an address the site wrote before opens to the list it opened to.
@@ -9863,12 +10714,37 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   A range whose first number is the higher fits no bird, a flightless one neither.
   The letters of one range are one step back in the history, as the letters of a search are; a press on a pill, on the star or on the cross that empties the fields is a step of its own.
 - **What is set is one list** ([src/app/search/what-is-set.ts](src/app/search/what-is-set.ts), `whatIsSet`), made from the form's query, and three things are drawn from it.
-  **A chip for each set filter stands under the row with the count of cards**,
-  at the head of the list's column (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
-  above the list and beside the filters in a wide window,
-  and not drawn,
-  with the list,
-  while the filters stand in the list's place.
+  **A chip for each set filter stands in the row with the count of cards,
+  after Reset** (`app-filter-chips`, [src/app/search/filter-chips/](src/app/search/filter-chips/)):
+  with the filters shown and with them hidden,
+  and not drawn while the filters stand in the list's place,
+  where the head of each group says what is set.
+  **The chips are one line, a rail that moves sideways, and never a second line.**
+  The rail is the chips' own element while it holds a chip (the class `rail`); with nothing set that element draws no box.
+  From 700px of window it stands in the row, right of Reset, and in a narrower window in a line of its own right under the row (see "The band, the search row and the filters' frame").
+  Where the chips are wider than the rail, the rail scrolls sideways and draws no scroll bar.
+  A finger drags it.
+  The wheel over it moves it while more chips stand that way, and is the page's once the rail is at that end: the component cancels the wheel's event only when the rail moved (`onWheel()`).
+  A chip that takes the keyboard is brought whole into view, clear of an end that fades (`reveal()`).
+  **An end of the rail fades to nothing, over 24px, exactly while more chips stand beyond it.**
+  The component says which end (the classes `more-before` and `more-after`, from where the rail stands), and the stylesheet lays a mask over that end.
+  A chip is no wider than the rail shows whole between two faded ends: longer words end in an ellipsis, and the chip's name for a screen reader has them whole.
+  A box that scrolls cuts off what is drawn outside it.
+  So the rail is larger than its chips by their ring,
+  6px on every side,
+  and takes that much less room (a margin of -6px):
+  a chip's ring is whole,
+  and a chip stands where it would stand without the rail.
+  Nothing counts the chips that are out of view and nothing folds them away: the row has no "+N" and no button for more.
+  **On paper the chips are no rail** (`@media print` in the chips' stylesheet).
+  The row's rule that puts the rail into the row is for a screen alone (`@media screen` in `filters-frame.scss`): a rule for paper there took that stylesheet past the size at which the build warns.
+  A sheet cannot be moved sideways, and a rail that is printed shows the chips that fit one line and cuts the rest.
+  So on paper the chips stand under the row's three things, as wide as the row, in as many lines as they take: each chip whole, with its words whole, and no end faded.
+  A chip is no wider than the row there, and words that are longer than the row wrap inside their chip, as they did before there was a rail: none ends in an ellipsis.
+  That was tried at widths of sheet from 420 to 1123px.
+  **The rules for paper stand last in the chips' stylesheet**: each weighs what the screen's rule for the same thing weighs, and of two such rules the later one holds.
+  Written before the screen's rule, the paper's rule for a chip's width never took effect, and on a sheet narrower than A5 the longest chips ended in an ellipsis.
+  The first row of cards begins under the last line of them.
   A press on a chip takes its filter off, and the keyboard goes to the chip that then stands in its place, to the last one, or with none left to the button that shows the filters.
   A range is one chip, the flightless birds alone are one, a set of steps is one, the way the beak points is one, and each chosen bonus card is one.
   The beak's chip stands exactly while the beak's group is not "both", and its press does what a press on the tile that is on does.
@@ -9888,14 +10764,26 @@ Two things are new: a number of the eggs or of the food cost is pressed by itsel
   It is one line whatever is set, and ends in an ellipsis where the head has no room for all of it.
   **The number on the two buttons that show the filters** is the number of chips, said to a screen reader as "3 set"; it is not drawn while nothing is set.
   It stands on the button's corner and takes no room of the row.
-  **A filter that is set moves nothing that a visitor is pressing.**
-  The chips stand in the list's column, so however many lines they take, the list starts lower and the filters beside it stand where they stood.
+  **A filter that is set moves nothing that a visitor is pressing, and from 700px of window it moves nothing at all.**
+  The chips are one line of the row.
+  So with one filter set and with twelve the row is as tall, the filters beside the list stand where they stood, and the first row of cards begins where it began.
+  In a narrower window the first filter that is set brings the rail's line under the row,
+  52px,
+  and the next ones bring nothing;
+  a tile is pressed there while the filters stand in the list's place,
+  where the chips are not drawn,
+  so that line moves no tile.
   The row with the count is as it is without a number, and a group's head is as tall with five values named as with none.
-  While the chips stood in the row,
-  the sixth chip took the row to a second line at 1280px and every tile stood 50px lower under the pointer;
-  while the number stood in the button's own line,
-  the first filter did the same on a phone 320px wide;
-  and a head that named three power colours was a line taller than one that named two.
+  The chips stood in the row once before, in as many lines as they took: the sixth chip took the row to a second line at 1280px and every tile stood 50px lower under the pointer.
+  They then stood under the row,
+  at the head of the list's column,
+  until 13 December 2026,
+  in as many lines as they took there:
+  with eight chips the first row of cards began 106px lower than with none at 1280px,
+  under two lines of them,
+  and 306px lower on a phone 390px wide,
+  under six.
+  While the number stood in the button's own line, the first filter did the same on a phone 320px wide; and a head that named three power colours was a line taller than one that named two.
 - **Reset takes everything off but the expansions and the promo packs**, as it always did, and the line under "Expansions" says so.
 - **The address says a set of steps and the flightless birds the least new way** (see "View in the address").
   A whole run of steps is written as the range it always was (`eggs=2-4`), and any other set as its numbers (`eggs=0,2,5`).
@@ -10028,9 +10916,8 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   the cross in the bonus cards field,
   inside the cross's circle,
   the cross of a chosen bonus card and the chip of such a card.
-  The search field,
-  the button that clears it and the buttons of the row under the search row are the frame's and show the same ring,
-  the field's inside its pill (see "The band, the search row and the filters' frame").
+  The button that clears the search field and the buttons of the row under the search row are the frame's and show the same ring.
+  The search field shows the keyboard on its pill, whose edge is heavier and darker while the caret is in the field, and draws no ring of its own (see "The band, the search row and the filters' frame").
   A field of a typed range shows the ring on its box.
   **The two fields of Material's,
   the bonus cards field and the "Bird display" list,
@@ -10106,6 +10993,159 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   and no test of the file names how many controls there are,
   so a build with the flag set is held to its own panel by the same tests.
 
+### The suggestions of the bonus cards field
+
+The bonus cards field of the filters opens a list of the bonus cards that are not chosen yet,
+a row a card,
+and a press or Enter on a row chooses its card ([src/app/bonus-card-option/](src/app/bonus-card-option/)).
+**A row is its card, whole, from the top: the name, what the card asks for, every step of its scoring, its note.**
+Each has the row's whole width, and a row is as tall as the four are: no rule gives a row a height.
+Until December 2026 a row was 128px tall, and 148px in a window narrower than 600px, by a rule of the component and two of `src/styles.scss`, which are gone.
+The card's first numbered step stood in a column at the row's right,
+with its number drawn on its words,
+by a negative margin of the number's own size;
+the card's other steps were not drawn;
+and the note ended where the row did,
+with nothing to say so.
+Measured on that site on 13 Dec 2026,
+in the list of 288px beside the filters:
+the number lay on the words on 56 of the 61 cards,
+at every width,
+46 cards had steps the row did not draw,
+13 of the 23 notes were cut,
+and the words of a step were broken on 37 cards.
+
+- **The name** is in the face of a bonus card's name,
+  in capitals,
+  and **the condition** in the text face with its pictures in its lines;
+  a condition that is a table,
+  which two Automa cards have,
+  is drawn as the table.
+- **The scoring is every step of `VP`, in the data's order, side by side** (`scoringSteps()` in the component cuts the line at its semicolons).
+  A step is one block: its words and then its number with the feather, on one line, in the card's own faces.
+  A block that has no room on a line goes to the next line whole.
+  **A number never stands on a line alone**: it is kept on the line of the word next to it (`.keep`), the last word before it or, where the number comes first, the first word after it.
+  So a step that is wider than the row breaks among its words, as any text does, and its number stands beside its last line.
+  In English no step with a number does, in a list from 272px wide; in Japanese the Cartographer's do.
+  A text that is written without spaces is one word to that rule,
+  so of a run of more than twelve letters only the last two stay with the number,
+  or the first two where the number comes first;
+  the mark of a picture counts as one letter and is never parted.
+  A step without a number is its words, which four Automa cards have, and a card without scoring has no scoring line.
+  A language's own steps are drawn as its file has them.
+  **The Dutch Backyard Birder's line has a comma where every other line has a semicolon**,
+  so its row draws one step with two numbers,
+  each kept with its word,
+  where the card itself draws the line up to its first number and nothing after it;
+  the data was left as it is.
+- **The note is the row's one cut: two lines, and an ellipsis where it is longer** (`-webkit-line-clamp`).
+  The element holds the whole note, so a screen reader is told all of it, and the card's own page, one press away, draws it whole.
+  In the list of 288px six English notes are cut, and none in a list from 628px.
+- **How a row is told from the others is what it was**:
+  Material's grounds for the row under the pointer,
+  the active row and a pressed row,
+  and the ring of "Every control of the panel takes the keyboard" on the active row while the keyboard works the field.
+  The ring is drawn 3px inside the row's edge, and a row keeps 12px free above and under its texts, so the ring lies on no letter.
+  The name and the steps are in the card's print ink, `--ws-print-ink`, which is 7.3 to 1 on the ground of a pressed row, the darkest of the four; they were `#666666`, 4.2 to 1 there.
+  Between two rows is a line of `--ws-line`.
+- **What a screen reader is told of a row** is the row's text: the name, the condition, every step, with "point icon" for a feather, and the note.
+  A browser puts no cell of a table into the name of the option the table stands in, so the two Automa cards whose condition is a table are named without it, as they were.
+- **The list is as tall as the window has room beside the field** (`appListRoom`, `OptionListRoomDirective` in `option-list-room.directive.ts`, on the field's `mat-autocomplete`).
+  Material's list is 256px tall wherever its field stands, which showed one row of the old height and part of the next.
+  The directive gives the open list its height when it opens,
+  again when the page or the window is scrolled or resized,
+  and again when the list's rows change:
+  the room under the field,
+  or,
+  where that is less than Material's 256px,
+  the larger of the room under the field and the room above it,
+  440px at the most and 160px at the least (`listRoom()`).
+  Where the list goes, under the field or above it, is still Material's to decide: under where it fits there, and above otherwise.
+  **On either side of the field the room ends 8px before the nearest thing that `appListRoom` names**:
+  above the field the search row and the row with the count of cards,
+  and under it the filters' foot,
+  which stays at the window's lower edge where the filters stand in the list's place and at the sidebar's foot beside the list.
+  A list that opens upward grows upward, and at 1280x800 a taller list lay across the row with the count.
+  A list that opens under the field grows downward, and on a phone a list that reached to the window's lower edge lay across the button that shows the cards.
+  The three are named by their selectors, `app-search .fieldrow`, `app-search .found` and `app-search .dock`, and read when the list opens.
+  The row with the count of cards holds the chips of what is set as well, in one line, so a bonus card that is chosen makes that row no taller; the list goes by the row's foot as it finds it.
+  **To Material the room under a field goes down to the window's lower edge, whatever stays there.**
+  So the list has the room above the field only where a list that tall does not fit under the field by that rule.
+  Where it would fit there, Material would put it under the field, across the filters' foot, so the list has the room under the field.
+  At 1280x800 the list is 327px tall and opens upward,
+  with its top 8px under that row's foot;
+  at 1920x1080 it is 306px,
+  under the field;
+  on a phone 390px wide it is 331px,
+  under the field,
+  and ends 8px above the filters' foot.
+  On the site before, a list of 256px lay 20px across that row in a window 1280x600, and 19px across the filters' foot on a phone of 320x640.
+  **A typed letter changes the room, and the list has its room again.**
+  The first letter brings the field's cross, on a line of its own, so the field ends 31px lower.
+  Material places the list again a task after its rows have changed, under the field's new foot.
+  With the height it had opened with,
+  the list then lay 23px across the filters' foot and 13px across the button that shows the cards,
+  wherever it stood under the field (measured on 13 Dec 2026 on phones from 320x640 to 430x932, at 768x1024 and at 1000x800).
+  The directive hears that the rows have changed (`options.changes` of Material's list) and gives the list its room once the page is drawn with the new rows,
+  which is before Material's task,
+  so Material places a list of the height that fits where it goes.
+  It hears of the rows of a list that is not open as well: a text that finds no card leaves the list in the page, hidden, and Material places it again before it says that it is open.
+  With the field emptied again the list is as tall as it opened.
+  **A list of one row fits where the whole list did not.**
+  Material asks whether what a list shows fits under its field, and a row of 162px fits where a list of 327px does not.
+  So a text that leaves one row can bring the list from above the field to under it, where the room down to the filters' foot can be less than the row.
+  `listRoom()` is told what the list holds (the fourth of its numbers):
+  where that fits under the field by Material's rule,
+  the list has the room under the field and no more,
+  and the row is cut:
+  on a phone of 390x844,
+  with the field's foot 77px above the filters' foot,
+  a row of 122px is shown in a list of 69px,
+  from its top.
+  On the site before, such a list lay across the filters' foot, by up to 67px where it was tried.
+  **Where a window has less than the least on both sides of the field, the list lies on what it is told of.**
+  In a window 1024px wide and 400px tall the list is 160px tall and lies 43px across the filters' foot, where the list of 256px before it ended 77px under the window's lower edge.
+  Where the room above the field is the least or more and Material still puts the list under the field,
+  the list has the room under the field,
+  which can be less than the least,
+  and ends above the filters' foot.
+  On a phone that is held on its side Material lays the list out by a rule of its own,
+  from 8px under the window's top to the field's top,
+  across the search row,
+  as it did before (measured at 844x390, 667x375 and 568x320).
+- **The row the keyboard is on is whole in the list.**
+  Material scrolls the list to the row an arrow key comes to by the row's place and height in whole pixels,
+  and a row that is as tall as its text is seldom a whole number of pixels tall,
+  so the row ended up to a pixel outside the list,
+  with the edge of its ring.
+  The directive moves the list by what the row lacks, once Material has scrolled (`rowLacks()`).
+  **A row that is taller than the list is shown from its top**, where its name is, and so is one that the list has less than a pixel to spare for.
+  Such rows are there:
+  in the list beside the filters the Japanese Cartographer's row is 351px tall,
+  which is more than the list has at 1280x800 and at 1920x1080,
+  and on a phone of 320x640,
+  where the list is 229px tall,
+  four or five rows of every language are taller than the list.
+  In English those are the three Rangers' rows,
+  by 2px,
+  and the Automa's Avid Asian Avian Admirer's,
+  by 8px:
+  each by less than the 12px a row keeps free under its texts,
+  so every text of them is in the list's view.
+  The rest of such a row is reached by scrolling the list.
+- **A text added to a row** is a part of its own under the others, with `appEnglish`.
+  The Karma spec holds a row's parts to the card's four,
+  and the measure of `e2e/bonus-options.ts` reads those four and no other:
+  a fifth part fails the first,
+  and is read by the second only once it is added there.
+  **No rule gives a row or one of its parts a height, and nothing but the note is cut.**
+
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row says,
+`option-list-room.directive.spec.ts` beside it the list's room,
+and `e2e/bonus-options.spec.ts` reads the rows,
+their states,
+the keys and the list's room in a browser.
+
 ### Cookies, consent, and preferences
 
 The site asks no question about cookies and does not use Google Analytics.
@@ -10127,6 +11167,11 @@ A language that an address only names is shown and not kept.
 The `assetPack` cookie holds a display only where it is not the one a first visit is shown, and choosing that one again deletes the cookie (see "The display a visitor starts with").
 The sets are written together when one is switched: the five expansions by the Expansions list, the six promo packs by a pack's button.
 The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
+The tab's own storage holds one entry,
+`wingsearch.new-version`:
+the mark of a page that loaded itself anew,
+for a new version of the site or because its service worker could not recover,
+gone when the tab is closed (see "How a new version reaches a visitor").
 The service worker and its caches are the browser's copy of the site's files (see "What the service worker keeps for a visit without a connection").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
 which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
@@ -10764,6 +11809,7 @@ Those requests are the whole count: no script of the counter's is loaded.
   one a visitor has chosen,
   or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
+  A code is said as every member is, in small letters: a code with a region in capitals (`xx-YY`) is sent as `language-shown-xx-yy`.
   **A language that the visitor picks has a name of its own beside it** (`language-picked`, and after it `language-picked-<code>`):
   a row of the picker,
   or a button of a first visit's line about its language,
@@ -10777,14 +11823,15 @@ Those requests are the whole count: no script of the counter's is loaded.
   Until a visitor has said which language they want,
   the site goes by what their browser asks for (see "A first visit's language, and what is kept of a choice"):
   a language that has shipped with an edition or a reader behind it is shown by itself to a visitor whose browser asks for it.
-  Today English is the one language that has shipped, so a first visit starts in English whatever the browser asks for, and its language says nothing of the visitor.
-  **On the day another language ships that way, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
-  A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what is new then is that a figure of the count says it.
-  **A page view that opens off the list is then told two languages.**
+  Which languages those are today is said in one place (see "The languages today").
+  Where the browser asks for none of them, a first visit starts in English, and its language says nothing of the visitor.
+  **Of a language that is shown by itself, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
+  A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what such a language adds is that a figure of the count says it.
+  **A page view that opens off the list in such a browser is told two languages.**
   It holds the browser's language back and is English until the list is seen in it (see "A first visit's language, and what is kept of a choice").
   So such a page load is told `language-shown-en` at once, and `language-shown-<code>` after it, when the list is seen and the language's file has arrived, with no choice made.
   A visitor who opens a card's address and never sees the list is counted as English alone, whatever their browser asks for.
-  On the site as it is no language is held back, and nothing of this is sent.
+  Where the browser asks for no language that is shown by itself none is held back, and nothing of this is sent.
   Another language at the start is otherwise the visitor's own choice: of an earlier visit or of this one, kept in a cookie, or the `lang` of a link.
 - **What a page meets without a press is counted by a fixed name, behind everything else.**
   `STATE_NAMES` in the service is the list, 8 names of what a page meets (the third table below).
@@ -10925,7 +11972,10 @@ Those requests are the whole count: no script of the counter's is loaded.
   and nothing says the language that was offered until its button is pressed,
   which is a pick like any other (`language-picked-<code>`).
   They say nothing of a browser whose language the site only lists or does not have: such a visit draws no line.
-  **No language has shipped but English today, so no page draws a line and neither name is sent.**
+  **A page draws a line only for a language that a first visit is shown by itself or is offered,
+  and which languages those are today is said in one place (see "The languages today"):
+  where there is none,
+  no page draws a line and neither name is sent.**
   **`visit-installed`** is sent with the visit where the page is shown by the installed app:
   in a window of its own (the media query `(display-mode: standalone)`, which the site's manifest asks for) or where iOS says so (`navigator.standalone`).
   The service asks once, when the page is first seen.
@@ -11038,7 +12088,9 @@ Those requests are the whole count: no script of the counter's is loaded.
   and a screen's name that left at once took the place of the second press's name (the browser test of twenty controls lost two of them that way).
   So a visit, a guess and a control are sent as they were before a screen had a name: twenty controls pressed in one moment are twenty names, the last 4.4 seconds after the first.
   Sixteen wait in a list at the most, and a name that finds no room in its list is dropped.
-  The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
+  The screens' fixed names are seven, so their list is never full.
+  Neither is the languages' while the list of languages has sixteen or fewer.
+  With more, a language's name finds no room only where more than sixteen languages are gone through while their names still wait, which a visitor's picks do not come to.
   What a page can meet is 22 names, of which a page load says four at the most before a control is used on it, so that list is full only where sixteen of them come in one moment after a press.
   **What is dropped is a name that says which one.**
   What a page met takes no turn from any of the rest:
@@ -11241,7 +12293,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `card-page-jump-<container>` | 2: `card`, `bird` | `PAGE_PARTS` in `src/app/bird-card/card-page-parts.ts` | `card-page-jump` |
 | `search-typed-<kind>` | 4: `text`, `names`, `sentence`, `nothing` | `SEARCH_KINDS` in `src/app/count-families.ts` | `search-typed` |
 | `bird-display-<display>` | 3: `silhouette`, `robbie`, `plates` | `SILHOUETTES`, `ROBBIE` and `PLATES` in `src/app/store/asset-packs.ts`, the displays every build's list has | `bird-display` |
-| `language-picked-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `language-picked` |
+| `language-picked-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `language-picked` |
 | `first-visit-way-<button>` | 3: `english`, `kept`, `taken` | `FIRST_VISIT_WAYS` in `src/app/count-families.ts`, a word for each button of the line | `first-visit-way` |
 | `rulings-asked-<outcome>` | 2: `found`, `nothing` | `QUESTION_OUTCOMES` in `src/app/count-families.ts` | `rulings-asked` |
 | `bird-page-form-<form>` | 2: `propose`, `correct` | `PAGE_FORMS` in `src/app/count-families.ts`, a word for each of the two forms | `bird-page-form` |
@@ -11253,7 +12305,7 @@ Those requests are the whole count: no script of the counter's is loaded.
 | `view-card-bird-<a bird card's number>` | 707, each a bird card's number | `id` in `src/assets/data/master.json` | `view-card-bird` |
 | `view-card-hummingbird-<a hummingbird card's number>` | 40, each a hummingbird card's number | `id` in `src/assets/data/hummingbirds.json` | `view-card-hummingbird` |
 | `view-card-bonus-<a bonus card's number>` | 61, each a bonus card's number | `id` in `src/assets/data/bonus.json` | `view-card-bonus` |
-| `language-shown-<code>` | 12: `de`, `da`, `en`, `es`, `fr`, `ja`, `lt`, `nl`, `pl`, `pt`, `tr`, `uk` | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
+| `language-shown-<code>` | 26, each a language's code in small letters | `code` in `i18n/languages.json` | `/`, the visit: every page that is loaded shows the site in one language |
 | `first-visit-line-<kind>` | 2: `shown`, `offered` | The two kinds of `FirstVisit` in `src/app/store/language-choice.ts` | none (its members are sent alone: no page load sends both) |
 | `view-bird-maps-<maps>` | 4: `both`, `range`, `sightings`, `none` | `PAGE_MAPS` in `src/app/count-families.ts` | none (its members are sent alone: `view-card-bird` and `view-card-hummingbird` are the pages that say one) |
 | `error-file-<kind>` | 8: `language`, `bird-part`, `sightings`, `plates`, `fan-art`, `species`, `rulings`, `birdle` | `FILE_KINDS` in `src/app/count-families.ts` | none (its members are sent alone) |
@@ -11429,9 +12481,9 @@ Those requests are the whole count: no script of the counter's is loaded.
   and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The footer's line and the words of its link are translated in nine languages, by machine, read by no native speaker.
-  Lithuanian and Turkish show both in English.
-  The three sentences that no page draws keep the translations they had: nine languages have the sentence about visits, and none has the two others.
+  The footer's line and the words of its link are translated in nine workbooks, by machine, read by no native speaker.
+  The Lithuanian and the Turkish workbook have neither.
+  The three sentences that no page draws keep the translations they had: nine workbooks have the sentence about visits, and none has the two others.
   Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
@@ -11599,7 +12651,7 @@ Material derived the height from the un-guttered column width and then subtracte
 so a 218.33px-wide tile came out 342.44px instead of 335.29px.
 Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 185px at 5 columns to 152px at 6.
 That quirk is preserved, not fixed.
-The gaps, what a tile is and what stands under a card on a narrow screen are in "The list on the page's ground".
+The gaps and what a tile is are in "The list on the page's ground".
 
 One caveat on comparisons:
 the old measured heights were integer `offsetHeight`,
@@ -12088,7 +13140,7 @@ before the cookie banner had been answered.
 The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the site's own and are declared in `styles.scss` as before.
 
 - **[src/_fonts.scss](src/_fonts.scss) is Google's stylesheet with the addresses changed**,
-  plus two faces of the site's own (next point):
+  plus two faces of the site's own (next point) and three for the Greek letters that are Open Sans' files (the point after it):
   the same 31 faces in the same order (Jost in 3 subsets × upright and italic, Open Sans in 10 × 2, Pangolin in 5),
   each with the `unicode-range` Google gave it (but for two marks in Jost's `latin` faces, the point after the next),
   plus Material Icons and the `.material-icons` class `<mat-icon>` relies on.
@@ -12122,6 +13174,37 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   A range that narrow means no other language ever downloads them; `e2e/ukrainian-letters.spec.ts` checks both halves.
   It is a modified version of the font, which the OFL allows (Jost reserves no font name); the files are named "Jost Ukrainian Letters" inside and keep the copyright notice.
   Letters from two files are not kerned against each other, which costs `І і Ї ї` nothing (Jost has no pairs for `I i Ï ï`) and costs `Є є` the pairs Jost has for `С с`.
+- **Jost, Pangolin and Cardenio Modern have no Greek letter, so each has a face of Open Sans' for them.**
+  A Greek text set in one of the three was drawn by whatever font the visitor's device has: other letters on every device, beside the family's own digits and Latin words.
+  Open Sans has every Greek letter the site's texts use, and the site serves its Greek files already.
+  So Jost,
+  upright and italic,
+  and Pangolin each have a face more in `_fonts.scss`,
+  after their `cyrillic` face,
+  and Cardenio Modern has one in `styles.scss`:
+  Open Sans' Greek file of that style,
+  for Google's `greek` range alone.
+  **The face says the weight its family's other faces say** (`100 900` in Jost, `400` in Pangolin, none in Cardenio Modern).
+  A browser puts the faces of a family together by what they say of themselves,
+  and a face that says another weight or width is left out when a page asks for the family:
+  tried with Open Sans' own weight and width on the face,
+  Jost's Greek text stayed the device's.
+  No file is added, and a page without a Greek letter asks for none.
+  The letters are Open Sans' regular weight at its narrow width whatever weight the text is set in, so a Greek heading in Jost is not bold where a Latin one is.
+  The part about the bird sets its text in Jost before Open Sans,
+  and eleven of its pages quote Greek words of an old book:
+  the plain Greek letters there are now Jost's face of the same file,
+  and the letters with a breathing are the part's own signs or Open Sans' `greek-ext`,
+  as they were.
+  The cards' scientific names are Latin, so Yellowtail has no such face.
+  `test/fonts.test.mjs` holds every Greek letter of the data to a glyph in each family,
+  the three faces to being Open Sans' Greek files under Open Sans' range and to their family's weight,
+  and fails when a file of one of the three families has a Greek letter itself,
+  which is the day the face can go;
+  `e2e/greek-letters.spec.ts` asks a browser which font drew the letters.
+  **So a file that Jost asks for need not be named after Jost.**
+  The open language picker draws the Greek name in Jost and asks for Open Sans' Greek file.
+  `e2e/script-fonts.spec.ts` holds what the open picker adds to the files of Jost's faces as `src/_fonts.scss` declares them, and the Greek name to being drawn whole by a font the site served.
 - **Jost's two `latin` faces leave two marks out of Google's range: U+0304, the bar over a long vowel, and U+0308, the two dots.**
   A reader of the Kea's page saw "Maōri" where the text says "Māori".
   Jost's `latin` file has no `ā`; it has an `a`, and it has the bar as a glyph of its own.
@@ -12145,6 +13228,12 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Only a long vowel that was the whole of its text was drawn right, by `latin-ext`: a plain letter, a digit, a space or a full stop beside it brought the `latin` face.
   Open Sans draws such a letter in parts in the same way and places the bar by the anchors its files have.
   Pangolin's files have no anchors: they class the bar as a mark, its outline lies before the pen, and it is drawn over the letter it follows (measured, like the rest).
+  That is right over a small letter.
+  Over a capital the bar stands where it stands over a small letter:
+  Latvian's `Ē` between two plain letters has it inside the top stroke of the E and reads as a plain E. It is left as it is and pinned (`KNOWN` in `e2e/marks-over-letters.spec.ts`);
+  taking the bar out of the range of Pangolin's `latin` face,
+  as was done for Jost,
+  would have `latin-ext` draw the letter whole.
   The cards' names are set in Cardenio Modern, one file that has the letters whole.
   Without the two marks the `latin` face cannot draw such a letter in parts, and `latin-ext`, which has each as one glyph, is asked.
   The same was true of `Ÿ Ẅ ẅ`, with the two dots.
@@ -12416,6 +13505,11 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   so "no more than the texts' characters and the typed letters" is held by `script-subset.py --check` alone,
   where the package is.
   A language in a script that no family of the record is for fails on every letter, with where the recipe is.
+  **One kind of character passes without a glyph: one that a row of the interface keeps from its English text and that stands nowhere else in the language's file.**
+  The footer's line about who made the site has a heart in it that no font of the site holds.
+  The English page shows it from a font of the device, and the page of a language whose translation keeps the heart shows it the same way, so no font is owed for it.
+  A character that a translation adds fails like any other, and so does one that also stands in a card's text, in the species links or in the language's name.
+  The test says in a remark which characters are left to the device that way, and in which languages.
 - **One file, two family names.**
   `Noto Sans JP` is the file at the weight its text asks for.
   `Noto Sans JP Bold` is the same file at weight 700 whatever its text asks for:
@@ -12704,6 +13798,182 @@ the lists complete about six seconds after the cards were on screen.
 
 What is left open: the birds of cards a visitor has not seen yet; in Safari none of it was measured.
 
+### How a new version reaches a visitor
+
+The site's service worker answers every load of the page from its own store, so a browser that has the site shows the version it has, and not the one the host has.
+The worker looks for a new version by itself only once it has had nothing to do for five seconds after a load, fetches the new version behind the page, and serves it from the next load on.
+Until December 2026 nothing in the app listened to it.
+So a refresh after a deploy showed the old page, and a refresh within those five seconds started the wait anew.
+That was measured on 13 Dec 2026,
+with two builds at one address under a name that is not local to the worker:
+a visitor who refreshed every five seconds was shown the new version at the fourth refresh in seven runs of nine,
+at the fifth in one and at the seventh in one,
+a visitor who waited ten seconds or more before the next refresh at that refresh,
+and a tab that was left open for ten minutes never.
+[src/app/new-version/](src/app/new-version/) changed that, as asked on 13 December 2026.
+**The page asks the worker for a new version itself, and when the worker has one ready the page loads itself anew: once for a version, at its own address, at once.**
+It shows no sign and asks nothing, whatever the visitor is doing: on a page that was just opened or has been open for an hour, in a tab that is in front or hidden, with the keyboard in a field or not.
+What the visitor had stands after the load, as far as the points below say.
+
+- **When the page asks** (`ask()` of `NewVersion`, which is `SwUpdate.checkForUpdate()`):
+  once after its start,
+  where a worker controls the page;
+  when the tab comes back to the front,
+  also out of the browser's store of pages gone back from,
+  and no more than once in a minute (`ASK_AGAIN_AFTER`);
+  and every half hour while the tab is in front (`ASK_EVERY`).
+  On a first visit no worker controls the page at its start,
+  and the worker that takes control then has just read the newest version itself:
+  the page asks nothing,
+  and the worker is registered when it always was.
+  The timer and the listeners are set outside Angular's zone (`runOutsideAngular`), which on the site as it is built is a plain call.
+  The app runs without a zone of Angular's: a page of the build makes none, though zone.js is among its scripts (asked of a page of the build on 14 Dec 2026).
+  The call is there for an app that has a zone:
+  a timer inside it is work that Angular waits for before it calls an app settled,
+  and Angular registers the worker when the app has settled or thirty seconds after its start,
+  whichever comes first (read in the two packages, Angular 22).
+  The part's spec gives the app a zone and holds the timer and the listeners to being set outside it.
+  Without a connection the worker says that there is no new version, and nothing follows.
+  **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
+  The worker's own look,
+  once it has had nothing to do for five seconds after a load,
+  is as it was,
+  so a page that is loaded under a worker and left alone asks for the manifest twice where it asked once.
+- **What the worker's word does** (`ready()`).
+  `VERSION_READY` is the worker's word that it has fetched a new version whole, so the next load is of that version and of nothing else.
+  The page writes down what the load is for, and loads itself anew (`leave()`, the one `location.reload()` of the app).
+  The worker tells every page it serves, so every open tab of the site does the same when one of them has asked.
+  `activateUpdate()` is never used: a page whose scripts are of one version and whose worker answers with another asks for files that are gone.
+  In the browser tests,
+  on the tests' own host,
+  the new version was on the page about two seconds after the asking or after a visitor's refresh:
+  1.6 to 2.9 s in sixteen runs of the stories on 13 Dec 2026.
+- **Never in a loop.**
+  A page that loads itself anew again and again is the one way this part can hurt a visitor, and three things hold it.
+  The mark is written before the load (`mark()`), and where the browser refuses to keep it the page does not load itself anew at all.
+  A version that the tab has loaded itself anew for is never a reason again (`taken` of the mark, the last `REMEMBERS` versions),
+  whether or not that load brought the version:
+  where it did not,
+  the page stays as it is until a later version or the visitor's own refresh.
+  And the page loads itself anew for no version within five minutes of another load of its own (`ONE_BY_ITSELF_IN`),
+  whatever the version,
+  which is what holds a host whose manifest is another at every look.
+  **Such a host still gets a second load,
+  and a third**:
+  one load of the page's own in five minutes for as long as the tab asks,
+  the first at once and each later one at the page's next asking after those minutes,
+  and never one straight after another.
+  **What the five minutes cost**: a version that is published within five minutes of a load of the page's own is fetched by the worker and not taken by that tab at once.
+  The worker says a version once, so the page keeps it in mind (`waiting`) and takes it the next time it asks after those minutes; a refresh by the visitor shows it before that.
+  A guard by the version alone was not built: on a host that has another version at every look it is a load at every look.
+- **A worker that cannot recover** (`cannotRecover()`, `SwUpdate.unrecoverable`): a file of the version the worker serves this page is neither in its store nor on the host any more.
+  The page loads itself anew once.
+  If it meets the same again within ten minutes (`SAME_TROUBLE`),
+  the worker is taken off with its stores (`takeWorkerOff()`: its registration for the site's folder, and the caches it keeps under that folder's name) and the page is loaded once more,
+  from the host.
+  It never makes a third load by itself: met a third time, nothing happens.
+  The app registers its worker anew at the start after that, as on a first visit.
+- **What stands after the load, and who keeps it.**
+  The address holds the search text,
+  every filter and an open card or place (see "View in the address"),
+  the cookies hold the language,
+  the sets and the display,
+  and the browser's storage holds Birdle's game:
+  a load at the same address brings all of that back,
+  as a refresh always did.
+  **The place in the list is this part's** (`place()`, `bringBack()`).
+  A browser puts a page back where it stood only as far as the page is long when it loads, and the list draws its cards as it is scrolled, so far down the list a plain refresh lost the place.
+  The mark holds how far down the page stood, how many cards the list had drawn and how far down a card's page was.
+  It holds a short number made of the page's address as well (`digest()`, 32 bits in digits and small letters), and not the address, which has the search text and the filters in it.
+  The place is the page's only where the load ended at the same address, and the number is enough to tell that; two addresses can share a number, and the address cannot be read from it.
+  After the load the list is asked for as many cards as it had drawn, a page of the list at a time, and the page and a card's page are put where they stood once they are that long.
+  It looks every twentieth of a second, a hundred and sixty times (`BRINGS_BACK_STEPS`): the list begins anew when a language's file arrives after the page, and a card's page grows as its parts come.
+  The place is given up when the visitor touches the page or presses a key, and it is the page's only for half a minute after the load began (`PLACE_HOLDS`).
+  **Over that load the browser is told not to put the page back itself** (`history.scrollRestoration`, in `leave()`), and is given its say again after it.
+  With both at work the list took a page of cards for the browser's scroll beside the ones this part asked for:
+  measured on a phone 2,000 px down the list,
+  54 cards where there had been 36,
+  at the same place.
+  **The list can still end one page of cards longer than it was,
+  under the window**:
+  where the page is put back within the list's reach of the end of its first cards,
+  the list takes a page for that scroll as well.
+  That was measured on a phone 1,500 px down a search with three filters, 54 cards where there had been 36, with the place and the first card in view as they were.
+  **The search field's letters are in the address before the load** (`searchField()`).
+  The form writes every letter into the address as it is typed, so there is something to do in two cases.
+  A browser holds back the letters that an input method is still putting together,
+  and the form has not heard of them:
+  the field is told that the putting together has ended,
+  which is what hands them to the form,
+  and the form searches for them and writes them.
+  And a write that the browser refused (it limits how often a page may change its address) is made once more.
+  **The search field has the keyboard again after the load where it had it before**, with the caret after its text (`keyboardBack()`): the mark holds a yes or a no, and never a letter.
+  A key that is pressed while the page is away goes nowhere: in the tests' browser the field was without the keyboard for 0.3 to 0.5 s.
+- **What the load loses** is what neither the address, nor a cookie, nor the browser's storage, nor the mark holds.
+  It was measured place by place on 13 Dec 2026, at both sizes.
+  Letters are lost in Birdle's guess field, in the bonus cards field and in the language picker's field, and so are letters that are no number in a field of a typed range.
+  Whatever is open over the page or in it and has no address is closed:
+  the list of plate credits,
+  the note beside a ruling,
+  a box of the part about the bird,
+  an open list of the filters,
+  the language picker,
+  a sheet of Birdle and its question "Give up?",
+  and a fold.
+  The frame of a bird's two maps shows the sightings again, the filters are shown or hidden as a page shows them when it opens, and the open filters stand at their top.
+  The list behind an open card's page is at its top once the card is left, and the keyboard is nowhere unless it was in the search field.
+  None of these is mended, and none of them brings a sign back: a load of the page's own happens at most once for a version.
+- **The mark is one key of the tab's own storage**,
+  `wingsearch.new-version` (`KEPT_KEY`),
+  gone when the tab is closed:
+  the versions the tab loaded itself anew for,
+  by the hashes the worker gives them,
+  what the last such load was for and when,
+  and,
+  used once,
+  the place and whether the search field had the keyboard.
+  The place is three numbers and the short number made of the page's address, and the keyboard is a yes or a no.
+  **It holds no address and no letter of a search, and nothing of it is sent anywhere.**
+  A page writes it for a worker that cannot recover as well, with what the load was for and no version.
+  `e2e/kept-on-device.json` names it, as the one entry of its kind, with the README's sentence for it (see "Cookies, consent, and preferences").
+  `LeftBehind` does not touch it.
+- **The count without cookies is told nothing of it.**
+  No control is pressed, so the list of the controls' names has no name for it.
+  And neither the load nor a worker that cannot recover is told as a thing a page meets:
+  the page that meets either is about to be left,
+  a name that still waits when its page is left is lost,
+  and the count keeps nothing to be sent later.
+  The page that the load brings is a page load like any other, and is counted as one.
+- **The page says which version it is**: the last line of the footer, `Version 2026-12-13 17:24 UTC, be40cd5`, small, in words and with no control.
+  The stamp is the day and minute of the build in UTC and the short id of the commit it was built from, or the time alone where git does not say.
+  `tools/site-stamp.mjs` makes it,
+  and each command of `package.json` that builds the site hands it to the builder (`--define "SITE_STAMP='$(node tools/site-stamp.mjs)'"`),
+  so the workflow needs no change and no file is written into the tree.
+  `src/app/site-stamp.ts` reads it, and a build that was handed none, the development server's and the one the specs run in, says `Version dev`.
+  The text is one row of the translators' sheets, `Version {stamp}`, which `scripts/new-version/add-strings.py` adds from `scripts/new-version/strings.json`; no language has translated it.
+  A stamp in a generated file would have to be written before every build and kept out of every commit,
+  and a stamp in the worker's manifest (`appData`) would be the worker's and not the page's:
+  a page without the worker would have none.
+- **Where the part is alive.**
+  Only where `SwUpdate.isEnabled` says so: a production build in a browser that has service workers.
+  The development server, a spec and a browser without service workers have no asking, no load and no error.
+  The shell starts it (`inject(NewVersion).follow()` in `AppComponent`), and a spec stands in for what it reads of the browser (`VERSION_BROWSER`), or it would load the specs' page anew.
+- **No group of `ngsw-config.json` changed for it.**
+  The worker's word comes when it has fetched the files of its `prefetch` groups that the new version changed, so how soon it comes on a slow line follows those groups.
+- **For a browser test.**
+  A test that lets the worker register (`serviceWorkers: 'allow'`) sees one request for the worker's manifest after a page's start where a worker controls that page,
+  and the page loads itself anew where the host has another build than the worker.
+  The suite serves one build, so no page of it does.
+  `e2e/two-versions.ts` gives a test a second version without a second build (`nextVersion`:
+  every script under a new name,
+  with a change the test asks for,
+  and the manifest made anew) and a host that changes from one to the other at a moment the test chooses (`versionsHost`).
+  `e2e/new-version.spec.ts` holds the stories with it, and counts the loads of each page.
+- **Not checked.**
+  No browser but the tests' Chromium, and no phone.
+  A tab cannot be hidden in a browser test, so the hidden tab is held by the part's spec and, in a browser, with the page's word for it stood in.
+  The line of a visitor's connection was not slowed in the stories.
+
 ### The Fan Art Pack
 
 Not to be confused with the asset packs below.
@@ -12930,7 +14200,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
 - **Its words go through `words()`**, like the page's.
   The part's strings are rows of the `Other` sheets (`scripts/fan-art/add-strings.py` adds the rows to every workbook and makes the language files again;
   `scripts/fan-art/list-strings.mjs` reads them from the template and `fan-art-words.ts`).
-  None is translated yet, so every language shows them in English.
+  No workbook has one translated.
   The three sentences with a place in them (`{bird}`, `{artist}`, `{name}`) are filled in after the translation, and a translation that has lost a place is not used.
   `fan-art-words.ts` imports nothing, so that the tests under `node --test` and the strings' script can read it as it is.
 - **The pages written at build time have the same part** (`renderFanArt` in `tools/card-pages/card-pages.mjs`):
@@ -13024,6 +14294,7 @@ the field and the Fan Art toggle (while it is drawn) to standing in the form whe
 the form to being as large as with that name,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
+A language whose name for the plates is longer than the 144px hold is named in that spec with the width (`NAME_CUT`), and the field ends its name with an ellipsis there.
 
 `src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`),
 which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`) and which display a stored choice asks for (`displayFor`).
@@ -13174,12 +14445,16 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   its name for a screen reader and `appCount` (see "Routing and card detail").
   The tile holds that control and nothing else, on every card: the sign that asks for hand-made art is on a bird's page alone (see "The sign that asks for hand-made art").
   The control has the class `opens`, and Material's fill, shadow and padding are off it, the first two by the two tokens Material reads them from.
-  It holds the card's place, `.card-face`, and under that the card's name, `.card-name`.
+  It holds the card's place, `.card-face`, and nothing else, so a tile is exactly as tall as its card.
   **The card's place gives the card what the `mat-card` gave it**:
   the card's paper (`--ws-print-paper`),
   the card's corners (`--ws-r-card`),
   and a box of its own,
-  against which the card places its wingspan's symbol.
+  against which the card placed its wingspan's symbol until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the list as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the card's place is a positioned box still,
+  for its own edge.
   The card's own wrapper has neither paper nor corners.
   The place is 28 wide for every 43 tall, and the card fills it.
   The card used to be 2px less tall than its tile: in a window 1280px wide it is 200 by 307.14px, where it was 198.33 by 302.56px.
@@ -13196,9 +14471,10 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   Until the list's page had its band it drew a bird's picture behind its head,
   as large as the window let it (`.flycatcher` in `src/styles.scss`, which is not the list's),
   and that picture reached down behind the list.
-  A tile has no fill, so without one a card's name and the line after the last card stood on the picture, and could not be read where it is dark.
+  A tile has no fill, so without one the line after the last card stood on the picture, and could not be read where it is dark.
+  So did the name that stood under each card of a narrow list then.
   In a window 495 to 659px wide,
-  where three cards stand in a row with their names,
+  where three cards stood in a row with their names under them,
   the first row's names lay on the bird's tail:
   8 to 15% of what was painted behind such a name was under 4.5 to 1,
   and the darkest of it 1 to 1.
@@ -13209,13 +14485,18 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   the band took the place of the page's head on the list's page and then on Birdle's,
   and no stylesheet draws the bird's picture (see "The band, the search row and the filters' frame").
   The fill stays, for whatever is painted behind the list again.
-  The fill begins 20px under the top of the list's box:
+  The fill begins where the first row begins,
+  20px under the top of the list's box,
+  or at the box's top where the list keeps no room there:
   the list is an item of a column,
   the search form's `.results`,
   as it was an item of the shell's,
   so the grid's margin above the first row lies inside its box.
   It is written as a picture of one colour (`linear-gradient`), because a plain colour cannot begin part of the way down a box.
-  The box begins directly under what stands above the list: `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards, and the first row to those 20px under it.
+  The box begins directly under what stands above the list:
+  `e2e/filters-in-one-step.spec.ts` holds its top to its place under the row with the count of cards,
+  and the first row to those 20px under it,
+  or from 1080px of window to the box's own top (see "The band, the search row and the filters' frame").
   A list that holds nothing paints nothing (`:host:has(.card-grid > *)`).
   **A text that is added to the list stands on that fill.**
   **A text put on the page in another way, outside `app-display`, stands on whatever is painted there**, and is measured by its pixels as these are.
@@ -13233,24 +14514,42 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   four from 660px,
   five from 825px and six from 990px,
   in a list 1400px wide at the most.
-  Between two rows are 12px and between two cards of a row 10px in a window under 660px, and 16px and 14px from 660px; they were 16px everywhere.
+  Between two rows are 16px at every width, and between two cards of a row 10px in a window under 660px and 14px from 660px.
   The narrowest card is 151.66px wide, at 990px.
   When the list came onto the ground the first card started where it had started, 616px down the page at 1280×800 and 152px at 390×844.
-  Under the band and its two rows it starts 268.8px down the page at 1280×800 and 248.9px at 390×844.
+  Under the band and its two rows it started 268.8px down the page at 1280×800 and starts 248.9px down it at 390×844.
+  At 1280×800 it starts 248.8px down the page since the first row begins on the line the filters' box begins on.
   **With the class `beside-filters` on the list's element, `app-display`, four cards stand in a row** with 18px and 16px between them, and five in a window from 1400px.
   It is for a list that is narrower than its window because the filters stand beside it.
   The search form sets the class, through the shell, exactly while the filters stand open beside the list, which is from 1080px of window (see "The band, the search row and the filters' frame").
-- **Under 660px a card's name stands under the card**, in the page's text face at 15px and weight 600, centred, and broken anywhere where a word is wider than the card.
-  There a card's own print is small: the name printed on a card 185px wide, on a phone 390px wide, is set at 11.9px in a narrow face.
-  It is the name the tile's control says to a screen reader (`name()` in the component), so it is hidden from one (`aria-hidden`), and it is inside the `mat-card`, so a press on it opens the card.
-  A name the language lacks is the English one and says so (`[appEnglish]`), under the card as on it.
-  A row is as tall as its tallest tile: a name of one line makes a tile 24px taller than its card, and one of two lines 42px.
-  The longest names of the card data take two lines under a card 185px wide and three under one 155px wide, in English, and no more than two in German and Japanese.
-  From 660px the name is not drawn (`display: none`).
-  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, under the card and to a screen reader.
+- **Nothing stands under a card: the card prints its name, and the tile's control says it.**
+  A tile's control is named after its card for a screen reader (`name()` in the component, its `aria-label`), once.
+  Until 13 December 2026 a line under the card said the name a second time in a window narrower than 660px, in the page's text face at 15px, because a card's own print is small there.
+  Measured on that day,
+  by the type the browser sets and by a canvas of the browser,
+  which gives a letter's height in whole pixels:
+  the name printed on a bird's or a hummingbird's card is set at 11.9px on a card 185px wide,
+  on a phone 390px wide,
+  with capitals 10px tall and its small letters,
+  which that face draws as small capitals,
+  8px tall,
+  and at 10.5px on a card 163.3px wide,
+  in a window 520px wide,
+  with capitals 9px tall;
+  a bonus card's name is set at 15.9px and at 14.1px there,
+  with capitals 12 and 11px tall.
+  The line made a tile 24px taller than its card, or 42px under a name of two lines, and a row was as tall as its tallest tile.
+  So the foot of a card and the top of the card under it were 36px apart, or 54px, where they are the 16px between two rows now.
+  The room between two rows was 12px under 660px while the name stood in it.
+  It is 16px there so that it is wider than the 10px between two cards of a row, and a row reads as a row.
+  At 390x844 a row of the list takes 300.1px of the page where it took 320.1px.
+  **The tile says nothing of its name's language.**
+  A name the language lacks is the English one, and the card's own print says so (`[appEnglish]` in the card's component).
+  The control's name is an `aria-label` on an element with content of its own, which cannot say it (see "Internationalization").
+  **An Automa card's name is said in words**: `Automa: Autwitcher`, by the text `Automa: {name}`, to a screen reader.
   The card data writes `[automa] Autwitcher`, which the card draws as a symbol and which the tile's control used to say to a screen reader letter for letter.
   **Nothing is laid over a card of the list.**
-  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where the name stands under the card.
+  The sign that asks for hand-made art was drawn in the card's tile until 13 December 2026, in a room that the list's stylesheet measured by the tile's width where a name stood under the card.
   That rule is gone with the sign, and no tile is a positioned box.
 - **Two lines say how much of the list is shown**, both from `count$` of the component: the cards on the page and the cards found, rulings left out of both.
   `.shown-pill`, "18 of 808 cards", stays 10px over the window's foot, in the middle, while the list's end is further down, and rests under the list's end once that is in view.
@@ -13736,7 +15035,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     a card's own address opens the page at once,
     and the credits file is smaller than a language file,
     so it can be there first.
-    Where Lithuanian and Turkish show them in English, they say so (`lang="en"`).
+    Where a language shows them in English, as the Lithuanian and the Turkish workbook leave them, they say so (`lang="en"`).
     The line that names where a scan comes from is put together in the component (`scanLead`, with `scanWords()`),
     because the source's name in the middle of it is a link and the line up to the link has to stay one run of text;
     it is marked as English only where the language has neither "Scan" nor the sentence.
@@ -14530,7 +15829,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the California Scrub-Jay's,
   was given up at its second cut for the painter's initials and cut a third time once the cutter had `leaveOut`).
   A cut is never repaired by hand, and a new plate of this kind goes the same way: a row under `scenes`, the settings in the record, `scene` in the record, and a second look at the cut beside its scan.
-  The sentence about the edit is English in every language until a translator has written it.
+  No workbook has the sentence about the edit.
 - **The page frames the bird**, and for that every picture is measured.
   `node scripts/plates/plate-boxes.mjs` reads each picture of the pack and writes `src/assets/data/plate-boxes.json`,
   the box around the pixels of each picture that are not fully transparent (left, top, width, height),
@@ -15359,10 +16658,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and two whose pictures were cut on 12 December 2026,
   the Red-Wattled Lapwing's and the Rhinoceros Auklet's,
   each of which had a painted scene,
-  and four whose pictures were cut on 12 December 2026,
+  and three whose pictures were cut on 12 December 2026,
   the Indian Peafowl's,
-  the Little Grebe's,
-  the Plumbeous Redstart's and the Sarus Crane's,
+  the Little Grebe's and the Plumbeous Redstart's,
   each of which had a painted scene,
   and one whose picture was cut on 12 December 2026,
   the Red Wattlebird's,
@@ -15629,29 +16927,29 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about the beak,
   the credits list's second paragraph,
   the five grounds that rest on an age,
-  the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in German,
+  the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in the German,
   Danish,
   Spanish,
   French,
   Japanese,
   Dutch,
   Polish,
-  Portuguese and Ukrainian,
+  Portuguese and Ukrainian workbooks,
   except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
   no native speaker has read those translations.
-  Lithuanian and Turkish show them in English.
+  The Lithuanian and the Turkish workbook have none of them.
   The strings about a licence (the four forms of the credit's line,
   "cut to the card",
   "painted scene removed",
   the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
-  every language shows them in English until its translators have them.
-  So does the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  no workbook has them.
+  Nor has one the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
   Five wordings were retired on 9 December 2026:
   the note's first paragraph and the list's first paragraph ("all in the public domain"),
   the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),
   the credit's line with "cut to the card" as fixed words,
   and "This cut picture is offered under the same licence.".
-  The note's paragraph had nine translations, which went with it: the note's and the list's first paragraphs show in English in every language until a translator has the new rows.
+  The note's paragraph had nine translations, which went with it: no workbook has the new rows of the note's and the list's first paragraphs.
   So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
   That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
@@ -15659,7 +16957,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about such plates that follows the list's first paragraph,
   and the list's last paragraph,
   which was reworded then.
-  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no language yet.
+  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no workbook yet.
   So is "The plate shows the female.", the sentence of a plate that shows the female alone on a sheet that letters no word for her.
   Names of artists, works, libraries, sources and licences are not translated.
   **A sentence that is reworded gets a new key, never a new meaning under the old one**, and the old key has to leave the workbooks.
@@ -15670,7 +16968,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with the translations in it:
   the list's first paragraph went that way when "is otherwise shown as it was drawn" stopped being true,
   and its last paragraph when "are held back for now" did,
-  and nine languages that had them translated read the new ones in English until their translators have them.
+  and the nine workbooks that had them translated have no translation of the new ones.
   The list's second paragraph went that way as well,
   when files that were fetched on a later day came into the record:
   it named the two days on which the files were fetched,
@@ -15692,6 +16990,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `art-wanted/` (the list of the birds for which no free painted plate was found),
+`new-version/` (the one text of the line in the page's foot that says which version the page is),
 `ci/` (what a run of the workflow's browser tests took, from its log),
 `readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,
@@ -15700,7 +16999,8 @@ both below;
 the other exceptions are data tests that run a script to hold it to something,
 and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
-`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
+`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request and with `--from-record --check`,
+`retired-lines.test.mjs` runs `count/retired-lines.mjs` with `--check` and on a memory in a temp folder,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,

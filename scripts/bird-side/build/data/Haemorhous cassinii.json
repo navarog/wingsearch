@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haemorhous cassinii",
+ "common": "Cassin's Finch",
+ "card": {
+  "id": 65,
+  "common": "Cassin's Finch",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 30,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Fifteen birds are named after ornithologist John Cassin, including 2 in this game.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Haemorhous cassinii.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 49,
+  "volumes_not_searched": 0,
+  "headings_found": 30,
+  "lines_to_read": 43,
+  "read_by_a_person": "Read on the text layer, 11 Dec 2026, every leaf the look names. One heading in a volume of the build is this bird’s: “C. cassini. (To John Cassin.) Cassin’s Purple Finch.” in Coues’s Key (1903), vol. 1, leaves 438 and 439, a short entry of the Key: the plumage and the measures set against the Purple Finch’s, three lines of where it is found, and the words “Habits the same as those of the common Purple Finch; eggs not fairly distinguishable.” It tells nothing of its own on how the bird lives, and it is not cited. The bird’s row of the list names no leaf of the Key (the Key sets the genus as “C.” and the species word as “cassini”). Further headings of the bird stand in texts that the list of held books marks as catalogues and that are no volumes of the build: the British Museum’s Catalogue of Birds, vol. 12, leaf 432; Godman’s Biologia Centrali-Americana, leaves 469 and 470; Ridgway’s Birds of North and Middle America, part 1 (1901), leaves 161 and 162; the Reports of Explorations and Surveys, vol. 10 (1855), leaf 621, “42. Carpodacus cassinii, Baird”, with some sentences under it on where the surveyors met the bird. The heading “P. cassini … Cassin’s Summer Finch” of the Key (leaf 481) is another bird’s, as an earlier reading found. Every other line the look names is another bird’s heading (birds under other genera named for Cassin; other finches of the genus in the catalogues, the House Finch in Cassin’s Illustrations) or a line of an index or of a list. So the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -34,8 +34,10 @@ const OLD_TITLE = 'You just selected a hidden asset pack! 🥚'
 const SCRIPT = 'scripts/bird-display/strings.py'
 
 test('this test reads the files it is about', () => {
-  assert.equal(LANGUAGES.length, 11, 'eleven languages beside English')
-  assert.equal(WORKBOOKS.length, 12, 'their workbooks and the template')
+  // By the list of languages, so that a language that joins it changes no line here.
+  const listed = JSON.parse(read('i18n/languages.json')).length
+  assert.equal(LANGUAGES.length, listed - 1, 'a language file for every language of the list but English')
+  assert.equal(WORKBOOKS.length, listed, 'their workbooks and the template')
   assert.ok(rowsOf('template.xlsx').length > 400, 'the rows of the template\'s Other sheet')
 })
 

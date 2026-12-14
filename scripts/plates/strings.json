@@ -210,7 +210,7 @@
       "{artist} died in {year}.": "{artist} – rok śmierci: {year}.",
       "The book names this bird {name}, a name that was first given to another bird.": "Książka nazywa tego ptaka {name}; tę nazwę nadano najpierw innemu ptakowi."
     },
-    "pt": {
+    "pt-BR": {
       "Historical plates": "Pranchas históricas",
       "{plates} of the {birds} birds have a plate. The others keep their silhouette.": "{plates} das {birds} aves têm uma prancha. As demais mantêm a silhueta.",
       "Plate credits": "Créditos das pranchas",

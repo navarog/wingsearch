@@ -17,7 +17,7 @@ Wingsearch is a web app for searching the cards of the board game Wingspan: its 
 | **find a card** | Type a name or a word of a card's text, set the filters (habitat, food, nest, eggs, points, wingspan and more), or say what you are after in plain words: `cheap wetland birds that tuck cards`. |
 | **read a card** | Each card has a page of its own. A bird's page has what the card says, the rulings on it with their sources, and the bonus cards it counts for. |
 | **meet the bird** | A plate from an old bird book, a part about the bird itself with a source behind every statement, and a map of recorded sightings, where the site has them. |
-| **read in your language** | The cards in other languages, as far as players have typed them in from their printed editions. |
+| **read in your language** | The cards in other languages, as far as players have typed them in from their printed editions. In some languages the rest is a machine translation, which each card's page marks as one. |
 | **play** | Birdle, a daily puzzle: guess today's bird. |
 | **use it at the table** | Wingsearch can be installed as an app, and opens without a connection once it has been visited. |
 
@@ -91,13 +91,14 @@ The site's footer says "Visits are counted with GoatCounter, no cookies." This p
 
 **No Google Analytics.** The site does not use Google Analytics, and asks no question about cookies. Both were in the site until a change that was asked on 12 Dec 2026: a first visit was asked whether Google Analytics may count it, and a visitor who said yes was counted by it as well. A browser that still holds the cookies Google Analytics set under this site's host name, or an answer to that question, has them removed at its next visit.
 
-**Kept on your device.** A visit on which you pick nothing sets no cookie. What the site keeps is what you pick, and its own files:
+**Kept on your device.** A visit on which you pick nothing sets no cookie. What the site keeps is what you pick, its own files, and a note of the tab that the page loaded itself anew:
 
 - The language you pick: a cookie, `language`, kept for 180 days from the pick.
 - The expansions and promo packs you switch on or off: a cookie for each set, `expansion.<set>`, kept for a year.
 - The bird display you pick, where it is not the one a first visit is shown: a cookie, `assetPack`, kept for 180 days and removed when you pick "Historical plates" again.
 - Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with "Clear my results" on Birdle's results sheet.
 - The site's own files, so that it opens without a connection: its service worker, and copies of the site's files in the browser's caches.
+- A note that the page loaded itself anew, for a new version of the site or because its service worker could not recover: one entry of the tab's own storage, `wingsearch.new-version`, with which versions it did so for, why and when, and until the page is back how far down it stood, how many cards the list showed, a short number made of the page's address, from which the address cannot be read, and whether the search field had the keyboard; it is written when the page loads itself anew, is sent nowhere, and is gone when the tab is closed.
 
 <details>
 <summary>What exactly is sent: a visit, the kind of page, Birdle, what is used, what is drawn, what a page meets, and the two switches</summary>

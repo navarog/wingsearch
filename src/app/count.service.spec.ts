@@ -1267,13 +1267,16 @@ describe('CountService', () => {
           ? BonusCards.map(card => card.id)
           : familyNames(family).map(name => name.slice(family.length + 1))
 
-        // The members as the data has them, by the form's own query where the family is a filter's.
+        // The members as the data has them, by the form's own query where the family is a filter's,
+        // and by the list of languages where it is a language: a code is handed over as the list
+        // writes it, and one with a region in capitals (`xx-YY`) is said in small letters.
         const query = defaultQuery()
         const handed: (string | number)[] = {
           'filter-power': Object.keys(query.colors), 'filter-food': Object.keys(query.food), 'filter-nest': Object.keys(query.nest),
           'filter-beak': [...Object.keys(query.beak), 'neither'], 'filter-expansions': Object.keys(query.expansion),
           'filter-packs': Object.keys(query.promoPack),
           'filter-habitats': Object.keys(query.stats.habitat),
+          'language-picked': [...LANGUAGE_CODES],
         }[family as string] ?? values
         for (const member of handed) {
           count.used(family as ControlName, member as never)
@@ -1671,8 +1674,9 @@ describe('CountService', () => {
       for (const other of [null, undefined, 182, {}, ['de']])
         count.shownIn(other as unknown as string)
 
-      expect(names(sent).slice(3)).toEqual(LANGUAGE_CODES.map(code => `language-shown-${code}`))
-      expect(LANGUAGE_CODES.length).toBe(12)
+      // A code is said as every member is, in small letters: a code with a region (`xx-YY`) too.
+      expect(names(sent).slice(3)).toEqual(LANGUAGE_CODES.map(code => `language-shown-${code.toLowerCase()}`))
+      expect(LANGUAGE_CODES.length).toBeGreaterThan(1)
     })
 
     it('is not told before the page has been seen, and then as it is at that moment', () => {
@@ -1976,7 +1980,7 @@ describe('CountService', () => {
      */
     const pattern = (family: Family): RegExp => /^(bonus-filter|view-card-(bird|hummingbird|bonus))$/.test(family)
       ? new RegExp(`^${family}-[1-9][0-9]{0,3}$`)
-      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}$`)
+      : family === SHOWN_IN || family === 'language-picked' ? new RegExp(`^${family}-[a-z]{2}(-[a-z]{2})?$`)
         : family === 'filter-points' || family === 'filter-wingspan' ? new RegExp(`^${family}-${PILL}$`)
           : new RegExp(`^${family}-[a-z]+(-[a-z]+)*$`)
 

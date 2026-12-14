@@ -9,6 +9,9 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 // These tests hide and show the filters on a first visit and read, in every frame, where the list
 // starts: it never moves up or down, nothing slides, and the list ends where it began, under the
 // row with the count of cards, with its first row under the margin its grid keeps above itself.
+// From the width at which the filters stand beside the list the grid keeps no such margin, with
+// the filters shown and with them hidden: the first row begins at the top of the list's box, on
+// the line the filters' box begins on (filters-row.spec.ts).
 //
 // (Until the filters had a frame of their own they were a panel that kept a room under itself from
 // 850px: 300px while it was closed and 100px while it was open. The room slid with the panel, and
@@ -18,8 +21,11 @@ import { FILTERS_BESIDE } from '../src/app/search/filters-beside'
 
 /** How far under the row with the count of cards the list's box starts when nothing stands above it, in px. */
 const UNDER_ROW = 12
-/** How far under the top of its box the list's first row starts: the margin its grid keeps above itself (display.component.scss). */
-const ABOVE_FIRST_ROW = 20
+/**
+ * How far under the top of its box the list's first row starts: the margin its grid keeps above
+ * itself (display.component.scss), and none from the width at which the filters stand beside the list.
+ */
+const aboveFirstRow = (width: number) => width >= FILTERS_BESIDE ? 0 : 20
 
 const onPage = (page: Page, selector: string, edge: 'top' | 'bottom') => page.locator(selector)
   .evaluate((part, side: 'top' | 'bottom') => Math.round((part.getBoundingClientRect()[side] + scrollY) * 10) / 10, edge)
@@ -112,7 +118,9 @@ for (const [code, width, height] of [['en', 1280, 800], ['en', 1024, 768], ['en'
       expect.soft(await listTop(page), 'the list once the filters are as the page opened them').toBe(began)
       expect.soft(began, 'the list, directly under the box that holds what stands above it').toBe(await underBox(page))
       expect.soft(began, 'the list, under the row with the count of cards').toBe(Math.round((await underRow(page) + UNDER_ROW) * 10) / 10)
-      expect.soft(await firstRow(page), 'the first row of cards, under the top of the list\'s box').toBe(Math.round((began + ABOVE_FIRST_ROW) * 10) / 10)
+      expect.soft(await firstRow(page), 'the first row of cards, under the top of the list\'s box').toBe(Math.round((began + aboveFirstRow(width)) * 10) / 10)
+      // Beside the filters that is the line their box begins on.
+      if (beside) expect.soft(await firstRow(page), 'the first row of cards, on the line the filters\' box begins on').toBe(await onPage(page, 'app-search aside.filters', 'top'))
     })
   })
 }
