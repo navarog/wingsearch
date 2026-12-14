@@ -2698,6 +2698,11 @@ print whose caption is no name of the card's bird, with a name written by hand o
 page of one other file of Wikimedia Commons sets equal to the card's scientific name
 (`name-tie-other-file`). "How a name is tied", below, has both.
 
+**The card of a race may show a plate of its species** (answered on 13 December 2026), where the
+credit says what is known and what is not. Until then such a plate stayed out: the print letters
+the species alone, and neither the print nor its book says which race was drawn. The kind for it
+is `race-not-told`, below. No plate came in with the kind itself.
+
 Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
 plate's own page (`field`) or the address of another fetched page (`in`), as the words under
 `read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
@@ -2724,6 +2729,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-page-name` | it letters no name of a bird; its own page names the bird by another name than the card's, and one other source says that this name is the card's bird | the page's words for that name, and the words of the page of Wikispecies for the card's bird, or of pages of categories of Wikimedia Commons, that hold that name and the card's scientific name, quoted | "The plate letters no name of a bird. Its page names the bird …, and Wikispecies, which volunteers write, gives that name and this card's scientific name for one species."; for the categories, "… and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card's scientific name." |
 | `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
 | `maker-lettered-not-named` | it letters, in a line two readers read alike, somebody who had a hand in it, whom no fetched page names and the credit does not name | the line as each of two readings gives it, what its word says that one did (`did`), and the page's words for the one the credit names, as the record quotes them for its artist | "The print letters "…" for its …. No page that was read names that one, and the credit names the one the page of this plate gives.", with the line as it was read and what its word says that one did |
+| `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2803,6 +2809,35 @@ is for a picture that shows one of the two, where neither the lettering nor a fe
 which: a record that says what its plate shows (`shows`) has no such note, and the import
 refuses the two together, a reading that lacks either word, one reading, and anything else in
 the note. The credit's sentence has no place. No plate came in with the kind itself.
+
+**`race-not-told`: the card is a race, and the print letters the species alone.** Answered on
+13 December 2026: the card of a race may show a plate of its species, where the credit says what
+is known (the print shows the species and letters the species alone) and what is not (which
+race the painted bird is). A card is a race where its scientific name has three words.
+
+```json
+"scientific": "Sternula nereis davisae",
+"read": { "name": [{ "on": "plate", "words": "STERNULA NEREIS: Gould." }] },
+"notes": [{ "kind": "race-not-told", "readings": ["STERNULA NEREIS: Gould.", "STERNULA NEREIS: Gould."] }]
+```
+
+`readings` is the name the print letters, as each of two readings gives it, and the note holds
+nothing else. The two are the same, letter for letter. The lettering begins with the name of the
+card's species, which is the first two words of the card's scientific name (capitals and joined
+letters are read as the pack reads a lettered name, so CÆRULESCENS is caerulescens); what follows
+the two words is the print's, the one who named the species for one. The record quotes that
+lettering as read on the plate (`read.name`). The credit is given the name of the species as the
+card's scientific name writes it, and its one sentence says both things.
+The import refuses the note on a card whose scientific name has another number of words than
+three, with one reading or two that differ, where the lettering does not begin with the first
+two words of the card's scientific name, where it holds the word of the card's race (the print
+then letters the race, and no note is needed), where the record does not quote the lettering as
+read on the plate, beside a note on how a name is tied (`name-tie-list` for one, or a kind of
+"How a name is tied", below: such a note is for another name than the card's), and with
+anything else in it. **What ties the plate to the card is not this note's:** a plate from a book
+whose print gives neither name of its card whole has its line under `species` in
+`decisions.json`, as before, and that line says what is known of the race. No plate came in with
+the kind itself.
 
 **`maker-unsure`: the print's own line on its maker could not be read for certain.** A credit
 names the one the plate prints as its maker (the hand review's line for card 603, under `credit`

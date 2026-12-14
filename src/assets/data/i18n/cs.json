@@ -17075,6 +17075,9 @@
     },
     "The print letters \"{line}\" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.": {
       "Translated": null
+    },
+    "The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.": {
+      "Translated": null
     }
   },
   "parameters": {

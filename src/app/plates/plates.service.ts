@@ -95,6 +95,8 @@ export interface PlateLicence {
  * `maker-lettered-not-named`: the print letters, in `line`, somebody who had a hand in the plate
  * and whom the credit does not name, because no page that was read names that one; `did` is what
  * the line's word says that one did.
+ * `race-not-told`: this card's bird is a race, the print letters the species alone, `name`, and
+ * nothing that was read says which race the painted bird is.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -117,6 +119,7 @@ export type PlateNote =
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
+  | { kind: 'race-not-told', name: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -414,6 +417,13 @@ export const NOTE_NAME_TIE_OTHER_FILE = phrase('The print\'s caption is no name 
  */
 // eslint-disable-next-line max-len
 export const NOTE_MAKER_LETTERED_NOT_NAMED = phrase('The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.')
+/**
+ * The card of a race with a plate of its species (answered on 13 December 2026). What is known:
+ * the print letters the species alone, whose name goes where the braces are, and shows it. What
+ * is not: which race the painted bird is.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -458,6 +468,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-other-file': return { text: NOTE_NAME_TIE_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{names}', fill: note.gives.join(', ') } }
     // eslint-disable-next-line max-len
     case 'maker-lettered-not-named': return { text: NOTE_MAKER_LETTERED_NOT_NAMED, place: '{line}', fill: note.line, second: { place: '{did}', fill: note.did } }
+    case 'race-not-told': return { text: NOTE_RACE_NOT_TOLD, place: '{name}', fill: note.name }
     default: return null
   }
 }

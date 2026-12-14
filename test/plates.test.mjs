@@ -207,14 +207,15 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // gives a plate that letters none (it gives the credit that name and what ties it, Wikispecies or categories), and a
 // name written by hand that the page of another file ties (it gives the credit that name and the names the file's own
 // page gives). And a maker whom the print letters and the credit does not name (it gives the credit the line as it was
-// read and what its word says that one did).
+// read and what its word says that one did). And the card of a race whose print letters the species alone (answered on 13
+// December 2026: the credit is given the name of the species, which is the first two words of the card's scientific name).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
     'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file',
-    'maker-lettered-not-named']
+    'maker-lettered-not-named', 'race-not-told']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
     'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name',
-    'maker-lettered-not-named': 'line' }
+    'maker-lettered-not-named': 'line', 'race-not-told': 'name' }
 // The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
 // their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
 // Wikimedia Commons, and the page of another file.
@@ -237,7 +238,9 @@ const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(note.kind === 'name-tie-page-name' ? { by: (note.quotes ?? []).some(quote => /^https:\/\/species\.wikimedia\.org\//.test(quote.in ?? '')) ? 'wikispecies' : 'categories' } : {}),
     ...(note.kind === 'name-tie-other-file' ? { gives: note.gives } : {}),
     // the print's line on a maker whom the credit does not name, as the first reading has it, and what its word says that one did
-    ...(note.kind === 'maker-lettered-not-named' ? { line: note.readings[0], did: note.did } : {}) })
+    ...(note.kind === 'maker-lettered-not-named' ? { line: note.readings[0], did: note.did } : {}),
+    // the name of the species on the card of a race: the first two words of the card's scientific name, which the note does not hold
+    ...(note.kind === 'race-not-told' ? { name: plate.scientific.split(' ').slice(0, 2).join(' ') } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -4062,6 +4065,7 @@ const NOTE_SENTENCES = {
     'name-tie-page-name': ['NOTE_NAME_TIE_PAGE_NAME', 'The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card\'s scientific name for one species.'],
     'name-tie-other-file': ['NOTE_NAME_TIE_OTHER_FILE', 'The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.'],
     'maker-lettered-not-named': ['NOTE_MAKER_LETTERED_NOT_NAMED', 'The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.'],
+    'race-not-told': ['NOTE_RACE_NOT_TOLD', 'The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -4146,9 +4150,9 @@ test('a note of a credit has one form for every kind: its kind and what the kind
 
     await onTheMadeUpPlate(async ({ tried, refused, pictures, whole }) => {
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
-        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named'],
-            'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, and a maker whom the credit does not name, '
-            + 'which is for a plate on another ground than this one\'s: the last two have a test of their own')
+        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told'],
+            'the kinds that are for a file of Wikimedia Commons, the picture of a painting, which is for a record without a work, a maker whom the credit does not name, '
+            + 'which is for a plate on another ground than this one\'s, and the card of a race, which this card is not: the last three have a test of their own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
             const run = await tried(withNote(kind))
@@ -4835,6 +4839,69 @@ test('a note says that the print letters a maker whom the credit does not name, 
         assert.match(named.stderr, new RegExp(`^${MADE_UP_ID} notes \\(maker-lettered-not-named\\): the fetched page names Carl Sample, whom the note says no fetched page names: `, 'm'))
     } finally {
         rmSync(folder, { recursive: true, force: true })
+    }
+})
+
+// The card of a race may show a plate of its species (answered on 13 December 2026), where the credit says what is
+// known and what is not. The card's bird is a race: its scientific name has three words. The print shows the species and
+// letters the species alone, and neither the print nor its book says which race was drawn. The note holds the name the
+// print letters, as each of two readings gives it, and nothing else; the credit is given the name of the species, the
+// first two words of the card's scientific name. Shown on a made-up plate of a card that is a race and has no plate:
+// the made-up plate that stands on its year and its place, as the Greater Snow Goose's.
+const RACE_CARD = { id: '481', bird: 'Greater Snow Goose', scientific: 'Anser caerulescens atlanticus', species: 'Anser caerulescens' }
+test('a note says that the print letters the species alone on the card of a race, and that which race was painted is not known', needsPython, async () => {
+    const card = [...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].find(found => String(found.id) === RACE_CARD.id)
+    assert.deepEqual([card['Common name'], card['Scientific name']], [RACE_CARD.bird, RACE_CARD.scientific], 'the card the test makes its plate up for')
+    const lettering = 'ANSER CÆRULESCENS. Linn.'
+    const raced = { kind: 'race-not-told', readings: [lettering, lettering] }
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-race-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${RACE_CARD.id}.webp`), picture)
+        const whole = { ...structuredClone(MADE_UP_FACTS_RECORD), bird: RACE_CARD.bird, scientific: RACE_CARD.scientific, picture: { bytes: picture.length, sha256: sha256(picture) } }
+        whole.read.name = [{ on: 'plate', words: lettering }]
+        const tried = (change = () => {}, id = RACE_CARD.id) => {
+            const plate = structuredClone(whole); plate.notes = [structuredClone(raced)]; change(plate.notes[0], plate)
+            return runImport({ [id]: plate }, { pictures, mode: [] })
+        }
+        const taken = await tried()
+        assert.equal(taken.code, 0, taken.stderr)
+        assert.deepEqual(taken.written.credits[RACE_CARD.id].notes, [{ kind: 'race-not-told', name: RACE_CARD.species }])
+        assert.deepEqual(noteCredit(raced, whole), taken.written.credits[RACE_CARD.id].notes[0])
+        // The lettering may go on after the name, with the one who named the species, and may be in small letters.
+        const small = await tried((note, plate) => { note.readings = ['Anser caerulescens', 'Anser caerulescens']; plate.read.name = [{ on: 'plate', words: 'Anser caerulescens' }] })
+        assert.equal(small.code, 0, small.stderr)
+        // And the rule can fail.
+        const refused = async list => {
+            const runs = await Promise.all(list.map(([, change, , id]) => tried(change, id)))
+            list.forEach(([what, , message], at) => {
+                assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+                assert.match(runs[at].stderr, message, what)
+            })
+        }
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), picture)
+        await refused([
+            ['the kind on a card that is no race', (note, plate) => { plate.bird = MADE_UP_FACTS_RECORD.bird; plate.scientific = MADE_UP_FACTS_RECORD.scientific; plate.read.name = structuredClone(MADE_UP_FACTS_RECORD.read.name) },
+                /"notes" \(race-not-told\): the card's scientific name is 'Botaurus lentiginosus', which has 2 words: the note is for the card of a race, whose scientific name has three/, MADE_UP_ID],
+            ['a lettered name of another species', (note, plate) => { note.readings = ['ANSER HYPERBOREUS. Pall.', 'ANSER HYPERBOREUS. Pall.']; plate.read.name = [{ on: 'plate', words: 'ANSER HYPERBOREUS. Pall.' }] },
+                /"notes" \(race-not-told\): the print letters 'ANSER HYPERBOREUS\. Pall\.', which does not begin with Anser caerulescens, the first two words of the card's scientific name: the note is for a print that letters the name of the card's own species; a print that letters another name has a note on how that name is tied/],
+            ['a print that letters the race', (note, plate) => { note.readings = ['Anser caerulescens atlanticus', 'Anser caerulescens atlanticus']; plate.read.name = [{ on: 'plate', words: 'Anser caerulescens atlanticus' }] },
+                /"notes" \(race-not-told\): the print letters 'Anser caerulescens atlanticus', which holds atlanticus, the word of the card's race: the note is for a print that letters the species alone, and is left out/],
+            ['two readings that differ', note => { note.readings[1] = 'ANSER CÆRULESCENS. Lath.' },
+                /"notes" \(race-not-told\): the two readings differ \('ANSER CÆRULESCENS\. Linn\.' and 'ANSER CÆRULESCENS\. Lath\.'\): the note is for a name that two readers read alike/],
+            ['one reading', note => { note.readings = [lettering] },
+                /"notes" \(race-not-told\): "readings", the name the print letters as each of two readers read it: two readings/],
+            ['a name that the record does not quote as read on the plate', (note, plate) => { plate.read.name = [{ on: 'plate', words: 'The Snow Goose' }] },
+                /"notes" \(race-not-told\): "read\.name" quotes no lettering of the plate \("on": "plate"\) that holds 'ANSER CÆRULESCENS\. Linn\.': the name the note gives is a name the record quotes as read on the plate/],
+            ['the kind beside a note on how a name is tied', (note, plate) => { plate.notes.push({ kind: 'name-tie-book', name: 'Anser hyperboreus', readings: ['Anser hyperboreus', 'Anser hyperboreus'], quotes: [{ in: plate.fetched.page.address, words: 'Anser hyperboreus, the Snow Goose (Anser caerulescens atlanticus)' }] }) },
+                /"notes" \(race-not-told\): the record also has the note "name-tie-book", which says how another name than the card's is tied: this note is for a print that letters the name of the card's own species, and the two do not stand together/],
+            ['a field that the form does not name', note => { note.name = 'Anser caerulescens' },
+                /"notes" \(race-not-told\): the kind and "readings", and nothing else/],
+            ['a sentence typed into the note', note => { note.sentence = 'Which race this is, nobody knows.' },
+                /"notes" \(race-not-told\): the kind and "readings", and nothing else/],
+        ])
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
     }
 })
 
@@ -6205,14 +6272,15 @@ test('the strings of the switch and of the info button the plates once had, and 
 // `{other}` the second year that a plate's page gives: those fall back to English too. `{names}` is where the sentence of a
 // name that another file's page ties gives the names the plate's own page gives, beside `{name}`: a translation that has
 // lost either falls back to English. `{line}` and `{did}` are the print's line on a maker whom the credit does not name
-// and what its word says that one did: a translation that has lost either falls back to English.
+// and what its word says that one did: a translation that has lost either falls back to English. `{name}` in the sentence
+// of the card of a race is the name of the species, and a translation that has lost it falls back to English too.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
-        ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'],
+        ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

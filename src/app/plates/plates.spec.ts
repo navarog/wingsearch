@@ -26,6 +26,7 @@ import {
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
+  NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -880,6 +881,34 @@ describe('historical plates', () => {
         })
       })
 
+      // The card of a race with a plate of its species (answered on 13 December 2026).
+      describe('the card of a race whose print letters the species alone', () => {
+        const race: PlateNote = { kind: 'race-not-told', name: 'Sternula nereis' }
+        const told = 'The print letters the species alone, Sternula nereis, and shows that species. '
+          + 'This card is one race of it, and nothing that was read says which race the painted bird is.'
+
+        it('says what is known, the species the print letters and shows, and what is not, which race was painted', () => {
+          expect(groundFacts(noted(race), english)).toEqual([told])
+          expect(groundFacts(noted({ kind: 'race-not-told', name: 'Anser caerulescens' }), english))
+            .toEqual(['The print letters the species alone, Anser caerulescens, and shows that species. '
+              + 'This card is one race of it, and nothing that was read says which race the painted bird is.'])
+        })
+
+        it('stands last, after the other notes, in the credit\'s order', () => {
+          expect(groundFacts(noted({ kind: 'maker-unsure', role: 'illustrator' }, race), english).slice(-2)).toEqual([
+            'The print names its maker in a line that could not be read for certain, so the credit names the illustrator its page gives.',
+            told,
+          ])
+        })
+
+        it('puts the name where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (translated: string) => groundFacts(noted(race), words => words === NOTE_RACE_NOT_TOLD ? translated : words)
+
+          expect(into('Nur die Art, {name}, steht auf dem Druck.')).toEqual(['Nur die Art, Sternula nereis, steht auf dem Druck.'])
+          expect(into('Nur die Art steht auf dem Druck.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1077,7 +1106,7 @@ describe('historical plates', () => {
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
-          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named']
+          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

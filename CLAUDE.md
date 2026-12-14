@@ -2120,6 +2120,18 @@ beside the note that no maker's line was found and with a sentence typed into it
 It holds the words in which a print says who did what to being the same in the import and in `check-fetched.py`,
 and runs `check-fetched.py` on a folder it makes with such a note:
 a fetched page that names the lettered maker is refused.
+It runs the import on the kind for the card of a race whose print letters the species alone (answered on 13 December 2026),
+on a made-up plate of a card that is a race:
+which passes with the name of the species in its credit,
+with a lettering that goes on after the name and with one in small letters,
+and is refused on a card that is no race,
+with a lettered name of another species,
+with a lettering that holds the word of the card's race,
+with two readings that differ,
+with one reading,
+with a name that the record does not quote as read on the plate,
+beside a note on how a name is tied,
+and with a field that the form does not name or a sentence typed into it.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -16812,6 +16824,27 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so that the line that was not read for certain is another line of the print.
   `check-fetched.py` reads the plate's own fetched page for the lettered name and refuses a note whose page has it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LETTERED_NOT_NAMED` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **The card of a race may show a plate of its species** (answered on 13 December 2026), where the credit says what is known and what is not.
+  `race-not-told`:
+  the card's bird is a race,
+  which a card is where its scientific name has three words;
+  the print shows the species and letters the species alone,
+  and neither the print nor its book says which race was drawn;
+  the note has the name the print letters as each of two readings gives it,
+  and nothing else;
+  the credit is given the name of the species,
+  the first two words of the card's scientific name,
+  and its sentence says that the print letters the species alone and shows it,
+  and that nothing that was read says which race the painted bird is.
+  The import refuses the note on a card whose scientific name has another number of words than three,
+  where the two readings differ,
+  where the lettering does not begin with the first two words of the card's scientific name,
+  where it holds the word of the card's race,
+  where the record does not quote the lettering as read on the plate,
+  beside a note on how a name is tied,
+  and with anything else in it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_RACE_NOT_TOLD` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
