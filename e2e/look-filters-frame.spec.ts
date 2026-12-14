@@ -376,8 +376,18 @@ test.describe('on the list\'s page', () => {
     })
     // A notch of the wheel with the pointer over the filters, and the page once it has come to rest:
     // a wheel's scroll slides, and a browser keeps a run of notches with the box that took the first.
+    // The first read comes once the page has drawn since the wheel's call came back. The call is
+    // back when the browser has taken the wheel's event, and the scroll comes with the page's next
+    // frame: in the tests' browser the whole notch was in the first frame after the call, 12 ms
+    // after it in a quiet run. Read straight after the call, a notch whose frame came later than the
+    // 150 ms between two reads was taken as come to rest with nothing moved, which ended the first
+    // loop below with the filters far from their own end. Measured on 14 Dec 2026 with the browser's
+    // frames held back after each notch and nothing else changed: held 100 ms, 12 of 12 runs passed;
+    // held 200 ms, 12 of 12 failed; held 400 ms, 24 of 24, each with 1,995 to 2,195px of the filters'
+    // own scroll left, and a second later the notch had moved them after all.
     const notch = async () => {
       await page.mouse.wheel(0, 100)
+      await drawn(page)
       let last = await at()
       await expect.poll(async () => {
         await page.waitForTimeout(150)
