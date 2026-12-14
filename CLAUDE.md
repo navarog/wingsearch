@@ -11115,7 +11115,8 @@ The sets are written together when one is switched: the five expansions by the E
 The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
 The tab's own storage holds one entry,
 `wingsearch.new-version`:
-the mark of a page that loaded itself anew for a new version of the site,
+the mark of a page that loaded itself anew,
+for a new version of the site or because its service worker could not recover,
 gone when the tab is closed (see "How a new version reaches a visitor").
 The service worker and its caches are the browser's copy of the site's files (see "What the service worker keeps for a visit without a connection").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,

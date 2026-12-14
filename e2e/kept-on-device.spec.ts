@@ -9,8 +9,8 @@ import { NO_GOOGLE, expect, test } from './fixtures'
 // kept-on-device.json. The list is everything the site keeps: three kinds of cookie, each
 // written when the visitor picks something, Birdle's one entry of the browser's storage, the
 // site's service worker with its caches, and one entry of the tab's own storage, the note of a
-// page that was loaded anew for a new version of the site (src/app/new-version), which no walk
-// meets and e2e/new-version.spec.ts reads. A change that stores something else, keeps it elsewhere
+// page that loaded itself anew, for a new version of the site or because its worker could not
+// recover (src/app/new-version), which no walk meets and e2e/new-version.spec.ts reads. A change that stores something else, keeps it elsewhere
 // or for another time, or asks another host, is red here until the list says so. The README's part
 // "Kept on your device" is held to the same list (test/count.test.mjs).
 //
