@@ -1295,3 +1295,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	species	https://species.wikimedia.org/wiki/Egretta_garzetta	2026-12-12T02:06:32Z	114624	9f04674ada39ac6297bdc9bec46b102e3831e724927fdc162e6a08e0f9e9a190
 61	page	https://commons.wikimedia.org/wiki/File:301_Canvas_backed_Duck.jpg	2026-12-11T16:52:11Z	105990	fb3e10c1c8f13a742bd0d7a171411c141fdb2ba2ab9ac9d3b1be7c89de86a0c6
 61	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/301_Canvas_backed_Duck.jpg/960px-301_Canvas_backed_Duck.jpg	2026-12-11T16:57:13Z	143754	43befc74dc7693c426a9ee94b341ed952db912636024d64ea0e752c86e73ce60
+699	page	https://commons.wikimedia.org/wiki/File:SpermophilaKeulemans.jpg	2026-12-11T20:23:11Z	94690	f01eed2f4697e500cc71f5dc86de61fe18e8b9aff68acb59ec821eb77b88e9ba
+699	rendition	https://upload.wikimedia.org/wikipedia/commons/0/03/SpermophilaKeulemans.jpg	2026-12-05T02:34:45Z	183904	a93c9cab62367244d9381437df38880c9588468acb84bb2a11c9f915daee5f28
