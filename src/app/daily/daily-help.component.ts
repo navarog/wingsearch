@@ -9,9 +9,10 @@ import { useWords } from './daily-translate'
 import { WORDS } from './daily-words'
 
 /**
- * How to play Birdle, as a sheet over the page: shown by itself to a visitor who has not played here yet,
- * and from the button in the page's head after that. It is the browser's own modal dialog, so the
- * keyboard stays inside it and Escape closes it.
+ * How to play Birdle, as a sheet over the page: shown by itself to a visitor until they have closed it
+ * once in this browser, and from the button in the page's head after that. It is the browser's own
+ * modal dialog, so the keyboard stays inside it and Escape closes it. The page hears of each of its
+ * three ways out (the button, a click beside the sheet, Escape) as `closed`.
  */
 @Component({
   selector: 'app-daily-help',

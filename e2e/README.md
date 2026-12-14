@@ -4965,6 +4965,41 @@ nothing that is laid out may change its place after the first frame that shows t
 and for a visitor who asked for reduced motion nothing may animate.
 A finished game that is loaded again shows the same reveal, there at once.
 
+[daily-help-once.spec.ts](daily-help-once.spec.ts) is Birdle's sheet "How to play", which opens by itself until a visitor has closed it once in that browser and from then on only from its button.
+Until December 2026 the page asked only whether the browser kept a game, and closing the sheet wrote nothing, so a visitor who closed the sheet and guessed no bird was shown it again at every visit.
+Each story begins in a browser that holds nothing, with the page's clock at the day the puzzle's tests play.
+A first visit must show the sheet, with "Start guessing" under the keyboard, and keep nothing while the sheet stands open: what says that the sheet was closed is written when it closes.
+Closed without a guess,
+the sheet must not open again:
+back from the cards by Birdle's door of the band,
+back by the browser's Back,
+after a refresh,
+on the next day,
+with another language picked on the list,
+and after each of the sheet's three ways out (its button, a click on the ground beside it, the Escape key).
+With a mouse the guess field then has the keyboard; on a touch screen the page leaves the keyboard where it is, as it does for anyone who has played.
+A refresh while a first visit's sheet still stands open must show the sheet again, and so must a second browser, whatever the first has closed.
+The sheet's own button must open it with "Close" before a guess, after one, after a game's end and on a later visit.
+Where the browser refuses storage the sheet must show and close,
+the game must be played and the page must say that nothing can be kept;
+the next visit is a first visit there,
+because what was seen is the page's own memory,
+like the game.
+A browser whose entry holds a game and no mark, as the site wrote it before, must not be shown the sheet, and opening the page must leave the entry as it is.
+After each story the browser must keep the one entry `wingsearch.daily` and nothing else,
+in its storage or in the tab's own:
+`v` 1,
+the days as they were,
+and the mark;
+and after "Clear my results" no entry,
+no sheet in that visit,
+and a first visit at the next.
+A test that holds the sheet to staying closed waits first for what the page does by itself when it is first drawn (`settled()` of [daily.ts](daily.ts)),
+and a test that closes the sheet waits the same way before it leaves the page:
+the browser tells a page that a dialog has closed a moment after it has closed it.
+The same over the page's own load for a new version is story C2 of [new-version.spec.ts](new-version.spec.ts).
+**A test that comes to the puzzle a second time without a guess meets no sheet any more**: it closes a newcomer's sheet only where one is open, as `openDaily()` does.
+
 [daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in a German that has none of its sentences.
 The tests answer the request for the German file themselves,
 with the build's own file as the German workbook alone has it ([workbook-only.ts](workbook-only.ts)) and every row of the puzzle empty,

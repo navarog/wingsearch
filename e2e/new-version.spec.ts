@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { ZONE, at, guess, helpSheet, rows, wrongGuesses } from './daily'
+import { ZONE, at, guess, guessBox, helpSheet, rows, settled, wrongGuesses } from './daily'
 import { test as base, expect, firstPage, searchBox, tiles } from './fixtures'
 import { VersionsHost, nextVersion, versionsHost } from './two-versions'
 
@@ -368,6 +368,31 @@ test.describe('a new version of the site', () => {
       expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the game as the browser keeps it').toBe(game)
       // Someone who has played is not shown how to play again.
       await expect(helpSheet(page)).toBeHidden()
+    })
+
+    // The sheet that says how to play opens by itself until it has been closed once, and the load of
+    // the page's own is no first visit: what says that the sheet was closed is part of the entry the
+    // browser keeps for the puzzle, which the load leaves as it is.
+    test('C2: a newcomer who has closed "How to play" and guessed nothing is not shown it again after the load of its own', async ({ page, host, versions, isMobile }) => {
+      await page.clock.install({ time: at() })
+      await onDevice(page, versions, 'birdle')
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+      await expect(helpSheet(page)).toBeHidden()
+      // The browser tells the page that the sheet has closed a moment after it has closed it.
+      await settled(page)
+      host.publish('second')
+      const loads = loadsOf(page)
+      await front(page)
+      await shows(page, versions.second)
+      expect(loads.count, 'loads of the page: one of its own').toBe(1)
+      await expect(page).toHaveURL(/\/wingsearch\/birdle$/)
+      await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+      await expect(rows(page)).toHaveCount(0)
+      await settled(page)
+      await expect(helpSheet(page), 'the sheet "How to play" after the load of the page\'s own').toBeHidden()
+      // With a mouse or a trackpad the guess field has the keyboard, as for anyone who has played.
+      if (!isMobile) await expect(guessBox(page)).toBeFocused()
+      expect(await page.evaluate(() => localStorage.getItem('wingsearch.daily')), 'the entry as the browser keeps it').toBe('{"v":1,"days":{},"seen":true}')
     })
   })
 

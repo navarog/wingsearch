@@ -225,6 +225,131 @@ describe('DailyPageComponent', () => {
     expect(controls).toEqual(['birdle-sheet'])
   })
 
+  // The sheet opens by itself until it has been closed once in the browser, and from then on only
+  // from its button. Until December 2026 the page asked only whether the browser kept a game, so a
+  // visitor who closed the sheet and guessed nothing was shown it again at every visit.
+  describe('the sheet that says how to play', () => {
+    const sheet = () => element.querySelector<HTMLDialogElement>('app-daily-help dialog')
+    const SEEN_ONLY = '{"v":1,"days":{},"seen":true}'
+
+    /**
+     * Closes the sheet and waits until the page has heard of it: the browser tells of a closed
+     * dialog a moment after it has closed it, and the page writes what it keeps then.
+     */
+    async function closeSheet(by: (sheet: HTMLDialogElement) => void = sheet => sheet.querySelector<HTMLElement>('.done').click()) {
+      const told = new Promise<void>(done => sheet().addEventListener('close', () => done(), { once: true }))
+      by(sheet())
+      await told
+      fixture.detectChanges()
+    }
+
+    const WAYS: [string, (sheet: HTMLDialogElement) => void][] = [
+      ['its button', sheet => sheet.querySelector<HTMLElement>('.done').click()],
+      // A click whose target is the sheet itself is a click on what dims the page beside it.
+      ['a click beside the sheet', sheet => sheet.click()],
+      // Escape is the browser's own way out of its dialog, and no key that a spec sends is taken
+      // for it: the sheet is closed as the browser closes it.
+      ['Escape, which is the browser closing its dialog', sheet => sheet.close()],
+    ]
+    for (const [way, leave] of WAYS) {
+      it(`opens by itself for a visitor until they have closed it, and not again once they have closed it by ${way}`, async () => {
+        open()
+        expect(sheet().open).toBe(true)
+        expect(sheet().querySelector('.done').textContent).toBe('Start guessing')
+        // Nothing is kept while it stands open: the mark is written when it closes.
+        expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+        await closeSheet(leave)
+        expect(sheet().open).toBe(false)
+        expect(localStorage.getItem(STORAGE_KEY)).toBe(SEEN_ONLY)
+        // The next visit, with no guess made, and the day after it.
+        fixture.destroy()
+        open()
+        expect(sheet().open).toBe(false)
+        fixture.destroy()
+        open({ number: TODAY + 1 })
+        expect(sheet().open).toBe(false)
+        expect(localStorage.getItem(STORAGE_KEY)).toBe(SEEN_ONLY)
+        // Its button still opens it, with "Close".
+        element.querySelector<HTMLElement>('.open-help').click()
+        fixture.detectChanges()
+        expect(sheet().open).toBe(true)
+        expect(sheet().querySelector('.done').textContent).toBe('Close')
+        // The sheet that opened by itself and its closing were no press that is counted, and no
+        // game: the button's press is the one name.
+        expect(controls).toEqual(['birdle-sheet'])
+        expect(games).toEqual([])
+        // One entry of the browser's storage, and nothing in the tab's own.
+        expect(Object.keys(localStorage).filter(key => /daily|birdle|seen|help/i.test(key))).toEqual([STORAGE_KEY])
+        expect(Object.keys(sessionStorage).filter(key => /daily|birdle|seen|help/i.test(key))).toEqual([])
+      })
+    }
+
+    it('is shown again where it was never closed: a page that is left while the sheet stands open has written nothing', () => {
+      open()
+      expect(sheet().open).toBe(true)
+      fixture.destroy()
+      expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+      open()
+      expect(sheet().open).toBe(true)
+      expect(sheet().querySelector('.done').textContent).toBe('Start guessing')
+    })
+
+    // An entry from before December 2026 holds a game and no mark.
+    it('is not opened where the browser keeps a game and no mark; closed from its button it adds the mark and keeps the game', async () => {
+      const game = serializeProgress(withGuess(emptyProgress(), TODAY, wrong(1)[0], answer()), TODAY)
+      expect(game).toMatch(/^\{"v":1,"days":\{"8":\{"g":\[\d+\]\}\}\}$/)
+      localStorage.setItem(STORAGE_KEY, game)
+      open()
+      expect(sheet().open).toBe(false)
+      expect(element.querySelectorAll('app-daily-row').length).toBe(1)
+      // Opening the page writes nothing.
+      expect(localStorage.getItem(STORAGE_KEY)).toBe(game)
+      element.querySelector<HTMLElement>('.open-help').click()
+      fixture.detectChanges()
+      expect(sheet().querySelector('.done').textContent).toBe('Close')
+      await closeSheet()
+      expect(localStorage.getItem(STORAGE_KEY)).toBe(game.replace(/\}$/, ',"seen":true}'))
+      expect(element.querySelectorAll('app-daily-row').length).toBe(1)
+      // Closed a second time, it writes nothing more.
+      const write = spyOn(Storage.prototype, 'setItem').and.callThrough()
+      element.querySelector<HTMLElement>('.open-help').click()
+      fixture.detectChanges()
+      await closeSheet()
+      expect(write.calls.allArgs().filter(([key]) => key === STORAGE_KEY)).toEqual([])
+    })
+
+    it('goes with the entry at "Clear my results": no sheet in that visit, and the next visit is a first visit', async () => {
+      open()
+      await closeSheet()
+      guess(wrong(1)[0])
+      expect(JSON.parse(localStorage.getItem(STORAGE_KEY))).toEqual({ v: 1, days: { [TODAY]: { g: [jasmine.any(Number)] } }, seen: true })
+      page.clearStats()
+      fixture.detectChanges()
+      expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+      expect(sheet().open).toBe(false)
+      fixture.destroy()
+      open()
+      expect(sheet().open).toBe(true)
+      expect(sheet().querySelector('.done').textContent).toBe('Start guessing')
+    })
+
+    it('closes where the browser refuses storage as it does anywhere, and is shown again by a page that is made again', async () => {
+      spyOn(Storage.prototype, 'setItem').and.throwError(new DOMException('denied', 'SecurityError'))
+      open()
+      expect(sheet().open).toBe(true)
+      await closeSheet()
+      expect(sheet().open).toBe(false)
+      expect(page.kept()).toBe(false)
+      expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+      guess(wrong(1)[0])
+      expect(element.querySelectorAll('app-daily-row').length).toBe(1)
+      // What was seen is the page's own memory there, like the game: a page that is made again has none.
+      fixture.destroy()
+      open()
+      expect(sheet().open).toBe(true)
+    })
+  })
+
   // Three buttons open a sheet and share one name. The service sends a name once for a page load,
   // so a button is held to the name only by a press of its own: each is pressed here by itself.
   it('hands the count the sheet\'s name from each of its three buttons: "How to play", "Results" and "Your results"', () => {
