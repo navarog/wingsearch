@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 651 plates: 612 birds and 39 hummingbirds; 525 are files of Wikimedia Commons and 126 are leaves of books at the Internet Archive. The scans of 42 of them are under a licence that asks for credit, 41 under CC BY 2.0 and 1 under a ShareAlike licence, and their credits name it. 2 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 11 more have a record and are held back: 2 whose file was changed after the scan was made, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 5 held to be looked at again. 385 credits name who the scan comes from.
+The pack holds 652 plates: 613 birds and 39 hummingbirds; 526 are files of Wikimedia Commons and 126 are leaves of books at the Internet Archive. The scans of 43 of them are under a licence that asks for credit, 42 under CC BY 2.0 and 1 under a ShareAlike licence, and their credits name it. 2 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 10 more have a record and are held back: 2 whose file was changed after the scan was made, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 4 held to be looked at again. 386 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -325,7 +325,7 @@ The ground says what must be true. The record says where that was read.
 | `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 508 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 43 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 50 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 51 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 18 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 7 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
@@ -755,7 +755,7 @@ and a person's own picture under an older ShareAlike version (made up, as the te
 
 A plate whose page states a public-domain mark and a licence keeps its `ground` and has the
 `licence` beside it: the plate is in the public domain, and the scan is credited as the library
-that offers it asks. 41 of the 42 licensed plates of the pack are of this kind. Their scans were posted
+that offers it asks. 42 of the 43 licensed plates of the pack are of this kind. Their scans were posted
 by the Biodiversity Heritage Library under CC BY 2.0, the page of each says so in its licensing
 section and in the review of the upload, and it names the library as where the file comes from.
 The forty-second is the Keel-Billed Toucan's (card 640), the first plate of the pack under a
@@ -962,7 +962,7 @@ public domain or under CC0 first, then one under CC BY, and one under a ShareAli
 where none of those fits the bird. The import sees one record per card and cannot look, so a
 record under a ShareAlike licence has to say what was looked at: `licence.freer`, one line on
 which freer pictures of the bird were looked at and why none was taken. The import refuses a
-ShareAlike record without it, and nothing reads the line but a person. For the 41 under CC BY 2.0
+ShareAlike record without it, and nothing reads the line but a person. For the 42 under CC BY 2.0
 the records hold no other scan of the same plate; nobody searched Wikimedia Commons for one.
 **A picture that a model made stays out whatever its licence**, and so does a host that refused
 a request: neither is something a record can show, and both are for whoever brings a picture in.
@@ -1132,7 +1132,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22 that were counted before
-  any plate was edited. 165 plates of that kind have had their scene taken away since (the
+  any plate was edited. 166 plates of that kind have had their scene taken away since (the
   first were the American White Pelican, card 12, which was kept whole as a rectangle with its
   border, the Anhinga, 14, and the American Bittern, 4: "The edit", below; and fifty-seven more,
   which the table of "The plates that were edited" names, and says "background removed" for each:
@@ -1259,11 +1259,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   12 December 2026 ("The plates that came in after the answers of 12 December 2026: cards 403, 407, 414 and 427", below), each a row of that table too:
   the Indian Peafowl (403), the Little Grebe (407) and the Plumbeous Redstart (414);
   each of these three had a painted scene;
-  and one more file of Wikimedia Commons, whose picture was cut on
-  12 December 2026 ("The plates that were cut on 12 December 2026 and came in after the answers: cards 285, 329, 338 and 342", below), a row of that table too:
-  the Red Wattlebird (329);
-  it had no painted scene either and is counted for its credit's words: what
-  was taken away there is told in its row of the table;
+  and two more files of Wikimedia Commons, whose pictures were cut on
+  12 December 2026 ("The plates that were cut on 12 December 2026 and came in after the answers: cards 285, 329, 338 and 342", below), each a row of that table too:
+  the Eastern Whipbird (285) and the Red Wattlebird (329);
+  neither of these two had a painted scene, and both are counted for their credits' words: what
+  was taken away there is told in each row of the table;
   and three more files of Wikimedia Commons, which came into the pack on
   13 December 2026 ("The plates that came in on 13 December 2026: cards 335, 457, 500 and 571", "The print that became the Laughing Kookaburra's plate on 13 December 2026: card 303" and "The plate whose name is tied through an older name, in the pack since 13 December 2026: card 662", below), rows of that table too:
   the Laughing Kookaburra (303), the Red-Breasted Meadowlark (662) and the Whooper Swan (571);
@@ -1498,10 +1498,10 @@ softened", in that order. It reads no mask and no scan. A plate under a licence 
 credit may be edited like any other since 9 December 2026 ("A licence that asks for credit",
 above): the site then says what was done in the licence's own line, "Adapted (cut to the card,
 background removed, edges softened) from …", and draws no separate line "Edited for Wingsearch".
-Seven licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
+Eight licensed plates of the pack are edited, the White-Tipped Dove's (card 706), the Andean
 Cock-of-the-Rock's (card 603), the Blue-Grey Tanager's (card 612), the Many-Colored
 Fruit-Dove's (card 312), the Plumbeous Redstart's (card 414), the Grassland Sparrow's (card
-628) and the Keel-Billed Toucan's (card 640). What changes a colour
+628), the Keel-Billed Toucan's (card 640) and the Eastern Whipbird's (card 285). What changes a colour
 (`levels`) is refused for a licensed plate as for every other.
 
 ```bash
@@ -2084,18 +2084,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-516 of the 651 plates have a larger picture: 516 from the scan's own pixels and none
+517 of the 652 plates have a larger picture: 517 from the scan's own pixels and none
 enlarged by an upscaler. 135 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 119 that were edited after the cut and have no larger picture of their edit
-(160 of the 279 plates that were edited after the cut have the larger picture of their edit: "An
+(161 of the 280 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 37.4 MB (the card's pictures are 17.5 MB); the mean is 72 kB and
+Together the larger pictures are 37.5 MB (the card's pictures are 17.5 MB); the mean is 72 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2137,9 +2137,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 279 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
+Of the 280 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 263 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 264 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2180,8 +2180,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and sixty edited plates
-have the larger picture of their edit, and the pack has 516). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and sixty-one edited plates
+have the larger picture of their edit, and the pack has 517). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2211,13 +2211,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and sixty larger
-pictures of edited plates, the pack's larger pictures are 37.4 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and sixty-one larger
+pictures of edited plates, the pack's larger pictures are 37.5 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 72 kB, so the pack has room for about thirty-six more.
+**When the 40 MB are full.** A larger picture is about 72 kB, so the pack has room for about thirty-five more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -3965,8 +3965,9 @@ after the cut and are told below ("The plates that came in after the answers of 
 the Indian Peafowl's (card 403),
 the Little Grebe's (card 407)
 and the Plumbeous Redstart's (card 414).
-Two more files of Wikimedia Commons had their pictures cut on 12 December 2026, went through an edit
+Three more files of Wikimedia Commons had their pictures cut on 12 December 2026, went through an edit
 after the cut and are told below ("The plates that were cut on 12 December 2026 and came in after the answers: cards 285, 329, 338 and 342"):
+the Eastern Whipbird's (card 285),
 the Red Wattlebird's (card 329)
 and the Southern Cassowary's (card 342).
 Two more files of Wikimedia Commons had their pictures cut on 10 and 12 December 2026, went through an edit
@@ -4909,7 +4910,7 @@ The Indian Peafowl's plate: the plain cut ended above the end of the drawing and
 
 Four plates came into the pack on 12 December 2026, after the answers this chapter tells of: the Eastern Whipbird's (card 285), the Red Wattlebird's (card 329), the Rufous-Banded Honeyeater's (card 338) and the Southern Cassowary's (card 342).
 
-**One of the four is held back.** The Eastern Whipbird's plate (card 285) has its record, its mask and its rows here, and is held back to be looked at again (its line under `held` in `decisions.json`): something is not known of it that no kind of note says, so that its credit could not say it ("A credit says what is not known", above). Under the bird the print letters a name of two words; the first is the genus of the card's name, and the second is read with a doubt in its first letter and is not the species word of the card's name. While a plate is held back its picture is not in the pack, its card keeps its silhouette and no credit of it is shown: what this section says of this plate's credit and larger picture is what holds once it is in the pack.
+**One of the four was held back until 14 December 2026.** The Eastern Whipbird's plate (card 285) came with its record, its mask and its rows, and was held back to be looked at again: something was not known of it that no kind of note said, so that its credit could not say it ("A credit says what is not known", above). Under the bird the print letters a name of two words; the first is the genus of the card's name, and the second is read with a doubt in its first letter and is not the species word of the card's name. A kind of note that was answered on 14 December 2026 says such a thing (`name-word-unsure`), and the plate is in the pack since that day; its picture and its larger picture came then, each the file its record pins. The record has that note beside its note on the maker's line: it holds the word that was read, as both readings give it, and the words of the plate's page that give the card's scientific name, and the credit says: "The plate letters this bird Psophodes and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." The second word is written nowhere, in the note or in what the record quotes as read on the plate.
 
 **Two plates found by the bird's name** (card 329 and card 342). Each is a file of Wikimedia Commons that the search by the bird's name found ("The plates found by the bird's name", below), and what that chapter says of such a record holds for each: it quotes, under `read.name`, the words of its own file page that give the card's scientific name, its file history was read (one version, the upload its page lists), and it has a `grade` and none of the survey's readings. The file pages are in `fetched.tsv` as fetched on 9 December 2026 and the renditions as fetched on 9 December 2026, each once; the table of the file's embedded data on each page has no row that speaks of a copyright or of terms of use.
 
