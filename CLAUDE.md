@@ -2057,6 +2057,20 @@ and a picture of a painting from a later publication,
 refused on a record with a work,
 without the page's Source,
 without what the page says of the rights and where the quoted words call the file a photograph.
+It runs the import on the two kinds of that day on a year that is not shown to be the plate's own:
+the date of a volume,
+an edition or a whole work,
+on a ground that does not rest on the year and on one that does,
+where the credit is told so,
+refused beside the note that no year is known,
+with quoted words that do not hold the record's date or the year the ground counts,
+with words of another page and with another word for what the date is the date of;
+and a page that gives two years,
+refused on a ground that rests on the year,
+where the two quotes hold the same year,
+where no quoted words hold the other year and without the words of the date field.
+It holds a file of Wikimedia Commons on the ground `printed-by-1849` to quoting its year from the date field of its page or to the first of those two notes,
+on the pack's own file of that ground with its year quoted from another field.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -16612,6 +16626,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_LETTERED`,
   its second wording `NOTE_MAKER_NOT_LETTERED_UNSAID` and `NOTE_PICTURE_OF_A_PAINTING` in `plates.service.ts`).
   No plate came in with these two kinds themselves.
+  **Two more kinds of that day are for a year that is not shown to be the plate's own.**
+  `year-of-the-work`:
+  the date in the credit is that of the volume,
+  of the edition or of the whole work the plate is from,
+  as its own page gives it,
+  and the plate's own year was read nowhere;
+  the note says which of the three (`of`) and quotes the page's words,
+  which hold the date the record gives;
+  where the record's ground rests on the year,
+  which is every ground but those of the import's `GROUNDS_WITHOUT_THE_YEAR`,
+  the quoted words hold the year the ground counts,
+  and the credit says in a second wording that the plate's public-domain ground rests on that date;
+  the import refuses it beside `year-not-known`,
+  with words of another page than the plate's own and with quoted words that do not hold the record's date.
+  `two-years-on-page`:
+  the page gives two years,
+  one in its date field,
+  which the credit shows,
+  and another elsewhere,
+  and nothing that was read says which is the plate's;
+  the note has the other year (`other`) and quotes both,
+  and the import takes it only on a ground that does not rest on the year,
+  and refuses it where the two quotes hold the same year.
+  Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_YEAR_OF_THE_WORK`,
+  its second wording `NOTE_YEAR_OF_THE_WORK_GROUND` and `NOTE_TWO_YEARS_ON_PAGE` in `plates.service.ts`).
+  No plate came in with these two kinds themselves either.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
@@ -16992,7 +17032,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   1849 or earlier,
   quoted from the volume or,
   for a file of Wikimedia Commons,
-  from the date field of its page;
+  from the date field of its page or,
+  with the note `year-of-the-work`,
+  from the words in which its page gives the year of the volume or the edition the plate is of,
+  which the import holds such a file to;
   `died-by-1955` needs both of its years quoted,
   the year of death of everyone the credit names and the year of publication.
   Where a named person's death year is stated by no fetched page, the plate goes by its publication date (`old-publication`) or is left out.

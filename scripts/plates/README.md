@@ -321,7 +321,7 @@ The ground says what must be true. The record says where that was read.
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 22 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 42 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 47 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 17 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page, and the same year in `evidence.latest` |
+| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 17 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, or, for a file of Wikimedia Commons, from the date field of its page or, with the note `year-of-the-work`, from the words in which its page gives the year of the volume or the edition the plate is of, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
 | `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 7 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
 
@@ -2629,6 +2629,12 @@ read): its sentence has a second wording, without a place, for a page that names
 not say what they did. And a file that is a picture of a painting, taken from a later publication
 (`picture-of-a-painting`).
 
+*A year that is not shown to be the plate's own.* A credit whose date is that of the volume, of the
+edition or of the whole work the plate is from, as its page gives it, where the plate's own year was
+read nowhere (`year-of-the-work`; `year-not-known` is for a plate of which no page and no lettering
+gives any year): its sentence has a second wording for a plate whose ground rests on that date. And
+a page that gives two years, the one the credit shows and another (`two-years-on-page`).
+
 Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
 plate's own page (`field`) or the address of another fetched page (`in`), as the words under
 `read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
@@ -2650,6 +2656,8 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-older` | it letters a name that is in no list that was read; its own page gives it another, older name, and the page of Wikispecies for the card's bird lists that older name | the lettered name as the record quotes it from the plate, and the words of a field of the file's page and of that page of Wikispecies that hold the older name, quoted | "The page of this plate names it …, which Wikispecies, which volunteers write, lists for this card's bird.", after the sentence that says which name the plate prints; where the words of Wikispecies say so, it goes on "and says was also used for another bird, …." |
 | `maker-not-lettered` | no signature and no line of a maker was found on the picture, and the credit names the one its page names | what each of two readers found lettered on the picture, with no name, and the page's words for the one the credit names | "No signature and no maker's line was found on the picture, so the credit names the … its page gives.", with what the page says that one is; where the page does not say what they did, "… on the picture. The credit names the one its page names, and that page does not say who drew it." |
 | `picture-of-a-painting` | the file is a picture of a painting that was taken from a later publication, and its page names nobody who made that picture | the page's Source and what the page says of the rights in the file, quoted | "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting." |
+| `year-of-the-work` | the date in its credit is that of the volume, of the edition or of the whole work it is from, and its own year was read nowhere | which of the three (`of`), and the words of the plate's own page that give that date, quoted | "The date in the credit is that of the … the plate is from, as its page gives it; when the plate itself was printed was not read.", with which of the three; where the plate's ground rests on that date, "… as its page gives it, and the plate's public-domain ground rests on it; when …" |
+| `two-years-on-page` | its page gives two years, one in its date field, which the credit shows, and another elsewhere, and nothing that was read says which is the plate's | the other year (`other`), and the words of the page's date field and of the other field, quoted | "The page of this plate gives a second year, …, beside the one in the credit, and nothing that was read says which of the two is the plate's own." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2837,6 +2845,53 @@ whatever a note says.** The import reads no page, so that a page calls its file 
 bird, or names who photographed one, in words the note does not quote is for whoever writes the
 record and for whoever reads the page after them. No plate came in with the kind itself, and the
 rule is shown on a made-up record.
+
+**`year-of-the-work`: the date in the credit is the volume's, the edition's or the whole work's.**
+Answered on 14 December 2026. The plate's own page gives a year, or a span of years, that is the
+year of the volume the plate is in, of the edition it is of, or the years over which the whole work
+came out, and the year the plate itself was printed in was read nowhere. The credit shows that
+date, and the note says what it is the date of:
+
+```json
+"date": "1849",
+"notes": [{ "kind": "year-of-the-work", "of": "volume",
+            "quotes": [{ "field": "Date", "words": "1849" }] }]
+```
+
+`of` is `volume`, `edition` or `whole work`, the credit's words for it. `quotes` are words of the
+plate's own page, each with its field, and they hold every year of the record's `date`. That the
+date is the volume's and not the plate's is for whoever writes the record: the note says what was
+read (a volume's title page with a span of years, an edition named in the page's description), and
+the import cannot tell. **Where the record's ground rests on the year** (every ground but `artist`
+and `cc0`; `GROUNDS_WITHOUT_THE_YEAR` in the import), the quoted words hold the year the ground
+counts (`evidence.latest`), the credit is told so (`rests`), and its sentence says in its second
+wording that the plate's public-domain ground rests on that date. On the ground `printed-by-1849`
+that is the second way a file of Wikimedia Commons can quote its year, beside the date field of
+its page (the table of "The seven grounds"): a page's date field can hold the day the file was
+put there. The import refuses the note without `of`, with words quoted from another page than the
+plate's own, with quoted words that do not hold the record's date, beside `year-not-known` and
+with anything else in it. No plate came in with the kind itself, and the rule is shown on the two
+made-up records and on the pack's one file of Wikimedia Commons on that ground.
+
+**`two-years-on-page`: the plate's page gives two years.** Answered on 14 December 2026. The page
+has one year in its date field, which the credit shows, and another elsewhere, and nothing that
+was read says which of the two is the year of the plate:
+
+```json
+"date": "1877",
+"notes": [{ "kind": "two-years-on-page", "other": "1861",
+            "quotes": [{ "field": "Date", "words": "1877" },
+                       { "field": "Source", "words": "<the words of the page's Source field, which end with (1861)>" }] }]
+```
+
+`other` is the other year, in four figures, which the credit's sentence gives. `quotes` hold both:
+words of the page's date field with the year of the record's `date`, and words of another field of
+the same page with the other year. **The note is allowed only on a ground that does not rest on the
+year** (`artist`, `cc0`) or on a licence alone: a plate whose year is not settled cannot stand on
+it. The import refuses the note on any other ground, where the other year is the year the credit
+shows, where no quoted words of another field hold it, without the words of the date field, beside
+`year-not-known` and with anything else in it. No plate came in with the kind itself, and the rule
+is shown on the two made-up records.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**
 

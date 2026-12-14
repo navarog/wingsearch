@@ -17080,6 +17080,15 @@
     },
     "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.": {
       "Translated": null
+    },
+    "The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.": {
+      "Translated": null
+    },
+    "The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate's public-domain ground rests on it; when the plate itself was printed was not read.": {
+      "Translated": null
+    },
+    "The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate's own.": {
+      "Translated": null
     }
   },
   "parameters": {

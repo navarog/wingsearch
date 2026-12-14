@@ -24,6 +24,7 @@ import {
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
+  NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -754,6 +755,52 @@ describe('historical plates', () => {
         })
       })
 
+      // Two more kinds of 14 December 2026: a year that is not shown to be the plate's own.
+      describe('a date that is the volume\'s, the edition\'s or the whole work\'s, and a page that gives two years', () => {
+        const volume: PlateNote = { kind: 'year-of-the-work', of: 'volume' }
+        const edition: PlateNote = { kind: 'year-of-the-work', of: 'edition', rests: true }
+        const two: PlateNote = { kind: 'two-years-on-page', other: '1861' }
+        const told = {
+          volume: 'The date in the credit is that of the volume the plate is from, as its page gives it; '
+            + 'when the plate itself was printed was not read.',
+          edition: 'The date in the credit is that of the edition the plate is from, as its page gives it, '
+            + 'and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.',
+          two: 'The page of this plate gives a second year, 1861, beside the one in the credit, '
+            + 'and nothing that was read says which of the two is the plate\'s own.',
+        }
+
+        it('says which of the three the date is the date of', () => {
+          expect(groundFacts(noted(volume), english)).toEqual([told.volume])
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'whole work' }), english)[0])
+            .toMatch(/^The date in the credit is that of the whole work the plate is from, as its page gives it; /)
+        })
+
+        it('says that the ground rests on that date, where the note says so and only there', () => {
+          expect(groundFacts(noted(edition), english)).toEqual([told.edition])
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'edition' }), english)[0]).not.toContain('ground')
+          expect(groundFacts(noted({ kind: 'year-of-the-work', of: 'edition', rests: false }), english)[0]).not.toContain('ground')
+        })
+
+        it('says the second year a page gives', () => {
+          expect(groundFacts(noted(volume, two), english)).toEqual([told.volume, told.two])
+        })
+
+        it('puts what the note gives where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_YEAR_OF_THE_WORK, 'Das Datum gilt für: {of}.', volume)).toEqual(['Das Datum gilt für: volume.'])
+          expect(into(NOTE_YEAR_OF_THE_WORK, 'Das Datum gilt für den Band.', volume)).toEqual([told.volume])
+          expect(into(NOTE_YEAR_OF_THE_WORK_GROUND, 'Auf dem Datum ({of}) ruht die Gemeinfreiheit.', edition))
+            .toEqual(['Auf dem Datum (edition) ruht die Gemeinfreiheit.'])
+          expect(into(NOTE_YEAR_OF_THE_WORK_GROUND, 'Auf dem Datum ruht die Gemeinfreiheit.', edition)).toEqual([told.edition])
+          // The first wording's translation is not used for the second: each is a row of its own.
+          expect(into(NOTE_YEAR_OF_THE_WORK, 'Das Datum gilt für: {of}.', edition)).toEqual([told.edition])
+          expect(into(NOTE_TWO_YEARS_ON_PAGE, 'Die Seite nennt auch {other}.', two)).toEqual(['Die Seite nennt auch 1861.'])
+          expect(into(NOTE_TWO_YEARS_ON_PAGE, 'Die Seite nennt zwei Jahre.', two)).toEqual([told.two])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -950,7 +997,7 @@ describe('historical plates', () => {
         const kinds = credits[id].notes.map(note => note.kind)
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
-          'maker-not-lettered', 'picture-of-a-painting']
+          'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

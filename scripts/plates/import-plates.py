@@ -1479,7 +1479,14 @@ NAME_TIE_OLDER = 'name-tie-older'
 # source and names nobody who made the picture of the painting.
 MAKER_NOT_LETTERED = 'maker-not-lettered'
 PICTURE_OF_A_PAINTING = 'picture-of-a-painting'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING)
+# A year that is not shown to be the plate's own (answered on 14 December 2026). The year in the credit is the year of
+# the volume, of the edition, or the years of the whole work, as the file's page gives it, and the plate's own year
+# was read nowhere: the note says which of the three and quotes the page's words. And a page that gives two years, one
+# in its Date field, which the credit shows, and another elsewhere, where nothing that was read says which of the two
+# is the plate's: the note quotes both.
+YEAR_OF_THE_WORK = 'year-of-the-work'
+TWO_YEARS_ON_PAGE = 'two-years-on-page'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -1513,6 +1520,26 @@ GROUNDS_WITHOUT_THE_YEAR = ('artist', CC0)
 PHOTOGRAPH = re.compile(r'\bphoto(?:graph(?:s|ed|er|ers|y)?|s)?\b', re.I)
 # The field of a file's page that names where the file comes from.
 SOURCE_FIELD = 'Source'
+# What the date of a credit can be the date of, where it is not shown to be the plate's own, in the credit's words.
+YEAR_OF = ('volume', 'edition', 'whole work')
+# The field of a page that gives the date: "Date" on a file's page, "date" in the record of a book.
+DATE_FIELD = 'date'
+
+
+def in_the_date_field(quote):
+    """Whether words are quoted from the date field of the plate's own page."""
+    return isinstance(quote, dict) and 'in' not in quote and text(quote.get('field')).lower() == DATE_FIELD
+
+
+def rests_on_the_year(record):
+    """Whether the record's ground rests on the year of the plate: every ground but those of GROUNDS_WITHOUT_THE_YEAR.
+    A plate under a licence alone has no ground and rests on no year."""
+    return record.get('ground') is not None and record.get('ground') not in GROUNDS_WITHOUT_THE_YEAR
+
+
+def years_of(date):
+    """The years a date names, as four figures each."""
+    return re.findall(r'\d{4}', text(date))
 
 
 def notes_of(record):
@@ -1811,7 +1838,7 @@ def notes_problems(record):
         found = []
         if text(record.get('date')) == YEAR_NOT_KNOWN:
             found.append(f'"notes": a record whose date is "{YEAR_NOT_KNOWN}" has the note "{YEAR_NOT_KNOWN_NOTE}", with what was read for the year')
-        return found
+        return found + year_field_problems(record)
     notes = record['notes']
     if not (isinstance(notes, list) and notes and all(isinstance(note, dict) for note in notes)):
         return ['"notes": a list of notes, each with its "kind" and what the kind rests on; leave the field out for a record without one']
@@ -1992,6 +2019,65 @@ def notes_problems(record):
                              f'for a painted picture alone, and a photograph is no plate, whatever a note says')
             if set(note) - {'kind', 'quotes'}:
                 found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else')
+        elif kind == YEAR_OF_THE_WORK:
+            # Which of the three the credit's date is the date of, and the page's words for it. Where the ground rests on
+            # the year, the words hold the year the ground counts.
+            if note.get('of') not in YEAR_OF:
+                found.append(f'"notes" ({kind}): "of", what the date in the credit is the date of ({", ".join(YEAR_OF)})')
+            unquoted = quotes_problems(kind, note)
+            found += unquoted
+            held = ' '.join(quote['words'] for quote in note_quotes(note))
+            years = years_of(record.get('date'))
+            if YEAR_NOT_KNOWN_NOTE in kinds or text(record.get('date')) == YEAR_NOT_KNOWN:
+                found.append(f'"notes" ({kind}): the record says that no year is known ("{YEAR_NOT_KNOWN_NOTE}"), and this note says what the '
+                             f'date in the credit is the date of: one or the other')
+            elif unquoted:
+                pass
+            elif not all(text(quote.get('field')) and 'in' not in quote for quote in note_quotes(note)):
+                found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"): the note says what '
+                             f'the date is as that page gives it')
+            elif not years or not all(year in held for year in years):
+                found.append(f'"notes" ({kind}): the words quoted do not hold {text(record.get("date")) or "a year"}, the date the record gives: the '
+                             f'note quotes the page\'s words for the date the credit shows')
+            elif rests_on_the_year(record) and str((record.get('evidence') or {}).get('latest')) not in held:
+                found.append(f'"notes" ({kind}): the ground {record.get("ground")} rests on the year {(record.get("evidence") or {}).get("latest")} '
+                             f'("evidence.latest"), and the words quoted do not hold it: the credit says that the ground rests on the date of the '
+                             f'{note.get("of") if note.get("of") in YEAR_OF else "volume"}, so the note quotes the page\'s words for that year')
+            if set(note) - {'kind', 'of', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "of" and "quotes", and nothing else')
+        elif kind == TWO_YEARS_ON_PAGE:
+            # The page's date field, whose year the credit shows, and the other year the page gives elsewhere. Allowed only
+            # on a ground that does not rest on the year: nothing says which of the two is the plate's.
+            unquoted = quotes_problems(kind, note)
+            found += unquoted
+            quotes, years, other = note_quotes(note), years_of(record.get('date')), text(note.get('other'))
+            dated = [quote for quote in quotes if in_the_date_field(quote)]
+            elsewhere = [quote for quote in quotes if text(quote.get('field')) and not in_the_date_field(quote)]
+            if YEAR_NOT_KNOWN_NOTE in kinds or text(record.get('date')) == YEAR_NOT_KNOWN:
+                found.append(f'"notes" ({kind}): the record says that no year is known ("{YEAR_NOT_KNOWN_NOTE}"), and this note says that the '
+                             f'page gives two: one or the other')
+            elif not re.fullmatch(r'\d{4}', other):
+                found.append(f'"notes" ({kind}): "other", the other year the page gives, in four figures')
+            elif unquoted:
+                pass
+            elif not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+                found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"): the note says that '
+                             f'that page gives two years')
+            elif not years or not any(all(year in quote['words'] for year in years) for quote in dated):
+                found.append(f'"notes" ({kind}): no words quoted from the date field of the plate\'s own page hold {text(record.get("date")) or "a year"}, '
+                             f'the date the record gives: the credit shows the year of that field')
+            elif other in years:
+                found.append(f'"notes" ({kind}): {other} is the year the credit shows: the note is for a page that gives another year '
+                             f'elsewhere, and quotes both')
+            elif not any(other in quote['words'] for quote in elsewhere):
+                found.append(f'"notes" ({kind}): no words quoted from another field of the plate\'s own page than its date field hold {other}, the '
+                             f'other year the note says the page gives')
+            if rests_on_the_year(record):
+                found.append(f'"ground": the ground {record.get("ground")} rests on the year of the plate, and the note says that nothing that was '
+                             f'read tells which of the page\'s two years is the plate\'s: such a plate stands on a ground that does not rest on the '
+                             f'year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
+            if set(note) - {'kind', 'other', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "other" and "quotes", and nothing else')
         elif kind == NAME_TIE_OLDER:
             # The name the print letters, the older name the file's page gives, and the words of Wikispecies that hold it.
             found += older_name_problems(record, note, kinds)
@@ -2012,7 +2098,25 @@ def notes_problems(record):
             found += name_tie_problems(record, note, kinds)
     if text(record.get('date')) == YEAR_NOT_KNOWN and YEAR_NOT_KNOWN_NOTE not in kinds:
         found.append(f'"notes": a record whose date is "{YEAR_NOT_KNOWN}" has the note "{YEAR_NOT_KNOWN_NOTE}", with what was read for the year')
-    return found
+    return found + year_field_problems(record)
+
+
+def year_field_problems(record):
+    """On the ground printed-by-1849 a file of Wikimedia Commons quotes its year from the date field of its page, or
+    says in a note (YEAR_OF_THE_WORK) that the year is that of the volume or the edition the plate is of, in the words
+    in which the page gives it (answered on 14 December 2026). A page's date field can hold the day the file was put
+    there, and the ground rests on one year that was read."""
+    if record.get('ground') != 'printed-by-1849' or (record.get('source') or {}).get('name') != COMMONS:
+        return []
+    entries = (record.get('read') or {}).get('date')
+    year = str((record.get('evidence') or {}).get('latest'))
+    in_the_field = any(in_the_date_field(entry) and year in text(entry.get('words'))
+                       for entry in entries) if isinstance(entries, list) else False
+    if in_the_field or note_of(record, YEAR_OF_THE_WORK) is not None:
+        return []
+    return [f'"read.date": on the ground printed-by-1849 a file of {COMMONS} quotes its year from the date field of its page '
+            f'("field": "Date"), or says in a note ("{YEAR_OF_THE_WORK}") that the year is that of the volume or the edition the '
+            f'plate is of, with the page\'s words for it']
 
 
 def notes_credit(record):
@@ -2023,12 +2127,14 @@ def notes_credit(record):
     letters a male and a female has nothing to give either: its sentence has no place. Neither has the picture of a
     painting that was taken from a later publication."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
-             MAKER_NOT_LETTERED: 'role', **{kind: 'name' for kind in NAME_TIES}}
+             MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES}}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
-              **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {})}
+              **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {}),
+              # that the plate's ground rests on the year of the volume, the edition or the whole work: the credit says so
+              **({'rests': True} if note['kind'] == YEAR_OF_THE_WORK and rests_on_the_year(record) else {})}
              for note in notes_of(record)]
     return notes or None
 

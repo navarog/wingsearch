@@ -80,6 +80,12 @@ export interface PlateLicence {
  * out where the page names them without saying what they did. `picture-of-a-painting`: the file
  * is a picture of a painting, taken from a later publication that its page names as its source,
  * and the page names nobody who made that picture.
+ * Two more of that day are for a year that is not shown to be the plate's own.
+ * `year-of-the-work`: the date in the credit is that of the volume, of the edition or of the
+ * whole work the plate is from, which `of` names, and the plate's own year was read nowhere;
+ * `rests` is there where the plate's public-domain ground rests on that date.
+ * `two-years-on-page`: the plate's page gives a second year, `other`, beside the one the credit
+ * shows, and nothing that was read says which of the two is the plate's.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -97,6 +103,8 @@ export type PlateNote =
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
   | { kind: 'picture-of-a-painting' }
+  | { kind: 'year-of-the-work', of: string, rests?: boolean }
+  | { kind: 'two-years-on-page', other: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -359,12 +367,27 @@ export const NOTE_MAKER_NOT_LETTERED =
 export const NOTE_MAKER_NOT_LETTERED_UNSAID = phrase('No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.')
 // eslint-disable-next-line max-len
 export const NOTE_PICTURE_OF_A_PAINTING = phrase('The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.')
+/**
+ * A year that is not shown to be the plate's own (answered on 14 December 2026). The date in the
+ * credit is that of the volume, of the edition or of the whole work the plate is from, as its page
+ * gives it: the site puts in which of the three. A second wording is for a plate whose
+ * public-domain ground rests on that date, and says so. And a page that gives two years: the one
+ * the credit shows and another, which the site puts in.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.')
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK_GROUND = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.')
+// eslint-disable-next-line max-len
+export const NOTE_TWO_YEARS_ON_PAGE = phrase('The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
  * A maker whom the print does not letter has a second wording too, without a place: for a note
- * that gives no role, because the page does not say what the one it names did.
+ * that gives no role, because the page does not say what the one it names did. And so has the
+ * date of a volume, an edition or a whole work: for a note that says that the plate's ground
+ * rests on that date.
  */
 type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
@@ -372,6 +395,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
+  if (note.kind === 'year-of-the-work' && note.rests)
+    return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -387,6 +412,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-older': return { text: NOTE_NAME_TIE_OLDER, place: '{older}', fill: note.older }
     case 'maker-not-lettered': return { text: NOTE_MAKER_NOT_LETTERED, place: '{role}', fill: note.role }
     case 'picture-of-a-painting': return { text: NOTE_PICTURE_OF_A_PAINTING }
+    case 'year-of-the-work': return { text: NOTE_YEAR_OF_THE_WORK, place: '{of}', fill: note.of }
+    case 'two-years-on-page': return { text: NOTE_TWO_YEARS_ON_PAGE, place: '{other}', fill: note.other }
     default: return null
   }
 }

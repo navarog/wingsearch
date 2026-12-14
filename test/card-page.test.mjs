@@ -102,7 +102,10 @@ test('the page takes its words from the translation, and the test finds them', (
     'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.',
     'No signature and no maker\'s line was found on the picture, so the credit names the {role} its page gives.',
     'No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.',
-    'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.'],
+    'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.',
+    'The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.',
+    'The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.',
+    'The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.'],
     'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
