@@ -2600,6 +2600,7 @@ and the list has to keep to its room with the letter and without it,
 as tall with the field emptied as it opened.
 The test waits for the cross, for other rows than before and for a list that stands still: Material places the list a task after its rows have changed.
 The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
+Each window is a test of its own: one test that walked the desktop's five took 20.5 to 23.3 s of its 30 s on a busy machine with four workers (14 Dec 2026), and a window takes 3.9 to 4.9 s.
 A second test types a text that leaves one row (`anat`, which one card has).
 It brings the field so far above the filters' foot that the row lacks 40px there and fits under the field down to the window's foot,
 which is where Material then puts the list:
@@ -4380,6 +4381,12 @@ the next notches move the page until the search row holds the sidebar,
 whose box and foot are then whole in the window;
 and four notches more leave the page where it stands.
 The rest between two notches is a wait of the test's own, because a wheel's scroll slides and a browser keeps a run of notches with the box that took the first.
+After a notch the test first waits for the page to draw,
+two frames in the page,
+and reads then:
+the scroll of a notch comes with the page's next frame,
+and a read straight after the wheel's call can come before that frame,
+when a notch that has not moved yet looks like one that will move nothing.
 In a narrower window the filters are closed when the page opens;
 open,
 they stand in the list's place,
