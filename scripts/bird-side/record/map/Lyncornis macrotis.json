@@ -1,0 +1,98 @@
+{
+ "bird": "Lyncornis macrotis",
+ "fills": [
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Throughout Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Sri Lanka, Bangladesh, India",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Sri Lanka, Bangladesh, India",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Sri Lanka, Bangladesh, India",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-region-southwest-china",
+   "kind": "lives",
+   "words": "Southwest China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "Vietnam",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Thailand",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Indonesia, Laos, Malaysia",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Indonesia, Laos, Malaysia",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia, Laos, Malaysia",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "Philippines",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "extending south into the northern part of the Malay Peninsula",
+   "why": "a direction and a peninsula; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "north to Manipur, Upper Assam, and Cachar",
+   "why": "a limit (“north to”): the book says how far north the form reaches",
+   "fact": "nd2"
+  },
+  {
+   "words": "Basilan (Bourns & Worcester, Celestino); Luzon (Lindsay, Möllendorff, Steere Exp., Whitehead, Celestino); Mindanao (Everett, Celestino); Mindoro (McGregor, Porter)",
+   "why": "four places named one after the other, each with names of people in brackets; no area of the map’s set has the name of any of the four",
+   "fact": "nd3"
+  }
+ ]
+}

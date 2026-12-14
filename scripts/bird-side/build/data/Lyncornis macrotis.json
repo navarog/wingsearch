@@ -1,0 +1,1350 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lyncornis macrotis",
+ "common": "Great Eared Nightjar",
+ "card": {
+  "id": 459,
+  "common": "Great Eared Nightjar",
+  "set": "promoAsia",
+  "points": 5.0,
+  "wingspan_cm": 71,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These agile, draconic-looking nightjars feed on insects and even drink water while in flight.",
+  "power": "Draw cards from the deck until you draw a non-[forest] bird. For each [forest] bird drawn, cache 1 [invertebrate] from the supply on this bird; discard the drawn cards.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     22
+    ],
+    [
+     364,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "305. LYNCORNIS MACROTIS (Vigors). PHILIPPINE EARED NIGHTJAR.",
+     "text": "305. LYNCORNIS MACROTIS (Vigors). PHILIPPINE EARED NIGHTJAR.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Lyncornis macrotis (Vigors), “Philippine Eared Nightjar”: the card's bird, as found in the Philippines",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     19
+    ],
+    [
+     364,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Genus LYNCORNIS Gould, 1838.",
+     "text": "Genus LYNCORNIS Gould, 1838.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Lyncornis: the genus of the card's bird, with this one species in the manual",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "of": "of the genus Lyncornis, which has this one species in the manual",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sub",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     4
+    ],
+    [
+     364,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Suborder CAPRIMULGI.",
+     "text": "Suborder CAPRIMULGI.",
+     "differences": []
+    }
+   ],
+   "level": "suborder",
+   "speaks_of": "the suborder Caprimulgi: the suborder of the card's bird",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "of": "of the suborder Caprimulgi (the nightjars), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b",
+   "volume": "blanford1895",
+   "leaf": 203,
+   "page": "192",
+   "lines": [
+    [
+     203,
+     8
+    ],
+    [
+     203,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "192",
+     "text_layer": "1096. Lyncomis cerviniceps. The Great Eared Nightjar.",
+     "text": "1096. Lyncornis cerviniceps. The Great Eared Nightjar.",
+     "differences": [
+      {
+       "text_layer": "Lyncomis",
+       "scan": "Lyncornis"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Lyncornis cerviniceps, “The Great Eared Nightjar”: the form of the card's species on the mainland of Asia, which this book holds a species of its own",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up",
+   "page_from": "read on the picture",
+   "of": "of the form cerviniceps",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "dusk",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     8
+    ],
+    [
+     364,
+     9
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "in habits crepuscular and probably nocturnal, feeding largely on moths and large beetles.",
+     "text": "in habits crepuscular and probably nocturnal, feeding largely on moths and large beetles.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "of": "of the suborder Caprimulgi (the nightjars), not of this bird alone",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     9
+    ],
+    [
+     364,
+     10
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "The two mottled eggs are deposited on the bare ground.",
+     "text": "The two mottled eggs are deposited on the bare ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "of": "of the suborder Caprimulgi (the nightjars), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tufts",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     20
+    ],
+    [
+     364,
+     21
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Similar to Caprimulgus but rictal bristles wanting; a conspicuous eartuft on each side of head; no large white spot on primaries.",
+     "text": "Similar to Caprimulgus but rictal bristles wanting; a conspicuous ear-tuft on each side of head; no large white spot on primaries.",
+     "differences": [
+      {
+       "text_layer": "eartuft",
+       "scan": "ear-tuft"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "of": "of the genus Lyncornis, which has this one species in the manual",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "phil",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     30
+    ],
+    [
+     364,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Basilan (Bourns & Worcester, Celestino); Luzon (Lindsay, M Ollendorff, Steere Exp., Whitehead, Celestino); Mindanao (Everett, Celestino); Mindoro (McGregor, Porter).",
+     "text": "Basilan (Bourns & Worcester, Celestino); Luzon (Lindsay, Möllendorff, Steere Exp., Whitehead, Celestino); Mindanao (Everett, Celestino); Mindoro (McGregor, Porter).",
+     "differences": [
+      {
+       "text_layer": "M Ollendorff",
+       "scan": "Möllendorff"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "head",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     33
+    ],
+    [
+     364,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Adult {sexes alike).",
+     "text": "Adult (sexes alike).",
+     "differences": [
+      {
+       "text_layer": "Adult {sexes alike).",
+       "scan": "Adult (sexes alike)."
+      }
+     ]
+    },
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Head light chocolate-brown, very finely vermiculated with gray and buff; along middle of head and on ear-tufts a number of large black spots;",
+     "text": "Head light chocolate-brown, very finely vermiculated with gray and buff; along middle of head and on ear-tufts a number of large black spots;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "collar",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 364,
+   "page": "342",
+   "lines": [
+    [
+     364,
+     33
+    ],
+    [
+     364,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "Adult {sexes alike).",
+     "text": "Adult (sexes alike).",
+     "differences": [
+      {
+       "text_layer": "Adult {sexes alike).",
+       "scan": "Adult (sexes alike)."
+      }
+     ]
+    },
+    {
+     "leaf": 364,
+     "page": "342",
+     "text_layer": "a rusty collar on neck continued on sides of neck and connected with the white spot on each side of throat;",
+     "text": "a rusty collar on neck continued on sides of neck and connected with the white spot on each side of throat;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mlen",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 365,
+   "page": "343",
+   "lines": [
+    [
+     365,
+     10
+    ],
+    [
+     365,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "343",
+     "text_layer": "Length of a male from Mindoro, 348",
+     "text": "Length of a male from Mindoro, 348",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up"
+   ],
+   "label": "Length, a male from Mindoro",
+   "value": "348",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "34.8",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mwing",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 365,
+   "page": "343",
+   "lines": [
+    [
+     365,
+     10
+    ],
+    [
+     365,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "343",
+     "text_layer": "Length of a male from Mindoro, 348; wing, 275",
+     "text": "Length of a male from Mindoro, 348; wing, 275",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up"
+   ],
+   "label": "Wing, the same male",
+   "value": "275",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "27.5",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flen",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 365,
+   "page": "343",
+   "lines": [
+    [
+     365,
+     11
+    ],
+    [
+     365,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "343",
+     "text_layer": "Length of a female from Bataan Province, Luzon, 368",
+     "text": "Length of a female from Bataan Province, Luzon, 368",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up"
+   ],
+   "label": "Length, a female from Bataan Province, Luzon",
+   "value": "368",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "varies",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 365,
+   "page": "343",
+   "lines": [
+    [
+     365,
+     14
+    ],
+    [
+     365,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "343",
+     "text_layer": "The crown is often largely rufous, again it may be ochraceous and the variations involve other portions of the plumage.",
+     "text": "The crown is often largely rufous, again it may be ochraceous and the variations involve other portions of the plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_size",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 203,
+   "page": "192",
+   "lines": [
+    [
+     203,
+     36
+    ],
+    [
+     203,
+     36
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "192",
+     "text_layer": "Length about 16; tail 8; wing 12; tarsus 0-75.",
+     "text": "Length about 16; tail 8; wing 12; tarsus 0·75.",
+     "differences": [
+      {
+       "text_layer": "0-75",
+       "scan": "0·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_dist",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 203,
+   "page": "192",
+   "lines": [
+    [
+     203,
+     37
+    ],
+    [
+     203,
+     38
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "192",
+     "text_layer": "Throughout Burma in evergreen forests near hills, extending south into the northern part of the Malay Peninsula,",
+     "text": "Throughout Burma in evergreen forests near hills, extending south into the northern part of the Malay Peninsula,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_north",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     2
+    ],
+    [
+     204,
+     3
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "and north to Manipur, Upper Assam, and Cachar, where this bird is common in August and September only.",
+     "text": "and north to Manipur, Upper Assam, and Cachar, where this bird is common in August and September only.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_caves",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     11
+    ],
+    [
+     204,
+     13
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "Very similar to those of Capriwulgus , except that L . cerviniceps has been found by Major Bingham roosting m caves in the daytime.",
+     "text": "Very similar to those of Caprimulgus, except that L. cerviniceps has been found by Major Bingham roosting in caves in the daytime.",
+     "differences": [
+      {
+       "text_layer": "Capriwulgus ,",
+       "scan": "Caprimulgus,"
+      },
+      {
+       "text_layer": "L . cerviniceps",
+       "scan": "L. cerviniceps"
+      },
+      {
+       "text_layer": "roosting m caves",
+       "scan": "roosting in caves"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_dusk",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     14
+    ],
+    [
+     204,
+     15
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "This bird appears soon after sundown, according to Blyth and Davison",
+     "text": "This bird appears soon after sundown, according to Blyth and Davison",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_fly",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     15
+    ],
+    [
+     204,
+     17
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "flying at a considerable height at first, then nearer the ground, and capturing the insects on which it feeds.",
+     "text": "flying at a considerable height at first, then nearer the ground, and capturing the insects on which it feeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_note",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     17
+    ],
+    [
+     204,
+     18
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "The note is a characteristic full clear trisyllabic whistle, uttered on the wing or from a perch.",
+     "text": "The note is a characteristic full clear trisyllabic whistle, uttered on the wing or from a perch.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_egg",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     18
+    ],
+    [
+     204,
+     20
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "A single egg, found by Davison on January 10th, was a long cylindrical oval, creamcoloured, with irregular blotches of pale lilac-grey,",
+     "text": "A single egg, found by Davison on January 10th, was a long cylindrical oval, cream-coloured, with irregular blotches of pale lilac-grey,",
+     "differences": [
+      {
+       "text_layer": "creamcoloured",
+       "scan": "cream-coloured"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_laid",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 204,
+   "page": "193",
+   "lines": [
+    [
+     204,
+     22
+    ],
+    [
+     204,
+     23
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 204,
+     "page": "193",
+     "text_layer": "It was laid on the ground m a slight depression, without any nest.",
+     "text": "It was laid on the ground in a slight depression, without any nest.",
+     "differences": [
+      {
+       "text_layer": "ground m a",
+       "scan": "ground in a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n204/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b_look",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 203,
+   "page": "192",
+   "lines": [
+    [
+     203,
+     22
+    ],
+    [
+     203,
+     23
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 203,
+     "page": "192",
+     "text_layer": "Coloration. General colour above rich brown, the surface beautifully mottled;",
+     "text": "Coloration. General colour above rich brown, the surface beautifully mottled;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n203/mode/1up"
+   ],
+   "of": "of the form cerviniceps",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "dusk",
+     "eggs",
+     "tufts",
+     "phil",
+     "head",
+     "collar",
+     "mlen",
+     "mwing",
+     "flen",
+     "varies",
+     "unit",
+     "b_size",
+     "b_dist",
+     "b_north",
+     "b_caves",
+     "b_dusk",
+     "b_fly",
+     "b_note",
+     "b_egg",
+     "b_laid",
+     "b_look"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 365,
+   "parts": [
+    [
+     "Length of a male",
+     "claw, 29."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of six body parts in one passage; the male's length and wing are kept as numbers of their own"
+  },
+  {
+   "item": "size3",
+   "leaf": 365,
+   "parts": [
+    [
+     "Length of a female",
+     "claw, 29."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of six body parts in one passage; the female's length is kept as a number of its own"
+  },
+  {
+   "item": "size4",
+   "leaf": 365,
+   "parts": [
+    [
+     "Length, 343; wing,",
+     "Worcester MS.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the measures of one more specimen in one passage"
+  },
+  {
+   "item": "range1",
+   "leaf": 365,
+   "parts": [
+    [
+     "\"If these two",
+     "L. mindanensis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: Grant on whether two named forms are one species, not on where the bird lives"
+  },
+  {
+   "item": "soft",
+   "leaf": 364,
+   "parts": [
+    "Adult {sexes alike).",
+    {
+     "leaf": 365,
+     "p": [
+      "Iris brown; bill",
+      "darker brown."
+     ]
+    }
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Celestino, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "goat",
+   "leaf": 365,
+   "parts": [
+    "We obtained a single male specimen of this fine goatsucker in Basilan."
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Bourns and Worcester’s manuscript, as McGregor quotes it” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "common",
+   "leaf": 365,
+   "parts": [
+    [
+     "Fairly common in the lower valleys",
+     "north Luzon."
+    ]
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Whitehead, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "cousin",
+   "leaf": 365,
+   "parts": [
+    "This species has the pretty habit of its Malay cousin L. temmincki."
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Whitehead, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "rise",
+   "leaf": 365,
+   "parts": [
+    [
+     "Just at the last moment",
+     "'tet-a-bow, tet-a-bow.'"
+    ]
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Whitehead, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "feed",
+   "leaf": 365,
+   "parts": [
+    [
+     "But soon when the last rays",
+     "frog-like croak."
+    ]
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Whitehead, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "dawn",
+   "leaf": 365,
+   "parts": [
+    [
+     "Toward sunrise Lyncornis",
+     "from its concealment."
+    ]
+   ],
+   "why": "read and proved, then taken out: tools/grounds.py refuses the transcribed writer (“Whitehead, as McGregor quotes him” is not in in/people.json), and the year of death was not looked up: no request was made for it"
+  },
+  {
+   "item": "b_cap",
+   "leaf": 203,
+   "parts": [
+    "Fig. 55.— Head of L cei'vmueps,"
+   ],
+   "fixes": [
+    [
+     "Fig. 55.— Head of L cei'vmueps,",
+     "Fig. 55.—Head of L. cerviniceps,"
+    ]
+   ],
+   "why": "the caption of Fig. 55 (“Head of L. cerviniceps”), read and proved, then taken out: the scan of this book is black and white and worn there, and the second reader could not see the point after “L” nor read every letter of the name for certain"
+  }
+ ],
+ "uses": [
+  "dusk",
+  "eggs",
+  "tufts",
+  "phil",
+  "head",
+  "collar",
+  "mlen",
+  "mwing",
+  "flen",
+  "varies",
+  "unit",
+  "b_size",
+  "b_dist",
+  "b_north",
+  "b_caves",
+  "b_dusk",
+  "b_fly",
+  "b_note",
+  "b_egg",
+  "b_laid",
+  "b_look"
+ ]
+}

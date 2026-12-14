@@ -122,6 +122,7 @@ import lists  # noqa: E402  (tools/lists.py: each list is the shared one of the 
 WORKS = lists.works()
 BOOKS = lists.books()
 FILES = lists.sources()
+SIGNED = lists.signed_leaves()                  # {(volume, leaf): who signed the account on the leaf}, where the leaf's record names another hand
 FIGURES = lists.figures_made()
 ICONS = read_json(os.path.join(HERE, 'icons.json'))['icons']
 COMPARE = read_json(os.path.join(WS, 'data', '_compare.json'))
@@ -393,12 +394,41 @@ def work_of(volume):
     return BOOKS[volume]['work']
 
 
-def cite_long(volume, page=None):
-    """Author, title, volume, year, page: the line under a passage."""
+def signer_of(entry):
+    """Who signed the account that the words of an entry are taken from, by the name the build's people have for that
+    person; None where no record of its leaves names a signer. An account within a work may bear the signature of
+    another hand than the work's writer (letters in brackets under the account). The record of the leaf says so
+    (tools/lists.py, signed_leaves), and every credit of a passage of that leaf names the signer after the writer."""
+    who = [SIGNED.get((entry['volume'], p['leaf'])) for p in entry['parts']]
+    if not any(who):
+        return None
+    if len(set(who)) > 1:
+        raise SystemExit('the passage “%s” stands on the leaves %s of %s, and the records of those leaves do not name one signer of its account (%s): an account '
+                         'is signed by one hand, and each leaf it stands on says so or none does (tools/in/scans/%s/<leaf>.json, “%s”)'
+                         % (entry.get('id'), ', '.join(str(p['leaf']) for p in entry['parts']), entry['volume'], ', '.join(str(x) for x in who), entry['volume'], lists.SIGNED_BY))
+    return lists.people_doc()['people'][who[0]]['name']     # the people are read here alone: a copy without their list makes every other page
+
+
+def signed(names, every=True):
+    """What a credit says after the writer's name where another hand signed: under a passage, the signer of its account;
+    in the list of sources, the signers of the accounts that the page cites of the work (`every`: each of them is signed)."""
+    names = list(dict.fromkeys(n for n in names if n))
+    if not names:
+        return ''
+    return ' (the account signed by %s)' % names[0] if len(names) == 1 and every else ' (with accounts signed by %s)' % ', '.join(names)
+
+
+# (A page of the first layout rests on leaves of the shared list, which have no record of their own: no signer can be
+# named for them, and the first layout's list of sources and its record are as they were.)
+
+
+def cite_long(volume, page=None, signer=None):
+    """Author, title, volume, year, page: the line under a passage. With the signer of the passage's account where
+    another hand than the writer's signed it (signer_of): “John Gould (the account signed by …), The Birds of …”."""
     w = WORKS[work_of(volume)]
     vol = BOOKS[volume].get('volume')
     vol = '' if not vol or 'vol.' in w['title'] or 'part' in w['title'] else ', ' + (vol if not str(vol).isdigit() else 'vol. ' + str(vol))
-    return '%s, %s%s, %s%s.' % (w['author'], w['title'], vol, w['year'], (', ' + page_word(page)) if page else '')
+    return '%s%s, %s%s, %s%s.' % (w['author'], signed([signer]), w['title'], vol, w['year'], (', ' + page_word(page)) if page else '')
 
 
 def cite_short(volume, page=None):
@@ -650,11 +680,12 @@ class Bird:
                                                    ' …' if cut.get('end') else '')]
         every = bool(self.spec.get('cite_every_page'))
         leaves = list(dict.fromkeys(p['leaf'] for p in e['parts']))            # the leaves of the scan its words stand on
+        signer = signer_of(e)                  # where another hand than the writer's signed the account, the credit names both
         if every:                              # the citation names every page of the passage, and says which passage it is of
-            src = [self.T('data-source', work_of(e['volume']), cite_long(e['volume'], cited_page(e, True)),
+            src = [self.T('data-source', work_of(e['volume']), cite_long(e['volume'], cited_page(e, True), signer),
                           'list: the work (tools/works.json) and the page or pages the parts of the entry stand on', more=' data-of="%s"' % E(ref))]
         else:
-            src = [self.T('data-source', work_of(e['volume']), cite_long(e['volume'], e.get('page')), 'list: the work (tools/works.json) and the page of the entry')]
+            src = [self.T('data-source', work_of(e['volume']), cite_long(e['volume'], e.get('page'), signer), 'list: the work (tools/works.json) and the page of the entry')]
         if e.get('by'):
             src.append(self.T('data-whose', ref, 'Words of ' + e['by'] + '.', 'data: whose words the entry gives'))
         if e.get('of'):
