@@ -1,0 +1,801 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Antigone antigone",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "No bird that flies today stands taller than a sarus crane.",
+   "key_sha256": "84da5e27efa156e73a4179400e4d8de08e69735d2d67a6ac7bb4e97613cbdee6",
+   "note": "The grounds say \"The tallest of […]\" and \"the world's tallest […]\", which carries \"no bird that flies today stands taller\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How tall: up to 1.8 m",
+   "key_sha256": "c7f890c09182e7f21afc906c0a57e2f7bea01c8e537bac1c81ade3ed43fd49f6",
+   "note": "The grounds say \"standing at a […]\". The figure, the unit and the hedge \"up to\" all match.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "h-usual",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Usual height: usually 115–167 cm",
+   "key_sha256": "a4f7aaebebbf073b3413c8b9157b27199ddd0f0e3463525d927c09b5d319f289",
+   "note": "The grounds say \"height typically from […]\". \"Usually\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "span",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 220–250 cm",
+   "key_sha256": "ac6db2d9d3b4a5c4c1a7e2f7379ac01b3097f462820a723eaf5759f297de5388",
+   "note": "The grounds say \"wingspan from 220 […]\". \"Wings, tip to tip\" is the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A grown bird is grey, with bare red skin on its head and upper neck: easy to tell from the other cranes of its region.",
+   "key_sha256": "c9be264c82a6f38f6d52fbad787878babcc4683911befe5d26b5c76cb99ea06b",
+   "note": "The grounds give \"overall grey colour […]\" as what makes it \"easily distinguished from […]\". They also say \"bare red skin […]\" and \"grey wings and body\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "w-all",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Weight, across the whole range: 5–12 kg",
+   "key_sha256": "1c4c034bb2c3dcb16c136596262d536a7c93d91cb6bcc40edc9a093f17a34c3a",
+   "note": "The grounds say \"Across the distribution […]\". The figure and its scope match.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Males in Australia, average weight: 6.68 kg",
+   "key_sha256": "88ea542af0f721cd4700cba1e32677bdb00ec9af836e94268b398b8556a4b53b",
+   "note": "The grounds say \"Body mass in […] ... in males\".",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Females in Australia, average weight: 5.25 kg",
+   "key_sha256": "8d80d63919cfbb97502bd6d40c3434728461daf40913a627c94946c14c761c44",
+   "note": "The grounds say the Australian birds \"average ... 5.25 kg (11.6 […]\".",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "bk1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A 1909 book on Philippine birds describes the cranes of Luzon, first described by science in 1895. They were common there until the twentieth century, but the cranes of the Philippines are thought to have died out late in the 1960s.",
+   "key_sha256": "648c8b71539cc197af14aa8aede785017412d45a65a2093906180b1567e5f0c1",
+   "note": "McGregor's 1909 Manual of Philippine Birds says the crane is \"abundant in the vicinity of Cabanatuan ... Luzon\". The grounds also say luzonica was \"first […]\", and \"became extinct in […]\"; \"thought to\" only adds a hedge, which matches \"likely-extinct\".",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p3/s11",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s10",
+    "wp:Conservation_status/p4/s4",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "bk2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "That book weighed one grown female, taken on Luzon in a September:",
+   "key_sha256": "0f202f5aa00835bef2a43f388824e607ee613d2901154c44d22e7a0b162b4feb",
+   "note": "The 1909 Manual says \"An adult female taken in Nueva Ecija Province, Luzon, in September ... Weight, 5 kilos.\" \"That book weighed\" is a plain way of saying the book gives that bird's weight.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In South Asia its home is the open wetland. In south-east Asia it lives in forests that flood for a season, in Australia among eucalyptus woodland and grassland. In India it also nests among flooded rice fields.",
+   "key_sha256": "cd2343c8b0acf564df72460d81602acbdbedd00c79e91783931cbe4abc49f71d",
+   "note": "Matches 'open wetlands in […]'. It also matches nesting 'amid flooded rice paddies' and 'in the […]'; leaving out the forest type is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The 1909 book’s writer, who found the cranes abundant near Cabanatuan on Luzon, watched them in September 1908:",
+   "key_sha256": "9cd5940451db3974b2a16f722da5a7bbe450b621067d80dadc8c34a0d5f80151",
+   "note": "Matches 'abundant in the vicinity of Cabanatuan, Nueva Ecija Province, Luzon' and 'When I observed them in September, 1908' in McGregor's 1909 manual, p. 156.",
+   "rests_on": [
+    "range1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It eats animals and plants alike: seeds, water plants, frogs, crustaceans and insects, grasshoppers above all. From farmed crops it takes seeds and grain, peanuts and rice for example.",
+   "key_sha256": "94f81e79fae8bf425e1a74f6e722bdae500db7e261e9d6114354f194926f1136",
+   "note": "Matches 'omnivorous, eating insects […], … frogs, crustaceans, and seeds' and 'seeds and grains […] … rice'. The hedged fish is left out, which is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 31 days",
+   "key_sha256": "6985d0232c2c5a347b27742408a816fd4d9eb8fde783f0736fecc160f59eceb6",
+   "note": "'incubated by both […]': the number, unit and hedge are kept, and the name fits.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In shallow water the pair heaps up mud, straw, rushes and rooted grass until the nest stands out of the water like a small island.",
+   "key_sha256": "8214a8d0ca8410d4314f19af176159137728e0a6f6bb68c41e36f711c53967bb",
+   "note": "Matches 'constructed within shallow […]'. 'The pair' is carried by 'the pair builds […]'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s7",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A nest may be over 2 m wide and almost 1 m high.",
+   "key_sha256": "e1bc78f3ae04dbff8c444c261a4c6d4696e6ca7231c829d9fbdd0bf7982cdd7d",
+   "note": "'can be more […] … high': the hedge 'can' is kept as 'may'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "nestbk",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The 1909 book, which found its cranes abundant near Cabanatuan on Luzon, tells of one nest, from which two rotten eggs were taken:",
+   "key_sha256": "ead18349860a63eeffbb4dfec0d46d4ee75adaab4ff2a131e0a618dc96a8272c",
+   "note": "Matches 'abundant in the vicinity of Cabanatuan … Luzon' and 'Two badly decayed eggs were taken from a nest' in the 1909 manual.",
+   "rests_on": [
+    "range1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A pair stays together for a long time and keeps a territory, where the two show off with leaps, loud trumpeting and moves like a dance.",
+   "key_sha256": "e628a7d41106fb6f71dcd83e02ebf550a52357be292fb434e18971b7fa5be498",
+   "note": "Matches 'form long-lasting […]'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The loud trumpet call is made by a long windpipe that lies in coils in the region of the breastbone. Paired birds often trumpet together, in a duet.",
+   "key_sha256": "333e6f7e9dbae51017231aec34e96928622cf7ebadd220ad059fd67f8499f47c",
+   "note": "Matches 'produced by the […]' and 'Paired sarus cranes […]'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p1/s1",
+    "wp:Courtship_and_breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Most sarus cranes do not migrate, though some populations travel short distances. Cranes that are not breeding live in flocks.",
+   "key_sha256": "cdf1eb9d3c2958ff9871a0a8bfc75b5e04300d110fdab9a3a2029c9366eefc1f",
+   "note": "'largely nonmigratory, although […]' carries 'Most … do not migrate', and 'non-breeding […]' carries the second sentence.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Ecology_and_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "For the book the map fills Myanmar, whole, for its word “Burma”. The book’s Luzon, Cochin China and Malay Peninsula are not drawn; “About this map” lists them.",
+   "key_sha256": "804f94b6657fdb15b4b74e74dc2c5d0743581cb38d85deea82e2eddbd53f9706",
+   "note": "The legend gives Lives: “Burma” (the book’s words), on the map: Myanmar, filled whole. The map’s own words list Luzon, Cochin China and Malay Peninsula as “Named in the book, not drawn”. The line says nothing of the map that its grounds do not show.",
+   "rests_on": [
+    "range2",
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It lives on the Indian subcontinent and in south-east Asia, in parts of both, and in the north-east of Australia. India has the biggest population that is known, in the state of Uttar Pradesh.",
+   "key_sha256": "b5e7a41eca14c955d3fc2591b1463f3a6e32c6729e7ad30c6a0c89f471d5c4f3",
+   "note": "“found in parts […]” and “In Australia they […]” carry the range. “the largest known […]” and “in northern India's […]” carry the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It has been wiped out in Malaysia and in the Philippines. In Pakistan, where it used to turn up now and then, it was last seen in the late 1980s.",
+   "key_sha256": "f1bc2974affc03442a835f7b2c164868adc965ed78387c0649b05469d2f45437",
+   "note": "“extirpated in Malaysia […].”",
+   "rests_on": [
+    "wp:Conservation_status/p6/s1",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "n-all",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Grown birds in all, 2025 estimate: 16,000 birds",
+   "key_sha256": "8afa643856c88fd67b749e81ec0507c8c9a3b6f43d707c929d30ea9ac74ec7d1",
+   "note": "“As of 2025 … estimated to be […]”. The estimate, the year and mature birds are all kept; leaving out the range is no fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "n-sa",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "South Asia: expected, about: 10,500 birds",
+   "key_sha256": "d4b2f4c7d18c1d9e3475ffafc91e5313dca20c318151d9948ca71e52315cbf40",
+   "note": "“The nominate subspecies […] … circa 10,500 individuals”. The hedges “expected” and “about” are kept, and the line does not call these birds grown.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "n-au",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Australia: grown birds, likely: 3,000–5,000 birds",
+   "key_sha256": "0ead6c052cc4814b8b065b07485551cebd66c2bd9a082970bd2bcdaffd9078ac",
+   "note": "“A. a. gillae […]”. The hedge, the span and mature birds all match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wetlands turned into farmland, and farmland into built-up land, are major causes of lost habitat and of a long decline in numbers.",
+   "key_sha256": "beef4792fb1a482404a15ec19cd1d48a0cf519de3caa3f67fd92a46609fa8b8e",
+   "note": "“conversion of wetlands […].”",
+   "rests_on": [
+    "wp:Conservation_status/p2/s10"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In India the sarus crane stands for a faithful marriage. In parts of Gujarat it is the custom to take a newly married couple to look at a pair.",
+   "key_sha256": "f500aa69d294dc87bd71653e493e5b0baaa13c263aada35567333e976597bcac",
+   "note": "“In India, they […].”",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:In_culture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A zoologist who in 1906 found the cranes abundant in the north of Luzon noted that by August they shed their long wing feathers and can rise only a few feet. Hunters on horseback then went after them with lassos.",
+   "key_sha256": "99104b6fa90f4686a8c6b9ed4681ca1d3299d5afb71ba33e614f515bbb381615",
+   "note": "“Worcester recorded the abundance … in Cagayan and […].”",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s10",
+    "wp:Distribution_and_habitat/p3/s12",
+    "wp:Distribution_and_habitat/p3/s13"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Rarely, a pair lets a third crane into its territory. The three then call in time together: a “triet”.",
+   "key_sha256": "7ca03bc72aadbc730d3d63467bc87db0d6dfa31bea04065e1524b96a477a5f36",
+   "note": "“Rarely, Sarus crane […]\".”",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "“Sarus” comes from the bird’s Hindi name, sāras; that word goes back to Sanskrit sarasa, “lake bird”. British soldiers who hunted the cranes in colonial India bent the name into “serious”, or even “cyrus”.",
+   "key_sha256": "85d4ebc8007b2d4bfd1eb262be324fd3a232a954e59ff421e51d2b22291fe876",
+   "note": "The grounds give the Hindi sāras, the Sanskrit sarasa for the […]\", and British soldiers in […] corrupting the name to […]. The line says no more than this.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the Philippines people knew their crane for centuries as tipol, tipul or tibol. The 1909 book, which calls it Sharpe’s crane, gives the first of these names for Luzon:",
+   "key_sha256": "0e7bc0a0ac8abdeae16e05d89a6825b438e11c997edcfdc25406c0e6b0d58189",
+   "note": "The subspecies \"has […])\". The 1909 McGregor book calls it Sharpe's crane and prints \"Tipol, Luzon.\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "b2955b074e155f50f7496b01feaf7ca7951c5b43113746ce44ef03559dfa15e6",
+   "note": "Insects, frogs and seeds all stand in Wikipedia's sentence \"They are omnivorous […]…\". The insects picture is a scarab beetle, a stand-in, so \"a beetle stands for 'insects'\" is right.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Luzon”, and the map does not draw it: an island: the map’s set has no area of that name, only the country it belongs to.",
+   "key_sha256": "9198fac1a33b93de38fa143d3f014f615ba2f759f105b54b4ca9bc6d66959464",
+   "note": "The book gives Luzon, an island. The map's lines treat the Philippines as the area (\"Left plain: the Philippines with Luzon\"). By T10 and T11 a part that is not drawn may stay unfilled with the source's words under the map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Cochin China”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "22dd363c471083ae867283b53ece46446585b76f2b375e0f61cb2817fbea285f",
+   "note": "The book's \"Cochin China\" is not the name of an area in the set. By T1 the line is not at fault because the map could have been drawn otherwise.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Malay Peninsula”, and the map does not draw it: a peninsula; no area of the map’s set has that name.",
+   "key_sha256": "2eb25f5a8edc13c6a1b78a8876846cf5c3595495583dfccaf79ae4b027a291ca",
+   "note": "The book's \"Malay Peninsula\" is a peninsula and no area of the set bears that name. By T1 and T10, leaving it undrawn with the words under the map is allowed.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the vicinity of Cabanatuan, Nueva Ecija Province, Luzon”, and the map does not draw it: a place and a province on Luzon; no area of the map’s set has one of these names.",
+   "key_sha256": "7c90939c667f8440140a75ce810ecf8398f447c99dea7cad672b72a333e95c24",
+   "note": "\"the vicinity of Cabanatuan, Nueva Ecija Province, Luzon\" names a town, a province and Luzon. The line's description of it as a place and a province on Luzon, none of them areas of the set, holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon”, and the map does not draw it: a swamp and two parts of Luzon; no area of the map’s set has one of these names.",
+   "key_sha256": "fdcf5beec50e7b348d98a044b516747d7a80aa9b1d48c75c9406f2f32b4b9866",
+   "note": "The words name the Candaba Swamp, central Luzon and northern Luzon, which is a swamp and two parts of Luzon as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Myanmar is filled for a 1909 book’s word “Burma”, the other places for sentences of Wikipedia’s. Each is filled whole, though the sentences mean only the dry parts of Rajasthan and Gujarat, the lowlands of Nepal’s west and centre, and northern Queensland. Of India, the Indian subcontinent, South Asia, south-east Asia and Australia only these places are filled. Left plain: the Philippines with Luzon, and Malaysia, where the crane has died out; Pakistan, where it was last seen in the late 1980s.",
+   "key_sha256": "03d7716d50b8f8423fe4cd2476986fc620b35130875b7a96063a0616074ddc19",
+   "note": "Myanmar is filled for \"Burma\" and the others for Wikipedia sentences. The partial readings match the sentences: \"semiarid and arid […]\" of Nepal, \"northern Queensland\". Wikipedia says the bird was extirpated in Malaysia […] and not seen in Pakistan \"since the late […]\"; whole fills follow T4 and T5.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p3/s2",
+    "wp:Ecology_and_behaviour/p1/s4",
+    "wp:Ecology_and_behaviour/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Mortality_factors/p2/s4",
+    "wp:Distribution_and_habitat/p7/s3",
+    "range2",
+    "range1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s5",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:lead/p3/s2",
+    "wp:Conservation_status/p6/s1",
+    "wp:Conservation_status/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "91cfb5343e38a26f33420e94601086309e8ec8aa8fc62d529a0e5c817f3e6cb6",
+   "note": "The book lists \"Burma\" in its range line for the bird. Burma is the older name of Myanmar, so a whole fill under Lives fits the rule and T4.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Uttar Pradesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uttar Pradesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fd0e2150ac7d2a640ed36ca68d58de9e29f1feac079d899763d0c954da7ed373",
+   "note": "\"the largest known […]\" names the land itself as a place where the bird lives, with no hedge. \"Often thought\" hedges the cause of declines, not the cranes' presence.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Gujarat” is filled and listed under “Lives”, for these words of Wikipedia’s: “Gujarat”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e095dc7704b755570d34a9301ee2b69cc114d129e00e95868ecc5b268677ca60",
+   "note": "The \"expanding population\" of cranes appears in \"new areas ... primarily in […]\", so the bird lives in parts of Gujarat. Filling the land whole for a named part is allowed by T4 and T10; \"primarily\" says where most of the new areas lie and does not hedge Gujarat.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Rajasthan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Rajasthan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f2718dc713f1dab726f65a8e1c6410bcac85141aad093013011c458d86803905",
+   "note": "The same sentence has cranes of the expanding population living in new areas \"primarily in […]\". The part fills Rajasthan whole under T4 and T10.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "968e99074412ae8a4cd36c2244a8f80355bbfa2db5cac894f96954039d53cc34",
+   "note": "\"In Nepal, its […]\" names a large part of Nepal where the bird lives. T10 allows filling the land whole for a named part; the page fills only part of the country's true range, which is no fault under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Cambodia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Cambodia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "925d92e5b4c189c5477b5adc65295713bc11638d7677001a9e6201d968079df3",
+   "note": "\"96 sarus nests ... protected by locals ... was 87% in Cambodia\" places the nests in Cambodia, so the bird breeds there. This carries the \"Breeds\" fill of the whole named land.",
+   "rests_on": [
+    "wp:Mortality_factors/p2/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a5644eb72e3e71522cbc6c75f0ecc0ad0f7da3523a057c100c9dca35836d1af4",
+   "note": "\"Territorial, breeding sarus […]\" names a part of Queensland where the bird breeds. Filling the land whole is allowed by T4 and T10.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p7/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fda77814dd7144231935595289bb0819ef00914324b541fe2e397fa50f8cd870",
+   "note": "\"extirpated in many […]\" describes the range and is not a Red List status. The sentence gives no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ea958fe08e0236bb355f7449bbf19fc4505beb69832cd42fdd2c3f9e6b64cad0",
+   "note": "Dickinson's 1991 \"probably extirpated\" is an author's classification of a subspecies. It is not a Red List status of the species, and 1991 is older than 2021.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s19"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "78ce0420a3a5fdac1e6e96cd45ea47b68ead30f4fc69f9b27d7333baa81468c5",
+   "note": "Kennedy's 2000 \"rare, perhaps extirpated\" is a checklist author's classification, not an IUCN Red List status. 2000 is not newer than 2021.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s20"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d5c7c399465f0516e0955dc207da69e50465405528b077e7875f0acad1d0e6ae",
+   "note": "The 2016 WBCP Checklist calling the subspecies extirpated is another list's status for a subspecies, not a Red List status of the bird. 2016 is not newer than 2021.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s21"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e46d591c4ad553a2c329a67e808ccfd46e228a7e16dfab3ce2534b186b2267e9",
+   "note": "The sentence speaks only of the Lopez council and a possible reintroduction in Lalaguna. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s32"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "58b923bffaa9cabebf1c60e20cdde2e37b51ec25191489e3da4ed3a1e18f7040",
+   "note": "\"classified as vulnerable […]\" matches Wikidata's status. The sentence gives no year, so it states no newer one.",
+   "rests_on": [
+    "wp:Conservation_status/p5/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "status-read-7",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c62a0c663e798fe2055cfe8b29335e4040ef6141970fc74de9c0590c4780ae6c",
+   "note": "\"extirpated in Malaysia […]\" says where the bird is gone from. It is not a Red List status, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p6/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The tallest bird that flies",
+   "key_sha256": "4b3143b10bbab7af432d3ff2b6c77e47b647b09d39985180a8a8cc92d95efaa9",
+   "note": "The grounds say \"The tallest of […]\" and \"the world's tallest […]\". The present tense \"flies\" matches \"extant\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "9b06797b9575959f6e929089a4dfa589050c0d37be50feaa7d7ad2a939f07a3e",
+   "note": "The figure is the clutch: \"The clutch is […])\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The range is 26 to 35 days; both parents sit.",
+   "key_sha256": "97dde222adc39dce171e94590ab697d91a05610c5b2f7b8a5e55f6bbf11e88ad",
+   "note": "The sentence says the eggs are \"incubated by […]\" and gives \"(range 26–35 days)\". The line says the same.",
+   "rests_on": [
+    "wp:Courtship_and_breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Antigone antigone",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

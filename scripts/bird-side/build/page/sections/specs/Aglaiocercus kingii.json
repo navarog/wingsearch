@@ -1,0 +1,677 @@
+{
+ "bird": "Aglaiocercus kingii",
+ "slug": "long-tailed-sylph",
+ "name": "Long-Tailed Sylph",
+ "sources": {
+  "wikipedia": "Long-tailed_sylph",
+  "wikidata": "Q432073"
+ },
+ "why": [
+  "The bird is named for its tail, and the article’s first figures are a male’s: his whole length, and how much of it is outer tail feathers. So the lead is the male’s long tail, with one ruler that sets his length, his tail feathers and the shorter female side by side; its title names both, since a female’s length stands under it.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The colours are told for the subspecies kingii, as the article tells them; the map is filled for the one sentence that names five countries, and the height of the ground the bird lives on stands under the map as a figure. The voice is left out: its two sentences are quotations from another work."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A long-tailed male, a shorter female",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A male of this hummingbird has outer tail feathers 12 cm long. In males of the subspecies kingii, the outer ones are very long and the inner ones very short.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Male’s outer tail feathers",
+       "stat": {
+        "id": "tail",
+        "fig": "12",
+        "unit": "cm",
+        "as": "12 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s whole length",
+        "stat": {
+         "id": "len-m",
+         "fig": "16–19",
+         "unit": "cm",
+         "as": "16 to 19 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "of": "tail",
+        "label": "His outer tail feathers",
+        "other": true
+       },
+       {
+        "label": "A female’s length",
+        "stat": {
+         "id": "len-f",
+         "fig": "9.7–11.7",
+         "unit": "cm",
+         "as": "9.7 to 11.7 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The male’s length counts his outer tail feathers in."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "5–6",
+         "unit": "g",
+         "as": "5 to 6 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "4.5–4.7",
+         "unit": "g",
+         "as": "4.5 to 4.7 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In every subspecies the bill is short and black.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In the subspecies emmae the bill is somewhat longer than in kingii.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "On a male of the subspecies kingii the crown shines emerald green, and the throat is blue or violet. His upper side is a metallic, bronzy green; his underside is a duller green with an olive tinge.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Seen from above, his tail shimmers blue, green and violet. Underneath it is bluish black.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Above, a female of the subspecies kingii is coloured much like the male. She has a metallic green head, and a white stripe runs along her cheek. Her throat, white to buff, is speckled with green, and her underside is cinnamon.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "A kingii female’s tail is short and a little forked. Its outer feathers are dark blue with broad white tips.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in mostly open country: scrub, clearings, forest edges, gardens, forest that has grown back, and grassland on high ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On lower ground, the treetops are where it mostly feeds.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In elfin forest and on high grassland it feeds closer to the ground.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar and insects are what it eats.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It gets at nectar in more ways than one. Usually it hovers at a flower to feed; sometimes it clings to the flower.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It hawks insects from a perch: that is how it catches them.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "15–17",
+         "unit": "days",
+         "as": "15 to 17 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "21–24",
+         "unit": "days",
+         "as": "21 to 24 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It is the males that build the nest. It is a bulky dome made from plant fibres and moss, and its entrance is at the side.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is fixed to a branch or a twig, at a spot where leaves hide it.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "February to October is the breeding season people know of, but the bird is thought to breed in any month of the year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It feeds by trap-lining: it goes round a circuit of plants that are in flower.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It will also defend particular feeding territories.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its movements follow a complicated pattern. In the Andes, birds move between lower and higher ground with the seasons.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Movement/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "People think the subspecies caudatus migrates between Colombia and Venezuela.",
+      "on": [
+       "wp:Movement/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Venezuela, Colombia, Ecuador, Peru and Bolivia are each filled whole, though another sentence says that the bird is found at heights from 900 to 3,000 m.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p2/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the five countries of the first line below and no part of any, so each is filled whole. The bird is found at heights from 900 to 3,000 m, as the figure below says; the map marks no heights.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "alt"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in five countries: Venezuela, Colombia, Ecuador, Peru and Bolivia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its range is very large.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "alt",
+        "fig": "900–3,000",
+        "unit": "m",
+        "as": "900 and 3,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s2"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many there are. The number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Over a large part of its range it counts as common to abundant.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Several protected areas are home to it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A possible threat: in Colombia and Ecuador, its habitat is cleared to raise cattle.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes it also robs flowers: it gets nectar by piercing a flower at its base.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is called long-tailed, yet the tails of the other sylphs are not noticeably shorter than its own.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In south-western Colombia, on the side that faces the Pacific, the subspecies emmae seems to be there in the wet season only, and to give way to the violet-tailed sylph from January to April.",
+      "on": [
+       "wp:Movement/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It belongs to a group of hummingbirds known as the “coquettes”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two other sylphs share its genus, Aglaiocercus: the violet-tailed sylph and the Venezuelan sylph.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Several times it has been suggested that the three are really one species, or two. Since the early 2000s, if not before, the experts have agreed on three.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Six subspecies of it are accepted.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In the early 1900s, some authors counted two of them, caudatus and mocoa, as species of their own.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "People have put forward several more species for the genus. It has been shown, all but conclusively, that those birds are hybrids: crosses with this sylph or with another of the sylphs.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The other subspecies differ a little in colour: margarethae males are a paler green above, caudatus lacks the blue throat, emmae males are paler and duller with a bright green throat, mocoa is a shinier green with a throat of sapphire blue to purple, and in smaragdinus the tail is shorter and the throat greenish blue.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s7"
+   ],
+   "why": "a list of five subspecies and their shades is more than a child of ten reads; Size and look has its four tiles with the one subspecies the article describes in full"
+  },
+  {
+   "say": "Its tribe is Lesbiini, its subfamily Lesbiinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two names of science that a child of ten gains nothing from; the group’s English name stands under Its names"
+  },
+  {
+   "say": "Sorting out the genus, and this bird above all, is complicated.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the lines under Its names show it: one, two or three species, six subspecies, hybrids"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Long-tailed sylph”, the revision of 25 April 2026: nothing in it gives one. Wikidata, item Q432073, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: no sentence says outright what the bird is known for; its name and its first figures do. The title speaks of the male’s tail and of the shorter female, since the article gives the long feathers to males and a female’s length stands on the same ruler. The female’s short tail is told under Size and look, for the one subspecies of which the article says it.",
+  "The tail in the name: one sentence, set in brackets in the article, says that the bird’s tail is no longer to the eye than the tails of its two relatives, whatever its English name says. The lead tells the male’s tail as long, which the figures carry; the fun fact tells the other side.",
+  "A male’s length takes in his outer tail feathers, a female’s length is given without such a remark; the note under the ruler says what the male’s figure counts.",
+  "Whose colours: the article describes males of the subspecies that carries the species’ own name (kingii, the “nominate”), then its females, and only the first sentence of each row says whose feathers are meant. A line on these colours cites the first sentence of its row as well, and says “the subspecies kingii” where the article says nominate.",
+  "The stripe on the female’s head: the article uses a word of science for where it runs; the line says cheek.",
+  "The other five subspecies’ colours are not shown (see the candidates); only the longer bill of emmae stands, under the line on the bill.",
+  "The voice: the article gives the song and the calls in two sentences that stand in quotation marks as the words of another work (wp:Vocalization/p1/s1 and wp:Vocalization/p1/s2). Nothing of that work may stand on a page but a link, so no line rests on either sentence and no word of them is shown: the page says nothing of the voice.",
+  "Who builds: the article says that males build the nest, which is not the rule among hummingbirds; the article does not remark on it, and the page tells it as the article has it.",
+  "The days on the eggs: the article has 15 to 17. Wikidata’s 16 days cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "Wikidata’s item has a range map as a file, without a source; a page shows no file of someone else’s and reads nothing from one.",
+  "“Robs”: the article sets its word for piercing a flower in quotation marks, as a likeness and not as the words of another work; the fun fact says it without the marks.",
+  "“Coquettes”: the opening sentence sets the English name of the bird’s group in quotation marks, as a name; the line under Its names keeps it so.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year. The article’s box also names a listing under CITES, which is no Red List status and stands in no sentence; it is not shown.",
+  "Food pictures: none. The build holds no picture of nectar, the food the article names first, and by the guide no other picture stands for a main food; the insects are told in a line, since a lone beetle would make them look like the main food.",
+  "Second readings: in round 601 a reader doubted the first line of the lead, because none of its grounds called the bird a hummingbird (the opening sentence is now cited with it), and the line on catching insects, because it explained a word of the article that the article does not explain (the line now keeps the article’s word and adds nothing).",
+  "The map rests on one sentence, the second of the opening, which names five lands and no more (Bolivia, Colombia, Ecuador, Peru, Venezuela): each is filled whole, kind “lives”, clause “named”. No sentence names a part of them that the map’s set has. The article’s list of where each subspecies is found is no running text and is not cited; it names stretches of the Andes and of coasts, none of them an area of the set.",
+  "The heights: one sentence gives the span of heights the bird ranges over. The map cannot show heights, so the five lands are filled whole, lowlands and all; the line under the legend and the line under the map say so, and the figure stands right under the map.",
+  "Ecuador is drawn as the whole land (the area ECU), which takes in the Galapagos Islands. The set also has “Ecuador (main part)”. The guide takes the main part only where the source names the far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, as on the White-Bellied Woodstar’s page, and the hand-back puts the main part as a decision. The generator words the picture of this map as beginning at 84° W; the islands lie west of that, so the choice should change nothing that this page shows.",
+  "Colombia and Venezuela are named a second time, for a subspecies thought to migrate between them, and Colombia and Ecuador a third, for a possible threat: neither sentence changes the map.",
+  "No wingspan: neither the article nor the item gives one; the card prints none either."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

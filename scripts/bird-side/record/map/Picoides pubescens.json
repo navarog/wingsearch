@@ -1,0 +1,25 @@
+{
+ "bird": "Picoides pubescens",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "north into British America",
+   "fact": "map2"
+  },
+  {
+   "area": "USA",
+   "kind": "lives",
+   "words": "United States",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far as Alaska",
+   "why": "a limit (“as far as”): the book says how far the range reaches, and these words of its own fill nothing",
+   "fact": "nd1"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "bird": "Antigone antigone",
+ "fills": [
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "IN-UP",
+   "kind": "lives",
+   "words": "Uttar Pradesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-GJ",
+   "kind": "lives",
+   "words": "Gujarat",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-RJ",
+   "kind": "lives",
+   "words": "Rajasthan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "breeds",
+   "words": "Cambodia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "breeds",
+   "words": "Queensland",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Luzon",
+   "why": "an island: the map’s set has no area of that name, only the country it belongs to",
+   "fact": "nd1"
+  },
+  {
+   "words": "Cochin China",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Malay Peninsula",
+   "why": "a peninsula; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the vicinity of Cabanatuan, Nueva Ecija Province, Luzon",
+   "why": "a place and a province on Luzon; no area of the map’s set has one of these names",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Candaba Swamp in central Luzon and Worcester found it abundant in northern Luzon",
+   "why": "a swamp and two parts of Luzon; no area of the map’s set has one of these names",
+   "fact": "nd5"
+  }
+ ]
+}

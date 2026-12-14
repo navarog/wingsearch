@@ -616,8 +616,18 @@ test.describe('the open list keeps to its room', () => {
     return lacks()
   }, over)
 
-  test('as a visitor first meets the field, with the field at the window\'s foot, and with the field high in the window', async ({ page }) => {
-    for (const size of [...windows(), ...(test.info().project.name === 'desktop' ? [[1280, 600], [1080, 800], [1920, 1080]] as [number, number][] : [])]) {
+  // A test a size of the window: the windows of the rows, and on the desktop three more. They were
+  // one test that walked them all, five on the desktop, with a page loaded and three places of the
+  // field read at each. Measured on 14 Dec 2026 on a busy machine with four workers: a size took 3.9
+  // to 4.9 s and the five of the desktop 20.5 to 23.3 s of the 30 s every test has. With the page
+  // slowed two times the five took 30.1 to 33.9 s in 24 runs that were given longer, and of 48 runs
+  // under the test's 30 s 44 ran out of their time and four ended at 29.9 to 30.0 s.
+  const ROOMS = Object.entries({ desktop: [...WINDOWS.desktop, [1280, 600], [1080, 800], [1920, 1080]], phone: WINDOWS.phone })
+    .flatMap(([project, sizes]) => sizes.map(size => [project, size as [number, number]] as const))
+
+  for (const [project, size] of ROOMS) {
+    test(`as a visitor first meets the field, with the field at the window's foot, and with the field high in the window, in a window of ${size.join('x')}`, async ({ page }) => {
+      test.skip(test.info().project.name !== project, 'this size is the other project\'s')
       // The page not scrolled: a press brings the field into sight by the least scroll.
       await visit(page, size)
       await openBonusList(page)
@@ -667,8 +677,8 @@ test.describe('the open list keeps to its room', () => {
       expect(typed.upward, `${size.join('x')}, the field high in the window, a letter typed: the list is under the field`).toBe(false)
       expect(typed.faults, `${size.join('x')}, the field high in the window, a letter typed`).toEqual([])
       await emptyAgain(page, 1, all)
-    }
-  })
+    })
+  }
 
   // One card has "anat" in its texts. Its row fits under a field that has less room than the row
   // above the filters' foot and that much room and more down to the window's foot, which is all

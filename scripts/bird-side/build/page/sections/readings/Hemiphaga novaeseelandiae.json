@@ -1,0 +1,892 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "New Zealand’s native kererū is a big pigeon that eats mostly fruit.",
+   "key_sha256": "0a27e55d4eb40721ecacb305f918d048ad1787533da7685979ed1c01b4b8896e",
+   "note": "The grounds say 'native to New Zealand', 'a large arboreal pigeon' and 'feeds mainly on fruits'. 'Mostly' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "How heavy: 550–850 g",
+   "key_sha256": "85aaa47a2b269d1d1bac601f7509db66524d6ca6190dd6984f551f2a10b69d93",
+   "note": "The sentence says 'weighing 550–850 g'. Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "How long: up to 50 cm",
+   "key_sha256": "9ad2c7859c936e55262fbe482fe91f3a42bd02dc30c3ca33f06e60391ae04053",
+   "note": "The sentence says 'up to 50 […]'. The hedge 'up to' is kept, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "span",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Wings spread: about 75 cm",
+   "key_sha256": "134772d299ccf7320156f1a5f760dd99326b5fa0f2ee07197a4f16d56b3f7130",
+   "note": "The sentence says 'a wingspan of […]'. 'About' keeps 'around', and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book sets the one species living in New Zealand among the fruit-eating pigeons of the southern hemisphere’s lands, and praises its size and its plumage.",
+   "key_sha256": "57e79b4fac86e28022329fb2f2a8ab0a979c389891fcbf8f872ddbd2367353d4",
+   "note": "The book says 'fruit-eating Pigeons found dispersed over the sea-girt lands of the southern hemisphere, the single species inhabiting New Zealand is undoubtedly one of the finest both for size and brilliancy of plumage'. The grounds show it is a book, the second edition of 1888.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its head, its neck and the top of its breast are a dark green that glints gold-bronze. The breast is white, sharply marked off from the darker feathers.",
+   "key_sha256": "de1e67bd281c807f5c166b7fcc24880497e11ba3be0e35bb9e5bffdde17df6ed",
+   "note": "The grounds say 'head, neck and […]' and 'breast is white […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its eyes are red, each in a pink ring; its feet are dark red; its red bill is tipped with orange.",
+   "key_sha256": "7c7d0fe60a7019c5e63cc0c3a0a347f76a4df36f754ff82df50ed19e25dbed56",
+   "note": "The grounds say 'bill is red […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "One Māori legend explains the colours. The hero Māui turned into a kererū while he carried his mother’s apron and belt: the apron is the white breast, the belt the green-blue feathers of the neck.",
+   "key_sha256": "9ada5da3a16f6a73ce573ea45713264e97ff5c488b789db4e3825ea3c9b86821",
+   "note": "The grounds say 'In one Māori legend', 'when Māui transformed […]' and 'apron... white breast feathers […]'. The line leaves out the underworld, which is no fault.",
+   "rests_on": [
+    "wp:In_Māori_culture/p3/s1",
+    "wp:In_Māori_culture/p3/s2",
+    "wp:In_Māori_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It can be found in many kinds of places, among them city parks and gardens, the countryside, scrub and native lowland forest.",
+   "key_sha256": "845e71f31685886b19dafe2feba45c4864ec0182c857785990aa28c59c27de1b",
+   "note": "The grounds say 'a variety of […]'.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its homes range in height from the coast up to the mountains.",
+   "key_sha256": "c661789b9844e48647366dd96d10129b3ef378e7df2a01063283e4e6a115e1ea",
+   "note": "The grounds say 'habitats ranging in […]'.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book calls it strictly a bird of the trees, one that seems as a rule to prefer the densest foliage.",
+   "key_sha256": "d81db31ea7d8edd10022eae4ebad4ed16048ca89756bb3bbe794dbfe17cf086d",
+   "note": "The 1888 Buller book says 'strictly arboreal, and appears, as a rule, to prefer the densest foliage'. The line keeps the 'seems as a rule' hedge, and the source and year match.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Fruit of native trees is what it likes best. Buds, flowers and leaves are eaten too.",
+   "key_sha256": "de15c9ffedfaa880130a1839161f9ad40a2d1bccca27ca912fd9835af6b3c8a7",
+   "note": "'primarily frugivorous, preferring […]' carries the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It also feeds on podocarps such as miro and kahikatea. Fruits it seeks out include those of tawa, taraire and pūriri, and of plants brought to New Zealand, such as plums, privet and elder.",
+   "key_sha256": "a9530ac86129594e3d27d1120df92bfff1d9a97cefc403d61fe99b57a1981221",
+   "note": "'also feed on […] … and kahikatea' and 'Other fruit sought after … tawa, taraire, pūriri … and introduced species […], privet and plums'. 'Brought to New Zealand' is a plain gloss of 'introduced', and the list is only shortened.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "What it eats changes through the year, as fruit comes and goes. At some times of the year, leaves can make up most of its food.",
+   "key_sha256": "bd932ac0cb8f49d4941c3f1805ad4b341928f92b47813ea4d70f1c56d18af0d4",
+   "note": "'diet changes seasonally […]'. The hedges 'can' and 'certain times' are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book: from July to September it lives almost entirely on berries, taraire in the north, hinau and other smaller ones in the south; from October to December, in a great measure, on green leaves such as the kowhai’s.",
+   "key_sha256": "cd64737233f6d1bb473cdc7c42b0b52c4df0e343f17f0b1751eadfe689de161d",
+   "note": "Buller 1888, p. 232: 'From July to September it lives almost entirely on taraire in the north, and on hinau … and other smaller berries in the south' and 'October, November, and December … subsist in a great measure upon the green leaves of the kowhai'. The hedges 'almost entirely' and 'in a great measure' are kept, and the source and year are right.",
+   "rests_on": [
+    "food10",
+    "food23"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "food4",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Because it eats so many different things and lives so widely, the kererū has an important part to play in nature. Podocarp-broadleaf forest needs it to stay healthy.",
+   "key_sha256": "7566a6b54e80666383402fa44f2b7e75382ca0eed6b797e10a2354931d424eee",
+   "note": "'Because of its […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "d53e595ac456af5dcf3a36b7762c07aca1a28ba7d8bf8d392c748196f1bb26ff",
+   "note": "'The clutch consists […]'.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Days the egg is sat on: 28–29 days",
+   "key_sha256": "b6cd9814ba1d4fb5b49e374a956c835e9d8f25c82f7241c8609dacd7718bf2b2",
+   "note": "'It is incubated […]'.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Days until it fledges: 30–45 days",
+   "key_sha256": "2531e570e415e24c372b72bf5a53a36612c9a51b79dca2210a2113bab8fa7ff2",
+   "note": "'The young bird […].'",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s8"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "season1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Breeding generally depends on whether ripe fruit is to be had. In a season with plenty of fruit, kererū can nest successfully up to four times.",
+   "key_sha256": "81c403fd690b78d8139b7a9a3317bc93ce8ae0a2e1f8054826f6975def024b8d",
+   "note": "'Breeding generally depends […]' and 'In seasons of […]'. The hedges 'generally', 'can' and 'up to' are kept.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p1/s2",
+    "wp:Breeding_and_lifespan/p2/s10"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Both birds build the nest: a platform of twigs with no lining, mostly of kānuka, as much as 30 cm wide. It is placed 1.8 to 9.1 m above the ground, in the canopy of a tree, bush, shrub or hedge.",
+   "key_sha256": "06ae4765bfeb1e6088279095815e108ebc7197c08bad953daa20cbb4c58ebfae",
+   "note": "Grounds: both birds build an 'unlined platform of […] … up to 30 cm across', placed 'from 1.8 to […]' up in 'the canopy […]'. The line's 'as much as' keeps the hedge 'can be up to'.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s1",
+    "wp:Breeding_and_lifespan/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book calls it a very rude, flat structure of twigs loosely placed together, seldom met with: the bird goes to the high wooded lands of the interior to breed.",
+   "key_sha256": "f5d992035e4b868ac2b51ba2e3bd9aae5b32442571580e67696ec950cee2500f",
+   "note": "The 1888 Buller book calls the nest 'a very rude, flat structure, composed of twigs loosely placed together' and says the bird 'retires to the high wooded lands of the interior to breed; and its nest is therefore seldom met with'. The line keeps the 'therefore' as a colon.",
+   "rests_on": [
+    "nest5",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The one egg is oval and white, 49 mm long and 34 mm wide. Male and female take turns on it; a shift lasts around six hours.",
+   "key_sha256": "eb54c63a35bd2b751975b9d3b9a5a3c408bb2ae0eeb84b301f2dc62e130674c5",
+   "note": "Grounds: 'a single oval […]' and 'the male and […]'. The figures and the hedge 'around' are kept.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s3",
+    "wp:Breeding_and_lifespan/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A kererū has one mate. Pairs are thought to breed together over several seasons, and they stay together when they are not breeding.",
+   "key_sha256": "0f84a1bb8b8509ea5c0e671fd9b1f64e3096a728940b6c28933802d99924004b",
+   "note": "'Monogamous' is given as 'one mate'. The hedge 'pairs are thought […]' is kept.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "When it is time to breed, the male makes display flights: a steep climb, what looks like a stall at the top, then a steep swoop down.",
+   "key_sha256": "5346251832a54e21fd069a2cc49d98440f83940eda64c106b20956bf12cf9dce",
+   "note": "Grounds: 'During the breeding […].' The line matches, and 'looks like a stall' keeps 'appears'.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book tells of a soaring habit in the breeding season: the bird mounts straight up, high into the air, suddenly opens wings and tail to the full and glides slowly down on a slant.",
+   "key_sha256": "57decbec44ff695aab86c5dfb5f623e70e2e68623c3ddaa970468124a3256e6a",
+   "note": "Buller 1888: a 'peculiar soaring habit … during the breeding-season. Mounting high in the air, in a direct upward course, it suddenly opens its wings and tail to their full extent, and glides slowly downwards in an oblique direction'. The line is a faithful paraphrase.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Now and then it gives a soft coo. In flight its wings make a telltale rushing sound.",
+   "key_sha256": "6f8ce5408ffa9d3d3bfb6d039d0e91d79e7ae4bcd3e98624ea255630cbe0492e",
+   "note": "'Occasional soft coo sounds' becomes 'now and then', and 'characteristic \"whoosh\" during flight' becomes 'telltale rushing sound'. Both are plainer words with no added claim.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book: when it is not filling its crop it generally rests on a thick limb, tail drooping and half spread, head drawn in. At the slightest alarm it stretches up its neck and gently sways its head to and fro, with a coo that can scarcely be heard.",
+   "key_sha256": "391cc1f6446418bb65dc6382c2f2412c15367540e0f87f4d35619689c40766c2",
+   "note": "Buller 1888: 'it generally reposes on a thick limb, with the tail drooping and half-spread … head drawn in; but on the slightest alarm it stretches up its lustrous neck, and gently sways its head to and fro, uttering a scarcely audible coo'. The line only leaves things out.",
+   "rests_on": [
+    "food16"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "For the 1888 book’s “New Zealand” the map fills the two main islands, the North Island and the South Island, each whole. The Chatham Islands are left plain: the pigeon there is now widely counted as a species of its own. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "77463353dab2d7f037156249729b1bbcaedfc6fbbb3c6729ff56a7ae7d347ac3",
+   "note": "The legend fills North Island and South Island for 'the single species inhabiting New Zealand', each whole (T4, T5). The article says the Chatham Islands pigeon was raised to a species of its own and 'this has since […]', so leaving the Chathams plain follows T9. The map's text lists the book's named but undrawn words ('in the north … in the south', 'the high wooded lands of the interior'); I take that text to be what the line calls 'About this map'.",
+   "rests_on": [
+    "food1",
+    "food10",
+    "nest4",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "It lives nowhere in the world but New Zealand.",
+   "key_sha256": "7c5023990a6a91c124e80a23ff3f6ea256f87d03a7940251f1419278cd89590e",
+   "note": "Wikidata: 'endemic to: New Zealand', with a reference to the NZTCS database. 'Lives nowhere in the world but New Zealand' says the same.",
+   "rests_on": [
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Usually it is found from Northland as far as Stewart Island, and on islands off the coast. In the past it was plentiful all over the country.",
+   "key_sha256": "caa7bd612ccd435e9e8bdc457142847bdec0e1183daed0dda2323b5624edf381",
+   "note": "The line keeps 'Usually' and matches 'from Northland to […]' and 'historically abundant throughout […]'.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A second form of the species, the Norfolk pigeon, lived on Norfolk Island and is now extinct. It was seen for the last time in 1900. It probably died out mainly because people hunted it.",
+   "key_sha256": "24a154f41a0978e295b993fba3ac6d8ae7387f72a7cd16d47fb516303f6f7cdd",
+   "note": "Subspecies H. n. spadicea […]', 'last seen in 1900', and hunting 'probably the main cause'. The hedge is kept.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "dist1",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Moves in most fieldwork: up to 25 km",
+   "key_sha256": "19c89a0bc5a376f8420c459ad7a18a3a93215e68581f0fd115f8feca152dfc95",
+   "note": "'most fieldwork showed […]': the number, the unit, the 'up to' and the 'most fieldwork' all match.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "dist2",
+   "kind": "fig",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A 2011 study’s tagged birds: up to 100 km",
+   "key_sha256": "4e15be9354ccab9cf85c468838c5e217afa7d802f38ab30ae9d0e2552863ca10",
+   "note": "'A 2011 study … three of four […]'. As a maximum, 'up to 100 km' holds for the tagged birds.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "as of 2022 the Red List has the kererū as Least Concern and reports that its numbers are rising. New Zealand’s Department of Conservation classes it as “not threatened”, yet as dependent on conservation.",
+   "key_sha256": "34dc392559adcb9ba08b32e5ebf666d27a7ca8eb6fcc25320f8b910403ff474d",
+   "note": "'As of 2022 … IUCN Red List \"Least Concern\" … increasing population trend' and DOC 'not threatened' but […]' are both carried.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kererū were plentiful up to the 1960s. Since then they have been under threat from mammals that people brought in, from hunting, from damage to their habitat and from poor breeding success.",
+   "key_sha256": "b4942d03a84dfe54e3f814ed745c80fbb3649ce88f4cf670665cb5d20b01db2e",
+   "note": "'numerous until the […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Possums and rats greatly cut down the fruit that kererū can get, and prey on their eggs and nestlings too. Stoats and cats kill the adults as well as the young.",
+   "key_sha256": "77d413f4031b2ff105ff5009fa0eb86ac9e791e17d6707b84957150df77a9fa5",
+   "note": "'significantly reduce the […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "doubt",
+   "line": "Because its numbers fell, hunting kererū is against the law. An Act of 1921–1922 named it an absolutely protected species; the Wildlife Act 1953 said so again and forbade taking any of the birds.",
+   "key_sha256": "2d612f8658cf4cbfbf9f7bb6d7e529977678754160d3c8a8de56ee4c05b92864",
+   "note": "The grounds say the Wildlife Act 1953 'reaffirmed the status […]', not as 'absolutely protected'. The line's 'said so again' can be read to carry 'absolutely'. The rest is grounded.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Conservation/p2/s3",
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "To Māori the kererū is a taonga, a cultural treasure, and it was once a major source of food. Customary use is now limited to feathers and bones from dead birds that DOC, the Department of Conservation, collects.",
+   "key_sha256": "e08a1bd4c78718a02f8362996435ea7f4735b3c93a347db8209258bd2498b60b",
+   "note": "'taonga (cultural treasure)', 'historically a major […]', and 'restricted to … feathers and bones […]' all match.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s3",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Each year from 2013 until 2021 the public counted kererū for ten days. With a yearly garden bird survey, the counts point to a recovery in the suburbs: sightings went up by 79% between 2010 and 2020.",
+   "key_sha256": "53a39530767f864b1803a4707ea1092e4f42bccc34f61303073c50a019739481",
+   "note": "'10 consecutive days […]' by the public, with the 'annual New […]', shows a 'recovery … in suburban areas' and a '79% increase […]'.",
+   "rests_on": [
+    "wp:The_Great_Kererū_Count/p1/s1",
+    "wp:The_Great_Kererū_Count/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "After a meal a kererū often suns itself while it digests. That can make the fruit in its crop ferment, most of all in warm summer weather, and the alcohol makes the bird drunk.",
+   "key_sha256": "2b21e21075879d3e6b0836da55fde035efb28874b3eeaf72053fd8e98a97cae0",
+   "note": "The grounds say kererū 'often sun […]', which 'can lead to […]', and the alcohol 'causes the bird […]'. The line keeps both 'often' and 'can'.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kererū live for 15 to 25 years. One nicknamed “Pidge” was 29 when it showed up in Rotorua in 2020; nobody had seen it for 24 years.",
+   "key_sha256": "23da9b88b460ab769d65366bc7148a855cca765007c969ffebcc706386b0e537",
+   "note": "The grounds give 'a lifespan of […]' and say that in 2020 'a […]'. The line matches this.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p2/s11"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An exoplanet, HD 137388 b, has carried the name Kererū since 2019, in the bird’s honour.",
+   "key_sha256": "4af2ef1cedfc3dfac58ebc630fa8f4ef8cecc5522f4e1a789d769c6adf443ed1",
+   "note": "The grounds say that 'in 2019, the […]'. So 'carried the name since 2019' is carried.",
+   "rests_on": [
+    "wp:Recognition/p1/s3",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "In 2018 it won the yearly Bird of the Year contest run by Forest & Bird, a New Zealand organisation.",
+   "key_sha256": "d1219f6f9395ae4c0e4bc3abd0dd8ee2c74c73d7edf85eae051c40a951f288a0",
+   "note": "The grounds say that 'In 2018, the […]'. The line matches this.",
+   "rests_on": [
+    "wp:Recognition/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Of its Māori names, kererū is the commonest. The word stays the same for one bird and for many.",
+   "key_sha256": "2e208ba90fb7dd02d425dc3ff2b63926168a951bfef93a115e1004bb52e91bde",
+   "note": "The grounds say 'kererū (which is […]'. The line matches this.",
+   "rests_on": [
+    "wp:Common_names/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "In some parts of the North Island, Northland above all, it is also called kūkupa or kūkū.",
+   "key_sha256": "35c50a9d510890dba4b748220dc72fb70665330954e7c99ab948ad392d3403b6",
+   "note": "The grounds say it is 'also […]'. The line keeps 'some parts'.",
+   "rests_on": [
+    "wp:Common_names/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book gives its native names as “Kuku, Kukupa, and Kereru”, and calls it the New-Zealand Pigeon.",
+   "key_sha256": "8fa1216bc7ea753002460f89d3abad431bcf0565d3ab3239d2e4b5420d46d9bd",
+   "note": "Buller's 1888 book gives 'Native names.—Kuku, Kukupa, and Kereru' and the heading '(NEW-ZEALAND PIGEON.)'. The kind of source and the year match.",
+   "rests_on": [
+    "name4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "“New Zealand pigeon” is its official common name with the International Ornithologists’ Union. It has also been called the wood pigeon.",
+   "key_sha256": "5e0e0779eb6425d928e261d7d69b6b82f8156ae13ac00c4c4f151765205e5bf8",
+   "note": "The grounds say 'New Zealand pigeon […]' and that kererū 'have also […]\"'.",
+   "rests_on": [
+    "wp:Common_names/p1/s1",
+    "wp:Common_names/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its genus, Hemiphaga, was named in 1854. The name joins hēmi, Ancient Greek for “half”, to the end of Carpophaga, “fruit eating”: the genus under which an 1888 book has the bird.",
+   "key_sha256": "9ea26302f7fa4b8994b7393b71264700945d3bf5a71ae40b91bae19a250a5360",
+   "note": "The grounds say the genus was 'introduced … in 1854' and that the name 'combines […]\"'. Buller's 1888 heading reads 'CARPOPHAGA NOVÆ ZEALANDIÆ'.",
+   "rests_on": [
+    "wp:History_and_binomials/p1/s3",
+    "wp:History_and_binomials/p1/s4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, which is Wikipedia’s word; “berries” is a word of an 1888 book.",
+   "key_sha256": "42c1f83020d35be98138e5f6ac3e72cc2207d1242656600180936c4be8eebca2",
+   "note": "Wikipedia's sentence has 'feeds mainly on fruits', and Buller's 1888 p. 232 has 'its favourite berries'. The cherry is held as a stand-in for 'fruits', which the line rightly words as 'stands for'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "food5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The book names “in the north, and on hinau, koeka, ramarama, and other smaller berries in the south”, and the map does not draw it: two directions: the book says what the bird eats in the north and in the south of the country, and neither is the name of a land.",
+   "key_sha256": "10bb7bea7b3f2c76227c976b4981caca2120c98507da1afb9b097ae70bdf8ad3",
+   "note": "The book says the bird lives on taraire \"in the north\" and on other berries \"in the south\". These are directions within the country, not names of lands, so leaving them undrawn matches the rule and T7/T10.",
+   "rests_on": [
+    "food10"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The book names “the high wooded lands of the interior”, and the map does not draw it: the wooded hill country inland, where the book says the bird goes to breed; no area of the map’s set has that name.",
+   "key_sha256": "6839c8faa68e8b8656ea75b0b89d2af0ed6a27d2cc65c38fb0e29865a23e30f1",
+   "note": "The book says the bird \"retires to the high wooded lands of the interior to breed\". The line's \"wooded hill country inland\" is a plainer wording, and no area of the map's set bears that name.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Filled from a book of 1888. Of New Zealand, named in the first line below, only the North Island and the South Island are filled, each whole; the Chatham Islands are left plain. Northland and Stewart Island, named in the second line, have no fill of their own. Norfolk Island, where a form of the bird is extinct, is not filled.",
+   "key_sha256": "24375a8e9d3c81711ac3c16f39734facfce1cf2fab6f312fb868c6e4b0f650df",
+   "note": "The map fills the North Island and South Island whole. The Chatham Islands are left plain because the article says the Chatham pigeon is widely accepted as a species of its own (T9). Northland and Stewart Island fall within the filled islands (T12, T13) and have no separate fill, and Norfolk Island, where the subspecies is extinct, is unfilled.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food10",
+    "nest4",
+    "wp:Subspecies/p1/s3",
+    "wp:Subspecies/p1/s4",
+    "wd:P183",
+    "wp:Environment_and_distribution/p1/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Kererū are stay-at-home birds (“sedentary”), yet within their range they can go far, generally looking for food. A study of 2011 found that three of four birds tagged around Invercargill flew over Foveaux Strait and reached Stewart Island.",
+   "key_sha256": "a3af14baa243731f1a43f00d40fdea6e112cf469a224a1b92bfd2730f494086d",
+   "note": "The grounds say \"Although sedentary, kererū […] ... generally looking for food\". They also say a 2011 study found \"three of four […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Environment_and_distribution/p2/s5",
+    "wp:Environment_and_distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the single species inhabiting New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0178ba5f822e9deb0d20462d1824a3ab1c86636af0350a81bd997d55ba823ca3",
+   "note": "The book says \"the single species inhabiting New Zealand\", which names the land and says the bird lives there. Filling the North Island whole follows T4/T5, with the Chatham Islands set apart by T9.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On the map the area “South Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the single species inhabiting New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "21913c045b610895c32967b4aaa187c4f179e6f6ee9504ee59004cff1579fdd5",
+   "note": "The book says \"the single species inhabiting New Zealand\", so the bird lives in the land. The South Island is a main part of it and is filled whole under T4/T5.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book, total length:",
+   "key_sha256": "c15347b71e146ef699288f966cacbf826584dcf4199ff4c74322e6b0830892fb",
+   "note": "The 1888 book gives \"Total length 21 inches\", which is 53.3 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "bd98e6c17fb6962b17e97048ebe8c74cc0858b025bdd0fc5520ad6e2b505844b",
+   "note": "The sentence says \"up to 50 […] the figure keeps the hedge \"up to\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "7ce88df775b3b1af73d133dbc1347f0ecefc1ed499eb0a2803e224b064f9c6b6",
+   "note": "The sentence says \"a wingspan of […]\", so the row names the wingspan and the figure keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "The big fruit pigeon",
+   "key_sha256": "c87e544485b5e2f87a6cbeaf7638b1d9643514d5cddd8261200d3b82e5697dbb",
+   "note": "The grounds say \"a large arboreal pigeon\" that \"feeds mainly on fruits\", and the book places it among \"fruit-eating Pigeons\". The title claims nothing beyond this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "Its colours",
+   "key_sha256": "611f37e78c4d0f5111461f9cdf2bcbbb1bb57793012c43bf98781cb6aa6d31fe",
+   "note": "The title \"Its colours\" stands over lines on the plumage (dark green with gold-bronze highlights, a white breast), on the bill, feet and eyes, and on the legend that explains the green-blue and […]. All of these are colours, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:In_Māori_culture/p3/s1",
+    "wp:In_Māori_culture/p3/s2",
+    "wp:In_Māori_culture/p3/s3"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "An 1888 book says:",
+   "key_sha256": "ba2f08a5e9150bdd4643ce0ec1bd46addd96cec8f56e39be76bb4a23d7e38ca4",
+   "note": "The ground is Buller, A History of the Birds of New Zealand, second edition, vol. 1, 1888, p. 233, which is a book of 1888. The quoted words \"generally only one, but sometimes two eggs\" are its own words, with the hedge kept.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the page shows \"platform\" under the label \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hemiphaga novaeseelandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11006",
+   "verdict": "true",
+   "line": "Because its numbers fell, hunting kererū is against the law. An Act of 1921–1922 named it an absolutely protected species; the Wildlife Act 1953 kept it protected and forbade taking any of the birds.",
+   "key_sha256": "d4bd82bf5e1a5f00ece7e91fe2c750eca046c0e019e0ebd82e16a08be47b8d94",
+   "note": "The grounds say 'due to the […]', that the Animals Protection […]', and that the Wildlife Act 1953 'reaffirmed the status […]'. The line leaves out that enforcement was not consistent, which is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Conservation/p2/s3",
+    "wp:Conservation/p2/s4"
+   ]
+  }
+ ]
+}

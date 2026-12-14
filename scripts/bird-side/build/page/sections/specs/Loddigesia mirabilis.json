@@ -1,0 +1,618 @@
+{
+ "bird": "Loddigesia mirabilis",
+ "slug": "marvelous-spatuletail",
+ "name": "Marvelous Spatuletail",
+ "sources": {
+  "wikipedia": "Marvelous_spatuletail",
+  "wikidata": "Q544000"
+ },
+ "why": [
+  "The article and the old book agree on what this bird is known for: the male’s tail, whose two outer feathers cross and end in rackets. So the lead is the tail, with the lengths of male and female and of their tails on one ruler; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (37 sentences), so most of its sentences carry a line. The 1921 book stands beside it where it tells what the article does not: how many tail feathers a male has, the rackets held over the head, a bird drinking at a cascade, the finds at Chachapoyas and Gould’s unclaimed reward. The map is filled for one sentence of the article alone: the book gives no land of the map’s set as the bird’s home."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The racket tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "What marks the male is his pair of outer tail feathers. Their bare shafts cross each other, and each ends in a large purplish-black racquet, or “spatule”.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length, tail included",
+        "stat": {
+         "id": "len-m",
+         "fig": "15–17",
+         "unit": "cm",
+         "as": "15 to 17 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "His tail alone",
+        "stat": {
+         "id": "tail-m",
+         "fig": "11–13",
+         "unit": "cm",
+         "as": "11 to 13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "9–10",
+         "unit": "cm",
+         "as": "9 to 10 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Her tail",
+        "other": true,
+        "stat": {
+         "id": "tail-f",
+         "fig": "5–7",
+         "unit": "cm",
+         "as": "5 to 7 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Most of a male’s length is his tail."
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "A 1921 book says the adult male has only four tail feathers, where females and young males have ten.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female alike have a black bill, bent slightly downward, and a spot of white behind the eye.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, the male is mostly green; his crest is blue. His throat patch, the gorget, is a glossy blue-green. The rest of him below is white, and a black line runs down the middle.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The female is green above as well, but has no crest and no gorget. She is white below, without the male’s black line.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is mountain scrubland, secondary forest, and mature forest along its edges.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It has a liking for thorny Rubus thickets with alder.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it ranges, unconfirmed reports aside",
+       "stat": {
+        "id": "elev",
+        "fig": "2,100–2,900",
+        "unit": "m",
+        "as": "between 2,100 and 2,900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s5"
+        ]
+       },
+       "whose": "Reports from higher up and from lower down are unconfirmed."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It lives in its range the whole year through.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and drink",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food by “trap-lining”: it goes the rounds of a set of flowering plants, and perches there to feed.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Most often it is seen feeding at Bomarea formosissima, a lily with red flowers. It has been watched feeding in five or more other kinds of flowering plant.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Other kinds of hummingbird living in the same range dominate it.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "A 1921 book says the traveller Stolzmann saw one drinking the water of a brook, at a little cascade it had sought out.",
+      "on": [
+       "habits8",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "season",
+      "say": "When it breeds is little known. December to February seems to be the season, though it may stretch from October into May.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "A 1921 book says that in November a female was seen collecting moss for her nest.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Display and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males come together at leks and put on a display in the air.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A 1921 book says adult birds showing off the tail would sometimes hold its outer feathers so that the two rackets stood above the bird’s head.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In his display in the air the male keeps giving a high sound that buzzes and rings like metal. Among the bird’s calls are a pleasant one that slides upward in pitch and a harsher one.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [],
+    "not_drawn": []
+   },
+   "map_wikipedia": [
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru is filled whole, though the sentence names only northern Peru. Chachapoyas and South America, which the book names, are not drawn.",
+    "on": [
+     "wp:lead/p1/s2",
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a sentence of Wikipedia’s alone: Peru, whole, though the sentence names only northern Peru. The Andes, the Utcubamba valley and the departments of Amazonas and San Martín, named below, are not drawn by themselves; the land is filled whole. Nothing is filled from the 1921 book: Chachapoyas, a town, and Upper Amazonia, its region, are not drawn; South America, which the book names only as where travellers were going, is not filled.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but in one small area of the Andes, in the north of Peru.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most of the records are from Amazonas Department, in the Utcubamba River’s valley. A few come from San Martín Department, further to the east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1921 book says it was first discovered at Chachapoyas in Upper Amazonia, and that in 1880 the Polish traveller Stolzmann revisited that town and rediscovered the species.",
+      "on": [
+       "range1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN rated the bird Vulnerable in 1994 and Endangered in 2000, and in 2023 lowered it to Near Threatened. The opening sentence, though, calls it an endangered species.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Mature birds, thought to be fewer than",
+       "stat": {
+        "id": "pop",
+        "fig": "1,000",
+        "unit": "birds",
+        "as": "thought to be smaller than 1000 mature individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Deforestation runs rampant where it lives. Because the bird prefers edges and scrubby places, the harm to it may be somewhat less.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The heart of a male is held to be an aphrodisiac, so the males are hunted for use in traditional medicine.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An easement for conservation, made with the Pomacochas Community, is to protect about 100 acres of the bird’s habitat. Over 30,000 saplings have been planted there, of native bushes and trees.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s2",
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A 1921 book tells that Mr. Gould offered a large sum to travellers bound for South America if they brought him this bird. Up to his death in 1881, it says, he never got one.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1921 book holds that the wonderful tail is nothing more than ornament: the rackets, it says, are rather a hindrance to the bird’s flight, not a help, as Gould had supposed.",
+      "on": [
+       "habits6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has been on television: the PBS series Nature has featured it, and so have three BBC series: Life, Natural World and The Americas.",
+      "on": [
+       "wp:In_popular_media/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1921 book calls it the “Racket-tailed Humming-bird”. It well deserves its name mirabilis, or wonderful, the book says, for it is certainly one of the most extraordinary birds in existence.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is a hummingbird of the group called the “brilliants”. Taxonomic systems the world over gave its genus no other member, as of early 2022.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Long outer feathers stand in the female’s tail too, but they are shorter than his and bear no racquets.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length; the ruler in the lead already sets her tail beside his"
+  },
+  {
+   "say": "The rest of the male’s tail is made of very short feathers; a pair of long coverts from under the tail props them up.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "the lead already has the book’s count of the male’s tail feathers, two of them very tiny; said twice it only made the page longer"
+  },
+  {
+   "say": "The male’s hindneck is brownish.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1921 book adds that two of the male’s four tail feathers are very tiny and scarcely visible, and that the other pair are wire-like plumes with a large racket at the end, which cross each other twice.",
+   "on": [
+    "size3"
+   ],
+   "why": "left out for length; the first line of the lead has the crossed feathers and their racquets from the article"
+  },
+  {
+   "say": "A 1921 book says the voice of the adult male is not known, but that young males and females utter a cry, quickly and over and over; the book writes the cry out in letters.",
+   "on": [
+    "voice7"
+   ],
+   "why": "left out for length; the article has the male’s note today, and the line beside it would need a word on why the two differ"
+  },
+  {
+   "say": "Just two general areas are known to have it.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the second line of Range names where the records are from; left out for length"
+  },
+  {
+   "say": "Until Gould’s death, says the 1921 book, the species remained unique in the Loddiges collection.",
+   "on": [
+    "range1"
+   ],
+   "why": "left out for length; the same book has the bird found again in 1880, a year before, and the page would have to set the two side by side"
+  },
+  {
+   "say": "A 1921 book says Gould described the species in 1847.",
+   "on": [
+    "range1"
+   ],
+   "why": "the box of the species in the article credits the name to Bourcier, 1847; a box is no sentence and cannot be cited, so the page could show the book’s side alone: left out, and told under doubts"
+  },
+  {
+   "say": "The 1921 book adds that November, when the female was seen with moss, was the season of the manoeuvres.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage as held does not say what the manoeuvres are; the page does not say more than the words carry"
+  },
+  {
+   "say": "The writer of the 1921 book thinks that only at such a little cascade can the bird quench its thirst.",
+   "on": [
+    "habits8"
+   ],
+   "why": "a guess of the old writer’s, and the sighting itself is the livelier half"
+  },
+  {
+   "say": "In 2005 ECOAN, a Peruvian conservation partner, had support from American Bird Conservancy to sign the easement, and no easement of that kind had been made in Peru before.",
+   "on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s3"
+   ],
+   "why": "left out for length: the year and the names of two bodies are not worth a child’s while; the line of Conservation keeps the land, its size and the saplings"
+  },
+  {
+   "say": "A molecular study of the hummingbirds’ family tree came out in 2014; by it, this bird belongs inside Eriocnemis, the genus of the pufflegs. Moved there, it would keep the name mirabilis, and the colorful puffleg would need a new one.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "left out for length: the page stood far above 900 words on the face, and a question of priority between two species names is not worth a child’s while"
+  },
+  {
+   "say": "The brilliants are the tribe Heliantheini, in the subfamily Lesbiinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two more Latin names are not worth a child’s while; the group’s English name stands under Its names"
+  },
+  {
+   "say": "The episode of The Americas that shows it is the seventh of the first season.",
+   "on": [
+    "wp:In_popular_media/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1921 book tells of Gould’s offer to show how most hummingbirds are restricted to a limited area.",
+   "on": [
+    "range1"
+   ],
+   "why": "said of hummingbirds at large, not of this species alone"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption speaks of eggs. Wikidata, item Q544000, as it stood on 7 September 2026: no clutch size. Sharpe, 1921, pp. 92, 98–99: no eggs in the passages held."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption gives one. Wikidata, item Q544000, as it stood on 7 September 2026: no mass. Sharpe, 1921, pp. 92, 98–99: none in the passages held."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Marvelous spatuletail”, the revision of 2 July 2026: no sentence, list or caption gives one. Wikidata, item Q544000, as it stood on 7 September 2026: no wingspan. Sharpe, 1921, pp. 92, 98–99: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map rests on one sentence of the article (the opening’s second): Peru, filled whole by the clause “part”, since the sentence names northern Peru and the set has Peru only as a whole. The part is small beside the land (another sentence has a small area of the Andes); the ruling of 7 Dec 2026 on a land’s part lets such a land stay unfilled, but Peru is the only land any source gives the bird, and without it the page would have no map at all. Filled, and the line under the map says which part the sources name.",
+  "The book fills nothing. It names Chachapoyas, a town, in “Upper Amazonia”, a region: neither is filled. It names South America only as where travellers were bound when Gould made his offer, in a passage about how narrowly hummingbirds are spread: not given as the bird’s home, so not filled; both stand under not_drawn with their reasons. The set’s area “Amazonas” is a state of Brazil, not the Peruvian department the article names, and is not filled.",
+  "The status: Wikidata has Near Threatened from the Red List’s edition of 2021. The article’s Status section gives the same status with the year 2023 and the earlier ratings (Threatened, Vulnerable in 1994, Endangered in 2000), and the article’s opening sentence calls the bird endangered. Both sentences stand under the status tile’s “also”; status_read is empty.",
+  "Who described the bird: the 1921 book says Gould, in 1847; the box of the species in the article has Bourcier, 1847. A box cannot be cited as a sentence, so the page shows neither; the book’s line stands under candidates.",
+  "The male’s voice: the 1921 book says his note is not known; the article describes the note he gives in display. The article’s stands on the face; the book’s line is under candidates.",
+  "The book against itself: it says the species remained unique in one collection up to Gould’s death in 1881, and also that Stolzmann rediscovered it in 1880. The face has the rediscovery and Gould’s reward that he never won; the “unique” line is under candidates.",
+  "The lengths: the article gives the male’s length as including the tail; for the female it gives a length “with” a tail of 5 to 7 cm and does not say whether the tail is counted in. The row is named “A female’s length” and no more.",
+  "The protected land: the article gives about 100 acres and, in brackets, a metric figure whose unit is garbled (a length, not an area). The page says the acres in a line and shows no figure.",
+  "Spelling: the article writes “racquets”, the book “rackets”; lines that rest on the article keep the first, lines that rest on the book the second, and the lead’s title uses the book’s.",
+  "The height: the article’s sentence gives the span and adds that reports from higher and from lower are unconfirmed. The name over the figure carries that hedge (a first name without it was doubted in round 601), and the small line under the figure says it plainly.",
+  "Eggs: no source in hand says anything of the eggs or their number; Nesting has the note of the kind clutch and no figure. The card’s nest type is “none”, shown as the card’s.",
+  "The 1921 book’s passages on the display and the moss (pp. 98–99) do not name who saw them; only the drinking bird is given as Stolzmann’s sighting, and only that line names him as the one who saw.",
+  "Length: the first build had 51 statements and 1182 words on the face; seven statements and the longer wordings went under candidates to bring the face near 900 words."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "bird": "Hemiphaga novaeseelandiae",
+ "fills": [
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "the single species inhabiting New Zealand",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "the single species inhabiting New Zealand",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the north, and on hinau, koeka, ramarama, and other smaller berries in the south",
+   "why": "two directions: the book says what the bird eats in the north and in the south of the country, and neither is the name of a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "the high wooded lands of the interior",
+   "why": "the wooded hill country inland, where the book says the bird goes to breed; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

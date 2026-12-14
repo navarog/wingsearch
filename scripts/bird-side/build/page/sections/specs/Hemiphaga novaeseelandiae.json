@@ -1,0 +1,878 @@
+{
+ "bird": "Hemiphaga novaeseelandiae",
+ "slug": "kereru",
+ "name": "Kererū",
+ "sources": {
+  "wikipedia": "Kerer%C5%AB",
+  "wikidata": "Q1145127"
+ },
+ "why": [
+  "The lead is the pigeon itself: big, native, and a fruit eater. The article opens with its size and its food, the 1888 book sets it among the fruit-eating pigeons, and its old genus name means fruit eating. The page has no picture, so the weight, the length and the spread wings stand right under the first line, with a ruler; the second part keeps to the colours and is titled for them.",
+  "Food tells the year from both sources: fruit first, then leaves; what the bird means to the forest stands there too. The pair, the display flight and the sound of the wings stand under Behaviour. The map is the 1888 book’s New Zealand, drawn as the two main islands, with a ruler under it for how far the birds travel. Conservation is full, because the article gives threats, laws and counts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The big fruit pigeon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "New Zealand’s native kererū is a big pigeon that eats mostly fruit.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "550–850",
+        "unit": "g",
+        "as": "550–850 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50",
+        "unit": "cm",
+        "as": "up to 50 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1888 book, total length:",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "75",
+        "unit": "cm",
+        "as": "around 75 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1888 book sets the one species living in New Zealand among the fruit-eating pigeons of the southern hemisphere’s lands, and praises its size and its plumage.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "food1",
+      "from": "undoubtedly one of the finest",
+      "to": "brilliancy of plumage."
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Its colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head, its neck and the top of its breast are a dark green that glints gold-bronze. The breast is white, sharply marked off from the darker feathers.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its eyes are red, each in a pink ring; its feet are dark red; its red bill is tipped with orange.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "One Māori legend explains the colours. The hero Māui turned into a kererū while he carried his mother’s apron and belt: the apron is the white breast, the belt the green-blue feathers of the neck.",
+      "on": [
+       "wp:In_Māori_culture/p3/s1",
+       "wp:In_Māori_culture/p3/s2",
+       "wp:In_Māori_culture/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can be found in many kinds of places, among them city parks and gardens, the countryside, scrub and native lowland forest.",
+      "on": [
+       "wp:Environment_and_distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its homes range in height from the coast up to the mountains.",
+      "on": [
+       "wp:Environment_and_distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1888 book calls it strictly a bird of the trees, one that seems as a rule to prefer the densest foliage.",
+      "on": [
+       "range6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "word": "food5",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, which is Wikipedia’s word; “berries” is a word of an 1888 book."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit of native trees is what it likes best. Buds, flowers and leaves are eaten too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It also feeds on podocarps such as miro and kahikatea. Fruits it seeks out include those of tawa, taraire and pūriri, and of plants brought to New Zealand, such as plums, privet and elder.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "What it eats changes through the year, as fruit comes and goes. At some times of the year, leaves can make up most of its food.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1888 book: from July to September it lives almost entirely on berries, taraire in the north, hinau and other smaller ones in the south; from October to December, in a great measure, on green leaves such as the kowhai’s.",
+      "on": [
+       "food10",
+       "food23"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "Because it eats so many different things and lives so widely, the kererū has an important part to play in nature. Podocarp-broadleaf forest needs it to stay healthy.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single oval white egg",
+        "on": [
+         "wp:Breeding_and_lifespan/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1888 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "generally only one, but sometimes two eggs",
+         "to": "generally only one, but sometimes two eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–29",
+        "unit": "days",
+        "as": "28–29 days",
+        "on": [
+         "wp:Breeding_and_lifespan/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until it fledges",
+       "stat": {
+        "id": "fledge",
+        "fig": "30–45",
+        "unit": "days",
+        "as": "30–45 days",
+        "on": [
+         "wp:Breeding_and_lifespan/p2/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "Breeding generally depends on whether ripe fruit is to be had. In a season with plenty of fruit, kererū can nest successfully up to four times.",
+      "on": [
+       "wp:Breeding_and_lifespan/p1/s2",
+       "wp:Breeding_and_lifespan/p2/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds build the nest: a platform of twigs with no lining, mostly of kānuka, as much as 30 cm wide. It is placed 1.8 to 9.1 m above the ground, in the canopy of a tree, bush, shrub or hedge.",
+      "on": [
+       "wp:Breeding_and_lifespan/p2/s1",
+       "wp:Breeding_and_lifespan/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888 book calls it a very rude, flat structure of twigs loosely placed together, seldom met with: the bird goes to the high wooded lands of the interior to breed.",
+      "on": [
+       "nest5",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The one egg is oval and white, 49 mm long and 34 mm wide. Male and female take turns on it; a shift lasts around six hours.",
+      "on": [
+       "wp:Breeding_and_lifespan/p2/s3",
+       "wp:Breeding_and_lifespan/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A kererū has one mate. Pairs are thought to breed together over several seasons, and they stay together when they are not breeding.",
+      "on": [
+       "wp:Breeding_and_lifespan/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it is time to breed, the male makes display flights: a steep climb, what looks like a stall at the top, then a steep swoop down.",
+      "on": [
+       "wp:Breeding_and_lifespan/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1888 book tells of a soaring habit in the breeding season: the bird mounts straight up, high into the air, suddenly opens wings and tail to the full and glides slowly down on a slant.",
+      "on": [
+       "habits6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Now and then it gives a soft coo. In flight its wings make a telltale rushing sound.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1888 book: when it is not filling its crop it generally rests on a thick limb, tail drooping and half spread, head drawn in. At the slightest alarm it stretches up its neck and gently sways its head to and fro, with a coo that can scarcely be heard.",
+      "on": [
+       "food16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "NZ-region-north-island",
+       "NZ-region-south-island"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "the single species inhabiting New Zealand",
+       "to": "the single species inhabiting New Zealand"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food10",
+       "from": "in the north",
+       "to": "in the south"
+      },
+      "why": "two directions: the book says what the bird eats in the north and in the south of the country, and neither is the name of a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest4",
+       "from": "the high wooded lands of the interior",
+       "to": "the high wooded lands of the interior"
+      },
+      "why": "the wooded hill country inland, where the book says the bird goes to breed; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the 1888 book’s “New Zealand” the map fills the two main islands, the North Island and the South Island, each whole. The Chatham Islands are left plain: the pigeon there is now widely counted as a species of its own. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "food1",
+     "food10",
+     "nest4",
+     "wp:Subspecies/p1/s3",
+     "wp:Subspecies/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled from a book of 1888. Of New Zealand, named in the first line below, only the North Island and the South Island are filled, each whole; the Chatham Islands are left plain. Northland and Stewart Island, named in the second line, have no fill of their own. Norfolk Island, where a form of the bird is extinct, is not filled.",
+    "of": [
+     "map1",
+     "which",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere in the world but New Zealand.",
+      "on": [
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Usually it is found from Northland as far as Stewart Island, and on islands off the coast. In the past it was plentiful all over the country.",
+      "on": [
+       "wp:Environment_and_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A second form of the species, the Norfolk pigeon, lived on Norfolk Island and is now extinct. It was seen for the last time in 1900. It probably died out mainly because people hunted it.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Moves in most fieldwork",
+        "stat": {
+         "id": "dist1",
+         "fig": "25",
+         "unit": "km",
+         "as": "up to 25 km",
+         "on": [
+          "wp:Environment_and_distribution/p2/s5"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A 2011 study’s tagged birds",
+        "other": true,
+        "stat": {
+         "id": "dist2",
+         "fig": "100",
+         "unit": "km",
+         "as": "up to 100 km",
+         "on": [
+          "wp:Environment_and_distribution/p2/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Kererū are stay-at-home birds (“sedentary”), yet within their range they can go far, generally looking for food. A study of 2011 found that three of four birds tagged around Invercargill flew over Foveaux Strait and reached Stewart Island."
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "as of 2022 the Red List has the kererū as Least Concern and reports that its numbers are rising. New Zealand’s Department of Conservation classes it as “not threatened”, yet as dependent on conservation.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s2",
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Kererū were plentiful up to the 1960s. Since then they have been under threat from mammals that people brought in, from hunting, from damage to their habitat and from poor breeding success.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Possums and rats greatly cut down the fruit that kererū can get, and prey on their eggs and nestlings too. Stoats and cats kill the adults as well as the young.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Because its numbers fell, hunting kererū is against the law. An Act of 1921–1922 named it an absolutely protected species; the Wildlife Act 1953 kept it protected and forbade taking any of the birds.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Conservation/p2/s3",
+       "wp:Conservation/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "To Māori the kererū is a taonga, a cultural treasure, and it was once a major source of food. Customary use is now limited to feathers and bones from dead birds that DOC, the Department of Conservation, collects.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s3",
+       "wp:Conservation/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Each year from 2013 until 2021 the public counted kererū for ten days. With a yearly garden bird survey, the counts point to a recovery in the suburbs: sightings went up by 79% between 2010 and 2020.",
+      "on": [
+       "wp:The_Great_Kererū_Count/p1/s1",
+       "wp:The_Great_Kererū_Count/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "After a meal a kererū often suns itself while it digests. That can make the fruit in its crop ferment, most of all in warm summer weather, and the alcohol makes the bird drunk.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Kererū live for 15 to 25 years. One nicknamed “Pidge” was 29 when it showed up in Rotorua in 2020; nobody had seen it for 24 years.",
+      "on": [
+       "wp:Breeding_and_lifespan/p2/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An exoplanet, HD 137388 b, has carried the name Kererū since 2019, in the bird’s honour.",
+      "on": [
+       "wp:Recognition/p1/s3",
+       "wp:lead/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In 2018 it won the yearly Bird of the Year contest run by Forest & Bird, a New Zealand organisation.",
+      "on": [
+       "wp:Recognition/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Of its Māori names, kererū is the commonest. The word stays the same for one bird and for many.",
+      "on": [
+       "wp:Common_names/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "In some parts of the North Island, Northland above all, it is also called kūkupa or kūkū.",
+      "on": [
+       "wp:Common_names/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1888 book gives its native names as “Kuku, Kukupa, and Kereru”, and calls it the New-Zealand Pigeon.",
+      "on": [
+       "name4",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "“New Zealand pigeon” is its official common name with the International Ornithologists’ Union. It has also been called the wood pigeon.",
+      "on": [
+       "wp:Common_names/p1/s1",
+       "wp:Common_names/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Hemiphaga, was named in 1854. The name joins hēmi, Ancient Greek for “half”, to the end of Carpophaga, “fruit eating”: the genus under which an 1888 book has the bird.",
+      "on": [
+       "wp:History_and_binomials/p1/s3",
+       "wp:History_and_binomials/p1/s4",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bones show that it once lived on Raoul Island, one of the Kermadecs; hunting and cats ended it there late in the 1800s.",
+   "on": [
+    "wp:Environment_and_distribution/p1/s3"
+   ],
+   "why": "a far island the bird is gone from, and no area of the map’s set; Range tells the Norfolk pigeon instead"
+  },
+  {
+   "say": "Whether kererū live at a place hangs on many things, the amount and type of forest and the number of predators among them.",
+   "on": [
+    "wp:Environment_and_distribution/p2/s4"
+   ],
+   "why": "the page ran long; Conservation names the predators"
+  },
+  {
+   "say": "Leaves it prefers: poplar, elm, willow, tree lucerne and kōwhai.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "a list; the 1888 book’s kowhai stands in the line on the year’s food"
+  },
+  {
+   "say": "An 1888 book: lean in spring and early summer, it grows extremely fat in autumn as its favourite berries ripen.",
+   "on": [
+    "food5"
+   ],
+   "why": "the book says it of the bird as food for the table; the word “berries” of this passage stands under a food picture"
+  },
+  {
+   "say": "It drinks by sucking, as pigeons do, where many birds must tip their heads back.",
+   "on": [
+    "wp:Feeding/p3/s3"
+   ],
+   "why": "the sentence calls it typical of pigeons: not a fact of this species alone"
+  },
+  {
+   "say": "Hatchlings are fed crop milk.",
+   "on": [
+    "wp:Feeding/p3/s4"
+   ],
+   "why": "the article does not say what crop milk is, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "At Motatau Forest the chick was brooded by both parents for 9 to 13 days, then by the female alone; later it was fed and no longer brooded.",
+   "on": [
+    "wp:Breeding_and_lifespan/p2/s5",
+    "wp:Breeding_and_lifespan/p2/s6"
+   ],
+   "why": "the second of the two sentences can be read two ways; Nesting has its four tiles"
+  },
+  {
+   "say": "A pair may start on a second nest before the chick of the first has flown.",
+   "on": [
+    "wp:Breeding_and_lifespan/p2/s9"
+   ],
+   "why": "the page ran long; the line on four nestings in a good season says the like"
+  },
+  {
+   "say": "In courtship the male turns round on a perch beside a female, puts the tip of his bill into a wing, stretches his neck and bows.",
+   "on": [
+    "wp:Breeding_and_lifespan/p1/s7"
+   ],
+   "why": "Behaviour has its four tiles; the display flight is the part of courtship a child can see from afar"
+  },
+  {
+   "say": "An 1888 book: the eggs are perfectly oval and of the purest white, smooth without being glossy, 1·9 inch long by 1·4 broad.",
+   "on": [
+    "size8"
+   ],
+   "why": "agrees with the article’s egg, which stands in a line; the page ran long"
+  },
+  {
+   "say": "An 1888 book gives the extent of wing as 32, after a total length in inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "no figure of the proved data, and the book does not repeat the unit; told in the doubts"
+  },
+  {
+   "say": "Kererū are also hurt or killed when they fly into vehicles or into the windows of buildings.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the threats the article puts first"
+  },
+  {
+   "say": "A law of 1864 set a hunting season for it, from April to July.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "Conservation tells the two laws that protect the bird; a third date would crowd the line"
+  },
+  {
+   "say": "At each change of the law Māori have protested, and they claim an old right to hunt the bird; whether a customary harvest should return has been argued over since the 1990s.",
+   "on": [
+    "wp:Conservation/p2/s6",
+    "wp:Harvesting/p1/s1"
+   ],
+   "why": "a debate among people, hard to tell fairly in one line for a child; the page says what customary use is allowed today"
+  },
+  {
+   "say": "The usual way to catch kererū was the snare, sometimes set beside a water trough hung in a tree; an 1882 report has at least 8000 birds taken near Lake Taupō in two months.",
+   "on": [
+    "wp:In_Māori_culture/p2/s1",
+    "wp:In_Māori_culture/p2/s2",
+    "wp:In_Māori_culture/p2/s6"
+   ],
+   "why": "about hunting more than about the bird; the page ran long"
+  },
+  {
+   "say": "At the time of the Puanga celebrations the birds, tipsy from fermented berries, were as a rule easier to take.",
+   "on": [
+    "wp:In_Māori_culture/p1/s2",
+    "wp:In_Māori_culture/p1/s3"
+   ],
+   "why": "the fun fact on fermenting fruit tells the bird’s side of it; three fun facts are the most a page holds"
+  },
+  {
+   "say": "It was on New Zealand’s twenty-dollar note from 1967 to 1991.",
+   "on": [
+    "wp:Recognition/p1/s1"
+   ],
+   "why": "three fun facts are the most a page holds; the planet is the stranger honour"
+  },
+  {
+   "say": "Gmelin, a German naturalist, first described it formally in 1789, in the genus Columba; in 1783 Latham had written down the name “Hagarrèroo”.",
+   "on": [
+    "wp:History_and_binomials/p1/s2",
+    "wp:Common_names/p1/s4"
+   ],
+   "why": "Its names has its tiles; the genus name that means half a fruit eater is the better story"
+  },
+  {
+   "say": "Its lack of genetic variety suggests that it shrank back into forest refuges in the ice ages and spread again when the climate warmed.",
+   "on": [
+    "wp:Environment_and_distribution/p1/s2"
+   ],
+   "why": "hard for a child of ten, and a suggestion more than a finding"
+  },
+  {
+   "say": "Young birds look much like adults but are generally paler; their tail is shorter, and bill, feet and eyes are duller. The sexes have similar feathers.",
+   "on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the look has its lines"
+  },
+  {
+   "say": "The back of its neck and its upper back are purple with a coppery sheen, turning more grey-green lower down the back and on the rump.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long; the green, the white and the red parts are what one sees first"
+  },
+  {
+   "say": "In warmer Northland they can raise young all year round, if there is enough fruit. Farther south, breeding usually falls between October and April.",
+   "on": [
+    "wp:Breeding_and_lifespan/p1/s3",
+    "wp:Breeding_and_lifespan/p1/s5"
+   ],
+   "why": "the page ran long; the line above it says that breeding goes by the fruit"
+  },
+  {
+   "say": "The last count, in 2021, recorded 24,562 kererū in ten days of September.",
+   "on": [
+    "wp:The_Great_Kererū_Count/p2/s2",
+    "wp:The_Great_Kererū_Count/p2/s3"
+   ],
+   "why": "the page ran long; the rise in sightings says more of the bird than one year’s count"
+  },
+  {
+   "say": "An 1888 book: it rises with an awkward flapping and flies straight, its wings opening and closing fast, with “the sound so familiar to the gunner’s ear”.",
+   "on": [
+    "habits4"
+   ],
+   "why": "the page ran long; the article’s line on the sound of the wings stands, and the book is heard on the soaring flight and on the bird at rest"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "None of the kept passages speaks of that bird, so the page does not say what the book held; it says, from the article, that the Chatham bird is now widely counted as a species of its own, in the line beside the map.",
+  "The length: Wikipedia gives up to 50 cm, the 1888 book 21 inches, which is 53.3 cm and lies above that. Wikipedia’s stands on the face (the newer source wins a figure of the living bird), the book’s right under it.",
+  "The wingspan: Wikipedia’s figure of about 75 cm stands alone. The card prints 75. Wikidata’s 75 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown. The 1888 book has an extent of wing of 32, after a total length in inches (that would be about 81 cm): it is no figure of the proved data and the unit is not repeated, so it is not shown.",
+  "The clutch: Wikipedia has one egg, the 1888 book generally one but sometimes two. Both are shown. Wikidata’s litter size of 1 agrees with the article and is not shown beside it.",
+  "Days on the egg: Wikipedia’s 28 to 29 stand. Wikidata’s 29 days name the Handbook of the Birds of the World and are not shown.",
+  "Wikidata’s only mass is 26.1 gram, marked as a birth weight; it is not shown. The weight is Wikipedia’s.",
+  "The egg: Wikipedia measures it at 49 by 34 mm, the 1888 book at 1·9 by 1·4 inch, which is about 48 by 36 mm. They agree; the article’s stands in a line and the book’s among the candidates.",
+  "The display flight: the article has a steep climb, a seeming stall and a steep swoop; the 1888 book a straight climb and a slow glide down on a slant with wings and tail spread. Both are told, each as its source’s; the page does not say they are one and the same flight.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Two sentences of the article say the same status as of 2022 and add a rising trend; they and the listing of New Zealand’s Department of Conservation stand in the second line of the status tile.",
+  "The map, New Zealand: the 1888 book’s words name New Zealand alone. By the rule of names the whole country would be filled, and in the map’s set that area holds the Chatham Islands and the subantarctic islands. The page fills the North Island and the South Island instead: by the ruling on a book whose species took in a bird counted apart today, the Chatham Islands are not filled for the book, and the far southern islands, which no source in hand names for the bird, are left plain with them. The line under the map says so. Left to the builder as a decision.",
+  "The map, other lands: Norfolk Island is not filled (the form that lived there is extinct). Northland and Stewart Island are named as the two ends of the usual range; Northland lies inside the filled North Island, and the set has no area for Stewart Island, which is drawn with Southland inside the filled South Island. No place is added from a sentence of the article: Auckland, Wellington, Southland and Canterbury are named for a count, for road deaths, for a study and for old bones, not as lands of the bird.",
+  "The map, Northland as a breeding land: one sentence has kererū raise young all year round in Northland when fruit allows. No patch “Breeds” is added for it: the sentence after it has breeding farther south as well, in a shorter season, and a patch on Northland alone would read as if the bird bred only there. Left to the builder as a decision.",
+  "The names: the article writes kūkupa and kūkū, the 1888 book Kuku and Kukupa. Each stands with its source.",
+  "“Sedentary” is the article’s word; the note under the ruler glosses it as stay-at-home and keeps the word.",
+  "The lead: the fruit eating and the size are taken as what the bird is known for. Its standing as a treasure of Māori and the hunting ban stand under Conservation. The second part holds no size (the figures and their ruler stand in the lead), so it is titled “Its colours”: a first title, “Size and look”, was read false for that reason.",
+  "Length: the page stands near the upper end of the guide’s aim; the cuts made for length are among the candidates.",
+  "The slug: the generator makes it of the card’s name with the mark over the last letter dropped, which gives “kereru”, and the spec carries that name."
+ ],
+ "status_read": []
+}

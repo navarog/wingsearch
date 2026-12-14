@@ -1,0 +1,850 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Of all the herons that breed in Europe, this is the smallest. Its tiny size marks it out, with a long, sharp bill and a thick neck.",
+   "key_sha256": "209f7e5d2c906662baf166be83ece2be4a232a80b1b016bc6a5a9a415ef438e9",
+   "note": "The grounds say \"the smallest of […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its length: 33–38 cm",
+   "key_sha256": "2f30705a7340beedc37c68b3136bc827ef0b6d70500f2ac8abe382bfc650eedd",
+   "note": "The sentence gives \"a length of […]\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its wings, spread: 52–58 cm",
+   "key_sha256": "e7b4138082c900656e521ee24cfcd81e1f7fcdc219c5cd2970df8b894b0505a2",
+   "note": "The sentence gives \"a wing span […]\"; the figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It belongs to the heron family, and it is a bird that wades.",
+   "key_sha256": "5c6090acbf3f0e42a80f9330192978176867231870757a940d6ed7f541134008",
+   "note": "The grounds say \"a wading bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male is black on his back, tail, nape and crown, and the black has a faint sheen of green. On his wing an oval panel of pinkish buff stands out from the black.",
+   "key_sha256": "5ea7573bc0a6f397eedb0bbbdf59281b969aa5a8b228b7dba6034e69aa237170",
+   "note": "The grounds say males have \"black […]\". The line leaves out the scapulars, which is allowed, and the wing sentence continues the male description.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Both sexes show a pale panel on the forewing.",
+   "key_sha256": "8de8ef5579b4fa34c6ec16cabc4ecfd55523fc3d38dc19be151db6e5536db6af",
+   "note": "The grounds say \"both sexes show […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The female is duller. Her upper parts are brownish black, and her underside is streaked with brown and dark buff. Her wing panel shows less than his.",
+   "key_sha256": "213bc542271c09986aeb245e14fd0677da55e719f1dc10785862518dfb15a624",
+   "note": "The grounds say the female is […]\" with \"brownish black upperparts\", is \"streaked with dark […]\", and her \"wing panel is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A young bird has heavier streaks than a female, is more rufous and duller still.",
+   "key_sha256": "316588b08a10da4c7ed764c7ded9ecbbca20a11cb4c3640a54e6dbdc0545fcb8",
+   "note": "The grounds say juveniles are \"duller […]\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Europe its breeding places are wetlands. It hunts inside reedbeds or along their edges.",
+   "key_sha256": "4f7a09ca5dcc4dbbf9dd63ea1182ab736a83dff4f5ab4553242ca681447ca23c",
+   "note": "The grounds say \"In Europe ... arriving in their […]\" and prey is \"caught within reedbeds […]\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book speaks of the swampy places it frequents, and has it breeding among the rushes of marshes.",
+   "key_sha256": "be55e5ba53f7f56edd5b70e3b7fe3b6f6093c94ad50e777691f126f368fd58d8",
+   "note": "The ground is Gould's Birds of Great Britain, 1873, a book of that year. It says \"the swampy places it frequents\" and \"It breeds among the rushes, the nest being placed on hummocks in the marshes\". The line leaves out the other nest sites, which is allowed.",
+   "rests_on": [
+    "food2",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "In Central Europe it breeds in the lowlands, and sporadically as high as low mountain ranges.",
+   "key_sha256": "b6bc236c0533a6b90fe486df5fa10b574982c7b9edca9bd8c6a05b548f3ac796",
+   "note": "Grounds: 'a poorly distributed […].' The line leaves out 'poorly distributed', which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Insects, amphibians and fish are its food. The bird stalks its prey slowly to catch it.",
+   "key_sha256": "d047a52ca8d41ca6c740f8a5d46614fbf7f4774a96c773d4dcbf2ac208c0ad37",
+   "note": "Grounds: 'feeds on fishes […] ... caught ... by the bird […].' Leaving out the reedbed setting is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book lists its food: small fishes, young frogs, newts, water insects, worms and various kinds of molluscs.",
+   "key_sha256": "3d9924d3e7c87d654d06ba072f416a995d994b0e43f83b88b616ac64a167a8d8",
+   "note": "Gould 1873: 'small fishes, young frogs, newts, aquatic insects, worms, and mollusca of various kinds.' The source kind and year are correct.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–19 days",
+   "key_sha256": "c597fe36ddac25fb52c68075d72375fb1d64dff393ccd84a6fcfa62376d2021e",
+   "note": "Grounds: 'incubated for 17 […]'. The number, span and name match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Days until chicks fledge: 25–30 days",
+   "key_sha256": "97539190549741b9536d43ba8c1c1cc8dc213577516bf22970faaa512bd31407",
+   "note": "Grounds: 'the chicks are […]'. The number, span and name match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The nest is over the water, among thick reeds, rushes or bushes. Laying starts in mid-May, and there is one brood.",
+   "key_sha256": "5d8306c18599456efc1e13c89af1d478df9cc142b67681ee31463fb9abb61a99",
+   "note": "Grounds: 'dense reedbeds, rushes […]'. Dropping the clutch size is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book describes a large, shapeless nest of broken reeds, grass and the like, set on a hummock in the marsh a little above the usual rise of the water, or in some cases on a bough that hangs over.",
+   "key_sha256": "589acdaf9a52bfc629ea4ab6fbc30560b7279db011353b9ae7b9da38752dccb6",
+   "note": "Gould 1873: 'placed on hummocks in the marshes, a little above the usual rise of the water, and in some instances on the overhanging boughs of a tree ... a large and shapeless structure, composed of broken reeds, grass, and other similar materials.' The hedge 'in some instances' is kept.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The eggs are white, tinged with very pale blue, an 1873 book says. It gives sixteen or seventeen days for sitting on them.",
+   "key_sha256": "4e61512ffd8431beeb3d35dc415b86f0c11b4d07ed60d9271daa68f47e074c74",
+   "note": "Gould 1873: 'white, tinged with very pale blue ... Their incubation occupies sixteen or seventeen days.'",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is a bird of the twilight. It skulks, and normally it is on its own.",
+   "key_sha256": "660a06aa168ad1a847e41708f1509f1d0fcc829f00ada2e86f079808409751be",
+   "note": "Grounds: 'crepuscular, skulking and […]'. 'Bird of the twilight' is a plain rendering of crepuscular, and the hedge 'normally' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book calls it a very shy and recluse bird.",
+   "key_sha256": "f64b140cf0a7855adaacdc5aa9e84d3d46b20ff1f1e1246dec464e039ea68339",
+   "note": "Gould 1873: 'being a very shy and recluse bird'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A male takes a territory in spring, and makes his presence known by a deep call that barks or croaks.",
+   "key_sha256": "bfde062332f8096ab06c95cd4ea44aaacb35ae1c43bf0d16bfc02eb4fb6440a1",
+   "note": "The source says the male claims […]. The line only rewords this.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book passes on another writer’s report: when alarmed, the male gives a loud barking cry, much like a dog barking in the distance.",
+   "key_sha256": "8cb4e5c5acb22b840a7adf76e5a140b12a27599358f5f8896f85feb73eb93d94",
+   "note": "Gould's 1873 book says the male is stated by Vieillot to emit, when alarmed, a loud barking cry much resembling a dog's bark heard at a distance. The line rightly presents this as another writer's report.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Each bird has one mate, and the two stay a pair for one breeding season at least.",
+   "key_sha256": "f4b4aac656d8b3639ad0c8112d3fc790c8b4725a98036bf393da573d3a5f8c72",
+   "note": "'the monogamous pair […]' carries both 'one mate' and 'one breeding season at least'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "For the book’s “southern parts of Europe” the area Southern Europe is filled whole; the central parts it names with them have no area of their own. The book’s other places fill nothing: Africa, where it only thinks it probable that the bird is spread in winter; India, which it doubts; Britain and Ireland, where it takes most of the birds for wanderers. Africa is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "2b9e91785911050b17729632a663b4dcf0845524a39f0f4f6fea688a90e176ec",
+   "note": "This matches the legend and the map's list: Southern Europe is filled for 'central and southern parts of Europe' and 'the central' is not drawn (T10). Africa 'in winter is probably' is not drawn but is filled for Wikipedia's breeding sentence. India is 'very doubtful', and Britain and Ireland birds are 'prompted to wander', 'probably' driven out of their course. That no area stands for central Europe is read from the map's own 'not drawn' list.",
+   "rests_on": [
+    "range3",
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its home is the Old World. It breeds in the south and centre of Europe, in the south and west of Asia, in Africa and on Madagascar.",
+   "key_sha256": "5f0a107ed46a9e685bd6bc0b843428430b8844d1155f88e1c46f0822d8b7c506",
+   "note": "This is the source's 'native to the […]', reworded.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Not all of them migrate. The ones that nest in the tropics stay put; those from the temperate regions of Europe and western Asia leave, and spend the winter further south in Asia, and in Africa.",
+   "key_sha256": "faae63cf7730e5390214e30bab638d2fae10e7f652ff03cc60a3171173c3fca5",
+   "note": "The source says temperate birds of Europe and western […], and tropical nesters are sedentary.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Europe’s birds come over the Mediterranean from Africa early in spring, and reach their breeding wetlands from the middle of April on. They go back to Africa in August and September; by October normally only a few young birds are still in Europe.",
+   "key_sha256": "a84013de88709c53335b5e8ed72a9f8b94cd419dddcea599029eb1cdee016693",
+   "note": "The source has the Mediterranean crossing in early Spring, arrival from mid April, return in August and […] by October. The line keeps 'normally'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Further north than it breeds, it is rare. Britain’s first proven breeding record dates from 1984, in Yorkshire, and its second from 2010, in Somerset’s Avalon Marshes.",
+   "key_sha256": "7f10266d2a88b80f51f1e03a21c530a6517be018ac0a0ec5d8217adebff3887e",
+   "note": "The source says 'rare north of […]', with a first proven British […] in Yorkshire in 1984 and a second in the Avalon Marshes, Somerset, in 2010.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of Great Britain saw no reason why it should not breed and spend the summer “among our marshes”; as yet, its writer believed, neither eggs nor very young birds had been obtained.",
+   "key_sha256": "54a3ddf51b945a7b5544ad7dadb37c44a3649e855f9d6312172938a1cf16a04a",
+   "note": "The source is Gould's The Birds of Great Britain, 1873: 'no reason why they should not breed and spend the summer among our marshes … as yet, however, I believe neither eggs nor very young birds have been procured'. The line keeps 'I believe'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "pairs-eu",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Breeding pairs, all Europe: about 60,000–120,000 pairs",
+   "key_sha256": "e90207c1da78bc5040b2ffdfe5cef9ea345d988ac2013e65092956b88493fc8c",
+   "note": "The source says 'The total population […]'. The line keeps the hedge, the span and the unit.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "pairs-ce",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Central Europe, around […] 5,300–7,800 pairs",
+   "key_sha256": "208dfc6f878bea32c2c651d365c1f0560f3aa7a5e2ac8e4811d18857da4bdd76",
+   "note": "The grounds say \"In Central Europe […]\". The number, unit, span, hedge and time all match.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It used to be widespread in Central Europe. Germany’s population was large once; it has shrunk to a little over 100 breeding pairs.",
+   "key_sha256": "6c5654c505e5e5cceaf3908483ac6fb7155505dbe89a0463b1e4c9a2182d93b7",
+   "note": "The grounds say \"once widespread in […]\" and \"formerly large population […]\". The line restates both faithfully.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Around 2000, most of Central Europe’s pairs were breeding in Hungary.",
+   "key_sha256": "a2f2ac2da27a0e56c29a9719e259bf3c3960d318f0bc54bba6d02dda24c705b9",
+   "note": "The grounds say \"around 2000 ... pairs are breeding […]\". The line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "For so secretive a bird, though, such counts are particularly unreliable.",
+   "key_sha256": "aebd3abb6e8c1c9f6902c7a627efd96563f4b190f0df6b9aacacd91b251e6706",
+   "note": "The grounds say \"inventory information is […]\". \"Such counts\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is among the species that fall under the agreement on conserving the migratory waterbirds of Africa and Eurasia.",
+   "key_sha256": "eed813060a0689bec2668c103dd7d61596a116f01fb540534b8c2bf29775448b",
+   "note": "The grounds say \"one of the […]\". The line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book: its plumage is so long and loose that one would have supposed the male, at least, to weigh nearly double the three ounces that a Mr. Rodd had stated.",
+   "key_sha256": "8ab6a44b951cbef6a3001608d95e4c0e62e05256e18515dcc6ba58a70a407216",
+   "note": "Gould's 1873 Birds of Great Britain says \"one would have supposed that the male at least would weigh nearly double the weight which Mr. Rodd has stated (three ounces)\", owing to the length and looseness of the plumage. The line keeps the source, the year and the hedge.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "At rest, an 1873 book passes on, it usually sits with its neck bent, its head thrown back and its bill pointing almost straight up.",
+   "key_sha256": "90e7fc4427262492d43368515f396cece731c7a469ab00079b1f5061bea6c2f8",
+   "note": "Gould (1873) relays Selby's words: \"its usual position, when at rest, is ... with the neck bent, the head thrown back, and the bill pointing almost perpendicularly upwards\". \"Passes on\" correctly marks this as reported, and \"usually\" matches \"usual position\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1766 and named it Ardea minuta.",
+   "key_sha256": "4b51043cad97bd03d5c2457e456f379d31e35ec35a67fc043014ab7681832e7b",
+   "note": "The grounds say \"formally described by […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Ardetta minuta. Little Bittern.”",
+   "key_sha256": "5a6143d1914a4fac76eec440a90ff1bc1e6e63a850a71d5182e390983d91e887",
+   "note": "The heading \"ARDETTA MINUTA. Little Bittern.\" is from Gould, The Birds of Great Britain, 1873. The line gives the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its genus used to be Ixobrychus. After a study of the family of herons, published in 2023, that genus was merged into another, Botaurus.",
+   "key_sha256": "72c123de5395c8f750f1433054e8692c15eff5385b9113be3e870ff3af87ce6b",
+   "note": "The grounds say \"formerly placed in […]\" and that a 2023 \"molecular phylogenetic study […]\" led to \"Ixobrychus was merged […]\". The line carries nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It has three recognised subspecies. Two other birds were once counted among its subspecies: Australia’s black-backed bittern and the New Zealand bittern, which is extinct.",
+   "key_sha256": "5cef16161e9770322e9c14380d9bc757e600580cd9598b1f9b55a35bedb19bf4",
+   "note": "The grounds say \"Three subspecies are recognised\", and that the Australian black […] \"were formerly considered subspecies\". The line says only this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s; “birth weight” is its own word for the second.",
+   "key_sha256": "5a7d36d2b1259010689f671c3e597354322e0dc812de406232a3467e2d58abcd",
+   "note": "Both masses, 147 g (role: adult weight) and 13 g (role: birth weight), are Wikidata statements. \"birth weight\" is Wikidata's own role word.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, a beetle for “insects”.",
+   "key_sha256": "23955cfbdd45fb596a8a0ecd94fb8da16349ba85d21b668cd41ef9fad4907cdb",
+   "note": "The pictures are a frog (lorc/frog) under \"amphibians\" and a beetle (flying-beetle) under \"insects\". Both are held as stand-ins.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “the central”, and the map does not draw it: the central parts of Europe are a part of a continent, told by a direction, and no area of the map’s set has that name.",
+   "key_sha256": "0fd03f876dbcae2b28e24acf0e27bbf992fdd8706c8de59b1fa8cc24adb232bd",
+   "note": "The book's \"central ... parts of Europe\" is a part of a continent given by a direction, so it is not drawn under T7/T10. The set list is not given, so I could not check the claim that no area is named \"Central Europe\"; note-7 agrees it is not filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “in winter is probably as extensively spread over Africa”, and the map does not draw it: the book only thinks it probable (“probably”); it does not say that the bird is there.",
+   "key_sha256": "4cf5d11488e72877205152ae5f8c3265c3a06376c5b9302c54d9982ccf41e12b",
+   "note": "The book says \"in winter is probably as extensively spread over Africa\". That is a hedge, so these words are not drawn. Africa is filled only on Wikipedia's sentence.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “Its occurrence in India is very doubtful”, and the map does not draw it: the book itself doubts that the bird is found there.",
+   "key_sha256": "a6e666704feb84acfb4b23cf5f6ca69cd59305e74fb5bd03a024524a678f8e4f",
+   "note": "The book says \"Its occurrence in India is very doubtful\", which is the book's own doubt, so India is not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “both in this country and in Ireland”, and the map does not draw it: the book takes most of the birds obtained there for wanderers, probably driven out of their course on the way north: stragglers, not birds that live there.",
+   "key_sha256": "5aad06cd193c2a76b7759f56bc03af1d0fee124a40fd4543e6860001d1617e23",
+   "note": "The book says \"Most of these ... probably have been individuals which, during their passage from south to north, have been driven out of their course\". The line keeps \"probably\" and treats these birds as stragglers, which the source's own words support under T2.",
+   "rests_on": [
+    "habits1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Southern Europe is filled from a book of 1873, which has the bird there in summer. Central Europe and the west and south of Asia, which a line below names, are not filled as such. Filled, each for a sentence of Wikipedia’s that names it, are Africa, Germany, Hungary, Romania, the main part of Ukraine, Turkey, the European part of Russia, and Iran, of which the sentence names the south. West Siberia, named just before it in the article as an end of the range, is not drawn. Britain, where a line below tells of two proven breedings, is not filled.",
+   "key_sha256": "7188411d0a56db7b73ecd49e24e1c00532010653804719fa68d926c9d4cf0bca",
+   "note": "Each claim matches the map's legend and the grounds: Southern Europe and Iran under Lives, the rest under Breeds. Iran is filled whole for \"southern Iran\" and the line says the sentence names the south (T11). \"to West Siberia […]\" is a limit, so it is not drawn (T16). Britain is not filled.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution/p1/s1",
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6",
+    "wp:Conservation_status/p1/s7",
+    "wp:Conservation_status/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Balearic Islands, Spain (main part), Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal (main part), San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “ranges in summer over all the central and southern parts of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b75fd33c7327be9fc1933526b3f2a561d2d942624bf829a6afacb167ba78e9bf",
+   "note": "\"ranges in summer over all the central and southern parts of Europe\" names the southern parts of Europe as a place of the bird, which matches the area Southern Europe. The book's \"central and southern\" covers the area's lands, and a summer stay may be filled under Lives (T3).",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "afdb497ecbbb942b00b9066f5c2e1639f5bb944cf7af5481378eaf5d9a9c7f94",
+   "note": "The sentence says \"breeding in Africa\" without a hedge, so Africa is rightly filled whole under Breeds (T4, T5).",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the areas “Russia (in Europe)”, “Ukraine (main part)”, “Romania” and “Turkey” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia, Ukraine, Romania and Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "217493d2e90d60fb3335efce0ffa55aeaec708e469b93be5cdc044f403eda8b4",
+   "note": "“occurrences of > 5000 […]” names each land as a breeding place, without hedge. The sentence speaks of Europe's population, so drawing Russia (in Europe) and Ukraine (main part) follows T6; T4 fills the other lands whole.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Hungary”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e78f008bdc5c27f788935c100de8f6b03f284c13f7910685dd81f1fdc6607563",
+   "note": "“about 5300-7800 […]” says the bird breeds in Hungary, so it fits “Breeds”.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "80053f307327e240901ba95ee30c290b4e1a056fc8cec5242278e2b793194c58",
+   "note": "“decreased to just […]” in Germany still names a breeding population there, so it fits “Breeds”.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a12d67507cd6bee5ec917d9d76dd330c02a036cabdaec87e48f5c41cd1b87064",
+   "note": "“It also occurs in … southern Iran” names a part of Iran where the bird lives. Filling the land whole for a named part is allowed by T10 and T4; the sentence means only the south of Iran.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Europe’s smallest breeding heron",
+   "key_sha256": "8ff38e1232713e54c6c60963631397c11533fc4ff21dae78c8eb118bc8bdd3cb",
+   "note": "“It is the […]” carries the title.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Weight of an adult",
+   "key_sha256": "ce76c92b9bd78b60a2d10b7200c0d847e15dec1e2021277638848fef043e9f04",
+   "note": "Wikidata gives mass 147 gram with the role “adult weight”.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "55e783bc08c11cbe501e2043e8a09ee7892b6969d07a63e80db090f4feabb64f",
+   "note": "Wikidata gives mass 13 gram with the role “birth weight”.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "598bbb2f43caceccda83bac4a24fe542e346dee3d7be79f819cd7c2d580b24c8",
+   "note": "The part holds weights and plumage descriptions, which are size and look; the title claims nothing more.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4e5c399da0ab166697f2874102f760ba058c82424681abfd1393eafcb3e0ef65",
+   "note": "“there is a […]” is the eggs of one clutch, and the figure keeps “normally”.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "c3cab5b2e8472a66f3f85525792a7f63c60ddde508b1b134d82dd15d9a5c2962",
+   "note": "The grounds cite John Gould, The Birds of Great Britain, vol. 4, 1873, a book of 1873 that says “five or six” eggs.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints \"nest: platform\", and the label \"On the game card, the nest is:\" claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ixobrychus minutus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c072888e64216b0d6a191ed1fd89303ca866a3c730c70a102a28e9e79396dd79",
+   "note": "The lines under the title speak of behaviour (\"crepuscular, skulking and […]\", \"very shy and recluse\", territory and pairing) and of voice (\"deep barking or […]\", the \"loud barking cry\"), so \"Behaviour and voice\" claims nothing they do not carry.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "habits1",
+    "wp:Behaviour/p1/s3",
+    "voice5",
+    "wp:Behaviour/p1/s3"
+   ]
+  }
+ ]
+}

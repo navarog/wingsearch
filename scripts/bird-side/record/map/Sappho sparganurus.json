@@ -1,0 +1,24 @@
+{
+ "bird": "Sappho sparganurus",
+ "fills": [
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "North-western Argentina",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Mendoza, Catamarca, and Tucuman",
+   "why": "three places, given on Dr. Burmeister’s word; the book’s words name no land with them",
+   "fact": "nd1"
+  }
+ ]
+}

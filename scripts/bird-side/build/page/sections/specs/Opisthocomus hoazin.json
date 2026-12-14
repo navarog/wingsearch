@@ -1,0 +1,826 @@
+{
+ "bird": "Opisthocomus hoazin",
+ "slug": "hoatzin",
+ "name": "Hoatzin",
+ "sources": {
+  "wikipedia": "Hoatzin",
+  "wikidata": "Q188660"
+ },
+ "why": [
+  "The article’s opening names one thing the bird is notable for: the claws on its chicks’ wings. The 1921 book (Sharpe) spends its liveliest words on the same thing: the young that use their wings like hands and crawl from the nest on all fours. So the lead is the chicks’ claws, told from both. The packet names no figure of the book, so the page has no picture.",
+  "The second thing the article stresses, a way of digesting that no other bird has, fills Food with its numbers: a ruler of what one study found the bird ate, the share of fibre it digests, the hours a meal takes. Habitat was thin and stands with Range under “Where it lives”; the map is the book’s alone. The book gives no measure of the bird, so length and weight are the article’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A chick with claws on its wings",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "What this bird is noted for is its chicks. Each wing of a chick carries two claws.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Young_wing_claws/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Fresh from the egg, a chick can scramble about the branches with these claws and its oversized feet, and not fall into the water.",
+      "on": [
+       "wp:Young_wing_claws/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1921 book says of these “little people” that they “use the claws on their wings as if they were hands”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When a predator, the great black hawk for one, attacks a colony at its nests, the grown birds fly about with much noise to draw it off. Meanwhile the chicks leave the nest and hide in the thickets.",
+      "on": [
+       "wp:Young_wing_claws/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A chick that is found lets itself fall into the water, then swims off below the surface. Later it climbs up to the nest again, pulling with its clawed wings.",
+      "on": [
+       "wp:Young_wing_claws/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A 1921 book: when disturbed they crawl out of the nest on “all fours”, pulling themselves out of danger with bill, feet and wings; upset in the water, they “swim and dive with great rapidity” into the thick bushy growth by the rivers.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "65",
+        "unit": "cm",
+        "as": "65 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "An adult may weigh as little as",
+       "stat": {
+        "id": "weight",
+        "fig": "700",
+        "unit": "g",
+        "as": "as low as 700 g",
+        "on": [
+         "wp:Feeding_and_habits/p3/s8"
+        ]
+       },
+       "whose": "No smaller animal is known to ferment its food in the front of its gut."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is as big as a pheasant, and has a long neck and a small head.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1921 book says that in appearance it “is like a Game-bird”.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its face is blue and bare of feathers, its eyes are maroon, and on its head stands a spiky, rufous (reddish-brown) crest.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The long tail is sooty brown and bronze-green; across its end runs a broad band, whitish or buff.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Leaves, of its diet in one study",
+        "stat": {
+         "id": "eat-l",
+         "fig": "82",
+         "unit": "%",
+         "as": "82%",
+         "on": [
+          "wp:Feeding_and_habits/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Flowers, of its diet in one study",
+        "other": true,
+        "stat": {
+         "id": "eat-fl",
+         "fig": "10",
+         "unit": "%",
+         "as": "10%",
+         "on": [
+          "wp:Feeding_and_habits/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Fruit, of its diet in one study",
+        "stat": {
+         "id": "eat-fr",
+         "fig": "8",
+         "unit": "%",
+         "as": "8%",
+         "on": [
+          "wp:Feeding_and_habits/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The study was carried out in Venezuela."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a leaf-eater: it feeds on the leaves of the plants of its marshes and riversides and, less so, on their flowers and fruits.",
+      "on": [
+       "wp:Feeding_and_habits/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its beak has saw-like notches. They help to cut a leaf small before the bird swallows it.",
+      "on": [
+       "wp:Feeding_and_habits/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "At the front of its gut it keeps specialised bacteria, which break the leaves down and ferment them, much as in cattle. No other bird has a digestive system that works like this.",
+      "on": [
+       "wp:Feeding_and_habits/p2/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its crop is unusually large and folded into two chambers. A 1921 book speaks of “the enormous crop with which the Hoatzin is provided”.",
+      "on": [
+       "wp:Feeding_and_habits/p2/s3",
+       "look2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Plant fibre it digests",
+       "stat": {
+        "id": "fibre",
+        "fig": "70",
+        "unit": "%",
+        "as": "up to 70%",
+        "on": [
+         "wp:Feeding_and_habits/p2/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Time a meal spends inside it",
+       "stat": {
+        "id": "pass",
+        "fig": "45",
+        "unit": "hours",
+        "as": "up to 45 hours",
+        "on": [
+         "wp:Feeding_and_habits/p3/s7"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Plants whose leaves it eats",
+       "stat": {
+        "id": "plants",
+        "fig": "50",
+        "unit": "species",
+        "as": "more than 50 botanical species",
+        "on": [
+         "wp:Feeding_and_habits/p1/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Hoatzins nest in small colonies. The nest, made of sticks, sits in a tree that hangs over water, in forest that is flooded for part of the year.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1921 book: “It builds a nest of sticks on the thin branches overhanging the water”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1921 book says the eggs are “of a creamy-buff colour with dark spots”, and closely resemble the eggs of rails.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "They breed when the rains come, and just when that is differs from one part of their range to another.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "The food given to the chicks has been brought up again, and is already fermented.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This is a noisy bird. Its hoarse calls are of several kinds: grunts, groans, hisses and croaks among them.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Looking for food, it clambers about on the branches. On the underside of its crop is a leathery bump, which helps it balance its weight on a branch.",
+      "on": [
+       "wp:Feeding_and_habits/p1/s2",
+       "wp:Feeding_and_habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The crop is so big that it pushes aside the flight muscles and the keel of the breastbone. The bird’s flying suffers much from that.",
+      "on": [
+       "wp:Feeding_and_habits/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A 1921 book says it is able to swim well, and that the young, if forced to take to the water, “both dive and swim as to the manner born”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "H:s",
+       "from": "the Hoatzin (Opisthocomus hoazin) of South America",
+       "to": "the Hoatzin (Opisthocomus hoazin) of South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "the rivers of Amazonia",
+       "to": "the rivers of Amazonia"
+      },
+      "why": "rivers, and a region for which the map’s set has no area"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "from Guiana to Ecuador and Peru",
+       "to": "from Guiana to Ecuador and Peru"
+      },
+      "why": "the two ends of a stretch (“from … to …”), not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, for a 1921 book that calls the hoatzin a bird of South America. The book then places it more narrowly: on the rivers of Amazonia and in the continent’s northern portion, from Guiana to Ecuador and Peru.",
+    "on": [
+     "H:s",
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1921 that calls the hoatzin a bird of South America, so the whole continent is coloured. The same book also names less than that: the rivers of Amazonia, and the northern portion of the continent from Guiana to Ecuador and Peru. Those are not drawn apart. Europe, France (the book names its south) and Namibia, which this page names for fossils and old bones, stay plain: they are no places of the living bird.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "ff3",
+     "ff3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in South America. Its home is marshy country and the sides of rivers.",
+      "on": [
+       "wp:Fossil_record/p2/s4",
+       "wp:Feeding_and_habits/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1921 book calls it an inhabitant “of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and Peru”.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1921 book says it “lives entirely by the side of the water”, and is apparently nowhere a rare bird in “these South American countries”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The forests and inland wetlands it prefers are under threat as the forest of the Amazon is cleared.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People believe it is still fairly common in a big part of its range. Its numbers, though, are likely going down as habitat is lost.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Indigenous peoples of Brazil sometimes take its eggs to eat, and now and then the grown birds are hunted. But eating grown birds is rare: their meat has a name for tasting bad.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A 1921 book says that, owing to its disagreeable smell, it “is nowhere captured as an article of food”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It burps. The leaves fermenting inside it give off methane, a gas, and the bird gets rid of it by burping.",
+      "on": [
+       "wp:Feeding_and_habits/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On each wing, the fossil bird Archaeopteryx had three working claws. So some scientists of earlier days guessed the hoatzin to be its descendant.",
+      "on": [
+       "wp:Young_wing_claws/p1/s5",
+       "wp:Young_wing_claws/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Researchers today suppose the chick’s claws are newer than that. They may have come later, because a young bird, long before it is able to fly, often has to quit its nest and clamber among dense trees and vines.",
+      "on": [
+       "wp:Young_wing_claws/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Birds of its order seem to have been far more widespread once. The earliest known is a fossil from France, from about 34 million years ago; another early one comes from Namibia.",
+      "on": [
+       "wp:Fossil_record/p2/s4",
+       "wp:Fossil_record/p2/s1",
+       "wp:Fossil_record/p2/s9",
+       "wp:Fossil_record/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1921 book, telling of bones from phosphate deposits in the south of France: “it would seem that Hoatzins of some kind or another formerly lived in Europe”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its genus name, Opisthocomus, is made from Ancient Greek and means “long hair behind”: that speaks of the large crest.",
+      "on": [
+       "wp:Taxonomy,_systematics,_and_evolution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1921 book names it “the Hoatzin (Opisthocomus hoazin)”.",
+      "on": [
+       "H:s",
+       "cap1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Stinkbird” is another name that local people give it, because it smells unpleasant, like manure. The smell comes from compounds in the leaves it eats and from the fermenting needed to digest them.",
+      "on": [
+       "wp:Feeding_and_habits/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1921 book says that in some places it is known as the “Stink Bird”, owing to its disagreeable smell.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Guyana has it for its national bird. Its local name there is Canje pheasant.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A German zoologist, Statius Müller, was the first to describe it, in 1776.",
+      "on": [
+       "wp:Taxonomy,_systematics,_and_evolution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It is so distinct that it has been given a family of its own and an order of its own. Where it belongs among the other birds has been much debated, and is far from settled.",
+      "on": [
+       "wp:Taxonomy,_systematics,_and_evolution/p2/s3",
+       "wp:Taxonomy,_systematics,_and_evolution/p2/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1921 book says it was for many years considered to belong to the family of Curassows, and is often spoken of as a “reptilian” bird.",
+      "on": [
+       "range3",
+       "look1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The article’s first sentence makes it a tropical bird of two river basins, the Amazon’s and the Orinoco’s, found in swamps, in forest along rivers and in mangroves.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the checker cannot find that sentence in the pinned bytes as plain words (the reader tool cuts its pronunciations out), so no statement of the page may rest on it; a request is written, and the line can stand as the first of Range once the tools agree"
+  },
+  {
+   "say": "Its flanks, its main flight feathers and the feathers under wing and tail are a rich reddish chestnut, seen mostly when the wings open.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "left out for length; the look has three lines already"
+  },
+  {
+   "say": "A thick callus of skin at the tip of the breastbone carries the crop, and lets the bird lean it upon a branch while resting or digesting.",
+   "on": [
+    "wp:Feeding_and_habits/p3/s6"
+   ],
+   "why": "the line on the leathery bump under the crop tells what seems to be the same thing, which the article says twice; one line is enough"
+  },
+  {
+   "say": "When it calls it often moves its body as well, spreading its wings for example.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Once it was believed to feed on the foliage of arums and mangroves and of nothing else.",
+   "on": [
+    "wp:Feeding_and_habits/p1/s4"
+   ],
+   "why": "an old belief; the figure of over 50 species, from the same sentence, says how wide its diet is"
+  },
+  {
+   "say": "If it eats an insect or other animal food, that is by chance.",
+   "on": [
+    "wp:Feeding_and_habits/p1/s6"
+   ],
+   "why": "says what it does not eat; left out for length"
+  },
+  {
+   "say": "It has no teeth to chew the cud with: muscles and a horny lining of the crop grind the leaves in the very place where they ferment.",
+   "on": [
+    "wp:Feeding_and_habits/p3/s2"
+   ],
+   "why": "hard for a child of ten, and Food has its four tiles"
+  },
+  {
+   "say": "Its stomach and its gizzard are far smaller than those of other birds.",
+   "on": [
+    "wp:Feeding_and_habits/p3/s4"
+   ],
+   "why": "left out for length; the large crop is told twice already"
+  },
+  {
+   "say": "Many of the plants it eats, aroids such as Monstera and Philodendron, are full of crystals of calcium oxalate, which can make a person ill.",
+   "on": [
+    "wp:Feeding_and_habits/p4/s2"
+   ],
+   "why": "a fourth fun fact, and about what people cannot eat"
+  },
+  {
+   "say": "People hunt it for food only when need is great.",
+   "on": [
+    "wp:Feeding_and_habits/p4/s1"
+   ],
+   "why": "Conservation tells the hunting from the sentence about Brazil, with the 1921 book’s words beside it; a third telling adds little"
+  },
+  {
+   "say": "Wing claws are not the hoatzin’s alone: chickens have them, and the nestlings of turacos climb with theirs.",
+   "on": [
+    "wp:Young_wing_claws/p1/s6",
+    "wp:Young_wing_claws/p1/s9"
+   ],
+   "why": "about other birds; the lead keeps to this one"
+  },
+  {
+   "say": "The article calls the claws a trait of the hoatzin’s own, possibly a throwback to the finger claws of dinosaurs.",
+   "on": [
+    "wp:Young_wing_claws/p1/s5"
+   ],
+   "why": "hedged twice in the article and worded in terms a child does not know; the fun fact gives the old guess and what researchers suppose today"
+  },
+  {
+   "say": "A study of 2015 made it the last of a line of birds that went its own way 64 million years ago; a study of 2024 puts the split at around 70 million years and finds it shared with most orders of birds.",
+   "on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p3/s1",
+    "wp:Taxonomy,_systematics,_and_evolution/p3/s2"
+   ],
+   "why": "two studies that do not agree, and no short way to tell both; Its names says that its place among birds is unsettled"
+  },
+  {
+   "say": "Genome studies of 2014 and 2024 set it beside different groups of birds.",
+   "on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s5",
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s6"
+   ],
+   "why": "names of bird groups a child does not know; the line on its unsettled place says as much"
+  },
+  {
+   "say": "At one time or another it has been set beside tinamous, gamebirds, rails, bustards, doves, turacos, cuckoos and mousebirds, among others.",
+   "on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s4"
+   ],
+   "why": "a long list; the 1921 book’s two old ideas (a game-bird, a “reptilian” bird) stand for it"
+  },
+  {
+   "say": "A piece of a skull from Colombia, of Miocene age, is the one fossil of a close relative that nobody disputes.",
+   "on": [
+    "wp:Fossil_record/p1/s1",
+    "wp:Fossil_record/p1/s2"
+   ],
+   "why": "the fun fact tells the oldest fossils; Colombia lies inside the continent the bird lives in and adds no surprise"
+  },
+  {
+   "say": "Why its kin died out in Europe and Africa: perhaps because tree-climbing carnivores arrived; South America had no such hunters until three million years ago.",
+   "on": [
+    "wp:Fossil_record/p2/s6",
+    "wp:Fossil_record/p2/s8"
+   ],
+   "why": "a possible explanation, hedged in the article, and long to tell"
+  },
+  {
+   "say": "The 1921 book takes the bird for a survival of some ancient form, the last of a type once spread widely over the earth.",
+   "on": [
+    "range2"
+   ],
+   "why": "a guess of an old writer; the fun fact keeps his words on Europe, and the article’s newer study does not make the bird older than most orders"
+  },
+  {
+   "say": "The 1921 book notes that the eggs are not white, as those of the Curassows are.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a comparison with another family; the line on the eggs gives their colour"
+  },
+  {
+   "say": "The 1921 book speaks of a “peculiar arrangement” that makes room for the crop.",
+   "on": [
+    "look2"
+   ],
+   "why": "the passage as held does not say what the arrangement is; only its words on the crop are used"
+  },
+  {
+   "say": "Wikidata calls its daily cycle crepuscular.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a word a child of ten does not know, and no source in hand explains it; the statement names its source only by another item’s number, and the article says nothing of the hours at which the bird is active"
+  },
+  {
+   "say": "Hoatzins are gregarious.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the nesting line says they nest in colonies; the one word adds little"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Hoatzin”, the revision of 30 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q188660, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead; no picture file was opened. The passage cap1 is the legend that stands under a plate of the book: it is used only behind the line on the bird’s name, and the page says nothing of a plate.",
+  "The article’s first sentence (wp:lead/p1/s1) is not cited. The checker cannot find it in the pinned bytes as plain words, because the reader tool cuts its pronunciations out; a request is written. It is the only sentence that names the basins of the Amazon and the Orinoco, the swamps, riverside forests and mangroves, and the tropics. So Range rests on the 1921 book’s words and, for South America and for the marshes and riversides, on three other sentences; the page does not name the two river basins.",
+  "The book’s name for the bird is today’s, “the Hoatzin (Opisthocomus hoazin)”: there is no older name to tell.",
+  "The 1921 book’s “these little people” (size1): the passage as held does not say in so many words that they are the nestlings; it has them crawl out of the nest. The lead quotes the book’s own words for them and adds no name of its own.",
+  "Mr. Quelch: the book gives the crawl on “all fours” as what a Mr. Quelch tells. The lead’s line tells all of it as the book’s and leaves his name out.",
+  "Size: the article gives one length, 65 cm, and a weight only as a lower end (700 g, with words that mean “no less than”); the name over that figure keeps the hedge, and no usual weight is in hand. The book gives no measure of the bird. The game card’s wingspan (70 cm) is not shown, since a page shows only the card’s nest; the article and the item give no wingspan, and a note in the sources says so.",
+  "The clutch: the article’s two or three eggs is the figure. Wikidata’s “litter size” of 2 and its 31 days on the eggs both cite the Handbook of the Birds of the World, a work this site links and never copies: neither is shown. The card’s egg limit is not a clutch.",
+  "Hunting: the article says in one place that people hunt the bird for food only in dire need, and in another that in Brazil the eggs are sometimes taken and grown birds now and then hunted, though eating them is rare. The 1921 book says it is nowhere captured as food. The page gives the sentence about Brazil and the book’s words under it, each as its source’s.",
+  "The bump and the callus: the article tells of a leathery bump under the crop in one paragraph and of a callus of thick skin where the breastbone ends in another; they seem to be one thing. The page tells the first; the second is among the candidates.",
+  "Fossils: the 1921 book reasons from bones of Filholornis, from Chaux in the south of France, that hoatzins of some kind once lived in Europe. The article names Filholornis only as something once taken for a proof that the bird is kin to the gamebirds, and gives another fossil from France, Protoazin of Romainville, as the order’s oldest record. The fun fact tells the article’s fossils and, under them, the book’s own “it would seem”, as a guess of its time.",
+  "“About 34 million years ago” is the article’s “about 34 Mya”, written out.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article states a status (its box does, in a row, with no year), so the status tile has no second line and status_read is empty. One sentence says the bird’s habitats are threatened by the clearing of forest: that is a threat and no listing, and the generator does not take it for a status sentence.",
+  "Food pictures: none. The build holds no picture of a leaf, the bird’s main food; a cherry under “fruits” would have set the smallest share of its diet (8% in the one study) above the rest. The shares stand on a ruler; they are one study’s, made in Venezuela, and each row’s name says “in one study”.",
+  "Rufous is glossed as reddish-brown in the line on the crest; the gloss is this page’s.",
+  "The map is the book’s alone. By the rule of names the continent is filled whole, as “Lives”, for the words of the sentence in which the book first names the bird: “the Hoatzin (Opisthocomus hoazin) of South America”. The area is the continent of the set, the smaller of its two areas named South America; it holds Ecuador whole and the Falkland Islands.",
+  "The book’s sentence on the range says less than the map shows: the rivers of Amazonia, and the northern portion of South America from Guiana to Ecuador and Peru. “The rivers of Amazonia” is not drawn (rivers; and no area of the set is named Amazonia: the Brazilian state Amazonas is another, smaller land). “From Guiana to Ecuador and Peru” is not drawn as places: the two ends of a stretch. “The northern portion of South America” lies inside the fill; it is a part of a continent named by the continent, for which the set has no area. No ruling names these words: the rows of 7 Dec 2026 on a region named as a whole speak of North America and of Europe, and the one ruled word of the build is “interior North America”. So the map draws what the guide says, the whole continent down to its far south, where the bird does not live; the line under the legend and the line under the map say that the book names less. A question for the builder: whether such words should fill less.",
+  "No place rests on a sentence of the article. The continent is filled, so a land inside it could not be named again; and the sentences that name Brazil (eggs taken there), Venezuela (a study made there) and Guyana (its national bird) each name the land while telling something else. Europe, France (its south, in the book) and Namibia are named for fossils and old bones and stay plain; the line under the map says so. That line was worded three times: second readers would not take from it where on the page a land is named (“under Fun facts”, “the second line below”), nor that the set has no area for the book’s narrower words.",
+  "The rulings of 7 Dec 2026: none decided a fill. No far land rests on the old book alone (the article too places the bird in South America); no land of Europe is a place of the living bird; none of the ruled words stands in the sources.",
+  "Wikidata’s “diel cycle: crepuscular” may be shown and is not: see the candidates.",
+  "The lead has no ruler and no figure: what the sources count of the claws (two on each wing; three on the fossil bird’s) has no unit the build knows, and it is said in lines.",
+  "Length: 59 statements and about 1,330 words on the face, above the guide’s aim; the legend, the two lines of the map and the fixed lines are counted. Twenty-two further facts stand under candidates."
+ ]
+}

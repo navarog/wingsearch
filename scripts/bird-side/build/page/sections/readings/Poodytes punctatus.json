@@ -1,0 +1,939 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A pair keeps in touch with a duet: the male gives a full, ringing note, and the female answers him with a high-pitched one.",
+   "key_sha256": "f4b2ec553dc4a9c9a4c9ee63c482e820eb26e3635b12ca08c3ef2bd63389f7a7",
+   "note": "Grounds: the contact between partners is a […] answered by the female's high-pitched \"tick\". \"Full, ringing\" is a plain rendering of \"sonorous\".",
+   "rests_on": [
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book tells of a “sharp melancholy call of two notes” that may constantly be heard, at regular intervals.",
+   "key_sha256": "5b3cb6da65bf9e8580db2cff5e01d9435699494c4d727dd5945d2272d349ba5c",
+   "note": "The 1888 Buller book says it \"may constantly be heard uttering, at regular intervals, its sharp melancholy call of two notes\". The quote and the hedge \"may\" are kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "And “responsively when there are two or more”, the 1888 book adds: the birds answer one another.",
+   "key_sha256": "076121d8ed5c7c53e0bee15744fb8a1bc8ed659a46f7b57d790af52e0793a0bf",
+   "note": "The book says the call is uttered \"responsively when there are two or more\"; \"the birds answer one another\" restates this plainly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls the bird a “recluse little species”: one of “our commonest birds”, it says, yet heard more often than seen.",
+   "key_sha256": "eb4605966c868c4625579635cfb61072d8b2a210ef5c0a6cf8ad30e592774702",
+   "note": "The book says: \"This recluse little species is one of our commonest birds, but is oftener heard than seen.\" Both the quotes and the paraphrase match.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "How long it gets: 18 cm",
+   "key_sha256": "fb8dd7e3ab8da7dfd68abc8ff6e0d772a5b143c5f6f8e6754f448dd910c620ee",
+   "note": "Grounds: \"reach a length […]\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Almost half of that length is tail. The feathers of the tail are thin and dark brown, like spines.",
+   "key_sha256": "2c26c47d4fcd5063b79a84b726226889b86526bc285e426f615a99e656565920",
+   "note": "Grounds: \"almost half of […]\" and \"tail feathers are […]\". The hedge \"almost\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s5",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book measured a total length of 6·5 inches and a tail of 3·25: just half.",
+   "key_sha256": "86ebd138f08ecfc40148477897283f63c68377671dfddbd7935165388333f00b",
+   "note": "The 1888 book gives \"Total length 6·5 inches ... tail 3·25\"; 3.25 is exactly half of 6.5.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Above it is a rich brown with black streaks; its underside is white, and both throat and breast carry brown spots.",
+   "key_sha256": "2c11f38504b88c67d9046a8425e2d20029e4cb556fc9dd124bed2bc8b88d8a7c",
+   "note": "Grounds: \"rich brown above […]\" and \"upperparts ... streaked blackish\", with \"brown plumage streaked […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Male and female look similar, and a young bird looks like the grown ones.",
+   "key_sha256": "d156059cb4edfdc181e1bd4e1a0f395d1b0eeca2960d0a2d1f342d8d0bdb15f5",
+   "note": "Grounds: \"Both sexes are […].\"",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Mostly it lives in wet, shrubby places with ponds, swamps or peat bogs.",
+   "key_sha256": "aff56da765051d685f6be7f4964bcef35b8ce8adfecff97f9b9430d6e8b0eaae",
+   "note": "Grounds: \"lives mainly in […]\". \"Mostly\" keeps the hedge \"mainly\", and leaving out the other habitats is allowed.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book says it frequents the dense fern of the open country, and the beds of raupo and other tall plants that cover swamps and low-lying flats.",
+   "key_sha256": "f1525b78f3c3f4df2043081c25decf0c90b68ae59cd064f638f8e54267038ce0",
+   "note": "Matches Buller 1888: 'frequents the dense fern … of the open country, and the beds of raupo … and other tall vegetation that cover our swamps and low-lying flats'. Dropping 'our' and the Latin names is only leaving things out.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It was never met with in the forest, the 1888 book says, nor at any great height above the sea.",
+   "key_sha256": "dedc94aa736df808cff947e19ed8ecb3eab00e8065afde9009bd0848f9baefc1",
+   "note": "Buller 1888 p. 60: 'never met with in the forest, or at any great elevation from the sea'. The line's past tense only frames the book's statement.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Studies of South Island fernbirds in the field found that they preferred shrubby places near the edge of an estuary, with low, dense plants covering the ground.",
+   "key_sha256": "1ac44e2a7344bffa096246162e06ef273eb587486f3f987cedc94d95e10eda4d",
+   "note": "The ground says 'Field studies of […]'. The line keeps 'preferred' and adds nothing.",
+   "rests_on": [
+    "wp:Ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It eats insects: caterpillars, flies, beetles, moths and larvae, and also small spiders as they come out of the cocoon.",
+   "key_sha256": "248a1b44e1edf7347e738e8e215abe4f894cb60a0217fdfd8bbfd75a4a09b260",
+   "note": "The ground says 'insectivorous' and 'feeds on caterpillars […]'. The line sets the spiders apart with 'also', so it does not call them insects.",
+   "rests_on": [
+    "wp:Ecology/p4/s1",
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Sometimes it also takes fruits or seeds.",
+   "key_sha256": "aad71c150408aff4eb61f6ed100db9512616c3676f10a2566771204654a54124",
+   "note": "The ground says 'It sometimes consumes […]', and the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Ecology/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book gives its food as small insects and their larvae, and the minute seeds of various grasses and other plants.",
+   "key_sha256": "595d2413750ac72b51afb925213531a46b9af9d1a189b4d77b8bc68819d01c20",
+   "note": "Buller 1888 p. 60: 'small insects and their larvæ and the minute seeds of various grasses and other plants'. The line matches it.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Parents feed their chicks small insects. Once out of the nest, the young still need their parents to feed them for a few weeks.",
+   "key_sha256": "7b534a65d64fc86fad4ddb39ccc1f891e59e6065aef10f49c53e98c45aa7b46c",
+   "note": "The grounds say 'chicks are fed […]' and that juveniles 'depend on the […]'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "9037d310774a1e2d6a442c75ad230b846133d4f50b74a23ee361bb01f7ec8158",
+   "note": "The ground says 'clutches of 2 […]'. The span and the name of the figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 13 days",
+   "key_sha256": "028ba70638afb33e9a1c305998b4fb8326c3c17d653782afbdeaf3337392852e",
+   "note": "The ground says 'incubate for about […]'. The hedge, the number and the unit are kept, and 'sat on' is a plain word for incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The nest is a deep cup woven from dry rushes, with a lining of feathers. It is built low down, near the ground, among sedges or other plants.",
+   "key_sha256": "80b131389b6b1956975434982f3b89169c7ca6adab8afa0d8153f6bea20bfd4a",
+   "note": "The ground says 'nest in sedges […]'. The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book tells of one: a small cup of bents and dry grass-leaves, fixed to reed-stems standing together. Four young birds darted out of it and vanished in the long grass the moment the writer came near.",
+   "key_sha256": "2e2c42104110447e57e733647935cd1c3b205c2f41edc2d6080d7e7b031ca247",
+   "note": "Buller 1888 gives a small cup of bents and dry grass-leaves, attached to reed-stems standing together, and four young that darted out and disappeared in the long grass the moment he approached.",
+   "rests_on": [
+    "nest6",
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The eggs are pinkish-white with speckles of purple or brown. The breeding season runs from September to February.",
+   "key_sha256": "30def606919b32dcf2abc2d5a97798b537fd1b954570df6047aa1d09eef294ae",
+   "note": "The ground gives pinkish-white eggs […] and breeding from September to February.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book has the eggs creamy white, thickly speckled all over with purplish brown, and ·8 of an inch long by ·6 broad.",
+   "key_sha256": "9a50c71f3607570fe8283748c7020a5f09de13f065d63be388caca5478200219",
+   "note": "Buller 1888 gives the eggs as creamy white, thickly speckled over the entire surface with purplish brown, measuring ·8 of an inch by ·6.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In the nest, once hatched: 15–17 days",
+   "key_sha256": "ce5d30086d7bc4055f14b4f8701e00507e300c6c495becf3d87fe1772960671c",
+   "note": "\"They leave the […] … after hatching\": the figure, unit and name match. The rarer 20–21 days is given as a separate figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "fledge2",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In the nest, sometimes: 20–21 days",
+   "key_sha256": "6d586c0705c0874b6437bc1342cfee4c282b1ac72dd169fa9e883a4d1a1c6b8e",
+   "note": "\"sometimes at 20 […]\": the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It does not like to fly. Mostly it moves about inside the plants; now and then it makes a short flight just above them.",
+   "key_sha256": "0eb00c2ad5baef871ffc6aa2fc5fa49d416edb197438b1dbb7d5bbb451cba430",
+   "note": "\"reluctant flier, mainly […] … just above the vegetation\": \"mainly\" and \"occasional\" are kept as \"mostly\" and \"now and then\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book calls its wings “very feebly developed”. Yet in the swamps, it says, the bird threads its way through the dense reed-beds wonderfully fast, and escapes the most careful pursuit.",
+   "key_sha256": "be6640f6b6211c3b6c0ce81dc10a066e27fc1751f3ca598b9c1c4c4c93fc4f44",
+   "note": "Buller 1888: \"wings are very feebly developed … but in the swamps it threads its way through the dense reed-beds with wonderful celerity, and eludes the most careful pursuit.\"",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "flight",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "One of its occasional flights: under 15 m",
+   "key_sha256": "d05cc1fc3296386bd660c1db46fb35742b9b2279dea1545aab78b9ab7a62e5d2",
+   "note": "\"occasional flights of […]\": the number, the unit and \"less than\" are kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It sings in quick whistles and clicks, one after another; its calls sound metallic.",
+   "key_sha256": "b6ee210084967076a1c5a8600e5576d6776707ceb40bfe3e0e276a79e09d4d4d",
+   "note": "\"Its song is […].\" \"The calls are metallic.\"",
+   "rests_on": [
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A male that feels threatened, or is disturbed, gives typical calls, fast and over and over.",
+   "key_sha256": "822d6ee517fd5a169a811846f208620853669e58f35f81e1206130108a028e0d",
+   "note": "\"When disturbed or […].\"",
+   "rests_on": [
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "New Zealand is filled whole, though the sentence says only that the bird lives nowhere but there.",
+   "key_sha256": "fbb0a24c2de28f1200dc9cd270e8f99ff154e428a5cffa0bf5454b71e99ea883",
+   "note": "The sentence says only \"endemic to New Zealand\". Rulings T4 and T5 (\"where it names only the land, fill the whole land\") cover the whole fill, and the line says correctly what the sentence says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It lives in New Zealand and nowhere else.",
+   "key_sha256": "d436e632b4c5efcd825c02176dd36ea4c926eed8d4c6e07daa0f72e71d45b749",
+   "note": "\"endemic to New Zealand\" carries \"lives in New Zealand and nowhere else\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It has five subspecies, on different islands. They differ in size, in how much reddish-brown they show and in how strongly they are streaked.",
+   "key_sha256": "0438b94c8a87656a5b7d3a504e10fed286e5acc4a6ee4727fd32bcde8390a67f",
+   "note": "\"five subspecies ... present on different islands\" and \"differ in extent […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book, which finds the bird in dense fern, says large portions of the North Island were rolling land covered with stunted brown fern, “for twenty miles at a stretch”.",
+   "key_sha256": "064c762cb06d7d4b01ad24956a481524c46e302c5b3e45ff2c35ac7cd044621e",
+   "note": "The 1888 Buller book says the bird \"frequents the dense fern\" and that \"Large portions of the North Island consist of rolling land covered with stunted brown fern ... for twenty miles at a stretch\". The line does not claim more.",
+   "rests_on": [
+    "habitat2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The specimen from which the bird was described in 1832 had been collected at Tasman Bay, in the South Island.",
+   "key_sha256": "e5616137cc4e705a0b5d37fd018603f0d1dc151b278afedaeb9e71b858eeb944",
+   "note": "\"described ... in 1832 from […]\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The Chatham fernbird, a relative that died out around 1900, was sometimes counted among this bird’s subspecies.",
+   "key_sha256": "7ecb47512d83986d79b004d819684b532802f32a7fcf13c510f2fd169398967c",
+   "note": "\"became extinct around […]\" carries the line, and the hedges \"around\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its numbers are going down.",
+   "key_sha256": "c2cb1be8a7bf7d3c39c8e13224b260e1acca5294bd20f45b52e06652f13945fd",
+   "note": "\"the population is […]\" carries the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In 1888 Walter Buller’s book called it one of “our commonest birds”. Since then, Wikipedia’s article says, the wide destruction of its wetland home after Europeans settled has hurt it, and it is now rare.",
+   "key_sha256": "088b0252a7fd606b554be2fb4f545dcdc7e49b31ef218cf53f4925f8044be104",
+   "note": "The 1888 Buller book says \"one of our commonest birds\". Wikipedia says the bird was \"adversely affected by […]\".",
+   "rests_on": [
+    "habits2",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Wetlands being drained and rats that prey on it both affect its numbers.",
+   "key_sha256": "0f13f1ed4afea9dd1773cf8d167c40a9ec0837a7dce920a1fa2649aea396f4f2",
+   "note": "\"populations are affected […]\" carries the line.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A 2021 study in which introduced mammal predators were controlled recorded no bad effects on the breeding of fernbirds, and good ones in the short term.",
+   "key_sha256": "71745e77da898f0c31a5b61f30c62d09e4e9b4f602cd8f2132941c2426ea2e57",
+   "note": "\"Positive short-term […]\" carries the line.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "area",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Area over which it occurs: 657,000 km²",
+   "key_sha256": "1084a529cae414d069fc7715fe6ffde40d73b42dee0277b61b0049900d9143b4",
+   "note": "The ground gives \"an extremely wide […]²\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Māori have a phrase that means “a fernbird’s house”. It is used for a cape woven of flax to keep the weather out: a sign of how strong and well designed the bird’s nest is.",
+   "key_sha256": "c2fb04e7d27f7120cdc3c19025892546ab883db8ae7d0a7ec3318c13db786ab1",
+   "note": "The ground says \"te whare o […]\". The line follows it.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Māori revered the fernbird: to them it was manu tohu, a “wise bird” or oracle. Its calls were taken as signs of success or failure in everyday things like fishing; more gravely, they could also foretell health and good fortune, or death and disaster.",
+   "key_sha256": "7eb90f2cb6277cbd675e05b1828e11054d0fefd71f79e062d88eccd380702931",
+   "note": "The grounds give \"revered the fernbird […])\", calls heralding success or […]\", and on a more […]\". The line keeps the \"could\".",
+   "rests_on": [
+    "wp:Place_in_Māori_culture/p1/s1",
+    "wp:Place_in_Māori_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book says its flight is so weak that on open land, where the fern is stunted, “it may easily be run down and caught with the hand”.",
+   "key_sha256": "ed1f9ca87aac06200fde1938a9d109b1da58451a2ba28fcdbcfd150333796b25",
+   "note": "Buller's 1888 book says \"its powers of flight so weak that, in open land where the fern is stunted, it may easily be run down and caught with the hand\". The quote and the 1888 book match.",
+   "rests_on": [
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its Māori names are kōtātā and mātātā.",
+   "key_sha256": "629ce2b5a7da1b08e36694af59b8075a037f15d02128c86eb574101207f6258b",
+   "note": "The ground gives \"In the Māori […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book lists five native names: Mata, Matata, Kotata, Nako and Koroatito.",
+   "key_sha256": "976a83ea792051f32a406544809b108a04c13327103e79ddb09ade4a0be7e4ed",
+   "note": "The 1888 book gives \"Native names. Mata, Matata, Kotata, Nako, and Koroatito.\" That is five names, matching the line.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "“Swamp sparrow” was the early settlers’ name for it, no doubt on account of its colours.",
+   "key_sha256": "a107b76db0345044007012f9b77a96f3a0cd5b461eecb8798a0b763191beb8bb",
+   "note": "The ground gives \"Early settlers called […].\"",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Two French zoologists, Quoy and Gaimard, described it in 1832 and named it Synallaxis punctata.",
+   "key_sha256": "60e2b8c2f07a68dac6deda774e47b2810f75264ffc907ddf3bd34e2da0e07288",
+   "note": "The grounds say it was \"described by […]\" and \"They coined the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "An 1888 book heads its account “Sphenœacus punctatus”, the “Fern-bird”.",
+   "key_sha256": "4a8f0f370bc5f53151b4e5618e7cbab4670291f1e7b468285b1c583f015e2d03",
+   "note": "The 1888 book heading reads \"SPHENŒACUS PUNCTATUS. (FERN-BIRD.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Megalurus punctatus was its scientific name more recently, and Bowdleria punctatus before that. Now it is placed in the genus Poodytes, along with four other species of Australasia.",
+   "key_sha256": "9b51c2ca7796bc6f51ed05d61f9bac065e29912e35a5bd608be152fbbfa3957f",
+   "note": "The grounds say \"In the past ... Bowdleria punctatus, and […]\", and that the fernbird and \"four […]\" are \"now considered to […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “New Zealand fernbird”, the revision of 15 September 2026: no sentence, list, caption or box gives one. Wikidata, item Q25245251, as it stood on 21 August 2026: no mass. Buller, 1888, vol. 1, an unnumbered page and p. 60: lengths in inches, no weight.",
+   "key_sha256": "64a118642671f7ec5f31dee766e2a692e4f85e09024e1f918f47f18494de957c",
+   "note": "No sentence, list, caption or box of the article gives a weight. The Wikidata statements hold no P2067 mass, and Buller's passages give only lengths in inches."
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Zealand fernbird”, the revision of 15 September 2026: no sentence, list, caption or box gives one. Wikidata, item Q25245251, as it stood on 21 August 2026: no wingspan. Buller, 1888, vol. 1, an unnumbered page and p. 60: the folded wing only (“wing, from flexure, 2·25”).",
+   "key_sha256": "5116c2a9c6381ac6cc9e2f1c2a79ec56c5f01a8f248f0694cd914ee72e8c7330",
+   "note": "The article nowhere gives a wingspan and Wikidata has no P2050. Buller gives only \"wing, from flexure, 2·25\", which is the folded wing, as the line says."
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The beetle in the picture stands for “beetles” of any kind. All three words are Wikipedia’s.",
+   "key_sha256": "c19820398204ed53444ab82983b6892afa759a264363ab530774ce4be7b43dc5",
+   "note": "The beetle picture is judged a \"stand-in\" for \"beetles\". Caterpillars, beetles and flies all stand in \"It feeds on […]\".",
+   "rests_on": [
+    "wp:Ecology/p4/s2",
+    "wp:Ecology/p4/s2",
+    "wp:Ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Filled for one sentence of Wikipedia’s. The 1888 book’s words in a line below name the North Island for its fern country, not outright as the bird’s land: the island has no fill of its own and lies inside the fill. So does the South Island, where the specimen from which the bird was described was collected.",
+   "key_sha256": "bf375a263e96462ff0a55bda9484167dd6e91c218f4349904c58c73939112812",
+   "note": "Buller's North Island sentence describes the fern country, not the bird's land. T12 shows that the New Zealand fill holds both the North Island and the South Island. The specimen was \"collected in Tasman […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat2",
+    "habitat1",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f14a907045b11e9bcc4ac281e71f0a14d4fb8993872f6eb15bb50113a861900",
+   "note": "\"endemic to New Zealand\" names the land as the bird's, with no hedge. Filling the whole land agrees with T4 and T5.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cebf6940add835cf53c36c1280e686d1aa7f008e3949e80f9dcf875e194d4bd3",
+   "note": "\"considered by the […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "43481ec47c08f3a8a34bc02e97c3c8dfc105fd1e376d2469cc76b6bf4168f7ef",
+   "note": "The sentence speaks of the New Zealand threat status of the subspecies. That is not a Red List status of the bird, and it gives no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The u-tick duet",
+   "key_sha256": "ab6803fec90720605acccb8fb9bfe421d53f1fa69bda3c79e289e387057a5537",
+   "note": "\"The contact between […]\\\"\". Buller's \"u-tick, u-tick, and responsively\" fits as well.",
+   "rests_on": [
+    "wp:Ecology/p5/s2",
+    "voice1",
+    "voice1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Measured from bill tip to tail end.",
+   "key_sha256": "a7c5dd6b59477469f5ab10f3595088c052e9f8b160781ab071a1c75c7379f341",
+   "note": "\"as measured from […]\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Length it reaches",
+   "key_sha256": "0ee98a777ae2b53aab4bd1f9cddd297bdb9a42d7cbd2d6cac284a0541dec0085",
+   "note": "\"The birds reach […]\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Total length in an 1888 book",
+   "key_sha256": "aede2b8a155e3a40239cacf9983d74d0fa13630fea243d73c31a4967615ff0e5",
+   "note": "The row stands over Buller's 1888 'Total length 6·5 inches' (16.5 cm). The year and the kind of source match the grounds.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4b2306f4635c5cad0b0c0ce8371751431577ceda242d23f15254fbd2d3a0fca1",
+   "note": "The title stands over length, tail, plumage colours and the likeness of sexes and juvenile. All of this is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "number1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s5",
+    "wp:Description/p4/s3",
+    "size2",
+    "wp:Description/p4/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Both adults sit.",
+   "key_sha256": "acc332b3e3a7f3110ee5b7883b2e4922e50372f235ad157ebcbe500e84fa5bbd",
+   "note": "'Both adults incubate […]' carries 'Both adults sit.'",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "c8b4ab97b6f4a341df5ad35a40e2fdf6eac2598c3dadd02cbd07fe619f072cb3",
+   "note": "The row name stands beside 'about 13 days' from 'Both adults incubate […]', which is time on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "113850aee12780c3d36ff1eb5907572756ce15fb1343ba1b7fc80f87144da563",
+   "note": "The title stands over flight behaviour, the song of 'whistles and clicks', the 'metallic' calls and the alarm calls of the disturbed male. This is behaviour and voice.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "habitat6",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s3",
+    "wp:Ecology/p5/s4"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The article calls that extremely wide.",
+   "key_sha256": "0a0994cd9df430d5ccca9c470ae43831044b07704bb5d4f222ee5ad896d28d07",
+   "note": "'It occupies an […]²' carries 'The article calls that extremely wide.'",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11005",
+   "verdict": "doubt",
+   "line": "The pair’s duet",
+   "key_sha256": "6573e818fa6e8868982d2363fde4e8124e162ca778e86866df1ebbe2f1ab6645",
+   "note": "The Wikipedia sentence carries 'the pair's duet' ('The contact between […]'). But the 1888 lines under the title speak of a 'call of two notes', of birds calling 'responsively when there are two or more', and of a 'recluse little species' heard more often than seen. None of these is said to be a pair's duet, so the title can be read to claim more for them than the book says.",
+   "rests_on": [
+    "wp:Ecology/p5/s2",
+    "voice1",
+    "voice1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Poodytes punctatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11006",
+   "verdict": "true",
+   "line": "The two-note duet",
+   "key_sha256": "c45ff15b2e5a74a5ccd005aec5876d8453cb1ac058c8465af79d3f62ceaa9c18",
+   "note": "The Wikipedia sentence calls the pair's contact 'a duet', with a sonorous 'uu' from the male answered by a high-pitched 'tick' from the female. The 1888 book calls it a 'call of two notes, u-tick', so 'two-note duet' claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Ecology/p5/s2",
+    "voice1",
+    "voice1",
+    "habits2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,745 @@
+{
+ "bird": "Garrulax leucolophus",
+ "slug": "white-crested-laughingthrush",
+ "name": "White-Crested Laughingthrush",
+ "sources": {
+  "wikipedia": "White-crested_laughingthrush",
+  "wikidata": "Q862812"
+ },
+ "why": [
+  "Both sources are at their best on the same thing: a flock whose noise is like laughter. The article has the flock’s size and how a call is led and answered; the 1831 book has the name the English gave the bird for it. So the lead is the laughing flock, with the usual flock on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book gives only three short passages and one measure, so the page is mostly the article’s, told in this site’s words. The book’s forest “between Hurdwar and Sireenagur” names no area of the map, so the map is filled from one sentence of the article, which lists ten countries."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The laughing flock",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a very sociable, very vocal bird, usually met in flocks. Loud outbursts of cackling earned it the name “laughingthrush”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Vocalisation/p1/s1",
+       "wp:Vocalisation/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "An 1831 book calls this bird by an older name, Cinclosoma leucolophum. It says the English residents called it the Laughing Crow, and tells why:",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "old1q",
+      "quote": "voice1",
+      "from": "from the circumstance",
+      "to": "laughing together"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds in a usual flock",
+        "stat": {
+         "id": "flock",
+         "fig": "6–12",
+         "unit": "birds",
+         "as": "usually in flocks of 6-12 individuals",
+         "on": [
+          "wp:Vocalisation/p1/s1"
+         ],
+         "q": "usually"
+        }
+       }
+      ],
+      "note": "Flocks of up to 40 are reported as well."
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "One bird leads: it starts a call, typically of short syllables, and a chorus answers, sometimes in a disorderly way.",
+      "on": [
+       "wp:Vocalisation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Body length, on average",
+       "stat": {
+        "id": "len",
+        "fig": "30",
+        "unit": "cm",
+        "as": "averages 30 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Its tail",
+       "stat": {
+        "id": "tail",
+        "fig": "13–15",
+        "unit": "cm",
+        "as": "13 to 15 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its body, on average"
+       },
+       {
+        "label": "Total length in an 1831 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "of": "tail",
+        "label": "Its tail"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Like the other birds of its genus it is stockily built, with a rounded tail and full plumage. Legs and bill are blackish and strong.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its white hood and its raised crest, typical of it, gave it its name. A broad, long black eye-mask also makes it easy to recognise.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Throat, head and upper chest are white; the nape is light grey. The mantle, the back and, from the lower breast downwards, the underparts are reddish, fading into a darker olive-brown on tail and upper wings.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is commonly found in the forests of foothills, up to a height of 1,600 m.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Thickets and scrub that are shady, moist and dense are what it favours, along with secondary broadleaved forest: its edge and its understory.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In such places it can keep out of sight of predators and out of the subtropical sun.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Typically it leaves cover for one thing only: feeding, which it does on the ground.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Bamboo is part of its ideal habitat too: an excellent base for nests, and excellent camouflage.",
+      "on": [
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "fruits",
+        "to": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat5",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”, and cherries stand for “fruits”, which is an 1831 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it lives on invertebrates: snails and leeches, caterpillars and mealworms, flies, spiders and beetles, for example.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats nectar, seeds and fruits, and even small amphibians and reptiles: frogs, lizards and snakes.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1831 book says it feeds on the fruits it meets with in the forests.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It forages on the ground, and often does so in a small party. Hopping from spot to spot, it flicks the leaf litter away with its beak and uncovers invertebrates.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "2–6 pure white eggs",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–17",
+        "unit": "days",
+        "as": "13–17 days",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Days on the eggs"
+       },
+       {
+        "label": "From naked chick to small adult",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "14–16",
+         "unit": "days",
+         "as": "14–16 days",
+         "on": [
+          "wp:Reproduction/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest, a shallow cup of bamboo leaves and grass held together by twigs and stems, sits 2 to 6 m up in a shrub or tree.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "From February to September it breeds several times; a bird begins in its second year.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pure white, and one is estimated to weigh 6.5 g. Both parents sit on them.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Male and female share the brooding and the feeding too. A chick starts out completely naked.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "After the loud cackling often comes something quieter and more pleasant: a chatter, or a muttering.",
+      "on": [
+       "wp:Vocalisation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its sounds come in four types, from short and simple to long and complex: short sounds, phrases (elements repeated), sentences and subsongs.",
+      "on": [
+       "wp:Vocalisation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is highly gregarious, so most of its sounds have a social purpose: reminding the flock that a bird is there and how it moves, for example, warning of intruders or danger, or stirring the flock up to mob.",
+      "on": [
+       "wp:Vocalisation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "They are known as aggressive birds towards other flocks or other species.",
+      "on": [
+       "wp:Vocalisation/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "BGD",
+      "BTN",
+      "KHM",
+      "CHN",
+      "IND",
+      "LAO",
+      "MMR",
+      "NPL",
+      "THA",
+      "VNM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Native_range/p1/s2",
+      "from": "India",
+      "to": "Thailand"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the ten countries is filled whole; the sentence does not say which part of a country the bird lives in. Nothing is filled for the 1831 book: the two places it names are no areas of the map.",
+    "on": [
+     "wp:Native_range/p1/s2",
+     "food1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s that lists ten countries; each is filled whole. Southeast Asia, in the first line below, is filled only where that sentence names a country. The forests between Hurdwar and Sireenagur, named by an 1831 book, are not drawn: the map has no area of either name. Nor are Malaysia and Singapore filled, where the bird spread later, likely from cage birds.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2q",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home reaches from Southeast Asia to the foothills of the Himalayas.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1831 book names the forests where it was common in the book’s day:",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "rng2q",
+      "quote": "food1",
+      "from": "It is common",
+      "to": "Hurdwar and Sireenagur"
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "One subspecies, G. l. diardi, spread to Malaysia and Singapore during the 1970s and 1980s. The likely cause: cage birds that escaped, or were set free on purpose during religious practices.",
+      "on": [
+       "wp:Introduced_populations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Trapping is thought to have left only small numbers in Malaysia; Singapore’s birds, though, are well established by now.",
+      "on": [
+       "wp:Introduced_populations/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Among laughingthrushes its range is one of the widest. So, the article says, the risk that extinction will threaten it is minimal.",
+      "on": [
+       "wp:Native_range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is a popular cage bird. The trade in exotic birds has carried it as far as the UK and the US, but no wild population is reported there.",
+      "on": [
+       "wp:Introduced_populations/p1/s1",
+       "wp:Introduced_populations/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Singapore it may be pushing out native birds that also find their food on the ground, such as Abbott’s babbler: birds under threat because their habitat is broken into pieces.",
+      "on": [
+       "wp:Introduced_populations/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The parents get help: these birds breed cooperatively. Three adults or more may take turns to sit on the eggs and to feed the chicks, and two females may share one nest.",
+      "on": [
+       "wp:Reproduction/p1/s6",
+       "wp:Reproduction/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Not every helper is grown up: young from an earlier clutch of the same year sometimes help to build the nest or to feed their siblings.",
+      "on": [
+       "wp:Reproduction/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Birds in Singapore have been seen picking at garbage and at food meant for people.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "There is even one report of birds asking people for scraps.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Garrulax, the first half of its scientific name, comes from the Latin garrire, “to chatter”: a nod to how very vocal it is.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The second half, leucolophus, joins two Greek words: leukós means “white” and lophos means “crest”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1831 book has it from a General Hardwicke that the bird is known in India as Rawil-Khuy, or Rawil Kuhy.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Four subspecies are told apart; two of them go by the names western and eastern white-crested laughingthrush.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Native_range/p1/s1",
+   "why": "says only that so wide a range leaves the bird at very little risk; it names no Red List category and no year, and a line of Conservation tells it"
+  },
+  {
+   "on": "wp:Introduced_populations/p2/s1",
+   "why": "the word “threatened” is said there of native birds of Singapore, not of this bird; the sentence gives this bird no status and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A female looks almost the same as a male: the crest smaller, the mantle duller, the nape a little greyer.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "left out for length; Size and look has its four tiles"
+  },
+  {
+   "say": "Young birds: crest and tail shorter, the mask paler, the nape brownish, the mantle brighter.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The four subspecies differ a little in plumage: a darker chestnut mantle in one, more white below in two others.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "too fine a point for a child’s page"
+  },
+  {
+   "say": "Like other laughingthrushes it is an omnivore and an opportunist.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "the two lines on what it eats say as much; cut when the page passed 60 statements"
+  },
+  {
+   "say": "Its success as an invader is put down, among other things, to social and cooperative ways, dense flocks and its being able to live in many kinds of place.",
+   "on": [
+    "wp:Introduced_populations/p2/s2"
+   ],
+   "why": "cut when the page passed 60 statements; Conservation keeps what it may do to Singapore’s native birds"
+  },
+  {
+   "say": "Its family, the Leiothrichidae, was split not long ago from the Old World babblers.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point of classification; left out for length"
+  },
+  {
+   "say": "A fifth form, once counted as a subspecies, now stands as its own species, the Sumatran laughingthrush.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "about another bird more than about this one"
+  },
+  {
+   "say": "The article counts four types of sound; the count could stand as a big figure.",
+   "on": [
+    "wp:Vocalisation/p1/s4"
+   ],
+   "why": "said in a line of Behaviour, which names the four; a figure would spend Wikipedia’s words for nothing new"
+  },
+  {
+   "say": "Wikidata has 14 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its reference is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 13–17 days stand"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-crested laughingthrush”, the revision of 21 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q862812, as it stood on 14 November 2026: it has no statement of a wingspan. Gould, 1831, the unnumbered page of “Cinclosoma leucolophum”: of the bird’s measures, the passages held give the total length alone."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The old name: the 1831 book heads its account Cinclosoma leucolophum. The page says so once, where it first quotes the book (the lead), and calls it “an older name”; today’s name is the card’s and the article’s.",
+  "Whose words the book’s are: the packet’s citation gives Gould’s book with the descriptions by N. A. Vigors. The page says “an 1831 book” and names neither man in a line; the sources name both.",
+  "The map has no fill of the book’s. Its one sentence of range gives forests between two places, Hurdwar and Sireenagur: the map’s set has no area of either name, and nothing in hand says what the two are called today, so the page keeps the book’s spellings and does not place them. The words are quoted in a line of Range and named in the line under the map; they cannot also be listed in the box “About this map” as named and not drawn, because the checker lets the box of a map that no book fills name no book. The book’s other mention of a land (the bird’s name “in India”) gives a name used there, not a place of the bird, and is used under Its names only.",
+  "The map’s fills rest on one sentence of the article, which lists ten countries as the bird’s native countries (the legend shows the row of names). Each is filled whole by the clause “named”, India and China too, since the sentence names only the lands. That is more than the guide’s “about six areas”; they are one place of the legend, one row of names. What follows that sentence in the article, on where each subspecies lives, is a list and no sentence, and was not used.",
+  "Malaysia and Singapore are not filled. The article says the bird spread there in the 1970s and 1980s, likely from cage birds that escaped or were set free; of Malaysia it only says that small numbers are thought to remain, a hedge, and Singapore alone would stand apart from the other fills as a population that people started. Read as a hedge and a cut-off population; the other way would be to fill Singapore, where the article calls the bird well established. The line under the map says both are left out.",
+  "The UK and the US, where the bird trade took it, are not filled: the article says no wild population is reported there.",
+  "Length: the article gives an average body length of 30 cm and a tail of 13 to 15 cm; the 1831 book gives a total length of 11 inches (27.9 cm). All three stand on one ruler, each under its own name.",
+  "The flock: the article has usually 6 to 12 birds and, by report, up to 40; the 1831 book has gatherings of twenty to fifty. The ruler shows the article’s usual flock, the note under it the reported 40, and the book’s numbers stand in its own words in the quotation.",
+  "The clutch: the article has 2 to 6 eggs; Wikidata has 4 (a whole number, with a study of clutch size as its reference), shown under the article’s figure.",
+  "Wikidata’s 14 days on the eggs cites the Handbook of the Birds of the World and is not shown; the article’s 13–17 days are.",
+  "Wikidata’s “endemic to”: the item has 25 such statements, each naming a reserve, a park or a village of India, most with a page of eBird as their reference. A bird cannot be endemic to 25 places, the references are a site this page only links, and the article names ten countries. None is shown.",
+  "Weight: no source in hand gives the bird’s weight. The article gives only an egg’s (an estimate, shown in a line of Nesting). The generator’s search for a weight finds that figure, so a “not found” note of the kind weight cannot stand; it is said here instead.",
+  "S3: the generator’s words find no sentence of the article that speaks of a status. Two sentences use the word “threatened”: one says the wide range leaves the bird at very little risk (told in a line of Conservation), the other says it of native birds of Singapore. Both are named in status_read so that a reader holds them.",
+  "“Rufescent”, the article’s word for the colour of the back and the lower underparts, is said as “reddish”.",
+  "The subspecies that spread to Malaysia and Singapore is named by its scientific name alone (G. l. diardi), as its sentence does.",
+  "Food pictures: all five pairs were read before (a flying beetle for “beetles” and cherries for “fruits” as stand-ins, named under the pictures; “fruits” is the book’s word). Spiders, snails, leeches, nectar, frogs, lizards and snakes are said in lines; no picture stands for them.",
+  "Southeast Asia: the opening of the article has the range begin in the foothills of the Himalayas and end at Southeast Asia, and the map’s set has a region of that name. It is named there as an end of a stretch, and filled whole it would colour Indonesia, the Philippines and other lands that no sentence names for the bird; so it is not filled, and the line under the map says that only the countries of the list are.",
+  "The areas: China is drawn as the set’s country “People’s Republic of China” and India as its country “India” (the whole lands, since the sentence names no far part by itself). In the spec the ten areas stand in the order of the alphabet, not the sentence’s: in the sentence’s order the map’s words for a screen reader ran seven words along the sentence, and the checker was red.",
+  "India and China, whole or as their main parts: the map’s set also has a main part of each (“India (main part)”, without the Andaman Islands, the Nicobar Islands and Lakshadweep; a part “China”, without Hainan), and the sentence names the two countries alone. Drawn as those main parts, the place and both lines about the map were read with doubt: a sentence that names only the land gives no ground for leaving its islands plain. So the whole lands stand, as before, and the case is open for a decision.",
+  "Length: 58 statements and about 1,200 words on the face, above the 500 to 800 words aimed at (the legend with its ten countries twice, two lines about the map, three rulers and the status are counted too). Nine further facts stand under candidates; a reader may rule that more should go."
+ ]
+}

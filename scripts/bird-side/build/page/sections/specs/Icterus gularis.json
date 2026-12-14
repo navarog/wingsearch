@@ -1,0 +1,514 @@
+{
+ "bird": "Icterus gularis",
+ "slug": "altamira-oriole",
+ "name": "Altamira Oriole",
+ "sources": {
+  "wikipedia": "Altamira_oriole",
+  "wikidata": "Q1300686"
+ },
+ "why": [
+  "The article has one superlative, the bird’s size among the orioles of its genus, and gives its two figures in the same breath: so the lead is the size, and the part that would hold the size tells the look instead, colour by colour, as the article does.",
+  "The bird has no book and no picture: the page rests on a short article, on the item’s status and its word for the daily round, and on the card’s nest. The map is filled for the three lands that two sentences name by a part, each whole by the clause “part”; Its names is left out, since the article tells nothing of a name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The largest oriole of its genus",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No oriole in its genus, Icterus, is larger than this one.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25",
+        "unit": "cm",
+        "as": "25 cm",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "wt",
+        "fig": "56",
+        "unit": "g",
+        "as": "56 g",
+        "on": [
+         "wp:lead/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It belongs to the New World orioles.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its throat, its back and its long tail are black.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Underneath it is orange or yellowish-orange, almost all over.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The wings are black as well, but the flight feathers are edged with white. When a wing is folded, the edges show as one white bar and white spots.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Some of its wing feathers form orange epaulets (shoulder patches).",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A male and a female look alike: both have elaborate colours and patterns.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Young birds are, in general, dull yellow on the head and the body, with an olive back.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "In its first year a bird looks much like a grown one, but its back is olive instead of black, and its tail yellow-olive.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives where the land is semi-arid (rather dry) and trees stand scattered, and in open woodland along rivers.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Open woodland is where it nests.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "Insects and berries are its main food; a beetle stands for “insects”. Caterpillars are among the insects it eats."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Grasshoppers and crickets are on its menu too, and fruit: figs, hackberries and small fruits.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It is a gleaner: it searches a tree for food from the top to the bottom, close to the ground.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "High in trees is where it looks for food; sometimes it searches the undergrowth.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4–6 eggs",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Eggs laid",
+        "of": "clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a woven pouch, and a very long one. It is fixed at the tip of a level branch of a tree.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It has a lining of feathers and is made of weeds, grass, moss, strips of bark and palm fibres.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The nestlings that hatch from the eggs are fed and looked after by both parents.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In Texas it breeds between late April and late July.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is not a bird known to guard a territory, and little aggression has been seen from it in the breeding season.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is a string of clear, musical whistles, sung slowly.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Its calls sound different: a rasping chatter, harsh whistles and a nasal sound.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexican Gulf Coast"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "northern Central America"
+     }
+    },
+    {
+     "area": "US-TX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "southern Texas"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico, Central America and Texas are each filled whole, though the sentences name only a part of each: Mexico’s Gulf Coast, the north of Central America and the south of Texas.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Each land is filled whole for a part that a sentence names: Mexico for its Gulf Coast, Central America for its north, Texas for its south. The Pacific coast and the inland country of the first line below have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the subtropical lowlands of Mexico’s Gulf Coast and of the north of Central America, inland, and on the Pacific coast.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It stays put all year: the bird is a permanent resident.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It was 1939 before it spread into the south of Texas.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a widespread bird in the lowlands where it lives.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes a nest is fixed to telephone wires instead of a branch.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It nests alone. On average, a quarter of a kilometre lies between one nest and the next.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nobody knows how long the nest takes to build. Even its builder is only assumed: the female.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A part of its bill is black too.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the sentence’s word for the part is one a child does not know, and it may mean the lower half or the whole bill; the three black parts that are plain stand in the line"
+  },
+  {
+   "say": "In the orioles that migrate and breed in the United States, males and females do not look alike.",
+   "on": [
+    "wp:lead/p4/s1"
+   ],
+   "why": "the sentence says it by the way, of other birds, and it would bring onto the page a land that is no place of this bird; the page tells that this bird’s sexes look alike"
+  },
+  {
+   "say": "The nest looks like a small pouch.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "at odds with the article’s opening, where the pouch is very long (see the doubts); the page takes from this sentence what the nest is made of"
+  },
+  {
+   "say": "It is a New World bird of the genus Icterus, whose scientific name is Icterus gularis.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the article tells no more of names than this; too little for a part Its names, and the lead already says the genus and the group"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Altamira oriole”, the revision of 15 November 2026: no sentence gives one, and nothing else the article shows does. Wikidata, item Q1300686 (revision 2565301546): no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Altamira oriole”, the revision of 15 November 2026: no sentence names a threat or says how the bird’s numbers change. Wikidata, item Q1300686 (revision 2565301546): no statement of the kind."
+  }
+ ],
+ "doubts": [
+  "The nest: the article’s opening calls the pouch woven and very long, and the part on reproduction likens the nest to a small pouch. The two do not sit easily together and nothing ranks them. The page tells the first and takes from the second only what the nest is made of; the second’s word for the size is among the candidates.",
+  "The weight: the article gives 56 g for the bird. Wikidata’s two weights (86 g for a male, 69 g for a female) are both heavier; they cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The clutch is the article’s (4 to 6). Wikidata’s “litter size” of 3.5 is no whole number and is not shown; its 14 days on the eggs cite the same Handbook and are not shown, and the article gives no such figure.",
+  "The wingspan: the card prints 37 cm, and a page shows of the card only the nest; neither the article nor the item gives one, so a note in the sources says so.",
+  "The card places the bird in Central America and South America; the article names Mexico’s Gulf Coast, northern Central America, a Pacific coast, the inland and southern Texas, and no land of South America. The card’s continents are not shown on a page.",
+  "The map rests on sentences alone, three places, each by the clause “part”: Mexico (the sentence has the land’s adjective before “Gulf Coast”; the set has no part of Mexico), Central America (the set’s subregion, for its north; the sentence names none of its countries) and Texas (for its south). Central America whole reaches further south than “northern” says; the line under the map and the line under the legend say that each land is filled for a part. Texas is named once more, alone, in the sentence on the breeding season: one fill, kind “lives”, for the sentence that tells of the bird’s coming.",
+  "Not filled: the United States as a land (named only in passing, for other orioles that breed there; the page does not carry that half of the sentence); the Pacific coast and the inland (no area of the set, and the sentence does not say whose coast).",
+  "The first range line reads the sentence as: lowlands of the Gulf Coast and of northern Central America, then the Pacific coast, then inland. The sentence can also be read with all four under “lowlands”; the line keeps its order loose enough for both.",
+  "Words made plain: “semi-arid” is said with “rather dry” beside it; the woodland by water as “along rivers”; the sexes’ likeness as “look alike”; the epaulets with “shoulder patches” beside them; the two learned words for wing and tail quills as the article’s own gloss, flight feathers.",
+  "“Active by day” rests on Wikidata’s statement of the diel cycle (diurnality), whose reference names its source only by an item’s number (Q38715521); the packet marks it as one that may be shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article names no status, no threat and no count of birds; the second tile of Conservation is the one thing the article says of how the bird fares: that it is widespread. Its spread into Texas stands under Range.",
+  "The food pictures are three pairs a reader of pictures has already held (a beetle as a stand-in for “insects”, a raspberry for “berries”, a caterpillar for “caterpillars”). The build has no picture of a fig or a hackberry; grasshoppers and crickets are said in a line."
+ ]
+}

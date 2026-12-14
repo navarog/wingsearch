@@ -1,0 +1,920 @@
+{
+ "bird": "Gavia arctica",
+ "slug": "black-throated-diver",
+ "name": "Black-Throated Diver",
+ "sources": {
+  "wikipedia": "Black-throated_loon",
+  "wikidata": "Q184432"
+ },
+ "why": [
+  "The lead is the dive. The card and the 1899 book call the bird a diver, and the article gives its dives in numbers: how deep, how often, how many succeed, how long they last. The packet names no figure of the book, so the page has no picture and opens with the lead and a ruler of the dives that succeed.",
+  "The 1899 book stands where it adds something of its own: the map, the days on the eggs, the nest site in Scotland, the cry, and the case in the British Museum. Wikidata gives no status with a reference, so Conservation shows none and tells the threats and the protection instead. The calls that the article writes out in quotation marks are another work’s words and are left out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown bird eats mostly fish, and it dives to catch them. It starts on the water and goes down 5 metres at most.",
+      "on": [
+       "wp:lead/p3/s5",
+       "wp:lead/p3/s6",
+       "wp:lead/p3/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Dives that succeed",
+        "stat": {
+         "id": "dive-ok",
+         "fig": "80",
+         "unit": "%",
+         "as": "about 80%",
+         "on": [
+          "wp:Feeding/p1/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "A dive that succeeds lasts 17 seconds on average. One that fails lasts 27."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Just before it goes under, it stretches its neck up, straight and to its full length. It usually gives a small jump upward as well.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It dives often: about 1.6 times a minute, on average.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "58–73",
+        "unit": "cm",
+        "as": "58 to 73 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "100–130",
+        "unit": "cm",
+        "as": "100 to 130 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.3–3.4",
+        "unit": "kg",
+        "as": "1.3 to 3.4 kilograms",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage, adults of one subspecies are mostly black above, with white squares on some parts. Its head is grey, and so is the back of its neck. The throat, for the most part, is black, and that gave the bird its name.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The other subspecies looks very much the same, except that its throat patch is green. Male and female look alike.",
+      "on": [
+       "wp:Description/p1/s14",
+       "wp:lead/p2/s5",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A bird that is not breeding has no black throat patch: the throat is white instead. A young bird resembles such an adult, but is browner overall.",
+      "on": [
+       "wp:lead/p2/s8",
+       "wp:lead/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the breeding season it is found around deep freshwater lakes that lie on their own and are bigger than 0.1 square kilometres, above all lakes with inlets: it would rather face only short stretches of open water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Out of the breeding season its usual home is water close to the shore, on coasts that are sheltered and free of ice.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on fish. Sometimes it also takes plant matter, crustaceans, molluscs and insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "What a chick is fed depends much on what lives in its lake. In its first eight days it usually gets common minnows and three-spined sticklebacks, where the lake has them.",
+      "on": [
+       "wp:Feeding/p3/s1",
+       "wp:Feeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Where the lake has none, small invertebrates are a chick’s main food until it is about eight days old. Then it can take trout about 100 millimetres long.",
+      "on": [
+       "wp:Feeding/p3/s2",
+       "wp:Feeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "At least 36 days on from hatching, the young are able to catch food themselves. Even so, they are fed every day until they are about 70 days old.",
+      "on": [
+       "wp:Feeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p4/s1",
+        "from": "two, very rarely one or three"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27–29",
+        "unit": "days",
+        "as": "27 to 29 days",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest7",
+         "from": "28 days",
+         "to": "28 days"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The usual nest site is on the ground, about 1 metre or less from the breeding lake; sometimes it is on plants that have come up out of a lake. The nest is oval and about 23 centimetres across. The female does most of the building, heaping up plant material such as sticks and leaves.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: in Scotland the margin of a green island in some fairly large fresh-water loch is usually chosen.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are brown-green, speckled with a darker colour, and measure 76 by 47 millimetres. Both parents sit on them, the female for the most time.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "The eggs are sat on"
+       },
+       {
+        "label": "A chick fledges, after hatching",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "60–65",
+         "unit": "days",
+         "as": "about 60 to 65 days",
+         "on": [
+          "wp:Breeding/p4/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "As with other loons, taking flight does not come easily to it. It gets into the air by pattering along a stretch of water.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1899 book says its flight is said to be unusually rapid, and calls its cry loud and discordant.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In the south of its range breeding begins in April. In the north the bird waits for the thaw of spring, which brings enough water for taking off; usually it is there before the lake thaws.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Once the chicks are two weeks old, a family often moves from the pond where it nested to wetlands nearby. The trip is generally under 150 metres.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In Scotland",
+       "to": "In Scotland"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "a breeding-species in Sutherland",
+       "to": "a breeding-species in Sutherland"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE",
+       "FIN",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "very abundant on the lakes of Scandinavia",
+       "to": "Finland and Russia"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+       "on": [
+        "nest3"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "nest3",
+       "from": "it can be traced across Siberia",
+       "to": "it can be traced across Siberia"
+      },
+      "why": {
+       "id": "map8w",
+       "say": "the book says that in summer the bird can be traced across Siberia to the Pacific; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia",
+       "on": [
+        "nest3"
+       ]
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "range1",
+       "from": "the coasts of England",
+       "to": "the coasts of England"
+      },
+      "why": {
+       "id": "map5w",
+       "quote": "range1",
+       "from": "by far the rarest in winter",
+       "to": "annually visit"
+      }
+     },
+     {
+      "area": "JPN",
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "range3",
+       "from": "In winter it visits Japan",
+       "to": "In winter it visits Japan"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "as far south as the Channel",
+       "to": "occasionally in Wales"
+      },
+      "why": "two limits (“as far south as”, “westward to”), a channel and the mouth of a river; of Wales the book says only that grown birds are met with there occasionally"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "an exceptional visitor to the Færoes",
+       "to": "Black and Caspian Seas"
+      },
+      "why": "the book calls the bird an exceptional visitor to the Færoes, a straggler there; the Continent is a mainland that no area of the map’s set is named for, and the three seas are a limit (“down to”)"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "to the southward of the German side of the Baltic",
+       "to": "to the southward of the German side of the Baltic"
+      },
+      "why": "the book has the bird breed there, though rarely, but the words give only a direction from a stretch of coast (“to the southward of”) and do not say how far it reaches: no area of the map’s set is named in them but Germany, and that only for its side of a sea"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest3",
+       "from": "by way of Kolguev and the south island of Novaya Zemlya",
+       "to": "by way of Kolguev and the south island of Novaya Zemlya"
+      },
+      "why": "two islands by which the book traces the bird eastward (“by way of”); no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "Inverness-shire, Perthshire, Ross and Argyll",
+       "to": "Rousay in the Orkneys"
+      },
+      "why": "counties and groups of islands; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each area is filled whole, though the book speaks of counties, lakes and coasts. For the book’s “Russia” its part in Europe is drawn, since the book names Siberia apart. For its “Scandinavia” Norway (its main part) and Sweden are filled, and for its “Siberia” Russia in Asia: both by rulings of the map’s owner. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "nest1",
+     "range1",
+     "nest3",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia” (the third line below). For winter, the book’s “the Continent” down to three seas (the last line below) fills nothing. Alaska is left plain: the first line below names only one peninsula of it. Beyond the lands in the legend, no part of northern Europe is drawn. Of the winter coasts in the second line only Japan is drawn; England is filled for the book’s words.",
+    "of": [
+     "map1",
+     "map3",
+     "map5",
+     "map6",
+     "nd2",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "map8"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range is large: the north of Europe, Asia, and in Alaska the Seward Peninsula.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "When not breeding it moves, in general, southward and towards sea that is free of ice. Its usual winter coasts are those of the Atlantic’s north-east and of the Pacific, both east and west; Japan’s coasts are among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book calls it very abundant in summer on the lakes of Scandinavia, Finland and Russia, and traces it across Siberia to the Pacific.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In winter, it says, the bird is met with on the coasts and inland waters of the Continent, down to the Mediterranean, Black and Caspian Seas.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its population is large and its range wide. Its numbers are falling, but the fall does not seem to be fast.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Breeding lakes that turn acid, or are polluted with heavy metals, possibly threaten it. Oil pollution can easily harm it, above all near fishing grounds, and fishing nets are a cause of deaths as well. It is also sensitive to wind farms close to the coast.",
+      "on": [
+       "wp:Threats/p1/s1",
+       "wp:Threats/p1/s2",
+       "wp:Threats/p1/s3",
+       "wp:Threats/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In the United States a law of 1918, named Migratory Bird Treaty Act, protects it. In Europe and Africa an agreement on conserving the migratory waterbirds of Africa and Eurasia does.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "A study in Scotland concluded that one pair usually gets a chick fledged 25% of the time in a year, on average. Building rafts for the birds to nest on can raise that.",
+      "on": [
+       "wp:Breeding/p5/s6",
+       "wp:Breeding/p5/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Although this bird feeds mainly on fish, a lake that holds fish more densely usually gives a pair a smaller chance of fledging a chick.",
+      "on": [
+       "wp:Breeding/p5/s8"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Two things might explain it. Fewer fish leave more water insects, which chicks can eat instead; and where fish are many, so are northern pike, which prey on small chicks.",
+      "on": [
+       "wp:Breeding/p5/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A sitting bird turns its eggs, and not by the clock: the gap between two turnings can be as short as one minute or as long as about six hours.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article has it as the black-throated loon; its other names there are the black-throated diver and the Arctic loon. An 1899 book heads its account “The Black-throated Diver”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 under the name Colymbus arcticus. An 1899 book prints that name under its heading.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Gavia, which is Latin for “sea mew”. The second word of its scientific name, arctica, means “northern” or “Arctic”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s5",
+       "wp:Taxonomy_and_etymology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It used to be counted as one species with the Pacific loon of North America. In 1985 the American Ornithologists’ Union split the two.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p3/s2",
+       "wp:Taxonomy_and_etymology/p3/s4",
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male’s song, a wail, a croak heard at night, a call of alarm and the call in flight are written out in the article.",
+   "on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the written-out calls stand in quotation marks as another work’s words (the first three sentences cite a work this site links and never copies); no line rests on them and no word of them is shown. The 1899 book’s cry stands instead"
+  },
+  {
+   "say": "An 1899 book names several lochs of Inverness-shire, Perthshire, Ross and Argyll, and many in the Outer Hebrides, as congenial summer quarters.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "cut for length; the book’s words stand in “About this map” among the places not drawn"
+  },
+  {
+   "say": "An 1899 book: in the Petchora district two men found a large floating nest, partly held up by water plants.",
+   "on": [
+    "nest5"
+   ],
+   "why": "cut for length; the article’s line already has nests on plants standing in the water"
+  },
+  {
+   "say": "An 1899 book has the eggs laid in May, coloured from olive-brown to russet-brown with sparse spots of black or umber, and measuring 3·25 by 2·15 inches.",
+   "on": [
+    "nest4"
+   ],
+   "why": "cut for length; the article’s colour and size of the egg stand on the face, and a measure in inches may stand only in the book’s own words"
+  },
+  {
+   "say": "An 1899 book speaks of “the 2 eggs”.",
+   "on": [
+    "nest4"
+   ],
+   "why": "agrees with the article’s clutch, which stands as the figure; cut for length"
+  },
+  {
+   "say": "An 1899 book says its food consists chiefly of fish.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article says the same; the passage is used for the flight and the cry"
+  },
+  {
+   "say": "An 1899 book gives the wing as 11·75 inches (29.8 cm) and describes the adult in summer: ash-grey crown and hind-neck, purplish-black chin and throat, black bill, red irides.",
+   "on": [
+    "number2",
+    "size1"
+   ],
+   "why": "the folded wing beside the spread wings would confuse; the article’s lines on the look say much the same"
+  },
+  {
+   "say": "An 1899 book: the birds got on the coasts of England generally prove to be immature, and adults are sometimes met with as far south as the Channel.",
+   "on": [
+    "range1"
+   ],
+   "why": "a note on Britain in the 1890s; the book’s England is on the map"
+  },
+  {
+   "say": "Each time a chick is fed it gets a single piece of prey; for older chicks eels and salmonids are important food.",
+   "on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p3/s5",
+    "wp:Feeding/p3/s6",
+    "wp:Feeding/p3/s7"
+   ],
+   "why": "cut for length; “salmonids” would need explaining, and no source in hand explains it"
+  },
+  {
+   "say": "It usually looks for food alone or in a pair, and rarely in a group with birds of several species.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "cut for length; Behaviour keeps the take-off, the thaw and the family’s move"
+  },
+  {
+   "say": "Older chicks usually swim along with both parents, a few metres behind; while the chicks are small a parent looks for food away from the nest and comes back with each catch.",
+   "on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Whether a nest hatches at least one chick changes much from year to year, between less than 30% and more than 90%; with two eggs the average is about 50%, with one egg about 60%.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "two hedged ends and two averages need more words than a ruler’s rows hold, and the term needs explaining; the fun fact on fish and the study from Scotland tell of breeding success instead"
+  },
+  {
+   "say": "Most nests that fail are lost to predators or to flooding; mammals (pine martens and red foxes among them) are likely behind about 40% of lost clutches, and hooded crows take eggs too.",
+   "on": [
+    "wp:lead/p3/s10",
+    "wp:Breeding/p5/s3",
+    "wp:Predators_and_parasites/p1/s2",
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "cut for length; Conservation tells the threats that come from people"
+  },
+  {
+   "say": "As a rule a single chick lives to fledge; the other dies within its first week.",
+   "on": [
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "a sad fact told for no further use on a page for children of ten"
+  },
+  {
+   "say": "Each year one adult in ten dies.",
+   "on": [
+    "wp:Threats/p1/s5"
+   ],
+   "why": "a bare rate; the sentence does not say what it is measured against"
+  },
+  {
+   "say": "A nest site often serves again the next year; some pairs that lose their eggs early lay again.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Chicks reach breeding age at two or three years old.",
+   "on": [
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "cut for length; the ruler keeps the days to fledging from the same sentence"
+  },
+  {
+   "say": "In 1897 Joel Asaph Allen proposed the genus Gavia for it, and the American Ornithologists’ Union took that up in 1899; Pliny the Elder had used the word.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s4",
+    "wp:Taxonomy_and_etymology/p1/s5"
+   ],
+   "why": "cut for length; Its names keeps what the two words mean"
+  },
+  {
+   "say": "The green-throated subspecies was described as a species of its own in 1918 and made a subspecies in 1919; its name is Latin for “green-throated”.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s7",
+    "wp:Taxonomy_and_etymology/p3/s1"
+   ],
+   "why": "cut for length; the green throat itself stands under Size and look"
+  },
+  {
+   "say": "How the loons are related is debated: one study of DNA places this bird apart from three other loons (Pacific, common and yellow-billed); by the older view it parted from the Pacific loon some 6.5 million years back.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Taxonomy_and_etymology/p3/s5",
+    "wp:Taxonomy_and_etymology/p3/s7"
+   ],
+   "why": "needs “sister species” and “clade” explained; not for a child of ten"
+  },
+  {
+   "say": "A worm, a nematode, sometimes lives in it as a parasite.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "a name and a disease, nothing a child would repeat"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 1.2 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span of 100 to 130 cm, which stands on the face; two sources that agree are not both shown"
+  },
+  {
+   "say": "Before mating the female swims near the shore with her neck hunched and lies down on it; afterwards, as a rule, she begins building the nest.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "not for this page"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The status: Wikidata’s item has the status “least concern” and names no source for it, so the page shows no status and says so in the status’s place. Two sentences of the article speak of the IUCN’s rating; both are named in status_read and the page states no status from them. The line on falling numbers rests on one of them and on the sentence after it.",
+  "The calls: the three sentences on the voice write the song and the calls out in quotation marks and cite the Handbook of the Birds of the World Alive, a work this site links and never copies; the sentence on the flight call and the one on the single-note sound at mating write a call out in quotation marks too. By the builder’s note such words are another work’s own: no line rests on these five sentences and no word of them is shown. The voice on the page is the 1899 book’s (“loud and discordant”). The take-off sentence sets one word in quotation marks; the line rests on the sentence and does not show that word.",
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: diving is taken as what the bird is known for (the card and the book call it a diver, and the article gives the dives in numbers). The black throat, which gave it its name, stands under Size and look.",
+  "The depth of a dive: the article gives 5 metres as the greatest depth twice, once with “no deeper than” and once with “no more than”. A figure of its own was not made of it: in the second wording the generator reads “more than” as the hedge “over”, which would say the opposite. The first line of the lead says “5 metres at most”.",
+  "Seconds and dives a minute: the build has no unit for seconds or for dives per minute, so the two dive times stand in the note under the ruler and the rate in a line (a request is written).",
+  "The length: Wikipedia’s opening says about 70 cm, its Description 58 to 73 cm; the 1899 book about 27 inches (68.6 cm). The span stands on the face, the book’s figure behind the “i”.",
+  "The wingspan: Wikipedia’s 100 to 130 cm stands alone. Wikidata’s 1.2 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 120.",
+  "The clutch: the opening has two as the usual clutch and one or three as rare; the Breeding section calls one or three very rare; the 1899 book speaks of the 2 eggs. The Breeding section’s words stand as the figure.",
+  "Days on the eggs: Wikipedia 27 to 29, the 1899 book 28 (it names W. Evans for it). Both are shown.",
+  "The egg’s colour: the article has brown-green eggs, speckled darker, the 1899 book olive- to russet-brown with sparse spots of black or umber. The article’s stands on the face, the book’s among the candidates.",
+  "The nest: the article has it usually on the ground close to the lake and sometimes on plants standing in the water; the 1899 book has the margin of a green island in Scotland (shown) and one floating nest on the Petchora (among the candidates). The card prints “ground”.",
+  "The look: the article describes the breeding plumage of the nominate subspecies. The page says “one subspecies” and tells the other by its green throat patch; no source in hand explains “nominate”.",
+  "Winter habitat: the article says the bird is sometimes found inland and gives two seas as its examples. The page leaves that out: a sea is not inland, and the 1899 book’s “coasts and inland waters of the Continent down to” three seas shows what is probably meant.",
+  "The study from Scotland: the sentence gives 25% as how often, in a year and on average, one pair usually gets a chick fledged. The page keeps both hedges and the figure as they stand; what exactly was averaged the sentence does not say.",
+  "The map, the book’s fills: Scotland as “Breeds” (the book has it breeding in Sutherland and scattered over the counties of the north and west); England as “Winters” (by far the rarest in winter of three species that visit its coasts every year: by the ruling of 7 Dec 2026 rare is not a straggler); Finland and Russia in Europe as “Breeds”; Japan as “Winters”. Russia is drawn as its part in Europe because the book names Siberia by itself right after it (the guide: the main part where the book names the far part by itself; ruling 1 of 7 Dec 2026: a European land as its main part).",
+  "The map, Scandinavia and Siberia: by the table of 7 Dec 2026 “Scandinavia” is drawn as Norway’s main part and Sweden and “Siberia” as Russia in Asia. Both fills were tried once (round 601). The second reader, who is given the rule of names and not that ruling, read the two areas for Scandinavia false and doubted Russia in Asia for Siberia. Both fills were taken out: the book’s words are listed as not drawn, the line under the map says that they fill nothing, and the third line of Range tells them. No sentence of the article names Norway or Russia as a place of the bird, and Sweden stands only in the sentence on the type locality, so nothing fills them; the map shows less than the page’s words say (ruling B of 7 Dec 2026).",
+  "The map, not drawn from the book: Wales (adults occasionally, at the end of a list of limits), the Færoes (an exceptional visitor), the Continent down to three seas in winter (a mainland without a name of the set, and a limit: words of the kind of the table’s “Asia down to the Himalayas”, not drawn, and said in the lines under the map and in the small line under the third line of Range), the country south of the German side of the Baltic (a direction from a coast; the book calls the bird decidedly rare there as a breeder, which by itself would not keep a land plain), Scandinavia and Siberia (see above), Kolguev and Novaya Zemlya (islands on the way), and the Scottish counties and islands (no area has their names).",
+  "The map, Alaska: the article names one peninsula of Alaska, the Seward Peninsula, as a breeding place. The set has no such area. By the answer of 7 Dec 2026 on a part that the set lacks, a small part may be left unfilled with the line under the map saying which: Alaska is left plain and the line under the map names the peninsula. The other way, filling Alaska whole by the clause “part”, would colour the whole state for one peninsula.",
+  "The map, northern Europe and Asia: the article’s breeding sentence names northern Europe and Asia. Neither is filled from it: Asia is a continent, which the guide fills only where a book names it and which would colour India and Arabia as breeding lands; the set’s region called Northern Europe holds Iceland, Ireland, the Faroe Islands and England, of which no source says the bird breeds there, and the sentence’s words are a part of a continent told by a direction. The line under the map says that no other part of either is drawn.",
+  "The map, lands named in passing: Sweden (where Linnaeus placed the type), the United States, Europe and Africa (laws and agreements) and Scotland in the sentence on a study (already filled from the book) add nothing to the map.",
+  "Food pictures: none. The build holds no picture of a fish, the main food, and no other picture stands for it; showing a beetle and a shrimp for the foods taken only sometimes would mislead.",
+  "The card prints a wingspan of 120 and the continents Europe and Asia; a page shows nothing of the card but the nest.",
+  "Not used from Wikidata: the status (no source), the range map image (a file of someone else’s, and without a source of its own) and the wingspan (see above).",
+  "Length: 59 statements and about 1,370 words on the face, above the guide’s aim. The legend with its places, the lines of the map, three rulers and the fixed lines of the status take a large share, and the lines on the dive, the nest and the threats are long. The cuts made for length are among the candidates.",
+  "The fills that a row of the table of 7 Dec 2026 carries stand again, each with a ground line that names the ruling: Norway (main part) and Sweden for the book’s “Scandinavia” (Breeds), Russia in Asia for its “Siberia” (Lives: the book traces the bird across it in summer and does not say that it nests there). The fun fact on the case in the British Museum and the small line on the length of the dives went out to keep the page at 60 statements."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s11",
+   "why": "it tells how the IUCN rates the bird; Wikidata gives no status with a reference, so the page states none"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "it tells of the IUCN’s listing; Wikidata gives no status with a reference, so the page states none, and only the falling numbers are told from it"
+  }
+ ]
+}

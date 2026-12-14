@@ -1,0 +1,590 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Icterus gularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "No oriole in its genus, Icterus, is larger than this one.",
+   "key_sha256": "a63bf7f44530a27f045af21e8ea77c4105e8b9ce1734111b15e333298f1754bf",
+   "note": "'this is the […]' carries 'No oriole in its genus, Icterus, is larger than this one.'",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: 25 cm",
+   "key_sha256": "c09c270e2c8ebeb30f8e3bcc28fd4b7677fa5dc045ffde76696380944b3497bd",
+   "note": "'At 25 cm […])' gives the same number and unit, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "wt",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: 56 g",
+   "key_sha256": "6072beb5c3ed0b4d413d3c31131a5f31d378bbe4de73ce0fbb1931fd28fd3810",
+   "note": "'56 g (2.0 oz)' gives the same number and unit, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It belongs to the New World orioles.",
+   "key_sha256": "2d673ba290e95d4b94c7cb5a2da74faa0940e9b4b750f77dcf54a76b095a9aee",
+   "note": "'The Altamira oriole […].'",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its throat, its back and its long tail are black.",
+   "key_sha256": "02f37e2c27bce12b4082e90c5473b454629142ef32f45f033e6972fe9b7bdd4d",
+   "note": "'a black mandible […]'. The line leaves out the mandible, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Underneath it is orange or yellowish-orange, almost all over.",
+   "key_sha256": "f1a281624f44471e06e6197e49b56cf3f394e444d841d15564a0c2605aa5ea49",
+   "note": "'The underside is […]'. The hedge 'almost' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The wings are black as well, but the flight feathers are edged with white. When a wing is folded, the edges show as one white bar and white spots.",
+   "key_sha256": "39e124e81efed646d2b14bcba65b82cfe521b67fe63c95925f52fd9970aa88ec",
+   "note": "'Wings are black […]' and 'These form a […].'",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Some of its wing feathers form orange epaulets (shoulder patches).",
+   "key_sha256": "8baa4a39cac736807cc60cfe664755e1e191112e3d260296096de434c4188ace",
+   "note": "'The secondary coverts […]'. The secondary coverts are wing feathers, so 'some of its wing feathers' is a plainer wording.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A male and a female look alike: both have elaborate colours and patterns.",
+   "key_sha256": "4e3077ffdff17f14c095d3d96b088ed3ded7e9f33a5de5349357f743b96a0027",
+   "note": "'the species is […]' carries 'look alike'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look4",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Young birds are, in general, dull yellow on the head and the body, with an olive back.",
+   "key_sha256": "f0df3ee34a3175edd016f02ab8cedc2ad18111a3353b5e23b3bd089c2a0cad80",
+   "note": "'In general, immature […]'. The hedge 'in general' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In its first year a bird looks much like a grown one, but its back is olive instead of black, and its tail yellow-olive.",
+   "key_sha256": "1d5d88384fd5c599e86e2268a7c6ac9340a01b9430aa506fb51855ae19956b44",
+   "note": "Grounds: 'similar to the […]'. The line says just this.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives where the land is semi-arid (rather dry) and trees stand scattered, and in open woodland along rivers.",
+   "key_sha256": "6285834b5fab142460a6ca92c76c02cce52ff8b8feec64da47decc23350f4259",
+   "note": "Grounds: 'semi-arid areas […]'. 'Along rivers' is a plain wording of riparian.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Open woodland is where it nests.",
+   "key_sha256": "bb6f98e16ec8d00724a787592cb0565330b5cff3d53c841ae62e967f15bfef98",
+   "note": "Grounds: 'The bird nests […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Grasshoppers and crickets are on its menu too, and fruit: figs, hackberries and small fruits.",
+   "key_sha256": "fca0d9076ce4c4f3ecfd6d1c704321e56765985992256f8fdc218ef91c5d0ee8",
+   "note": "Grounds: 'fruit (small fruits […]'. Leaving out caterpillars is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is a gleaner: it searches a tree for food from the top to the bottom, close to the ground.",
+   "key_sha256": "1b0d8e268c80c4b09675995f1fd6a180e19a63076aad814f875f1ba21dc8576a",
+   "note": "Grounds: 'a forage gleaner […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "High in trees is where it looks for food; sometimes it searches the undergrowth.",
+   "key_sha256": "dcbd7b03a4a29965017d02ed142194b2066e271532cc1c73de014a1a445ed908",
+   "note": "Grounds: 'forages high in […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "b4cdfff2bf4eefcf9d0dbf539dceecc9afbf729c9c442f9616d86a6e002361f4",
+   "note": "Grounds: '4–6 eggs […]'. The number and span match, and the eggs laid are fairly named the clutch.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nest is a woven pouch, and a very long one. It is fixed at the tip of a level branch of a tree.",
+   "key_sha256": "dac50fac39b88c847b12576e3242149126b36dc4b6086c5ff2130c57cc4e7c23",
+   "note": "Grounds: 'a very long […]'. Leaving out the telephone wires is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It has a lining of feathers and is made of weeds, grass, moss, strips of bark and palm fibres.",
+   "key_sha256": "e6b40c5d8e614ed9adc4fccac2c4c23f2894c1475704016efde11dc55da7feac",
+   "note": "Grounds: 'made of moss […]'. All the materials match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The nestlings that hatch from the eggs are fed and looked after by both parents.",
+   "key_sha256": "d260977b055221f2842bc90badbd1d261a085f9e0a0e54487dfe8fd941d81f99",
+   "note": "Grounds: 'nestlings are fed […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In Texas it breeds between late April and late July.",
+   "key_sha256": "19564e9e18f7166326025951c18a155c4c8bf428125d99e523b157a593634f08",
+   "note": "The grounds say: \"In Texas, their […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is not a bird known to guard a territory, and little aggression has been seen from it in the breeding season.",
+   "key_sha256": "e1c13dacf9053f70440366c9b00ce876a7fcfdbb0f7f94544577729687577458",
+   "note": "The grounds say: \"Little aggression has […].\" The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its song is a string of clear, musical whistles, sung slowly.",
+   "key_sha256": "15b8039d33aea2095ac0877ea83882cd348bfa3571cf67e946a83e79c1e21504",
+   "note": "The grounds say: \"a series of […].\"",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its calls sound different: a rasping chatter, harsh whistles and a nasal sound.",
+   "key_sha256": "e1e244c79ef1cb35e81192c8230723f09d308726fc927a5fbbe620ce80f681f2",
+   "note": "\"In contrast\" carries \"sound different\". The source's \"harsh whistles, rasping […] 'ike's\" is given in plainer words.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "bd96e7b5c0b46755b6c21e96f81bab3e5eb3274f08978ef2903218e500124250",
+   "note": "Wikidata gives the diel cycle as diurnality, with a stated source.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Mexico, Central America and Texas are each filled whole, though the sentences name only a part of each: Mexico’s Gulf Coast, the north of Central America and the south of Texas.",
+   "key_sha256": "2e3da64cf68b809b34f18932bbe7055ff83d9a8ebc3e922cafa74732cb091832",
+   "note": "The legend fills Mexico, Central America and Texas for the part-names \"Mexican Gulf Coast\", \"northern Central America\" and \"southern Texas\". T13 shows Central America filled with all its lands, and T12 allows a land to be filled whole for a named part. The line describes the map as it is drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives in the subtropical lowlands of Mexico’s Gulf Coast and of the north of Central America, inland, and on the Pacific coast.",
+   "key_sha256": "398c1331050efe2fc88fddf8b3958af3c66367035761785f19853d1be541118e",
+   "note": "The line follows \"widespread in subtropical […]\" without adding anything.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It stays put all year: the bird is a permanent resident.",
+   "key_sha256": "e910f1b057b6aed0bfa014164211d150cf7d5c7f149e20e4dcc63bd17326c148",
+   "note": "The grounds say: \"These birds are […].\"",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It was 1939 before it spread into the south of Texas.",
+   "key_sha256": "22da63ff5e2071874c889657e00b0929c07ccee58114a71ac660e9eacbb79bb6",
+   "note": "The grounds say: \"spread to southern […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It is a widespread bird in the lowlands where it lives.",
+   "key_sha256": "b4b2e1e9b68c06c34468ecd2021677ad78326a77b4a7c96270e91878dc829524",
+   "note": "The grounds say: \"The bird is […] line keeps \"widespread\" and \"lowlands\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Sometimes a nest is fixed to telephone wires instead of a branch.",
+   "key_sha256": "405a7548fe8efbee8fb31ca7a6406e23255f12d0113c9a32d51e5dbda67ad7ec",
+   "note": "The grounds say the nest is attached to the […]\". The line keeps \"sometimes\", and \"instead of a branch\" adds nothing new.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It nests alone. On average, a quarter of a kilometre lies between one nest and the next.",
+   "key_sha256": "95d7026329bdc4ffff054d53a300bc1bc443afbc0fd54d42356343bc67efe050",
+   "note": "The grounds say \"a solitary nester ... with an average […]\". The line keeps the average and the figure.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Nobody knows how long the nest takes to build. Even its builder is only assumed: the female.",
+   "key_sha256": "d56973716736025f7f3d5da81cfcbf7243fa825ed6a8bf823ade7d700e03c11f",
+   "note": "The grounds say the nest \"is […]\". The line keeps both the hedge and the unknown.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Altamira oriole”, the revision of 15 November 2026: no sentence gives one, and nothing else the article shows does. Wikidata, item Q1300686 (revision 2565301546): no wingspan.",
+   "key_sha256": "7fea1c05504b186a38fe208a1790386c3f310e2c3a14f7668d90caeab386d1be",
+   "note": "The article gives only 25 cm and 56 g, and no wingspan appears in its sentences, box or captions. The Wikidata statements listed hold no P2050 (wingspan)."
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Altamira oriole”, the revision of 15 November 2026: no sentence names a threat or says how the bird’s numbers change. Wikidata, item Q1300686 (revision 2565301546): no statement of the kind.",
+   "key_sha256": "6ade778a8c9c2846c44228799bb3dd4b1aba6741ddde8d27f8dd7d1f028e3358",
+   "note": "No sentence, list, caption or box row names a threat or a rise or fall in numbers. The box's \"Least Concern (IUCN 3.1)\" is a status, not a threat or a trend, and Wikidata has only P141 of that kind."
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Insects and berries are its main food; a beetle stands for “insects”. Caterpillars are among the insects it eats.",
+   "key_sha256": "e77ba5659787e7d305214e6e6e388e30357bd715db312d1a6a97eab888fd99aa",
+   "note": "\"They mainly eat […]\" carries the main food. The beetle picture is held as a stand-in, which the line says. \"insects, such as ... caterpillars\" carries the caterpillars.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Each land is filled whole for a part that a sentence names: Mexico for its Gulf Coast, Central America for its north, Texas for its south. The Pacific coast and the inland country of the first line below have no fill of their own.",
+   "key_sha256": "f4723f20cab501a7975793e8d85e95aaa178851cc1e838e58c6008ab3f521849",
+   "note": "The map lists Lives: Mexico, Central America, Texas, each filled whole for a part a sentence names (\"Mexican Gulf Coast\", \"northern Central America\", \"southern Texas\"). T12 allows this and asks the line to say which, as it does. T13 shows the Central America area also holds Mexico, which is filled anyway for the Gulf Coast. The Pacific coast […] get no fill of their own.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexican Gulf Coast”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e4d32c59ed995b056b183b64bb608946f4b6889274955aa120f4f8ae97eab612",
+   "note": "\"widespread in subtropical […]\" says the bird lives in a part of Mexico. Filling the land whole for a named part is allowed by T12 and T5.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4fa2e920a9790e2006aff1f2e8071c12e97785b63ddc6816a54e65ddefca3e1b",
+   "note": "\"widespread in ... northern Central America\" says the bird lives in a part of Central America, filled whole per T12. I judged by the T2 entry (the seven lands Belize to Panama) as asked, noting that it is not the owner's ruling.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "195dfc6d61fb75ff365dfe713b04a59c105441a395919c10d37168cf7b035303",
+   "note": "\"They have since […]\" gives Texas as a place where the bird now is, not a limit or a straggler. Filling Texas whole for its southern part is allowed by T12.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The largest oriole of its genus",
+   "key_sha256": "b7e192f2a99d8384df091c9fd0769e76660113e3d988daa33cc0415692d8a165",
+   "note": "The grounds say \"this is the […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "00bbc3e4d0da6f9a4d92a62258483e534d9050a4e970f08bd1c7fa8c42ac7d98",
+   "note": "Every line under the title describes plumage or appearance, from black throat and back to the olive back of first-year birds. Each is carried by its sentence, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p4/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs laid",
+   "key_sha256": "22d4eb60fc382f559b003f9ff8f00398fc0848be83c0a6f60f4b21090f21a6ac",
+   "note": "The row name fits the figure \"4–6 eggs\", which rests on \"4–6 eggs […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Icterus gularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\". The words before it name the nest as the card gives it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}
