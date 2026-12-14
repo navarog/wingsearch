@@ -127,6 +127,7 @@ export type PlateNote =
   | { kind: 'race-not-told', name: string }
   | { kind: 'name-tie-book-other-file', name: string, book: string, older?: string }
   | { kind: 'age-from-plumage', age: 'young' }
+  | { kind: 'name-word-unsure', word: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -461,6 +462,15 @@ export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('The plate letters t
  */
 export const NOTE_AGE_FROM_PLUMAGE =
   phrase('The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.')
+/**
+ * A lettered name of which one word was not read for certain (answered on 14 December 2026): the
+ * print letters two words under the bird, the first of which is the first word of the card's
+ * scientific name. A credit gives no name that was not read for certain, so the sentence gives
+ * the word that was read, says that a second word stands there and that it is not the second word
+ * of the card's name, and says what ties the plate: its own page gives it the card's name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_WORD_UNSURE = phrase('The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -520,6 +530,7 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     // eslint-disable-next-line max-len
     case 'name-tie-book-other-file': return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book } }
     case 'age-from-plumage': return { text: NOTE_AGE_FROM_PLUMAGE }
+    case 'name-word-unsure': return { text: NOTE_NAME_WORD_UNSURE, place: '{word}', fill: note.word }
     default: return null
   }
 }

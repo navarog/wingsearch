@@ -28,7 +28,7 @@ import {
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
-  NOTE_AGE_FROM_PLUMAGE,
+  NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -1013,6 +1013,30 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind for a lettered name of which one word was not read for certain (answered on 14 December 2026).
+      describe('a lettered name of which one word was not read for certain', () => {
+        const unsure: PlateNote = { kind: 'name-word-unsure', word: 'Psophodes' }
+        const told = 'The plate letters this bird Psophodes and a second word, which could not be read for certain and is not the '
+          + 'second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'
+
+        it('gives the word that was read and says that a second word stands there, which it does not give', () => {
+          expect(groundFacts(noted(unsure), english)).toEqual([told])
+          // The sentence has one place, for the word that was read, and no place for another word.
+          expect(NOTE_NAME_WORD_UNSURE.match(/\{\w+\}/g)).toEqual(['{word}'])
+        })
+
+        it('puts the word where a language\'s own sentence has its place', () => {
+          const german = 'Unter dem Vogel steht {word} und ein zweites Wort, das nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(unsure), words => words === NOTE_NAME_WORD_UNSURE ? german : words))
+            .toEqual(['Unter dem Vogel steht Psophodes und ein zweites Wort, das nicht sicher gelesen wurde.'])
+        })
+
+        it('is the English sentence where a translation has lost the place of the word', () => {
+          const lost = 'Unter dem Vogel stehen zwei Wörter.'
+          expect(groundFacts(noted(unsure), words => words === NOTE_NAME_WORD_UNSURE ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1211,7 +1235,7 @@ describe('historical plates', () => {
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
           'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
-          'name-tie-book-other-file', 'age-from-plumage']
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

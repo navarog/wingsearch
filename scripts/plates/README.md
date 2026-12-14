@@ -2754,6 +2754,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `race-not-told` | the card's bird is a race, the print letters the species alone, and nothing that was read says which race it shows | the name the print letters as each of two readings gives it, and nothing else | "The print letters the species alone, …, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.", with the name of the species |
 | `name-tie-book-other-file` | a leaf of a book that letters a name that is no name of its card; its own book gives the bird another name, and the page of another file of Wikimedia Commons gives that name as an older name of the bird it names by the card's scientific name | the lettered name as each of two readers read it, the words of a text of the plate's own book that hold the book's name, and the two fields of the other file's page, quoted | "The plate letters this bird …, and its own book names it …. The page of another file of Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card's scientific name; the tie rests on that one page."; where that page spells the book's name with one letter more or less at its end, the sentence gives the page's spelling too |
 | `age-from-plumage` | it shows a young bird and not the adult, and neither the print's lettering nor the plate's own page has a word of an age | the age (`young`), the print's lettering as each of two readers read it, alike, and the words of the plate's own page that name the bird, quoted | "The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so." |
+| `name-word-unsure` | the print letters a name of two words under the bird: the first is the first word of the card's scientific name, and the second was not read for certain and is not the second word of the card's name | the word that was read, as the card's name writes it, that word as each of two readers read it, alike, and the words of the plate's own page that give the card's scientific name, quoted as the record quotes them; the other word nowhere, in any spelling | "The plate letters this bird {word} and a second word, which could not be read for certain and is not the second word of this card's scientific name; the page of this plate gives it this card's scientific name." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2847,6 +2848,37 @@ readings differ, where the record does not quote that lettering as read on the p
 quoted words do not name the card's bird, and where the age is no word of the list. That the
 plumage is a young bird's stays a judgement of whoever looked at the plate, written down in the
 note; the record has no field `shows` for it.
+
+**`name-word-unsure`: a lettered name of which one word was not read for certain.**
+
+```json
+"read": { "name": [{ "field": "Flickr tags", "words": "<the page's words that give the card's scientific name>" },
+                    { "on": "plate", "words": "<the one word that was read for certain>" }] },
+"notes": [{ "kind": "name-word-unsure", "word": "<that word, as the card's scientific name writes it>",
+            "readings": ["<the word, as the first reader read it>", "<the same, as the second read it>"],
+            "quotes": [{ "field": "Flickr tags", "words": "<the page's words that give the card's scientific name>" }] }]
+```
+
+A credit gives no name that was not read for certain, and says that one stands there (answered
+on 14 December 2026). This note is for a print that letters a name of two words under its bird,
+of which two readers, apart, read the first alike and the second with a doubt. The first is the
+first word of the card's scientific name: `word` gives it as the card writes it, and `readings`
+as each of the two read it on the print. The second is not the second word of the card's name,
+which both readers found whatever its doubted letter is, and **it is given nowhere**: the note
+holds no second word, in any spelling, and the record quotes the one word alone as read on the
+plate. What ties the plate to the card is its own page: `quotes` are words of that page, each
+with its field, that the record quotes under `read.name`, and a field that is no category gives
+the card's scientific name. The credit's one sentence gives the word that was read, says that a
+second word follows that could not be read for certain and is not the second word of the card's
+scientific name, and says that the page of the plate gives it that name. The import refuses the
+note where the word is not the first word of the card's scientific name, where the two readings
+of it differ or give another word, where `word`, a reading or what the record quotes as read on
+the plate holds a second word, where the record does not quote the word as read on the plate,
+where the quoted words are of another page, are not words the record quotes, or do not hold the
+card's scientific name in a field that is no category, and with anything else in it. It also
+refuses it beside a note on how a name is tied ("How a name is tied", below): such a note gives
+the lettered name, and this one gives none. That the second word is not the species word of the
+card's name stays a judgement of the two readings, written down by the note's kind.
 
 **`sex-not-told`: the sheet letters a male and a female, and nothing says which the picture shows.**
 

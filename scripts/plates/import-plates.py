@@ -96,7 +96,11 @@ sheet letters a male and a female, and nothing says which of the two the picture
 what the plate shows where nothing but the plumage tells it (answered on 12 December 2026): the
 plate shows a young bird, and neither the print's lettering nor the plate's own page has a word
 of an age ("age-from-plumage": the age, one word of AGES; the lettering as two readers read it
-alike; and the words of the page that name the bird). The words that a
+alike; and the words of the page that name the bird). And one kind is for a lettered name of
+which one word was not read for certain (answered on 14 December 2026): the print letters the
+first word of the card's scientific name and a second word that the note does not give, in
+any spelling ("name-word-unsure": the word that was read, as two readers read it alike, and
+the words of the plate's own page that give the card's scientific name). The words that a
 note quotes are words of a fetched page, and the check of the fetched files finds them there,
 like every quote.
 
@@ -1544,7 +1548,15 @@ AGES = ('young',)
 AGE_WORDS = ('adult', 'adults', 'ad', 'old', 'young', 'juvenile', 'juveniles', 'juvenal', 'juv', 'immature', 'imm', 'nestling', 'nestlings',
              'chick', 'chicks', 'fledgling', 'adulte', 'adultes', 'jeune', 'jeunes', 'vieux', 'adultus', 'adulta', 'juvenis', 'junior',
              'pullus', 'alt', 'altes', 'alter', 'jung', 'junges', 'junger', 'jong', 'oud')
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE)
+# A lettered name of which one word was not read for certain (answered on 14 December 2026). The print letters a name
+# of two words under the bird: the first is the first word of the card's scientific name, as two readings give it
+# alike, and the second was not read for certain and is not the second word of the card's name. A credit gives no
+# name that was not read for certain, so the note holds the word that was read ("word", as the card's name writes
+# it), the two readings of that word, and the words of the plate's own page that give the card's scientific name,
+# as the record quotes them. The word that was not read for certain is given nowhere: not in the note, in any
+# spelling, and not in what the record quotes as read on the plate.
+NAME_WORD_UNSURE = 'name-word-unsure'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED, RACE_NOT_TOLD, NAME_TIE_BOOK_OTHER_FILE, AGE_FROM_PLUMAGE, NAME_WORD_UNSURE)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -2265,6 +2277,71 @@ def age_from_plumage_problems(record, note, kinds):
     return found
 
 
+def name_word_unsure_problems(record, note, kinds):
+    """A note on a lettered name of which one word was not read for certain (NAME_WORD_UNSURE, answered on 14 December
+    2026). The print letters a name of two words: "word" is the first, which is the first word of the card's
+    scientific name, as the card writes it, and "readings" is that word as each of two readers read it, alike. The
+    second word was not read for certain and is given nowhere: the note holds no second word, in any spelling, and
+    the record quotes the one word alone as read on the plate ("read.name"). "quotes" are words of the plate's own
+    page, each with its field, as the record quotes them under "read.name": a field that is no category gives the
+    card's scientific name, which is what ties the plate to the card. A name that is tied in another way has a note
+    on how it is tied, which this note does not stand beside. That the second word is not the second word of the
+    card's name is what both readers found, whatever its doubted letter is; the note says so by its kind."""
+    kind, found = note['kind'], []
+    scientific = text(record.get('scientific'))
+    genus = scientific.split()[0] if scientific else ''
+    word = text(note.get('word'))
+    words_of = lambda words: re.findall(r'[^\W\d_]+', text(words))
+    named = [entry for entry in (record.get('read') or {}).get('name') or [] if isinstance(entry, dict)]
+    on_the_plate = [text(entry.get('words')) for entry in named if entry.get('on') == 'plate']
+    if len(words_of(word)) != 1:
+        found.append(f'"notes" ({kind}): "word", the one word of the lettered name that was read for certain: one word; the word that was '
+                     f'not read for certain is given nowhere, in a note either')
+    elif word != genus:
+        found.append(f'"notes" ({kind}): "word" is {word!r}, which is not {genus}, the first word of the card\'s scientific name '
+                     f'({scientific}): the note is for a lettered name whose first word is the first word of the card\'s name')
+    readings = note.get('readings')
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the word as each of two readers read it on the print: two readings')
+    elif any(len(words_of(reading)) != 1 for reading in readings):
+        found.append(f'"notes" ({kind}): a reading holds more than one word ({next(r for r in readings if len(words_of(r)) != 1)!r}): the note '
+                     f'gives the one word that was read for certain, and the word that was not is given nowhere, in any spelling')
+    elif lettered(readings[0]) != lettered(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings of the word differ ({readings[0]!r} and {readings[1]!r}): the note gives a word '
+                     f'that two readers read alike')
+    elif len(words_of(word)) == 1 and lettered(readings[0]) != lettered(word):
+        found.append(f'"notes" ({kind}): the two readings give {readings[0]!r}, which is not the word the note gives ({word!r})')
+    second = [words for words in on_the_plate if len(words_of(words)) != 1]
+    if second:
+        found.append(f'"notes" ({kind}): "read.name" quotes {second[0]!r} as read on the plate ("on": "plate"), which is more than one word: '
+                     f'the record quotes the one word that was read for certain, and the word that was not is given nowhere')
+    elif len(words_of(word)) == 1 and not any(lettered(words) == lettered(word) for words in on_the_plate):
+        found.append(f'"notes" ({kind}): "read.name" quotes no lettering of the plate ("on": "plate") that is the word the note gives '
+                     f'({word!r}): the word is one the record quotes as read on the plate')
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    if not unquoted:
+        quotes = note_quotes(note)
+        own = {(text(entry.get('field')), text(entry.get('words'))) for entry in named if text(entry.get('field')) and entry.get('on') != 'plate'}
+        if not all(text(quote.get('field')) and 'in' not in quote for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are of the plate\'s own page, each with its field ("field"), and of no other '
+                         f'page: the note says what the page of this plate gives')
+        elif not all((text(quote.get('field')), text(quote.get('words'))) in own for quote in quotes):
+            found.append(f'"notes" ({kind}): the words quoted are words the record quotes under "read.name", field for field and word for '
+                         f'word: the note rests on what the record quotes of the page')
+        elif not any(text(quote.get('field')) != CATEGORY_FIELD and holds_name(quote['words'], scientific) for quote in quotes):
+            found.append(f'"notes" ({kind}): no words quoted from a field of the plate\'s own page that is no category hold the card\'s '
+                         f'scientific name ({scientific}): the credit says that the page of this plate gives it that name')
+    beside = [other for other in NAME_TIES + (NAME_TIE_OLDER,) + NAME_TIES_BY_ANOTHER_PAGE + (NAME_TIE_BOOK_OTHER_FILE,) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says how a lettered name is tied: this note '
+                     f'gives no lettered name, because one of its words was not read for certain, and the two do not stand together')
+    if set(note) - {'kind', 'word', 'readings', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "word", "readings" and "quotes", and nothing else: the word that was not read for '
+                     f'certain is given nowhere, in any spelling')
+    return found
+
+
 def lettered_not_named_problems(record, note, kinds):
     """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
     December 2026).
@@ -2659,6 +2736,9 @@ def notes_problems(record):
         elif kind == MAKER_LETTERED_NOT_NAMED:
             # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
             found += lettered_not_named_problems(record, note, kinds)
+        elif kind == NAME_WORD_UNSURE:
+            # The one word of the lettered name that was read for certain, as two readings give it, and the page's words that give the card's name.
+            found += name_word_unsure_problems(record, note, kinds)
         elif kind == AGE_FROM_PLUMAGE:
             # The age that the plumage shows, the print's lettering as two readings give it, and the page's words that name the bird.
             found += age_from_plumage_problems(record, note, kinds)
@@ -2721,10 +2801,12 @@ def notes_credit(record):
     name that the page of another file ties gives the lettered name, the name the plate's own book gives the bird
     and, where that page spells the book's name with a last "i" against "ii", the page's spelling. A name that a list
     of names ties gives the list's spelling beside the lettered name, where the two differ by that letter. An age that
-    rests on the plumage alone gives the age."""
+    rests on the plumage alone gives the age. A lettered name of which one word was not read for certain gives the
+    word that was read, and nothing of the other."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
-             **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age'}
+             **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}, NAME_TIE_BOOK_OTHER_FILE: 'name', AGE_FROM_PLUMAGE: 'age',
+             NAME_WORD_UNSURE: 'word'}
     # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
     # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
     notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),

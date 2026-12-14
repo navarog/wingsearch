@@ -2176,6 +2176,23 @@ with words of a book,
 with words of the page that do not name the bird,
 with a feature of the plumage typed into it,
 and twice in a record.
+It runs the import on the kind for a lettered name of which one word was not read for certain,
+on the made-up leaf of a book:
+which passes with the word that was read in its credit,
+also with the word in small letters and with a category quoted beside the field,
+and is refused with a read word that is not the first word of the card's scientific name,
+with a second word given as the word,
+in a reading,
+in a field of its own or in what the record quotes as read on the plate,
+with two readings that differ or give another word,
+with one reading,
+with a word that the record does not quote as read on the plate,
+with words of the page that do not hold the card's scientific name or hold it in a category alone,
+with words that the record does not quote,
+with words of another page,
+with nothing quoted,
+beside a note on how a name is tied,
+and twice in a record.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -17073,6 +17090,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   where the age is no word of the list,
   and with anything else in it.
   Its sentence is a row of the translators' sheets that no language has translated (`NOTE_AGE_FROM_PLUMAGE` in `plates.service.ts`).
+  No plate came in with the kind itself.
+  **One more kind of 14 December 2026 is for a lettered name of which one word was not read for certain** (a credit gives no name that was not read for certain, and says that one stands there).
+  `name-word-unsure`:
+  the print letters a name of two words under the bird,
+  of which the first is the first word of the card's scientific name,
+  as two readings give it alike,
+  and the second was not read for certain and is not the second word of the card's name;
+  the note has the word that was read,
+  as the card's name writes it,
+  the two readings of that word,
+  and the words of the plate's own page that give the card's scientific name,
+  as the record quotes them under `read.name`;
+  the credit's sentence gives the word that was read,
+  says that a second word follows that could not be read for certain and is not the second word of the card's scientific name,
+  and says that the page of the plate gives it that name.
+  **The word that was not read for certain is given nowhere**: not in the note, in any spelling, and not in what the record quotes as read on the plate.
+  The import refuses the note where the word is not the first word of the card's scientific name,
+  where the two readings of it differ or give another word,
+  where the word,
+  a reading or what the record quotes as read on the plate holds a second word,
+  where the record does not quote the word as read on the plate,
+  where the quoted words are of another page,
+  are not words the record quotes or do not hold the card's scientific name in a field that is no category,
+  beside a note on how a name is tied,
+  and with anything else in it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_NAME_WORD_UNSURE` in `plates.service.ts`).
   No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
