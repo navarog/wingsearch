@@ -1,0 +1,13 @@
+{
+ "bird": "Loddigesia mirabilis",
+ "fills": [
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "northern Peru",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

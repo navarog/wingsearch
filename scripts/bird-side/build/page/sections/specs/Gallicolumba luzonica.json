@@ -1,0 +1,533 @@
+{
+ "bird": "Gallicolumba luzonica",
+ "slug": "luzon-bleeding-heart",
+ "name": "Luzon Bleeding-Heart",
+ "sources": {
+  "wikipedia": "Luzon_bleeding-heart",
+  "wikidata": "Q1049295"
+ },
+ "why": [
+  "The article is about one thing above all: the bright red mark on the chest that looks like blood and gives the bleeding-hearts their name. So the lead is that mark, with what sets this species apart from its relatives and how the two sexes differ in it.",
+  "The bird has no book and no picture, and its article is short (27 sentences). Home and food stand as one part, the voice stands with the behaviour, and each figure the sources give is drawn (the weight and a second clutch are Wikidata’s). No sentence says in which land the bird lives, so the Range has its lines and no map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bleeding heart",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the middle of its white chest this dove has a bright red patch: its “bleeding heart”.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Faint pink around it looks like blood stains that are fading.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other bleeding-heart shows the “blood” so strongly. A reddish tint runs on down its belly, which makes it look still more like a blood stain.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The red patch of the Mindanao bleeding-heart is larger, though.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male’s red patch tends to stand out more; a female’s is slightly duller.",
+      "on": [
+       "wp:Description_and_taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure, for a grown bird."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a ground dove of middle size. Its legs are long, its tail is short and its body is round.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s1",
+       "wp:Description_and_taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A male tends to be bigger than a female.",
+      "on": [
+       "wp:Description_and_taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its upper side is slate grey. But it shimmers: as the light changes, it can look bottle-green, royal blue or purple.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "It has black bands on its wings. The underside of the wings is buff or chestnut.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The throat is white, like the chest.",
+      "on": [
+       "wp:Description_and_taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Home and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is the forest: old forest that was never cleared (primary) or forest that has grown back (secondary).",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high above the sea it lives",
+        "stat": {
+         "id": "alt",
+         "fig": "1,400",
+         "unit": "m",
+         "as": "up to 1,400 meters",
+         "on": [
+          "wp:Conservation_status/p1/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "grubs"
+       }
+      }
+     ],
+     "tiles_note": "A curled maggot stands for “grubs”."
+    }
+   ],
+   "with": [
+    "food"
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually lay two eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In this it stands apart from the other bleeding-hearts: two eggs at a time is its usual number.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The months when it has been recorded to nest are May and June.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a shy, secretive bird, and very quiet.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It rarely leaves the ground, except when it nests.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "People describe its call as one sad coo, said over and over. The coo lasts 1 to 2 seconds, and it rises and falls.",
+      "on": [
+       "wp:Description_and_taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call2",
+      "say": "It has a display call too, of 5 and 3 notes, given in a gruff voice.",
+      "on": [
+       "wp:Description_and_taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in a handful of protected areas, among them Mount Makiling, the Quezon Protected Landscape and the Bulusan Volcano Natural Park.",
+      "on": [
+       "wp:Conservation_status/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised",
+       "stat": {
+        "id": "subsp",
+        "fig": "3",
+        "unit": "subspecies",
+        "as": "Three subspecies",
+        "on": [
+         "wp:Subspecies/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In captivity it is widely kept, and it is bred there too.",
+      "on": [
+       "wp:Conservation_status/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "How pure the captive birds are is not known: the subspecies may have been crossed with each other.",
+      "on": [
+       "wp:Conservation_status/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its habitat is being destroyed: by illegal logging, by mining, and by slash-and-burn clearing that turns it into farmland.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its numbers are going down.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is hunted for meat and for the pet trade. Its handsome plumage makes it a bird that is trapped heavily for the illegal trade in wildlife.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Conservation_status/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Often it is caught by accident too, in snares that hunters set for red junglefowl and rails.",
+      "on": [
+       "wp:Conservation_status/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A law of the Philippines, RA 9147, forbids anyone to hunt, catch or keep these doves.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Even in protected areas it is still poorly guarded from hunters and from the loss of habitat, and these threats go on.",
+      "on": [
+       "wp:Conservation_status/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An older name for it was paloma de punalada. That means ‘stabbed pigeon’.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Nowadays the shorter punalada is the more usual name.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Singapore Zoo sent 10 of these doves back in 2020. They were to be set free in the wild one day.",
+      "on": [
+       "wp:Conservation_status/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The place was unknown, and as late as 2024 there was no news of whether the plan went ahead.",
+      "on": [
+       "wp:Conservation_status/p4/s2",
+       "wp:Conservation_status/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also call it the bleeding-heart pigeon or the bleeding-heart dove. Another name is punay.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Bleeding-hearts get their name from the red patch they wear on the chest.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name is Gallicolumba luzonica. Gallicolumba is the genus it belongs to; it is a kind of ground dove.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Four more protected areas where it occurs, among them the Angat Watershed Forest Reserve and the Kalbario–Patapat Natural Park.",
+   "on": [
+    "wp:Conservation_status/p3/s1"
+   ],
+   "why": "a row of long names that a child cannot place; three stand in the Range. The other two of the four (a park in the Sierra Madre, a landscape of two mountains) have names of five words and more, which cannot be written without a run of five of the article’s words"
+  },
+  {
+   "say": "The coo lasts 1 to 2 seconds.",
+   "on": [
+    "wp:Description_and_taxonomy/p3/s1"
+   ],
+   "why": "not drawn as a figure: the build has no unit word for seconds; the line of the voice says it"
+  },
+  {
+   "say": "Singapore Zoo sent 10 birds back.",
+   "on": [
+    "wp:Conservation_status/p4/s2"
+   ],
+   "why": "not drawn as a figure: a fun fact is a line, and the ten stand in it"
+  },
+  {
+   "say": "The belly is white, or buff or chestnut.",
+   "on": [
+    "wp:Description_and_taxonomy/p1/s3",
+    "wp:Description_and_taxonomy/p1/s4"
+   ],
+   "why": "the two sentences do not agree on the belly’s colour, and a third gives it a reddish tint; the page shows only the tint, which belongs to the lead"
+  },
+  {
+   "say": "It is under threat from the loss of its habitat.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "said in full by the line on logging, mining and clearing, which rests on the fuller sentence"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nomap",
+   "what": "map",
+   "none": "a map. No sentence of the article says in which land the bird lives. Singapore is named only for its zoo, which sent birds back, and the Philippines only through a law that protects the bird.",
+   "looked": "Wikipedia, “Luzon bleeding-heart”, the revision of 11 September 2026: no sentence names a country, state, province or island of the map’s set as a place where the bird lives. One sentence names Singapore, for a zoo that sent ten birds back; one names a law of the Philippines. The islands of the three subspecies (Luzon, the Polillo Islands, Catanduanes) stand in a list, which this page does not cite, and none of them is an area of the set.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Luzon bleeding-heart”, the revision of 11 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q1049295, as it stood on 31 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Where the bird lives: no sentence of the article says it. The island is in the bird’s name, and the islands of the three subspecies stand in a list, which a page does not cite; Wikidata’s “endemic to: Philippines” names no source and may not be shown; the card’s own line about Luzon is the game’s. So the page has no map, and its lines name only three protected areas and a law of the Philippines. The map’s set has the Philippines as a country and no area for Luzon.",
+  "Singapore is the one area of the map’s set that the article names by its name, for a zoo that sent birds back: no place of the bird, not filled. The sentence on the law has the land’s adjective, not its name, and says nothing of where the bird is found: not filled either.",
+  "The belly: one sentence gives a reddish tint down the belly, one calls the belly white, one buff or chestnut. The page shows the first, in the lead, and names no other colour of the belly.",
+  "The opening sentence can be read to say that the whole genus is known as bleeding-hearts, or this species. The page says only what the name comes from, which holds either way.",
+  "The call: the sentence can be read to give 1 to 2 seconds to one coo or to the whole call; the line says “the coo”, as the sentence’s grammar has it.",
+  "The clutch: the article says usually two, Wikidata’s litter size is 2 (its source: a study of clutch sizes); both are shown. Wikidata’s 17 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The weight is Wikidata’s alone (196 g, marked as an adult’s weight); the source it names is a book on the birds of four other places in the Philippines. The article gives no weight, no length and no wingspan, only that the dove is of middle size. The card prints a wingspan of 38 cm, which a page does not show.",
+  "The status: the article’s one sentence on it gives the same status as Wikidata and no year. The article’s box, which a page does not cite, also names an appendix of CITES.",
+  "The ten birds of 2020: the sentence says they were sent back and does not say to which land; the line keeps to that.",
+  "The food pictures: grain under “seeds” and a blackcurrant under “berries” are pairs a reader has held (both fit); the maggot under “grubs” is a new pair that a reader of pictures has yet to hold against its word.",
+  "Home and food are one part because the article has one sentence on each; Behaviour holds the two sentences on the voice.",
+  "The height above the sea stands on a ruler of one row: the checker asks for a bar on a page that shows figures, and no two figures of this page share a unit (Wikidata’s clutch carries no unit word, the article’s carries “eggs”)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "bird": "Poodytes punctatus",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

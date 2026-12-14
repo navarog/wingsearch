@@ -1,0 +1,77 @@
+{
+ "bird": "Bucco tamatia",
+ "fills": [
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "the French colony of Cayenne",
+   "fact": "map1"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "British Guiana",
+   "fact": "map2"
+  },
+  {
+   "area": "BR-PA",
+   "kind": "lives",
+   "words": "near Para",
+   "fact": "map3"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "Suriname",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "From Guiana B. tamatia extends far into the forests of Lower Amazonia",
+   "why": "a stretch told by its two ends, both of them wide regions; no single area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the Capim river, and on the Rio Negro",
+   "why": "two rivers, not lands",
+   "fact": "nd2"
+  }
+ ]
+}

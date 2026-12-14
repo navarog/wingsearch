@@ -1,0 +1,665 @@
+{
+ "bird": "Heliomaster furcifer",
+ "slug": "blue-tufted-starthroat",
+ "name": "Blue-Tufted Starthroat",
+ "sources": {
+  "wikipedia": "Blue-tufted_starthroat",
+  "wikidata": "Q591388"
+ },
+ "why": [
+  "The bird’s English name speaks of blue tufts and of its throat, and both sources describe just that: long blue feathers at each side of a bright throat. So the lead is that look, told by the article and by the book side by side, with the article’s length and the book’s measured bird on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The article is short (33 sentences) and the book’s account is six passages, so the page is short too: figures where the article gives them (length, weight, clutch, the days on the eggs and in the nest), the 1888–89 book beside them for the colours, the Ceiba flowers and the summer visits near Buenos Ayres, and a map from the book’s “Hab.” line, with four lands added from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A violet throat between blue feathers",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A hummingbird. In breeding plumage the male has a glittering violet throat, and long feathers of iridescent ultramarine at each side of his neck.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A book of 1888–89 has the middle of its throat a rich metallic purplish crimson, with a row of long feathers of rich deep metallic blue on each side.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "12.6–13",
+         "unit": "cm",
+         "as": "12.6 to 13 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Whole length, in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5–6.5",
+        "unit": "g",
+        "as": "5 to 6.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has, as adult weight:",
+        "stat": {
+         "id": "weight-wd",
+         "wd": "P2067"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-bill",
+      "say": "Male and female alike have a long black bill that curves downward. Each has a small spot of white behind the eye.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look-tail",
+      "say": "The tail is forked in both sexes, though less deeply in the female.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "A male in breeding plumage has emerald green on his upper back, nape and crown. His other upperparts shine coppery green, and his underparts are iridescent ultramarine.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female is coppery green above and grey on throat and underparts. A white line runs down the middle of her belly, and her flanks have green spots.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "look-nb",
+      "say": "A male out of breeding plumage is greyish below, like a female.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country, such as grassland, cerrado and the edges of forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 on the birds of Argentina says it is occasionally seen in “the riverain wood”.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is nectar, taken from flowering plants of many different kinds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Besides nectar it eats small insects, which it catches by hawking.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-h",
+      "say": "When it forages, it is typically 2 to 8 m above the ground.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A flowering vine, Dolichandra cynanchoides, counts this bird among its major pollinators.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1888–89 says it may generally be found hovering over the flowers of the Ceiba-tree, a species of Erythrina.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15 to 16 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Days from hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "20–25",
+         "unit": "days",
+         "as": "20 to 25 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup made of soft fibres and covered with lichen.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest-h",
+      "say": "The usual place for it is 3 to 6 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "season",
+      "say": "The birds breed between November and March.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males defend patches of flowers.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its movements are poorly known.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The records from beyond the core of its range, and some at that core’s edges, might point to some migration or dispersal after breeding.",
+      "on": [
+       "wp:Movement/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BRA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "Hab. S. Brazil",
+       "to": "Hab. S. Brazil"
+      }
+     },
+     {
+      "area": [
+       "PRY",
+       "ARG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "Paraguay, and Argentina",
+       "to": "Paraguay, and Argentina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range5",
+       "from": "the vicinity of Buenos Ayres",
+       "to": "the vicinity of Buenos Ayres"
+      },
+      "why": "the surroundings of a single place, told on Mr. Durnford’s word; the passage does not say in which land the place lies"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "Further to the north",
+       "to": "Further to the north"
+      },
+      "why": "a direction; the book names no land with it"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Bolivia"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Uruguay"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Brazil is filled whole, though the book names only its south (“S. Brazil”). The vicinity of Buenos Ayres, which the book names for summer visits, is not drawn by itself.",
+    "on": [
+     "range4",
+     "range5"
+    ]
+   },
+   "map_note": {
+    "text": "Brazil, Paraguay and Argentina are filled from a book of 1888–89; Bolivia, Uruguay, Colombia and Peru for sentences of Wikipedia’s. Each is filled whole, though the book names only the south of Brazil, and the article only the east of Bolivia and the north of Uruguay and of Argentina. Colombia and Peru are filled as lands the article lists for the bird; the lines below leave them out of the core of its range and say it has been documented there. Ecuador, with one undocumented sighting, is not filled. The vicinity of Buenos Ayres, named in the book, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "nd1",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The core of its range is the east of Bolivia, the south of Brazil, Paraguay, and the north of both Argentina and Uruguay.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It has been documented in Peru and in Colombia as well. Ecuador has a single sight record, and that one is undocumented.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A book of 1888–89 has it, on the word of a Mr. Durnford, as the rarest of the three hummingbirds that visit the vicinity of Buenos Ayres in the summer months. Further to the north, the book adds, it would seem to be more abundant.",
+      "on": [
+       "range5",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The size of its population is not known; it is believed to be shrinking.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "No immediate threat to it has been found.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is large. Depending on the part, the bird is thought anything from rare to locally common. It lives in some protected areas.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It does not seem to have a song of the usual kind.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It does have a call: a clear whistle that drops in pitch.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In a book of 1888–89 the green of its crown changes with the light: to aquamarine in some lights, to bluish green or golden green in others.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In a book of 1888–89 its account is headed Calliperidia furcifera (Shaw), and its English name there is “Angela Humming-bird”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Heliomaster furcifer. Among hummingbirds it belongs to the “mountain gems”, the tribe Lampornithini.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s, and no year; a line of Conservation rests on what it says of the bird’s numbers"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Once it was the only species of its genus, Heliomaster. Since the middle of the 1900s three more have been moved into it.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "left out for length (the page stood at 995 words on the face before its first round); the history of a genus is the least of its names to a child"
+  },
+  {
+   "say": "Seen from above the breeding male’s tail is dark green; from below, blue-green.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ],
+   "why": "left out for length; the fork of the tail is told, and the male’s other colours"
+  },
+  {
+   "say": "The female’s tail is bronze green on top, its middle feathers tipped black, and blue-green underneath, its outer feathers tipped white.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "The article calls the species monotypic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "a word a child would not know, and the article’s own description speaks of subspecies (see doubts); the page says neither"
+  },
+  {
+   "say": "A book of 1888–89 gives it purplish brown wings, a purplish black tail glossed with dark green, a streak of grey on the cheeks, and white on the vent and in a tuft on each side.",
+   "on": [
+    "size1"
+   ],
+   "why": "left out for length: the lead and a fun fact carry the book’s colours, and Size and look has its four tiles"
+  },
+  {
+   "say": "The book’s measured bird has a wing of 2·3 and a tail of 1·7 (inches).",
+   "on": [
+    "size1"
+   ],
+   "why": "the folded wing and the tail of one skin; the whole length stands on the ruler, and the book writes the unit only after the first of the three figures"
+  },
+  {
+   "say": "Its tribe stands in the subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a third rank of names is more than the page needs"
+  },
+  {
+   "say": "The two heights as one ruler: foraging at 2 to 8 m, the nest at 3 to 6 m.",
+   "on": [
+    "wp:Feeding/p1/s3",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "each figure stands in its sentence behind a hedge some words before it, so that showing both as figures would take the page past the 25 of Wikipedia’s own words it may show; both heights are told in lines, with their hedge"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue-tufted starthroat”, the revision of 17 October 2026: no sentence, list or caption gives one. Wikidata, item Q591388, as it stood on 25 September 2026: no wingspan. Sclater and Hudson, 1888–89, pp. 5–6: the folded wing only (“wing 2·3”)."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The throat: the article has it glittering violet, the 1888–89 book rich metallic purplish crimson. Both stand in the lead, each as its source’s.",
+  "The length: the article gives 12.6 to 13 cm; the book’s one measured bird is 5·2 inches, which the build shows as 13.2 cm, a little over the article’s span. Both stand on the lead’s ruler, the book’s row named as the book’s.",
+  "The weight: the article’s span stands as the figure, and Wikidata’s 5.4 g (marked there as adult weight, with a source of its own) under it; it lies inside the span.",
+  "The clutch: the article and Wikidata both give two. Wikidata’s 15 days on the eggs cites a work this site links and never copies, and is not shown; the article’s 15 to 16 days is.",
+  "Subspecies: one sentence of the article calls the species monotypic, while the first sentence on the bill and the eye spot speaks of every subspecies. The page says “male and female alike” and leaves both words out.",
+  "The plumage: the article’s sentences on the throat and on the underparts follow its sentence on males in breeding plumage and come before its sentence on males out of it; the page reads them as said of the breeding male and cites that sentence with them.",
+  "The book’s riverain wood and Ceiba flowers (habitat1) follow, in the book, the sentence that gives Mr. Durnford’s word on the neighbourhood of Buenos Ayres; the passage itself does not say whose observation it is or where, so the page gives it as the book’s and names no place.",
+  "The map, from the book: “Hab. S. Brazil, Paraguay, and Argentina.” fills Brazil, Paraguay and Argentina, each whole. The set has no area for the south of Brazil, so Brazil is filled whole and the line under the map says which part the book names (the ruling on a land’s part). “The vicinity of Buenos Ayres” is no area of the set and is not drawn; “Further to the north” is a direction and is not drawn.",
+  "The map, from the article: Bolivia and Uruguay are filled for the sentence on the core of the range, which names the east of one and the north of the other (clause “part”, each land whole; the legend keeps the sentence’s two words for each). Argentina is the book’s fill already, so the article’s “north” of it is told only in the line under the map.",
+  "Colombia and Peru: the opening’s list of lands names both plainly, with no hedge, so each is filled whole by the clause “named”. Another sentence gives them apart from the core, as lands where the bird has been documented, and a third takes the records beyond the core as a possible sign of wandering after breeding. I was not sure whether that makes them lands named with a hedge; “documented” is no hedge of the guide’s kind, both lands join the other fills on the map, and the line under the map says how the article sets them apart.",
+  "Ecuador is named with a hedge in the opening and for one undocumented sighting further down: not filled, and the line under the map says so.",
+  "The season: the book speaks of summer visits only for the neighbourhood of Buenos Ayres, which is no area of the set; Argentina is filled as “lives” for the book’s “Hab.” line, with no season in the legend.",
+  "S3: one sentence of the article names the IUCN and the same status as Wikidata’s, without a year; it is named in status_read, and a line of Conservation rests on what it says of the bird’s numbers. The article’s box also shows a CITES appendix; a box is no sentence, and the page does not use it.",
+  "Food pictures: none. The main food is nectar, for which the build holds no picture; a lone beetle for the insects it also eats would mislead.",
+  "The card: this is a hummingbird card, whose data has the nest as “none” and no wingspan; the card’s line under Nesting shows the value as the data holds it.",
+  "Wikipedia’s own words: the article has 506 words, so the page may show 25. They are spent on five figures (length, weight, clutch, days on the eggs, days to fledging) and on four names in the map’s legend; the call is told in a line and not in a block."
+ ]
+}

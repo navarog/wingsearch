@@ -1,0 +1,89 @@
+{
+ "bird": "Ixobrychus minutus",
+ "fills": [
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "ranges in summer over all the central and southern parts of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "con-africa",
+   "kind": "breeds",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "Russia, Ukraine, Romania and Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-UKR",
+   "kind": "breeds",
+   "words": "Russia, Ukraine, Romania and Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ROU",
+   "kind": "breeds",
+   "words": "Russia, Ukraine, Romania and Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "Russia, Ukraine, Romania and Turkey",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HUN",
+   "kind": "breeds",
+   "words": "Hungary",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "Germany",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "southern Iran",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the central",
+   "why": "the central parts of Europe are a part of a continent, told by a direction, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "in winter is probably as extensively spread over Africa",
+   "why": "the book only thinks it probable (“probably”); it does not say that the bird is there",
+   "fact": "nd2"
+  },
+  {
+   "words": "Its occurrence in India is very doubtful",
+   "why": "the book itself doubts that the bird is found there",
+   "fact": "nd3"
+  },
+  {
+   "words": "both in this country and in Ireland",
+   "why": "the book takes most of the birds obtained there for wanderers, probably driven out of their course on the way north: stragglers, not birds that live there",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "bird": "Ixobrychus minutus",
+ "slug": "common-little-bittern",
+ "name": "Common Little Bittern",
+ "sources": {
+  "wikipedia": "Little_bittern",
+  "wikidata": "Q25587867"
+ },
+ "why": [
+  "The article says what marks the bird out: no heron that breeds in Europe is smaller. So the lead is its size, and the bird is measured against its own spread wings on one ruler. The packet names no figure of the book, so the page has no picture.",
+  "Where the sources give numbers they are drawn: Wikidata’s two weights on a ruler, the days on the eggs beside the days until the chicks fledge, and the pairs of all Europe beside those of Central Europe. The 1873 book stands beside the article where its writer tells more: the food, the nest, the eggs, the way the bird sits. The map is the book’s for southern Europe and the article’s for the rest."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Europe’s smallest breeding heron",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the herons that breed in Europe, this is the smallest. Its tiny size marks it out, with a long, sharp bill and a thick neck.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "33–38",
+         "unit": "cm",
+         "as": "33–38 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "52–58",
+         "unit": "cm",
+         "as": "52–58 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It belongs to the heron family, and it is a bird that wades.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult",
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s; “birth weight” is its own word for the second."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male is black on his back, tail, nape and crown, and the black has a faint sheen of green. On his wing an oval panel of pinkish buff stands out from the black.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Both sexes show a pale panel on the forewing.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is duller. Her upper parts are brownish black, and her underside is streaked with brown and dark buff. Her wing panel shows less than his.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A young bird has heavier streaks than a female, is more rufous and duller still.",
+      "on": [
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In Europe its breeding places are wetlands. It hunts inside reedbeds or along their edges.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "An 1873 book speaks of the swampy places it frequents, and has it breeding among the rushes of marshes.",
+      "on": [
+       "food2",
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Central Europe it breeds in the lowlands, and sporadically as high as low mountain ranges.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A frog stands for “amphibians”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects, amphibians and fish are its food. The bird stalks its prey slowly to catch it.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book lists its food: small fishes, young frogs, newts, water insects, worms and various kinds of molluscs.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Behaviour/p1/s4",
+        "from": "normally 5-6 eggs",
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size5",
+         "from": "five or six",
+         "to": "five or six"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "17–19",
+         "unit": "days",
+         "as": "17–19 days",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Days until chicks fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "25–30",
+         "unit": "days",
+         "as": "25–30 days",
+         "on": [
+          "wp:Behaviour/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is over the water, among thick reeds, rushes or bushes. Laying starts in mid-May, and there is one brood.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book describes a large, shapeless nest of broken reeds, grass and the like, set on a hummock in the marsh a little above the usual rise of the water, or in some cases on a bough that hangs over.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, tinged with very pale blue, an 1873 book says. It gives sixteen or seventeen days for sitting on them.",
+      "on": [
+       "size5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a bird of the twilight. It skulks, and normally it is on its own.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1873 book calls it a very shy and recluse bird.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "A male takes a territory in spring, and makes his presence known by a deep call that barks or croaks.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "An 1873 book passes on another writer’s report: when alarmed, the male gives a loud barking cry, much like a dog barking in the distance.",
+      "on": [
+       "voice5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "Each bird has one mate, and the two stay a pair for one breeding season at least.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-southern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "ranges in summer over all the central and southern parts of Europe",
+       "to": "ranges in summer over all the central and southern parts of Europe"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "the central",
+       "to": "the central"
+      },
+      "why": "the central parts of Europe are a part of a continent, told by a direction, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "in winter is probably as extensively spread over Africa",
+       "to": "in winter is probably as extensively spread over Africa"
+      },
+      "why": "the book only thinks it probable (“probably”); it does not say that the bird is there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "Its occurrence in India is very doubtful",
+       "to": "Its occurrence in India is very doubtful"
+      },
+      "why": "the book itself doubts that the bird is found there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habits1",
+       "from": "both in this country and in Ireland",
+       "to": "both in this country and in Ireland",
+       "also": [
+        "nest1"
+       ]
+      },
+      "why": "the book takes most of the birds obtained there for wanderers, probably driven out of their course on the way north: stragglers, not birds that live there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “southern parts of Europe” the area Southern Europe is filled whole; the central parts it names with them have no area of their own. The book’s other places fill nothing: Africa, where it only thinks it probable that the bird is spread in winter; India, which it doubts; Britain and Ireland, where it takes most of the birds for wanderers. Africa is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range3",
+     "habits1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-africa",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Africa"
+     }
+    },
+    {
+     "area": [
+      "su-RUE",
+      "su-UKR",
+      "ROU",
+      "TUR"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Conservation_status/p1/s5",
+      "from": "Russia, Ukraine, Romania and Turkey"
+     }
+    },
+    {
+     "area": "HUN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Conservation_status/p1/s6",
+      "from": "Hungary"
+     }
+    },
+    {
+     "area": "DEU",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Conservation_status/p1/s7",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Conservation_status/p1/s3",
+      "from": "southern Iran"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Southern Europe is filled from a book of 1873, which has the bird there in summer. Central Europe and the west and south of Asia, which a line below names, are not filled as such. Filled, each for a sentence of Wikipedia’s that names it, are Africa, Germany, Hungary, Romania, the main part of Ukraine, Turkey, the European part of Russia, and Iran, of which the sentence names the south. West Siberia, named just before it in the article as an end of the range, is not drawn. Britain, where a line below tells of two proven breedings, is not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the Old World. It breeds in the south and centre of Europe, in the south and west of Asia, in Africa and on Madagascar.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Not all of them migrate. The ones that nest in the tropics stay put; those from the temperate regions of Europe and western Asia leave, and spend the winter further south in Asia, and in Africa.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Europe’s birds come over the Mediterranean from Africa early in spring, and reach their breeding wetlands from the middle of April on. They go back to Africa in August and September; by October normally only a few young birds are still in Europe.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Further north than it breeds, it is rare. Britain’s first proven breeding record dates from 1984, in Yorkshire, and its second from 2010, in Somerset’s Avalon Marshes.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1873 book on the birds of Great Britain saw no reason why it should not breed and spend the summer “among our marshes”; as yet, its writer believed, neither eggs nor very young birds had been obtained.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs, all Europe",
+       "stat": {
+        "id": "pairs-eu",
+        "fig": "60,000–120,000",
+        "unit": "pairs",
+        "as": "about 60,000-120,000 breeding pairs",
+        "on": [
+         "wp:Conservation_status/p1/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Central Europe, around 2000",
+       "stat": {
+        "id": "pairs-ce",
+        "fig": "5,300–7,800",
+        "unit": "pairs",
+        "as": "about 5300-7800 pairs",
+        "on": [
+         "wp:Conservation_status/p1/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It used to be widespread in Central Europe. Germany’s population was large once; it has shrunk to a little over 100 breeding pairs.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Around 2000, most of Central Europe’s pairs were breeding in Hungary.",
+      "on": [
+       "wp:Conservation_status/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "For so secretive a bird, though, such counts are particularly unreliable.",
+      "on": [
+       "wp:Conservation_status/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It is among the species that fall under the agreement on conserving the migratory waterbirds of Africa and Eurasia.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book: its plumage is so long and loose that one would have supposed the male, at least, to weigh nearly double the three ounces that a Mr. Rodd had stated.",
+      "on": [
+       "size6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "At rest, an 1873 book passes on, it usually sits with its neck bent, its head thrown back and its bill pointing almost straight up.",
+      "on": [
+       "habits3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1766 and named it Ardea minuta.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book heads its account “Ardetta minuta. Little Bittern.”",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus used to be Ixobrychus. After a study of the family of herons, published in 2023, that genus was merged into another, Botaurus.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has three recognised subspecies. Two other birds were once counted among its subspecies: Australia’s black-backed bittern and the New Zealand bittern, which is extinct.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Populations of over 5,000 breeding pairs live in Turkey, Romania, Ukraine and Russia.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "the four lands stand in the map’s legend, filled for this sentence; Conservation has its four tiles"
+  },
+  {
+   "say": "Europe’s breeders travel south as far as Transvaal and the Eastern Cape.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "two place names that the article does not explain, and the page has no source to say where they lie; Range has its three tiles"
+  },
+  {
+   "say": "Its range runs from Europe to West Siberia, there up to 56 degrees north; it is also found in North Africa, in the south of Iran, and from the southern edge of the Sahara down to southern Africa.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "says once more where the bird is found, with a limit in degrees that is hard for a reader of ten; the map takes Iran from it"
+  },
+  {
+   "say": "Madagascar and Australia are said to have populations cut off from the rest.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "another sentence of the article says the Australian bird was only formerly counted as a subspecies of this one; the two do not agree, and the page does not repeat the first (told in the doubts)"
+  },
+  {
+   "say": "Britain had reports of breeding now and then in the 1800s, and in 1946 and 1957; not one was proven.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "the page ran long; Range tells the two proven records"
+  },
+  {
+   "say": "By 2017 the bird had been in the Somerset marshes for nine years running.",
+   "on": [
+    "wp:Distribution/p2/s2"
+   ],
+   "why": "the page ran long; the line on Britain stops at the two records"
+  },
+  {
+   "say": "A worm that lives as a parasite in the gut has this bird as a host.",
+   "on": [
+    "wp:Behaviour/p3/s1"
+   ],
+   "why": "about the worm more than about the bird, and no pleasant fact for a reader of ten"
+  },
+  {
+   "say": "Linnaeus gave two places for the bird he described; today that is held to Switzerland alone.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a type locality needs explaining, and Its names has its three tiles"
+  },
+  {
+   "say": "The genus Botaurus dates from 1819 and is the work of James Francis Stephens, a naturalist from England.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; the line on the genus stops at the merging"
+  },
+  {
+   "say": "The underside of the wing is whitish all over.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence does not say of which sex; the look has three tiles"
+  },
+  {
+   "say": "Pale buff underparts.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the sentence stands between the male’s and the female’s and does not say whose underparts it means; a first wording gave them to the male"
+  },
+  {
+   "say": "An 1873 book measures the egg: an inch and five twelfths long by an inch and a twelfth broad.",
+   "on": [
+    "size5"
+   ],
+   "why": "a measure in twelfths of an inch is hard to picture, and the book’s measures stand only in its own words; Nesting has its four tiles"
+  },
+  {
+   "say": "An 1873 book: it is said that a few nests have also been found in bushes about three feet from the ground.",
+   "on": [
+    "size4"
+   ],
+   "why": "the page ran long; the line on the book’s nest keeps the hummock and the bough"
+  },
+  {
+   "say": "An 1873 book says that during spring it frequently perches on trees.",
+   "on": [
+    "habits3"
+   ],
+   "why": "cut for length: the page had passed 60 statements; the fun fact keeps how the bird sits"
+  },
+  {
+   "say": "An 1873 book thinks it probable that many more have come to England than have been detected, the bird being so shy.",
+   "on": [
+    "habits1"
+   ],
+   "why": "about Britain in 1873; Behaviour has the book’s word for its shyness"
+  },
+  {
+   "say": "An 1873 book: most of the British birds were obtained in spring, just before the breeding season, when birds grow restless and wander.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the line under the map’s legend tells that the book takes them for wanderers"
+  },
+  {
+   "say": "An 1873 book has it in summer over all the central and southern parts of Europe, and thinks it probably as widely spread over Africa in winter.",
+   "on": [
+    "range3"
+   ],
+   "why": "the legend shows the book’s own words for Europe, and the line under it tells of Africa; said a third time it only made the part longer"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: that it is the smallest heron breeding in Europe is taken as what the bird is known for; the article says so in its first words on the bird’s look. Its secret ways (the article’s skulking, the book’s shy and recluse) stand under Behaviour.",
+  "Length and wingspan: Wikipedia’s 33–38 cm and 52–58 cm stand on the ruler. The game card prints a wingspan of 49 cm, and Wikidata’s 49 cm cites the Handbook of the Birds of the World, a work this site links and never copies: neither is shown, and they lie below Wikipedia’s span.",
+  "Weight: the article gives none. Wikidata has two masses with a reference of their own (a paper on avian body sizes): 147 g marked adult weight and 13 g marked birth weight. Both stand on one ruler, named as Wikidata’s; “birth weight” is Wikidata’s word, where a reader would expect the weight at hatching. The 1873 book has only the three ounces that a Mr. Rodd stated and its writer’s guess that the male at least must weigh nearly double; it stands as a fun fact, in the book’s own unit, told as a guess.",
+  "The clutch: the article says normally 5-6 eggs; “normally” is no hedge the generator knows, so the figure stands as Wikipedia’s own words and not as a number. The 1873 book’s “five or six” agrees and stands under it. Wikidata’s “litter size” is 7 (its source a paper on clutch sizes), above both: it is kept as another source in the box behind the figure’s “i”, not on the face.",
+  "Days on the eggs: the article has 17–19 days, the 1873 book sixteen or seventeen. The article’s stands on the ruler, the book’s in the line on the eggs. Wikidata’s 18 days cites the Handbook of the Birds of the World and is not shown.",
+  "The pairs of Europe and of Central Europe were meant for one ruler. The generator refused it: the numbers under a ruler that ends at 250,000 need more room than the style sheet has classes for. They stand as two figures side by side.",
+  "The pale wing panel: the article’s sentence on the oval of pinkish buff follows its sentence on the male and comes before the female’s, but does not itself say whose wing it means. A first wording named no sex and stood beside the line on both sexes; a second reader took the sentence for the male’s and doubted that wording. The oval now stands in the line on the male, which rests on the two sentences one after the other; that both sexes show a pale panel, and that the female’s is less obvious, rest on two other sentences.",
+  "The breeding wetlands: the sentence speaks of the birds of Europe, and the line says so; a first wording said it of the bird at large, and a second reader doubted it.",
+  "The lowlands: the sentence on lowlands and low mountain ranges follows one on Central Europe and may be meant of that region alone; it does not say so, and the line does not either.",
+  "Australia: one sentence says that cut-off populations exist on Madagascar and in Australia; another says the black-backed bittern of Australia was only formerly counted as a subspecies of this bird. The page tells the second (Its names) and not the first, and the map does not fill Australia.",
+  "The map, the book’s Europe: the 1873 book has the bird in summer over all the central and southern parts of Europe. The map’s set has an area named Southern Europe (sixteen lands from Portugal to Greece), and none for the central parts. Southern Europe is filled whole as “Lives” by the rule of names, as the smallest area whose name the words hold; the central parts are listed as not drawn. The continent whole was not filled: the book’s words leave out the north and set the British Islands apart. Put to the builder as a decision.",
+  "The map, the book’s Africa: the book only thinks the bird probably as widely spread over Africa in winter. The rule of names for a book does not speak of a hedge; the rule for a sentence does not fill a land named with one. The page does not fill Africa for the book and lists the words as not drawn; Africa is filled as “Breeds” for the article’s sentence, which names it first among the breeding lands, without a hedge. In the map’s set Africa holds Madagascar, which the same sentence names as a breeding land too. That European birds winter in Africa is told in the second range line. Put to the builder as a decision.",
+  "The map, Britain and Ireland: the book says the bird has been obtained in both in some numbers, takes most of those birds for wanderers probably driven off their course in spring, and knows of no eggs or young; by the rule a straggler’s land is not filled. The row of the rulings of 7 Dec 2026 on a land the book calls rare was not applied: the book says more than rare. The article has two proven breeding records in Britain and elsewhere says that it does not breed regularly in Scandinavia, Ireland or Great Britain: not filled, and the line under the map says so of Britain.",
+  "The map, India: the book calls the bird’s occurrence there very doubtful; listed as not drawn. No sentence of the article names India.",
+  "The map, the lands from sentences: Turkey, Romania, Ukraine and Russia (named for their breeding pairs in a sentence on Europe’s population), Hungary (most of Central Europe’s pairs) and Germany (a little over 100 pairs; the “formerly” of that sentence is said of the size of the population) are filled as “Breeds” by the clause “named”. Russia is drawn as its European part, by ruling 1 of 7 Dec 2026: the sentence speaks of Europe’s population. Iran is filled whole as “Lives” by the clause “part”, for the sentence that has the bird in the south of that land.",
+  "The map, not filled from sentences: central Europe (no area of that name); the west and south of Asia (the set has areas named Western Asia and Southern Asia, thirty lands from Yemen to Bangladesh and Sri Lanka; filling them for two words of direction was judged too much, and Turkey and Iran are the lands of those parts that sentences name outright; put to the builder as a decision); West Siberia (an end of the range and a small part of Russia in Asia, left unfilled as the answer of 7 Dec 2026 on a small part allows; a decision too); Britain (see above); Australia (a cut-off population); the Eastern Cape, an end of the migration that lies inside the filled Africa.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The generator found no sentence of the article that speaks of a status, and reading the article found none either: its part on conservation gives counts and names an agreement on migratory waterbirds.",
+  "The line on the genus tells what two sentences of the article say of the genus, in the page’s own words; the page adds nothing of its own to it.",
+  "No sentence of this article stands in quotation marks as the words of another work, so none had to be left out for that. One sentence quotes two place names from Linnaeus; no line rests on it.",
+  "Not used from Wikidata: the range map image (it has no source, and nothing is read from a map of someone else’s); the wingspan and the days on the eggs (their source is a work this site links and never copies); three statements “endemic to” that name three reserves in India, which by the word’s meaning cannot hold for a bird of three continents.",
+  "Food pictures: “amphibians” under the frog and “insects” under the beetle are pairs a reader has held, both as stand-ins, and the line under the pictures says so. The build has no picture of a fish; fish are told in the line.",
+  "“Old World” and “recluse” are the sources’ words; the page keeps them and cannot explain them from its sources.",
+  "The line under the map was worded anew four times. A reader would not have it say that every land a sentence names is filled (Madagascar has no place of its own in the legend, and West Siberia is not drawn), nor that a line is the first or the third below the map, since the order of the lines was not among what that reader was given. West Siberia was then added, because the answer of 7 Dec 2026 on a small part asks the line to say which part the source names; a reader held that it and the south of Iran stand in two sentences (the pinned copy counts them as one, for the full stop after a figure in degrees), so the line says “just before it”.",
+  "Length: 60 statements and about 1,200 words on the face, above the guide’s aim. The map takes 11 of the statements (one fill of the book, four entries of places not drawn, the line under the legend, five places from sentences, one of them four lands), and the Range about a third of the words with its legend and its two lines.",
+  "Ukraine (the builder’s note, after the reading of the map cases): the sentence on Europe’s breeding pairs names Ukraine, and the map set has a main part of that land. By map question 1 of 7 Dec 2026 a land of Europe is drawn as its main part where the source speaks of the bird in Europe, so the map fills Ukraine (main part), as it fills the European part of Russia for the same sentence, and the line under the map says so.",
+  "The line hab2 now says “In Central Europe” and rests on the sentence before its own as well, which names that region. The area Southern Europe, filled for the book, holds Spain and Portugal whole, so the map colours the Canary Islands, the Azores and Madeira with it. A sentence that says so was written into the line under the map twice and read “doubt” twice, because nothing a second reader of that line is given says what an area holds; the line is back to the words that were read true, and the islands are named in the report for the owner."
+ ]
+}

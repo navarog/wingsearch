@@ -1,0 +1,630 @@
+{
+ "bird": "Panterpe insignis",
+ "slug": "fiery-throated-hummingbird",
+ "name": "Fiery-Throated Hummingbird",
+ "sources": {
+  "wikipedia": "Fiery-throated_hummingbird",
+  "wikidata": "Q963376"
+ },
+ "why": [
+  "The bird is named for its throat, and the article gives the throat’s colours in a sentence of their own: so the lead is the throat, with the crown and the breast patch beside it. Where the article gives numbers the page draws them: the weights of the two sexes on one ruler, and how high up the bird lives, north and south, on another.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and its count of eggs, and on the card’s nest. Its map is filled only for a sentence that names a land of the map’s set. The article is short (33 of its words may be shown), so the words are spent on the figures, and the nest’s height and the calls are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fiery throat",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "True to its name, this hummingbird has a fiery throat: a brilliant rosy, coppery orange in the middle, with golden green at the sides.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In insignis, one of the bird’s two subspecies, the crown glitters royal blue. The rest of its face is black, and so is the back of its neck.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A violet-blue patch sits in the middle of its breast.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The rest of its underside is somewhere between bright green and blue-green.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10.5–11",
+        "unit": "cm",
+        "as": "10.5 to 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "5.9–6.2",
+         "unit": "g",
+         "as": "5.9 to 6.2 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "4.9–5.2",
+         "unit": "g",
+         "as": "4.9 to 5.2 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The males are the heavier birds."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back is a bright, metallic green, and its tail is blue-black.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is mostly black; the lower half of the bill is pink at its base. Behind the eye there is a small white spot.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Males and females of the same subspecies are alike.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wooded places of several kinds, among them mountain forest, cloud forest and elfin forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is also found in more open country, such as pastures dotted with many trees, and forest that has grown back (secondary forest).",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It keeps mostly to the treetops of the forest. In clearings and along the forest’s edge it is also found low down, in shrubs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Lowest, in the north",
+        "stat": {
+         "id": "elev1",
+         "fig": "1,600",
+         "unit": "m",
+         "as": "1,600 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Summits in the north",
+        "stat": {
+         "id": "elev2",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "up to 2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Mountains further south",
+        "other": true,
+        "stat": {
+         "id": "elev3",
+         "fig": "2,200–3,200",
+         "unit": "m",
+         "as": "2,200 and 3,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "How high up it lives. “The north” means Costa Rica’s north and north-centre; the mountains further south are higher."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar from many kinds of small flowers.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Among them are the flowers of shrubs, of small trees and of bromeliads.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides nectar it catches small arthropods (insects and their relatives): in flight, and sometimes by picking them off leaves.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In the breeding season, males guard feeding grounds of their own, but they let females feed. After breeding, both sexes guard such grounds.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two white eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a bulky cup made of plant fibres, with moss and lichen all over its outside.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Usually it sits 2 to 4 m up: at the tip of a bamboo stem that bends downwards, or on a little root beneath a bank.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays two white eggs. She alone builds the nest and sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It breeds in Costa Rica between August and January.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is an aggressive bird, and it gets the better of most other hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It seems to have no real song.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "One of its calls is a quick run of squeaky, nasal notes. Another is a fast, complicated twitter with sudden squeaks that jump up in pitch.",
+      "on": [
+       "wp:Vocalization/p1/s2",
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "After breeding it moves lower down, at least in some parts of its range, but seldom lower than 1,400 m.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Costa Rica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Costa Rica is filled whole. Other sentences say where in the land its two subspecies live: one in the north-western Cordillera de Guanacaste, the other from the north-central Cordillera de Tilarán south-eastwards.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for a sentence of Wikipedia’s, which names Costa Rica. Panama, named beside it in the same sentence, is left plain: the sentence that says where in Panama names only the far west, the provinces of Chiriquí and Bocas del Toro.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Two countries are its home: Costa Rica and Panama.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The subspecies insignis lives from north-central Costa Rica, where the Cordillera de Tilarán lies, south-east into the far west of Panama: the provinces of Chiriquí and Bocas del Toro.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The other subspecies, eisenmanni, is found nowhere but in north-western Costa Rica’s Cordillera de Guanacaste.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds, by an estimate",
+       "stat": {
+        "id": "pop",
+        "fig": "50,000–500,000",
+        "unit": "birds",
+        "as": "50,000 and 500,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It lives in a small area, but its numbers are thought to be holding steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Reserves and national parks protect much of the land where it lives.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is counted as common to abundant in every part of its range.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When a flower is too deep for its beak, it drinks the nectar through a hole instead: a hole it has made itself, or one made by a bumblebee or by a flowerpiercer.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It belongs to a group of hummingbirds known as the “mountain gems”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Nobody has put on record how long its eggs take to hatch, or how long the young need before they can fly.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Panterpe insignis. No other species shares its genus, Panterpe.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its two subspecies are called insignis and eisenmanni.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Eisenmanni is a little smaller than insignis, and its bill is much shorter.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is also found at the lower edge of the páramo.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a word a child of ten does not know, and no sentence of the article says what it means"
+  },
+  {
+   "say": "Some of the flowers it visits belong to plants of the family Ericaceae that grow on other plants.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "two words of science side by side, with no meaning given; the line under Food keeps the shrubs, the small trees and the bromeliads"
+  },
+  {
+   "say": "Its group is the tribe Lampornithini, in the subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "names of groups that tell a child little; the group’s nickname is a fun fact"
+  },
+  {
+   "say": "Towards the tail the green of the back turns bluish green.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence names the feathers there by a word of science; left out for length"
+  },
+  {
+   "say": "In eisenmanni the neck’s black goes on over the upper back, the chest’s blue-violet goes on into the belly, and the feathers over the tail are mostly blue.",
+   "on": [
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12"
+   ],
+   "why": "the two sentences do not say whose colours they are; only their place, after the sentence that names eisenmanni, tells it"
+  },
+  {
+   "say": "One call written out in letters, as the article has it.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "the article gives both calls inside quotation marks, as another work’s words, and its paragraph cites a work this site links and never copies; the page says in words of its own what kind of sounds they are and writes no call out"
+  },
+  {
+   "say": "The nest’s height, 2 to 4 m, as a figure of its own.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the article is short and a page may show 33 of its words; the height is told in the line on where the nest sits, with its “usually”"
+  },
+  {
+   "say": "The 1,400 m of the time after breeding as a row of the ruler of heights.",
+   "on": [
+    "wp:Movement/p1/s1"
+   ],
+   "why": "the sentence’s hedge is one that a figure cannot carry; the line under Behaviour tells it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Fiery-throated hummingbird”, the revision of 12 October 2026: no sentence gives one, and its box gives none. Wikidata, item Q963376, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: “fiery” is a word of the bird’s own name; no sentence of the article calls the throat fiery or says that the bird is named for it. The first line rests on the sentence that carries the name and on the one that gives the throat’s colours.",
+  "The colours: the article gives them for the subspecies insignis. Its sentence on the crown names that subspecies; the sentences on the back, the tail, the throat and the breast follow it and name none. The page names insignis in the line on the crown and tells the other colours as the bird’s, each with its own sentence. Of eisenmanni the page tells only what the sentence that names it says (a little smaller, a much shorter bill); two more sentences on colours follow that one without a name and are not shown.",
+  "The bill: the article puts the pink at the base of the mandible. The page first said the base of the bill; a second reader of round 601 doubted that (the mandible is the lower half alone), and the line now says the base of the bill’s lower half.",
+  "Plain words for the article’s: “arthropods” is told as insects and their relatives, “secondary forest” as forest that has grown back, the canopy as the treetops, the nape as the back of the neck, “montane” as mountain, the time to fledging as the time until the young can fly. The article gives no meaning for any of them.",
+  "The clutch: the article’s two white eggs stand as the figure; Wikidata’s “litter size” of 2 cites a paper on clutch sizes and stands behind the “i” as another source. The two agree.",
+  "The wingspan: the card prints 0, which is no measure; neither the article nor the item gives one, and a note in the sources says so.",
+  "The nest: the card prints “none” as the nest type; the article tells of a cup nest. Both are shown, the card’s named as the card’s.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article’s one sentence on the status says the same and names no year.",
+  "The numbers: the article’s estimate is a wide span and names no year; the name over the figure says that it is an estimate.",
+  "The voice: the article gives the two calls inside quotation marks, and the paragraph cites Birds of the World, a work this site links and never copies. So the page shows no block of those words and writes no call out; it says in its own words what kind of sounds they are.",
+  "The heights: one sentence gives, for the north and the north-centre of Costa Rica, a lowest height and the height of the summits there (hedged), and for the higher mountains further south a span. The ruler has a row for each, and the hedge stays with the summits’ figure. A fourth height, of the time after breeding, is told in a line.",
+  "“Two countries are its home”: the opening names the two lands and has no “only”; the line has none either.",
+  "The map rests on one sentence, the opening’s, which names Costa Rica and Panama as the bird’s lands. Costa Rica is filled whole (lives, clause “named”): the sentences on the two subspecies place the bird in the land’s north-west, in its north-central part and south-eastwards from there, and the set has no smaller area of Costa Rica. One area.",
+  "Panama is left plain. The opening names it outright, but the one sentence that says where in Panama names only the far west, two provinces that the set does not have. Two clauses meet there: a land named outright is filled whole; a land named by a small part may be filled whole or left plain. The narrower one was drawn, as the builder’s note on the rulings of 7 Dec 2026 asks; the line under the map says what was done, and the land is named in the hand-back as a question.",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and by the guide no other picture stands for a main food; the small arthropods are told in a line, so that the lesser food is not the only one with a picture.",
+  "Wikidata’s map of the range is a file and names no source: it is not shown, and nothing was read from it.",
+  "Wikipedia’s own words: the page shows 32 of the 33 it may (the figures as written, and the land’s name in the map’s legend)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}
