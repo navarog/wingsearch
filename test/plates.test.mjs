@@ -212,8 +212,15 @@ const notesOf = plate => Array.isArray(plate.notes) ? plate.notes : []
 // The note of a record that says how its plate's name is tied to the card's bird, where it has one.
 const tieOf = plate => notesOf(plate).find(note => NAME_TIES.includes(note.kind))
 const noteOf = (plate, kind) => notesOf(plate).find(note => note.kind === kind)
-const noteCredit = note => ({ kind: note.kind, ...(NOTE_GIVES[note.kind] ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
-    ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}) })
+// What a credit has of a note, read from the record: its kind; the one thing its sentence gives, where the note has it (a
+// maker whom the print does not letter may be without a role); the other bird of a name tied in two steps; and, for a date
+// that is the volume's, the edition's or the whole work's, that the plate's ground rests on it, where the record stands on
+// a ground that rests on the year (every ground but the artist's and the maker's waiver).
+const GROUNDS_WITHOUT_THE_YEAR = ['artist', 'cc0']
+const noteCredit = (note, plate) => ({ kind: note.kind,
+    ...(NOTE_GIVES[note.kind] && note[NOTE_GIVES[note.kind]] !== undefined ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
+    ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}),
+    ...(note.kind === 'year-of-the-work' && plate?.ground !== undefined && !GROUNDS_WITHOUT_THE_YEAR.includes(plate.ground) ? { rests: true } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -235,7 +242,7 @@ const creditOf = plate => ({
     ...(plate.printedName === undefined ? {} : { printedName: plate.printedName }),
     // Where the female was told by her plumage, the note's sentence says that the plate shows her and how that was read.
     ...(plate.shows === undefined || letteredFemale(plate) || noteOf(plate, 'sex-from-plumage') ? {} : { shows: plate.shows }),
-    ...(notesOf(plate).length === 0 ? {} : { notes: notesOf(plate).map(noteCredit) }),
+    ...(notesOf(plate).length === 0 ? {} : { notes: notesOf(plate).map(note => noteCredit(note, plate)) }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -4871,6 +4878,8 @@ test('a credit says that no maker\'s line was found on the picture and whom its 
         const unsaid = await tried(withNote('maker-not-lettered', note => { delete note.role; note.quotes = [{ field: 'category', words: 'A made-up history of shore birds (Ann Example)' }] }))
         assert.equal(unsaid.code, 0, unsaid.stderr)
         assert.deepEqual(unsaid.written.credits[MADE_UP_ID].notes, [{ kind: 'maker-not-lettered' }])
+        // The test's own reading of a credit from a record says the same: no role where the note has none.
+        assert.deepEqual([noteCredit({ kind: 'maker-not-lettered', readings: [], quotes: [] }, MADE_UP_RECORD)], unsaid.written.credits[MADE_UP_ID].notes)
         // A picture of a painting: a record without a work, with the page's Source and what the page says of the rights.
         const shown = await tried(withPainting())
         assert.equal(shown.code, 0, shown.stderr)
@@ -4978,6 +4987,10 @@ test('a credit says that its date is the volume\'s, the edition\'s or the whole 
         const rests = await tried(onTheYear())
         assert.equal(rests.code, 0, rests.stderr)
         assert.deepEqual(rests.written.credits[MADE_UP_ID].notes, [{ kind: 'year-of-the-work', of: 'volume', rests: true }])
+        // The test's own reading of a credit from a record says the same: the ground of this record rests on the year,
+        // and the ground of the other made-up record does not.
+        assert.deepEqual([noteCredit({ kind: 'year-of-the-work', of: 'volume' }, MADE_UP_FACTS_RECORD)], rests.written.credits[MADE_UP_ID].notes)
+        assert.deepEqual(noteCredit({ kind: 'year-of-the-work', of: 'volume' }, MADE_UP_RECORD), { kind: 'year-of-the-work', of: 'volume' })
         await refused([
             ['the date of a volume on a ground that rests on the year, whose quoted words do not hold the year the ground counts',
                 onTheYear((note, plate) => { plate.evidence.latest = 1917 }),
