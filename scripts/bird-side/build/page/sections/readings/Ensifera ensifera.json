@@ -885,6 +885,19 @@
    "rests_on": [
     "wp:Habitat_and_distribution/p1/s1"
    ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "call",
+   "kind": "say",
+   "round": "14002",
+   "verdict": "true",
+   "line": "It makes a low, guttural sound with a slight trill.",
+   "key_sha256": "20dbc6cfde12b173120697ac52eeb256d0c696aab32997e547845279081ccf92",
+   "note": "The source says \"makes a low […]\". The line keeps \"low\", \"guttural\" and \"slightly trilled\" and only leaves out the written sound.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
   }
  ]
 }

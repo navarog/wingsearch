@@ -2484,7 +2484,6 @@ Its call and a song, in Wikipedia’s words
 Its call and its song, in Wikipedia’s words
 Its call as it flies up, in Wikipedia’s words
 Its call in flight, as Wikipedia writes it
-Its call in flight, in Wikipedia’s words
 Its call, in Wikipedia’s words
 Its calls
 Its calls, as Wikipedia writes them
@@ -2598,7 +2597,6 @@ Its tongue
 Its tongue can reach past the bill
 Its total length in an 1899 book
 Its total length, 1865 book
-Its two calls, in Wikipedia’s words
 Its typical mobbing call, in Wikipedia’s words
 Its usual call, in Wikipedia’s words
 Its usual height
@@ -4497,7 +4495,6 @@ The song, as the article writes it
 The song, written out
 The song, written out in letters
 The song’s rhythm is often like
-The sound it makes, in Wikipedia’s words
 The source does not say from which day the bill’s 60 days are counted.
 The sources do not agree: the book and Wikidata each give more than Wikipedia.
 The sparrow that hides

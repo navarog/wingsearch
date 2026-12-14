@@ -100,6 +100,10 @@ footer begins at the window's foot or under it (app.component.scss). -->
         <a href="https://github.com/navarog/wingsearch#what-is-counted" target="_blank" rel="noopener noreferrer" appCount="link-footer" countOf="what-is-counted" [appWords]="countWords.more"></a>
       </span><br>
     }
+    <!-- Which version of the site this is: the stamp of the build that the page's scripts are of,
+    its day and minute and, where the build knew it, the commit. Words and no control. After the
+    reload by which the page takes a new version it is the new one (src/app/new-version). -->
+    <span class="version" appSentence="Version {stamp}" [fill]="{ stamp: stamp }"></span>
   </div>
 </div>
 <div class="image-wrapper">

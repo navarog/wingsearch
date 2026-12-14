@@ -360,7 +360,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "Breeding birds call a quiet “ooeek”, which starts high in pitch and rises. Outside the breeding season the bird is silent, as it is when it feeds or rests.",
+      "say": "Breeding birds give a quiet call that starts high in pitch and rises. Outside the breeding season the bird is silent, as it is when it feeds or rests.",
       "on": [
        "wp:Vocalisations/p1/s1",
        "wp:Vocalisations/p1/s4"

@@ -22,6 +22,7 @@ import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
+  NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -649,6 +650,66 @@ describe('historical plates', () => {
         })
       })
 
+      // Three more kinds (answered on 13 December 2026): a maker's line of which nothing could be
+      // read, a sheet that letters a male and a female where nothing says which is shown, and a
+      // name tied in two steps, through the older name the plate's own page gives.
+      describe('what could not be read, and a name tied through an older name', () => {
+        const unread: PlateNote = { kind: 'maker-line-unread', role: 'author' }
+        const untold: PlateNote = { kind: 'sex-not-told' }
+        const older: PlateNote = { kind: 'name-tie-older', older: 'Sturnella militaris' }
+        const also: PlateNote = { kind: 'name-tie-older', older: 'Sturnella militaris', another: 'Leistes defilippii' }
+        const told = {
+          unread: 'The print\'s small lettering where a print names its maker could not be read, '
+            + 'so the credit names the author its page gives.',
+          untold: 'The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.',
+          older: 'The page of this plate names it Sturnella militaris, which Wikispecies, which volunteers write, '
+            + 'lists for this card\'s bird.',
+          also: 'The page of this plate names it Sturnella militaris, which Wikispecies, which volunteers write, '
+            + 'lists for this card\'s bird and says was also used for another bird, Leistes defilippii.',
+        }
+
+        it('says that nothing of the print\'s line on its maker could be read, and what the page says the named one is', () => {
+          expect(groundFacts(noted(unread), english)).toEqual([told.unread])
+          expect(groundFacts(noted({ kind: 'maker-line-unread', role: 'artist' }), english)[0])
+            .toMatch(/so the credit names the artist its page gives\.$/)
+        })
+
+        it('says that the sheet letters a male and a female and that nothing says which the picture shows', () => {
+          expect(groundFacts(noted(untold), english)).toEqual([told.untold])
+        })
+
+        it('says what the two pages say of a name tied in two steps, after the name the plate prints', () => {
+          expect(groundFacts({ ...noted(older), printedName: 'Agelaius militaris' }, english))
+            .toEqual(['The plate names this bird Agelaius militaris.', told.older])
+          expect(groundFacts({ ...noted(also), printedName: 'Agelaius militaris' }, english))
+            .toEqual(['The plate names this bird Agelaius militaris.', told.also])
+          // The sentence does not say that the print's own name was found in a list.
+          expect(told.also).not.toContain('Agelaius')
+          // A name is no pattern: what stands in one is printed as it is, in both places.
+          expect(groundFacts(noted({ kind: 'name-tie-older', older: '$& $1', another: '$2 $`' }), english))
+            .toEqual(['The page of this plate names it $& $1, which Wikispecies, which volunteers write, '
+              + 'lists for this card\'s bird and says was also used for another bird, $2 $`.'])
+        })
+
+        it('puts both names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_OLDER_ALSO, 'Wikispecies führt {older}, den Namen der Seite, und nennt auch {another}.', also))
+            .toEqual(['Wikispecies führt Sturnella militaris, den Namen der Seite, und nennt auch Leistes defilippii.'])
+          expect(into(NOTE_NAME_TIE_OLDER_ALSO, 'Wikispecies führt {older}, den Namen der Seite.', also)).toEqual([told.also])
+          expect(into(NOTE_NAME_TIE_OLDER_ALSO, 'Wikispecies nennt {another} als weiteren Vogel.', also)).toEqual([told.also])
+          expect(into(NOTE_NAME_TIE_OLDER, 'Wikispecies führt {older}, den Namen der Seite.', older))
+            .toEqual(['Wikispecies führt Sturnella militaris, den Namen der Seite.'])
+          expect(into(NOTE_NAME_TIE_OLDER, 'Wikispecies führt den Namen der Seite.', older)).toEqual([told.older])
+          expect(into(NOTE_MAKER_LINE_UNREAD, 'Als {role} nennt die Seite die Person; die Zeile war nicht zu lesen.', unread))
+            .toEqual(['Als author nennt die Seite die Person; die Zeile war nicht zu lesen.'])
+          expect(into(NOTE_MAKER_LINE_UNREAD, 'Die Zeile des Drucks war nicht zu lesen.', unread)).toEqual([told.unread])
+          expect(into(NOTE_SEX_NOT_TOLD, 'Das Blatt nennt ein Männchen und ein Weibchen.', untold))
+            .toEqual(['Das Blatt nennt ein Männchen und ein Weibchen.'])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -843,8 +904,8 @@ describe('historical plates', () => {
       // as many sentences more as it has notes with a sentence.
       for (const id of Object.keys(credits).filter(key => credits[key].notes)) {
         const kinds = credits[id].notes.map(note => note.kind)
-        const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'maker-unsure', 'year-not-known',
-          'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered']
+        const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
+          'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
