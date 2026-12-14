@@ -5427,6 +5427,11 @@ test('a credit names the one the plate prints as its maker, or says that the pri
                 /"notes" \(maker-unsure\): 'L\. Bev' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
             ['a reading whose one word is another single letter', withNote('maker-unsure', note => { note.readings = [['p.'], ['p.']] }),
                 /"notes" \(maker-unsure\): 'p\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            // The short word counts as the print letters it: a capital "D." is the initial of a name, alone and beside the word.
+            ['a reading whose one word is the short word as a capital', withNote('maker-unsure', note => { note.readings = [['D.'], ['D.']] }),
+                /"notes" \(maker-unsure\): 'D\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            ['a reading with a capital initial before the short word', withNote('maker-unsure', note => { note.readings = [['D. d.'], ['d.']] }),
+                /"notes" \(maker-unsure\): 'D\. d\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
             ['the note with the short word, beside a maker\'s line that the record quotes as read on the plate',
                 plate => { author(plate); plate.notes = [{ ...structuredClone(MADE_UP_NOTES['maker-unsure']), readings: [['d.'], ['d.']], quotes: [{ field: 'creator', words: 'Author, Ben, 1810-1880' }] }] },
                 /"notes" \(maker-unsure\): the record quotes a line of the print that says who made it \("read\.artist", "on": "plate"\), so the line was read: the credit names that one, and the note is left out/],
