@@ -26,7 +26,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 652 plates: 613 birds and 39 hummingbirds; 526 are files of Wikimedia Commons and 126 are leaves of books at the Internet Archive. The scans of 43 of them are under a licence that asks for credit, 42 under CC BY 2.0 and 1 under a ShareAlike licence, and their credits name it. 2 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 10 more have a record and are held back: 2 whose file was changed after the scan was made, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 4 held to be looked at again. 386 credits name who the scan comes from.
+The pack holds 653 plates: 614 birds and 39 hummingbirds; 526 are files of Wikimedia Commons and 127 are leaves of books at the Internet Archive. The scans of 43 of them are under a licence that asks for credit, 42 under CC BY 2.0 and 1 under a ShareAlike licence, and their credits name it. 2 picture files of the pack are offered under a ShareAlike licence. 14 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 10 more have a record and are held back: 2 whose file was changed after the scan was made, 2 whose page says that the plate shows another bird, 1 whose cut loses a pale bird with the paper, 1 whose bird cannot be taken out of its painted scene whole, and 4 held to be looked at again. 387 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -222,17 +222,17 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (69 of the plates from books that have a record: an older
+  the tie. Where they hold neither (70 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, a name that is no
   longer the bird's at all, or, on the card of a race, the name of the species alone), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 47 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 48 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
   or the list of names of the plate's account in the same volume, for two plates a list of the volume's own
   (its list of illustrations for Cassin's Finch's, card 65, below, and its lists of the birds collected and of its plates
   for the Verdin's, card 700, which give the figure under another genus, so that the line says that its last step rests
-  on Wikispecies), and for nineteen plates a second
+  on Wikispecies), and for twenty plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
-  plate prints *Ptilotis chrysotis*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
+  plate prints *Ptilotis chrysotis*, and for the Noisy Miner, whose plate prints *Myzantha garrula*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
   plate in Temminck is headed *Falco leucopterus*; and the British Museum's *Catalogue of the
   Birds* for fourteen plates of Audubon, of Cassin, of Gould, of Spix and of Temminck, each of which a volume of the
   Catalogue enters by its book, volume and plate number: eight under the name the card has, among
@@ -322,7 +322,7 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 508 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
+| `artist` | those who drew the plate died more than 100 years ago, and so did everyone else the record has a year of death for | 509 | `evidence.last` and `evidence.died`: who died last of those the credit names as having drawn the plate, and the year, 1925 or earlier, which the credit's line about the ground prints (below). `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death, for everyone the credit names and everyone else the source names as an artist |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 25 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 43 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 51 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
@@ -1805,6 +1805,7 @@ masks:
 | Forster's Tern (126) | the plain cut lost the tern's head with its bill, its throat, breast, belly and tail and patches of its pale grey back with the cream paper, and kept the rock, the water, the far shore and the two small printed capitals under the picture: the bird stands by its own mask, so that the whole bird shows in the scan's own colours, the white belly and the white chin up to their drawn lines; the scene and the capitals are taken away, the gap between the two legs is cleared, the fork of the tail is open, and a soft patch of the rock's top stays under the feet; two small specks of the page's paper stay, one in the notch between the wing tips and one in the tail's fork (8 by 2 pixels of the card between the wing tips, 9 by 2.5 in the tail's fork), and with them a corner at the chin and a strip of rock of 1 by 4 pixels between the legs | background removed, edges softened |
 | Western Screech-Owl (596) | the plain cut kept the painted fir forest and its mist as a block behind the owl's lower half, with ragged rests of them beside the trunk and bare paper of the scan between the needles of the lowest spray: the edit keeps the owl and the wood of the dead pine it perches on (the trunk, its side limb and the bough under the feet) by their own outlines (masks from the style tool's own mask step, a model that only says where the owl and the wood are and draws nothing), drawn with a softer edge than the tool's own, and takes away the forest, the mist and the pine's needle sprays, whose thin needles could not be parted from the paint and the bare paper between them, and with them the monogram beside the trunk's foot, and the trunk's foot fades out over 40 pixels of the card and not 28, because at 28 the trunk's straight right side still measured as a hard run longer than the tool's check takes; the pine's five needle sprays are not in the picture, and the bough ends in three tapered tips and a short pointed stub; a half-solid notch of forest paint of about 3 by 5 pixels stays between the leg and the toe right of it, needle bases of about 11 by 4 pixels stay on the bough's tip, the side limb's foot ends round and soft (about 14 pixels wide), a pale wisp of about 5 by 3 pixels at the front of the leg is kept half solid, and the owl's outline is softer than the tool's own all round (a ring that is part-clear, nowhere below half); the trunk's pale left rim is frayed in two places where the cutter took its highlight for paper (about 3 by 13 and 4 by 25 pixels of the card), with a faint broken line of the outline beside it (1 by 10), the snag's white left highlight is see-through with a thin faint line of 1 pixel beside it, the bough's lower left end is rounded and soft, 24 pixels across and nearly straight for 12, with a wisp of 4 pixels and a reddish rest of a needle of 3, a tooth of 2 by 5 pixels stands under the bough and a spur of 2 on the lower twig, a clear notch of 3 by 3 pixels lies under the wisp at the leg, rests of mist of 3 by 2 and 2 by 2 pixels stay in the corners of the gap under the belly, and the upper limb's upper edge is bumpy by 1 pixel | background removed, edges softened |
 | Steppe Eagle (469) | the plain cut ended the tail's pale tips in a straight line at the page window, took the log's sawn end, the wing's pale edge and parts of the tail's tips for paper, and kept the scan's paper between the legs and beside the right leg: the edit cuts again from the whole scan, lets the bird's and the log's own masks stand at those three places, which makes them solid, and clears the two gaps and a fleck under the wing tip along the bird's outline; a wedge of the scan's paper stays inside the loop of the left foot's upper claw (about 5 by 4 pixels of the card, seen on dark only), a hairline above the gap between the legs, where the scan has the leg's pale edge, is part-clear (under 1 pixel of the card by about 7, at 112 to 171 of 255 on the card and down to 40 of 255 in the larger picture), and the outline steps by about half a pixel of the card at the tail's left edge and at the log's underside, where a region's side crosses it | recut, background removed |
+| Noisy Miner (317) | the plain cut kept scan paper in closed gaps between the leaves, the stems and the birds, lost the pale tips of both tails and the pale foreheads, faces and throats of both birds, took the white belly of the upper bird and the white belly and the white under the tail of the lower bird for paper, so that the ground showed through both birds, and ended the two branches at the right in a straight line: the picture is cut again with a smaller hole area, which clears those gaps, the birds' own mask stands round the two tail tips and over the two heads, the white bellies, the white under the lower bird's tail, a pale stretch of the upper bird's leg and pale edges of wing and tail feathers are solid from the same mask, with the leaves, the stems and the drawn outlines beside the white as the cut has them, a stain of the page beside the lower bird's bill is taken away, and the two branch ends at the right fade out; the spray with its leaves and flowers stays; of the spray's cream blossoms only their stamen dots are left and one bud with its stalk is gone, both since the plain cut; some grey specks of the page of about one pixel of the card, a nick of about two pixels of the card at the lower bird's forehead, a half see-through step of 1 by 3 pixels of the card at the base of its bill and partly see-through highlights on three toes stay; under the upper bird's lower bill a ragged lobe of the chin of about 5 by 3 pixels of the card stays with a pinhole in it, pinholes of under a pixel sit on the lower rim of the lower bird's tail, and a hairline along the leaf on its under-tail is half see-through | recut, background removed, edges softened |
 
 Three plates were looked at with the first six and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
@@ -2084,18 +2085,18 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-517 of the 652 plates have a larger picture: 517 from the scan's own pixels and none
+518 of the 653 plates have a larger picture: 518 from the scan's own pixels and none
 enlarged by an upscaler. 135 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and 119 that were edited after the cut and have no larger picture of their edit
-(161 of the 280 plates that were edited after the cut have the larger picture of their edit: "An
+(162 of the 281 plates that were edited after the cut have the larger picture of their edit: "An
 edited plate has the larger picture of its edit", below).
 One had a larger picture that was taken out of the pack again when it was looked at (card 174: "The
 larger pictures that were looked at after their plates came in on the answer of 12 December 2026:
 cards 151, 174 and 220", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 37.5 MB (the card's pictures are 17.5 MB); the mean is 72 kB and
+Together the larger pictures are 37.6 MB (the card's pictures are 17.5 MB); the mean is 73 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -2137,9 +2138,9 @@ the card off.) Its size is the pack's
 rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
 `quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
 
-Of the 280 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
+Of the 281 plates that were edited, 16 have a scan that gives no larger picture worth its file (cards
 157, 219, 254, 310, 321, 448, 480, 492, 496, 523, 562, 574, 658, 668, 706 and 2007), and they keep the card's picture. A larger picture shows a
-fault of a mask's edge two to three times as large as the card does, so **each of the other 264 was
+fault of a mask's edge two to three times as large as the card does, so **each of the other 265 was
 looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
 model that was given the pictures and the questions and nothing else): the larger picture as a phone
 with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
@@ -2180,8 +2181,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (seventeen
-plates came later, one hundred and seventeen were edited and lost theirs, one hundred and sixty-one edited plates
-have the larger picture of their edit, and the pack has 517). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, one hundred and sixty-two edited plates
+have the larger picture of their edit, and the pack has 518). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -2211,13 +2212,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the seventeen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and sixty-one larger
-pictures of edited plates, the pack's larger pictures are 37.5 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the one hundred and sixty-two larger
+pictures of edited plates, the pack's larger pictures are 37.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 72 kB, so the pack has room for about thirty-five more.
+**When the 40 MB are full.** A larger picture is about 73 kB, so the pack has room for about thirty-three more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -4548,11 +4549,12 @@ Three more birds that had no plate have one whose picture was cut on 11 or 12 De
 | Red-Legged Partridge (204) | *The Birds of Europe*, the volume its record at the Archive calls "v.4 (1837)"; leaf n81 of the scan, from Smithsonian Libraries. The credit is John Gould and Elizabeth Gould · The Birds of Europe · 1837 | The print: the picture lies on its side on the leaf, and its lines run up the leaf's side: "RED-LEGGED PARTRIDGE." and, under that, "Perdix rubra, (Briſs:)"; in the picture's left corner "Drawn from Nature & on stone by J & E. Gould."; in its right corner the printer's line, which ends "Hullmandel."; on the leaf's lower margin, in pencil, "260". The tie: the print's own words hold the card's English name. | edited after the cut: the cut kept the painted strip of land behind the bird, with its far hills and bushes, and took the white throat for paper: the bird's own mask stands in the cut's place, so that the throat with its drawn front edge is back, the scene is taken away, and a soft patch of the painted ground is left under the feet. Its credit adds "background removed, edges softened". It has a larger picture for the card's page |
 | Neotropic Cormorant (653) | *Avium species novae*, the volume its record at the Archive calls "t.2 (1825)"; leaf n328 of the scan, from Smithsonian Libraries. The credit is M. Schmid · Avium species novae · 1825 | The print: under the picture, in one line, "CARBO brasilianus . Mas" and, under that, "Tab .CVI ."; a small cross stands before the name, by hand. No line names who drew or engraved the plate. The tie: The plate prints Carbo brasilianus: the species word of the card's name, Nannopterum brasilianum, under another genus. | edited after the cut: the cut set its window inside the scan's left and right sides and so cut off the hooked tip of the bill and the tips of the tail feathers, which the scan has whole: the plate is cut again with the whole scan as the page, and the bird is whole; that cut still kept rests of the shadow that the plate draws on the ground beside the standing leg, a speck of the page by the head and a strip of the scan's darker edge beside the bill: in six small regions the bird's own mask stands in the cut's place and takes these out; everywhere else the cutter's cut stands. Its credit adds "recut, background removed". It has a larger picture for the card's page |
 
-**What was not taken.** Four more leaves were looked at with these and were not taken then (three of them, the Indian
-Peafowl's, the Red Wattlebird's and the Rufous-Banded Honeyeater's, came into the pack later, the
-Indian Peafowl's as its line says, and the Red Wattlebird's and the Rufous-Banded Honeyeater's, the
+**What was not taken.** Four more leaves were looked at with these and were not taken then (four of them, the Indian
+Peafowl's, the Noisy Miner's, the Red Wattlebird's and the Rufous-Banded Honeyeater's, came into the pack later, the
+Indian Peafowl's as its line says, the Red Wattlebird's and the Rufous-Banded Honeyeater's, the
 Red Wattlebird's by another print of the bird, as "The plates that were cut on 12 December 2026 and
-came in after the answers: cards 285, 329, 338 and 342", below, tells); none of them got a record or
+came in after the answers: cards 285, 329, 338 and 342", below, tells, and the Noisy Miner's, as
+"The plate whose name a second book ties, in the pack since 14 December 2026: card 317", below, tells); none of them got a record or
 a picture with these:
 
 - the Noisy Miner (card 317), [the leaf](https://archive.org/details/birdsAustraliav4Goul/page/n315/mode/1up): the print was cut and edited (the two birds' pale heads and tail tips brought back, two branch ends softened), and the edited picture was looked at closely twice and found wanting twice: first the bills and the lines under the throats, which were then mended, and then small marks of the page that the picture still keeps as if they were drawn (a dark dot under the lowest leaf, two grey-blue blots, a dozen small dots and two slivers of paper between stalks). A picture that is found wanting a second time is not taken. Each mark would go with a small region over paper alone; the birds themselves are whole and sound.
@@ -5310,6 +5312,24 @@ One plate came into the pack on 14 December 2026: the Steppe Eagle's (card 469).
 | Steppe Eagle (469) | The page: Description "Aquila nipalensis nipalensis (Subspecies of Steppe Eagle )"; category "Aquila nipalensis (illustrations)"; the credit is W. Hawkins · Illustrations of Indian Zoology · 1830–1832. The print: under the picture the title, "WHITE BANDED EAGLE.", and under it "AQUILLA BIFASCIATA", with two L (both readings, sure); a third small line gives a scale, a place and "March 1802"; at the far left a small sloping line that ends "by W Hawkins" (both readings), whose first word the scan's edge cuts; at the right the line of the firm that printed the plate. | edited after the cut (recut, background removed): the table of "The edit", above, has its row |
 
 The Steppe Eagle's plate: the plain cut ended the tail's pale tips in a straight line at the page window, took the log's sawn end, the wing's pale edge and parts of the tail's tips for paper, and kept the scan's paper between the legs and beside the right leg; the edit cuts again from the whole scan, lets the bird's and the log's own masks stand at those three places, which makes them solid, and clears the two gaps and a fleck under the wing tip along the bird's outline. The plate has the larger picture of its edit.
+
+### The plate whose name a second book ties, in the pack since 14 December 2026: card 317
+
+One plate came into the pack on 14 December 2026: the Noisy Miner's (card 317). It comes from a leaf of a book at the Internet Archive: leaf n315 of the scan of John Gould's *The Birds of Australia*, "v.4 (1848)" by the record of the book, from Smithsonian Libraries, a volume that the pack had plates from already ("A plate from a book at the Internet Archive", above). The leaf's picture is in `fetched.tsv` as it was fetched on 4 December 2026, and the record of the book is the `book` row that the table had. The leaf stands in the list of what was not taken in "The plates from books that were cut on 11 and 12 December 2026", above, where its picture was found wanting twice; it was made anew after that, on 12 December 2026, and waited for a kind of note that says how its name is tied.
+
+**The name.** The print is lettered "MYZANTHA GARRULA", as two readings made apart give the two words letter for letter, with the short names of the two who named the bird after them: a name that is no name of the card's bird today. A second book of the same author, his *Handbook to the Birds of Australia* of 1865, has the bird under the heading "MYZANTHA GARRULA, Vig. and Horsf.", lists this plate there by its book, its volume and its number ("Myzantha garrula, Gould, Birds of Australia, fol., vol. iv. pl. 76."), and gives under the same heading the name Latham gave the bird, "Gracula melanocephala", whose species word is the card's, and the card's genus in an older spelling. The record quotes those lines under `read.name` from the text of that book's scan, as a machine read it, which is a `book` row that the table had. The card's name as it is written today, *Manorina melanocephala*, stands in neither book. So the record's note `name-tie-other-book` ("How a name is tied", above) gives the lettered name and Latham's name with the three passages, and the credit says: "The plate letters this bird Myzantha garrula. A second book lists this plate under that name, beside the name Gracula melanocephala, whose second word is the second word of this card's scientific name. This card's scientific name as it is written today stands in neither book." The plate keeps its line under `species` in `decisions.json`, which says what the tie rests on as the note does. That the listed plate is this plate, and that Latham's name is the card's bird, are judgements of the words quoted; no work on the birds' names was read beyond the two books.
+
+**The credit and the ground.** The small line at the picture's lower left names the two who made the plate, and the record quotes of it what two readings give alike, "Gould and" and "Richter del et lith."; the line at the lower right is the printer's. The credit names John Gould and Henry Constantine Richter, and the plate stands on the ground `artist`: the year of death of each is quoted from the person's page at Wikimedia Commons, a row of the fetch table (1881 and 1902).
+
+**The picture.** The plate went through the three steps of "The edit" (above) before it came in: the cut was made again with a smaller hole area, which clears the scan's paper from the closed gaps between the leaves, the stems and the birds; the birds' own mask stands round the two tail tips and over the pale foreheads, faces and throats, and it makes the white belly of the upper bird and the white belly and under-tail of the lower one solid, which the plain cut had taken for paper, so that the ground showed through both birds; the two branch ends at the right, which the cut's window ended in a straight line, fade out. The birds, the spray and its flowers are the scan's own pixels. The plate has the larger picture of its edit.
+
+**One plate with a fault that stays.** The plate went through the three steps of "The edit", above, and the fresh look that passed its picture, at the card's size and in the larger picture, let small things pass that were not mended. It was answered on 12 December 2026, for the plates that were shown then, that a plate with a small fault of these kinds is shown as it is where its bird is whole; this plate was held to that answer and is shown as it is. Its row of the table of edited plates ("The edit", above) says what was done and names each:
+
+- the Noisy Miner (317): of the spray's cream blossoms only their stamen dots are left and one bud with its stalk is gone, both since the plain cut; some grey specks of the page of about one pixel of the card, a nick of about two pixels of the card at the lower bird's forehead, a half see-through step of 1 by 3 pixels of the card at the base of its bill and partly see-through highlights on three toes stay; under the upper bird's lower bill a ragged lobe of the chin of about 5 by 3 pixels of the card stays with a pinhole in it, pinholes of under a pixel sit on the lower rim of the lower bird's tail, and a hairline along the leaf on its under-tail is half see-through
+
+| plate | what the record of the book gives and the print is lettered with | what became of the cut |
+|---|---|---|
+| Noisy Miner (317) | The record of the book: creator "Gould, John, 1804-1881"; date "1840"; volume "v.4 (1848)"; the credit is John Gould and Henry Constantine Richter · The Birds of Australia · 1848. The print: a page of a book with one picture: two birds on a leafy, flowering spray, the upper one in side view, the lower one head down with a leaf across its body. Under the picture the title "MYZANTHA GARRULA" with the short names of the two who named the bird after it, at the lower left the line that names Gould and Richter and ends "del et lith." and at the lower right, in the shadow of the gutter, the printer's line, of which two letters stay in doubt in both readings; the letterpress of the leaf's other side shows through faintly. | edited after the cut (recut, background removed, edges softened): the table of "The edit", above, has its row |
 
 ## The American Bittern's wider scan
 
