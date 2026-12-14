@@ -166,7 +166,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "It also eats small arthropods. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
+   "line": "It also eats […]. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
    "key_sha256": "02038648d4830a26cbc4b97a951b3c2fa0bf65ab9c1e326ab2f24ada45f75040",
    "note": "'Small arthropods, catching […]' matches the line.",
    "rests_on": [
@@ -964,6 +964,19 @@
     "wp:Distribution_and_habitat/p1/s1",
     "wp:Distribution_and_habitat/p1/s1",
     "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13014",
+   "verdict": "true",
+   "line": "It eats small arthropods as well. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
+   "key_sha256": "5f22934e212d543b45c99edb4911f20c3520d396e3ee7256d361059e1115837b",
+   "note": "The grounds say \"also feeds on […]\". The line says the same in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
    ]
   }
  ]

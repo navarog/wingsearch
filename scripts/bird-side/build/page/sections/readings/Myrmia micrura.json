@@ -1,0 +1,689 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Myrmia micrura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In all South America no bird is smaller than this hummingbird and one other, the gorgeted woodstar.",
+   "key_sha256": "e9c7ec2139219208bdbd803da275923245da831c8fd46a38224a814ea52d6b18",
+   "note": "Grounds: 'It and the […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Another, the little woodstar, is longer by only a little.",
+   "key_sha256": "388565234b8ffe1e9a93650eaa23fafcc59193ae05fb01c548d3e2633677a2ae",
+   "note": "Grounds: 'the little woodstar […]'. 'Longer by only a little' says the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "How long: about 6 cm",
+   "key_sha256": "a1f3bd202b9d98d400c4d6e22d416d3c6bda8106760ca21cf77c2f397ae712af",
+   "note": "Grounds: 'about 6 cm […]'. The number, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "How heavy: about 2.3 g",
+   "key_sha256": "b7cf7c42b229f0746c08b5f6e9833045e8c5ffe39ff00f72f1623aab6a566649",
+   "note": "Grounds: 'weighs about 2.3 g'. The number, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Male and female are both shining green above.",
+   "key_sha256": "7a2409056ef98fd8954b97d6b45383605856c19191c380811d669da254a99405",
+   "note": "Grounds: 'Both sexes have […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "The black bill is very short and curves down slightly.",
+   "key_sha256": "aa97b863234d3bf17000a58cd0974323902a14ead95c4b63fdef2cab01047628",
+   "note": "Grounds: 'a very short […]'. 'Curves down slightly' is a plain rendering of 'slightly decurved'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "A male’s throat patch, called a gorget, is glittering violet. A white stripe runs from his bill to under the eye, and his breast is white.",
+   "key_sha256": "9f5711cd1ad7125026fbedf16891cbb42434a8c6715642c2d94c62287628f429",
+   "note": "Grounds: 'Males have a […]' and 'Their gorget is […]'. Leaving out the dingy flanks is not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "doubt",
+   "line": "A female has no bright gorget. Her underside is pale: from a buff-tinged white to cinnamon buff.",
+   "key_sha256": "30e19cdf2a0aa9c69e043e36d7e62ce4b315e1760e77764f620e4d885e6c67aa",
+   "note": "Grounds: 'pale buffy whitish […]'. Here 'pale' may describe only the buffy whitish end. The line makes the whole underside 'pale', including cinnamon buff.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look3",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "The tail is very short: green on the middle feathers, blackish on the rest.",
+   "key_sha256": "7f07fddb05e1d7884a1673e161d8a81463d0bd7aad042edd5e58b3b4b249796b",
+   "note": "Grounds: 'Their very short […]'. The female's tail is said to be like the male's, so a general statement holds.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "A female’s tail is like a male’s, but the outer feathers have white tips.",
+   "key_sha256": "8f65682fe6828a629597a9bc74404e4a5d6ba3dce62346cbcfc9e27399981d64",
+   "note": "Grounds: 'Their tail is […].'",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It lives in dry scrub, in shrubland and in gardens.",
+   "key_sha256": "3d163f69f11870e750344b00799db54c751832983c42765ac1de967116ed88f0",
+   "note": "The source says \"arid scrub, shrublands […]\"; \"dry scrub\" is a plainer word for arid scrub.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Mostly it is found on low ground.",
+   "key_sha256": "9bb9758551e8204e58893c8adf389f7b7b7b3436e60ca05602029ecda0f13fe7",
+   "note": "The source says \"mostly a bird […]\"; the hedge \"mostly\" is kept and \"low ground\" is a plain word for lowlands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "alt-ecu",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In Ecuador, usually below: 200 m",
+   "key_sha256": "1f7aa2f40419d725fa254106fb26f3781dcdfc3eb7d9e3a5b5b1e35f41fcaf94",
+   "note": "The source says \"In Ecuador it […]\"; the figure, the unit and the hedge \"usually\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "alt-loja",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In Ecuador’s Loja Province: up to 800 m",
+   "key_sha256": "40d58de73268d5fde9093ea20ead924c477d444497ed523ab6db95775c8b0f52",
+   "note": "The source says \"in Loja Province […]\", which the line gives as an upper limit of 800 m in Loja Province.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In Peru, too, it usually lives no more than a few hundred metres above the sea, but here and there it is found up to 1,200 m.",
+   "key_sha256": "d4188eb72332ac668f4f055fddaeefe1bbdc4f6b47761ae745b5422af0f7432f",
+   "note": "The source says \"usually found within […]\"; \"usually\" and \"locally\" (here and there) are both kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It feeds on nectar. It looks for it at every height, but most often it feeds near the ground.",
+   "key_sha256": "a90652a844318c9f84bc7f13f4b38df0e84134fc161ca2ad1cffd569e9526899",
+   "note": "The source says \"forages for nectar […]\", and the line keeps \"most often\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Small arthropods are part of its food too.",
+   "key_sha256": "55181fd752419bcc0f8978c5e9255bb6585ed34c82847b9ae27280a3e00b57f8",
+   "note": "The source says \"It also eats […]\"; the line adds nothing to it.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "food3",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Not much is known in detail about what it eats. It has been seen feeding at flowers of two plant families, Malvaceae and Fabaceae.",
+   "key_sha256": "74baa2b315cdb22bbe06fdf2337b08fb325e7afb42a29e5a21ab3572c3f9575b",
+   "note": "The source says \"Details of its […]\" and that it was \"recorded feeding at […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "0e39cc56541ec20c889b04cf9821cae7492071b9f325e774d925e4612960dbca",
+   "note": "The source says \"the clutch of […]\"; the line gives 2 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 15–16 days",
+   "key_sha256": "92494d1cb65dffdde26cc035d075878d9cf34dba61249130e960b2dff7615bb2",
+   "note": "The source says \"incubates the clutch […]\"; the span and the unit match, and leaving out that the female does it is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 22–23 days",
+   "key_sha256": "24c29e88d4d80606a3db78774602959ad5ceb2fe640d717b2d8a9549925db5d5",
+   "note": "The ground says \"fledging occurs 22 […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "The female builds the nest, at a place where a thin branch forks.",
+   "key_sha256": "d660743766d02f60d6542e1bc4c65f5533eac952012ff03c7fef3125390a42c2",
+   "note": "The ground says \"Females build a […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "The nest usually sits 0.6 to 2.6 m up from the ground.",
+   "key_sha256": "27fa23633cec4a4d2a1d29965064a79549f9580c3a64f547d11e9363b6f182ba",
+   "note": "The ground says \"typically 0.6 to […] ... above the ground\". The hedge \"typically\" is kept as \"usually\", and the figures match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It is the female who sits on the eggs.",
+   "key_sha256": "de02565d8d7368c23c50d4be9bcdf8a5ba250c4e2779b08a1cc89fc56461ecba",
+   "note": "The ground says \"The female incubates […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In south-western Ecuador it breeds mainly between March and May. Nearly all that people know of the timing of its breeding was seen there.",
+   "key_sha256": "a570fee9c72b02116999a353bd33790bb27ffd8c51f6b031af45be78f4933db1",
+   "note": "The ground says \"Almost everything that […]\". Both hedges are kept (\"mainly\", \"Nearly all\").",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In courtship, a male flies a path shaped like the letter U.",
+   "key_sha256": "1253873e97dd88de48ce0861781737317986106142b49a4e88546731bb3e8fb4",
+   "note": "The ground says \"Males make a […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "While he flies it, he sings.",
+   "key_sha256": "78cad3b32d6a0175719a74bbd4c4844f522c4fe78ba779f80e9aa3e40a16c87f",
+   "note": "The ground says the male's song is \"given during the […]\". The courtship flight of the line above is that display flight.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Over most of its range it stays the whole year.",
+   "key_sha256": "c8f542ef89d5bc2197486f437fc0bfc0c68ff56926fb7fa87e7e4ce94a9edb62",
+   "note": "The ground says \"a year-round […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It seems, though, to leave the land right beside the sea when the rainy season comes.",
+   "key_sha256": "cbd8a49b9fef0f1360b9bfac7869596355d6c1f82b65702ed05303346c59e600",
+   "note": "The ground says \"seems to leave […]\". The hedge \"seems\" is kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "which",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Ecuador and Peru are each filled whole, though a sentence places the bird in a part of each: from the south of Manabí Province as far as the northern part of La Libertad Department.",
+   "key_sha256": "eae8a8473d603875816c4a17180a916d45e0d54a68290ef01fbd9fb4a165fa5c",
+   "note": "The legend fills Ecuador and Peru whole from \"It is found […]\", which names only the lands, as T4 and T5 allow. Another sentence places the bird \"from the southern […]\", as the line says. Ecuador's fill also holds the Galapagos (T12), but the line says nothing against that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Its home is in two countries: Peru and Ecuador.",
+   "key_sha256": "819db2fd30b34ae9e9e8237d16e9d41590dfa12995b11a7c39e47ca63c7a33d8",
+   "note": "The ground says \"found in Ecuador […]\". The line names exactly these two countries and adds no other.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Its range begins in the south of Ecuador’s Manabí Province and runs south into Peru, where it reaches the northern part of La Libertad Department.",
+   "key_sha256": "711e6125378839fad25b33a020f20543e983a3f59d9426a759f9ffb19b81e477",
+   "note": "This follows \"from the southern […]\" closely.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Nobody knows how many there are, but people think the number is holding steady.",
+   "key_sha256": "9a11235de8ca95163d32649d8f696cbddc0df66b4ebdbc2cd5a913df1fad75fe",
+   "note": "The ground says \"population size is […]\" and \"believed to be stable\". The line keeps both the unknown size and the hedge 'believed'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Its range is fairly large.",
+   "key_sha256": "1c9969af606f3778cdac2bbab2ba71326706c6211006b494e7eb43c4aab77075",
+   "note": "The ground says \"It has a […] the line keeps the hedge 'fairly'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "con2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "In Ecuador it is counted as fairly common to common. For Peru the judgement is uncommon to fairly common.",
+   "key_sha256": "0694f08e27504b81403e4172a31621f54f10b91ef0facee0ba7b5bef2dc9c1af",
+   "note": "The ground says \"considered fairly common […]\". The line gives both spans unchanged.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "The nest is a cup made of plant down and spider web.",
+   "key_sha256": "0a6289a0f634d7c81b3b84c2e6cc31bd7416f07edd0e1d512d9df11496c42de0",
+   "note": "The ground says \"a cup nest […]\". The line only leaves out that females build it and where.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Flowers that people plant around their houses often attract it.",
+   "key_sha256": "19233d93da332c96cea45a48882d3b5862d246b4e3a694f9251bf8eb02988101",
+   "note": "The ground says \"often attracted to […]\", and the line keeps 'often'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It has a genus all to itself: no other species is placed in Myrmia.",
+   "key_sha256": "7a6753f3d05bf64ed4e6077dc8ba4086d00e58926d2d1379d19e8d3608c95347",
+   "note": "The ground says \"the only species […]\", which carries the line's 'only'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Nor is it split into subspecies.",
+   "key_sha256": "3f68cac29395d01999870c9352493bbf3accc81d19a9f40d7f973f295c91ce38",
+   "note": "The ground says \"has no subspecies\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Its genus has been Myrmia since about 1876. Before that it was placed in the genus Calothorax.",
+   "key_sha256": "e0c643f7f55dbf1744a3375e01e55fd053ef95514b8312116078ff0eccfa413d",
+   "note": "The ground says \"originally placed in […]\". The line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13012",
+   "verdict": "true",
+   "line": "It belongs to a group of hummingbirds known as the “bee hummingbirds”.",
+   "key_sha256": "d2bafb57c2d0e326de262bd118bb043f172492e3ec04b699390ad8554ed8cba4",
+   "note": "The ground places it in tribe Mellisugini […]'\". The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Short-tailed woodstar”, the revision of 16 October 2026: nothing in it gives one. Wikidata, item Q678454, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "3de07710129b7e88a3273cac2b359a59f2ee296060de8d8c5a8b0ab9f29b6f05",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements carry no P2050."
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the two countries and no more. The bird lives in a part of each: from the south of Manabí Province in Ecuador as far as the northern part of La Libertad Department in Peru, as the second line below says.",
+   "key_sha256": "479deff296302716657eae5288f09383f6c3e47acb71921582652a01c66eb619",
+   "note": "The lead sentence \"It is found […]\" names only the two lands, and T5 says to fill a land whole where only the land is named. The range sentence (\"from the southern […]\") does make it a part of each, and it is the second line on the page.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13012",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2658224555d0c227a1069b93aab4c951e63d51095176e2fb47bf384e53f360f5",
+   "note": "\"It is found […]\" names Ecuador as a place of the bird with no hedge. T4 and T5 say to fill the named land whole, Galapagos included.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "13012",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "50a08e15ea8ca277637863f456eb7cb7356476347f8d0a56dab70d56fe318b9f",
+   "note": "\"It is found […]\" names Peru as a place of the bird with no hedge. T5 says to fill the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "be12ea8713e1b1db3a3cbbb8a9fe04c8cbed14c01e7da1fad35c4c6c74475fce",
+   "note": "The sentence states only that the IUCN assessed it \"as being of […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13012",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0c389e823f42a792819d32bebeab41590630b8f0cf530074521110dd55e2d8a0",
+   "note": "The row stands over \"about 6 cm\", which is the bird's length (\"about 6 cm […]\").",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13012",
+   "verdict": "true",
+   "line": "One of South America’s two smallest",
+   "key_sha256": "79495b6e60bcffef630a7de3e5240db93c955c82edb32633ff26f04b011326d4",
+   "note": "The ground says \"It and the […]\". The title says no more; the little woodstar's being only slightly longer is given beside it.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13012",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "f5f6abb099b45e0da4e7c20bf211a760b27e5037f64a826fd1ecad1476a613c0",
+   "note": "Everything under the title describes the bird's plumage, bill and tail, as in the Description sentences.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "13013",
+   "verdict": "true",
+   "line": "A female has no bright gorget. Her underside runs from a pale, buff-tinged white to cinnamon buff.",
+   "key_sha256": "f7d40ac18e8d16e553cedc925ab2edc523886e38e6bbd167d7386966fa37e11f",
+   "note": "The grounds say 'Females lack the […].' 'Pale, buff-tinged white to cinnamon buff' is a plainer wording of the same span.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Myrmia micrura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13013",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "e63805d72a739deb62f957b154baa21a798db15a8d3a09f2bcf7d3595d207a55",
+   "note": "Every statement under the title describes the bird's appearance: upperparts, bill, gorget, eye stripe, breast, underparts and tail. 'How it looks' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9"
+   ]
+  }
+ ]
+}

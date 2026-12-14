@@ -1,0 +1,909 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The dipper walks off its perch into the water and goes under on purpose. Down there it swims, using its wings as if it were flying.",
+   "key_sha256": "699dd4c486b8575b6525e42248031fa9980d01e4e9d2b67eb4c5d1fe4f154033",
+   "note": "The line follows 'From a perch […]' and 'progression beneath the […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Its strong feet grip as it goes in. It cannot walk along the bottom, though: it keeps itself down by the work of its muscles, head low and body slanting.",
+   "key_sha256": "7c33bdbe0ef13742b41043f94ec5c71984fedf338d2594dc6586e1651542c966",
+   "note": "It matches 'it grips with […]', 'cannot ... walk along the bottom' and 'holds itself down […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Often a row of bubbles coming up gives away which way it is going.",
+   "key_sha256": "5614442ddecffbddcba420dbb66bfd64ad5cf2db5a9526df857a51cba604763d",
+   "note": "The line keeps the hedge: 'its course beneath […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "A book of 1873 puzzled over its diving: the living bird is lighter than water, so how can it go down and keep itself at the bottom?",
+   "key_sha256": "6a4fcff589774a302a4a3170f769d137858b56b0b1375233ebe3292a18ad8f63",
+   "note": "Gould's 1873 book asks 'as the living bird is lighter than water, how is it able to descend and sustain itself at the bottom?' The source kind and year are right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Its silky feathers keep the wet out, the book says: when the bird comes back up, the drops that roll off it are the only sign that it was under.",
+   "key_sha256": "6b751f405807175ece61fd2e4bd0e247a8e1760d31f5bc520adab5c9aaca4a8e",
+   "note": "It matches 'silky plumage is impervious to wet ... the pearly drops which roll off into the stream are the only evidence of its recent submersion' in the same 1873 book.",
+   "rests_on": [
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13002",
+   "verdict": "true",
+   "line": "How long: about 18 cm",
+   "key_sha256": "26499d637d2f970d161d6230a3fa689fd68fcd8451d27973e84d9caf93ecc167",
+   "note": "'about 18 cm […]': the number, the unit and the hedge are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "A round bird with a short tail. Its throat is white, and so is the top of its breast; under the white lies a warm chestnut band, which darkens to black on belly and flanks. The article adds that one subspecies has a black band on its belly, and that young birds have no chestnut band.",
+   "key_sha256": "2a86b2a92aeb1765fd8b41a273ba35894015f18c840555f0ec04f2f7bf4e5e33",
+   "note": "Each part has a ground: 'rotund, and short tailed', 'throat and upper […]', and 'The young ... have no chestnut band'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "sexes1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book says male and female are so much alike that only cutting a bird open tells them apart for certain; the female is somewhat smaller.",
+   "key_sha256": "61009e07388e5f4a32d8b4837378fa82013da84b25b57d3fadbe25e492624031",
+   "note": "Gould 1873 says 'dissection must be resorted to to distinguish them with certainty; the female is, however, somewhat smaller'.",
+   "rests_on": [
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Look for it where water runs fast: on rivers and streams, or on the lakes they flow into. It is closely tied to such places.",
+   "key_sha256": "4af0ff5b70efd7f04d3d71b9cef45f60005a6f0f19ebf173e8ad25f02da9b5fc",
+   "note": "The ground reads 'closely associated with […]'. The line rephrases this plainly and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book sets it beside the kingfisher: the two are seldom found in the same places. The kingfisher keeps to rivers that flow through fertile country, this bird to fast, clear streams that run down the mountain-sides and through the glens at their foot.",
+   "key_sha256": "eef0a6d8f2e571f0d50273eef2845ef091bfaa0a7b68c2584ecb52ebcc2658fc",
+   "note": "Gould 1873 says 'seldom found in the same situations, the latter being a frequenter of rivers flowing through a fertile country, while the Water-Ouzel resorts to the rapid and limpid streams which descend the mountain-sides and run through glens at their base'.",
+   "rests_on": [
+    "habits3",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Frozen hill streams force it down into the lowlands; it even visits the coasts then. Some birds stay if there is still open water.",
+   "key_sha256": "01ded38fa8befe06a23071ccc2856326f9d893a05006c934bb062fac9e3b7465",
+   "note": "Matches 'forced to descend […]'; only 'swift' is dropped.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "It usually eats water animals without backbones: caddis worms and the larvae of other water insects, beetles, and freshwater molluscs. It also takes fish and small amphibians.",
+   "key_sha256": "32efec2a3cb3fdcc4adf3ce4d0a244f3cca606b920ed50fa9c4935ae5f856046",
+   "note": "'usually aquatic invertebrates […]'. The hedge 'usually' is kept, and the genus names may be left out.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "One favourite is Gammarus, a small crustacean of the shrimp kind.",
+   "key_sha256": "d21e4344320c9973c45d140228f820b185b993f297ba0b44af41598241c377e0",
+   "note": "'A favourite food […]'. 'One favourite' keeps the sense of 'a favourite'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Fishermen believed it ate the eggs of trout and salmon, an 1873 book tells, and so in some parts of Scotland it was killed by every means. The book’s writer took pains to look into the charge and did not think it proved.",
+   "key_sha256": "d75c4bc192bb944a336fd55dbeb1020ce457030b2877a51ddfec0e78b6eadfff",
+   "note": "The 1873 book's words: fishermen's 'belief that it feeds upon the ova of the trout and salmon', 'in some parts of Scotland it is destroyed by every device', and 'the charge ... has not been established' after 'taking considerable pains to investigate'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "He suspected that it mainly eats insects, their larvae and small shelled molluscs, and thought it may even do good: many water insects attack fish eggs and fry.",
+   "key_sha256": "228f1244b69cecc1537ef8f08eb0125427a7a4ba447210783ba9a82a11e546e9",
+   "note": "'I suspect that insects and their larvæ, with small shelled mollusks, constitute their principal food' and 'it may be ... beneficial ... as many aquatic insects will attack the ova and fry'. The hedges 'suspect' and 'may' are kept.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–8 eggs",
+   "key_sha256": "e469b50e2549bacf5c7241b2039fcaa421be88758a32ef8b1cbab7a9f162fffb",
+   "note": "'The clutch can […]'. Leaving out the usual four or five is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Days until hatching: about 16 days",
+   "key_sha256": "961bfe0b7b95b2a42ad171b9f1a74c909aa62ccb9edbad3b564d929560012d9e",
+   "note": "'The eggs hatch […]'. 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Age when chicks fledge: about 22 days",
+   "key_sha256": "183a9c1813985c2f6638c778b8d8a4b3a22d943c4501aced228930cda9b133e0",
+   "note": "'The chicks fledge […]'. The hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s16"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The nest is a dome with its entrance at the side, built of leaves, moss and grass stems; inside sits a cup of hair, rootlets and stems.",
+   "key_sha256": "fa7caf21e792b8641ab40bfd17646750081527ddd9c5be33691acf520a5c5851",
+   "note": "'dome-shaped structure […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "It is almost always built very close to water or above it, often on a ledge of rock or in a hole. Bridges and other things people have made are used too.",
+   "key_sha256": "6350523849961e9716b2f8ca80090436d12b4b6a616d0ba489b28cb8a2ee7037",
+   "note": "'almost invariably built […]'. The hedges 'almost' and 'often' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The eggs are white, smooth and glossy, and measure 26 mm by 18.7 mm. One is laid each day.",
+   "key_sha256": "77e99befbd263be8461d991435ef61ba6eb30c37545d59f5ff57a9cd0c92c8e6",
+   "note": "Grounds: \"smooth and glossy […]\" and \"The eggs are […].\" The line leaves out the weight, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book: before an egg is blown it shows a very delicate, transparent pinky flesh colour; afterwards it is pure white.",
+   "key_sha256": "8b41c5f0a925560fe38de6fa91e8b8a904ea405555bb82c16e372565e21c193f",
+   "note": "Gould's 1873 book: \"of a very delicate transparent pinky flesh-colour before being blown, after which they become of a pure white.\" The kind of source and the year match the grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The female sits on the eggs, and the male brings her food. After hatching, both parents feed the chicks.",
+   "key_sha256": "605dce141808c0e1b9fed7cf3b0a29f5db2b317421f993203da45e80213088e4",
+   "note": "Grounds: \"incubated by the female\", \"The male brings […]\" and \"both parents feed […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Once the young have fledged, their parents go on feeding them for another week; it can last 18 days. A pair raises one or two broods, usually using the same nest.",
+   "key_sha256": "a1c7fd373e0933c0859f53694cf42ee262b2ec4d25b8fe780817eb78d7701bf0",
+   "note": "Grounds: \"continue to feed […]\" and \"One or two […].\" The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s16",
+    "wp:Breeding/p1/s18"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "It often perches on a rock with water swirling round it, bobbing in sudden jerks, its short tail cocked up.",
+   "key_sha256": "039c19a18504f2affa15e1e3840a523ea7cdf4e1c529f4f3a726c6d498575141",
+   "note": "Grounds: \"It often perches […].\" The hedge \"often\" is kept, and \"a rock\" for \"the rocks\" adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "It flies fast and straight, short wings whirring without a pause or a glide, and its call in flight is shrill: zil, zil, zil. Then it either drops onto the water to dive, or plunges in, making a small splash.",
+   "key_sha256": "6d775e239b261ccf4cd37fd0db983faf100de9f467edb7a3b3d9ee0b2bcc94cc",
+   "note": "Grounds: \"flies rapidly and […]\" and \"either drops on […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The male’s song is sweet, like a wren’s.",
+   "key_sha256": "b1bc1fd384eeb812bda4d92ae6dc29084b492c424857434cd4f1d72c2a46139b",
+   "note": "Grounds: \"The male has […].\"",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "When he courts, he sings as he runs and strikes poses, showing his snowy breast; in display he makes long, high flights like a common kingfisher’s.",
+   "key_sha256": "9d60f29a7a93099b653182d633da4a02e59c6a6ece5069fe4b6cc4f266985a8b",
+   "note": "Grounds: \"the male sings […].\" Leaving out the calls is no fault.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "which",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "England, Scotland, Wales and Ireland are each filled whole for the words of a book of 1873, though the book has the bird there mostly on rocky rivers. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "dca6a43a8cfe0f1aa237be408dce2661f0bce688e60952189c94fa178efc7c09",
+   "note": "The legend fills England, Scotland and Ireland for \"England, Scotland, and Ireland\" and Wales for \"the rocky rivers of Wales\". Whole fill for a named part agrees with T4, T5 and T11. The book says \"the bird mostly frequents such situations\", and the not-drawn list holds the book's other names (Dartmoor, Cumberland, the Continent words).",
+   "rests_on": [
+    "habitat1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Its home is in four parts of the world: Europe, Central Asia, the Middle East and the Indian subcontinent.",
+   "key_sha256": "f481e23d013705da45420c3350f4c64a1ecd3effb1cb5f1241027b4819a3e7d8",
+   "note": "Grounds: \"found in Europe […]\"; the line names the same four regions.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book finds it mostly on rocky rivers, in Wales and in such places throughout England, Scotland and Ireland; sometimes also on small streams and rivers in less rocky parts of England.",
+   "key_sha256": "b4da6699d1761386a24d945b706e254d139f6a736eb8e357b30c56d7014ea905",
+   "note": "Gould 1873 says the bird \"mostly frequents\" the rocky rivers of Wales and \"all similar localities throughout England, Scotland, and Ireland\", and \"is sometimes found in the small streams and rivers of other and less rocky parts of England\". The source kind and year match; leaving out Dartmoor and the other named places is no fault.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the Continent, the book says, every mountainous country has it, from Spain and Italy to Norway and Lapland.",
+   "key_sha256": "53da2029a445a2a531140832b28b8f3d26df62ead80024b8a9a3edcdd09cae6b",
+   "note": "The book says \"all countries of a mountainous character, from Spain and Italy to Norway and Lapland, are inhabited by Water-Ouzels\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Norway counts it as its national bird.",
+   "key_sha256": "7259fec5507582b2e9fa32a62f08104796b37f84ccdb54b327322a5cd54fbd00",
+   "note": "The grounds say \"The white-throated […].\"",
+   "rests_on": [
+    "wp:Dippers_and_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "life1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "A dipper ringed in Finland holds the record for age: ringing data show that it reached 10 years 7 months.",
+   "key_sha256": "0f6bf95a5e67a18127555126b165bf507fe99fef8e742696744adbd851e640d0",
+   "note": "The grounds say \"maximum recorded age ... from ring-recovery […]\". The line keeps it to the record from ringing data.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "life2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "A dipper first breeds when it is one year old.",
+   "key_sha256": "127369b64d48091b67da6ddfefff8b5f12abbcbe60690cae35ac91cd8a997eb4",
+   "note": "The grounds say \"first breed when […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Chicks that hardly have feathers yet already dive: when disturbed, they tumble into the water at once and go under.",
+   "key_sha256": "605ac39e52ed37634ddcab3278fe7d68d97eb783871391951457348291c4f0b1",
+   "note": "The grounds say \"When disturbed, the […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s19"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The earliest detailed description of this bird dates from about 1183. Gerald of Wales wrote it in a book about his travels through Ireland: he described the dipper accurately, but called it a strange sort of common kingfisher.",
+   "key_sha256": "43d93710db06c7ca11aac25be9e40cc87b8aeecbaa96a1143e43d712703383d8",
+   "note": "The grounds give \"first detailed description ... dating from circa 1183\" and \"Topographia Hibernica, an […]\". They also say he \"describes the dipper […]\".",
+   "rests_on": [
+    "wp:Dippers_and_humans/p1/s1",
+    "wp:Dippers_and_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Fish that hunt, brown trout for example, may prey on dippers. For this species just one case is on record.",
+   "key_sha256": "d820014c02478401c710f47d7a8526810d83cbb712d87e18a3d588a4080bd1fe",
+   "note": "The grounds say \"Dippers may be […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The name comes from its sudden dips on the rocks, not from diving, though it dives too.",
+   "key_sha256": "1d845aae9e0f81ded3bb213c067dc9344549387146e22fab8d7a73f9ca9bd1e5",
+   "note": "The grounds say \"It acquired its […]\". The dips are the bobbing done while perched \"on the rocks\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Other names for it: European dipper, or simply dipper.",
+   "key_sha256": "dcf85b32e04b449546a8a8c8085a2afbb44b4d62ac640a5988ceb8dcda93e19a",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Cinclus aquaticus” and calls the bird the Water-Ouzel or Dipper.",
+   "key_sha256": "09cac1479548e1ec89ca312786002e7218e07884de3516b5b306a39e67a47f73",
+   "note": "Gould 1873 heads the account “CINCLUS AQUATICUS. Water-Ouzel or Dipper.”, which matches the line's year, kind of source, heading and names.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758 as Sturnus cinclus.",
+   "key_sha256": "bf47e3bc160825bcea25be037b0eba7fe4100a9bfc8dbbb14602829ebd6fa2ab",
+   "note": "The sentence says it was “described in […]”. Leaving out the Systema Naturae edition is no fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Cinclus comes from kinklos, an Ancient Greek word for small birds that wag their tails and live near water.",
+   "key_sha256": "01d5ffb85446d3e26f0ab021dadb5b06c88b2f9d377353486479a867bf4e5fc1",
+   "note": "The ground says “from the Ancient […]”. The line only uses plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13002",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”, and a shrimp of another kind for “amphipod shrimp”. The words under the three pictures are Wikipedia’s.",
+   "key_sha256": "3c90d86593b1ec39522ef8b9b66a05dac58ac1d0fbc3f272727aceaa352fc6cd",
+   "note": "The beetle picture is a winged beetle seen from above, held as a stand-in, and the shrimp picture is a shrimp held as a stand-in for “amphipod shrimp”. “insect larvae”, “beetles” and “amphipod shrimp” all stand in Wikipedia's sentences.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The book names “Dartmoor and Derbyshire”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "9bd9434a0a1ad398637e0d4d05cc852b8c6e799727590697006a89cc644c67c2",
+   "note": "The book names the tors “of Dartmoor and Derbyshire”. Neither is an area of the set, and the map's list puts them under “Named in the book, not drawn”. No ruling asks that they be drawn (T1).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The book names “Cumberland, Westmoreland, and Yorkshire”, and the map does not draw it: no area of the map’s set has any of these names.",
+   "key_sha256": "d7bc3eda71696cf9cfdb106b7fb74ea7b1bcda450999e4aa420de05ccdeb1e98",
+   "note": "The book names “Cumberland, Westmoreland, and Yorkshire”. These are no areas of the set, and the map's list puts them under not drawn (T1).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "13002",
+   "verdict": "true",
+   "line": "The book names “On the Continent, all countries of a mountainous character, from Spain and Italy to Norway and Lapland”, and the map does not draw it: the Continent and Lapland are no areas of the map’s set; Spain, Italy and Norway are named only as where a span of countries begins and ends (“from … to …”), and the map gives them no mark of their own.",
+   "key_sha256": "7d309a45f11d75688a853dc8b7b9aa8065088b87f6a4fa78baa6e1726cc1926a",
+   "note": "The book's “from Spain and Italy to Norway and Lapland” names these lands as the ends of a span of mountainous countries, and the map gives them no fill of their own; they fall only within Europe (T15). The Continent and Lapland are no areas of the set.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "13002",
+   "verdict": "true",
+   "line": "England, Scotland, Wales and Ireland are filled from a book of 1873; Europe and Central Asia, each whole, for two names in a sentence of Wikipedia’s, which the first line below rests on too. Europe whole is more than the book says: of the Continent it speaks only of the mountainous countries. The Middle East and the Indian subcontinent are not drawn: the map has no area of either name.",
+   "key_sha256": "123970a54a23979162cdf306cdf8154a49eebd56a77f09f8e15b4697312739bc",
+   "note": "The map lists Lives: England, Scotland, Ireland, Wales, Europe, Central Asia, which matches the book's “rocky rivers of Wales … England, Scotland, and Ireland” and Wikipedia's “found in Europe, … Central Asia”. The line rightly says Europe filled whole goes beyond the book's “countries of a mountainous character”; Europe is drawn with main parts by T6/T15. The Middle East and the Indian subcontinent stand in the list of no area.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat3",
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “England, Scotland, and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ddd24fd8b6609ba5426999554546c11100c22e80a66fd9633a47fb80a020673",
+   "note": "The book has the bird mostly in “all similar localities throughout England” and “sometimes found … in less rocky parts of England”, so it is found there. Filling the whole area for the book's partial meaning is allowed by the rule and T4, and England is filled as a part of the UK (T12).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “England, Scotland, and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9759e7f043c72e3396174d440103716e6a67be4d91a4d2d5fd0446436511f54d",
+   "note": "The book puts the bird in “all similar localities throughout … Scotland”, which is “Lives”. The book means only rocky river places, which the rule allows, and Scotland is filled as its own part of the UK (T13).",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “England, Scotland, and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eb15e59ece245dfc1fa384dab6500b63d067b07c0bac18c0ef2d8688f183dfe4",
+   "note": "Gould calls 'all similar localities throughout England, Scotland, and Ireland' the places the bird 'mostly frequents', so the book has it found in Ireland and 'Lives' fits. The book's Ireland is the whole island, so the area 'Ireland' falls within what the words cover; the line fills it whole per T4.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the rocky rivers of Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5ca9ec27722dd6c00329fcda975aa254dea9e7794abb22e5f2cdf81248ffc283",
+   "note": "'the rocky rivers of Wales' are places the bird 'mostly frequents', and Wales is named as the land the rivers are in, not as a named river. Filling Wales alone, apart from the UK's other parts (T11), keeps to the words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a1fceb737c73fbf5be3f4386085f2ea4d76e45e40d71395682beb4141b6e753",
+   "note": "'found in Europe' names Europe as a place of the bird with no hedge. 'Lives' fits, and the fill agrees with T6.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "647a0cdb2131ccd54b9541c8f357423f33b4c06036aee8ab1c829ec5e528d483",
+   "note": "'found in ... Central Asia' names the land as a place of the bird with no hedge, so 'Lives' fits.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Flying under water",
+   "key_sha256": "d077bf68cd4c102c40701dba203b14d8da17341d8e665a4d4334d885614631fe",
+   "note": "The grounds say 'using the wings […]'. The title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "habits2",
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "7c7d9786ea22bdec0015a4540d5351ee024c4b1df7cf1136e33b9a68a686bf9b",
+   "note": "Wikidata's 'wingspan: 28 centimetre' is the spread of the wings, so the name fits the figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ba02c6c18a07207d8ccfb9a269a36aac89b7f0e161df65e6284c3e1540035563",
+   "note": "The 28 cm figure is Wikidata's 'wingspan: 28 centimetre', as the line says.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f8b2a3b1d42dafa5336c9db7f4683aca464dbe89a610bb1443b394680b42fb9d",
+   "note": "The row stands over 'about 18 cm', which the sentence gives as the bird's length ('about 18 cm […]').",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c4e00c6a1730e11c7617f64082ff4ef4d66f0d2d93de2b741deea774c0ddadaf",
+   "note": "The row stands over 28 cm, which is Wikidata's wingspan; the name fits.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b89f620863eb7bb1e1cc547577aac10e416d14f1ebbbbe9dea2a90bd7f1124af",
+   "note": "The part holds the length, the wingspan, the plumage and the sexes' likeness in size and look. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "sexes1"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Usually four or five.",
+   "key_sha256": "47a73d245cbd9d249631b71950007cc68dc7506749a9dfdac603ce98bbbdd42f",
+   "note": "The grounds say \"four or five […]\", which matches \"Usually four or five\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "78119942d95d73d12bf18c54286ea2907c93fc13820ab1aa605ea9dc7d44b121",
+   "note": "The quotation is from John Gould, The Birds of Great Britain, vol. 2, 1873, a book of 1873. It says \"usually four or five in number\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "His calls on those display flights, in Wikipedia’s words",
+   "key_sha256": "07a4cf451281be820686280b39f244016140c2ae01c45b2d616a7b7411bdadf1",
+   "note": "The sentence says the male's long, high display flights are \"accompanied by sharp […]\". So \"his calls on those display flights\" is carried, and the block is Wikipedia's own words.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "303f8be219dc6ee325cc8f8ad666ff3abdeea5cb48273dcc030c25272fa548f8",
+   "note": "Everything under the title is behaviour (perching, bobbing, flight, diving, courtship display) or voice (zil, song, clink calls). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cinclus cinclus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "13002",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "d61df4d7b3424c2640ead20f789ece42fecf40b5e5c13156b608b7dfe708d0eb",
+   "note": "Under the title stand Wikidata's IUCN status 'least concern' and the ring-recovery maximum age of 10 years 7 months. The age of first breeding is a life-history fact that sits loosely under 'life span', but the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  }
+ ]
+}

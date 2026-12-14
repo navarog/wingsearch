@@ -886,6 +886,36 @@
     "wp:Description/p2/s2",
     "wp:Description/p2/s3"
    ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "notes1",
+   "kind": "say",
+   "round": "13017",
+   "verdict": "true",
+   "line": "There are 10 to 20 soft, whistled notes in its song.",
+   "key_sha256": "880ec79521fa5a28f65924bf1563125623947feff9dfeb9def0aa2725622ea4f",
+   "note": "The source says the song is \"a […] ... notes\", which the line gives without change.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "13017",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "e53a9c059231ccb6405aed6dba0da07e879ef49fb96bec1c977c628a4d3d2e65",
+   "note": "Everything under the title is about the song and the whistles it makes in a dispute. \"Its voice\" claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
   }
  ]
 }

@@ -349,7 +349,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "A male and a female form a pair (they are monogamous) and defend a territory for breeding.",
+   "line": "A male and a female form a pair (they are monogamous […] for breeding.",
    "key_sha256": "4490b03b9138dc534c9c3832b38c0fd0dd033b4d0f697998816bd8839f43212b",
    "note": "The grounds say \"White wagtails are […].\" The line adds nothing beyond that.",
    "rests_on": [
@@ -1011,6 +1011,37 @@
    "note": "In \"Northern European breeders […]\", \"move to\" stands in the same winter clause, so India and Southeast Asia are named as winter places, without a hedge.",
    "rests_on": [
     "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13003",
+   "verdict": "true",
+   "line": "A male and a female form a pair (the species is monogamous) and defend a territory for breeding.",
+   "key_sha256": "95aaf14507e762491814304a71a530f4e24ab74ff601dca659df0b4beb2a5bd8",
+   "note": "'White wagtails are […]' carries a male and female forming a pair and defending a breeding territory; the line adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "13003",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e150af9c2fabf100cd3dfbd860543c0edf4e7f475755f604ce4019ba08b22752",
+   "note": "The title covers what stands under it: monogamy and breeding territories, the sharp 'chissick' call (voice), nest desertion when a cuckoo parasitises it, and winter roosting flocks (behaviour). It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Status/p1/s7"
    ]
   }
  ]

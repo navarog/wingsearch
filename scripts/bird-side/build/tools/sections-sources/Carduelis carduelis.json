@@ -1,0 +1,26 @@
+{
+ "bird": "Carduelis carduelis",
+ "files": {
+  "sections/wikipedia/European_goldfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/European_goldfinch",
+   "fetched": "2026-12-07T15:12:09Z",
+   "bytes": 323414,
+   "sha256": "19eef5f295a301b05bcbdc58a94fac5763e4dcaadce4ae553366904a12131cd7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25418.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25418.json",
+   "fetched": "2026-12-05T00:41:03Z",
+   "bytes": 217294,
+   "sha256": "fcbeeee5a3cbc815128cbac284ceea334ad274efade6457c6d29f0b43563e041",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25418.html": {
+   "url": "https://www.wikidata.org/wiki/Q25418",
+   "fetched": "2026-12-07T15:12:19Z",
+   "bytes": 771132,
+   "sha256": "e7d18cc0f29f315a961ce428d95828fc99731ac0be1a226346a79c1f33d64298",
+   "licence": "CC0 1.0"
+  }
+ }
+}

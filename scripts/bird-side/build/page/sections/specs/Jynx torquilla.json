@@ -308,7 +308,7 @@
     {
      "line": {
       "id": "care1",
-      "say": "Male and female both sit on the eggs, but the female does more of it. For about twenty days the chicks are fed by both parents; then they fledge.",
+      "say": "Male and female both sit on the eggs, but the female does more of it. For about twenty days both parents bring the chicks food; then they fledge.",
       "on": [
        "wp:Breeding/p1/s6",
        "wp:Breeding/p1/s7"

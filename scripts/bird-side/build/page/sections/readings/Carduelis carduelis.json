@@ -1,0 +1,723 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "In breeding time the male’s face is red, with black marks round the eyes; the rest of his head is black and white.",
+   "key_sha256": "43ef3604ea3f00c9ea29295a30ec9adf04ae42a5f17addf69dac43aeb55bce59",
+   "note": "Grounds: 'The breeding male […].' The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Its wings are black, with a broad bar of yellow.",
+   "key_sha256": "98cc2fb2c39a8468f7d9c894fc5d4e37f7879c5d7d7ab3d8513264278fa8849a",
+   "note": "Grounds: 'Its black wings […].'",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Length, average bird: 12–13 cm",
+   "key_sha256": "b968df27416b0022e616cebfed27c6200d3ddecad92577e70d25c51ce9d6a458",
+   "note": "Grounds: 'The average European […] ... long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Wings spread, average bird: 21–25 cm",
+   "key_sha256": "578f45be6d842c8b0130e58cfcf9c39683195727bf51cdff2bea429f243225a8",
+   "note": "Grounds: 'has a wingspan […]'. 'Wings spread' names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The writer of an 1873 book called it “the gay gentleman of our smaller birds”.",
+   "key_sha256": "cdebe2e535e8c477125996696d282e963bf1b1b54043601258f550216388e5b6",
+   "note": "Grounds: Gould, The Birds of Great Britain, 1873: 'the Goldfinch is, in fact, the gay gentleman of our smaller birds.' The quote, the kind of source and the year match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Weight, average bird: 14–19 g",
+   "key_sha256": "d00af2fee193e68e27cc0d119db9c167f41188c22738f27f40bd24e6255910db",
+   "note": "Grounds: 'weighs 14 to […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Seen close up, a male can often be told by his red mask: it is larger and darker, and reaches just behind the eye.",
+   "key_sha256": "8032d75a22bbb51fb6db84622d7821a8be3bcdddf00c57dd4b461848b9669ca8",
+   "note": "Grounds: 'can often be […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "A young bird’s head is plain and its back greyer, but the yellow stripe on the wing gives it away at once.",
+   "key_sha256": "315f0423feeddc8a60129fb14f8b8de25b0a2c5db104be8f45eb69bef4816116",
+   "note": "Grounds: 'Juveniles have a […].'",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "An 1873 book says the black of a young bird’s head begins to appear about the middle of September, and the red towards the end of that month.",
+   "key_sha256": "bd6845c76148999df417b0efbe530d56b34c991d1ef4d92c46233ecf9f60258d",
+   "note": "Grounds (Gould 1873): 'the black of the head begins to appear about the middle of September, and the red towards the end of that month'. The line keeps the hedge 'about'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "It lives in open lowlands that are partly wooded.",
+   "key_sha256": "67a91cebe73e11a1115cf31e9704760b79e621e19faa235b2880b97417d1b166",
+   "note": "Grounds: 'It inhabits open […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Once breeding is over, an 1873 book says, the birds take to open uplands, commons, barren wastes and any place suited to their favourite thistle, groundsel and plantain.",
+   "key_sha256": "7efbcff7000a0451848580291ae729f08caba4b28ffe2eab2ba1ab8b9723bbdb",
+   "note": "Gould 1873 says that after the breeding season 'They now affect open upland districts, commons, sterile wastes, and all situations suited to the growth of their favourite thistle, groundsel, and plantain'. The line matches this, and the source is named correctly.",
+   "rests_on": [
+    "nest2",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Feeders that hold niger seed draw it into back gardens.",
+   "key_sha256": "7f3bcc83c466a42eee39f76d131cafda7a565a393bb28d359149febcd6615bb3",
+   "note": "The source says they 'are attracted […] ... by birdfeeders containing niger ... seed'. Leaving out Europe and North America is an omission, not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Small seeds are what it likes best, such as sunflower hearts and the seeds of teasels, cornflowers and thistles.",
+   "key_sha256": "1d773132265fb8b4b30c7861b5c1bc7a9154f5dee027b619033d41f14bf6fdd6",
+   "note": "The source says the 'preferred food is […] ..., cornflowers, and teasels'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "While it has young to feed, it eats insects too.",
+   "key_sha256": "e2a21889572997e857c093ec5210facb5cbf85d6a0b936c659ef2e83a8e2dc4f",
+   "note": "The source says 'it also eats […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "An 1873 book says the young are fed with caterpillars and other insects.",
+   "key_sha256": "ca3448840c20dcedb9d3ff4c497d2d40d16f0f093c30b8e324024feb948f4d83",
+   "note": "Gould 1873 says the young 'are accordingly fed with caterpillars and other insects'.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "26ef20b8d877218e76d416c67a7466185a84857341f4664ea8ec0cfe1585e101",
+   "note": "The source says 'The clutch is […]'. 'Usually' keeps the hedge of 'typically', and the number and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Days on the eggs: 11–13 days",
+   "key_sha256": "a9cb1656165810acb3eee6048a6bf5abd2492109077d3638cb3d090f217049e2",
+   "note": "The source says 'The eggs are […]'. 'Days on the eggs' fits incubation, and the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Hatching to fledging: 13–18 days",
+   "key_sha256": "fa301023f1378fc688895167ebe015dfac48391677e6a9589586cc371db4d468",
+   "note": "The source says 'The nestlings fledge […]', which matches the name and the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s15"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The nest is the female’s work alone, and she generally has it done within a week. The male keeps her company but does not help.",
+   "key_sha256": "64c9c10fcc968f0c93aeeebdb6476e53aeb7bf1d12d2bb9ca7c0f2327d99698c",
+   "note": "The source says 'The female builds […]' and 'The male accompanies […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Moss and lichen make up the nest; plant down, such as thistles’, lines it, and spider silk ties it to the twigs.",
+   "key_sha256": "bb9ecffb6af1dd6df53d778d8d794a9a3588f29d980d7c1beca5e82d71f64b1e",
+   "note": "The source says the nest 'is made of […]' and is 'attached to […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The eggs are whitish, speckled with reddish brown; their surface is smooth and a little glossy.",
+   "key_sha256": "62da97c718f9789331b122651726aed7c23f44d5e22e4ebbbe0eca242e319ba3",
+   "note": "The grounds say the eggs are 'whitish with […]' and have 'a smooth […]'; the line says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "An 1873 book describes four eggs “of a pale greenish stone-colour”, somewhat faintly blotched with light reddish purple.",
+   "key_sha256": "d4f7dd45861d6625eb30037fe13bb7ad0bd05bff8c74af6b8bbb225c9a536ae0",
+   "note": "Gould's The Birds of Great Britain, vol. 3, 1873, is a book of that year, and it says 'four in number… of a pale greenish stone-colour, somewhat faintly blotched with light reddish purple'. The line quotes this faithfully.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "In winter goldfinches band together: up to 40 in a flock, now and then more.",
+   "key_sha256": "d7a104f24f56b3c15fcb0d1430a48fd66b67ff3e9f5e1fe3b6cc90c678addca4",
+   "note": "'During this time' follows the sentence on winter, so it means winter. The grounds say 'flocks of up […]', and the line keeps both 'up to' and 'now and then more'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Kept in a cage with canaries, goldfinches tend to lose their own song and call, and take up their cage-mates’ songs.",
+   "key_sha256": "28189edb178c7793b3815b299b635f5bf7e08b2aeda21478eb5ca9f8b1c98787",
+   "note": "The grounds say 'if they are […]'. 'Cagemates' carries the cage, and the hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "which",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Northern Africa, Turkey and Iran are each filled whole. India, where the book says the bird is not found, is not drawn.",
+   "key_sha256": "3c4d10a9bf5867617ef483479fa90b5083e27dbec5541e1cab6a128789e34f1b",
+   "note": "The legend and the map fill Northern Africa, Turkey and Iran for 'Northern Africa, Asia Minor, and Persia', each whole as T4 and T12 give them. The map lists 'but not in India' under 'Named in the book, not drawn', matching the book's 'but not in India'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Its native lands are Europe, North Africa, and the west and centre of Asia.",
+   "key_sha256": "017e9fcc27517d02a04bbd4b50b9e9f2238c2bf7aa76a3afdb700bac39d7b39c",
+   "note": "The grounds say it is 'native to […]', which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Where its range is milder, in the west, it stays all year; from colder areas it migrates.",
+   "key_sha256": "abf6fe58e7ad2cef92ea55f4b33d366426ad6103a85870088d2e201190d84341",
+   "note": "The grounds say it 'is resident in […]'. 'Stays all year' is a plain word for resident.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "People have carried it to many parts of the world. It now lives in Australia, between Brisbane and the Eyre Peninsula, and all through New Zealand.",
+   "key_sha256": "782264546b65ca6495c243d67c5de30a05c34434188b573eafbb0e51d3b00a34",
+   "note": "The grounds say it was 'introduced to many […]' and that it 'now occur[s] from Brisbane to […] [is] also spread throughout […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "In the United States it has settled in the west of the Great Lakes region.",
+   "key_sha256": "8659ce8277f26518a9cccb4d21499192e850bbb428c2b378e2f2d763f4fd75a1",
+   "note": "The grounds say 'established in the […]' of the United States, and 'settled' is a plain word for established.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "In the 1800s, many thousands of goldfinches were trapped in Great Britain every year, for sale as cage birds.",
+   "key_sha256": "8c47d5c4828b7967b6ee17ccdacab54bbe31e6fc6f7a8c5b04f11b223417197e",
+   "note": "The grounds say that in '19th […]'; the 1800s are the 19th century.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "An 1873 book cites Mayhew: 200 persons made their living by catching goldfinches, linnets and other birds.",
+   "key_sha256": "5d0641b1b2f7ce3d2c158f53cd9e1f1856e30bd890aa2e2640d31c4e7966dd80",
+   "note": "Gould 1873 cites Mayhew's 'London Labour and London Poor': '200 persons gain a livelihood by capturing Goldfinches, Linnets, and other birds'. The line matches.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "It can be taught tricks, an 1873 book says: such as drawing up water for itself, lifting the lid of a small box to get at the seeds inside, and playing dead.",
+   "key_sha256": "022126f94e6fa9adab8e2504950bf7b7cb2e1cb04021ad138a95c457adcddfac",
+   "note": "'may be taught many amusing tricks, such as drawing up water for itself, raising the lid of a small box to obtain the seeds within, feigning death'. The line keeps the 'can' and lists the same tricks.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Antonio Vivaldi wrote a flute concerto called “Il Gardellino”, in which the flute imitates the goldfinch’s singing.",
+   "key_sha256": "e53cfc5c6c3ea45e8c8b42c2fcdaed0ddf9196024a3a6e56eaa156070b7b63bd",
+   "note": "'Concerto in D […].'",
+   "rests_on": [
+    "wp:Depictions_in_art/p1/s1",
+    "wp:Depictions_in_art/p1/s2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Italian painters of the Renaissance often showed it with the Madonna and her Child. Raphael’s Madonna of the Goldfinch, from about 1505–6, is one such picture.",
+   "key_sha256": "bcc9fb02325fa00e1679e5f50636ba77949fc70899d0c6a8565c06d1415e47d7",
+   "note": "'often depicted in […]'. Raphael's Madonna of the Goldfinch is given as an example, 'in about 1505–6'. The hedges are kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Christian_symbolism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave it its first formal description in 1758, under the name Fringilla carduelis.",
+   "key_sha256": "2df0697cb083c65b19977f23a022bb0e44283dbbf703b400e13e0fd89d379b0a",
+   "note": "'first formal description […] … 1758' and 'He introduced the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Carduelis is Latin for ‘goldfinch’. The Latin name goes back to Carduus, a thistle genus.",
+   "key_sha256": "84aaf8f5ded01c44e5f117630e590d7783af451a1fd7f6aac19150c78375d6fe",
+   "note": "'Carduelis is the […]' and '(the Latin name […])'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "9001",
+   "verdict": "true",
+   "line": "John Gould’s book of 1873 heads its account “Carduelis elegans”, with the English name Goldfinch.",
+   "key_sha256": "9d88407e3569383780acfcf9fad1954d387c8d0b80c5fe9a537ad566735cd248",
+   "note": "The heading reads 'CARDUELIS ELEGANS. Goldfinch.' and the source is Gould, vol. 3, 1873.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "9001",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "c0f5494feb84b5e8673faf60cc883fcdd4a247a841b78fad098253a62ec6ef22",
+   "note": "The picture under 'insects' is a scarab beetle and is held as a stand-in. The line says only that a beetle stands for insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food4",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The book names “the British Islands, over which the bird is generally distributed”, and the map does not draw it: a name for a group of islands, not the name of one land.",
+   "key_sha256": "b9d93570d854f95e6b4466a65c83cc7ec852bd048210ba9a5c639fc0bd0bb8bd",
+   "note": "'the British Islands' names a group of islands, not one land of the map's set. No ruling (T1) asks that it be drawn. The UK and Ireland fill in 'Europe' (T13) need not rest on these words, so the line says nothing untrue of the map.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The book names “all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas”, and the map does not draw it: the Continent, named as a whole, and after it the two ends of a stretch (“from … to …”): three lands at one end, two seas at the other.",
+   "key_sha256": "63c04fa85e2f2fc6e3d997344d1050675c11c308e470ee02a9e9ded3acde53fd",
+   "note": "The book's words are 'all parts of the Continent, from Norway, Sweden, and Russia to the Mediterranean and Black Seas'. The 'from … to' gives the ends of a stretch, and no ruling (T1) asks that the Continent be drawn from the book. The Europe area (T13) may be filled from other grounds, so the line's account of these words is not untrue.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The book names “but not in India”, and the map does not draw it: the book says the bird is not found there.",
+   "key_sha256": "46bcd1a8ce63185bf0ba6249c06c3f904c43f5647d9711ce26874679d686ca96",
+   "note": "The book says the bird is found in Northern Africa, Asia Minor and Persia \"but not in India\". The map lists these words as named but not drawn, so the line is right.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "9001",
+   "verdict": "true",
+   "line": "From a book of 1873 the map fills Northern Africa, Turkey and Iran, for its words “Northern Africa, Asia Minor, and Persia”. For sentences of Wikipedia’s it fills Europe, Western Asia, Central Asia and New Zealand. Australia is not filled: its sentence has the bird in one stretch of it, between Brisbane and the Eyre Peninsula. The United States is not filled: its sentence names one part of it, the west of the Great Lakes region. India is not drawn: the book says the bird is not found there. The book’s British Islands, a group of islands, and its Continent, named as a whole, are not drawn under those names; nor, by themselves, are Norway, Sweden and Russia, which it names as one end of a stretch to the Mediterranean and Black Seas.",
+   "key_sha256": "bc0d5f8c83ba37947f4b0c816ea351a497a9014bbf6c479eb6706366d1d0d4aa",
+   "note": "Each claim matches the grounds and the map's own words. The book's areas give Northern Africa, Turkey and Iran; the Wikipedia sentences give Europe, western and central Asia, and \"throughout New Zealand\". Australia (\"from Brisbane to […]\"), the US (\"western Great Lakes region\"), India (\"but not in India\") and the British Islands/Continent/Norway-Sweden-Russia stretch are left unfilled or not drawn as stated.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s6",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “found in Northern Africa, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4de69468235b620a063ab8347455e227191a016471bf6448ff0aea27035dea57",
+   "note": "The book says \"it is also found in Northern Africa\", which is the area's own name. By T4 the named land is filled whole, under \"Lives\" as \"found\" says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in Northern Africa, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3eb1b633fa0149af5807edba635e64f6451ebc90b94d9ec04c314348bb9f4be6",
+   "note": "\"Asia Minor\" is the older name for the Anatolian main part of Turkey, and the book says the bird is \"found\" there. That the book means only part of Turkey (not East Thrace) is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found in Northern Africa, Asia Minor, and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "526c7185f726d1bb39db0dda6e21319470f8fb620d0f263269104886b2dfa4a0",
+   "note": "\"Persia\" is the older name of Iran, and the book says the bird is \"found\" there. This fits \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fa4f44a327685ed43123e39c70b1c6567dd54c6eab0d320a31f8b6265a9e7768",
+   "note": "The sentence says the bird \"is native to Europe\" without a hedge. This carries the fill under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the areas “Western Asia” and “Central Asia” are filled and listed under “Lives”, for these words of Wikipedia’s: “western and central Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "11f0eb39ec0449ca7da176557c27ee561daab8322f8a36bc58c0cd0a423ac1a2",
+   "note": "The sentence says the bird \"is native to ... western and central Asia\". This names both areas as places of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9422a8a800080532317762494af6ece42797ee3728b77a5a5b0227bcb19d13ff",
+   "note": "The sentence says the bird is \"spread throughout New Zealand\". By T4 the named land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "9001",
+   "verdict": "true",
+   "line": "The red face and the yellow bar",
+   "key_sha256": "bac2a70763661a0bf97affec167171a25d8e3565f12a28ed38483cc74da1532a",
+   "note": "The breeding male […]\" and the bird's \"black wings feature […]\". The title names these two features and claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "320bcd91d24bdd7cdd2882693d4034e1a5bc79cf2076be4e5eee43a05d2d5bdd",
+   "note": "Under the title stand the sizes and weight (12–13 cm, 21–25 cm, 14–19 g) and descriptions of the male's mask and the juvenile's plumage. \"Size and look\" fits these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s6",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "0ee353bd31aa9b616229bc4a8d63df2d80fcce48de7fee4c8a2e2ee4de281fad",
+   "note": "Wikidata's item gives 'egg incubation period: 14 day', which is exactly the '14 days' the label 'Wikidata has:' stands over.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "9001",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', so 'On the game card, the nest is:' over 'bowl' claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Carduelis carduelis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "9001",
+   "verdict": "true",
+   "line": "Its call and its song, in Wikipedia’s words",
+   "key_sha256": "09668b2f0f77cc0e35cec75beaaca29312ff863822680261689f4ba7de3707b2",
+   "note": "The block quotes Wikipedia's 'The call is […]', which covers both call and song. Leaving out the 'but always including…' clause is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  }
+ ]
+}
