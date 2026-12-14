@@ -2946,9 +2946,15 @@ The note quotes the page's `Source` field and, with its field, what the page say
 the file. It is for a painted picture alone. The import refuses it on a record that names a book
 as the plate's `work` (a plate of a book is no such picture), without the Source, without the
 second quote, where the quoted words call the file a photograph or name who photographed it, and
-with anything else in it. The import knows that word as "photo" or "foto" and the words made of them
-(photographer, photographic, Fotografie, photographie, fotógrafo) and as the Russian "фото"; a
-photogravure is a print and is none of them. **The hard rule stands before the kind: a photograph is no plate,
+with anything else in it. The import knows that word in these forms and in no other: "photo" and "foto" standing as a word
+of their own, also with an "s"; a word that begins with one of the two and goes straight on with
+"graph" or "graf" (photograph, photographer, photographic, Photographie, Fotografie, fotografiert,
+fotógrafo); and a Russian word that begins with "фото". It does not know such a word behind other
+letters (the Dutch "gefotografeerd", the German "abfotografiert"), the Dutch "fotograaf", or a short
+form ("Photogr.", "fot."): a note that quotes one of those is taken. A photogravure, a photolithograph
+and a photomechanical print are prints and are none of the forms; "photo-engraving" is a print's word
+too, and a note that quotes it is refused all the same, because "photo" stands as a word of its own
+before the hyphen. **The hard rule stands before the kind: a photograph is no plate,
 whatever a note says.** The import reads no page, so that a page calls its file a photograph of a
 bird, or names who photographed one, in words the note does not quote is for whoever writes the
 record and for whoever reads the page after them. No plate came in with the kind itself, and the

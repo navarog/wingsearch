@@ -16820,9 +16820,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and where the quoted words call the file a photograph,
   because a photograph is no plate,
   whatever a note says;
-  the import knows that word as "photo" or "foto" and the words made of them,
-  and as the Russian "фото",
-  and a word for a photograph in another language is for whoever writes the record.
+  the import knows that word as "photo" or "foto" standing as a word of its own,
+  also with an "s",
+  as a word that begins with one of the two and goes straight on with "graph" or "graf",
+  and as a Russian word that begins with "фото";
+  it does not know such a word behind other letters ("gefotografeerd", "abfotografiert"),
+  the Dutch "fotograaf" or a short form ("Photogr.", "fot."),
+  and it refuses a note that quotes "photo-engraving",
+  a print's word,
+  because "photo" stands as a word of its own before the hyphen;
+  a word for a photograph that the import does not know is for whoever writes the record.
   Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_LETTERED`,
   its second wording `NOTE_MAKER_NOT_LETTERED_UNSAID` and `NOTE_PICTURE_OF_A_PAINTING` in `plates.service.ts`).
   No plate came in with these two kinds themselves.
