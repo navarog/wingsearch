@@ -24,7 +24,7 @@
     {
       "kind": "localStorage",
       "fits": "^wingsearch\\.daily$",
-      "readme": "Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with \"Clear my results\" on Birdle's results sheet."
+      "readme": "Your Birdle results and streak, and that you have closed its \"How to play\" sheet: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with \"Clear my results\" on Birdle's results sheet."
     },
     {
       "kind": "service worker",
