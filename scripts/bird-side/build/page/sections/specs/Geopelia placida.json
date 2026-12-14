@@ -1,0 +1,514 @@
+{
+ "bird": "Geopelia placida",
+ "slug": "peaceful-dove",
+ "name": "Peaceful Dove",
+ "sources": {
+  "wikipedia": "Peaceful_dove",
+  "wikidata": "Q650277"
+ },
+ "why": [
+  "The lead is the voice: the article gives the calls a paragraph of their own and writes three of them out, and the 1865 book tells of the double note the doves utter from a tree. The page tells that the calls are high-pitched and writes none of them out in letters; it shows no marked block of Wikipedia’s words.",
+  "The article is short and the book’s account is three passages on one page, so the page is short too. The book’s words stand as the book’s: its flocks, its meadows, its grass-seeds. The book names no land the map can fill, so the map is filled for one sentence of the article and shows the main part of Australia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The peaceful dove is a fairly small pigeon with high-pitched calls.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book describes its double note as slowly repeated and monotonous. Doves that have been disturbed and have flown to a tree utter it on landing, the book says.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "At other times, the book says, they coo very faintly, as the other birds of their family do.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "19–21",
+         "unit": "cm",
+         "as": "19 to 21 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The breast is pink-grey; the wings are grey-brown and chequered.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Fine black lines mark its neck and nape, then go on down the back.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has a greyish-white eye inside a ring of blue-grey. The ring narrows and joins the bill.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds are paler, less striped, and have a duller ring round the eye.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Its nape is striped like a bar-shouldered dove’s. But the peaceful dove has stripes on its throat as well, and its nape is grey-brown, not vivid copper.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look3",
+      "say": "An 1865 book says it is nearly one-third less than a dove it calls G. tranquilla, yet coloured so exactly the same that it gives no description.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a common sight in streets and gardens.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2",
+      "say": "It is also found in scrubland and woodland, along watercourses, in railway yards and at the edge of rainforest.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1865 book says its favourite haunts are moist meadows or the grassy banks of small streams.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "When it is not on the ground feeding, look for it in the trees, where it roosts.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grass-seeds",
+        "to": "grass-seeds"
+       }
+      }
+     ],
+     "tiles_note": "“Grass-seeds” is an 1865 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book names grass-seeds as its principal food.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "Two white eggs",
+        "on": [
+         "wp:Nesting/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built in a tree, on a branch that grows level.",
+      "on": [
+       "wp:Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "In the south of Australia it breeds from October to January.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "breed1b",
+      "say": "In the north of Australia the months are March to June.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It goes about in pairs, in groups and in flocks.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A usual flock, in an 1865 book",
+       "stat": {
+        "id": "flock",
+        "word": "voice1",
+        "from": "twenty to fifty",
+        "to": "twenty to fifty"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When such a flock is disturbed, the book says, it generally flies off to the nearest tree.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It flies fast, with a wave-like motion.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-AUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The main part of Australia is filled whole, though its sentence leaves out the south of Victoria and the south-west of Australia. Tasmania, which the sentence leaves out too, is not filled.",
+    "on": [
+     "wp:Distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s; nothing is filled for the 1865 book’s words. The main part of Australia is filled whole, though the bird is missing from the south of Victoria and from the south-west. Tasmania, where it is missing too, is left plain. Not drawn: New Guinea; Papua, which its sentence calls an island; and the Aru Islands. The book’s Cobourg Peninsula and the islands near it have no fill of their own. South-east Asia and eastern Indonesia are named on this page as the homes of two related doves, not as places of this bird.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Australia and New Guinea are its native lands.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Australia it is found everywhere but in Tasmania, in the south of Victoria and in the south-west.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The article places it in Papua as well: mainly in the south of that island, but the Aru Islands and a few sites in its north have it too.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book found it plentiful and evenly spread over every part of the Cobourg Peninsula and the islands near it.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is getting smaller. The article gives the cause: it has to compete with the spotted turtle dove, an introduced bird.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is called the peaceful dove, but when it is breeding it is very aggressive towards other birds.",
+      "on": [
+       "wp:Nesting/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book saw that these doves, on landing, jerk their tails very upright.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its wings make a noise when it is flying.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book heads its account “Placid Dove”; in the text it also writes “Placid Ground-Dove”.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book already uses the scientific name Geopelia placida, as Wikipedia does.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two doves are its close relatives: the barred dove, which lives in eastern Indonesia, and south-east Asia’s zebra dove.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Until recently, science treated all three as one species. Its scientific name was Geopelia striata, and in English it was the peaceful dove or the zebra dove.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the 1865 book it is species number 473.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a number in the book’s list; it tells nothing of the bird"
+  },
+  {
+   "say": "The noise of the wings, spelled out in letters as the article spells it.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "the spelling is Wikipedia’s own word, and the page writes no sound out in letters; the fun fact says only that the wings make a noise"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Peaceful dove”, the revision of 25 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q650277, as it stood on 30 November 2026: no mass. Gould, 1865, vol. 2, p. 145, the passages held for this bird: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Peaceful dove”, the revision of 25 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q650277, as it stood on 30 November 2026: no wingspan. Gould, 1865, vol. 2, p. 145, the passages held for this bird: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The book’s bird: Gould’s account compares his Placid Dove with a dove he calls G. tranquilla, of which the packet holds nothing. From outside the sources in hand I believe that those birds are counted in this same species today, so that the book’s account may speak of the northern birds alone. I could not settle it from the sources; the page tells the book’s words as the book’s and names the Cobourg Peninsula, the one place the book gives.",
+  "The map: the book names only the Cobourg Peninsula and the islands beside it; no area of the map’s set has that name, so nothing is filled for the book and the page has no fill of the book’s. One place rests on a sentence of the article: Australia, drawn as its main part because the sentence sets Tasmania apart as a place without the bird. Victoria and Western Australia lie inside that fill whole, though the same sentence takes out Victoria’s south and the south-west; the map’s set has no area for either part, and the line under the map says so.",
+  "The map, New Guinea: the opening names it beside Australia as a home of the bird, but it is an island that two lands share, and by the rule of names such an island is not filled; the set has no area of its name. The sentence on Papua calls Papua an island, so it does not mean the Indonesian province that bears the name in the map’s set; that province is not filled for it. The Aru Islands are no area of the set. All of these are named in the line under the map. The page keeps each sentence’s own name (New Guinea in one line, Papua in the other) and does not say that the two are one island, which no sentence says.",
+  "The clutch: the article has two eggs. Wikidata’s figure is 2 as well, but its source is the Handbook of the Birds of the World, a work this site links and never copies, so it is not shown; the same holds for Wikidata’s 13 days on the eggs, for which the article has no figure.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box gives the same category, and a box is not cited. So status_read is empty and the status tile has no second line.",
+  "The game card prints a wingspan of 25 cm; a page shows only the card’s nest, so the wingspan stands among the things not found in the sources.",
+  "Wikipedia’s own words: the length and the clutch as written (4 and 3) and the land’s name in the legend (1): 8 of the 18 words this short article allows. The page has no marked block: the article writes its three calls out in letters, and the page writes no call out in letters.",
+  "The food picture: ears of a cereal under the book’s “grass-seeds” is a new pair, to be read by the reader of pictures. The article names no food, only that the bird feeds on the ground.",
+  "The article says the bird feeds off the ground; the page reads that as taking its food from the ground, which the sentence on roosting bears out.",
+  "Length: 45 statements, the low end of the 45 to 60 aimed at. Every sentence of the article and every passage of the book is used; nothing was added to fill the page.",
+  "The lead: the voice is taken as what the bird is known for. The game card’s own fact line speaks of its song too, but the card is no source for a line, and the page does not quote it. A first title, which counted three high calls, was doubted by a second reader, because the book’s double note and faint cooing stand under it as well; the title now says only “Its voice”.",
+  "The book’s double note: the book has the doves utter it on landing, after a disturbed flock has flown to the nearest tree. Two wordings that dropped the disturbance or the book’s “generally” were doubted; the line now keeps both conditions.",
+  "The ruler: the checker asks for a bar on every page that shows a figure, and the sources give one metric figure, the length. It stands on a ruler of one row; the first build showed it as a large figure without a bar."
+ ]
+}

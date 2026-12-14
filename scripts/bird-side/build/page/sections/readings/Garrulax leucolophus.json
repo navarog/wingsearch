@@ -1,0 +1,813 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a very sociable, very vocal bird, usually met in flocks. Loud outbursts of cackling earned it the name “laughingthrush”.",
+   "key_sha256": "fc25071548ea1c07b056430c5351d67170228c3df35b50d4aceeea538e12f2ed",
+   "note": "'highly social and vocal', 'usually in flocks […]' and the name coming from 'loud cackling outbursts' carry the line. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Vocalisation/p1/s1",
+    "wp:Vocalisation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "old1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1831 book calls this bird by an older name, Cinclosoma leucolophum. It says the English residents called it the Laughing Crow, and tells why:",
+   "key_sha256": "87e673b88e2e90599d3fe2ee29aeaac544ca6551e969b1d7b6034812e160af89",
+   "note": "The ground is Gould/Vigors, 1831, under the heading 'CINCLOSOMA LEUCOLOPHUM'. It says 'by the English residents it is called the Laughing Crow, from the circumstance of…', which gives the reason.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Birds in a usual flock: usually 6–12 birds",
+   "key_sha256": "b2f67362ea7db2771862b2ad28958375d0514e961aafe04403ef36d1a2fce7ab",
+   "note": "'usually in flocks […]': the number, span and hedge match. Leaving out 'reportedly up to 40' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "One bird leads: it starts a call, typically of short syllables, and a chorus answers, sometimes in a disorderly way.",
+   "key_sha256": "7216adcce145e404d1c57def54ff2ce12c545dcfea884a8124d9890225ea4abc",
+   "note": "'a leader initiates […]': the hedges 'typically' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Body length, on average: 30 cm",
+   "key_sha256": "241bdec0cd569c2c523813303b16ab29ef47e4b86d073de421130acaf01d812e",
+   "note": "'Its body length […]' matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its tail: 13–15 cm",
+   "key_sha256": "4d9f1e89c9071a018d2d164660ab983c137430a1025d94f71bec00888ced0908",
+   "note": "'its tail ranges […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Like the other birds of its genus it is stockily built, with a rounded tail and full plumage. Legs and bill are blackish and strong.",
+   "key_sha256": "5127483fa98d0d73d9e74490f7e12a57fb016dae3e8a190b302c0708ed1fbc3d",
+   "note": "'Like other birds […]' carries every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its white hood and its raised crest, typical of it, gave it its name. A broad, long black eye-mask also makes it easy to recognise.",
+   "key_sha256": "f8dab09daca6befd6fcde15479117b98d8bb346f0f39239c6a715cbb3f432cc2",
+   "note": "'named after its […]' and 'easily recognizable due […]' match.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Throat, head and upper chest are white; the nape is light grey. The mantle, the back and, from the lower breast downwards, the underparts are reddish, fading into a darker olive-brown on tail and upper wings.",
+   "key_sha256": "4a113184823d78a6ab9f3f18ce3b4bcb753240598d7e2384e06fde69f6e71da1",
+   "note": "'mantle, back and […]' and 'The nape is […]' carry the line. 'Reddish' is a plainer word for rufescent.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is commonly found in the forests of foothills, up to a height of 1,600 m.",
+   "key_sha256": "695a1c530fe657670348a870d442cfd934095a4259f9a9c63d74f59b7742fd09",
+   "note": "'commonly found in […]' matches, with 'commonly' kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Thickets and scrub that are shady, moist and dense are what it favours, along with secondary broadleaved forest: its edge and its understory.",
+   "key_sha256": "1f0e2dabd12be0bdd10a9714a6afdf86f012666fe643ed8510f0facb30fd63bc",
+   "note": "Matches 'favours dense, moist […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In such places it can keep out of sight of predators and out of the subtropical sun.",
+   "key_sha256": "0c06df3477c2ecc6e54786717764fc6fd5554eacdfcf5c1c62a4fe9354f8fb21",
+   "note": "Matches 'where it can […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Typically it leaves cover for one thing only: feeding, which it does on the ground.",
+   "key_sha256": "c292391ebf9c14b73784fee7fd6c29beab8c34235ad10e317a43d18a85b9578e",
+   "note": "Keeps the hedge of 'will typically only […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Bamboo is part of its ideal habitat too: an excellent base for nests, and excellent camouflage.",
+   "key_sha256": "8dc176481fc78dd811fd0419b93096e9ef0e9cd8838850a77a33ce003d98580e",
+   "note": "Matches 'ideal habitat ... also includes bamboos […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Mostly it lives on invertebrates: snails and leeches, caterpillars and mealworms, flies, spiders and beetles, for example.",
+   "key_sha256": "2bdffc7313fb97cdfbcddd92dd43ac4eeecc8965802d9af677bb23fbce0730d1",
+   "note": "'subsists mostly on […] ...' is kept with 'Mostly' and 'for example', and the same list of animals.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It also eats nectar, seeds and fruits, and even small amphibians and reptiles: frogs, lizards and snakes.",
+   "key_sha256": "c141ffe5fa1fe40a0a0f83fd3dc1ff98e0caff3008774f7de3ed6937445b3fe7",
+   "note": "Same items as 'also eats fruits […])'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1831 book says it feeds on the fruits it meets with in the forests.",
+   "key_sha256": "08189b0036381a28ec6b4b79a14c3d364fa3e570feff2674cbf26b886a4bbaff",
+   "note": "Gould's 1831 book says 'feeds on the fruits there met with'. 'There' refers to the forests between Hurdwar and Sireenagur, and the line keeps the forests.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It forages on the ground, and often does so in a small party. Hopping from spot to spot, it flicks the leaf litter away with its beak and uncovers invertebrates.",
+   "key_sha256": "b837f6139593b89bbebaf0c28e5c60ff41268975d7619642448c9cdbd2cf66b1",
+   "note": "Keeps 'often in small […]'.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "19f0d0f8e0c91540e7c41ba2b4cb8154dfec39b68ea2f2abe0694ef45444dabe",
+   "note": "'In each nest […]' gives the same figure and span.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–17 days",
+   "key_sha256": "063295e7a70211cd386b92796e53eae3612ed4053c6c4891ea766082b56d5cad",
+   "note": "'incubated for 13 […]' gives the same figure, unit and span.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "From naked chick to small adult: 14–16 days",
+   "key_sha256": "73f855660cc2f916ad136845cc57d96522674e8e470ee47eac0c8105e264a32b",
+   "note": "The ground says the chicks \"develop […]\"; the figure, unit, span and name all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The nest, a shallow cup of bamboo leaves and grass held together by twigs and stems, sits 2 to 6 m up in a shrub or tree.",
+   "key_sha256": "30618342145326fbb5f7d8b44c1254b7d39c58016c029d5fa6f9dbc760768abd",
+   "note": "The ground gives \"shallow and cup […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "From February to September it breeds several times; a bird begins in its second year.",
+   "key_sha256": "b080bda2f7db4dc0cdbc7f2242c99f919d9f371b8a425b457b1728a3025d0547",
+   "note": "The grounds give \"start reproducing in […]\" and \"breed several times […]\"; the line adds nothing.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The eggs are pure white, and one is estimated to weigh 6.5 g. Both parents sit on them.",
+   "key_sha256": "5661d581013bfc97f2cb119caaf2ad1d3691e1105e926b96a914a8065ff1f881",
+   "note": "The ground gives \"pure white eggs […] ... by both parents\", and the line keeps the hedge \"estimated\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Male and female share the brooding and the feeding too. A chick starts out completely naked.",
+   "key_sha256": "1f446ae191ccda8cef6c2d9298d427f5518183507f8366770155d9749e8fea42",
+   "note": "The ground says \"The male and […]\" and \"from completely naked\"; the line matches.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "After the loud cackling often comes something quieter and more pleasant: a chatter, or a muttering.",
+   "key_sha256": "941fa17899368c0f79c94c107060be2c69f5d0af6f4b71bd6092a5a4d140591b",
+   "note": "The ground says the cackling is \"often followed by […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its sounds come in four types, from short and simple to long and complex: short sounds, phrases (elements repeated), sentences and subsongs.",
+   "key_sha256": "526dd1cf8e870a9e80be35281f4891ee9803ad1589dee52ff4dcc0fe122e77ae",
+   "note": "The ground gives \"4 different types […]\"; the line matches.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is highly gregarious, so most of its sounds have a social purpose: reminding the flock that a bird is there and how it moves, for example, warning of intruders or danger, or stirring the flock up to mob.",
+   "key_sha256": "89c3262d1eb99db59e94d9f755b722509f57dfcb22a99c79fa297b9fc0921047",
+   "note": "The ground says \"highly gregarious\", \"most of the […]\", and gives the same examples; the line keeps \"most\" and \"for example\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "They are known as aggressive birds towards other flocks or other species.",
+   "key_sha256": "acbdd5ad47ddbf532d801e232ba3ea71d3f87139e91d341b64b9b4e6d6454af8",
+   "note": "The ground says \"they are known […]\"; the line matches.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Each of the ten countries is filled whole; the sentence does not say which part of a country the bird lives in. Nothing is filled for the 1831 book: the two places it names are no areas of the map.",
+   "key_sha256": "27d39a8415ab003e3a476d392dddde6e9b53cd6a8f4e4e9233203f5bedae1b68",
+   "note": "The sentence names only the ten lands, so filling each whole follows T4 and T5. The book names only Hurdwar and Sireenagur, which are towns and not areas of the map's set, so it fills nothing (India is filled from Wikipedia's sentence, not the book). The grounds show the book's year as 1831, as the line says.",
+   "rests_on": [
+    "wp:Native_range/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its home reaches from Southeast Asia to the foothills of the Himalayas.",
+   "key_sha256": "b600a543947b0207e3d7b7c059174892b7a7f0bf39e86922813e18c0a689eac5",
+   "note": "The grounds say 'from the Himalayan […]'. The line gives the same span in reverse order.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1831 book names the forests where it was common in the book’s day:",
+   "key_sha256": "588318d9ef621549c9de3575f4cce8b08af20b685d942b847583e247309b2a28",
+   "note": "The grounds are an 1831 book that says 'It is common in the forests between Hurdwar and Sireenagur'. The line rightly calls it an 1831 book naming forests where the bird was common.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "One subspecies, G. l. diardi, spread to Malaysia and Singapore during the 1970s and 1980s. The likely cause: cage birds that escaped, or were set free on purpose during religious practices.",
+   "key_sha256": "8febf0a85184a76cc1fe3fe6b4a5fa6ebf1ebf9eab811308f7ec155e52ed0f6f",
+   "note": "The line keeps the hedge 'it is likely' as 'The likely cause'. The subspecies G. l. diardi, the places Malaysia and Singapore, the span 1970s–1980s, and the escaped or released cage birds all match the grounds.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Trapping is thought to have left only small numbers in Malaysia; Singapore’s birds, though, are well established by now.",
+   "key_sha256": "029a5424ce7dc6fd047fa2162870b861a232255c281dea3077b967f9fc25ae90",
+   "note": "The line keeps the hedge: 'It is thought […]'. It renders 'in Singapore it […]' faithfully.",
+   "rests_on": [
+    "wp:Introduced_populations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Among laughingthrushes its range is one of the widest. So, the article says, the risk that extinction will threaten it is minimal.",
+   "key_sha256": "9dea29e432cf365b8e26c7e1f4176296e73b38ff82fd9fa3b7c0f2cd1f25e95e",
+   "note": "The grounds say 'one of the […]'. The line keeps both the 'one of' and the causal 'as such'.",
+   "rests_on": [
+    "wp:Native_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It is a popular cage bird. The trade in exotic birds has carried it as far as the UK and the US, but no wild population is reported there.",
+   "key_sha256": "ae51fd219f73c7916e61f8932d3650e1946c820aff2c21a4587707d7f25bf83a",
+   "note": "The grounds say 'popular caged bird […]'. The line matches both.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In Singapore it may be pushing out native birds that also find their food on the ground, such as Abbott’s babbler: birds under threat because their habitat is broken into pieces.",
+   "key_sha256": "3f1c066cbff3bdf08fa9c2862e183a7dec7c0ee786a3422aa7d8995d638ef7de",
+   "note": "The line keeps the hedge 'may be displacing'. 'Similar ground-foraging habits', 'threatened by habitat fragmentation' and 'such as Abbott's babbler' are rendered plainly and faithfully.",
+   "rests_on": [
+    "wp:Introduced_populations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The parents get help: these birds breed cooperatively. Three adults or more may take turns to sit on the eggs and to feed the chicks, and two females may share one nest.",
+   "key_sha256": "cd3e1dec264de2b531095feb46cdc105a94e6c1fdc4753fc84b3159cc271dfd5",
+   "note": "The grounds say 'cooperative breeders' and '3 or […]'. They also say 'A female may […]', where 'another' refers back to a female, so 'two females may share one nest' holds.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Not every helper is grown up: young from an earlier clutch of the same year sometimes help to build the nest or to feed their siblings.",
+   "key_sha256": "179996f8cb102008c66f6e685050019e8b4218e2b015a39e65a673fe5cc2c788",
+   "note": "The grounds say 'young from the […]'. The line keeps 'sometimes' and the same year.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Birds in Singapore have been seen picking at garbage and at food meant for people.",
+   "key_sha256": "88c0a87655e771dae9a3f441dc0adf771e2f90a02b4214d4a6954136d6817177",
+   "note": "The grounds say 'In Singapore, observers […]'. The line matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "There is even one report of birds asking people for scraps.",
+   "key_sha256": "d07848adbab2dfd1cc1b873406d22ac33f5866460a90082e6d753b4e57bfb6b7",
+   "note": "\"One witness even […]\" carries a single report of birds asking people for scraps.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Garrulax, the first half of its scientific name, comes from the Latin garrire, “to chatter”: a nod to how very vocal it is.",
+   "key_sha256": "dd806ea5d2723e8194d38ead276496992a1b2b66b7c64c29f974185a75f62358",
+   "note": "The sentence derives the name from Latin garrire […]\". Garrulax is the first word of the binomial.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The second half, leucolophus, joins two Greek words: leukós means “white” and lophos means “crest”.",
+   "key_sha256": "26b0a6ef3ae2c6132e46f2a1f0fe3346c4f205071756be64e4982b8a1c3ffe00",
+   "note": "The sentence gives Greek leukós \"white […]\" as the source of leucolophus.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1831 book has it from a General Hardwicke that the bird is known in India as Rawil-Khuy, or Rawil Kuhy.",
+   "key_sha256": "90cbaf2ff63164f76060a874817108982d9b59cd766b589cf7213bf1c74ebb52",
+   "note": "Gould and Vigors, 1831: \"General Hardwicke informs us that it is known in India by the name of Rawil-Khuy, or Rawil Kuhy\". The kind of source and the year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Four subspecies are told apart; two of them go by the names western and eastern white-crested laughingthrush.",
+   "key_sha256": "a94302cac90e899cd2b6b9fd00b2d760d9d06458d3cb489c4276226d3b6cbd70",
+   "note": "\"Four subspecies are identified\". Only leucolophus (western) and diardi (eastern) are given common names.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-crested laughingthrush”, the revision of 21 September 2026: no sentence gives one, and no list, caption or box of the article does. Wikidata, item Q862812, as it stood on 14 November 2026: it has no statement of a wingspan. Gould, 1831, the unnumbered page of “Cinclosoma leucolophum”: of the bird’s measures, the passages held give the total length alone.",
+   "key_sha256": "07cce932c500b013ac7303a2b7cc27e137e1c0c45b5fbd609c1c78610b650671",
+   "note": "I found no wingspan in any sentence, list, caption or box of the article. The Wikidata statements include no P2050. The Gould passages give only \"Total length, 11 inches\"."
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Flocks of up to 40 are reported as well.",
+   "key_sha256": "c454f660cb06ab7e8a577ef3b6e0f90786ad33a4e5da0e4b7ce545547260de24",
+   "note": "\"usually in flocks […])\". The hedge is kept as \"are reported\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”, and cherries stand for “fruits”, which is an 1831 book’s word.",
+   "key_sha256": "32bbdd591c87cf858530675977c19f82336f24aa0b20e80fa8732ec9df2d15e7",
+   "note": "The beetle picture is held as a stand-in for \"beetles\" and the cherries as a stand-in for \"fruits\". The page's \"fruits\" rests on the 1831 book's \"feeds on the fruits there met with\".",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "food1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s that lists ten countries; each is filled whole. Southeast Asia, in the first line below, is filled only where that sentence names a country. The forests between Hurdwar and Sireenagur, named by an 1831 book, are not drawn: the map has no area of either name. Nor are Malaysia and Singapore filled, where the bird spread later, likely from cage birds.",
+   "key_sha256": "958f214a1568c7e1b41d6434a1c8da0a842d44a2f5afdb696ef981f269d391e7",
+   "note": "The map lists exactly the ten countries of the \"native to\" sentence, each filled whole as T4/T5 rule (China holds Hainan, per T12). Hurdwar and Sireenagur have no area of their own and stay as words, as T10 allows. Malaysia and Singapore are unfilled, and \"likely\" keeps the source's hedge on escaped or released cage birds.",
+   "rests_on": [
+    "wp:Native_range/p1/s2",
+    "wp:lead/p1/s2",
+    "food1",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the areas “Bangladesh”, “Bhutan”, “Cambodia”, “People's Republic of China”, “India”, “Laos”, “Myanmar”, “Nepal”, “Thailand” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “India, Bangladesh, Nepal, Bhutan, Cambodia, Myanmar, Laos, China, Vietnam, and Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "af25e94e68790bcacde4027450d58d230fabf8388cfacac101d264ce8362211b",
+   "note": "\"It is native […], ... and Thailand\" names each land as a place of the bird, with no hedge. Filling each land whole follows T4/T5.",
+   "rests_on": [
+    "wp:Native_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "68e9e656f7a83568097d03e648ce630dbd340e4fa865b41c47cdce46bb5068a9",
+   "note": "The sentence says only that the bird is 'at minimal […]'. It names no Red List status and no year, so nothing goes against 'least concern' (2021).",
+   "rests_on": [
+    "wp:Native_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bedd2d28a336a38fd0e597da3dcedea0d9ad905baad55b77bde826f11c55f764",
+   "note": "The sentence covers small numbers in […] and the bird's establishment in Singapore. It states no Red List status or year for the bird; Abbott's babbler being threatened is said of another bird.",
+   "rests_on": [
+    "wp:Introduced_populations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The laughing flock",
+   "key_sha256": "106de27d5c3d6e2b395a21912ce9be6d61fcb6a816a6e1bc283a51cb0b7ed9d5",
+   "note": "The grounds carry both halves of the title. Flocks: 'usually in flocks […]' and the 1831 book's 'assembling in numbers of twenty to fifty'. Laughing: the 'loud cackling outbursts' and a noise 'resembling many persons laughing together'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Vocalisation/p1/s1",
+    "wp:Vocalisation/p1/s3",
+    "H:s",
+    "voice1",
+    "voice1",
+    "wp:Vocalisation/p1/s1",
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its body, on average",
+   "key_sha256": "aa140de73835f6c673b062e8c67930a719b50ec8ecfd6731ab0533022a40167e",
+   "note": "'Its body length […]' carries both 'body' and 'on average' for the figure of 30 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Total length in an 1831 book",
+   "key_sha256": "304dc6e57a25f8ba9917b12ea051830d696ec22a1e04ac7ae5474064efb939b1",
+   "note": "The 1831 book (Gould/Vigors) prints 'Total length, 11 inches', which is 27.9 cm; the kind of source and the year match the citation.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its tail",
+   "key_sha256": "b3059b1ec1cc85a982227e40760ebc985a3ae6717e71787e74dad608ee669221",
+   "note": "'its tail ranges […]' matches the row 'Its tail' and the figure of 13–15 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e1010ef979b18a7680eaa5dd74abbb627822343e456d75a71b8f0a54cd985bed",
+   "note": "Everything under the title is about size (body 30 cm, tail 13–15 cm, total length 11 inches) or look (build, plumage, hood, crest, eye-mask). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "eb61a8ba6b2147a1e66c3256c3167760585fdef668910673270aeab8c72998f0",
+   "note": "The figure is Wikidata's: 'litter size: 4', stated in a named source. 'Wikidata has:' says no more than that.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "fc15f9dc076ba6421e9b1320311d3ae01fbb08289ca92a9680e78fcf699da007",
+   "note": "'which are incubated […]' carries 'Days on the eggs' for 13–17 days. The hedge 'estimated' is of the egg weight, not the days.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Garrulax leucolophus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which matches the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

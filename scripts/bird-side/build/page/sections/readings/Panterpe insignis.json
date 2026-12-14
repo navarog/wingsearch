@@ -1,0 +1,693 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Panterpe insignis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "True to its name, this hummingbird has a fiery throat: a brilliant rosy, coppery orange in the middle, with golden green at the sides.",
+   "key_sha256": "e2fe43c627eb20c8d00ef8defc07101ffa0ea06d07e847636ca17def0ec6e298",
+   "note": "Grounds: 'The center of […].' 'True to its name' only points to the species name 'fiery-throated hummingbird'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In insignis, one of the bird’s two subspecies, the crown glitters royal blue. The rest of its face is black, and so is the back of its neck.",
+   "key_sha256": "741bbce254f6f4e671d6e3380455d681bdd44e1cb6a74617a2c6306188df5484",
+   "note": "Grounds: 'The nominate P […]', and the bird has two subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A violet-blue patch sits in the middle of its breast.",
+   "key_sha256": "9b9d5a49fe9f6bea930675c90d1f9f0335be4878c3401fc557a327b85c8cb9b0",
+   "note": "Grounds: 'It has a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The rest of its underside is somewhere between bright green and blue-green.",
+   "key_sha256": "fec1168ce26ba48bd28eec10267d6e9fd7f0bf85c849d9597b22fa4b4c1d5f2b",
+   "note": "Grounds: 'the rest of […]'. 'Somewhere between' is a plain restatement of the span.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "How long: 10.5–11 cm",
+   "key_sha256": "c09bfcb79fc4029e3f7da68be3ecbc1ac9d622fc2ccc666a426ece5a9299d08f",
+   "note": "Grounds: 'is 10.5 to […]'. The number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A male’s weight: 5.9–6.2 g",
+   "key_sha256": "98dd63fe428ae12efc0da07e378347d32f0a663b35b802d1a31f50412dc4ca33",
+   "note": "Grounds: 'Males weigh 5.9 […]'. The figure is given for the male, as in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "A female’s weight: 4.9–5.2 g",
+   "key_sha256": "247cd88e7e50c5914d6e6ff025599877a4d0ac17792f79af914665f259ac2508",
+   "note": "Grounds: 'females 4.9 to […]'. The figure is given for the female, as in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its back is a bright, metallic green, and its tail is blue-black.",
+   "key_sha256": "9b28d2a34facdb14bbb3991215c2a0203eb064be5f73024cfc352185cffc46e2",
+   "note": "Grounds: 'The back is […]' and 'The tail is […].' Leaving out the coverts is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its bill is mostly black; the lower half of the bill is pink at its base. Behind the eye there is a small white spot.",
+   "key_sha256": "e506bdf9aa9a0451cb3a8202b3c9e50861fd89b95a1c48c0bcc867e897f2a9bd",
+   "note": "Grounds: 'a mostly black […]'. 'Lower half of the bill' is a plain word for the mandible.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Males and females of the same subspecies are alike.",
+   "key_sha256": "64c437cb23de5d6975d03575c727d09dd9c97efc28c4a448508ac306f0546d47",
+   "note": "Grounds: 'Within each subspecies […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It lives in wooded places of several kinds, among them mountain forest, cloud forest and elfin forest.",
+   "key_sha256": "26d2f0ab64882e7f6617927f4dfb59b642184a2154dd098a3b9a0686e63fc588",
+   "note": "The grounds say it 'inhabits a variety […]'; the line matches, with plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It is also found in more open country, such as pastures dotted with many trees, and forest that has grown back (secondary forest).",
+   "key_sha256": "b22fab39fbe3e8ffe4e5ce529edf84f8396740253bc3603beb367328499386bf",
+   "note": "The grounds say 'more open landscapes […]'. The line leaves out páramo, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It keeps mostly to the treetops of the forest. In clearings and along the forest’s edge it is also found low down, in shrubs.",
+   "key_sha256": "56c000372b8d1beb9b54a80dffa75e3bfd450b3af1996c6013c2da4b21c352e6",
+   "note": "The grounds say it 'mostly remains […]'. The hedge 'mostly' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Lowest, in the north: 1,600 m",
+   "key_sha256": "bf57e3efaeb8d3041f5d7b222ed352ca70bbe6590d8c29db8d3da6e323243c3f",
+   "note": "The grounds say 'In northern and […]'. That is the lowest figure for the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "elev2",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Summits in the north: up to 2,000 m",
+   "key_sha256": "2ef8ee9478b648be373bf4228139cb3e7ba8fe3924bb430c2c0afa1b503bc637",
+   "note": "The grounds say 'to summits at […]' for northern and north […]. The hedge 'up to' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "elev3",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Mountains further south: 2,200–3,200 m",
+   "key_sha256": "ba0c541b15513531d9401ccb2309144ffadb6eacab4d64f3c7bca703741c34f8",
+   "note": "The grounds say 'further south in […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It drinks nectar from many kinds of small flowers.",
+   "key_sha256": "142a639908b1c7d61158fdb78b4f002a1d4633ffa3934767a4c238ee3f3a2cd7",
+   "note": "The grounds say it 'feeds on nectar […]'. The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Among them are the flowers of shrubs, of small trees and of bromeliads.",
+   "key_sha256": "32cad9ebe1068b4089a5143a54448b79b3216abe4b32c9ebaff29dc9d10cdebf",
+   "note": "The grounds list flowers 'including those […]'. The line names three of these, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Besides nectar it catches small arthropods (insects and their relatives): in flight, and sometimes by picking them off leaves.",
+   "key_sha256": "4e5f159f1a2e7b4332f0625b5344f542d7efefb1280824b5f9e4559c3a5f8a56",
+   "note": "The grounds say it 'captures small arthropods […]'. The hedge 'sometimes' is kept, and the gloss of arthropods adds no claim about this bird.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "In the breeding season, males guard feeding grounds of their own, but they let females feed. After breeding, both sexes guard such grounds.",
+   "key_sha256": "c9d2237f9e01afa942c1d893e038db62289953261682066755a75d35ba802cd5",
+   "note": "The grounds say 'Males defend feeding […].' The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "d92ed222102877f03c14f84c408f5874489bce2bf82a776af75e5e2ce8912f7e",
+   "note": "The ground says \"She lays two […]\", so a clutch of 2 eggs is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The nest is a bulky cup made of plant fibres, with moss and lichen all over its outside.",
+   "key_sha256": "c8f609fad65037133ea8dde1928efbf1b777148fe3489fcbec5ee0f4d8b4fa70",
+   "note": "The ground says \"bulky cup nest […]\"; the line rewords this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Usually it sits 2 to 4 m up: at the tip of a bamboo stem that bends downwards, or on a little root beneath a bank.",
+   "key_sha256": "b896eff83774054873939b02597d9d5c9b28e823e839e6bf6899d0b6d6189e81",
+   "note": "The ground says \"typically placed 2 […]\". 'Usually' keeps the hedge 'typically', and the figures match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The female lays two white eggs. She alone builds the nest and sits on the eggs.",
+   "key_sha256": "3a9508d0d9ba3cbec3780628dd811073e71f1a3306837b58aacc2524adaabd60",
+   "note": "The ground says \"She lays two […]\" and \"The female is […]\", which carries 'She alone'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It breeds in Costa Rica between August and January.",
+   "key_sha256": "e2647168727d257d1ae95b75081846c75026520f0cd2571cd8fc7f8ed36e40e7",
+   "note": "The ground says \"breeding season in […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It is an aggressive bird, and it gets the better of most other hummingbirds.",
+   "key_sha256": "bd38a5af19ebb1414880570c8333e0bb80e64afdf8e92387a17df99c55184559",
+   "note": "The ground says \"aggressive and dominant […]\". 'Gets the better of most' is a plain rewording that keeps 'most'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It seems to have no real song.",
+   "key_sha256": "4fbbf5911fd43c04b5b93eb0d6910053a2c02f7f562d6d69ff498ccee84eb188",
+   "note": "The ground says \"does not appear […]\", and 'seems to have no real song' keeps the hedge.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "One of its calls is a quick run of squeaky, nasal notes. Another is a fast, complicated twitter with sudden squeaks that jump up in pitch.",
+   "key_sha256": "3282332a44e2c5f6a83d687d30a56a89f2bfbd3f35aeb892ea02d0a09bc44660",
+   "note": "The grounds give \"a repeated nasal […]\" and \"a complex fast […]\". The line leaves out 'liquid' but adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "move1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "After breeding it moves lower down, at least in some parts of its range, but seldom lower than 1,400 m.",
+   "key_sha256": "6d75f9bf0fbd5f453ca38df569bc5f6f491ec3200687786012d4eb1a646c300a",
+   "note": "The ground says \"In at least […]\". The hedges 'at least parts' and 'rarely' are kept as 'at least in some parts' and 'seldom'.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "which",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Costa Rica is filled whole. Other sentences say where in the land its two subspecies live: one in the north-western Cordillera de Guanacaste, the other from the north-central Cordillera de Tilarán south-eastwards.",
+   "key_sha256": "88a6586bade1b0885a09e64960628114269cfc4cfbf3d723c4481564202c3a7f",
+   "note": "The ground \"found in Costa […]\" names only the land, so Costa Rica is filled whole under T4/T5; the subspecies lines match \"Cordillera de Guanacaste […]\" and \"from the Cordillera […]…\". The line makes no false claim about Panama, though the map leaves Panama unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Two countries are its home: Costa Rica and Panama.",
+   "key_sha256": "b328dc9e91fd022797e8d46416984dedcfffcffbae903ac406363dbc9473fdc5",
+   "note": "The ground says \"It is found […].\" Calling the two countries its home says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The subspecies insignis lives from north-central Costa Rica, where the Cordillera de Tilarán lies, south-east into the far west of Panama: the provinces of Chiriquí and Bocas del Toro.",
+   "key_sha256": "9e9f3698bba8b5e4c525bf31101b02117c7f812dd31b677f2ba76a73f66c08f2",
+   "note": "The ground says the nominate subspecies is found \"from […]\". The line follows these words and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The other subspecies, eisenmanni, is found nowhere but in north-western Costa Rica’s Cordillera de Guanacaste.",
+   "key_sha256": "1ace8b7cec8a124bb68cb8ca815744f5623898dbdc7720e04237275e208a02a8",
+   "note": "The ground says eisenmanni \"is restricted […]\". The line's \"nowhere but\" means the same as \"restricted to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Grown birds, by an estimate: 50,000–500,000 birds",
+   "key_sha256": "f81720746544218b061f2eaf053931be1578002c9cbfd0a621d48be642ae5138",
+   "note": "The ground says the population \"is estimated […]\". The figure, the span and the hedge \"by an estimate\" match, and \"grown birds\" is a plain word for mature individuals.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It lives in a small area, but its numbers are thought to be holding steady.",
+   "key_sha256": "a59b2d29a9f08687195cc08ef02346b784e6eaa5c1b16c6e1101cbc03bcbdc20",
+   "note": "The ground says \"it has a […]\". The line's \"thought to be holding steady\" keeps that hedge.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Reserves and national parks protect much of the land where it lives.",
+   "key_sha256": "1ba71c6045e0298681dd3e92a7c6bddb32ad6fa1da3c39d37dc58862a16ffbcb",
+   "note": "The ground says \"Much of its […]\". The line keeps \"much of\" and adds nothing.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It is counted as common to abundant in every part of its range.",
+   "key_sha256": "a00210738cb13fc39ff7c5d55b4b0ec37566771af52550f063fe720705eecc53",
+   "note": "The ground says \"it is considered […]\". The line's \"counted as\" keeps the hedge, and \"in every part of its range\" means \"throughout\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "When a flower is too deep for its beak, it drinks the nectar through a hole instead: a hole it has made itself, or one made by a bumblebee or by a flowerpiercer.",
+   "key_sha256": "5a976e287d9f2d4ca14f9cd3f599ba84f8fd687c56c114baa59955eee12bb45b",
+   "note": "The ground says \"At flowers too […].\" The line gives the same three makers of the holes and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "It belongs to a group of hummingbirds known as the “mountain gems”.",
+   "key_sha256": "b4a705346f3d8ac4c78f8258293736bd7c07efc6ac94ef01415f109338e890a3",
+   "note": "The ground places it in the \"mountain […]. Calling that tribe a group of hummingbirds is a plainer word, not a change.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Nobody has put on record how long its eggs take to hatch, or how long the young need before they can fly.",
+   "key_sha256": "988edc6597b4f41835e9ce125d411dab582fef2ad44bff6c3ea211038f1f4d21",
+   "note": "The ground says \"The incubation length […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its scientific name is Panterpe insignis. No other species shares its genus, Panterpe.",
+   "key_sha256": "22cf20c18a1ed1c53599533349f669ff29d6ed5a7e6deb05ac620038ef2d7734",
+   "note": "The grounds say \"Panterpe insignis\" and \"the only member […]\". The line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Its two subspecies are called insignis and eisenmanni.",
+   "key_sha256": "b46633061c9e89c47f5efe865cea2fd753371982d50d6c834603b6454c04a6fd",
+   "note": "The grounds say \"two subspecies, the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Eisenmanni is a little smaller than insignis, and its bill is much shorter.",
+   "key_sha256": "e14eb652065ecc68b73805024183c8bdcac6ddb5d87758fa6584111ef950a65c",
+   "note": "\"Slightly smaller than […]\" is fairly put as \"a little smaller\" and \"much shorter\".",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Fiery-throated hummingbird”, the revision of 12 October 2026: no sentence gives one, and its box gives none. Wikidata, item Q963376, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "99804fc3ad5c4e18211977f38e227cea904e34fe72bd214367f8c2adca75ed76",
+   "note": "No sentence, caption or box row of the article gives a wingspan. The Wikidata statements listed hold no P2050."
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The males are the heavier birds.",
+   "key_sha256": "edc5b45aac618364e4c93396ac98dcb36f5b7ddab01ab180daf085d147f610e1",
+   "note": "Males weigh 5.9–6.2 g and females 4.9–5.2 g, so the males are the heavier birds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "How high up it lives. “The north” means Costa Rica’s north and north-centre; the mountains further south are higher.",
+   "key_sha256": "c62c17ca1e52070686bf0ebef9988ce8faca1e8622ec71bbd739637ecf8e2abe",
+   "note": "The grounds say \"In northern and […]\" and \"further south in […]\". The line keeps both the area and the comparison.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s, which names Costa Rica. Panama, named beside it in the same sentence, is left plain: the sentence that says where in Panama names only the far west, the provinces of Chiriquí and Bocas del Toro.",
+   "key_sha256": "44a3d74ba7a6e5f5fa4e32e8475ac62320fab9e9787edd70ba4090cc2f50aa64",
+   "note": "The map fills only Costa Rica, for \"It is found […]\". The distribution sentence names in Panama only \"Bocas del Toro […]\". T11 allows a small part to be left unfilled when the line under the map says which, and this line does; per T1 the line is not at fault because the map could have been drawn otherwise.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "11004",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "342448018d446506e0e169a630a607df589a2c52fbe6175560b4b8c0b7235b06",
+   "note": "\"It is found […]\" names Costa Rica as a place of the bird with no hedge. Under T5 the whole land is filled under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bbc5e938e743b35dcc0e0b951e6facf52f6b94d4727b96b2b5f559b04d3ecbb5",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states no other or newer Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "The fiery throat",
+   "key_sha256": "35f6b972acf32f2f9660776f009e9e39051c97d7e913bfa070f63c4f8b755a01",
+   "note": "The title \"The fiery throat\" rests on \"The center […]\". It claims nothing about the other plumage lines beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Panterpe insignis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "11004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "898a23280452df4369046af36d8845f46bae5ac2fcb802334c8cc53d2378c309",
+   "note": "The title \"Size and look\" stands over length (10.5 to 11 cm), male and female weights, and plumage and bill details. It claims nothing beyond what these grounds give.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3"
+   ]
+  }
+ ]
+}

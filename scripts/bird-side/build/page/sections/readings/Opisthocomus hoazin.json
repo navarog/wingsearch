@@ -1,0 +1,894 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "What this bird is noted for is its chicks. Each wing of a chick carries two claws.",
+   "key_sha256": "081691bc8ba98d8adcd77425c5fb6e22e3ccb09c8b2de626106ff0c7beb906ae",
+   "note": "The grounds say it is \"notable for […]\" and that chicks \"have two […]\". Leaving out \"primitive\" is only an omission.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Young_wing_claws/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Fresh from the egg, a chick can scramble about the branches with these claws and its oversized feet, and not fall into the water.",
+   "key_sha256": "eb814e168e5d8295f99280409dd9dff2a5e182de7a06444e2a380cb112725fc4",
+   "note": "This matches \"Immediately after hatching […].\"",
+   "rests_on": [
+    "wp:Young_wing_claws/p1/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says of these “little people” that they “use the claws on their wings as if they were hands”.",
+   "key_sha256": "db2f27b1966ac9aa23abd9ba1be129723d530ca450c01d780c6bbcedc425a770",
+   "note": "The quoted words \"These little people use the claws on their wings as if they were hands\" stand in Sharpe's book, which the grounds date 1921.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "When a predator, the great black hawk for one, attacks a colony at its nests, the grown birds fly about with much noise to draw it off. Meanwhile the chicks leave the nest and hide in the thickets.",
+   "key_sha256": "bc880ce2c8664e91dcbe313a97df135bb3340f7f9984a608958703e92126967f",
+   "note": "This matches \"predators such as […].\"",
+   "rests_on": [
+    "wp:Young_wing_claws/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A chick that is found lets itself fall into the water, then swims off below the surface. Later it climbs up to the nest again, pulling with its clawed wings.",
+   "key_sha256": "26408c3cc3e882b1a56543d302a8d6fce7e54ac182b7ac2a9526bb2f7444a9c6",
+   "note": "This matches \"If discovered... they drop into […].\"",
+   "rests_on": [
+    "wp:Young_wing_claws/p1/s4"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book: when disturbed they crawl out of the nest on “all fours”, pulling themselves out of danger with bill, feet and wings; upset in the water, they “swim and dive with great rapidity” into the thick bushy growth by the rivers.",
+   "key_sha256": "3d1b08850422728691fe987191c34f2f54f5542bcee32cea331a4330b616a616",
+   "note": "The 1921 book has \"when disturbed they crawl out of the nest on 'all fours'\", \"pulling themselves out of danger by the use of bill, feet, and wings\" and \"if upset in the water, they will swim and dive with great rapidity into the thick bushy growth on the sides of the rivers\". The book credits \"all fours\" to Mr. Quelch, but the line rightly says the book says it.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "len",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "How long: 65 cm",
+   "key_sha256": "386eaf6a3c41001cd60b061dda8daffda4fc4e7548a6f13bcfcf7bf4d54406fa",
+   "note": "The sentence gives \"a total length […]\"; the number, the unit and the name of the figure match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "An adult may weigh as little as: 700 g",
+   "key_sha256": "4730df09d8c7d0654ba9aca95d815353d8f552c30f6d638b21d1acf3c2eeb1cf",
+   "note": "The sentence says \"With a body […]... the adult hoatzin\", and the line keeps the hedge \"as little as\" and says it of the adult.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s8"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "look1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is as big as a pheasant, and has a long neck and a small head.",
+   "key_sha256": "a3ff3336c60230ced91934e8882e0ff7b11b3d5e287fba1b6d933718ef38bf4c",
+   "note": "This matches \"pheasant-sized... and a long […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says that in appearance it “is like a Game-bird”.",
+   "key_sha256": "57ed06f78a98c70b96356b4342f5256b3ae3eb59074bbebcff8f0bd521165c87",
+   "note": "The 1921 book says \"In appearance the Hoatzin is like a Game-bird\", and the line quotes it rightly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "look2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its face is blue and bare of feathers, its eyes are maroon, and on its head stands a spiky, rufous (reddish-brown) crest.",
+   "key_sha256": "72ab20da16aa31926129d5feeaf6560f92dc8ec8a5da1677232fd344d7e83382",
+   "note": "Grounds: \"an unfeathered, blue […]\". The gloss of rufous as reddish-brown is plainer wording and adds no claim.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "look3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The long tail is sooty brown and bronze-green; across its end runs a broad band, whitish or buff.",
+   "key_sha256": "0d28227abcbf79b9f2feba8adbdac419056135e7663ac5258ac8e68aa2bddae5",
+   "note": "Grounds: \"The long, sooty […]\". The line keeps the colours, the band and its \"whitish or buff\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "eat-l",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Leaves, of its diet in one study: 82%",
+   "key_sha256": "a0fdcc9d7236dc5eefc08ae30729f3d267778f719038b7db9dde6c5b5ef3ca98",
+   "note": "Grounds: \"One study... found that the […]\". The line keeps \"one study\" and only leaves out Venezuela.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "eat-fl",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Flowers, of its diet in one study: 10%",
+   "key_sha256": "0b344cba7ed08a83de69a21e9dc7fa93b343a6524282a8eea8b4d1ad362dd7c4",
+   "note": "Grounds: \"One study... 10% flowers\". The figure and its name match the sentence.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "eat-fr",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Fruit, of its diet in one study: 8%",
+   "key_sha256": "f098dcd1bb854307e722607c786e35d54dae2dc4c40ea53b3e69c6192662aa60",
+   "note": "Grounds: \"One study... 8% fruit\". The figure and its name match the sentence.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "food1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is a leaf-eater: it feeds on the leaves of the plants of its marshes and riversides and, less so, on their flowers and fruits.",
+   "key_sha256": "f4f1f7524b38a7299ba920eefb1389ca4947c662b3a96026a907dfe4df912d6d",
+   "note": "Grounds: \"is a folivore […]\". The line keeps \"less so\" and renders the habitat as marshes and riversides.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its beak has saw-like notches. They help to cut a leaf small before the bird swallows it.",
+   "key_sha256": "78f46acfce01f744f4879b5b8f4baa16e1118c4b42ad797a9bcbf45b99e085ad",
+   "note": "Grounds: \"Serrations on the […]\". The line says the same in plainer words and keeps \"help\".",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "food2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "At the front of its gut it keeps specialised bacteria, which break the leaves down and ferment them, much as in cattle. No other bird has a digestive system that works like this.",
+   "key_sha256": "9b18f23650c657d3842348b8aa21f386b26d1c941f0a223bc3896d7cfdacf6f5",
+   "note": "Grounds: \"specialized bacteria in […] (much like cattle...)\" and \"unique among birds […]\". These carry both sentences of the line.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its crop is unusually large and folded into two chambers. A 1921 book speaks of “the enormous crop with which the Hoatzin is provided”.",
+   "key_sha256": "180e3e5114f38c219a1f31f7d0f1e88361cb246e586cbcb0b73f56c545f90a80",
+   "note": "Grounds: \"an unusually large […]\". The quote matches Sharpe's \"Wonders of the Bird World, 1921\", so the line names the right kind of source and year.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p2/s3",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "fibre",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Plant fibre it digests: up to 70%",
+   "key_sha256": "5b199c443e3be20735ab30d6cf8679f68d7d5413b274afe45e169731fb583b19",
+   "note": "Grounds: \"with up to […]\". The line keeps the hedge \"up to\" and names the figure rightly.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p2/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "pass",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Time a meal spends inside it: up to 45 hours",
+   "key_sha256": "884074230637401af34243d1831cb5966f2bf5e21c2e263c7b7bf6b8687a8338",
+   "note": "The sentence says a meal 'takes up […]'. The line keeps the hedge 'up to', the number and the unit.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s7"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "plants",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Plants whose leaves it eats: over 50 species",
+   "key_sha256": "24557db1da8f6ed9dd3f11116ed5c7960309d7b5c7855cc586a64f20d0e4adb5",
+   "note": "'more than 50 […]' whose leaves it consumes matches 'over 50 species'.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "d7042f3e86c2a26fac976ab2155712ecef39865c74371359ca5b6b7fecd86d50",
+   "note": "'laying two or […]' matches 2–3 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Hoatzins nest in small colonies. The nest, made of sticks, sits in a tree that hangs over water, in forest that is flooded for part of the year.",
+   "key_sha256": "3093be69612d8551af25fa875969620ca61a8db3340696d8658db90c6661238f",
+   "note": "'nest in small colonies', 'stick nest in […]', 'seasonally flooded forests'. The line says only these, in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book: “It builds a nest of sticks on the thin branches overhanging the water”.",
+   "key_sha256": "72de17d303be1d1e4f4993e63f2b5f1aa11ae7d7b5e7cc2b7b1a535232d5b307",
+   "note": "The quote matches Sharpe's words, and the grounds show the book as Wonders of the Bird World, 1921.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says the eggs are “of a creamy-buff colour with dark spots”, and closely resemble the eggs of rails.",
+   "key_sha256": "eb69baa2f4c4ea47b67891c39ca4c7329883067ef354e6d591914b57a5e88967",
+   "note": "'of a creamy-buff colour with dark spots, and closely resemble those of the Rallidæ or Family of Rails'. Quote, year and the comparison with rails all match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "They breed when the rains come, and just when that is differs from one part of their range to another.",
+   "key_sha256": "75ebb0f185b007b6a0f1887280c7eec661208ccd09d87fa02cf37ae71d4e7230",
+   "note": "'breeding during the […]' carries both parts of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The food given to the chicks has been brought up again, and is already fermented.",
+   "key_sha256": "e48a38ad7a0dab414757bfdc2ad3a6d4b0e8f36cdbc1e5809c9dd04a06834d4c",
+   "note": "'fed on regurgitated […]': 'brought up again' is regurgitated, and fermented is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "This is a noisy bird. Its hoarse calls are of several kinds: grunts, groans, hisses and croaks among them.",
+   "key_sha256": "d228d2c497db35bd45c5b170b46e505bff448e8eb5be7dc5bfe7bbf265587453",
+   "note": "'a noisy bird', 'a variety of […]'. 'Among them' keeps 'including'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looking for food, it clambers about on the branches. On the underside of its crop is a leathery bump, which helps it balance its weight on a branch.",
+   "key_sha256": "da1d6f6231b08efbb03af0f40eea4c4557fd3f666468e8ec4bd5a7c1199a00bd",
+   "note": "'clambers around along […]' and 'a leathery \"bump […]' carry the line.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s2",
+    "wp:Feeding_and_habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The crop is so big that it pushes aside the flight muscles and the keel of the breastbone. The bird’s flying suffers much from that.",
+   "key_sha256": "7401d3c15e1f04428775bc8b2f19a65e7823b5fd0e58453b4123cb4a08c05157",
+   "note": "The line matches \"so large as […]\".",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s5"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says it is able to swim well, and that the young, if forced to take to the water, “both dive and swim as to the manner born”.",
+   "key_sha256": "411dabfb747965e417a4767a729d94401f9fe0fbc6dd57da8c45f2f96380509f",
+   "note": "The 1921 book (Sharpe, p. 20) says \"it is also able to swim well, while the young, if forced to take to the water, both dive and swim as to the manner born\". The quote is exact.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "which",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "South America is filled whole, for a 1921 book that calls the hoatzin a bird of South America. The book then places it more narrowly: on the rivers of Amazonia and in the continent’s northern portion, from Guiana to Ecuador and Peru.",
+   "key_sha256": "36a6e2bced38f11a7ffb138bf1e0631ccd3b848c0685678f29772eac237bfa4d",
+   "note": "The legend fills South America for the book's words \"the Hoatzin ... of South America\", as T4 and T5 rule for a sentence that names only the land. The line reports the narrower sentence (\"rivers of Amazonia ... from Guiana to Ecuador and Peru\") without saying it is drawn, which matches the map's \"Named in the book, not drawn\". T12 has Chile as its main part, which \"filled whole\" glosses over only lightly.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It lives in South America. Its home is marshy country and the sides of rivers.",
+   "key_sha256": "02abffeb5a7dc99ddc90a982c1d9cad17a0cddf8473b29d169641512ffa735a4",
+   "note": "\"present South American distribution\" and \"its marshy and […]\" carry the line.",
+   "rests_on": [
+    "wp:Fossil_record/p2/s4",
+    "wp:Feeding_and_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book calls it an inhabitant “of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and Peru”.",
+   "key_sha256": "9fc9c5a12afabc2ea7ddb629015aa62a7b9cf5f84698b442bec2e6e22639eddc",
+   "note": "This is an exact quote of Sharpe 1921, p. 19: \"an inhabitant of the rivers of Amazonia and the northern portion of South America from Guiana to Ecuador and Peru\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says it “lives entirely by the side of the water”, and is apparently nowhere a rare bird in “these South American countries”.",
+   "key_sha256": "2f0b1fc8deb9c82dddab1ff97bd359886183bdf3083708feee10911d3f008e1b",
+   "note": "The book says \"lives entirely by the side of the water, being apparently nowhere a rare bird in these South American countries\". The hedge \"apparently\" is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "con1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The forests and inland wetlands it prefers are under threat as the forest of the Amazon is cleared.",
+   "key_sha256": "33b4e1ff03c372b7211fc5afda983960d06ad11924e393280bc7f555f6018fa2",
+   "note": "The line matches \"Its preferred habitats […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "con2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "People believe it is still fairly common in a big part of its range. Its numbers, though, are likely going down as habitat is lost.",
+   "key_sha256": "6a6aeec0e4cb907189d03bf46d64ed70296025826b7ca5dccaf1c23fcfd2756b",
+   "note": "The hedges \"is believed to […]\" and \"likely decreasing due […]\" are both kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "con3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Indigenous peoples of Brazil sometimes take its eggs to eat, and now and then the grown birds are hunted. But eating grown birds is rare: their meat has a name for tasting bad.",
+   "key_sha256": "730281bc46332b59b5b3e6e090142a4585023e4cfb8ff360de2c746d7f479d05",
+   "note": "The line matches \"In Brazil, indigenous […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says that, owing to its disagreeable smell, it “is nowhere captured as an article of food”.",
+   "key_sha256": "1dae63ff0ec5809316a323fad8f1eadf632f0a77c0a7ccfd7651ca09662396db",
+   "note": "In the sentence, \"owing to the disagreeable smell ... it is known in some places as the 'Stink Bird' and is nowhere captured as an article of food\", the \"owing to\" phrase governs both joined clauses, so tying the smell to not being eaten is a fair reading. The quote is exact.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It burps. The leaves fermenting inside it give off methane, a gas, and the bird gets rid of it by burping.",
+   "key_sha256": "b9d9efeb5a3fd73175e8643b7ea0c67e9a66f3a55ae7d546587a8995cbcb2db4",
+   "note": "The grounds say \"The fermented foliage […]\"; calling methane \"a gas\" is only plainer wording.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On each wing, the fossil bird Archaeopteryx had three working claws. So some scientists of earlier days guessed the hoatzin to be its descendant.",
+   "key_sha256": "17afcd1e378ee3bc7fc2bdd5b454c0e697c5e5c66ea12dfb9d1b24642fc483e1",
+   "note": "The grounds say \"Archaeopteryx had three […]\". The line leaves out the nestlings' two claws, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Young_wing_claws/p1/s5",
+    "wp:Young_wing_claws/p1/s7"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Researchers today suppose the chick’s claws are newer than that. They may have come later, because a young bird, long before it is able to fly, often has to quit its nest and clamber among dense trees and vines.",
+   "key_sha256": "54c42c42ae60d8518e9ed3aab2bcad0da580fbb536af88f33dbf55043f39e148",
+   "note": "The grounds say \"more recent origin\", \"may be a […]\". The line keeps the hedge \"may\", and \"often\" matches \"frequent\".",
+   "rests_on": [
+    "wp:Young_wing_claws/p1/s8"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Birds of its order seem to have been far more widespread once. The earliest known is a fossil from France, from about 34 million years ago; another early one comes from Namibia.",
+   "key_sha256": "ac37266c60d4c5ef79eebb8dc20fbd7179dc904bcadbe2ce068b15461285142e",
+   "note": "The grounds say \"seem to have […]\", \"earliest record ... Protoazin ... latest Eocene (about […]\" and \"Namibiavis ... early opisthocomiforms ... Namibia\". The hedges \"seem\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Fossil_record/p2/s4",
+    "wp:Fossil_record/p2/s1",
+    "wp:Fossil_record/p2/s9",
+    "wp:Fossil_record/p4/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book, telling of bones from phosphate deposits in the south of France: “it would seem that Hoatzins of some kind or another formerly lived in Europe”.",
+   "key_sha256": "07494577f1c183f5952451a910d3eabccf4fbe79a5ba992905b9adf4d4a43251",
+   "note": "The 1921 Sharpe book speaks of \"bones ... from the phosphate deposits of Chaux in the south of France\". The line quotes \"it would seem that Hoatzins of some kind or another formerly lived in Europe\" word for word.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Its genus name, Opisthocomus, is made from Ancient Greek and means “long hair behind”: that speaks of the large crest.",
+   "key_sha256": "00c30f3bf700418d266cd84d674af9a6763600a7e13bde97d90ef5cefbf44b78",
+   "note": "The grounds say the name comes \"from Ancient Greek\", means \"long hair behind\", and is \"referring to its […]\".",
+   "rests_on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book names it “the Hoatzin (Opisthocomus hoazin)”.",
+   "key_sha256": "ad1532c9b588b510b9b570f0b2e487a2104126525bf0f4bcade807b34e3f6015",
+   "note": "The 1921 book reads \"The Hoatzin (Opisthocomus hoazin)\" on p. 19 and in a caption.",
+   "rests_on": [
+    "H:s",
+    "cap1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "“Stinkbird” is another name that local people give it, because it smells unpleasant, like manure. The smell comes from compounds in the leaves it eats and from the fermenting needed to digest them.",
+   "key_sha256": "567e874834a7f8a9b879ba835adb24254ff2b28dca4b2018737b0009ad964b4d",
+   "note": "The grounds say \"local people also […]\" from \"aromatic compounds in […]\".",
+   "rests_on": [
+    "wp:Feeding_and_habits/p4/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says that in some places it is known as the “Stink Bird”, owing to its disagreeable smell.",
+   "key_sha256": "c292a25448476ac7bb25702437a29fb8176384c5a436c122f710e7eff34a8188",
+   "note": "The 1921 book says \"owing to the disagreeable smell ... it is known in some places as the 'Stink Bird'\". The hedge \"some places\" is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Guyana has it for its national bird. Its local name there is Canje pheasant.",
+   "key_sha256": "a1bfd20e6aca9d432f33904d103aad2995b21411a11226b4ffa8daf3a51a9e12",
+   "note": "The grounds say \"the national bird […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A German zoologist, Statius Müller, was the first to describe it, in 1776.",
+   "key_sha256": "8eabe7861cca7011256bd26f0a4aa23f8fef35d0d8aee2e3e5399301b16cb2d7",
+   "note": "The ground says it was 'originally described […]', which is exactly what the line says.",
+   "rests_on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "It is so distinct that it has been given a family of its own and an order of its own. Where it belongs among the other birds has been much debated, and is far from settled.",
+   "key_sha256": "a7dcc199dcc0b5bb93f480ac138020d1026ebf667e7c1096e7a61dfa3523227d",
+   "note": "The grounds say it was given 'its own family … and its own order' because of its distinctness, that 'Much debate has […] its relationships, and that its position is 'still far […]'. The line keeps all three.",
+   "rests_on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s3",
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A 1921 book says it was for many years considered to belong to the family of Curassows, and is often spoken of as a “reptilian” bird.",
+   "key_sha256": "53fc25de637dae9d2886de846425b29a211324d2c0477bcfc0d62337c4951216",
+   "note": "Sharpe's 1921 book says it was 'for many years considered to belong to the family of Curassows' and is 'often spoken of as a “reptilian” bird'. The source kind, the year and the hedge 'often' are kept.",
+   "rests_on": [
+    "range3",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Hoatzin”, the revision of 30 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q188660, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "bdaaffad3687d0183aeccabd6b31c42b11dbe93b5ac8c3636dd8ddcbf2062339",
+   "note": "No sentence, box row, list or caption of the article gives a wingspan; it gives only a length of 65 cm and a weight of 700 g. The Wikidata statements include no P2050."
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The study was carried out in Venezuela.",
+   "key_sha256": "fec3431abff2979b330c72291751986d3ba91c92c437a816a634280e8437d7a6",
+   "note": "The sentence says 'One study, undertaken […]', which is all the line claims.",
+   "rests_on": [
+    "wp:Feeding_and_habits/p1/s5",
+    "wp:Feeding_and_habits/p1/s5",
+    "wp:Feeding_and_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “the rivers of Amazonia”, and the map does not draw it: rivers, and a region for which the map’s set has no area.",
+   "key_sha256": "5a5f7bcdda12d2b281afc4d03bf43b19251d147bf0a82e1b8dc4ffcee585d53a",
+   "note": "'the rivers of Amazonia' names rivers, which the rule does not fill, and a region that is no area of the map's set. Leaving it undrawn goes against no ruling (T1, T10).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The book names “from Guiana to Ecuador and Peru”, and the map does not draw it: the two ends of a stretch (“from … to …”), not places of their own.",
+   "key_sha256": "9b4f2eb420016613a57492fb45785c36b64a791de4f992d80936617d36bf584f",
+   "note": "The book's words 'from Guiana to Ecuador and Peru' give the ends of a stretch, a limit that is not drawn. Leaving them out goes against no ruling; South America is filled whole in any case (T12).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "8002",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1921 that calls the hoatzin a bird of South America, so the whole continent is coloured. The same book also names less than that: the rivers of Amazonia, and the northern portion of the continent from Guiana to Ecuador and Peru. Those are not drawn apart. Europe, France (the book names its south) and Namibia, which this page names for fossils and old bones, stay plain: they are no places of the living bird.",
+   "key_sha256": "5fc3db8d92e00742caefcbf4007c757f2e37af3a50952846aa837ef280660cc3",
+   "note": "The map fills South America from 'the Hoatzin … of South America', and the narrower words are listed as named but not drawn. France and Europe appear in the book only for fossil bones ('formerly lived in Europe'), and Namibia in the article only for the fossil Namibiavis, so neither is a place of the living bird and leaving them plain is correct.",
+   "rests_on": [
+    "H:s",
+    "wp:Fossil_record/p2/s4",
+    "wp:Feeding_and_habits/p1/s1",
+    "voice1",
+    "wp:Fossil_record/p2/s4",
+    "wp:Fossil_record/p2/s1",
+    "wp:Fossil_record/p2/s9",
+    "wp:Fossil_record/p4/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “the Hoatzin (Opisthocomus hoazin) of South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebb2d03a9bf3651bcaca079f38d32100e6f8955dd7400859634ec945c9a908b7",
+   "note": "'the Hoatzin … of South America' names an area of the set and says the bird is found there, so 'Lives' fits. By the page's rule and T4/T5 the whole area is filled, though the book elsewhere means only its northern part.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "A chick with claws on its wings",
+   "key_sha256": "48ed1a65b906f94e966aff92a25f4ef66026a843a94a83f2747b0c1296b53505",
+   "note": "The article says it 'is notable for […]'. The title over this part claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Young_wing_claws/p1/s1",
+    "wp:Young_wing_claws/p1/s2",
+    "size1",
+    "wp:Young_wing_claws/p1/s3",
+    "wp:Young_wing_claws/p1/s4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "No smaller animal is known to ferment its food in the front of its gut.",
+   "key_sha256": "4db2b30bd8cb7727a24f8420bc74711606d7affb640ca25505b4f9dd83e7be7a",
+   "note": "The source says the adult hoatzin, with a body […]\". \"No smaller animal is known\" says the same and keeps the \"known\".",
+   "rests_on": [
+    "wp:Feeding_and_habits/p3/s8"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4e2a7e38a48de7c7678485f7e569a290b6c7c08d1b7c27b7c897dcac1c4dacd6",
+   "note": "Everything under the title is about size (pheasant-sized, 65 cm, 700 g) or appearance (face, eyes, crest, tail, \"like a Game-bird\"). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Feeding_and_habits/p3/s8",
+    "wp:Description/p1/s1",
+    "range3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words introduce what the game card prints, \"nest: platform\", and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3d0f90324ae33332775545ecf21045ecc7b097b08d485e3b381f45490d05250f",
+   "note": "Under the title are the calls (voice), clambering for food and swimming (behaviour), and the crop bump used for balance and its effect on flight. The title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Feeding_and_habits/p1/s2",
+    "wp:Feeding_and_habits/p1/s3",
+    "wp:Feeding_and_habits/p3/s5",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Opisthocomus hoazin",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "8002",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "dc4a25b7f8ba1e213331b765436c494856f85a12dfe5b5a9f25174de9e8ee90e",
+   "note": "Everything under the title is about where the bird lives: South America, its marshy and […], and the 1921 book's \"rivers of Amazonia ... from Guiana to Ecuador and Peru\" and \"by the side of the water\". The title claims nothing beyond these.",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "voice1",
+    "H:s",
+    "voice1",
+    "wp:Fossil_record/p2/s4",
+    "wp:Feeding_and_habits/p1/s1",
+    "voice1",
+    "food1"
+   ]
+  }
+ ]
+}

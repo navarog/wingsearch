@@ -1,0 +1,891 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bucco tamatia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its underside is spotted: black spots and scales on the whitish breast and flanks, small black spots on the white belly.",
+   "key_sha256": "a58e2a6391fb13d9b566a6c2fe432202a88a686b82dea4d6d1c26b5687aeb078",
+   "note": "The grounds say \"breast and flanks […]\". The line keeps this, and the colon limits \"underside\" to these parts.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1882 book calls it the Speckled Puff-bird.",
+   "key_sha256": "0208556428499ce9e30bd6d9742a0de382895e4d8cec3aee6a2a320ad7a0f0e8",
+   "note": "Sclater's 1882 monograph heads the entry \"BUCCO TAMATIA. THE SPECKLED PUFF-BIRD\". That matches the kind of source, the year and the name.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Through the eye runs a blackish band. Under the band is a white stripe that goes on round the nape, the back of the neck, and under the stripe a black patch.",
+   "key_sha256": "3713b763be6217a11d1dea6ccfbeece3f654eaebe3fede4e83f01b0da61a98f8",
+   "note": "The grounds give \"a blackish band […]\" and \"The white stripe […]\". The line explains nape in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "There are three subspecies. Two of them have heavier spotting than the third, which is known as the nominate.",
+   "key_sha256": "40d55a8a0ef1cf0d6cc8e06c7d94d17a23d697065c244d0028c622cca03ab14b",
+   "note": "\"Three subspecies are recognised\". Pulmentum has \"spotting heavier\" than the nominate's, and hypnaleus has spotting that \"is heavier\". These two plus the nominate make the three.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How long: about 18 cm",
+   "key_sha256": "c917df2d42203454a790646a0adba6eddacecafbc5c9ea3ba7863963fb186cdf",
+   "note": "The sentence says \"about 18 cm […]\". The figure, the unit and the hedge match, and the label is length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "How heavy: 33–42 g",
+   "key_sha256": "cc9ff4898d7146fb43212f9abb19440d45f4964d5f6f84f714d8fec3fcef9c44",
+   "note": "The sentence says \"weighs 33 to […]\". The span and the unit match, and the label is weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The throat is rufous, a reddish brown, and the chin is white.",
+   "key_sha256": "e19719c2ab3420f2ba6f7c50517f22460d211b5b742bbdd0cb8c9af4c7369d60",
+   "note": "The grounds say \"The chin is […] line explains rufous in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Above, the bird is dark brown, tail included. There are some buffy scallops on its wings and upperparts, and some of the tail feathers’ edges are buffy.",
+   "key_sha256": "46261b6414e18aeb9f245d42630de8bb2b50adac3238f2aec604be5c277b0a90",
+   "note": "The grounds say \"upperparts and wings […]\". The line keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "look3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A bright red eye, a black bill, and feet that are dark grey or greenish.",
+   "key_sha256": "8d844979f67b7d07d6d6f2b3bf44c6813ddb880bc397b848dc4bcbcfdc052e63",
+   "note": "The grounds say \"The bill is […]\". The line keeps every part, including the \"or\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1882 book has Natterer’s description: bill black in both sexes, iris carmine, feet olive-grey.",
+   "key_sha256": "84220dde8ecc31f9c8ae33336bb9cb571bb778ec7cdcf4b3da9e91e33b5859e3",
+   "note": "Sclater 1882, p. 94: \"Natterer describes the bill as black in both sexes, the iris carmine, and the feet olive-grey\". The line names the right source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives in many kinds of fairly open country. Among them are várzea and igapó forests, savanna woodland, gallery forest and secondary forest that has matured.",
+   "key_sha256": "a0709dbff423427a73f4207f380e07e11e56812337dc3ae5010ba3366177b1dc",
+   "note": "Matches \"a variety of […]\"; \"many kinds\" and \"fairly open\" are fair plain words for \"variety\" and \"somewhat open\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Deep inside dense forest it is seldom found.",
+   "key_sha256": "4a1fe76fd04a2cd62468da8254aae461d6810d170e9c0dcec5952997a9d44ced",
+   "note": "Matches \"It seldom occurs […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Yet an 1882 book reports that Schomburgk found it in the deepest woods of British Guiana.",
+   "key_sha256": "28f00ac0a3c6ed05ced059eb2504c8b399e08afa165e1b182509c345460da372",
+   "note": "The ground is Sclater's Monograph of 1882, p. 94: \"In the adjoining territory of British Guiana Schomburgk found it in the deepest woods\". The source kind, the year and the claim all match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Highest ground, in general: 1,400 m",
+   "key_sha256": "26a1a98857c81a7de209243b9f19619908482403f5646811315b6ecae03a07ec",
+   "note": "\"generally ranges from […]\" gives 1,400 m as the general upper limit, and the line keeps the hedge \"in general\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "elev-ven",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In Venezuela, usually below: 700 m",
+   "key_sha256": "ceaff9a533d390db9a9179c19b0d43e0b30535a8d2b6f561bc94b72ddf24ccd8",
+   "note": "\"in Venezuela it […]\": the figure, the unit and the hedge \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Many kinds of insects are on its menu, and so are other invertebrates (animals without a backbone), spiders and scorpions for example. It also eats small lizards and the berries of mistletoe.",
+   "key_sha256": "00ff5830eabf7d57f7e35781fc29b4ed2248b436c841e9fc4a025f92fa64a9c8",
+   "note": "Matches \"Its diet includes […]\"; the line claims no \"only\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It usually looks for food from a low perch, darting out to pluck its prey off leaves or bark.",
+   "key_sha256": "cddf1d3a2c91a4eaea24c0ee6da34b5776430bdc95fd00bdccb0cce3db8be6ec",
+   "note": "Matches \"usually forages from […]\", with the hedge \"usually\" kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "5f3b0f71af5477690d135bad99b7cf376affa03e67116d02cb9bbf99a87cde11",
+   "note": "Matches \"its clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A clutch is two eggs. They are laid in a chamber that has been dug into a termite nest up in a tree.",
+   "key_sha256": "6b6b26d7a739a60c93d15c21f38e6f5f478197035bae842610593a029718820b",
+   "note": "\"a chamber excavated […]\" is fairly put as a chamber dug into a termite nest up in a tree, and the clutch of two is as stated.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "When it breeds depends on the part of its range. In general the season lies between March and September.",
+   "key_sha256": "fa9eb86210cb4bc81b6bf03b4e4c10c250e29569b9501765630bba6a4daa4728",
+   "note": "Matches \"breeding season varies […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "notes1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "doubt",
+   "line": "Its song has 10 to 20 notes.",
+   "key_sha256": "b636d272cf1718ebc29d9769064165c98a17cbd6d69198db72644360989cd154",
+   "note": "The source gives \"a series of […] … notes\", then \"a few […] \"c. 4 inflected … whistles\". It is unclear whether 10–20 counts the whole song, so the line may understate the total.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The song is a row of soft whistles, about two every second.",
+   "key_sha256": "f54052831ca27b1a4407c84ae72259a978322aedebe42140bc70e3e4ee08add3",
+   "note": "Matches \"a series of […])\"; \"about\" keeps the source's \"c.\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It begins weak and hesitant. Then come a few notes that are lower and slower, and it ends with about four inflected whistles.",
+   "key_sha256": "0555789d448f6af334cfeeba7e75a8d433937e0da057275a7181f7517626716c",
+   "note": "Matches \"weak and hesitant […] … whistles\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Dawn is the usual time for this song. Sometimes it is sung as a duet.",
+   "key_sha256": "f773661ec578c7aa92d651a748d514624a337c8c61ef3056dac7cd040ff0ff6c",
+   "note": "Matches \"usually sung at […]\"; both hedges are kept.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "During a dispute the bird makes other whistles too: faint and wheezy ones.",
+   "key_sha256": "3aada7e7d18cbdf147ad51a3b706c11b244fb7a603cb7956f9c043d45a66e73e",
+   "note": "Matches \"It also makes […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "which",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book’s “French colony of Cayenne” is drawn as French Guiana and its “British Guiana” as Guyana. Pará is filled whole, though the book says only “near Para”. The book also names Guiana, Lower Amazonia and two rivers, which are not drawn.",
+   "key_sha256": "b118f581d9b55e2f2004eb0e8d3b3acfd5169098a4b32d462a6784b408800128",
+   "note": "The legend draws \"the French colony of Cayenne\" as French Guiana, \"British Guiana\" as Guyana and \"near Para\" as Pará. The map lists Guiana, Lower Amazonia and the Capim and Negro rivers as not drawn; filling Pará whole agrees with T4/T5, and the line says it honestly.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "It lives in nine lands: Brazil, Bolivia, Peru, Ecuador, Colombia, Venezuela, Guyana, Suriname and French Guiana.",
+   "key_sha256": "b9630fe7383ca03401d05fa9e7588c54bbf4da9a086c38ffe5b4b1fcad79f6ec",
+   "note": "The sentence names the same nine countries: Bolivia, Brazil, Colombia […].",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The range of the nominate subspecies begins in eastern Colombia. It runs east from there: through Venezuela, through the Guianas, and on into Brazil, where it reaches south to the Amazon River’s north bank.",
+   "key_sha256": "0659735f87762f5b25f80f1ab633dd4dcc19657ffd62e150ff5efd84849b7c86",
+   "note": "Matches \"from eastern Colombia […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A second subspecies lives from south-eastern Colombia down through the east of Ecuador, north-eastern Peru and the west of Brazil to north-eastern Bolivia. The third lives in Amazonian Brazil, on the eastern side of the Tapajós River.",
+   "key_sha256": "8e36fe308bf58c8c0c3b8757b6ed11d3cf486c694f19bcbc7d56bb1f128b648b",
+   "note": "Matches pulmentum \"from southeastern Colombia […]\" and hypnaleus \"in Amazonian Brazil […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1882 book says that Mr. Wallace met with it near Para, on the Capim river and on the Rio Negro.",
+   "key_sha256": "f9afbe1caaedd218e83756e9925d6eef4e9da6c0744264c8ccad01231273bc2d",
+   "note": "The ground is Sclater's 1882 monograph: \"Mr. Wallace met with it near Para, on the Capim river, and on the Rio Negro.\" Source kind and year are right.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The same book says that from Guiana it reaches far into the forests of Lower Amazonia.",
+   "key_sha256": "495a44d6037bd66dfc194ac0730e9db12b1584a8d9fda9df6d4f81f6de615798",
+   "note": "Sclater 1882 p. 94: \"From Guiana B. tamatia extends far into the forests of Lower Amazonia.\" The grounds show no earlier book, so \"the same book\" could only be judged against this one source.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its range is very large. Nobody has put a number on its population, which is believed to be going down.",
+   "key_sha256": "28094188d221eeb7797e162f19d1cfa238f971ba5a27ee66e0245e6f5c2f2e3f",
+   "note": "\"very large range […]\" is carried whole, with the hedge \"believed\" kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In most places where it lives, people think it uncommon. But a bird so easily overlooked might be more abundant.",
+   "key_sha256": "7cc050309a0c4f1d6a013c8c37c969080d7cbfc72037712fdfdf4bc54faf29ed",
+   "note": "\"thought to be […]\": the hedges \"thought\", \"most\" and \"might\" are all kept.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Several protected areas are home to it.",
+   "key_sha256": "34f6ece1cf6b44c025c9e6c1e6aa3bdc8028a2bd240555c75b533f0f86c3d905",
+   "note": "\"It occurs in […].\"",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Sometimes it follows swarms of army ants.",
+   "key_sha256": "91352404f7bd365524b61eb0546ead11cfe9b5217ff0fd40ffad5f6f25b288e5",
+   "note": "\"It sometimes follows […]\": the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Tamatia, the second word of its scientific name, is Tupi: in that language it was the bird’s local name.",
+   "key_sha256": "5994d73d1157d85a0db3807120cb7a9a014cb815135f66aa64cfa0b7471a68f9",
+   "note": "\"tamatia was the […]\" and \"binomial name Bucco tamatia\" carry both claims.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A German naturalist, Georg Marcgrave, wrote the name down in 1648, in the Latin text of his Historia Naturalis Brasiliae.",
+   "key_sha256": "a1f9ce06727f0540aab9953faea92ef1926eb38ee6b26b4f7f28ca2a43f7e5b0",
+   "note": "\"described in 1648 […]\" and \"In his Latin […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its scientific name, Bucco tamatia, dates from 1788. Johann Friedrich Gmelin, a German naturalist, coined it when he placed the bird in the genus Bucco, with the other puffbirds.",
+   "key_sha256": "e7029d0c42796f11cf1306ff81dc9b3ad41b9f8cd1a76a1b2d6fa41d08964572",
+   "note": "\"German naturalist Johann […] ... in 1788\" and \"placed the species […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1882 book also says Gmelin called the species Bucco tamatia; its author kept on using that name.",
+   "key_sha256": "3cc8240eb072bcda67c3a8d7748d8ae09f2056d5eb584e4457dc097d9aafa7a8",
+   "note": "Sclater 1882: \"Gmelin consequently called the present species Bucco tamatia, a name which I continue to use\". The source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "In 1780 a Frenchman, the Comte de Buffon, gave a description and a picture of it under the name “Le Tamatia”. His specimen came from Cayenne in French Guiana, where it had been collected.",
+   "key_sha256": "172e6d198a4937380e575771bb0691773d5131a5f134d5849738c1ba0493996a",
+   "note": "\"In 1780 the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "An 1882 book says the birds that Buffon and Levaillant described were received from the French colony of Cayenne.",
+   "key_sha256": "9f48881039330b855f75901f8f226a32bd3704aa3bfef0b0fd5a7f9a40966308",
+   "note": "Sclater's 1882 Monograph says: \"The examples of Bucco tamatia described by Buffon and Levaillant were received from the French colony of Cayenne.\" The line names the right kind of source and the right year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its family, the Bucconidae, holds the puffbirds, the nunlets and the nunbirds. The sooty-capped puffbird is a close relative.",
+   "key_sha256": "9580bf6be53d6742e1a48593eaf3306f905b2ea851b489edc13ea5104ac3387b",
+   "note": "The grounds say \"in the family […]\" and \"closely related to […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spotted puffbird”, the revision of 20 June 2024: no sentence gives one, and neither does a list, a caption or the box. Wikidata, item Q1276054, as it stood on 4 December 2026: no wingspan.",
+   "key_sha256": "abacbbd46ae09a2b6dbb2f8b2525b058a7f8b1d7ff2ec36eb4a3b8e35f5e7b62",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata statements read are litter size and range map, plus a status on Q28107354, and none is P2050 wingspan."
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Heights above the sea. In general its range starts at sea level.",
+   "key_sha256": "0717f16b3504a69322500dd0f1362feb620a7639a74754a36ab492e0bd7687d8",
+   "note": "The sentence says it \"generally ranges […]\". \"In general its range starts at sea level\" keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The berries it eats are mistletoe berries. Both words are Wikipedia’s.",
+   "key_sha256": "5b0475a9ebe4b43bd3ce6fbd6ac82ffc4117f6eb1100593ba3673e34c4666445",
+   "note": "The diet sentence holds both \"insects\" and \"mistletoe berries\", and these are the only berries it names. The beetle picture is held to be a stand-in for \"insects\", which the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “From Guiana B. tamatia extends far into the forests of Lower Amazonia”, and the map does not draw it: a stretch told by its two ends, both of them wide regions; no single area of the map’s set has either name.",
+   "key_sha256": "fb23c6202abb1f1b3e4ec480e9a99f442412d1d94c7f672bf51ac7a5147e98f0",
+   "note": "\"From Guiana ... extends far into the forests of Lower Amazonia\" gives a stretch by two wide regions. Neither name is an area of the map's set, so leaving it undrawn goes against no ruling.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The book names “on the Capim river, and on the Rio Negro”, and the map does not draw it: two rivers, not lands.",
+   "key_sha256": "19eb31906222e1c10de2f3d06245a852bcf3ac55769be41c736d4443cb863956",
+   "note": "\"on the Capim river, and on the Rio Negro\" names two rivers. Rivers are not filled under the page's rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "7002",
+   "verdict": "true",
+   "line": "French Guiana, Guyana and Pará are filled from a book of 1882; the other six lands for one sentence of Wikipedia’s. Of Brazil only Pará is filled, though the lines below place the bird in more of Brazil: north of the Amazon River, in the west, and beyond the Tapajós River in the east. Colombia, Ecuador, Peru and Bolivia are filled whole, though the lines on the subspecies name only parts of them: the east and south-east of Colombia, the east of Ecuador, the north-east of Peru and of Bolivia.",
+   "key_sha256": "8206243fbeae0c22f8c26f400972f38f620a6682a08805279ee4dbd1c2599f78",
+   "note": "The map lists French Guiana, Guyana and Pará from the 1882 book and the other six lands from the lead sentence. The subspecies sentences do place the bird north of the Amazon, in western Brazil and \"east of the […]\", and name only parts of Colombia, Ecuador, Peru and Bolivia. Filling those four whole follows the T4/T5 rulings.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the French colony of Cayenne”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d2c4d9b3fc9cf283a1a29b4a800cca663feca8b0d91444b9e9ed1080af0e39c9",
+   "note": "\"the French colony of Cayenne\" is an older name of French Guiana, and specimens were received from there, so the bird is found there. Only French Guiana is filled, not the rest of France (T12).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “British Guiana”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aab13dcddfd761d1997c30807b40e077c3a6b06363f6177bf4c5c811b39a4280",
+   "note": "\"British Guiana\" is the older name of Guyana, and \"Schomburgk found it in the deepest woods\" there. That carries a fill under \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Pará” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “near Para”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10daaa1258b07e92f98aac615c9958ca87da59afe39feb4974d975e0ba8898c7",
+   "note": "The 1882 book says \"Mr. Wallace met with it near Para\", which says the bird is found there. In 1882 \"Para\" names the town and province of Pará, which lies in the state, so it means part of the area; under the rule and T4/T5 the whole is filled. The fill under \"Lives\" fits \"met with it\".",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “Suriname”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f8205428be45686119dc749b61cbab50da6a4e407087843904021bde1ed5ab65",
+   "note": "\"It is found in ... Suriname\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\" (T4, T5).",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f81f0bc52e215eb91aee05ccb35993af283c1307f4bed7f69a1f46f8181ef595",
+   "note": "\"It is found in ... Venezuela\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "39ffb4d309d567007db74521e6236c864631d816529670888ff317a2be9b31e9",
+   "note": "\"It is found in ... Colombia\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "010f1830555f29a85591144266f31f661e208a7b4f8ba220cee8a905674e1493",
+   "note": "\"It is found in ... Ecuador\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2c0b78489a5492d4cd9fd348fe905b2c9d8ad935fffad78cb3c1115f00857a95",
+   "note": "\"It is found in ... Peru\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b3767f4a4da9b55fcc13c76e969bdaf2602804ea80ffb16d687a008e362816f5",
+   "note": "\"It is found […] ...\" names the land as a place of the bird, with no hedge, so the whole land is filled under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b14769bc2b5f6714ba4a054cdc37fa4d4f897f365c25fdfe6ea5f3a925ae1502",
+   "note": "The sentence says only \"assessed ... as being of […]\", the same status as the line, and gives no year at all.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "The spots",
+   "key_sha256": "d36a29acd0b46d401d3d5462abb25b36b33f5688a5dc2b14b74f36b6ff2c28c8",
+   "note": "The title \"The spots\" stands over the spotted underside, the name \"Speckled Puff-bird\" and the subspecies' heavier spotting, which the grounds carry. The eye band lines beside it are a minor aside, and the title claims nothing against them.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "H:s",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "02a3f26646930a1e193ac00ba2de7dfdbef4653856b245a279c53eb1a4a85670",
+   "note": "Under \"Size and look\" stand \"about 18 cm\", \"33 to 42 g\" and colour descriptions, all of size or look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "462ac357cbbf1605bd25ab4bc4d94502dddb5681f015f1734a9257c64e17cb58",
+   "note": "The words stand over the figure 2, and Wikidata's item gives \"litter size: 2\". So \"Wikidata has:\" claims nothing more than its grounds.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\" and the page shows \"cavity\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7002",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "2c9cf1989e8aa87802fdf66faddddfccbcf56186caee4fa66db1bb99ea6fd17c",
+   "note": "Everything under the title is about the bird's song and its whistles in a dispute, so the title \"Its voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "notes1",
+   "kind": "say",
+   "round": "7003",
+   "verdict": "true",
+   "line": "A string of 10 to 20 notes makes up its song.",
+   "key_sha256": "e6a318a2d8638cd0748cfa0d956f9352cb8d73cf148a6c17f5adc3a9c0cc2e4c",
+   "note": "The source says the song is \"a […] ... notes\", and the closing whistles belong to that series. The line keeps the 10–20 span.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bucco tamatia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "7003",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "c2a307fdd751a702bcfce75170d1aab3ebba0d67b8f9604f999f50e172d5333a",
+   "note": "Everything under the title is about the bird's sounds: its song, when it is sung and duets, and the \"faint wheezy whistles […]. \"Its voice\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  }
+ ]
+}

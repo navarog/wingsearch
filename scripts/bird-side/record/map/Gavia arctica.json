@@ -1,0 +1,94 @@
+{
+ "bird": "Gavia arctica",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "In Scotland",
+   "fact": "map1",
+   "why": "“a breeding-species in Sutherland”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "very abundant on the lakes of Scandinavia, Finland and Russia",
+   "fact": "map3",
+   "why": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "very abundant on the lakes of Scandinavia, Finland and Russia",
+   "fact": "map3",
+   "why": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "very abundant on the lakes of Scandinavia, Finland and Russia",
+   "fact": "map3",
+   "why": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "very abundant on the lakes of Scandinavia, Finland and Russia",
+   "fact": "map3",
+   "why": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "it can be traced across Siberia",
+   "fact": "map8",
+   "why": "the book says that in summer the bird can be traced across Siberia to the Pacific; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia",
+   "why_fact": "map8w"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "the coasts of England",
+   "fact": "map5",
+   "why": "“by far the rarest in winter of the three species which annually visit”",
+   "why_fact": "map5w"
+  },
+  {
+   "area": "JPN",
+   "kind": "winters",
+   "words": "In winter it visits Japan",
+   "fact": "map6"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far south as the Channel, and westward to the estuary of the Dart in Devon, or occasionally in Wales",
+   "why": "two limits (“as far south as”, “westward to”), a channel and the mouth of a river; of Wales the book says only that grown birds are met with there occasionally",
+   "fact": "nd1"
+  },
+  {
+   "words": "an exceptional visitor to the Færoes; while in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas",
+   "why": "the book calls the bird an exceptional visitor to the Færoes, a straggler there; the Continent is a mainland that no area of the map’s set is named for, and the three seas are a limit (“down to”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "to the southward of the German side of the Baltic",
+   "why": "the book has the bird breed there, though rarely, but the words give only a direction from a stretch of coast (“to the southward of”) and do not say how far it reaches: no area of the map’s set is named in them but Germany, and that only for its side of a sea",
+   "fact": "nd3"
+  },
+  {
+   "words": "by way of Kolguev and the south island of Novaya Zemlya",
+   "why": "two islands by which the book traces the bird eastward (“by way of”); no area of the map’s set has either name",
+   "fact": "nd4"
+  },
+  {
+   "words": "Inverness-shire, Perthshire, Ross and Argyll, as well as many in the Outer Hebrides, afford congenial summer-quarters, and Mr. T. E. Buckley observed birds during May, June and July on some of the lakes of Rousay in the Orkneys",
+   "why": "counties and groups of islands; no area of the map’s set has any of these names",
+   "fact": "nd5"
+  }
+ ]
+}

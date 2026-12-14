@@ -1,0 +1,784 @@
+{
+ "bird": "Daptrius chimachima",
+ "slug": "yellow-headed-caracara",
+ "name": "Yellow-Headed Caracara",
+ "sources": {
+  "wikipedia": "Yellow-headed_caracara",
+  "wikidata": "Q28484"
+ },
+ "why": [
+  "What sets this bird apart in the article is how it feeds: a bird of prey that scavenges, gets much of its food on foot and picks ticks off cattle. So the lead is the walking scavenger, with the ticks right under it.",
+  "The bird has no book and no picture: the page rests on the article, on Wikidata’s status and one weight, and on the card’s nest. Its range runs through many lands, so the map has thirteen places for seventeen areas, each from a sentence and with its clause; the weights of the two sexes stand on one ruler with the weight at birth, and the one block of Wikipedia’s words is a call written out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The walking scavenger",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird of prey eats animals and plants alike, and it depends heavily on scavenging.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It gets much of its food on foot, walking over the ground. It does some hunting in flight as well.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It also picks ticks off cattle, and off other big mammals such as tapirs and capybaras.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "It makes open wounds bigger, too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "40–45",
+        "unit": "cm",
+        "as": "40 to 45 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "74–95",
+        "unit": "cm",
+        "as": "74 to 95 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "277–335",
+         "unit": "g",
+         "as": "277 to 335 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "307–364",
+         "unit": "g",
+         "as": "307 to 364 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Weight at birth, on Wikidata",
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both ends of the female’s span lie above the male’s; the two spans overlap."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds of one subspecies have a head, neck and underside that are buff to a creamy, yellowish white. A thin, dark line runs through each eye, and the wings and the back are blackish brown.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "On these birds the skin round the reddish-brown eye is bare and bright yellow, and the feet and legs are pea green.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The feathers of the two sexes look alike. Young birds are browner above than grown ones, and brown streaks mark their underside.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country with only a light cover of trees, such as palm savanna, ranchland, pasture and the edges of thicker forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Mostly it lives between sea level and 1,000 m, but in the valley of Colombia’s Cauca River it has been found about 2,500 m up.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its menu runs from carrion (dead animals) and horse dung to fish, crabs, mammals, and the eggs and nestlings of birds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for insects, which it eats grown and as larvae; a snake stands for reptiles, a frog for amphibians."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats fruits too, for example those of the oil palm, of the coconut and of maize.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s7",
+        "from": "one or two eggs and also as four"
+       },
+       "whose": "These are sizes that have been reported."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is usually built of sticks, in a tree or a palm and as high as 15 m up.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Other nests were in a hole in a tree or, where no trees grow, on the ground or on a mound in a marshy place.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Most of the sitting on the eggs is done by the female, but both parents provide for the young.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The eggs are sat on for about 22 days. Once hatched, the young need 17 to 20 days to fledge, and for about three weeks more they depend on their parents.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nesting season is not the same everywhere. In Costa Rica it runs from December to April.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It generally stays put. But records from the north of Central America, and from islands off South America’s northern coast, show that single birds do wander.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s2",
+      "from": "scratchy wailing keeeah"
+     },
+     "lead_in": "One of its most common calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its voice is heard mostly in the breeding season, and at squabbles over food as well.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Flocks of several species that feed together seem not to see it as a danger: they give no alarm calls when they meet it.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NIC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": [
+      "GUY",
+      "SUR",
+      "su-GUF"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw13",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guianas"
+     }
+    },
+    {
+     "area": [
+      "su-ECD",
+      "PER"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ecuador",
+      "to": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": [
+      "ABW",
+      "TTO"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Aruba",
+      "to": "Tobago"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Paraguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Argentina"
+     }
+    },
+    {
+     "area": "URY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw12",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Uruguay"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Nicaragua, Costa Rica, Panama, Peru, Bolivia, Argentina and Uruguay are filled whole, though the sentences name only a part of each; so is the mainland of Ecuador, but not its far islands. “The Guianas” is drawn as Guyana, Suriname and French Guiana.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Some lands are filled whole though the sentences name only a part: most of Panama, western Costa Rica, south-western Nicaragua, eastern Bolivia, northern Argentina, northern Uruguay, and Peru and mainland Ecuador east of the Andes. Brazil is named on both sides of the Amazon River. Belize, Guatemala, Bonaire and Curaçao, named in the lines below, are not filled: the bird has only scattered records there, or came as a stray. South America and North America, named in the first line below, are filled only in the lands the list names.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw13",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "mapw12",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "From Nicaragua to Uruguay it is at home, in North America as well as in South America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Nicaragua’s records go back only to 2008. Scattered records come from still farther north, in Belize and Guatemala.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It also occurs on Aruba, on Trinidad and on Tobago, off the northern coast of mainland South America. Bonaire and Curaçao it has visited as a stray.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and its numbers are believed to be going up.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The estimate is five million grown birds at the least.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threat to the bird has been identified.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "As lowland forest is turned into cattle ranches or into small or medium-sized farms, the bird will certainly move in, says a quotation in the article.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been watched picking through the fur of sloths, of the brown-throated three-toed kind, in search of small invertebrates.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Buckets and cans fixed to a house wall have served it as a nest, too.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A bigger, stouter form of this bird once lived in Florida. That was not thousands of years ago, but tens of thousands.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Louis Vieillot, an ornithologist from France, gave it its formal description in 1816 and named it Polyborus chimachima.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second half of its scientific name, chimachima, comes from a local word in Argentina for a caracara, a word that imitates a sound.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Milvago is the genus it was once placed in, along with the chimango caracara.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Of its two subspecies, one has a head and underside of a darker buff than the other, and narrower bars on its tail.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives 325 g as the weight of an adult.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "the figure lies inside the article’s spans for both sexes and tells nothing more; the ruler keeps the two spans and Wikidata’s weight at birth"
+  },
+  {
+   "say": "Inside its usual range it moves into places where the land has been cleared.",
+   "on": [
+    "wp:Movement/p1/s2"
+   ],
+   "why": "the last line of Conservation says nearly the same of forest turned into ranches and farms; cut to keep the page at 60 statements or fewer"
+  },
+  {
+   "say": "Colombia seems to have two nesting seasons; in Venezuela the season takes in August; eggs were recorded for Guyana in May, and for parts of Brazil between July and September.",
+   "on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "a list of months land by land; one land’s season is enough to show that it differs"
+  },
+  {
+   "say": "Where it meets the chimango caracara: the south of Brazil, the north of Argentina, Paraguay and Uruguay.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "about two birds’ ranges at once; the four lands are on the map already"
+  },
+  {
+   "say": "The buff tail has dusky bars across it and a black band close to its end; a whitish patch on the wing shows in flight.",
+   "on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6"
+   ],
+   "why": "Size and look has its four tiles; the head, the eye and the legs tell the bird better"
+  },
+  {
+   "say": "Other calls are growling ones, a piercing one and a thin whistle that hisses.",
+   "on": [
+    "wp:Vocalization/p1/s3"
+   ],
+   "why": "the sentence is a quotation of call syllables from end to end; one call stands in the block, and a second block is not allowed"
+  },
+  {
+   "say": "A call may be given once, but more often it is repeated.",
+   "on": [
+    "wp:Vocalization/p1/s2"
+   ],
+   "why": "cut for length; the block shows the call"
+  },
+  {
+   "say": "Vieillot went by a bird of Paraguay that Félix de Azara had described in 1802.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "a second line on the first description; cut for length"
+  },
+  {
+   "say": "Gene studies found its nearest kin in the genus Daptrius, which was then widened to hold two more genera.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ],
+   "why": "hard words for a child of ten, and Its names has four tiles"
+  },
+  {
+   "say": "The days on the eggs and the days to fledging as figures of their own.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page may show 50 of Wikipedia’s own words; the map’s legend takes 19 of them and the clutch 8, so the days are told in a line"
+  },
+  {
+   "say": "In Brazil the Amazon River parts the two subspecies: one lives north of it, the other south.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "cut for length; the line under the map says that both sides of the river are named"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The weights: the article gives a span for each sex. Wikidata gives 325 g for an adult and 28 g at birth, both from one paper on the body sizes of birds. The page shows the article’s two spans and Wikidata’s weight at birth on one ruler; the adult figure lies inside both spans and is kept in candidates. Wikidata’s word for the small figure is birth weight; the row keeps that word.",
+  "The wingspan: the article has 74 to 95 cm and the card prints 85 cm. Wikidata’s 84.5 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The clutch: the article gives two reports that do not agree: one egg or two in the first, four in the second. A first form of the figure showed the span of the first report with the second in a small line; a second reader would not pass it (round 3111), so the figure is now the article’s own words for both. Wikidata’s litter size of 4 cites the same Handbook and is not shown.",
+  "The look: the article describes grown birds of the nominate subspecies, and says of the other only that it is a darker buff with narrower tail bars. The page says “one subspecies” and “the other” and names neither.",
+  "The map rests on sentences alone: thirteen places for seventeen areas, all under “lives”. That is far more than the guide’s aim of about six areas; the sentences on the two subspecies name every one of these lands outright as a place of the bird, and the rule of 6 Dec 2026 fills a named land. To keep the legend short, lands that stand side by side in a sentence with the same clause share a place (Ecuador with Peru; Aruba with Trinidad and Tobago). Venezuela and the Guianas stood as one place in round 3111 and were read true; they are two places now, which takes two words fewer of Wikipedia’s.",
+  "Clauses: “part” for Nicaragua (its south-west), Costa Rica (its west), Panama (most of it), Peru and Ecuador (the land east of the Andes), Brazil (the land north of the Amazon in one sentence, the land south of it in another: the place rests on the first), Bolivia (its east), Argentina and Uruguay (their north). “End” for Colombia, the land the sentence starts its run from; it touches Panama, Venezuela, Ecuador, Peru and Brazil, which are filled. “Named” for Venezuela, for the Guianas and for Paraguay (the range runs through them), and for Aruba with Trinidad and Tobago (the bird occurs there).",
+  "A land the set has whole and as its main part: Ecuador. The sentence speaks of the mainland of South America, so the page takes Ecuador (main part), without the Galápagos. The ruling of 7 Dec 2026 on main parts is about lands of Europe; for Ecuador the choice is the writer’s by the guide (fill the parts a sentence names), and it is a case for a decision. Filling the whole land would paint islands far out in the Pacific for a sentence that says mainland.",
+  "“The Guianas” is no area of the set. It is drawn as Guyana, Suriname and French Guiana, as a name that holds several areas. French Guiana is a far part of France that the sentence names within that word: the part is filled by itself, and France’s main part is not.",
+  "Trinidad and Tobago: the sentence names the two islands one after the other; the place takes the area that holds both.",
+  "Lands of which a sentence names only a part that the set lacks, each filled whole by the clause “part” and said under the map: Nicaragua, Costa Rica, Panama, Peru, Bolivia, Argentina, Uruguay, and Ecuador’s main part. The north of Argentina and the south-west of Nicaragua are the smallest beside their lands; the page still fills them, as the guide says, since neither is a small corner.",
+  "The two continents of the opening are filled only in the lands that the fuller sentences name: the opening gives at once the two lands the range ends at, and by the rule of 6 Dec 2026 a land whose parts are named is filled in its parts. The line under the map says so. Not filled: Guatemala and Belize (scattered records only); Bonaire and Curaçao (a stray visitor); Florida (an extinct form of long ago). Costa Rica, Colombia, Venezuela, Guyana and Brazil are also named for nesting months; the map keeps to “lives”.",
+  "The scattered northern records: their sentence names a records website of a lab whose sites this page links and never copies; the page says “scattered records” and names no site.",
+  "Nicaragua’s records are said to go back only to 2008; the land is filled all the same, for the sentence says the bird is found in its south-west.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status and names no year.",
+  "The quotation in the last line of Conservation: the article gives it in quotation marks and names no speaker in the sentence; the line says it is a quotation.",
+  "The food pictures: four pairs that a reader of pictures has already held (a beetle for insects, a snake for reptiles and a frog for amphibians, each a stand-in; grain for seeds, which fits). Carrion has no picture and is said in the line. Crabs are said in the line too: that pair was read for another bird’s page alone.",
+  "Wikipedia’s own words: the page may show 50 (5% of the article). The legend takes 19, four figures 16, the clutch 8, the food words 4 and the block 3: 50. So the days on the eggs, the days to fledging and the heights are told in lines, and the block is one call of three words.",
+  "The length: 60 statements, of which 14 belong to the map."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

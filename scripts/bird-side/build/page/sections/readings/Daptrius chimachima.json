@@ -1,0 +1,854 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "This bird of prey eats animals and plants alike, and it depends heavily on scavenging.",
+   "key_sha256": "b2bfcefbb68ecff06dbfe8b374e607ccb3a91e9a4ca24f177108857cb9bcca63",
+   "note": "\"is omnivorous and […]\". The diet list of carrion, animals, fruits and seeds backs \"animals and plants alike\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It gets much of its food on foot, walking over the ground. It does some hunting in flight as well.",
+   "key_sha256": "ab30f8b92514989f8a95c14b1708659ac7634375bdb71f2c53feed7907b2d911",
+   "note": "\"Much of its […].\" The hedges \"much\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It also picks ticks off cattle, and off other big mammals such as tapirs and capybaras.",
+   "key_sha256": "54af4f835f9f29d788a939e850ccfb6a93e3500012d95038a6eb09772e10e349",
+   "note": "\"takes ticks from […]\". Only the order of the examples is changed.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It makes open wounds bigger, too.",
+   "key_sha256": "5bb036a21fa434cc05e5b7195acffd83263bb2682331550efe4dcaa65b49e28c",
+   "note": "\"and enlarges open wounds\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "len",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "How long: 40–45 cm",
+   "key_sha256": "6ebff1878e5371b17c71f6a468ed7c66348b538393f4411adbdc32a10090549a",
+   "note": "\"40 to 45 cm ... long\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "span",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 74–95 cm",
+   "key_sha256": "ea147ee0478fd45cd6808d11ca5d7ed7ccfff9a9021af83f0be9633cfd467ac4",
+   "note": "\"Their wingspan is […]\". It is the wingspan, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A male’s weight: 277–335 g",
+   "key_sha256": "32fb1a050d76fbff1690207555462de8788cf011d60a2e4cdefdb7b16be21e5e",
+   "note": "\"Males weigh 277 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A female’s weight: 307–364 g",
+   "key_sha256": "31fef1c999c70938cac9ad88fbc24b2d3b55e11385599e13f9ece224f853d5c7",
+   "note": "\"females 307 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "look1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Grown birds of one subspecies have a head, neck and underside that are buff to a creamy, yellowish white. A thin, dark line runs through each eye, and the wings and the back are blackish brown.",
+   "key_sha256": "cf5e0802d0ed899f071a8399b32eaeaf1c6e5f2e376c0142604d5ec7a1a6d525",
+   "note": "\"Adults of the […]\" and \"back and wings […]\". \"One subspecies\" plainly renders \"the nominate subspecies\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "look2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On these birds the skin round the reddish-brown eye is bare and bright yellow, and the feet and legs are pea green.",
+   "key_sha256": "20579592dba37180cf10d6b60f1b915dace26f444e17f982f5fd0481fab73a14",
+   "note": "\"Their iris is […].\" Here \"their\" follows the sentence on adults of the […].",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "look3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The feathers of the two sexes look alike. Young birds are browner above than grown ones, and brown streaks mark their underside.",
+   "key_sha256": "813ecdb0af7cc8dbdbff2d82e4ecc7133a3dff5a6ad77548b5312949518de882",
+   "note": "\"The sexes' plumages […]\" and \"Immature birds have […]\" carry the line in full.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It lives in open country with only a light cover of trees, such as palm savanna, ranchland, pasture and the edges of thicker forest.",
+   "key_sha256": "09801f4ad1215815f7f7ec2d891b29bd2408907b61f3da6438a0ddbbe3acebef",
+   "note": "\"lightly treed open […]\" covers the line. Leaving out gallery forests is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Mostly it lives between sea level and 1,000 m, but in the valley of Colombia’s Cauca River it has been found about 2,500 m up.",
+   "key_sha256": "bd2e5d014f2f6459143e178661ce561d70c2e9cc57ed69478a2986e745218ef2",
+   "note": "\"mostly ranges from […]\" is kept, with the hedges \"mostly\" and \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "food1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its menu runs from carrion (dead animals) and horse dung to fish, crabs, mammals, and the eggs and nestlings of birds.",
+   "key_sha256": "95d7b3257ff72c5715bce3a155541e1471c13e5886345c4a4ff5ad9e6cb1b4e2",
+   "note": "Carrion, horse dung, fish, crabs, mammals, and bird eggs and nestlings all stand in \"Its diet includes ...\". The line only picks some of the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "food2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It eats fruits too, for example those of the oil palm, of the coconut and of maize.",
+   "key_sha256": "871296389d70634f5f819f2d0cf5093d72182ac8ab75065626224f75034d5a44",
+   "note": "\"fruits such as […]\" matches the line, and \"for example\" keeps the \"such as\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its nest is usually built of sticks, in a tree or a palm and as high as 15 m up.",
+   "key_sha256": "952d5929027b370200808581ce1871e2b8f24c28a4a9afafc162619754766c30",
+   "note": "\"It usually builds […]\": the line keeps \"usually\", and \"as high as\" keeps \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Other nests were in a hole in a tree or, where no trees grow, on the ground or on a mound in a marshy place.",
+   "key_sha256": "b43f360b213e7d5257f5f78c3a7f5463a2c6e14e1f0a982139683f7027fa919b",
+   "note": "\"has also nested […]\" carries the line. Leaving out the buckets and cans is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Most of the sitting on the eggs is done by the female, but both parents provide for the young.",
+   "key_sha256": "603ae15451fdaa176a7e339b4eea2f1e9d3fe50e5269e6db8728ca5791c80508",
+   "note": "\"The female does […]\" says the same as the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The eggs are sat on for about 22 days. Once hatched, the young need 17 to 20 days to fledge, and for about three weeks more they depend on their parents.",
+   "key_sha256": "06c5ccedb499803d55a9d48082c7680ef6b2be47ff8fe9444a5e2dd1fb9c3111",
+   "note": "\"about 22 days\", \"17 to 20 […] \"about three more weeks\" are all kept with their hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The nesting season is not the same everywhere. In Costa Rica it runs from December to April.",
+   "key_sha256": "3f846f379147d4cc6b448ac26b4e1d06fbbaa580dfa4c545baa13614256fb63e",
+   "note": "\"nesting season varies geographically\" and \"It spans from […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It generally stays put. But records from the north of Central America, and from islands off South America’s northern coast, show that single birds do wander.",
+   "key_sha256": "1657bb787fb2137c9b59a71576cb368cd89d35dffcfe2957d74f111cc7bf5a4a",
+   "note": "The line keeps 'generally sedentary' as 'generally stays put', and keeps that the records from northern […] the islands off the […] show individuals wander.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its voice is heard mostly in the breeding season, and at squabbles over food as well.",
+   "key_sha256": "276b4a0bf0a833e811720f5a732abe35307a64797d8f86ff67bc7082c22f56c2",
+   "note": "'Vocal mostly during […]' is kept, with its 'mostly'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Flocks of several species that feed together seem not to see it as a danger: they give no alarm calls when they meet it.",
+   "key_sha256": "6b8fdd15b134b7fb01f7d52ec3d03cc2b9d97d0c591926a38c17291a285e00b3",
+   "note": "The hedge 'apparently do not […]' is kept as 'seem not to see it as a danger', and 'not making alarm […]' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "which",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Nicaragua, Costa Rica, Panama, Peru, Bolivia, Argentina and Uruguay are filled whole, though the sentences name only a part of each; so is the mainland of Ecuador, but not its far islands. “The Guianas” is drawn as Guyana, Suriname and French Guiana.",
+   "key_sha256": "0eaf3a1ad42b573989ae0d01cc11f213e447d9fda7b8c05ab467cb340775322b",
+   "note": "The sentences name only parts of Nicaragua (southwestern), Costa Rica (western), Panama (most of), Ecuador and Peru […]), Bolivia (eastern), Argentina (northern) and Uruguay (northern). The legend fills these whole, with Ecuador as its main part and the Galápagos unfilled (T15), as T6 and T13 allow when the line says which. The Guianas are drawn as Guyana, Suriname and French Guiana by the T2 entry, which is not the owner's ruling; I judged by it all the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "From Nicaragua to Uruguay it is at home, in North America as well as in South America.",
+   "key_sha256": "4c51a738a86b89c1606bb98ae570aa8ee251919498c7ca934f54ffd8076e8a18",
+   "note": "'It can be […]' carries the line; 'at home' is a plainer word for 'can be found'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Nicaragua’s records go back only to 2008. Scattered records come from still farther north, in Belize and Guatemala.",
+   "key_sha256": "f49579d2fc74df3a0437e2f55065bb6054238eab76ce925ed823dc8dabd641f8",
+   "note": "'The Nicaragua records […]' carry the line; leaving out that the records are eBird's is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It also occurs on Aruba, on Trinidad and on Tobago, off the northern coast of mainland South America. Bonaire and Curaçao it has visited as a stray.",
+   "key_sha256": "190d992218d480433cd1e034de62a76e170f3ec9822d172c36f60b0a852bcbd1",
+   "note": "'It occurs on […]' is kept, with 'vagrant' as 'stray'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "con1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Its range is extremely large, and its numbers are believed to be going up.",
+   "key_sha256": "ab05c5f81b45292b949b25b17944151c0f432d1d6393813c573ca2afc851a5f6",
+   "note": "'An extremely large […] a population 'believed to be increasing' are kept, with the hedge 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The estimate is five million grown birds at the least.",
+   "key_sha256": "b846fe9b7b715e9a9220d625ecfb1ae7c0f14a222df208e034e35c346cd2dfde",
+   "note": "'An estimated population […]' is kept, with both 'estimated' and 'at least'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "con2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "No immediate threat to the bird has been identified.",
+   "key_sha256": "cbcba475c26b5d55926aa1fe8eea212561ac2605b004b22bf88dc7e2a2cdfb6d",
+   "note": "'No immediate threats […]' says the same as the line.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "con3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "As lowland forest is turned into cattle ranches or into small or medium-sized farms, the bird will certainly move in, says a quotation in the article.",
+   "key_sha256": "877d0ce4c64af061ebb73e76a1a9b13ddf1c806199ed5a734662ab9fb1b71330",
+   "note": "The quotation says it \"will certainly […]\". The line gives this faithfully and names it as a quotation.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "It has been watched picking through the fur of sloths, of the brown-throated three-toed kind, in search of small invertebrates.",
+   "key_sha256": "0f756df9e22bb35ec25d90b28f8ffd00295b4a342ece5cc7eb77c3082127ae7c",
+   "note": "The line matches \"observed to forage […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Buckets and cans fixed to a house wall have served it as a nest, too.",
+   "key_sha256": "0ebac5bbe085c89e37506a394fd50fec1da2e919af4808d6a197efab7e939297",
+   "note": "The source says it has nested \"even in buckets […]\". The line leaves out the condition \"in the absence […]\", which is an omission, not an addition.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A bigger, stouter form of this bird once lived in Florida. That was not thousands of years ago, but tens of thousands.",
+   "key_sha256": "4105fa100b8bb90035c3389688eee82ce57948a829647f7f63c071216d4b7462",
+   "note": "The source has \"A larger and […]\". The line omits \"possibly elsewhere\" but adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Louis Vieillot, an ornithologist from France, gave it its formal description in 1816 and named it Polyborus chimachima.",
+   "key_sha256": "4a3335525783c4964c4e8cc5a3988e3baeeef58a367fe27da50e03a955572dd5",
+   "note": "The source says it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The second half of its scientific name, chimachima, comes from a local word in Argentina for a caracara, a word that imitates a sound.",
+   "key_sha256": "9ad61387b6ad864bc37979daa1fbf433a71a5735e70ab444dcfe42226c2851b7",
+   "note": "The source has \"specific epithet is […]\". \"A word that imitates a sound\" is a plain rendering of onomatopoeia.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Milvago is the genus it was once placed in, along with the chimango caracara.",
+   "key_sha256": "ad4b7c59613b0f0fcd53c0f7dc3c1fc1aec8de929514d820f4bda46fdae881c9",
+   "note": "The source says it was \"formerly placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Of its two subspecies, one has a head and underside of a darker buff than the other, and narrower bars on its tail.",
+   "key_sha256": "222e37e054294d7588cd5a3d18949718b0c99773ccdcc5c9d4f6cbe1da76c37c",
+   "note": "The source says there are two subspecies and that \"cordata is a […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Both ends of the female’s span lie above the male’s; the two spans overlap.",
+   "key_sha256": "f69966f4ec83c4afe388a5d5196cfb5e8d6d15646398fbe6d56fab801c53e64a",
+   "note": "The female's span is 307–364 g and the male's is 277–335 g. Both of the female's ends are higher, and the spans overlap from 307 to 335 g.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "A beetle stands for insects, which it eats grown and as larvae; a snake stands for reptiles, a frog for amphibians.",
+   "key_sha256": "6280245fe8a686d09f01bf9d8dc101c6f7aa20b2b16876e50b86f6b7fe629f1b",
+   "note": "The diet sentence lists \"insects (adult and larval)\", \"reptiles\" and \"amphibians\". The pictures are a beetle, a snake and a frog, each judged a stand-in, which the line rightly says they \"stand for\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Some lands are filled whole though the sentences name only a part: most of Panama, western Costa Rica, south-western Nicaragua, eastern Bolivia, northern Argentina, northern Uruguay, and Peru and mainland Ecuador east of the Andes. Brazil is named on both sides of the Amazon River. Belize, Guatemala, Bonaire and Curaçao, named in the lines below, are not filled: the bird has only scattered records there, or came as a stray. South America and North America, named in the first line below, are filled only in the lands the list names.",
+   "key_sha256": "64459eb2cb41c72e310fdb2e6a9081f9b9c0b0ac96a7283c2febcc16f0bd957b",
+   "note": "Each named part (southwestern Nicaragua, western […], most of Panama, eastern Bolivia, northern Argentina, northern Uruguay, Ecuador and Peru […] in 'mainland South America') is filled whole per T6, T7 and T13. Brazil is named 'north of the Amazon' and 'south of the Amazon'. Guatemala and Belize have only 'scattered eBird records' and Bonaire and Curaçao were visited 'as a vagrant', so they are left unfilled. The filled list matches the map.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "200d366602a85bef757b8dab32e52a495c93c822f50d5852ad400130b9509f14",
+   "note": "'found in southwestern Nicaragua' gives a part of the land as a place of the bird. T13 lets a named part fill the land whole, with the line under the map saying so, which note-3 does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8bf26179c7e94530eae742216907ae90f997dfc57d38718873a193fce2facd3b",
+   "note": "'found in ... western Costa Rica' gives a part as a place of the bird. It is filled whole under T13, and note-3 states this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "60ac56d3d2168bc3cfba195bb36c26528545e7ae979d7bb3a35897ae71f64868",
+   "note": "'found in ... most of Panama' is a place of the bird. It is filled whole under T13, and note-3 states this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "edb61f8a4a44f3fbc3ef5e3bad7126bd7f8fea5a55194a62c905321e982c583b",
+   "note": "'found ... in mainland South […]' includes Colombia in the range where the bird is found. It is a starting point of that range, not a mere limit of a journey.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "06e0714ab06dea7aea31e693929889c0dba04d3d537bf92fb3ef4b236f395e90",
+   "note": "'from Colombia east […]' names Venezuela as a land the bird is found in, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a0da485e198aa736fa5f2b3238dcc81baeaa922beb3dcf4a1260c396b542ef6",
+   "note": "'east through Venezuela […]' gives the Guianas as a place of the bird. By T3 they fill Guyana, Suriname and French Guiana, and by T14 French Guiana is only one part of France. T3 is not the owner's ruling, but I judged by it as instructed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the areas “Ecuador (main part)” and “Peru” are filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador and Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b42ba2258b381815ca09d1d60ff9165b402fcc50678f2f7fe030a1cc15b1bbd2",
+   "note": "'south through Ecuador […]', within 'mainland South America', names parts of both lands. They are filled whole under T13; Ecuador is drawn as its mainland part and the Galápagos are left out (T15).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e079f26de4f9304f84cf5135c237c1bbbc73954b64b8668939cbaca0d16396bd",
+   "note": "'across Brazil north […]' names a part of Brazil, which fills the land whole under T13. The nominate subspecies is also found in 'Brazil south of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the areas “Aruba” and “Trinidad and Tobago” are filled and listed under “Lives”, for these words of Wikipedia’s: “Aruba, Trinidad, and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "76be07fb2d497ddd0d4959c8940622e8d4a59eaf491afd099980505793bf7125",
+   "note": "'it occurs on […]' is stated without a hedge, while Bonaire and Curaçao are set apart as vagrant visits. Filling Aruba and Trinidad and Tobago is therefore carried by the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "95224c90b361211cbd51b5dc6d35daabbf64a7ecf887a78ee5ff5211891b73ce",
+   "note": "The sentence has the bird \"found from eastern Bolivia\", which names a part of Bolivia. T10 allows a named part to fill the land whole. Under the rule only part of Bolivia is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e2cd7c4618e229573d3ae42a7ad20429f5cf3b6eab9d1343cf54c99ae2babd5a",
+   "note": "The sentence has the bird found \"south through Paraguay\", naming the whole land with no hedge, so filling it whole fits T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bbc2038003c511915180b11b016779a1c26b571e1b14a127146e103436527830",
+   "note": "\"into northern Argentina\" names a part of the land as a place of the bird. T10 lets a named part fill the land whole. Only the north is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2087173e60166c1648d6067b3a1823a949ff20ba44a730a8c117e532e2e34fff",
+   "note": "\"through northern Uruguay\" names a part of the land as a place of the bird. T10 lets the land be filled whole for a named part. Only the north is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a13cab866b1285913f22f62c03b13f4206e5bea328538fadfe3176d64f0265e7",
+   "note": "The sentence says only \"assessed ... as being of […]\" and gives no year. That is the same status as Wikidata's, and no other or newer one is stated.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "The walking scavenger",
+   "key_sha256": "b3e5ba80ece0f645d75726d7824ccdc30310ca95a73b29d7a12dc4c18f4a9090",
+   "note": "\"relies heavily on scavenging\" and \"Much of its […]\" carry a title about a scavenger that feeds on foot.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Weight at birth, on Wikidata",
+   "key_sha256": "5e3a416aa4378ab40d6f123896871ee472dae0cbf4cfb76f7550f60fc1f1b08d",
+   "note": "The Wikidata statement is \"mass: 28 gram\" with the role \"birth weight\", which matches the row name and its source.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "95652c24219993587ca59c496bf66044c3f80133f8909429943de0666a27ecce",
+   "note": "What stands under the title is length, wingspan, weights and plumage descriptions, which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067:1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "815586812249cc5a089194ecf0150cb8a2d9ac38be2910abb3791662dc375d5c",
+   "note": "The sentence says \"The clutch size […]\", which is the number of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "These are sizes that have been reported.",
+   "key_sha256": "d4aaad8b1c5a2387992f8d8645051be70dd5c628ff7c1939fdb4fb8b606deeab",
+   "note": "The note keeps the source's hedge \"has been reported\" and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces exactly that value without claiming more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Daptrius chimachima",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "6003",
+   "verdict": "true",
+   "line": "One of its most common calls, in Wikipedia’s words",
+   "key_sha256": "1d04ee99cb850e0cc025df78553abacf489737625d5ee47cda590ace2eadf03c",
+   "note": "Wikipedia says \"Its most common […]'\", so \"scratchy wailing keeeah\" is one of those calls, quoted in the article's words.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}
