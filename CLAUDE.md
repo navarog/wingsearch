@@ -7949,7 +7949,7 @@ and tries that look on planted faults.
   because its credits could not be had,
   moves nothing above it or beside it:
   only the fan art has the container's whole width then.
-  The room of the plate's credit is held in that column, 381px on a bird's page and 182px on a hummingbird's, on a page that ends with its plate.
+  The room of the plate's credit is held in that column, 556px on a bird's page and 282px on a hummingbird's, on a page that ends with its plate.
   A page that goes on under its plate,
   with the part about the bird or with the bird's map alone,
   holds that room,
@@ -8345,25 +8345,50 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     That is the page of a card with a plate that has neither the part nor a map of sightings, and a page whose part has not come yet.
     From 860px such a page gives the room up when the part comes under a credit the page was shown with: the plate's box then ends that much sooner, and nothing that was drawn is at another place.
     `e2e/credits-gap.spec.ts` measures the gap, the wait and the late credit, and `e2e/credit-room.ts` reads the room of a late credit for the tests that hold a credit to it.
-    The room is the height of the longest credit in any language: 381px on a bird's page and 182px on a hummingbird's page, whose credit has no sentence about a beak.
+    The room is the height of the longest credit in any language, where a plate is narrowest: 556px on a bird's page and 282px on a hummingbird's page, whose credit has no sentence about a beak.
     The column is 320px wide at every width from 860px.
     Until the plate stood in the page's second container it was a column of the sheet,
     270px wide in a window of 1200 to 1423px and 320px in a wider one,
     and the heights below that name a narrow column were measured in that one:
     no plate is drawn 270px wide beside other parts now.
-    The longest of a bird's page is the credit of the Plain Chachalaca's plate (card 660),
+    The longest of a bird's page is the credit of the Keel-Billed Toucan's plate (card 640),
+    517.9px in the column,
+    in Bulgarian,
+    German,
+    Italian,
+    Japanese,
+    Lithuanian,
+    Polish,
+    Brazilian Portuguese and Ukrainian,
+    measured in a window 860px wide and in one 1424px wide (14 Dec 2026).
+    Below 860px it is taller where the plate is narrowest:
+    555.6px on a phone 320px wide,
+    where the plate is 288px wide,
+    in Polish and Ukrainian,
+    480.2px on a phone 390px wide and 461.4px in a window 859px wide,
+    where the plate is 400px wide.
+    A page holds one room at every width, so the room is that credit's height on the narrowest phone, and in the column it is 38px more than the longest credit takes there.
+    The Toucan's scan is under a ShareAlike licence,
+    whose line names the licence,
+    whom it asks to be named,
+    what this site changed and the licence the picture is offered under,
+    and after its ground the credit has four notes,
+    each a sentence:
+    which name the plate letters,
+    a maker's line that was not read for certain,
+    a year that is its edition's and that the ground rests on,
+    and an engraver whom the print letters and the credit does not name.
+    Until that plate came the longest was the credit of the Plain Chachalaca's plate (card 660),
     380.0px in the column,
     in German and Japanese,
-    measured on the page as it is now in a window 860px wide and in one 1424px wide (12 Dec 2026).
-    Below 860px it is no taller:
-    380.0px on a phone 320px wide,
-    where the plate is 288px wide,
+    and 380.0px on a phone 320px wide,
     in German,
-    Japanese and Dutch,
-    304.7px on a phone 390px wide and 285.8px in a window 859px wide,
-    where the plate is 400px wide.
+    Japanese and Dutch (12 Dec 2026),
+    and the room was 381px.
     In the sheet's narrow column it came to those 380.0px as well, in German, Japanese, Dutch and Ukrainian.
-    It is one of the eight plates from Cassin's *Illustrations*: the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book.
+    The Plain Chachalaca's is one of the eight plates from Cassin's *Illustrations*:
+    the book's title takes three lines,
+    and after the ground comes the sentence about the copyright notice in the source's record of the book.
     And it is one of those of the eight that were edited after the cut, which a credit says in a line more (21px; see "A plate can be edited after the cut" under "The historical plates").
     Its line names two things that were done, "background removed, edges softened", and takes two lines in either column (19px more).
     And its book gives the bird a name that was first given to another bird, which is a sentence of two or three lines more.
@@ -8384,7 +8409,12 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     which was the room (282px) before that.
     Three plates whose scan is under a licence that asks for credit come to those 281.8px in the narrow column: such a credit has a line more than the others, two lines of text (38px) in either column.
     So do some of the plates that were edited after the cut, in Polish, Portuguese or Ukrainian, and the tallest of them, the Violet-Green Swallow's, comes to 283.8px in Spanish, Dutch and Polish.
-    The longest of a hummingbird's page are the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
+    The longest of a hummingbird's page are the credits of the Bee Hummingbird's and the White-Bellied Woodstar's plates (cards 2001 and 2007),
+    281.8px in the column in every language (14 Dec 2026):
+    each has three notes after its ground,
+    on the name its plate letters,
+    on a maker's line that was not read for certain and on a second year that its page gives.
+    Until they came the room of a hummingbird's page was 182px, for the credits of the hummingbirds whose scan is under such a licence, 200.4px in the narrow column and 181.6px in the wide one.
     The Crimson Topaz's (card 2032) is as tall,
     under no licence:
     its first line names two artists,
@@ -8393,11 +8423,11 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     Before the plates from books the room of a bird's page was 244 and 223px,
     and it was 264px while their credit said in a shorter sentence that the source states no rights;
     a hummingbird's was 142 and 123px before the plates under a licence.
-    A usual credit is 179 to 214px shorter (on every eighth plate of the pack,
+    A usual credit is 354 to 389px shorter (on every eighth plate of the pack,
     in English and German,
     the middle one left 78px in the narrow column and 96px in the wide one,
     when the plates from books came and the room was 264px,
-    which is 195 and 213px of today's),
+    which is 370 and 388px of today's),
     and that much paper stays empty under it where the room is held;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.

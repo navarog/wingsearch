@@ -207,11 +207,11 @@ $measure: 540px;
     }
 
     .with-plate .bird-box > .hero {
-        --caption-room: 381px;
+        --caption-room: 556px;
     }
 
     .with-plate .hummingbird .bird-box > .hero {
-        --caption-room: 182px;
+        --caption-room: 282px;
     }
 }
 
@@ -237,9 +237,9 @@ $measure: 540px;
 // A page that had to be shown before its credit came says so (`credit-late`: the files of the
 // credits had not answered within the page's limit), and holds the room from the frame it is
 // shown in: from 860px the room of the plate's column, above, and below 860px the same room, by
-// the rule that follows. It is the room of the narrowest column a plate has had (270px wide), and
-// that is enough for every credit here: below 860px a plate is nowhere narrower than that (288px
-// on a screen 320px wide), and the same words in a wider box take no more lines. A plate import
+// the rule that follows. It is the height of the longest credit where a plate is narrowest, 288px
+// wide on a screen 320px wide, in any language of the site, and that is enough for every credit
+// here: the same words in a wider box take no more lines. A plate import
 // that makes the longest credit taller raises the number here, and test/bird-side.test.mjs fails
 // until the two numbers of a bird's page are one. e2e/bird-side.spec.ts measures that nothing
 // under the plate moves when the credit comes. Under a shorter credit the rest of the room is
@@ -248,7 +248,7 @@ $measure: 540px;
 // plate holds the bird's room too, which is more than a hummingbird's credit needs.
 @media (max-width: 859px) {
     .with-plate .bird-box:has(> .bird-side) > .hero {
-        --caption-room: 381px;
+        --caption-room: 556px;
     }
 }
 
