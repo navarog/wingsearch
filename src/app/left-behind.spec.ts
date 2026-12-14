@@ -3,6 +3,7 @@ import { TestBed } from '@angular/core/testing'
 import { CookiesService } from './cookies.service'
 import { STORAGE_KEY } from './daily/daily-progress'
 import { ANSWER, LeftBehind, TAG_COOKIES } from './left-behind'
+import { KEPT_KEY } from './new-version/new-version.service'
 
 // What the site removes from a returning visitor's browser when it starts: the stored answer to
 // the cookie question it asked until December 2026, and the cookies Google Analytics left there.
@@ -36,6 +37,7 @@ describe('LeftBehind', () => {
     beforeEach(clearCookies)
     afterEach(clearCookies)
     afterEach(() => localStorage.removeItem(STORAGE_KEY))
+    afterEach(() => sessionStorage.removeItem(KEPT_KEY))
 
     for (const answer of ['granted', 'denied', '1'])
       it(`removes the answer to the cookie question, whatever it was (${answer})`, () => {
@@ -71,9 +73,11 @@ describe('LeftBehind', () => {
       expect(['_ga', '_ga_ABC', '_gid', '_gat', '_gat_x'].every(name => TAG_COOKIES.test(name))).toBe(true)
     })
 
-    it('touches no preference and nothing of Birdle', () => {
+    it('touches no preference, nothing of Birdle and not the tab\'s note of a page that loaded itself anew for a new version', () => {
       const game = '{"v":1,"days":{"8":{"g":[5],"r":"won"}}}'
       localStorage.setItem(STORAGE_KEY, game)
+      const note = '{"taken":["0123456789abcdef0123456789abcdef01234567"],"kind":"new-version","at":1797184800000}'
+      sessionStorage.setItem(KEPT_KEY, note)
       keep(ANSWER, 'granted')
       keep('_ga', 'GA1.1.1.1')
       keep('language', 'de')
@@ -88,6 +92,7 @@ describe('LeftBehind', () => {
       expect(document.cookie).toContain('expansion.asia=0')
       expect(document.cookie).toContain('assetPack=silhouette')
       expect(localStorage.getItem(STORAGE_KEY)).toBe(game)
+      expect(sessionStorage.getItem(KEPT_KEY)).toBe(note)
     })
 
     it('keeps no mark that it has run: no cookie and nothing in a store', () => {
