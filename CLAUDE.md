@@ -16618,6 +16618,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its page names it Sturnella militaris,
   and the page of Wikispecies for the card's Leistes militaris lists that name and says that it was sometimes used for Leistes defilippii,
   which the credit says after the name the print letters.
+  Three more plates carry the note `maker-line-unread` since 14 December 2026,
+  the Canvasback's (card 61),
+  the Ring-Billed Gull's (card 208) and the Roseate Spoonbill's (card 210):
+  each print has two small lines under its picture's lower corners that could not be read on the scan its plate was cut from,
+  so each credit names the author its page gives and says so.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,
