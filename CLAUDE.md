@@ -13776,7 +13776,8 @@ What the visitor had stands after the load, as far as the points below say.
   The app runs without a zone of Angular's: a page of the build makes none, though zone.js is among its scripts (asked of a page of the build on 14 Dec 2026).
   The call is there for an app that has a zone:
   a timer inside it is work that Angular waits for before it calls an app settled,
-  which is when it registers the worker (read in the two packages, Angular 22).
+  and Angular registers the worker when the app has settled or thirty seconds after its start,
+  whichever comes first (read in the two packages, Angular 22).
   The part's spec gives the app a zone and holds the timer and the listeners to being set outside it.
   Without a connection the worker says that there is no new version, and nothing follows.
   **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
