@@ -29,7 +29,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { readWorkbook, table } from '../scripts/i18n/workbook.mjs'
-import { STAMP, stamp } from '../tools/site-stamp.mjs'
+import { STAMP, short, stamp } from '../tools/site-stamp.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const read = file => fs.readFileSync(path.join(root, file), 'utf8')
@@ -113,6 +113,28 @@ test('the stamp is the build\'s day and minute in UTC and, where the tool knows 
   assert.match(made, WHOLE)
   const at = Date.parse(made.slice(0, 16).replace(' ', 'T') + ':00Z')
   assert.ok(Math.abs(Date.now() - at) < 2 * 60_000, `the stamp says now: ${made}`)
+})
+
+test('the stamp\'s commit is the first seven characters of the commit\'s whole id, and never git\'s own short id', () => {
+  // Git makes its short id longer where seven characters name two things of a repository. Asked for
+  // that id and held to seven characters, the tool once gave such a build a stamp without a commit.
+  assert.equal(short('be40cd59d0123456789abcdef0123456789abcde'), 'be40cd5')
+  assert.equal(short('0'.repeat(64)), '0000000', 'an id of the longer kind')
+  for (const none of ['', 'be40cd5', 'be40cd59d', 'HEAD', 'BE40CD59D0123456789ABCDEF0123456789ABCDE', 'fatal: not a git repository', 'g'.repeat(40)])
+    assert.equal(short(none), '', `no whole id of a commit: "${none}"`)
+  assert.match(stamp(new Date('2026-12-13T17:24:00Z'), short('be40cd59d0123456789abcdef0123456789abcde')), WHOLE)
+  const tool = read(TOOL)
+  assert.match(tool, /execFileSync\('git', \['rev-parse', 'HEAD'\]/, 'the tool asks git for the whole id')
+  assert.doesNotMatch(tool, /--short/, 'the tool does not ask git for a short id')
+  // In this checkout: the stamp ends with the first seven characters of the commit that is checked out, where git knows one.
+  let whole = ''
+  try {
+    whole = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()
+  } catch {
+    // A checkout without git: the stamp is the time alone, which the test of the stamp's form holds.
+  }
+  if (whole)
+    assert.equal(stamp().slice(-7), whole.slice(0, 7))
 })
 
 test('the tool prints the stamp when it is started as a command, by a path that has a link in it too', () => {

@@ -91,14 +91,14 @@ The site's footer says "Visits are counted with GoatCounter, no cookies." This p
 
 **No Google Analytics.** The site does not use Google Analytics, and asks no question about cookies. Both were in the site until a change that was asked on 12 Dec 2026: a first visit was asked whether Google Analytics may count it, and a visitor who said yes was counted by it as well. A browser that still holds the cookies Google Analytics set under this site's host name, or an answer to that question, has them removed at its next visit.
 
-**Kept on your device.** A visit on which you pick nothing sets no cookie. What the site keeps is what you pick, its own files, and a note of the tab about a new version of the site:
+**Kept on your device.** A visit on which you pick nothing sets no cookie. What the site keeps is what you pick, its own files, and a note of the tab that the page loaded itself anew:
 
 - The language you pick: a cookie, `language`, kept for 180 days from the pick.
 - The expansions and promo packs you switch on or off: a cookie for each set, `expansion.<set>`, kept for a year.
 - The bird display you pick, where it is not the one a first visit is shown: a cookie, `assetPack`, kept for 180 days and removed when you pick "Historical plates" again.
 - Your Birdle results and streak: one entry of the browser's storage for the site, `wingsearch.daily`, kept until you clear it with "Clear my results" on Birdle's results sheet.
 - The site's own files, so that it opens without a connection: its service worker, and copies of the site's files in the browser's caches.
-- A note that the page loaded itself anew for a new version of the site: one entry of the tab's own storage, `wingsearch.new-version`, with which version it was, when, where the list stood and whether the search field had the keyboard; it is written when the page loads itself anew, is sent nowhere, and is gone when the tab is closed.
+- A note that the page loaded itself anew, for a new version of the site or because its service worker could not recover: one entry of the tab's own storage, `wingsearch.new-version`, with which versions it did so for, why and when, and until the page is back how far down it stood, how many cards the list showed, a short number made of the page's address, from which the address cannot be read, and whether the search field had the keyboard; it is written when the page loads itself anew, is sent nowhere, and is gone when the tab is closed.
 
 <details>
 <summary>What exactly is sent: a visit, the kind of page, Birdle, what is used, what is drawn, what a page meets, and the two switches</summary>

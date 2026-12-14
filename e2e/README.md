@@ -5906,23 +5906,31 @@ so the browser's word that the tab is in front again is sent to the page by hand
 and a tab that says it is hidden is one whose word for it the story stands in for.
 C is what stands after the load:
 a search text with three filters 6,000 px down the list (the same address, the same number of cards drawn, the first card in view within 4px of where it stood),
+with the tab's note as it was written before the load (every write to the tab's storage is written down through a function the story hands the page),
+which holds how far down the page stood,
+how many cards were drawn and a short number made of the address,
+and neither the address nor a word of it,
 a card's page 700px down (the same card and the same place),
 and Birdle with two guesses (the same day and the same guesses).
 D is that there is no loop.
-On a host whose manifest is another at every request the page loads itself anew once and never a second time, while the host is looked at again.
+On a host whose manifest is another at every request the page loads itself anew once and no second time within five minutes, while the host is looked at again and the tab comes to the front.
+The story moves the page's clock past those minutes: the page then loads itself anew once more at its next asking, and not again in the minutes after that.
+So such a host is pinned as it is: one load of the page's own in five minutes for as long as the tab asks.
 A version that the load did not bring, and a version that is said again, load nothing; for those the worker's word is said to the page by hand, as the worker says it.
 A third version that is published within five minutes of a load of the page's own waits for the visitor's refresh, which is pinned as the price of what holds that host.
-A worker that cannot recover is made by taking a file out of its store that the page fetches only when it is needed,
-the puzzle's script,
-and publishing a version that no longer has it:
+A worker that cannot recover is made by taking out of its store every script that the page fetches only when it is needed,
+the puzzle's among them,
+and publishing a version that no longer has them:
 one load by itself,
 a second without the worker,
 which the story reads from the load's own timing,
 and never a third.
 E is the visitor in the middle of typing:
 the page loads itself anew all the same,
-and after it every letter stands in the search field and in the address,
+and after it every letter that was typed before it stands in the search field and in the address,
 and the field has the keyboard again with the caret after the letters.
+The tab's note as it was written before the load says that the field had the keyboard and holds none of the letters.
+A letter that is typed while the page is away is lost, and no story types one then.
 Letters that an input method is still putting together are set through the browser's debugging interface; the form has not heard of them, and they are in the address before the load.
 F is a visit without a connection, before a new version was taken and after: the list opens, no file of the worker's own lists fails, and nothing loads by itself.
 G is the stamp:

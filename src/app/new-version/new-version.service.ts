@@ -48,16 +48,34 @@ export const KEPT_KEY = 'wingsearch.new-version'
 /** What a load of the page's own was for: a new version, or a worker that cannot recover (the second time without the worker). */
 export type ReloadKind = 'new-version' | 'cannot-recover' | 'worker-off'
 
-/** Where the visitor was: the address, how far down the page, how many cards the list had drawn and how far down a card's page. */
+/**
+ * Where the page stood: a number made of its address (`digest`), how far down the page, how many
+ * cards the list had drawn and how far down a card's page. The address itself is not kept: it holds
+ * the search text and the filters, and all that is asked of it is whether the load ended at the
+ * same one.
+ */
 export interface Place { at: string, y: number, cards: number, page: number }
 
 /**
  * What is kept over a load of the page's own: the versions this tab has loaded itself anew for
  * (the hashes the worker gives them, the newest first), what the last such load was for and when,
- * and, used once, the visitor's place and whether the search field had the keyboard: a yes or a
- * no, never a letter. Nothing of it is of the visitor, and nothing of it leaves the browser.
+ * and, used once, the page's place and whether the search field had the keyboard: a yes or a no.
+ * No letter of a search and no address is in it, and nothing of it leaves the browser.
  */
 export interface Kept { taken: string[], kind: ReloadKind, at: number, place?: Place, field?: boolean }
+
+/**
+ * A number of 32 bits made of a text, written in digits and small letters: the same for the same
+ * text, and too little to read the text from. Two texts can share one, which here would put a page
+ * back to a place of another address: the load is made at the page's own address, so the two are
+ * the same but where the router has turned the address meanwhile.
+ */
+export function digest(text: string): string {
+  let sum = 0x811c9dc5
+  for (let at = 0; at < text.length; at++)
+    sum = Math.imul(sum ^ text.charCodeAt(at), 0x01000193)
+  return (sum >>> 0).toString(36)
+}
 
 /** What this part reads of the browser and does to it. A spec stands in for each, or it loads the specs' page again. */
 export interface VersionBrowser {
@@ -126,8 +144,9 @@ export class NewVersion {
       this.more = app.displayedCardsHidden.length
     })
     this.ends.push(() => ready.unsubscribe(), () => lost.unsubscribe(), () => cards?.unsubscribe())
-    // Outside Angular's zone: a timer inside it keeps the app from settling, and the worker is
-    // registered only once the app has settled.
+    // Outside Angular's zone, for an app that has one: a timer inside the zone is work that Angular
+    // waits for before it calls an app settled. The app as it is built has no zone of Angular's (a
+    // page of the build makes none), so there this is a plain call.
     this.zone.runOutsideAngular(() => {
       // The tab comes back to the front, also out of the browser's store of pages gone back from.
       const front = () => {
@@ -252,13 +271,13 @@ export class NewVersion {
     return page.classList.contains('cdk-global-scrollblock') ? Math.round(-parseFloat(page.style.top || '0')) || 0 : 0
   }
 
-  /** Where the visitor is. */
+  /** Where the page stands. */
   private place(): Place {
     const doc = this.document
     const win = doc.defaultView as Window
     const pinned = doc.documentElement.classList.contains('cdk-global-scrollblock')
     return {
-      at: win.location.pathname + win.location.search,
+      at: digest(win.location.pathname + win.location.search),
       y: pinned ? this.pinnedAt(doc) : Math.round(win.scrollY),
       cards: this.drawn,
       page: Math.round(doc.querySelector('.card-page-panel .card-page')?.scrollTop ?? 0),
@@ -336,7 +355,7 @@ export class NewVersion {
       // As in `leave`.
     }
     const place = kept.place
-    if (!place || place.at !== win.location.pathname + win.location.search || this.browser.now() - kept.at > PLACE_HOLDS)
+    if (!place || place.at !== digest(win.location.pathname + win.location.search) || this.browser.now() - kept.at > PLACE_HOLDS)
       return
     let left = BRINGS_BACK_STEPS
     let timer = 0

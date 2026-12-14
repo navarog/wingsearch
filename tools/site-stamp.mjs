@@ -16,11 +16,19 @@ import { fileURLToPath } from 'node:url'
 /** The stamp's form: what a test holds a build's stamp to. */
 export const STAMP = /\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC(?:, [0-9a-f]{7})?/
 
+/**
+ * The first seven characters of a commit's whole id, or nothing where `id` is no such id. Not git's
+ * own short id: git makes that longer where seven characters name two things of a repository, and a
+ * stamp is held to seven.
+ */
+export function short(id) {
+  return /^[0-9a-f]{40,64}$/.test(id) ? id.slice(0, 7) : ''
+}
+
 /** The short id of the commit that is checked out in `folder`, or nothing where git does not say. */
 export function commit(folder) {
   try {
-    const id = execFileSync('git', ['rev-parse', '--short=7', 'HEAD'], { cwd: folder, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()
-    return /^[0-9a-f]{7}$/.test(id) ? id : ''
+    return short(execFileSync('git', ['rev-parse', 'HEAD'], { cwd: folder, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim())
   } catch {
     return ''
   }

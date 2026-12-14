@@ -1,3 +1,4 @@
+import { NgZone, Provider, EnvironmentProviders, provideZoneChangeDetection } from '@angular/core'
 import { TestBed } from '@angular/core/testing'
 import { SwUpdate, UnrecoverableStateEvent, VersionEvent } from '@angular/service-worker'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
@@ -6,7 +7,7 @@ import { scroll } from '../store/app.actions'
 import { ViewAddressService } from '../view-address.service'
 import {
   ASK_AGAIN_AFTER, ASK_EVERY, BRINGS_BACK_EVERY, KEPT_KEY, Kept, NewVersion, ONE_BY_ITSELF_IN, PLACE_HOLDS, REMEMBERS, SAME_TROUBLE,
-  VERSION_BROWSER,
+  VERSION_BROWSER, digest,
 } from './new-version.service'
 
 // How a new version of the site reaches a visitor: the page asks the service worker for one, and
@@ -20,8 +21,8 @@ describe('NewVersion', () => {
   const A = 'a'.repeat(40)
   const B = 'b'.repeat(40)
   const C = 'c'.repeat(40)
-  /** The address of the page the specs run in, as a place has it. */
-  const here = () => location.pathname + location.search
+  /** The address of the page the specs run in, as a place has it: a number made of it, and not the address. */
+  const here = () => digest(location.pathname + location.search)
 
   let versions$: Subject<VersionEvent>
   let unrecoverable$: Subject<UnrecoverableStateEvent>
@@ -70,7 +71,9 @@ describe('NewVersion', () => {
   }
 
   /** A page: the app starts, with or without the worker's part. */
-  const page = (updates: 'enabled' | 'disabled' | 'none' = 'enabled', cards = { drawn: 18, more: 790 }): NewVersion => {
+  const page = (
+    updates: 'enabled' | 'disabled' | 'none' = 'enabled', cards = { drawn: 18, more: 790 }, more: (Provider | EnvironmentProviders)[] = [],
+  ): NewVersion => {
     TestBed.resetTestingModule()
     versions$ = new Subject()
     unrecoverable$ = new Subject()
@@ -94,6 +97,7 @@ describe('NewVersion', () => {
         }]),
         { provide: VERSION_BROWSER, useValue: { reload, age: () => age, now: () => now, hidden: () => hidden, workers: () => workers } },
         { provide: ViewAddressService, useValue: { get current() { return { query: { main } } }, show } },
+        ...more,
       ],
     })
     const service = TestBed.inject(NewVersion)
@@ -207,6 +211,56 @@ describe('NewVersion', () => {
       expect(reload).not.toHaveBeenCalled()
     })
 
+    // The app as it is built has no zone of Angular's (a page of the build makes none), so there the
+    // part's "outside the zone" is a plain call. This spec gives the app a zone and holds the line for
+    // such an app: a timer inside the zone is work that Angular waits for before it calls an app settled.
+    it('with its timer and its listeners outside Angular\'s zone, where the app has one and starts the part inside it', () => {
+      const inside: string[] = []
+      let timers = 0
+      // Put back by hand before the spec ends: the clock of these specs stands in for the timers,
+      // and a spy that is taken off after the clock would leave the clock's own function behind.
+      const every = window.setInterval
+      const listensDocument = document.addEventListener
+      const listensWindow = window.addEventListener
+      window.setInterval = ((handler: TimerHandler, ms?: number) => {
+        if (ms === ASK_EVERY) {
+          timers++
+          if (NgZone.isInAngularZone())
+            inside.push('the half hour\'s timer')
+        }
+        return every.call(window, handler, ms)
+      }) as typeof window.setInterval
+      document.addEventListener = ((type: string, listener: EventListener, options?: AddEventListenerOptions) => {
+        if (type === 'visibilitychange' && NgZone.isInAngularZone())
+          inside.push('the tab in front')
+        return listensDocument.call(document, type, listener, options)
+      }) as typeof document.addEventListener
+      window.addEventListener = ((type: string, listener: EventListener, options?: AddEventListenerOptions) => {
+        if (type === 'pageshow' && NgZone.isInAngularZone())
+          inside.push('the page shown again')
+        return listensWindow.call(window, type, listener, options)
+      }) as typeof window.addEventListener
+      let started = false
+      try {
+        const service = page('disabled', undefined, [provideZoneChangeDetection()])
+        const zone = TestBed.inject(NgZone)
+        ;(TestBed.inject(SwUpdate) as { isEnabled: boolean }).isEnabled = true
+        zone.run(() => {
+          started = NgZone.isInAngularZone()
+          service.follow()
+        })
+      } finally {
+        window.setInterval = every
+        document.addEventListener = listensDocument
+        window.addEventListener = listensWindow
+      }
+
+      expect(started).withContext('the part is started inside Angular\'s zone').toBeTrue()
+      expect(timers).withContext('the half hour\'s timer').toBe(1)
+      expect(checkForUpdate).toHaveBeenCalledTimes(1)
+      expect(inside).toEqual([])
+    })
+
     it('and stops when the app is taken down', () => {
       page()
       TestBed.resetTestingModule()
@@ -238,6 +292,33 @@ describe('NewVersion', () => {
       expect(mark.at).toBe(now)
       expect(mark.place).toEqual({ at: here(), y: Math.round(window.scrollY), cards: 18, page: 0 })
       expect(mark.field).toBe(false)
+    })
+
+    it('writes down no address: a number made of the page\'s address, from which no letter of a search can be read', () => {
+      const address = location.pathname + location.search
+      history.replaceState(history.state, '', `${location.pathname}?find=heron&habitat=forest`)
+      try {
+        page()
+        ready(B)
+      } finally {
+        history.replaceState(history.state, '', address)
+      }
+
+      const written = atReload[0] as string
+      expect(written).not.toContain('heron')
+      expect(written).not.toContain('find')
+      expect(written).not.toContain('forest')
+      expect(written).not.toContain(location.pathname)
+      const place = (JSON.parse(written) as Kept).place
+      expect(place?.at).toBe(digest(`${location.pathname}?find=heron&habitat=forest`))
+      expect(place?.at).toMatch(/^[0-9a-z]{1,7}$/)
+    })
+
+    it('makes the same number of the same address and another of another', () => {
+      expect(digest('/wingsearch/?find=heron')).toBe(digest('/wingsearch/?find=heron'))
+      expect(digest('/wingsearch/?find=heron')).not.toBe(digest('/wingsearch/?find=herons'))
+      expect(digest('/wingsearch/')).not.toBe(digest('/wingsearch/card/3'))
+      expect(digest('')).toMatch(/^[0-9a-z]{1,7}$/)
     })
 
     it('tells the browser not to put the page back itself over that load: the place is put back by the part alone', () => {
@@ -602,7 +683,8 @@ describe('NewVersion', () => {
     })
 
     it('leaves the page alone at another address, and when the load took longer than half a minute', () => {
-      sessionStorage.setItem(KEPT_KEY, JSON.stringify(mark({ place: { at: '/somewhere/else', y: 0, cards: 60, page: 0 }, field: true })))
+      const elsewhere = { at: digest('/somewhere/else'), y: 0, cards: 60, page: 0 }
+      sessionStorage.setItem(KEPT_KEY, JSON.stringify(mark({ place: elsewhere, field: true })))
       grid()
       const field = searchField('heron')
       page()

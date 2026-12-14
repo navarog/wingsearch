@@ -242,12 +242,14 @@ nothing where the worker is not;
 when the page asks (after its start where a worker controls it,
 with the tab in front again and no more than once a minute,
 out of the browser's store of pages,
-every half hour in front and not while hidden);
+every half hour in front and not while hidden,
+with its timer and its listeners set outside Angular's zone in an app that has one);
 one load of the page's own at the worker's word,
 on a young page and an old one,
 in front and hidden,
 with the keyboard in a field;
 the mark written before the load,
+with a short number made of the page's address in it and never the address,
 with the browser told not to put the page back itself;
 never twice for a version,
 on one page or on the page the load brought,
@@ -1606,6 +1608,7 @@ and the development server none;
 the source holds no stamp and one file reads the name the build fills in;
 nothing under `.github/` makes a stamp;
 the stamp's form,
+the stamp's commit as the first seven characters of the commit's whole id and never git's own short id,
 and the tool printing it when it is started as a command,
 by a path that has a link in it too,
 and nothing when it is read as a module;
@@ -3996,13 +3999,17 @@ which asks at most once a minute;
 every open tab taking the version when one has asked,
 a tab that says it is hidden too;
 the list far down a search with three filters at the same address,
-with the same cards drawn and the first card in view within 4px of where it stood;
+with the same cards drawn and the first card in view within 4px of where it stood,
+and the tab's note as it was written before the load,
+which holds neither the address nor a word of it;
 a card's page that is open,
 the same card at the place its reader was;
 Birdle,
 the same day with the same guesses;
 a host that has another version at every look,
-where the page loads itself anew once and never a second time;
+where the page loads itself anew once and no second time within five minutes,
+once more at its next asking after them,
+and not again in the minutes after that;
 a load that did not bring the new version,
 which is not made again;
 a version said again,
@@ -4013,7 +4020,9 @@ one load by itself,
 then the site without the worker,
 and never a third;
 typing in the search field,
-where every letter stands in the field and in the address after the load and the field has the keyboard again with the caret after the letters;
+where every letter that was typed before the load stands in the field and in the address after it,
+the field has the keyboard again with the caret after the letters,
+and the tab's note as it was written holds none of them;
 letters that an input method is still putting together,
 which are in the address before the load;
 a visit without a connection before a new version was taken and after;
@@ -13762,7 +13771,12 @@ What the visitor had stands after the load, as far as the points below say.
   and the worker that takes control then has just read the newest version itself:
   the page asks nothing,
   and the worker is registered when it always was.
-  The timers and the listeners are outside Angular's zone, because a timer inside it keeps the app from settling, and the worker is registered only once the app has settled.
+  The timer and the listeners are set outside Angular's zone (`runOutsideAngular`), which on the site as it is built is a plain call.
+  The app runs without a zone of Angular's: a page of the build makes none, though zone.js is among its scripts (asked of a page of the build on 14 Dec 2026).
+  The call is there for an app that has a zone:
+  a timer inside it is work that Angular waits for before it calls an app settled,
+  which is when it registers the worker (read in the two packages, Angular 22).
+  The part's spec gives the app a zone and holds the timer and the listeners to being set outside it.
   Without a connection the worker says that there is no new version, and nothing follows.
   **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
   The worker's own look,
@@ -13788,6 +13802,11 @@ What the visitor had stands after the load, as far as the points below say.
   And the page loads itself anew for no version within five minutes of another load of its own (`ONE_BY_ITSELF_IN`),
   whatever the version,
   which is what holds a host whose manifest is another at every look.
+  **Such a host still gets a second load,
+  and a third**:
+  one load of the page's own in five minutes for as long as the tab asks,
+  the first at once and each later one at the page's next asking after those minutes,
+  and never one straight after another.
   **What the five minutes cost**: a version that is published within five minutes of a load of the page's own is fetched by the worker and not taken by that tab at once.
   The worker says a version once, so the page keeps it in mind (`waiting`) and takes it the next time it asks after those minutes; a refresh by the visitor shows it before that.
   A guard by the version alone was not built: on a host that has another version at every look it is a load at every look.
@@ -13809,6 +13828,8 @@ What the visitor had stands after the load, as far as the points below say.
   **The place in the list is this part's** (`place()`, `bringBack()`).
   A browser puts a page back where it stood only as far as the page is long when it loads, and the list draws its cards as it is scrolled, so far down the list a plain refresh lost the place.
   The mark holds how far down the page stood, how many cards the list had drawn and how far down a card's page was.
+  It holds a short number made of the page's address as well (`digest()`, 32 bits in digits and small letters), and not the address, which has the search text and the filters in it.
+  The place is the page's only where the load ended at the same address, and the number is enough to tell that; two addresses can share a number, and the address cannot be read from it.
   After the load the list is asked for as many cards as it had drawn, a page of the list at a time, and the page and a card's page are put where they stood once they are that long.
   It looks every twentieth of a second, a hundred and sixty times (`BRINGS_BACK_STEPS`): the list begins anew when a language's file arrives after the page, and a card's page grows as its parts come.
   The place is given up when the visitor touches the page or presses a key, and it is the page's only for half a minute after the load began (`PLACE_HOLDS`).
@@ -13855,7 +13876,9 @@ What the visitor had stands after the load, as far as the points below say.
   and,
   used once,
   the place and whether the search field had the keyboard.
-  Nothing of it is of the visitor and nothing of it is sent anywhere.
+  The place is three numbers and the short number made of the page's address, and the keyboard is a yes or a no.
+  **It holds no address and no letter of a search, and nothing of it is sent anywhere.**
+  A page writes it for a worker that cannot recover as well, with what the load was for and no version.
   `e2e/kept-on-device.json` names it, as the one entry of its kind, with the README's sentence for it (see "Cookies, consent, and preferences").
   `LeftBehind` does not touch it.
 - **The count without cookies is told nothing of it.**

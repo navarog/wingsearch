@@ -44,8 +44,8 @@ interface Versions {
   upFront: string[]
   /** When the builder wrote the build's manifest. */
   built: number
-  /** The script of the build that is fetched only when the daily puzzle is opened. */
-  puzzleScript: string
+  /** The scripts of the build that the page fetches only when they are needed: the daily puzzle's is one of them. */
+  onDemand: string[]
 }
 
 const test = base.extend<{ host: VersionsHost }, { versions: Versions }>({
@@ -67,14 +67,13 @@ const test = base.extend<{ host: VersionsHost }, { versions: Versions }>({
     const third = { stamp: later(2, '7417d00'), line: LINE_OF_THE_SECOND }
     nextVersion(BUILD, join(folder, 'second'), { replace: [[stamp, second.stamp], [LINE, second.line]], seed: 'second' })
     nextVersion(join(folder, 'second'), join(folder, 'third'), { replace: [[second.stamp, third.stamp]], seed: 'third' })
-    const lazy = [...new Set(script.match(/\bchunk-[A-Z0-9]{8}\.js\b/g))].filter(name => !index.includes(name))
-    expect(lazy, 'the scripts that the page fetches only when they are needed').toHaveLength(1)
+    const onDemand = [...new Set(script.match(/\bchunk-[A-Z0-9]{8}\.js\b/g))].filter(name => !index.includes(name))
     await use({
       first: { stamp, line: LINE }, second, third,
       folders: { first: BUILD, second: [join(folder, 'second'), BUILD], third: [join(folder, 'third'), join(folder, 'second'), BUILD] },
       upFront: manifest.assetGroups.filter((group: { installMode: string }) => group.installMode === 'prefetch').flatMap((group: { urls: string[] }) => group.urls),
       built: manifest.timestamp,
-      puzzleScript: lazy[0],
+      onDemand,
     })
     rmSync(folder, { recursive: true, force: true })
   }, { scope: 'worker' }],
@@ -121,6 +120,24 @@ async function onDevice(page: Page, versions: Versions, path = './') {
   await expect(stampLine(page)).toHaveText(`Version ${versions.first.stamp}`)
   await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
   await expect.poll(() => missing(page, versions.upFront), { message: 'files the worker has yet to fetch by itself', timeout: 60_000 }).toEqual([])
+}
+
+/**
+ * Every write to the tab's own storage, as it is made: the part's note holds the page's place only
+ * from the moment before a load of its own until the page that the load brings has used it, so what
+ * the storage holds afterwards does not show it. Called before the page is opened.
+ */
+async function writes(page: Page): Promise<{ key: string, value: string }[]> {
+  const written: { key: string, value: string }[] = []
+  await page.exposeFunction('writtenToTheTab', (key: string, value: string) => { written.push({ key, value }) })
+  await page.addInitScript(() => {
+    const set = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key: string, value: string) {
+      if (this === sessionStorage) (window as unknown as { writtenToTheTab(key: string, value: string): void }).writtenToTheTab(String(key), String(value))
+      return set.call(this, key, value)
+    }
+  })
+  return written
 }
 
 /** What the tab's own storage holds, as it is written. */
@@ -269,6 +286,7 @@ test.describe('a new version of the site', () => {
   })
 
   test('C: the load of its own loses nothing: the same search and filters, the same cards and the same place far down the list', async ({ page, host, versions }) => {
+    const written = await writes(page)
     await onDevice(page, versions, SEARCHED)
     await scrollDown(page, 6000)
     const before = await place(page)
@@ -282,6 +300,16 @@ test.describe('a new version of the site', () => {
     await expect.poll(async () => Math.abs((await place(page)).top - before.top), { message: 'how far the first card in view stands from where it stood, in px', timeout: 20_000 }).toBeLessThanOrEqual(4)
     // The place was kept in the tab's own storage for the load and is used once.
     expect(await mark(page)).toEqual({ taken: [expect.any(String)], kind: 'new-version', at: expect.any(Number) })
+    // As it was written before the load: how far down, how many cards, and a number made of the
+    // address. The address itself, which holds the search text and the filters, is not in it.
+    expect(written.map(write => write.key), 'the keys written to the tab\'s storage: before the load, and once the place was used').toEqual([KEY, KEY])
+    const note = JSON.parse(written[0].value)
+    expect(note).toEqual({
+      taken: [expect.stringMatching(/^[0-9a-f]{40}$/)], kind: 'new-version', at: expect.any(Number), field: false,
+      place: { at: expect.stringMatching(/^[0-9a-z]{1,7}$/), y: before.y, cards: before.cards, page: 0 },
+    })
+    for (const word of ['find=', 'kind=', 'bird', 'habitat', 'forest', 'food', 'invertebrate', 'wingsearch/', '?', '&'])
+      expect(written.map(write => write.value).join('\n'), `"${word}" in what was written to the tab's storage`).not.toContain(word)
   })
 
   test('C: a card\'s page that is open is the same card after the load of its own, at the place its reader was', async ({ page, host, versions }) => {
@@ -329,7 +357,9 @@ test.describe('a new version of the site', () => {
     })
   })
 
-  test('D: on a host that has another version at every look the page loads itself anew once, and never a second time', async ({ page, host, versions }) => {
+  test('D: on a host that has another version at every look the page loads itself anew once and no second time within five minutes: one more at its next asking after them, and none in the five minutes after that', async ({ page, host, versions }) => {
+    // The page's clock is the test's: it runs as a clock does, and the test moves it on.
+    await page.clock.install()
     await onDevice(page, versions)
     // Its manifest is another at every request.
     const manifest = JSON.parse(readFileSync(join(BUILD, 'ngsw.json'), 'utf8'))
@@ -344,8 +374,31 @@ test.describe('a new version of the site', () => {
     // again when the worker looks by itself some seconds after a load.
     await expect.poll(() => looks, { message: 'looks at the manifest: for the refresh, and at the start of the page that the load brought', timeout: 30_000 }).toBeGreaterThanOrEqual(2)
     await page.waitForTimeout(9000)
-    expect(loads.count, 'loads of the page: never a third').toBe(2)
+    expect(loads.count, 'loads of the page, nine seconds on: no second of its own').toBe(2)
     expect((await mark(page)).taken, 'the versions the tab loaded itself anew for').toHaveLength(1)
+    // Within the five minutes the tab can come to the front as often as it likes: the page asks, the
+    // host has another version again, and the page stays.
+    await page.clock.fastForward('03:00')
+    let seen = looks
+    await front(page)
+    await expect.poll(() => looks, { message: 'looks at the manifest, with the tab in front again three minutes on', timeout: 30_000 }).toBeGreaterThan(seen)
+    await page.waitForTimeout(3000)
+    expect(loads.count, 'loads of the page, three minutes on: no second of its own').toBe(2)
+    // Pinned as it is: once the five minutes are over, the version that came within them is taken at
+    // the page's next asking. So such a host costs a visitor one load of the page's own in five
+    // minutes for as long as the tab asks, and never one straight after another.
+    await page.clock.fastForward('03:00')
+    seen = looks
+    await front(page)
+    await expect.poll(() => loads.count, { message: 'loads of the page, six minutes on: a second of its own', timeout: 60_000 }).toBe(3)
+    await page.waitForLoadState('load')
+    await expect.poll(() => looks, { message: 'looks at the manifest at the start of the page that the second load brought', timeout: 30_000 }).toBeGreaterThan(seen)
+    await page.waitForTimeout(9000)
+    await page.clock.fastForward('03:00')
+    await front(page)
+    await page.waitForTimeout(3000)
+    expect(loads.count, 'loads of the page, three minutes after its second: no third of its own').toBe(3)
+    expect((await mark(page)).taken, 'the versions the tab loaded itself anew for').toHaveLength(2)
   })
 
   test('D: a load that did not bring the new version is not made again, five minutes on either: the page stays as it is', async ({ page, versions }) => {
@@ -407,21 +460,26 @@ test.describe('a new version of the site', () => {
 
   test('D: a worker that cannot recover: one load by itself, then the site without the worker, and never a third load by itself', async ({ page, context, host, versions, guard }) => {
     await onDevice(page, versions)
-    // The worker loses a file that the page fetches only when it is needed, the daily puzzle's
-    // script, as a browser that is short of room takes files from a site's store. The second
-    // version is published, in which the first's scripts are gone, and the host has no manifest to
-    // give: the worker cannot fetch the second version, and cannot fetch the first's lost file.
-    const lost = await page.evaluate(async name => {
-      let lost = 0
-      for (const store of await caches.keys()) {
-        if (await (await caches.open(store)).delete(new URL(name, document.baseURI).href)) lost++
+    // The worker loses the files that the page fetches only when they are needed, the daily
+    // puzzle's script among them, as a browser that is short of room takes files from a site's
+    // store. The second version is published, in which the first's scripts are gone, and the host
+    // has no manifest to give: the worker cannot fetch the second version, and cannot fetch the
+    // first's lost files. Only this story needs such a script, so only this one asks for one, and it
+    // takes every one the build has: a second part that is fetched on demand changes nothing here.
+    expect(versions.onDemand.length, 'scripts of the build that the page fetches only when they are needed').toBeGreaterThan(0)
+    const lost = await page.evaluate(async names => {
+      const lost: string[] = []
+      for (const name of names) {
+        for (const store of await caches.keys()) {
+          if (await (await caches.open(store)).delete(new URL(name, document.baseURI).href)) lost.push(name)
+        }
       }
       return lost
-    }, versions.puzzleScript)
-    expect(lost, 'the puzzle\'s script, taken out of the worker\'s store').toBe(1)
+    }, versions.onDemand)
+    expect(lost, 'those scripts, each taken out of the worker\'s store once').toEqual(versions.onDemand)
     host.publish('second')
     const noManifest = host.hold(/ngsw\.json/)
-    guard.mayFail.push(new RegExp(versions.puzzleScript.replace('.', '\\.')), /ngsw\.json/)
+    guard.mayFail.push(...versions.onDemand.map(name => new RegExp(name.replace('.', '\\.'))), /ngsw\.json/)
     guard.maySay.push(/./)
     const loads = loadsOf(page)
     // The visitor opens the puzzle: the page asks for the script, the worker says that it cannot recover.
@@ -451,7 +509,8 @@ test.describe('a new version of the site', () => {
     expect(loads.count, 'loads of the page: never a third by itself').toBe(3)
   })
 
-  test('E: in the middle of typing the page loads itself anew all the same: every letter stands after it, in the field and in the address, and the field has the keyboard again', async ({ page, host, versions }) => {
+  test('E: in the middle of typing the page loads itself anew all the same: every letter typed before it stands after it, in the field and in the address, and the field has the keyboard again', async ({ page, host, versions }) => {
+    const written = await writes(page)
     await onDevice(page, versions)
     host.publish('second')
     // The host holds its answer about the new version until the visitor is typing.
@@ -475,9 +534,15 @@ test.describe('a new version of the site', () => {
     await page.keyboard.type('s')
     await expect(searchBox(page)).toHaveValue('herons')
     await expect(page).toHaveURL(/[?&]find=herons$/)
-    // The tab's storage holds that the field had the keyboard only until it was given back, and never a letter.
+    // The tab's storage holds that the field had the keyboard only until it was given back, and never a letter:
+    // not afterwards, and not as it was written before the load, where the note holds a yes for the
+    // field and a number made of the address, and neither the address nor the search text.
     expect(JSON.stringify(await kept(page))).not.toContain('heron')
     expect(await mark(page)).toEqual({ taken: [expect.any(String)], kind: 'new-version', at: expect.any(Number) })
+    expect(written.map(write => write.key), 'the keys written to the tab\'s storage: before the load, and once the place was used').toEqual([KEY, KEY])
+    expect(JSON.parse(written[0].value)).toMatchObject({ field: true, place: { at: expect.stringMatching(/^[0-9a-z]{1,7}$/) } })
+    for (const word of ['heron', 'find', 'wingsearch/', '?'])
+      expect(written.map(write => write.value).join('\n'), `"${word}" in what was written to the tab's storage`).not.toContain(word)
   })
 
   test('E: letters that an input method is still putting together are in the address before the load, and in the field after it', async ({ page, context, host, versions }) => {
