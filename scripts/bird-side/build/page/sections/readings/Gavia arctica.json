@@ -1,0 +1,1001 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gavia arctica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A grown bird eats mostly fish, and it dives to catch them. It starts on the water and goes down 5 metres at most.",
+   "key_sha256": "29f0677d96d4436bd912d43c4c18b0d93f20d7cb1a8f1d442e234dd8b93d327f",
+   "note": "\"The adult mostly […]\", \"To catch this food\" and \"dives from the […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p3/s5",
+    "wp:lead/p3/s6",
+    "wp:lead/p3/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "dive-ok",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Dives that succeed: about 80%",
+   "key_sha256": "57545a60af920bc18bc038bab33583e0bc77d49230a3ebb72563548908cee65b",
+   "note": "\"Most dives, about […]\": the figure, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Just before it goes under, it stretches its neck up, straight and to its full length. It usually gives a small jump upward as well.",
+   "key_sha256": "efb47b6ac35454aa44c9fa7246a3a0ea3b6eae8eafd3e8ed6325f6145efe0648",
+   "note": "\"stretches and holds […]\" and \"usually jumps slightly […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It dives often: about 1.6 times a minute, on average.",
+   "key_sha256": "149ccbce75eb9e265fec42bca67282b9593439a1c28aa0c8b16b46cc94b85b3a",
+   "note": "\"These dives are […]\". The hedge and the average are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "len",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How long: 58–73 cm",
+   "key_sha256": "91a59ef6700392f24c7fb93cf5ecfc28206431166c945750796910e2109878a0",
+   "note": "\"58 to 73 […]\" is the adult's length, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "span",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wings spread: 100–130 cm",
+   "key_sha256": "535c6494b3e93f1fdfef8490fe46ffbec386e906c9d0457c52048dc0d9ffe25b",
+   "note": "\"a 100 to […]\". \"Wings spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "How heavy: 1.3–3.4 kg",
+   "key_sha256": "865427d7af0b6aa32ab2b349f4a13cbbf6c906e1a6802535c20663e4c5c46491",
+   "note": "\"a weight of […]\" matches in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In breeding plumage, adults of one subspecies are mostly black above, with white squares on some parts. Its head is grey, and so is the back of its neck. The throat, for the most part, is black, and that gave the bird its name.",
+   "key_sha256": "2df79a6f6c2a93026c22e221de4fb7ab34d8ade3fa058548ccaa31d3eda116e8",
+   "note": "The sentences on the nominate subspecies say \"mostly black upperparts\", white squares on \"some of the […]\". The line keeps \"mostly\" and \"for the most part\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The other subspecies looks very much the same, except that its throat patch is green. Male and female look alike.",
+   "key_sha256": "6184fa5a5a1673873028b5a75e6595b2c17830bbd8151a0883349420af5ae1c7",
+   "note": "The grounds say the bird \"has two subspecies\" and that \"viridigularis is very […]\". They also say \"The sexes are alike\".",
+   "rests_on": [
+    "wp:Description/p1/s14",
+    "wp:lead/p2/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "look3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A bird that is not breeding has no black throat patch: the throat is white instead. A young bird resembles such an adult, but is browner overall.",
+   "key_sha256": "5b89b31e5a60cd9d48ea001b0c7ac5359ba538e6b470b314bd265ab3a04c717e",
+   "note": "\"When the bird […]\" and \"The juvenile is […]\".",
+   "rests_on": [
+    "wp:lead/p2/s8",
+    "wp:lead/p2/s9"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the breeding season it is found around deep freshwater lakes that lie on their own and are bigger than 0.1 square kilometres, above all lakes with inlets: it would rather face only short stretches of open water.",
+   "key_sha256": "8c49346b694ca62cc538ec4282b031415953691f77ec2c6717986013edce00b5",
+   "note": "Matches 'isolated, deep freshwater […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Out of the breeding season its usual home is water close to the shore, on coasts that are sheltered and free of ice.",
+   "key_sha256": "a755a9ed70b30107beaa86d4cd7d4143b9577c99362d9893f3351f74619a46ad",
+   "note": "'Its habitat is […]' and 'winters along sheltered […]' carry the line, and the hedge 'usually' is kept as 'usual'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It feeds on fish. Sometimes it also takes plant matter, crustaceans, molluscs and insects.",
+   "key_sha256": "e00db5effd19866dd53fd1976481d9a95a1b28c6b03bc114522a9b066b2df1fe",
+   "note": "'Feeds on fish […]'. The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "What a chick is fed depends much on what lives in its lake. In its first eight days it usually gets common minnows and three-spined sticklebacks, where the lake has them.",
+   "key_sha256": "f01dc4b1ef106cd3e4bb61a05a0e6e80eac460d68a6dd87f9ae0804be190112d",
+   "note": "'The prey in […]' and 'for the first […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Where the lake has none, small invertebrates are a chick’s main food until it is about eight days old. Then it can take trout about 100 millimetres long.",
+   "key_sha256": "ab222bb21542fe64c254cc03fb6c719faf260799e33963a63e34530c7cfc03ce",
+   "note": "'Brought up mainly […]'. The hedges 'mainly' and 'about' are kept.",
+   "rests_on": [
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "food3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "At least 36 days on from hatching, the young are able to catch food themselves. Even so, they are fed every day until they are about 70 days old.",
+   "key_sha256": "b256c3d9833db97a9a267aa161a21bdd3ae2b1c74680ac806456ffef37f8ee77",
+   "note": "'Able to capture […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 27–29 days",
+   "key_sha256": "97b1010053b95aa8c198979cfb3e328e2cdf21a9e9f277afe835a9cea5544671",
+   "note": "'Incubated by both […] figure and the name match.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The usual nest site is on the ground, about 1 metre or less from the breeding lake; sometimes it is on plants that have come up out of a lake. The nest is oval and about 23 centimetres across. The female does most of the building, heaping up plant material such as sticks and leaves.",
+   "key_sha256": "cc2b66ff86368363bef0ab7cbedebe130e45fc11cb3a7d081228624f5cda44cd",
+   "note": "'Usually nests on […]', 'sometimes nests on vegetation... that has emerged […]', 'about 23 centimetres across'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book: in Scotland the margin of a green island in some fairly large fresh-water loch is usually chosen.",
+   "key_sha256": "48a94cec87dd47a419dc9c4b8be9d492b2620e2fea38fe7ffc148ee23d1b11a6",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: 'In Scotland the margin of a green island in some fairly large fresh-water loch is usually selected'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The eggs are brown-green, speckled with a darker colour, and measure 76 by 47 millimetres. Both parents sit on them, the female for the most time.",
+   "key_sha256": "bb919e9b67a1606eb6f97f611a724284044ead38b12749b71fa6dd51e68e6d53",
+   "note": "'76 by 47 millimetres... eggs that are […]' and 'incubated by both parents... with the female […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A chick fledges, after hatching: about 60–65 days",
+   "key_sha256": "26f7efe60e73e934d0d8e8efa25e3fda8a7629ec3ca4b45f7674702c2fa10928",
+   "note": "The source says \"fledge about 60 […]\". The figure, its span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p4/s6"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "As with other loons, taking flight does not come easily to it. It gets into the air by pattering along a stretch of water.",
+   "key_sha256": "9c4a7de57ba48ee538b79baf68c00d18532639977e097631d8f4e56c8bcc3df5",
+   "note": "The source says \"Like other loons […]\". The line only puts this in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says its flight is said to be unusually rapid, and calls its cry loud and discordant.",
+   "key_sha256": "ed2ff9b21b1ebd31e7fddabe00901c57d7dd660a123794156b8eb11491507bb9",
+   "note": "Saunders 1899 says \"The cry of this Diver is loud and discordant, the flight is said to be unusually rapid\". The line keeps the hedge \"is said to be\" and names the right kind of source and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the south of its range breeding begins in April. In the north the bird waits for the thaw of spring, which brings enough water for taking off; usually it is there before the lake thaws.",
+   "key_sha256": "f51e84dc1d0b8870cc9966d8e8ed50ace127fa9deea82e7789d10ab9905fdfbb",
+   "note": "The source says \"starts to breed […]\" in the south and \"waits until the […]\" in the north. \"It usually arrives […]\" is placed with the north in the line and keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Once the chicks are two weeks old, a family often moves from the pond where it nested to wetlands nearby. The trip is generally under 150 metres.",
+   "key_sha256": "adb9ea1ab2b36d2992e5a509821113686608e276b2cc7ea735a74248e57ca300",
+   "note": "The source says families \"often move\" to \"wetlands nearby […]\" and the journey is […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map8w",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "the book says that in summer the bird can be traced across Siberia to the Pacific; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia",
+   "key_sha256": "c74e9b417bb2833b5f97361e96a0a82004927a4cb41bcade9bf7e5c7a2a7593e",
+   "note": "The sentence, which opens \"In summer\", says \"it can be traced across Siberia to the Pacific\". T3 is the owner's ruling of 7 Dec 2026 drawing \"Siberia\" as Russia (in Asia), as the line says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden",
+   "key_sha256": "4d2c6e44d7be2caab7619f93d36e25ba0cbf4d310d6b82d3edd31b81a5c9d95e",
+   "note": "The book says \"decidedly rare as a breeding-species to the southward of the German side of the Baltic, but northward and eastward it is very abundant on the lakes of Scandinavia, Finland and Russia\", which is the contrast the line states. T2 is the owner's ruling of 7 Dec 2026 drawing \"Scandinavia\" as Norway (main part) and Sweden.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "which",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Each area is filled whole, though the book speaks of counties, lakes and coasts. For the book’s “Russia” its part in Europe is drawn, since the book names Siberia apart. For its “Scandinavia” Norway (its main part) and Sweden are filled, and for its “Siberia” Russia in Asia: both by rulings of the map’s owner. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "e72dc27ce22b5b681db0adb9cf33e0e69fff87d2351d079bc1775a227276167e",
+   "note": "The legend fills whole areas while the book speaks of \"counties of the north and west\", \"lakes\" and \"the coasts of England\"; T6 and T13 allow whole fills. Russia is drawn in Europe while the book names Siberia apart, T2 and T3 rule Scandinavia and Siberia, and the \"Named in the book, not drawn\" list matches the line.",
+   "rests_on": [
+    "nest1",
+    "range1",
+    "nest3",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its breeding range is large: the north of Europe, Asia, and in Alaska the Seward Peninsula.",
+   "key_sha256": "effb47a44dd6e2e61e0508806df3121fb158cd51b82f39b0643ce7e3b182b176",
+   "note": "The source says \"a large range […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "When not breeding it moves, in general, southward and towards sea that is free of ice. Its usual winter coasts are those of the Atlantic’s north-east and of the Pacific, both east and west; Japan’s coasts are among them.",
+   "key_sha256": "6b20b53efbf591c8e0173acd8bf9fe79958a70709e24c063c3afc5149002e358",
+   "note": "The source says \"moves in a […]\". The hedges \"general\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book calls it very abundant in summer on the lakes of Scandinavia, Finland and Russia, and traces it across Siberia to the Pacific.",
+   "key_sha256": "2d0a8e80d5dced836c1aa89c7c014e3f959c98049adcae7d223da2ee69254f62",
+   "note": "The 1899 Saunders manual says that in summer 'northward and eastward it is very abundant on the lakes of Scandinavia, Finland and Russia' and that 'it can be traced across Siberia to the Pacific'. The line keeps both, and the kind of source and the year match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In winter, it says, the bird is met with on the coasts and inland waters of the Continent, down to the Mediterranean, Black and Caspian Seas.",
+   "key_sha256": "5bfe53477b70d7dae6b4d6f1498eeb6b58ea965caef4adb00eacdf8653cbff0c",
+   "note": "The book says 'in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas'. The line matches; leaving out the Færoes visitor is only an omission.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "status",
+   "kind": "none",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Looked for, and not found: Wikidata gives no status with a reference. Read for it: Wikidata, item Q184432, as it stood on 13 November 2026: its statement “IUCN conservation status” names no source.",
+   "key_sha256": "2d9b6aa26f7fee7f098466466cc75507ff4545cacb0651f02ae6f0b365fb5fda",
+   "note": "Wikidata Q184432, revision 2568640648, gives P141 'least concern' and 'names no source for it'. So no status with a reference is given, as the line says."
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its population is large and its range wide. Its numbers are falling, but the fall does not seem to be fast.",
+   "key_sha256": "a0c84f8240219cf258bae577bb01cb70ff7b42858afcdf4db69011b13b50e4a5",
+   "note": "The grounds read 'large population and […]' and 'its population is […] line keeps the hedge 'does not seem'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Breeding lakes that turn acid, or are polluted with heavy metals, possibly threaten it. Oil pollution can easily harm it, above all near fishing grounds, and fishing nets are a cause of deaths as well. It is also sensitive to wind farms close to the coast.",
+   "key_sha256": "9d72dfffe78c4a28efbf57a96304bf32e4174ccead1125018f0d23e5b3b54064",
+   "note": "The line keeps 'possibly threatens', 'vulnerable to oil […]' and 'sensitive to windfarms […]'. 'Can easily harm' is a plain rendering of 'vulnerable'.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "In the United States a law of 1918, named Migratory Bird Treaty Act, protects it. In Europe and Africa an agreement on conserving the migratory waterbirds of Africa and Eurasia does.",
+   "key_sha256": "e907e9034b6692e968bbc4991d87a31d95f43a000e016a23c7d80cf6af3a7dd9",
+   "note": "The grounds say it is 'protected […]' in the United States and under 'the Agreement […]' in Europe and Africa. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A study in Scotland concluded that one pair usually gets a chick fledged 25% of the time in a year, on average. Building rafts for the birds to nest on can raise that.",
+   "key_sha256": "bdded00314a276fa68601f0db8d9e926b43c1ad768a289fb4363e10219606780",
+   "note": "The grounds read 'a single pair […]' and 'can be increased […]'. The line keeps 'usually' and 'on average', and rafts are named as one such means.",
+   "rests_on": [
+    "wp:Breeding/p5/s6",
+    "wp:Breeding/p5/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Although this bird feeds mainly on fish, a lake that holds fish more densely usually gives a pair a smaller chance of fledging a chick.",
+   "key_sha256": "fb6645ab29e7bc1c689caac8a68e4e9a4f00d46e397bd651697f01e7930c4d48",
+   "note": "The grounds say 'a lake with […]'. The hedges 'usually' and 'mainly' are kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s8"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Two things might explain it. Fewer fish leave more water insects, which chicks can eat instead; and where fish are many, so are northern pike, which prey on small chicks.",
+   "key_sha256": "743150ed6d5dc2a6ca944f3e89b630f4549f81812e41c624308a350bd52965b3",
+   "note": "The grounds give 'two factors that […]': aquatic insects as an alternative chick food are denser with fewer fish, and more fish means more […]'. The line keeps the hedge 'might'.",
+   "rests_on": [
+    "wp:Breeding/p5/s9"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A sitting bird turns its eggs, and not by the clock: the gap between two turnings can be as short as one minute or as long as about six hours.",
+   "key_sha256": "b9f96a04e3c09e13da987a6a2aa4511e06703f22d4ea8ae701997ee31aa1df88",
+   "note": "The grounds read 'During incubation, this […]' and 'very irregular, ranging […]'. 'Not by the clock' renders 'irregular', and 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikipedia’s article has it as the black-throated loon; its other names there are the black-throated diver and the Arctic loon. An 1899 book heads its account “The Black-throated Diver”.",
+   "key_sha256": "9eb4738fa6acc750ac26fc394d1f35f745d37f12e1f6e4bdd279a4d83f5222a3",
+   "note": "The article gives \"The black-throated loon … also known as […]\". The 1899 book (Saunders) is headed \"THE BLACK-THROATED DIVER\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 under the name Colymbus arcticus. An 1899 book prints that name under its heading.",
+   "key_sha256": "f6a1c768eefbfbb56537fc64d22b9ded04a7f364f456e7b43f21b56e43be6b6d",
+   "note": "The article says \"formally described in […]\". The 1899 heading prints \"Colymbus árcticus, Linnæus\".",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Today its genus is Gavia, which is Latin for “sea mew”. The second word of its scientific name, arctica, means “northern” or “Arctic”.",
+   "key_sha256": "83f6f1ef3c56e3baee6fd6961bc967f132098ab1a8be1add8957fe497a39eee2",
+   "note": "The grounds give \"Gavia arctica\", \"Gavia comes from […]'\" and \"arctica is Latin […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_etymology/p1/s5",
+    "wp:Taxonomy_and_etymology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "10004",
+   "verdict": "true",
+   "line": "It used to be counted as one species with the Pacific loon of North America. In 1985 the American Ornithologists’ Union split the two.",
+   "key_sha256": "5604987afa927aac6ce67d0fea87655fca1d3f069098717e9852308c08efe419",
+   "note": "The grounds say \"previously considered conspecific […] … now been split\" and \"This split was […].\" The 1899 sentence speaks of some other \"proposal\" and is not said of the split.",
+   "rests_on": [
+    "wp:Taxonomy_and_etymology/p3/s2",
+    "wp:Taxonomy_and_etymology/p3/s4",
+    "wp:Taxonomy_and_etymology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "A dive that succeeds lasts 17 seconds on average. One that fails lasts 27.",
+   "key_sha256": "bdfdefe216cf890d1990865f6f7db3ce0906f147f4308480f95f1ef47c9938d6",
+   "note": "The source has \"an average of […]\". The line's elliptical \"lasts 27\" carries the same \"on average\" and \"seconds\".",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “as far south as the Channel, and westward to the estuary of the Dart in Devon, or occasionally in Wales”, and the map does not draw it: two limits (“as far south as”, “westward to”), a channel and the mouth of a river; of Wales the book says only that grown birds are met with there occasionally.",
+   "key_sha256": "6426049f5bf01a1432d2965b7b4ffd0d65097971ecf09c034d3d062866a93888",
+   "note": "The book has \"as far south as the Channel, and westward to the estuary of the Dart\", which are limits and a river mouth. \"Or occasionally in Wales\" is a hedged mention of adults \"sometimes met with\", so leaving Wales unfilled is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “an exceptional visitor to the Færoes; while in winter it is met with on the coasts and inland waters of the Continent down to the Mediterranean, Black and Caspian Seas”, and the map does not draw it: the book calls the bird an exceptional visitor to the Færoes, a straggler there; the Continent is a mainland that no area of the map’s set is named for, and the three seas are a limit (“down to”).",
+   "key_sha256": "06546a1033711ab6e1d1a4a814ce84294ee6b114c3af911c71463638b786e89d",
+   "note": "The book has \"recorded as an exceptional visitor to the Færoes\", which makes the bird a straggler there (T2). \"The Continent\" is no area of the set, and \"down to the Mediterranean, Black and Caspian Seas\" is a limit.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "The book names “to the southward of the German side of the Baltic”, and the map does not draw it: a direction from a stretch of coast (“to the southward of”), with Germany named only for its side of a sea.",
+   "key_sha256": "13c7b4c7daf8d5c15539ad8c5d591da1600ed648d27609d972b57ae923a47abc",
+   "note": "The book says the bird is \"decidedly rare as a breeding-species to the southward of the German side of the Baltic\". That gives a rare breeding place, which T2 says is filled (rare is not a straggler). So the line's account of it as only a direction, with Germany named only in passing, is open to question, though the area is unbounded.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "doubt",
+   "line": "The book names “by way of Kolguev and the south island of Novaya Zemlya”, and the map does not draw it: two islands that the book’s route passes (“by way of”), not places where it has the bird stay.",
+   "key_sha256": "9afb10f917becd8cc728c6657c5c52190c9a5fe065d7e478f52f2cc471bcc7ce",
+   "note": "The book says \"by way of Kolguev and the south island of Novaya Zemlya, it can be traced across Siberia\", which implies the bird is recorded on those islands. The line's \"not places where it has the bird stay\" says more than the words show.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The book names “Inverness-shire, Perthshire, Ross and Argyll, as well as many in the Outer Hebrides, afford congenial summer-quarters, and Mr. T. E. Buckley observed birds during May, June and July on some of the lakes of Rousay in the Orkneys”, and the map does not draw it: counties and groups of islands; no area of the map’s set has any of these names.",
+   "key_sha256": "5169f0b253e221ce9ef694d997e7286c80c14840606ce311c39d39f552d89fb6",
+   "note": "Inverness-shire, Perthshire, Ross, Argyll, the Outer Hebrides and Rousay in the Orkneys are counties and islands, and none is an area of the map's set. Parts the map cannot draw stay unfilled per T10; Scotland's fill (T12) is a separate place.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899. Norway and Sweden are filled for the book’s “Scandinavia” and Russia in Asia for its “Siberia” (the third line below). For winter, the book’s “the Continent” down to three seas (the last line below) fills nothing. Alaska is left plain: the first line below names only one peninsula of it. Beyond the lands in the legend, no part of northern Europe is drawn. Of the winter coasts in the second line only Japan is drawn; England is filled for the book’s words.",
+   "key_sha256": "888e8e51a3b84858161887ac6b6aa0c6e24f65b5b5b7386488a7dec3b4969fcc",
+   "note": "Each claim matches the map as given. The legend fills Norway (main part) and Sweden for \"Scandinavia\" (T2) and Russia (in Asia) for \"Siberia\" (T3), and lists \"the Continent down to the Mediterranean, Black and Caspian Seas\" as not drawn. Leaving Alaska plain for \"the Seward Peninsula […]\" is allowed by T13 since the line says so, and England is filled for the book's \"coasts of England\".",
+   "rests_on": [
+    "nest1",
+    "nest3",
+    "range1",
+    "range3",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "nest3",
+    "range2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scotland”. The legend’s word rests on: “a breeding-species in Sutherland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b0dc8543d76d36b0ddbd1e90061f08c0b893aac8ea289ba09c9332031074d98f",
+   "note": "\"In Scotland ... shown ... to be a breeding-species in Sutherland\" and \"widely though thinly scattered over the counties of the north and west\" name Scotland as a breeding land. The book means only part of Scotland, which is no fault under the rule and T6/T7.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “very abundant on the lakes of Scandinavia, Finland and Russia”. The legend’s word rests on: the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "37c9c9c9f93c60b35771af4e4eb03ab67bf5af5b3d13a8582363c7a509545c02",
+   "note": "\"very abundant on the lakes of Scandinavia\" in summer, set against being \"rare as a breeding-species\" further south, carries breeding. T2 draws \"Scandinavia\" as Norway (main part), and T8 allows the main part.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “very abundant on the lakes of Scandinavia, Finland and Russia”. The legend’s word rests on: the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec35e39d819687dac876b4ef9280e1eaaee3ae7482da97031fc319c395a02077",
+   "note": "The same words, \"very abundant on the lakes of Scandinavia\" in summer, set against \"rare as a breeding-species\" to the south, carry breeding. T2 draws \"Scandinavia\" as Norway (main part) and Sweden.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Finland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “very abundant on the lakes of Scandinavia, Finland and Russia”. The legend’s word rests on: the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "69a37069eb6f908619b325584a9f7f45bc4eac174b167be5516ac4f567f40f5d",
+   "note": "The book names \"Finland\" among the lakes where the bird is \"very abundant\" in summer, in contrast to its rarity \"as a breeding-species\" to the south. That supports a whole fill under Breeds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “very abundant on the lakes of Scandinavia, Finland and Russia”. The legend’s word rests on: the book has the bird very abundant in summer on the lakes of Scandinavia, Finland and Russia, and sets them against the lands where it is rare as a breeding-species; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Scandinavia” is drawn as Norway (main part) and Sweden. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d019ef028d0767283ea9526a05174f22f87622918a29de4fa7801e2ba9e2b165",
+   "note": "\"very abundant on the lakes of ... Russia\" in summer, in this breeding context, is said of Europe, with Siberia named apart. T8 allows the European part to be drawn, and the book means only part of it, which is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it can be traced across Siberia”. The legend’s word rests on: the book says that in summer the bird can be traced across Siberia to the Pacific; by a ruling of the map’s owner of 7 Dec 2026 a book’s “Siberia” is drawn as Russia in Asia. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "98ebdd1ae7c9ba5c37bdb2f4aa6e1e024331bb0a7f0c53d52a14fa8a0d21f425",
+   "note": "\"it can be traced across Siberia to the Pacific\" says the bird is found across Siberia. Only \"to the Pacific\" is a limit. T3 draws \"Siberia\" as Russia (in Asia), and \"Lives\" (found there) is carried.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “the coasts of England”. The legend’s word rests on: “by far the rarest in winter of the three species which annually visit”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a29029131e105fff39cf71f4f2abc0fa05f71e105c45c7350f19be0121d5e44c",
+   "note": "\"by far the rarest in winter of the three species which annually visit the coasts of England\" makes England a yearly winter place. Rarity is still filled by T4, and only part of the land (its coasts) being meant is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b741658444e27c825b7c7c658ae2744d253863af0dcbd9a545a913254cc93c65",
+   "note": "\"In winter it visits Japan\" supports Winters. T9 does not apply, because the Wikipedia article also names \"the coasts of Japan\" for wintering, so Japan is not named only by the old book.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "83652aafbc586626e23d3dcb1f1638ddc7abde5ac5123720839c1ce43aa8d797",
+   "note": "The sentence speaks of a status: \"the International Union […]\".",
+   "rests_on": [
+    "wp:lead/p3/s11"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the ground speaks of a status or a listing; the page does not state one from it.",
+   "key_sha256": "cd698dbe6323fa17eaae646a3f406513a9851fc2061444107a2ee8129dcad43c",
+   "note": "The sentence speaks of a Red List listing: \"listed as a […]\". The line says only that the sentence speaks of a status and that the page does not state it.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The dive",
+   "key_sha256": "e6f2554fe5984bdb65bd7887c24a654bd99c00364ea2427960524e02a457069c",
+   "note": "Everything under the title is about diving to catch fish: \"It dives from […]\", about 80% success, the neck stretch and jump, and 1.6 dives per minute. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p3/s5",
+    "wp:lead/p3/s6",
+    "wp:lead/p3/s7",
+    "wp:Feeding/p1/s7",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e7000dd35e45ac1e99a2a391ad5354f8479f5bfed9d0af3772e61f9e72bf9afa",
+   "note": "The 58–73 cm figure is the adult's length: \"58 to 73 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "736e2574a3baa9db0a872b67dc423ee57dc2c1f60592fd2b6d33286f391d4558",
+   "note": "The 100–130 cm figure is the wingspan, which \"Its wings, spread\" names correctly: \"a 100 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c33d1674ffb4e624887570566c5564c89206a44f10e3394601aee64593aeb359",
+   "note": "The part holds length, wingspan and weight figures, then breeding, non-breeding and juvenile plumage and the subspecies' throat patches. \"Size and look\" covers this without claiming more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:Description/p1/s14",
+    "wp:lead/p2/s5",
+    "wp:lead/p1/s3",
+    "wp:lead/p2/s8",
+    "wp:lead/p2/s9"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0ec7fdc6ddedd9a32328ba2f1b6b64a9ab868209978277b9f31cb7f6ed7a44b2",
+   "note": "The figure is the clutch size: \"lays a clutch […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "4ab991da22486d8130acad2fc8807e6e18ea95629589717544815ab03bb0207b",
+   "note": "The quotation is from Howard Saunders, \"An Illustrated Manual of British Birds\", 1899, which is a book of 1899. It says \"Incubation lasts 28 days\".",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "The eggs are sat on",
+   "key_sha256": "61106accac9b61738e853c2a2121f948164c2b9309199b67e3f92276c800b7d2",
+   "note": "The 27–29 days figure is the incubation period: \"incubated by both […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "10004",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1e15792a09ad5dbff77ffa33ac10f1f7659df28ac37f281414ff684b0fe44841",
+   "note": "The part covers behaviour (take-off by pattering, breeding timing, families moving after two weeks) and voice (the 1899 book's \"cry ... loud and discordant\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "food1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "10005",
+   "verdict": "true",
+   "line": "The book names “to the southward of the German side of the Baltic”, and the map does not draw it: the book has the bird breed there, though rarely, but the words give only a direction from a stretch of coast (“to the southward of”) and do not say how far it reaches: no area of the map’s set is named in them but Germany, and that only for its side of a sea.",
+   "key_sha256": "355c682a906487d318830d8e4874bf28a927af7c973e7844f1ff0bf219955b61",
+   "note": "The book says the bird is \"decidedly rare as a breeding-species to the southward of the German side of the Baltic\". The line reports that rare breeding correctly, and rightly says the words give only a direction from a coast with no extent, so no land is named as a place. Row 7 (T4) fills lands the source calls rare but does not make a direction into a place.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gavia arctica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "10005",
+   "verdict": "true",
+   "line": "The book names “by way of Kolguev and the south island of Novaya Zemlya”, and the map does not draw it: two islands by which the book traces the bird eastward (“by way of”); no area of the map’s set has either name.",
+   "key_sha256": "e3d948d6e21d72cdd50538d71e5c9feb51bef2560f7749f78b55ef42b060d187",
+   "note": "The book has the bird traced \"by way of Kolguev and the south island of Novaya Zemlya\" \"across Siberia to the Pacific\", which is a route eastward through two islands. Neither name is an area of the map's set, and no entry among T1–T19 rules on them.",
+   "rests_on": [
+    "nest3"
+   ]
+  }
+ ]
+}

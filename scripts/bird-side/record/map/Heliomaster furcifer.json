@@ -1,0 +1,63 @@
+{
+ "bird": "Heliomaster furcifer",
+ "fills": [
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Hab. S. Brazil",
+   "fact": "map1"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay, and Argentina",
+   "fact": "map2"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Paraguay, and Argentina",
+   "fact": "map2"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "eastern Bolivia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "lives",
+   "words": "northern Uruguay",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the vicinity of Buenos Ayres",
+   "why": "the surroundings of a single place, told on Mr. Durnford’s word; the passage does not say in which land the place lies",
+   "fact": "nd1"
+  },
+  {
+   "words": "Further to the north",
+   "why": "a direction; the book names no land with it",
+   "fact": "nd2"
+  }
+ ]
+}

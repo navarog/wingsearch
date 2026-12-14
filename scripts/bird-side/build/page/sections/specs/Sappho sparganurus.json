@@ -1,0 +1,755 @@
+{
+ "bird": "Sappho sparganurus",
+ "slug": "red-tailed-comet",
+ "name": "Red-Tailed Comet",
+ "sources": {
+  "wikipedia": "Red-tailed_comet",
+  "wikidata": "Q589093"
+ },
+ "why": [
+  "The bird is named for its tail, and both sources are at their best on it: the article measures the male’s tail and tells how its colour shifts with the light, the book of 1888–89 gives it as fiery orange. So the lead is the tail alone, with the male and his tail on one ruler; the female and the book’s own bird stand on a second ruler under Size and look. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (45 of its words may be shown): they are spent on the figures, and the calls are said in lines. The map is the book’s, Bolivia and Argentina; the article’s sources are at odds about the range, and the lines under the map say how."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "tail1",
+      "say": "In sparganurus, one of the bird’s two subspecies, a grown male has a long, deeply forked tail. Its upper side shifts between reddish purple and green with the angle at which light hits it.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A male’s tail",
+       "stat": {
+        "id": "tail",
+        "fig": "7–10",
+        "unit": "cm",
+        "as": "7 to 10 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A male, tail included",
+       "stat": {
+        "id": "len-m",
+        "fig": "19–20",
+        "unit": "cm",
+        "as": "19 to 20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "A male, tail included"
+       },
+       {
+        "of": "tail",
+        "label": "His tail alone",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail2",
+      "say": "A book of 1888–89, which calls the bird the Sappho Humming-bird, describes its tail as dark brown at the base and fiery orange beyond, with a black tip.",
+      "on": [
+       "H:s",
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "4–6.5",
+        "unit": "g",
+        "as": "about 4 to 6.5 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A female",
+       "stat": {
+        "id": "len-f",
+        "fig": "12–14",
+        "unit": "cm",
+        "as": "12 to 14 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Length, 1888–89 book",
+       "stat": {
+        "id": "len-book",
+        "number": "number1"
+       },
+       "also": {
+        "label": "The book’s own measures:",
+        "stat": {
+         "id": "meas",
+         "quote": "size1",
+         "from": "whole length 6·2 inches",
+         "to": "tail 4·1."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "A male, tail included"
+       },
+       {
+        "of": "len-f",
+        "label": "A female"
+       },
+       {
+        "of": "len-book",
+        "label": "The 1888–89 book’s bird",
+        "other": true
+       }
+      ],
+      "note": "The book’s figure is 6·2 inches, turned into centimetres here."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male of the subspecies sparganurus has a shining green head and a throat patch of emerald green or golden green. His rump and back are reddish purple, and most of his underside is green.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "Where sparganurus shows reddish purple, the paler second subspecies, sapho, shows golden orange.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p1/s14"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Grown females are duller than males all over, and shorter in the tail. Underneath they are pale buff, speckled with small green dots on the throat, the breast and the upper belly.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s11"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The female in the book of 1888–89 has a greenish brown crown and back, large green spots on her flanks and a shining crimson rump.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is dry scrubland in the mountains: the Andes’ eastern slope, and valleys that lie inside the Andes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A book of 1888–89 has it from a Dr. Burmeister that the bird keeps to the mountains and does not come down on to the plains.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The land there has scattered trees with bushes under them, and thick tangles in the ravines.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3",
+      "say": "Polylepis woodland is another place where it is found.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up, mostly",
+       "stat": {
+        "id": "elev",
+        "fig": "1,500–4,200",
+        "unit": "m",
+        "as": "between 1,500 and 4,200 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Reported as low as",
+       "stat": {
+        "id": "low",
+        "fig": "400",
+        "unit": "m",
+        "as": "400 m",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "elev",
+        "label": "Where it mostly lives"
+       },
+       {
+        "of": "low",
+        "label": "Lowest report",
+        "other": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food; small arthropods (insects and their relatives) are part of its diet too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It drinks nectar hovering, and also perched. Arthropods it catches in the air; sometimes it picks them off plants.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A book of 1888–89 says that around Mendoza it is specially drawn to the flowers of Loranthus cuneifolius, and that at Tucuman Dr. Burmeister found it on the orange blossoms too.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "19–20",
+        "unit": "days",
+        "as": "19 to 20 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days more until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "31–32",
+        "unit": "days",
+        "as": "31 to 32 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Until the eggs hatch"
+       },
+       {
+        "of": "fledge",
+        "label": "From hatching to fledging",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work: a bulky cup that she makes of animal hair, lichen and moss.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Its usual place is a niche in a wall of rock; now and then a tree is chosen.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "As with every hummingbird, it is the female who sits on the eggs and looks after the young in the nest.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "season",
+      "say": "When it breeds has not been fully worked out: October to December is reported for Argentina, and in Bolivia the season seems to take in April to June.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males guard patches of flowers, which they keep as their own feeding ground.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "move1",
+      "say": "For the most part it stays in one area the whole year. In Bolivia, though, it is known to move between higher and lower ground.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A short, quick chatter, all jumbled, is believed to be its song.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "It also makes a tuneless sound, and somewhat rough calls that it can give again and again in the same dull way, with gaps of over a second between them.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "BOL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Bolivia",
+       "to": "Bolivia"
+      }
+     },
+     {
+      "area": "ARG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "North-western Argentina",
+       "to": "North-western Argentina"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Mendoza, Catamarca, and Tucuman",
+       "to": "Mendoza, Catamarca, and Tucuman"
+      },
+      "why": "three places, given on Dr. Burmeister’s word; the book’s words name no land with them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Argentina is filled whole, though the book says only “North-western Argentina”. Mendoza, Catamarca and Tucuman, which the book names too, are not drawn: the map has no area under those names.",
+    "on": [
+     "range1",
+     "habitat1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888–89: Bolivia, and Argentina whole, though the book names only its north-west. Chile and Peru, which the first line below calls unsure, are left plain. So is Brazil, which the article names once, for one committee’s list. Mendoza, Catamarca and Tucuman have no area of their own on the map.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Bolivia and Argentina; Peru and Chile may be part of it too, but that is not sure.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "About its range the sources disagree. Some add Chile; some add Chile and Peru both; some add Peru and call Chile possible; some call Peru possible and leave Chile out.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "One committee’s list, as the article gives it, has only Argentina and Brazil. Another sentence of the article and the book of 1888–89 name Bolivia, not Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:lead/p1/s2",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The book of 1888–89 passes on Dr. Burmeister’s word that the bird is not uncommon in Mendoza, Catamarca and Tucuman.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. How many birds there are is not known, but the number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threat to it has been named. Across its main range it counts as fairly common.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "One researcher recorded a female that started on her second brood, in another nest, before the young of her first had fledged. She raised all four.",
+      "on": [
+       "wp:Breeding/p1/s8",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Both nests were under a house’s eave, close to one another.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Where Quechua is the local language, in part of its range at least, people call it Q'ori Kenti: the golden hummingbird.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its genus is named after Sappho, a poet of ancient Greece, from Lesbos.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Argentina its name is picaflor cometa.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book of 1888–89 heads its account with the name Sparganura sappho, and Lesson’s name after it.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Shaw, an English naturalist, described it for science in 1812, as Trochilus sparganurus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The word sparganurus joins two Ancient Greek words: one means to wrap, the other means tail.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Ludwig Reichenbach, a German naturalist, set up the genus Sappho in 1849. Today this bird is its only species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The bird first described came from Bolivia.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "a plain fact for a specialist, not one a child would keep"
+  },
+  {
+   "say": "It belongs to a group of hummingbirds called the coquettes.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "words of classification (a tribe, a subfamily) that tell a child nothing of the bird"
+  },
+  {
+   "say": "The tail feathers of the male end in a wide dark tip.",
+   "on": [
+    "wp:Description/p1/s8"
+   ],
+   "why": "the book’s black tip stands in the lead already"
+  },
+  {
+   "say": "A female is shining green on head and back, with a reddish purple rump; her outer tail feathers are edged white or buffy white.",
+   "on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12"
+   ],
+   "why": "left out to keep the female’s line short; the book’s female stands under it"
+  },
+  {
+   "say": "Where each of the two subspecies lives: the article gives two or three placings for each.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "too tangled for a child: every placing differs; the page says once that the sources do not agree"
+  },
+  {
+   "say": "Young birds look much like grown females, with duller upper sides and more white in the outer tail feathers.",
+   "on": [
+    "wp:Description/p1/s13"
+   ],
+   "why": "a fine point of plumage; Size and look is long enough without it"
+  },
+  {
+   "say": "Some writers of the early 1900s put it in another genus, Lesbia, and at least one counted its two subspecies as two species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "the history of its classification: not worth a child’s while beside the names the page gives"
+  },
+  {
+   "say": "In both sexes and both subspecies the iris is reddish brown, and the bill, the legs and the feet are black.",
+   "on": [
+    "wp:Description/p1/s15"
+   ],
+   "why": "plain colours of bill, legs and eye; Size and look has its four tiles"
+  },
+  {
+   "say": "The bird in the book of 1888–89 is shining bronze-green on the head and below, with a lower back of shining crimson and purplish brown wings.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s colours of the body; the book’s tail stands in the lead and its female under the article’s, and the part has no room for more"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red-tailed comet”, the revision of 7 December 2026: no sentence gives one, and its box gives none. Wikidata, item Q589093, as it stood on 14 November 2026: no wingspan. Sclater & Hudson, 1888–89, vol. 2, p. 3: the folded wing only (“wing 2·5”)."
+  }
+ ],
+ "doubts": [
+  "The length: the article gives 19 to 20 cm for males, tail included, and 12 to 14 cm for females; the book of 1888–89 gives a whole length of 6·2 inches (15.7 cm) and names no sex beside the figure (its next passage describes the female). The male and his tail stand on the lead’s ruler; the male, the female and the book’s bird on the ruler under Size and look, the book’s named as the book’s.",
+  "The range: the article is not at one with itself. Its opening names Argentina and Bolivia, with Chile and Peru as possible; one sentence of its body gives a committee’s list as Argentina and Brazil alone; the sentences on the subspecies place the birds in Bolivia and Argentina and, by some sources, in Chile and Peru. The page says so in the lines under the map and names Brazil as that one sentence’s.",
+  "The map is the book’s: Bolivia, and Argentina whole for “North-western Argentina” (the rule of names). No place rests on a sentence of the article: Chile and Peru stand there with a hedge or among placings that differ, and Brazil stands in one sentence against the opening, the subspecies sentences and the book, so the narrower reading holds and it is left plain. This is a question for the builder. The three places the book has from Dr. Burmeister (Mendoza, Catamarca, Tucuman) have no area of the map’s set and are named under the map.",
+  "The colours of the male in the article are those of one subspecies (sparganurus), and the page names it; the second subspecies is said to be paler and golden orange where the first is reddish purple. The book’s bird has a fiery orange tail, as the second has; the page does not say which subspecies the book describes, for the book does not.",
+  "The book’s year: the citation gives 1888–89 for the two volumes; the account stands in volume 2. The page says “a book of 1888–89”, as the citation does.",
+  "The card prints no nest type for this bird (“none”); the article describes a cup nest. Both stand on the page, the card’s named as the card’s.",
+  "“Arthropods” is glossed on the page as insects and their relatives: the gloss is this site’s, not the article’s.",
+  "The article’s box names the status once more and a listing under a trade convention; neither is a sentence, and the page shows the status from Wikidata alone."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

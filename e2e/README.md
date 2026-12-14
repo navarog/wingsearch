@@ -2600,6 +2600,7 @@ and the list has to keep to its room with the letter and without it,
 as tall with the field emptied as it opened.
 The test waits for the cross, for other rows than before and for a list that stands still: Material places the list a task after its rows have changed.
 The desktop adds 1280x600, 1080x800 and 1920x1080 to its windows for that.
+Each window is a test of its own: one test that walked the desktop's five took 20.5 to 23.3 s of its 30 s on a busy machine with four workers (14 Dec 2026), and a window takes 3.9 to 4.9 s.
 A second test types a text that leaves one row (`anat`, which one card has).
 It brings the field so far above the filters' foot that the row lacks 40px there and fits under the field down to the window's foot,
 which is where Material then puts the list:
@@ -4379,7 +4380,13 @@ where its foot is still under the window's lower edge;
 the next notches move the page until the search row holds the sidebar,
 whose box and foot are then whole in the window;
 and four notches more leave the page where it stands.
-The rest between two notches is a wait of the test's own, because a wheel's scroll slides and a browser keeps a run of notches with the box that took the first.
+The rest between two notches is a wait of the test's own, because a wheel's scroll can slide and a browser keeps a run of notches with the box that took the first.
+After a notch the test first waits for the page to draw,
+two frames in the page,
+and reads then:
+the scroll of a notch comes with the page's next frame,
+and a read straight after the wheel's call can come before that frame,
+when a notch that has not moved yet looks like one that will move nothing.
 In a narrower window the filters are closed when the page opens;
 open,
 they stand in the list's place,
@@ -5345,7 +5352,7 @@ The box behind the conservation status on the Baird's Sparrow's page and on the 
 A third kind is the box of a passage of a book that runs over two pages of its scan:
 the line under the passage that leads to the two pages is one run of text that does not break,
 85px wider than the box at 390px.
-One box of the Emu's page, two of the Twite's and one of the Green Pheasant's are such, and none of them scrolls in a window 1280px wide.
+One box of the Emu's page, two of the Twite's, one of the Green Pheasant's and one of the Common Little Bittern's are such, and none of them scrolls in a window 1280px wide.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -5434,10 +5441,11 @@ the page shows a note in the map's place and the record has no list for the map,
 so the tests go by the birds of the index that have a list (`WITH_A_MAP`),
 the per-bird test asks for one map or for none by the same list,
 and the two helpers that wait for a map's lands (`allArrives`, `picturesLost`) wait only where the part draws a map.
-Two pages are such pages since the batch of 12 Dec 2026,
+Three pages are such pages,
+two since the batch of 12 Dec 2026 and the third since that of 14 Dec 2026,
 and the per-bird test asks each for no map:
-one has a map of recorded sightings,
-which stands alone at the end of its part,
+two have a map of recorded sightings,
+which stands alone at the end of their part,
 and the other has no map at all.
 The rule was tried on a made-up entry, in a copy of the repository and of a build: one bird's file with the note in its map's place, its record following it and its list taken away.
 The maps' tests as they were failed there,
@@ -6414,6 +6422,7 @@ The last shard ended 21 min 38 s after the first job of the pull request's run b
 The list of 12 Dec 2026, with 630 birds, is about a twentieth longer again, by the tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The list of 13 Dec 2026, with 655 birds, is about a fiftieth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 665 birds, on the same day, it is less than a hundredth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 684 birds, on 14 Dec 2026, it is about a sixty-fifth longer again, nearly all of that tests of `bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out, and they test the build job's build),
 to the shards running on every pull request (the job has the one `if` that skips it on a push and no other,

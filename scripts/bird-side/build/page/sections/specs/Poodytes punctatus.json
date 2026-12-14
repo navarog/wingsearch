@@ -1,0 +1,761 @@
+{
+ "bird": "Poodytes punctatus",
+ "slug": "fernbird",
+ "name": "Fernbird",
+ "sources": {
+  "wikipedia": "New_Zealand_fernbird",
+  "wikidata": "Q25245251"
+ },
+ "why": [
+  "The lead is the call: the article tells it as a duet of a pair, the 1888 book as a call of two notes from a bird that is heard more often than it is seen. Both sources are at their best on it, and a child can listen for it.",
+  "The bird has a book and no picture, so the page opens with its lead. Where the sources give numbers they are drawn: the length in both sources on one ruler, the days on the eggs and in the nest on another, the short flight as a figure. The map rests on the one sentence that names a land as the bird’s; the book’s fern country of the North Island is told in words under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The two-note duet",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A pair keeps in touch with a duet: the male gives a full, ringing note, and the female answers him with a high-pitched one.",
+      "on": [
+       "wp:Ecology/p5/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1888 book tells of a “sharp melancholy call of two notes” that may constantly be heard, at regular intervals.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "And “responsively when there are two or more”, the 1888 book adds: the birds answer one another.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1888 book calls the bird a “recluse little species”: one of “our commonest birds”, it says, yet heard more often than seen.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long it gets",
+       "stat": {
+        "id": "len",
+        "fig": "18",
+        "unit": "cm",
+        "as": "18 cm",
+        "on": [
+         "wp:Description/p4/s4"
+        ]
+       },
+       "whose": "Measured from bill tip to tail end."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Length it reaches"
+       },
+       {
+        "label": "Total length in an 1888 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "Almost half of that length is tail. The feathers of the tail are thin and dark brown, like spines.",
+      "on": [
+       "wp:Description/p4/s4",
+       "wp:Description/p4/s5",
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "An 1888 book measured a total length of 6·5 inches and a tail of 3·25: just half.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is a rich brown with black streaks; its underside is white, and both throat and breast carry brown spots.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female look similar, and a young bird looks like the grown ones.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mostly it lives in wet, shrubby places with ponds, swamps or peat bogs.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1888 book says it frequents the dense fern of the open country, and the beds of raupo and other tall plants that cover swamps and low-lying flats.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "It was never met with in the forest, the 1888 book says, nor at any great height above the sea.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Studies of South Island fernbirds in the field found that they preferred shrubby places near the edge of an estuary, with low, dense plants covering the ground.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p4/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p4/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p4/s2",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "The beetle in the picture stands for “beetles” of any kind. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects: caterpillars, flies, beetles, moths and larvae, and also small spiders as they come out of the cocoon.",
+      "on": [
+       "wp:Ecology/p4/s1",
+       "wp:Ecology/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Sometimes it also takes fruits or seeds.",
+      "on": [
+       "wp:Ecology/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1888 book gives its food as small insects and their larvae, and the minute seeds of various grasses and other plants.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Parents feed their chicks small insects. Once out of the nest, the young still need their parents to feed them for a few weeks.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2–3 pinkish-white eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13",
+        "unit": "days",
+        "as": "about 13 days",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "about"
+       },
+       "whose": "Both adults sit."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a deep cup woven from dry rushes, with a lining of feathers. It is built low down, near the ground, among sedges or other plants.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888 book tells of one: a small cup of bents and dry grass-leaves, fixed to reed-stems standing together. Four young birds darted out of it and vanished in the long grass the moment the writer came near.",
+      "on": [
+       "nest6",
+       "nest7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish-white with speckles of purple or brown. The breeding season runs from September to February.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1888 book has the eggs creamy white, thickly speckled all over with purplish brown, and ·8 of an inch long by ·6 broad.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "On the eggs"
+       },
+       {
+        "label": "In the nest, once hatched",
+        "stat": {
+         "id": "fledge",
+         "fig": "15–17",
+         "unit": "days",
+         "as": "15–17 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "In the nest, sometimes",
+        "other": true,
+        "stat": {
+         "id": "fledge2",
+         "fig": "20–21",
+         "unit": "days",
+         "as": "20–21 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It does not like to fly. Mostly it moves about inside the plants; now and then it makes a short flight just above them.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1888 book calls its wings “very feebly developed”. Yet in the swamps, it says, the bird threads its way through the dense reed-beds wonderfully fast, and escapes the most careful pursuit.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "One of its occasional flights",
+       "stat": {
+        "id": "flight",
+        "fig": "15",
+        "unit": "m",
+        "as": "less than 15 metres",
+        "on": [
+         "wp:Ecology/p1/s1"
+        ],
+        "q": "under"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It sings in quick whistles and clicks, one after another; its calls sound metallic.",
+      "on": [
+       "wp:Ecology/p5/s1",
+       "wp:Ecology/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A male that feels threatened, or is disturbed, gives typical calls, fast and over and over.",
+      "on": [
+       "wp:Ecology/p5/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole, though the sentence says only that the bird lives nowhere but there.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled for one sentence of Wikipedia’s. The 1888 book’s words in a line below name the North Island for its fern country, not outright as the bird’s land: the island has no fill of its own and lies inside the fill. So does the South Island, where the specimen from which the bird was described was collected.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It has five subspecies, on different islands. They differ in size, in how much reddish-brown they show and in how strongly they are streaked.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1888 book, which finds the bird in dense fern, says large portions of the North Island were rolling land covered with stunted brown fern, “for twenty miles at a stretch”.",
+      "on": [
+       "habitat2",
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The specimen from which the bird was described in 1832 had been collected at Tasman Bay, in the South Island.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The Chatham fernbird, a relative that died out around 1900, was sometimes counted among this bird’s subspecies.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1888 Walter Buller’s book called it one of “our commonest birds”. Since then, Wikipedia’s article says, the wide destruction of its wetland home after Europeans settled has hurt it, and it is now rare.",
+      "on": [
+       "habits2",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Wetlands being drained and rats that prey on it both affect its numbers.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A 2021 study in which introduced mammal predators were controlled recorded no bad effects on the breeding of fernbirds, and good ones in the short term.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Area over which it occurs",
+       "stat": {
+        "id": "area",
+        "fig": "657,000",
+        "unit": "km²",
+        "as": "657,000 km²",
+        "on": [
+         "wp:Ecology/p2/s2"
+        ]
+       },
+       "whose": "The article calls that extremely wide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Māori have a phrase that means “a fernbird’s house”. It is used for a cape woven of flax to keep the weather out: a sign of how strong and well designed the bird’s nest is.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Māori revered the fernbird: to them it was manu tohu, a “wise bird” or oracle. Its calls were taken as signs of success or failure in everyday things like fishing; more gravely, they could also foretell health and good fortune, or death and disaster.",
+      "on": [
+       "wp:Place_in_Māori_culture/p1/s1",
+       "wp:Place_in_Māori_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1888 book says its flight is so weak that on open land, where the fern is stunted, “it may easily be run down and caught with the hand”.",
+      "on": [
+       "habitat6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori names are kōtātā and mātātā.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book lists five native names: Mata, Matata, Kotata, Nako and Koroatito.",
+      "on": [
+       "name2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Swamp sparrow” was the early settlers’ name for it, no doubt on account of its colours.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Two French zoologists, Quoy and Gaimard, described it in 1832 and named it Synallaxis punctata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1888 book heads its account “Sphenœacus punctatus”, the “Fern-bird”.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Megalurus punctatus was its scientific name more recently, and Bowdleria punctatus before that. Now it is placed in the genus Poodytes, along with four other species of Australasia.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A fernbird can breed when it is as young as 9 months.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "a plain figure, and Nesting is full"
+  },
+  {
+   "say": "A whitish eyebrow may show, more or less clearly; a blackish beak, dark brown eyes, pinkish-brown legs and toes.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "small details of the look; Size and look has its four tiles"
+  },
+  {
+   "say": "New Zealand keeps a list of its own, on which each subspecies has a threat status.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "the statuses themselves stand in a list under the sentence, and a page cites sentences only; without them the line says little"
+  },
+  {
+   "say": "An 1888 book measures the bill at ·4 of an inch along the ridge and the folded wing at 2·25 inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of parts in inches; the total length and the tail are on the page"
+  },
+  {
+   "say": "Studies of the bird’s family showed that the old genus Megalurus was not one natural group; that is why the fernbird was moved.",
+   "on": [
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "hard for a child of ten; Its names says where the bird is placed now"
+  },
+  {
+   "say": "An 1888 book: the nest was not very compact, but smooth and carefully lined inside; the eggs are ovoido-conical in form.",
+   "on": [
+    "nest6",
+    "size3"
+   ],
+   "why": "the line on the book’s nest is long already, and the word for the egg’s form is no child’s word"
+  },
+  {
+   "say": "An 1888 book: the fern country of the North Island is broken only by little patches of bush in the gullies.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "about the land more than the bird; the line under the map keeps the fern and the twenty miles"
+  },
+  {
+   "say": "An 1888 book: beds of rushes that are watercourses in winter dry out in summer, and are then a favourite resort of the bird.",
+   "on": [
+    "voice4"
+   ],
+   "why": "the page ran long; Habitat keeps the book’s fern and raupo"
+  },
+  {
+   "say": "A field study that lasted two years watched fernbirds of the South Island: they defended their territories strongly, before the breeding season and during it.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "the page ran long; Behaviour keeps the flight and the voice"
+  },
+  {
+   "say": "A pair raises one to three broods.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long, and the sentence does not say in what time"
+  },
+  {
+   "say": "An 1888 book has the settlers’ name too: the “Swamp-Sparrow”, as the bird “is sometimes called”.",
+   "on": [
+    "voice4"
+   ],
+   "why": "the page ran long; the article’s line tells the name"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “New Zealand fernbird”, the revision of 15 September 2026: no sentence, list, caption or box gives one. Wikidata, item Q25245251, as it stood on 21 August 2026: no mass. Buller, 1888, vol. 1, an unnumbered page and p. 60: lengths in inches, no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Zealand fernbird”, the revision of 15 September 2026: no sentence, list, caption or box gives one. Wikidata, item Q25245251, as it stood on 21 August 2026: no wingspan. Buller, 1888, vol. 1, an unnumbered page and p. 60: the folded wing only (“wing, from flexure, 2·25”)."
+  }
+ ],
+ "doubts": [
+  "The call: the 1888 book tells of the bird’s call of two notes, given in answer where two or more birds are together; the article tells it as a duet, the male’s note answered by the female’s. Both stand in the lead, each with its source; the page does not say which is right.",
+  "The length: the article has the bird reach 18 cm; the 1888 book’s total length is 6·5 inches, 16.5 cm. Both are on one ruler. They do not clash: one is what the bird reaches, the other one measure.",
+  "The tail: the article calls it almost half of the length; by the book’s measures (3·25 of 6·5 inches) it is exactly half. The small line says “just half” of the book’s two numbers and of nothing else.",
+  "The clutch: the article gives 2–3 eggs; the 1888 book tells of one nest with four young birds, which is more than the article’s largest clutch. The article’s span stands as the figure; the book’s nest is told in the small line under the nest, as one nest.",
+  "The eggs: pinkish-white, speckled brown or purple, in the article; creamy white with purplish brown in the 1888 book. Both are told.",
+  "The nest: dried rushes with a lining of feathers in the article; bents and dry grass-leaves in the 1888 book, which names no feathers. Both are told.",
+  "How common: the 1888 book calls the bird one of the commonest; the article gives Buller’s praise in slightly other words than the book’s passage has, and calls the bird rare today and declining, while the IUCN, it says, holds it of least concern. The page quotes the book from the book, tells the article’s account as the article’s, and shows Wikidata’s status alone as the status.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says the same and names no year. A second sentence names New Zealand’s own list for the five subspecies; their statuses there stand in a list under it (two declining, one nationally vulnerable, two naturally uncommon), which a page does not cite, so no second line stands beside the status.",
+  "The map: filled for the article’s one sentence that names a land as the bird’s, New Zealand, whole (clause “named”). In the map’s set that area holds the far islands too, the Chatham Islands among them, where by the article a related bird lived that is counted apart and is extinct; the set has no main part for New Zealand, and the generator takes no land out of a fill that is not a book’s. The picture is cut to the main islands (164° E to 179° W, 34° S to 47° S), so the far islands do not show on it, and the line under the map does not speak of them: no sentence names them as a land.",
+  "The map, the book: its one named land is the North Island, of which it says how much is fern country; the sentence before has the bird in dense fern. The words do not say in so many words that the bird is found on the island, so they fill nothing; with the article’s sentence the island is inside the fill anyway. The South Island stands in the article as the island of the first specimen’s bay (one place, about 1832) and as part of a subspecies’ name; neither is a fill of its own. The islands of the five subspecies stand in a list of the article, not in a sentence.",
+  "The food pictures: caterpillars, beetles and flies, all pairs already held. Moths, larvae and spiders are said in a line; the seeds and fruits, which the bird takes only sometimes by the article, have no picture, so that no picture stands without its hedge. The 1888 book’s seeds of grasses stand in a line as the book’s.",
+  "The habitat sentence of the article is a loose list (swamps, bogs or ponds, then plantations and shrublands); the page keeps to the wet shrubby ground and the three waters.",
+  "The article’s spelling slips in two sentences (the season before breeding; the effects of a study); the page says what is plainly meant.",
+  "The names: the 1888 book’s five native names are printed without long marks; the article gives two Māori names with them. Both are told. The book’s heading is the card’s bird under an older scientific name, which the article does not list among the bird’s past names; the page tells the heading as the book’s, with its year.",
+  "The Māori phrase of the first fun fact is told by its meaning and not shown: its five words in a row could stand only as Wikipedia’s exact words, and the places a page has for those (a figure, a word under a food picture, a land in the legend, one marked block) do not fit a fun fact. A first build showed them as a quoted line under the fact; that line was taken out, since quotation marks without a mark would read as the old book’s.",
+  "Wikidata: only the status is used. The item’s picture is a file of someone else’s; it has no mass and no wingspan. The card prints a wingspan of 23 cm and the foods invertebrate, seed and fruit; a page shows only the card’s nest.",
+  "The calls as letters: the article writes the duet and the male’s alarm calls out in quotation marks, with a reference to a page of eBird, a site this build links and does not copy; the 1888 book writes its call of two notes out as well. The lines tell those sentences and that passage without the written-out calls: the page writes no call out in letters."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "it names New Zealand’s own list for the subspecies and states no status itself: no Red List status, no year"
+  }
+ ]
+}
