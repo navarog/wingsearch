@@ -237,7 +237,11 @@
                 </button>
               }
             </mat-chip-grid>
+            <!-- The open list is as tall as the window has room beside the field. Where it opens
+                 upward it ends under the search row and the row with the count of cards, and where
+                 it opens under the field it ends above the filters' foot (appListRoom). -->
             <mat-autocomplete autoActiveFirstOption #auto="matAutocomplete" appCount="bonus-filter"
+              appListRoom="app-search .fieldrow, app-search .found, app-search .dock"
               (optionSelected)="addBonus($event); bonusInput.value = ''">
               @for (card of filteredBonusCards | async; track card) {
                 <mat-option class="bonus-card-option"

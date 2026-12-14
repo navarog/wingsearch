@@ -82,6 +82,47 @@ the two sizes a condition starts from,
 every text with the card as its column,
 the order in which they give way,
 and the least sizes.
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row of the bonus cards field's open list says (see "The suggestions of the bonus cards field"):
+for every bonus card its name,
+its condition,
+every step of its scoring in the data's order,
+each number with its feather,
+and its note,
+whole in the element;
+nothing for a field that is empty;
+how a step is cut into its words and its numbers (a number with the word next to it,
+the number first,
+words alone,
+two numbers in a step,
+a run of letters without a space,
+a picture's mark never parted);
+and each text saying whether it is English.
+`src/app/bonus-card-option/option-list-room.directive.spec.ts` holds the room of that list:
+as plain sums,
+how tall the list may be by the room under its field and above it,
+with something that stays at the window's foot and without,
+no more than the room under the field where Material puts the list there and the room above is the least or more,
+by what the list holds where that is less than the room above,
+and what a row lacks to be whole in the list;
+and the directive on a stand-in for Material's list,
+with a field at the window's foot:
+the room up to the lowest thing it is told of,
+less the gap,
+the least and the tallest,
+nothing for a thing without a height or one that does not end above the field,
+the room under a field that has it,
+down to the highest thing it is told of under the field,
+nothing for such a thing without a height or one that begins under the window,
+the room above the field only where a list that tall does not fit under it,
+and the room under it for a list of one row that fits there,
+the room given again at a resize and at a scroll of anything but the list and not once the list has closed,
+the room given again when the list's rows change,
+once the page is drawn with them,
+by what the list then holds,
+for a list that a text has emptied too and not for one that is not in the page,
+and the list moved by what the row the keyboard came to lacks after Material's own scroll,
+down and up,
+with a row taller than the list shown from its top.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -2749,6 +2790,49 @@ a condition longer than any language has and a table taller than any card's,
 each with its ground first,
 and the first of them at one size on a first visit,
 after a reload and from the list.
+`e2e/bonus-options.spec.ts` holds the rows of the bonus cards field's open list (see "The suggestions of the bonus cards field"),
+in every language of `i18n/languages.json`,
+in windows of 1280x800,
+772x1024,
+390x844,
+360x800 and 320x640:
+no part of a row on another,
+nothing outside its row and no row wider than the list,
+a row as tall as what it holds,
+every step of the card's scoring in the row in the data's order,
+each number beside its step's words on their line,
+the name,
+the condition and the note over the row's whole width,
+the note whole where it has two lines or fewer and cut after two where it has more,
+and no other text cut (`e2e/bonus-options.ts` is the measure);
+the measure tried on planted faults,
+each named by the statement it breaks;
+the ellipsis of a note read from the pixels,
+where the note is cut and nowhere else;
+a note that a row cuts whole on its card's own page;
+a row at rest,
+under the pointer,
+active,
+active with the keyboard and pressed,
+each told from the others,
+with the ring whole inside the row and on no text and every text readable on each ground;
+the arrows bringing every row whole into the list's view,
+Enter,
+Escape and the cross;
+a row that is taller than the list shown from its top;
+a press on a row's name,
+condition,
+step and note each taking the card once,
+and what the count is told of it;
+the name of a row for a screen reader;
+and the open list keeping to its room,
+under the row with the count of cards and under the search row where it opens upward,
+and above the filters' foot where it opens under the field,
+as it opens,
+after a typed letter and with the field emptied again,
+a text that leaves one row leaving a list that ends above the filters' foot,
+whether the list opens with that row or the text is typed into the open list,
+with a list that is made taller than its room named.
 `e2e/egg-rows.spec.ts` holds a bird's card to laying its eggs two to a row (see "The tokens and the words of the new look"):
 for each number of eggs from three to six,
 the first two birds of the build's card data that hold that many,
@@ -4476,7 +4560,7 @@ npm run preview   # then http://localhost:8080/wingsearch/
 
 **Visual comparison.**
 On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
-which screenshots fourteen fixed views in both,
+which screenshots a fixed list of views in both,
 in the same browser,
 and prints the changed-pixel share per view in the job summary,
 with side-by-side images in the `visual-diff` artifact.
@@ -10845,6 +10929,159 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
   and no test of the file names how many controls there are,
   so a build with the flag set is held to its own panel by the same tests.
+
+### The suggestions of the bonus cards field
+
+The bonus cards field of the filters opens a list of the bonus cards that are not chosen yet,
+a row a card,
+and a press or Enter on a row chooses its card ([src/app/bonus-card-option/](src/app/bonus-card-option/)).
+**A row is its card, whole, from the top: the name, what the card asks for, every step of its scoring, its note.**
+Each has the row's whole width, and a row is as tall as the four are: no rule gives a row a height.
+Until December 2026 a row was 128px tall, and 148px in a window narrower than 600px, by a rule of the component and two of `src/styles.scss`, which are gone.
+The card's first numbered step stood in a column at the row's right,
+with its number drawn on its words,
+by a negative margin of the number's own size;
+the card's other steps were not drawn;
+and the note ended where the row did,
+with nothing to say so.
+Measured on that site on 13 Dec 2026,
+in the list of 288px beside the filters:
+the number lay on the words on 56 of the 61 cards,
+at every width,
+46 cards had steps the row did not draw,
+13 of the 23 notes were cut,
+and the words of a step were broken on 37 cards.
+
+- **The name** is in the face of a bonus card's name,
+  in capitals,
+  and **the condition** in the text face with its pictures in its lines;
+  a condition that is a table,
+  which two Automa cards have,
+  is drawn as the table.
+- **The scoring is every step of `VP`, in the data's order, side by side** (`scoringSteps()` in the component cuts the line at its semicolons).
+  A step is one block: its words and then its number with the feather, on one line, in the card's own faces.
+  A block that has no room on a line goes to the next line whole.
+  **A number never stands on a line alone**: it is kept on the line of the word next to it (`.keep`), the last word before it or, where the number comes first, the first word after it.
+  So a step that is wider than the row breaks among its words, as any text does, and its number stands beside its last line.
+  In English no step with a number does, in a list from 272px wide; in Japanese the Cartographer's do.
+  A text that is written without spaces is one word to that rule,
+  so of a run of more than twelve letters only the last two stay with the number,
+  or the first two where the number comes first;
+  the mark of a picture counts as one letter and is never parted.
+  A step without a number is its words, which four Automa cards have, and a card without scoring has no scoring line.
+  A language's own steps are drawn as its file has them.
+  **The Dutch Backyard Birder's line has a comma where every other line has a semicolon**,
+  so its row draws one step with two numbers,
+  each kept with its word,
+  where the card itself draws the line up to its first number and nothing after it;
+  the data was left as it is.
+- **The note is the row's one cut: two lines, and an ellipsis where it is longer** (`-webkit-line-clamp`).
+  The element holds the whole note, so a screen reader is told all of it, and the card's own page, one press away, draws it whole.
+  In the list of 288px six English notes are cut, and none in a list from 628px.
+- **How a row is told from the others is what it was**:
+  Material's grounds for the row under the pointer,
+  the active row and a pressed row,
+  and the ring of "Every control of the panel takes the keyboard" on the active row while the keyboard works the field.
+  The ring is drawn 3px inside the row's edge, and a row keeps 12px free above and under its texts, so the ring lies on no letter.
+  The name and the steps are in the card's print ink, `--ws-print-ink`, which is 7.3 to 1 on the ground of a pressed row, the darkest of the four; they were `#666666`, 4.2 to 1 there.
+  Between two rows is a line of `--ws-line`.
+- **What a screen reader is told of a row** is the row's text: the name, the condition, every step, with "point icon" for a feather, and the note.
+  A browser puts no cell of a table into the name of the option the table stands in, so the two Automa cards whose condition is a table are named without it, as they were.
+- **The list is as tall as the window has room beside the field** (`appListRoom`, `OptionListRoomDirective` in `option-list-room.directive.ts`, on the field's `mat-autocomplete`).
+  Material's list is 256px tall wherever its field stands, which showed one row of the old height and part of the next.
+  The directive gives the open list its height when it opens,
+  again when the page or the window is scrolled or resized,
+  and again when the list's rows change:
+  the room under the field,
+  or,
+  where that is less than Material's 256px,
+  the larger of the room under the field and the room above it,
+  440px at the most and 160px at the least (`listRoom()`).
+  Where the list goes, under the field or above it, is still Material's to decide: under where it fits there, and above otherwise.
+  **On either side of the field the room ends 8px before the nearest thing that `appListRoom` names**:
+  above the field the search row and the row with the count of cards,
+  and under it the filters' foot,
+  which stays at the window's lower edge where the filters stand in the list's place and at the sidebar's foot beside the list.
+  A list that opens upward grows upward, and at 1280x800 a taller list lay across the row with the count.
+  A list that opens under the field grows downward, and on a phone a list that reached to the window's lower edge lay across the button that shows the cards.
+  The three are named by their selectors, `app-search .fieldrow`, `app-search .found` and `app-search .dock`, and read when the list opens.
+  The row with the count of cards holds the chips of what is set as well, in one line, so a bonus card that is chosen makes that row no taller; the list goes by the row's foot as it finds it.
+  **To Material the room under a field goes down to the window's lower edge, whatever stays there.**
+  So the list has the room above the field only where a list that tall does not fit under the field by that rule.
+  Where it would fit there, Material would put it under the field, across the filters' foot, so the list has the room under the field.
+  At 1280x800 the list is 327px tall and opens upward,
+  with its top 8px under that row's foot;
+  at 1920x1080 it is 306px,
+  under the field;
+  on a phone 390px wide it is 331px,
+  under the field,
+  and ends 8px above the filters' foot.
+  On the site before, a list of 256px lay 20px across that row in a window 1280x600, and 19px across the filters' foot on a phone of 320x640.
+  **A typed letter changes the room, and the list has its room again.**
+  The first letter brings the field's cross, on a line of its own, so the field ends 31px lower.
+  Material places the list again a task after its rows have changed, under the field's new foot.
+  With the height it had opened with,
+  the list then lay 23px across the filters' foot and 13px across the button that shows the cards,
+  wherever it stood under the field (measured on 13 Dec 2026 on phones from 320x640 to 430x932, at 768x1024 and at 1000x800).
+  The directive hears that the rows have changed (`options.changes` of Material's list) and gives the list its room once the page is drawn with the new rows,
+  which is before Material's task,
+  so Material places a list of the height that fits where it goes.
+  It hears of the rows of a list that is not open as well: a text that finds no card leaves the list in the page, hidden, and Material places it again before it says that it is open.
+  With the field emptied again the list is as tall as it opened.
+  **A list of one row fits where the whole list did not.**
+  Material asks whether what a list shows fits under its field, and a row of 162px fits where a list of 327px does not.
+  So a text that leaves one row can bring the list from above the field to under it, where the room down to the filters' foot can be less than the row.
+  `listRoom()` is told what the list holds (the fourth of its numbers):
+  where that fits under the field by Material's rule,
+  the list has the room under the field and no more,
+  and the row is cut:
+  on a phone of 390x844,
+  with the field's foot 77px above the filters' foot,
+  a row of 122px is shown in a list of 69px,
+  from its top.
+  On the site before, such a list lay across the filters' foot, by up to 67px where it was tried.
+  **Where a window has less than the least on both sides of the field, the list lies on what it is told of.**
+  In a window 1024px wide and 400px tall the list is 160px tall and lies 43px across the filters' foot, where the list of 256px before it ended 77px under the window's lower edge.
+  Where the room above the field is the least or more and Material still puts the list under the field,
+  the list has the room under the field,
+  which can be less than the least,
+  and ends above the filters' foot.
+  On a phone that is held on its side Material lays the list out by a rule of its own,
+  from 8px under the window's top to the field's top,
+  across the search row,
+  as it did before (measured at 844x390, 667x375 and 568x320).
+- **The row the keyboard is on is whole in the list.**
+  Material scrolls the list to the row an arrow key comes to by the row's place and height in whole pixels,
+  and a row that is as tall as its text is seldom a whole number of pixels tall,
+  so the row ended up to a pixel outside the list,
+  with the edge of its ring.
+  The directive moves the list by what the row lacks, once Material has scrolled (`rowLacks()`).
+  **A row that is taller than the list is shown from its top**, where its name is, and so is one that the list has less than a pixel to spare for.
+  Such rows are there:
+  in the list beside the filters the Japanese Cartographer's row is 351px tall,
+  which is more than the list has at 1280x800 and at 1920x1080,
+  and on a phone of 320x640,
+  where the list is 229px tall,
+  four or five rows of every language are taller than the list.
+  In English those are the three Rangers' rows,
+  by 2px,
+  and the Automa's Avid Asian Avian Admirer's,
+  by 8px:
+  each by less than the 12px a row keeps free under its texts,
+  so every text of them is in the list's view.
+  The rest of such a row is reached by scrolling the list.
+- **A text added to a row** is a part of its own under the others, with `appEnglish`.
+  The Karma spec holds a row's parts to the card's four,
+  and the measure of `e2e/bonus-options.ts` reads those four and no other:
+  a fifth part fails the first,
+  and is read by the second only once it is added there.
+  **No rule gives a row or one of its parts a height, and nothing but the note is cut.**
+
+`src/app/bonus-card-option/bonus-card-option.component.spec.ts` holds what a row says,
+`option-list-room.directive.spec.ts` beside it the list's room,
+and `e2e/bonus-options.spec.ts` reads the rows,
+their states,
+the keys and the list's room in a browser.
 
 ### Cookies, consent, and preferences
 
