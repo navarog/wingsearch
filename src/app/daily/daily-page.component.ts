@@ -24,7 +24,7 @@ import { DailyHelpComponent } from './daily-help.component'
 import { DailyLegendComponent } from './daily-legend.component'
 import { birdFinder } from './daily-names'
 import { PackIndex, guessPicture } from './daily-picture'
-import { Progress, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
+import { Progress, STORAGE_KEY, emptyProgress, isNewcomer, openProgressStore, statsOf, withSeen } from './daily-progress'
 import { DailyRevealComponent } from './daily-reveal.component'
 import { DAILY_NAME } from './daily-route'
 import { DailyRowComponent } from './daily-row.component'
@@ -283,8 +283,8 @@ export class DailyPageComponent {
       })
     })
 
-    // A visitor who has not played here yet is shown how.
-    const newcomer = !hasPlayed(this.progress())
+    // A visitor is shown how to play until they have closed that sheet once in this browser.
+    const newcomer = isNewcomer(this.progress())
     afterNextRender(() => {
       // A page loaded again on the entry of an open card, or reached by Back from another page:
       // the card is open over the puzzle, and has the keyboard.
@@ -746,8 +746,14 @@ export class DailyPageComponent {
     this.statsSheet().open()
   }
 
-  /** The how-to-play sheet has closed: on with the game. */
+  /**
+   * The how-to-play sheet has closed, by its button, by a click beside it or by Escape: on with the
+   * game. The browser keeps that the sheet was closed, as part of the puzzle's one entry, and the
+   * page does not open it by itself again: at a later visit, a refresh, another day. A sheet that
+   * was never closed, because the page was left or loaded again while it stood open, is shown again.
+   */
   onHelpClosed() {
+    this.update(withSeen)
     this.focusGuess(true)
   }
 

@@ -1,7 +1,8 @@
 import { birdCards } from '../store/card-data'
 import { answerOf, gameOf, guessable, withGiveUp, withGuess, withHint, HINT_AFTER } from './daily-game'
 import {
-  Progress, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, openProgressStore, parseProgress, serializeProgress, statsOf,
+  Progress, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, isNewcomer, openProgressStore, parseProgress, serializeProgress, statsOf,
+  withSeen,
 } from './daily-progress'
 import { scheduleKey } from './daily-schedule'
 
@@ -248,5 +249,96 @@ describe('daily storage', () => {
     store.save(progress, 30)
     expect(store.kept).toBe(false)
     expect(store.load()).toEqual(progress)
+  })
+})
+
+// The sheet that says how to play opens by itself until it has been closed once in a browser. What
+// says that it was closed is `seen`, a part of the one entry the browser keeps for the puzzle.
+describe('the mark that "How to play" was closed', () => {
+  it('is read and written with the entry: v stays 1, the days are as they were, and an entry without it is written as before', () => {
+    expect(serializeProgress(emptyProgress(), 30)).toBe('{"v":1,"days":{}}')
+    expect(serializeProgress(withSeen(emptyProgress()), 30)).toBe('{"v":1,"days":{},"seen":true}')
+    const game = withHint(play(play(emptyProgress(), 26, 2, true), 30, 3, false), 30)
+    const without = serializeProgress(game, 30)
+    const withIt = serializeProgress(withSeen(game), 30)
+    expect(Object.keys(JSON.parse(without))).toEqual(['v', 'days'])
+    expect(Object.keys(JSON.parse(withIt))).toEqual(['v', 'days', 'seen'])
+    // The same text but for the mark at its end: the days are written as they are.
+    expect(withIt).toBe(without.replace(/\}$/, ',"seen":true}'))
+    expect(JSON.parse(withIt).v).toBe(1)
+    expect(parseProgress(withIt)).toEqual({ ...parseProgress(without), seen: true })
+    expect('seen' in parseProgress(without)).toBe(false)
+    // And it comes back as it was stored (a day gone by is written with its fields in another order, and holds the same).
+    expect(JSON.parse(serializeProgress(parseProgress(withIt), 30))).toEqual(JSON.parse(withIt))
+    expect(JSON.parse(serializeProgress(parseProgress(without), 30))).toEqual(JSON.parse(without))
+    const today = '{"v":1,"days":{"30":{"g":[5]}},"seen":true}'
+    expect(serializeProgress(parseProgress(today), 30)).toBe(today)
+  })
+
+  it('is a mark only as true: anything of another kind under its name is none', () => {
+    for (const other of ['1', '0', '"true"', '"yes"', 'false', 'null', '{}', '[]', '[true]']) {
+      const read = parseProgress(`{"v":1,"days":{"30":{"g":[5]}},"seen":${other}}`)
+      expect(read).withContext(other).toEqual({ v: 1, days: { 30: { g: [5] } } })
+      expect('seen' in read).withContext(other).toBe(false)
+      expect(isNewcomer(parseProgress(`{"v":1,"days":{},"seen":${other}}`))).withContext(other).toBe(true)
+    }
+    expect(parseProgress('{"v":1,"days":{},"seen":true}')).toEqual({ v: 1, days: {}, seen: true })
+    // An entry that is not this module's own is an empty start, whatever it says of the sheet.
+    expect(parseProgress('{"v":2,"days":{},"seen":true}')).toEqual(emptyProgress())
+    expect(parseProgress('{"seen":true}')).toEqual(emptyProgress())
+  })
+
+  it('makes a newcomer of nobody who has closed the sheet, and of nobody whose browser keeps a game', () => {
+    expect(isNewcomer(emptyProgress())).toBe(true)
+    expect(isNewcomer(withSeen(emptyProgress()))).toBe(false)
+    // A game from before there was a mark: one guess is enough, of today or of a day gone by.
+    expect(isNewcomer(play(emptyProgress(), 30, 1, false))).toBe(false)
+    expect(isNewcomer(parseProgress('{"v":1,"days":{"3":{"c":3,"r":"won"}}}'))).toBe(false)
+    expect(isNewcomer(withSeen(play(emptyProgress(), 30, 1, false)))).toBe(false)
+    // A day that was opened and not played is no game.
+    expect(isNewcomer(parseProgress('{"v":1,"days":{"3":{}}}'))).toBe(true)
+    expect(isNewcomer(parseProgress('{"v":1,"days":{"3":{}},"seen":true}'))).toBe(false)
+    // Saying it twice changes nothing, and saying it once changes nothing else.
+    const seen = withSeen(play(emptyProgress(), 30, 1, false))
+    expect(withSeen(seen)).toBe(seen)
+    expect(seen.days).toEqual(play(emptyProgress(), 30, 1, false).days)
+    expect(hasPlayed(withSeen(emptyProgress()))).toBe(false)
+  })
+
+  it('stays through a guess, a hint and a game given up, and goes with the entry when it is cleared', () => {
+    const answer = answerOf(birdCards, 30)
+    let progress = play(withSeen(emptyProgress()), 30, 3, false)
+    expect(progress.seen).toBe(true)
+    progress = withHint(progress, 30)
+    expect(progress.seen).toBe(true)
+    expect(withGiveUp(progress, 30).seen).toBe(true)
+    expect(withGuess(progress, 30, answer, answer).seen).toBe(true)
+    expect(statsOf(withGuess(progress, 30, answer, answer), 30).played).toBe(1)
+
+    const items = new Map<string, string>()
+    const area = {
+      getItem: (key: string) => items.get(key) ?? null,
+      setItem: (key: string, value: string) => void items.set(key, String(value)),
+      removeItem: (key: string) => void items.delete(key),
+    } as Storage
+    const store = openProgressStore(() => area)
+    store.save(withSeen(emptyProgress()), 30)
+    // One entry, under the one name: the mark has no key of its own.
+    expect([...items.keys()]).toEqual([STORAGE_KEY])
+    expect(items.get(STORAGE_KEY)).toBe('{"v":1,"days":{},"seen":true}')
+    expect(isNewcomer(openProgressStore(() => area).load())).toBe(false)
+    store.clear()
+    expect([...items.keys()]).toEqual([])
+    expect(store.load()).toEqual(emptyProgress())
+    expect(isNewcomer(openProgressStore(() => area).load())).toBe(true)
+  })
+
+  // Where the browser refuses storage the mark is the page's own memory, like the game.
+  it('is kept in memory where the browser refuses storage, for as long as that store lasts', () => {
+    const store = openProgressStore(() => { throw new DOMException('denied', 'SecurityError') })
+    expect(store.kept).toBe(false)
+    store.save(withSeen(emptyProgress()), 30)
+    expect(store.load()).toEqual({ v: 1, days: {}, seen: true })
+    expect(openProgressStore(() => { throw new DOMException('denied', 'SecurityError') }).load()).toEqual(emptyProgress())
   })
 })
