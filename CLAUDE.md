@@ -8657,7 +8657,6 @@ The pages come in batches, and nothing here is written for a number of them: a t
   by the generator's own lines,
   and holds the form,
   the fixed words and the name of an "i" that the check reads the tile by to those lines.
-  One page of the repository is such a page, since the batch of 14 December 2026: the Black-Necked Stilt's.
   A line that rests on a row of an open data set (the kind `dataset`) is held from the record and the page alone,
   by the build's own module of it:
   which fact stands in which part,
