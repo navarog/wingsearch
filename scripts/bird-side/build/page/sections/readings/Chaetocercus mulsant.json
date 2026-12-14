@@ -1,0 +1,691 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "This small hummingbird flies slowly, the way a bumblebee does.",
+   "key_sha256": "633a797c2ab1a620d2984853120fd010909ae8d18417ba93785ef4b0336052d8",
+   "note": "The grounds say \"small size and […]\"; the line says no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Because it is small and its flight is slow, it can feed inside territories that other hummingbirds hold.",
+   "key_sha256": "7ec4c90e76f3dfa1227bb1a1e008779361c22e42e1c865aeea110653aec6d376",
+   "note": "This restates \"because of its […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13011",
+   "verdict": "true",
+   "line": "How long: about 8.5 cm",
+   "key_sha256": "7dc65022e76eee42a3fd0c30b6f5bccb7a70566620150a94ac88059228d372b2",
+   "note": "The sentence says \"about 8.5 cm […]\"; the figure, unit and hedge all match, and the name 'How long' fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "13011",
+   "verdict": "true",
+   "line": "How heavy: about 3.8–4 g",
+   "key_sha256": "8687efbbda8b1a711f2cf004ac41bc0a115e4f5038c931f73ff8b9df9a79eefe",
+   "note": "The sentence says \"weighs about 3.8 […]\"; the span, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Male and female both have a black bill that is nearly straight.",
+   "key_sha256": "e7453fa800574dc06249c08857423730b582a5061d78ad188a8e8649031ba9af",
+   "note": "The ground is \"Both sexes have […]\"; 'nearly straight' is a fair plain word for 'straightish'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Their tails differ: a male’s is forked, a female’s is rounded.",
+   "key_sha256": "bbabe7e1fcd1c87da3a589bfda4b6d62664e26fe4e41beb3f23f960ba1dac708",
+   "note": "\"The forked tail […]\" follows the male's description. \"Its tail is rounded\" follows \"The female is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "A male is dark bluish green above, and the green runs on to his flanks. His throat patch, called a gorget, shimmers reddish violet.",
+   "key_sha256": "a52fafa5794625500ee5f9ea2e65bcff1e7b10a9ffd3ee339bba24c367b2f1b0",
+   "note": "The grounds say \"upperparts are dark […]\" and \"gorget is iridescent […]\"; the line glosses 'gorget' as a throat patch.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "A white line curves down from behind his eye and meets his white upper breast.",
+   "key_sha256": "8b4186d0f5f238dde61cd193b7e8baa30eb37bbad333ca44b7c2909f50fe22d6",
+   "note": "The ground is \"A downcurving white […]\", which comes in the male's description.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look3",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "His belly is white, and so are patches on his flanks.",
+   "key_sha256": "495cb937d60ea28736d244784757f179761ee52c1c5b18e5f8d5fb2ea8a68cdb",
+   "note": "The ground is \"The belly is […]\", which comes in the male's description.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "His tail is forked and bluish green.",
+   "key_sha256": "4291013cb6f0ce04f26c47302167e7ea693531d0a0bb89b292420f93e599c8a8",
+   "note": "The ground is \"The forked tail […]\", which comes in the male's description, before the female's.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look4",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Above, a female is bronzy green. She has a greyish mask, and behind the eye a buff stripe.",
+   "key_sha256": "166b43388b87e8e5322e237e922113ea093d3bcdf8a13ea5aa2fc7dd0a528b0a",
+   "note": "The grounds say \"The female is […]\" and \"a grayish 'mask […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "look4b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "She is white on the belly and tawny on the flanks, and her throat is pale cinnamon.",
+   "key_sha256": "4bcba88f2243f0a6ef27277505b0720f1483866842c13fc883b5c62e163ed2cf",
+   "note": "The grounds say \"throat is pale […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It lives along the edge of humid forests, in pastures, and on land that people farm.",
+   "key_sha256": "3c73d24541e3e3ffe8a93fd51201bfac48c022eee9ae7f3bc71579e98dcb52f8",
+   "note": "The grounds say \"edges of humid […]\"; \"land that people farm\" is a plain wording of \"cultivated areas\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "alt-main",
+   "kind": "fig",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Most common: 2,200–2,800 m",
+   "key_sha256": "e7983dd4575c34ef1918c9d857dc7866f7009d77ab5a8a95912ea298c110e30f",
+   "note": "The sentence says \"most common between […]\"; the line keeps the span, the unit and the name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "alt-low",
+   "kind": "fig",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Regularly found down to: 1,500 m",
+   "key_sha256": "f3b5bd697e85692cc539dd86a17984878e86e6e2da86871672d8c2aad440b12c",
+   "note": "The sentence says \"regularly found as […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "alt-high",
+   "kind": "fig",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Reported: up to 4,000 m",
+   "key_sha256": "3c1c0d342f196f8294795daca22651ba09b5d2fe86e7b38342aca500ea09f9a4",
+   "note": "The sentence says \"there are reports […]\"; \"Reported: up to 4,000 m\" keeps that it is only reported.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It takes nectar from many kinds of plants and trees that flower. Lantana, Inga and Agave are among them.",
+   "key_sha256": "82243f6c6e63efa6afe77fc8e9440600194d1f9581ab30e9e626f2bf1c9d9403",
+   "note": "The grounds say \"a variety of […]\"; \"among them\" keeps \"including\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It searches for food at every height among the plants.",
+   "key_sha256": "6242a639520456550ebfffcb12432df9e42f4e1cba5f5a660c10d5d2f6117efb",
+   "note": "The grounds say \"forages at all […]\"; \"every height among the plants\" is a plain rewording.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "food3",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Small arthropods are part of its food too.",
+   "key_sha256": "55181fd752419bcc0f8978c5e9255bb6585ed34c82847b9ae27280a3e00b57f8",
+   "note": "The grounds say \"It also eats […]\"; the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "One nest has been found: in Ecuador, in the month of April.",
+   "key_sha256": "ac7c9c402f8df6689063e9785d6dcc244831e12e110c503999d309f8fb7d209e",
+   "note": "The grounds say \"One nest was […]\"; the line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It sat in a tree, about 10 m above the ground.",
+   "key_sha256": "755a4a0bd06330fdd46ff395eeadb8d38bc83c5efed3d65980d6af416d0afc3b",
+   "note": "The grounds say the one nest found was \"about 10 […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "People know next to nothing about the time of year when it breeds.",
+   "key_sha256": "5aea8c148affcca4b5cc9dd51c18c288cb2a7d3cf603a66edb14246cbd7d899b",
+   "note": "\"Almost nothing is […] ... breeding phenology\": phenology is the timing of breeding, and \"next to nothing\" keeps \"almost nothing\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It does not defend the places where it feeds.",
+   "key_sha256": "1e6fc9667453f563d58e0b407f621c86411cfd755c4ab7367544c0c4411d32ed",
+   "note": "\"It does not […].\" The line leaves out the rest of the sentence, which is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "For the most part it stays put and does not migrate.",
+   "key_sha256": "145c4c173310584dd714ac3eec20d788907ac7451b8196523d7a4186a8fbb07d",
+   "note": "\"mainly sedentary\" is kept by \"for the most part it stays put\". The line's turn to \"But\" in the next line keeps the elevational movements.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "But the records from up to 4,000 m suggest that it moves higher or lower with the seasons.",
+   "key_sha256": "bf0a7d1f8f2fb8647706f1f611dfe4133663c4fcdfdd95ce11e325a7cc3006dc",
+   "note": "\"the records up […]\": the line keeps the hedge \"suggest\" and the figure.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "which",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Colombia, Ecuador, Peru and Bolivia are each filled whole, though another sentence places the bird in parts of them: from Colombia’s Central Andes and Eastern Andes southward, with gaps, to Cochabamba Department in Bolivia.",
+   "key_sha256": "6c4520412a3941956ddf2971ff52ae3c4b47aaeef476b14adb441ba2338cf832",
+   "note": "The legend fills Colombia, Ecuador, Peru and Bolivia whole for \"It is found […]\", which names only the lands (T4, T5). The other sentence does name the parts \"from the Central […]\", so the line says nothing that is not so of the map or the sources.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Its home is in four countries: Colombia, Ecuador, Peru and Bolivia.",
+   "key_sha256": "9c60bf74799a899b2462838b7875ba8b585dd1d16597259e7966a59c904d596e",
+   "note": "\"It is found […]\": that is four countries, and \"home\" is a plain word for \"found in\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Its range starts in Colombia, in the Central Andes and the Eastern Andes. From there it runs south, with gaps, through Ecuador and Peru and on into Bolivia, where it reaches Cochabamba Department.",
+   "key_sha256": "72a17775f611cc381b7981b6bc08b0f64d46f8871823c56b2b7bcecc6e9adb99",
+   "note": "\"from the Central […]\": \"with gaps\" keeps \"discontinuously\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "con1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Nobody knows how many there are, but the number is believed to be steady.",
+   "key_sha256": "ebbcfcd17074f141241f2fe9bb4bdc2b59189ee583296359f0b295f5ef35731f",
+   "note": "\"its population size […]\": the line keeps both \"not known\" and the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Its range is large.",
+   "key_sha256": "6912b041f4771e955a374e1089ff7745a3d6a9c47d84d943274733db3707df43",
+   "note": "\"It has a […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "con2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It is counted as anything from uncommon to locally common, depending on the part of its range.",
+   "key_sha256": "03efcb13064181ed7d0f3a5fc773ff8cf92642c103c7a517b540d4f9f017b70c",
+   "note": "The source says \"considered uncommon to […]\". The line gives the same span and the same tie to parts of the range.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It seems to adapt to landscapes that people have made.",
+   "key_sha256": "36c944ff0b78957bb42db787180efb2b4b45f97c5a68930216277c0e48c00c32",
+   "note": "The source says \"It appears to […]\". The line keeps the hedge as \"seems\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "The outermost feathers of a male’s tail are bare shafts: they have no vanes.",
+   "key_sha256": "ab8d0301cf1efeed7bcf0123d58e6553b7a846833582cde591cfc593a705d5e9",
+   "note": "The words \"The forked tail […]\" stand among the male's description, before \"The female is […]\", so they are said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "This bird is easily overlooked, so there may be more of them than people think.",
+   "key_sha256": "3f604960125543769460fddfab92ccdedd6ed7835645e47ce386ad0203b6ecaa",
+   "note": "The source says \"may be more […]\". The line keeps the \"may\" and the reason.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It used to be placed in the genus Acestrura, along with several other species of today’s genus Chaetocercus.",
+   "key_sha256": "e63a0f51357eeb2971b2e07a4304e117b76387f5d32fbb2a7355c47cf06a9179",
+   "note": "The source says \"The white-bellied […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "They were moved to their present place late in the 20th century.",
+   "key_sha256": "d899b794e4a4a95508b2ae9d3ad40e24ea6c61ed8be5149335244de8954fa057",
+   "note": "The source says they \"have been in […]\", which carries a move to their present place late in that century.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "It belongs to a group of hummingbirds known as the “bee hummingbirds”.",
+   "key_sha256": "2c521df76a5a9080342cc1aa2acff4d66e5572b7bf4a4054e7576ea1a3a42afa",
+   "note": "The source says the bird is \"in tribe Mellisugini […]\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "13011",
+   "verdict": "true",
+   "line": "The species is not split into subspecies.",
+   "key_sha256": "3b344a4d3a0446092b538cda3d522556e5f9e807f9aa37c499094b5cb6b77a3b",
+   "note": "The source says \"The species is monotypic\", which means it has no subspecies.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: nothing in it gives one. Wikidata, item Q1265206, as it stood on 8 September 2026: no wingspan.",
+   "key_sha256": "87eb42bb60703b5a8b759c500efe8e4e7e7d46c3f2669987f8aebde4f38a1e03",
+   "note": "No sentence, list or box row of the article gives a wingspan; it gives only a length of about 8.5 cm and a mass. The Wikidata statements read are P141 and P181 only, with no P2050."
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: nothing in it gives a number of eggs. Wikidata, item Q1265206, as it stood on 8 September 2026: no clutch size.",
+   "key_sha256": "863518b5cd509075c9c7df3feea20c658732e588a2ab03fe1c796a34b2dea7d1",
+   "note": "The breeding sentences say only \"Almost nothing is known\" and \"One nest was […]\", with no number of eggs. Wikidata has no P7725."
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: no sentence names one. Wikidata, item Q1265206, as it stood on 8 September 2026: nothing on threats.",
+   "key_sha256": "3638eb4db150d5addcbc04b2ebefee4e7ff49722974d1a2d1acceaa0b945a260",
+   "note": "No part of the article names a threat: not its sentences and not its box. The Status section says the population 'is believed to […]' and that the bird 'appears to adapt […]'. Wikidata's statements (P141, P181) say nothing of threats."
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13011",
+   "verdict": "true",
+   "line": "The bars show how high up the land is where it is found.",
+   "key_sha256": "4a488494129caaac4c1ea71997646d53ce815d2257497262a79ea6376d79f658",
+   "note": "The bars give heights from the elevation sentence ('most common between […]'). Saying they show how high up it is found claims no more than that sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the four countries and no more. The bird lives in parts of them: its range begins in two mountain chains of Colombia, has gaps on its way south, and stops at Cochabamba Department in Bolivia, as the second line below says. Neither the mountains nor the department is marked on its own.",
+   "key_sha256": "aced5bbdf93041ccc08d59e7b780290e80494036148a07de68c725dbcb312416",
+   "note": "The lead sentence 'It is found […]' names the four lands and no more. The range sentence ('Central and Eastern […]') carries 'parts', 'gaps' and the Bolivian end. Under T4 and T5 the lands are filled whole and the parts are not marked, as the line says. I could not check from the grounds that this is 'the second line below'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13011",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7b549031c0cd795281cd74f797e7dd8cff284c9f131e93a411b3e0e3456d8724",
+   "note": "The lead sentence names Colombia, with no hedge, as a land where the bird is found. By T4 and T5 a land named on its own is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "13011",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a726e729fdf615ed42130b1f72dbf45bcb83d0bbe913bdf6d369f6865365cb10",
+   "note": "The lead sentence names Ecuador, with no hedge, as a land where the bird is found. By T4 the named land is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "13011",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3679da8fa4cc9ba8ba411a101e52c6dbed648cf7b9388f0c4501cb44f8e9cc6d",
+   "note": "The lead sentence names Peru, with no hedge, as a land where the bird is found. By T4 and T5 it is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "13011",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4dd9711c461bd58f8f1b7f342d87a6de690d4192c18912ee71709ce6a11c7058",
+   "note": "The lead sentence names Bolivia, with no hedge, as a land where the bird is found. By T4 and T5 it is filled whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0746aeff4c6c7b6856a03768159c7ab1a6df70d129948df9fac4f4e5fd7741a4",
+   "note": "'The IUCN has […]' states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13011",
+   "verdict": "true",
+   "line": "Small, with a bumblebee’s slow flight",
+   "key_sha256": "2e76b8bb7ca8d55957ab6518b2b7a0ca02b6584ab77a0fa41b4e7fcf31064844",
+   "note": "The title rests on 'because of its […]' and claims nothing beyond those words.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Feeding/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chaetocercus mulsant",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13011",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "6d2350544fcfe1023b42bee50c33ad6bb70b9faf0e78d96aa4dc65c5bfbf66ec",
+   "note": "'How it looks' stands over lines that all come from the Description sentences on bill, plumage and tail, and it claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ]
+  }
+ ]
+}

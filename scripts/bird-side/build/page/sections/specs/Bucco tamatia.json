@@ -9,7 +9,7 @@
  },
  "why": [
   "The lead is the spots. The card calls the bird spotted, an 1882 book calls it speckled, and the article’s description puts black spots and scales on a whitish underside; its three subspecies differ in how heavy the spotting is.",
-  "The article is short and the book’s passages are few, so the page is short too. Where a source gives numbers they are drawn: two heights on one ruler, the clutch. How many notes the song has is told in a line, in plain words. The map is the 1882 book’s for French Guiana, Guyana and Pará, with six lands added for one sentence of Wikipedia’s. The bird has no picture: the leaves of its passages hold no figure."
+  "The article is short and the book’s passages are few, so the page is short too. Where a source gives numbers they are drawn: two heights on one ruler, the clutch. How many soft, whistled notes the song has is told in a line, in plain words. The map is the 1882 book’s for French Guiana, Guyana and Pará, with six lands added for one sentence of Wikipedia’s. The bird has no picture: the leaves of its passages hold no figure."
  ],
  "parts": [
   {
@@ -291,7 +291,7 @@
     {
      "line": {
       "id": "notes1",
-      "say": "A string of 10 to 20 notes makes up its song.",
+      "say": "There are 10 to 20 soft, whistled notes in its song.",
       "on": [
        "wp:Description/p2/s1"
       ]
@@ -689,7 +689,7 @@
   "The eye and the feet: the article gives a bright red eye and dark grey or greenish feet; the 1882 book gives Natterer’s words, iris carmine and feet olive-grey. They agree in substance, and both are shown.",
   "The description: the article’s second sentence on the look names the nominate subspecies, and the sentences after it name no form. The page takes those later sentences (face, upper side, underside, bill, eye, feet) as said of the bird. The forehead and crown, given for the nominate by name, are among the candidates.",
   "The clutch: the article gives two eggs; Wikidata’s item of the card (Q1276054) gives “litter size: 2”, from a paper on clutch sizes. They agree. The article’s figure stands on the face and Wikidata’s right under it, which is allowed until the owner rules otherwise. The status is read in item Q28107354; the page’s fixed words say the rest.",
-  "The song: the line with the 10 to 20 calls them the notes of the song, as its sentence does. Whether the few lower notes and the closing whistles are counted among the 10 to 20 the sentence does not make plain, so the line says no more than that. The closing whistles as the article writes them out are not shown.",
+  "The song: the line with the 10 to 20 gives that count for the soft, whistled notes, as its sentence does, and says nothing of how many notes the song has in all. Whether the few lower notes and the closing whistles are counted among the 10 to 20 the sentence does not make plain. The closing whistles as the article writes them out are not shown.",
   "The heights: the article hedges both figures (in general; in Venezuela, usually below). Each hedge stands in the name of its row, because in the sentence it stands too far before its figure to be part of the figure’s own words.",
   "The map, the book’s three fills: French Guiana for “the French colony of Cayenne” (the birds two writers described were received from there, which the page takes as the book saying the bird is found there); Guyana for “British Guiana”; Pará for “near Para”. In the book’s day Para was the name of a city and of the province around it; the page fills the state, the only area of the set that holds the name, and a part fills the whole area by the rule of names.",
   "The map, named in the book and not drawn: the book’s sentence that runs from Guiana to Lower Amazonia is read as a stretch told by its two ends. Guiana could also be read as one name for three areas of the set (Guyana, Suriname, French Guiana); it is not filled for these words, since they tell where a stretch begins. All three are filled all the same: two for the book’s own names of them, Suriname for the article. The Capim and the Rio Negro are rivers.",

@@ -1,0 +1,26 @@
+{
+ "bird": "Thamnophilus doliatus",
+ "files": {
+  "sections/wikipedia/Barred_antshrike.html": {
+   "url": "https://en.wikipedia.org/wiki/Barred_antshrike",
+   "fetched": "2026-12-07T12:43:52Z",
+   "bytes": 224140,
+   "sha256": "79832ec47f49990554ec0d9682c161d32ca7f49e912b4a42f1e6d779915a818a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q863581.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q863581.json",
+   "fetched": "2026-12-05T05:29:58Z",
+   "bytes": 124426,
+   "sha256": "871dcf777c5537cccceb6b1de0ce03bb7c92f33b353fa1ef61860f18871bfb70",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q863581.html": {
+   "url": "https://www.wikidata.org/wiki/Q863581",
+   "fetched": "2026-12-07T12:44:34Z",
+   "bytes": 448904,
+   "sha256": "412002c42f472ebe6fe837b40bc5b729766cb5f871e5380824f3dccef4e8e3bb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

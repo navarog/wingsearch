@@ -1,0 +1,819 @@
+{
+ "bird": "Cinclus cinclus",
+ "slug": "white-throated-dipper",
+ "name": "White-Throated Dipper",
+ "sources": {
+  "wikipedia": "White-throated_dipper",
+  "wikidata": "Q201831"
+ },
+ "why": [
+  "The lead is the dive: the article and the 1873 book are both at their fullest on how this bird gets under water and stays there, and the book asks the very question the article answers. The page has no picture, so the lead is told in three tiles of words.",
+  "Numbers are few: the length stands against the spread wings on one ruler, and the days of a brood are figures. Conservation has the status alone and stands with the life span. The map takes Europe and Central Asia from one sentence of the article, and England, Scotland, Wales and Ireland from the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Flying under water",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The dipper walks off its perch into the water and goes under on purpose. Down there it swims, using its wings as if it were flying.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its strong feet grip as it goes in. It cannot walk along the bottom, though: it keeps itself down by the work of its muscles, head low and body slanting.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2",
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Often a row of bubbles coming up gives away which way it is going.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1873 puzzled over its diving: the living bird is lighter than water, so how can it go down and keep itself at the bottom?",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Its silky feathers keep the wet out, the book says: when the bird comes back up, the drops that roll off it are the only sign that it was under.",
+      "on": [
+       "plumage1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "18",
+        "unit": "cm",
+        "as": "about 18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A round bird with a short tail. Its throat is white, and so is the top of its breast; under the white lies a warm chestnut band, which darkens to black on belly and flanks. The article adds that one subspecies has a black band on its belly, and that young birds have no chestnut band.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes1",
+      "say": "An 1873 book says male and female are so much alike that only cutting a bird open tells them apart for certain; the female is somewhat smaller.",
+      "on": [
+       "sexes1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Look for it where water runs fast: on rivers and streams, or on the lakes they flow into. It is closely tied to such places.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book sets it beside the kingfisher: the two are seldom found in the same places. The kingfisher keeps to rivers that flow through fertile country, this bird to fast, clear streams that run down the mountain-sides and through the glens at their foot.",
+      "on": [
+       "habits3",
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Frozen hill streams force it down into the lowlands; it even visits the coasts then. Some birds stay if there is still open water.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p4/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p4/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p4/s2",
+        "from": "amphipod shrimp"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”, and a shrimp of another kind for “amphipod shrimp”. The words under the three pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It usually eats water animals without backbones: caddis worms and the larvae of other water insects, beetles, and freshwater molluscs. It also takes fish and small amphibians.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "One favourite is Gammarus, a small crustacean of the shrimp kind.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Fishermen believed it ate the eggs of trout and salmon, an 1873 book tells, and so in some parts of Scotland it was killed by every means. The book’s writer took pains to look into the charge and did not think it proved.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "He suspected that it mainly eats insects, their larvae and small shelled molluscs, and thought it may even do good: many water insects attack fish eggs and fry.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1–8",
+        "unit": "eggs",
+        "as": "from one to eight eggs",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ]
+       },
+       "whose": "Usually four or five.",
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "usually four or five",
+         "to": "usually four or five"
+        }
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "16",
+        "unit": "days",
+        "as": "around 16 days",
+        "on": [
+         "wp:Breeding/p1/s13"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Age when chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "22",
+        "unit": "days",
+        "as": "around 22 days",
+        "on": [
+         "wp:Breeding/p1/s16"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a dome with its entrance at the side, built of leaves, moss and grass stems; inside sits a cup of hair, rootlets and stems.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is almost always built very close to water or above it, often on a ledge of rock or in a hole. Bridges and other things people have made are used too.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, smooth and glossy, and measure 26 mm by 18.7 mm. One is laid each day.",
+      "on": [
+       "wp:Breeding/p1/s10",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1873 book: before an egg is blown it shows a very delicate, transparent pinky flesh colour; afterwards it is pure white.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female sits on the eggs, and the male brings her food. After hatching, both parents feed the chicks.",
+      "on": [
+       "wp:Breeding/p1/s11",
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s13"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Once the young have fledged, their parents go on feeding them for another week; it can last 18 days. A pair raises one or two broods, usually using the same nest.",
+      "on": [
+       "wp:Breeding/p1/s16",
+       "wp:Breeding/p1/s18"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It often perches on a rock with water swirling round it, bobbing in sudden jerks, its short tail cocked up.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies fast and straight, short wings whirring without a pause or a glide, and its call in flight is shrill: zil, zil, zil. Then it either drops onto the water to dive, or plunges in, making a small splash.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male’s song is sweet, like a wren’s.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "When he courts, he sings as he runs and strikes poses, showing his snowy breast; in display he makes long, high flights like a common kingfisher’s.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s2",
+      "from": "sharp, metallic calls",
+      "to": "the normal zil"
+     },
+     "lead_in": "His calls on those display flights, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-SCT",
+       "IRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "England, Scotland, and Ireland",
+       "to": "England, Scotland, and Ireland"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the rocky rivers of Wales",
+       "to": "the rocky rivers of Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "Dartmoor and Derbyshire",
+       "to": "Dartmoor and Derbyshire"
+      },
+      "why": "no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "Cumberland, Westmoreland, and Yorkshire",
+       "to": "Cumberland, Westmoreland, and Yorkshire"
+      },
+      "why": "no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat3",
+       "from": "On the Continent",
+       "to": "Norway and Lapland"
+      },
+      "why": "the Continent and Lapland are no areas of the map’s set; Spain, Italy and Norway are named only as where a span of countries begins and ends (“from … to …”), and the map gives them no mark of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Scotland, Wales and Ireland are each filled whole for the words of a book of 1873, though the book has the bird there mostly on rocky rivers. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat1",
+     "habitat3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "England, Scotland, Wales and Ireland are filled from a book of 1873; Europe and Central Asia, each whole, for two names in a sentence of Wikipedia’s, which the first line below rests on too. Europe whole is more than the book says: of the Continent it speaks only of the mountainous countries. The Middle East and the Indian subcontinent are not drawn: the map has no area of either name.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "nd3",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is in four parts of the world: Europe, Central Asia, the Middle East and the Indian subcontinent.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book finds it mostly on rocky rivers, in Wales and in such places throughout England, Scotland and Ireland; sometimes also on small streams and rivers in less rocky parts of England.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "On the Continent, the book says, every mountainous country has it, from Spain and Italy to Norway and Lapland.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Norway counts it as its national bird.",
+      "on": [
+       "wp:Dippers_and_humans/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "A dipper ringed in Finland holds the record for age: ringing data show that it reached 10 years 7 months.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life2",
+      "say": "A dipper first breeds when it is one year old.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Chicks that hardly have feathers yet already dive: when disturbed, they tumble into the water at once and go under.",
+      "on": [
+       "wp:Breeding/p1/s19"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The earliest detailed description of this bird dates from about 1183. Gerald of Wales wrote it in a book about his travels through Ireland: he described the dipper accurately, but called it a strange sort of common kingfisher.",
+      "on": [
+       "wp:Dippers_and_humans/p1/s1",
+       "wp:Dippers_and_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Fish that hunt, brown trout for example, may prey on dippers. For this species just one case is on record.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name comes from its sudden dips on the rocks, not from diving, though it dives too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Other names for it: European dipper, or simply dipper.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book heads its account “Cinclus aquaticus” and calls the bird the Water-Ouzel or Dipper.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758 as Sturnus cinclus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Cinclus comes from kinklos, an Ancient Greek word for small birds that wag their tails and live near water.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1873 book finds it very interesting to watch: the bird walks down a stone into the water, comes up again perhaps several yards downstream, flies back to where it started and does the same the next minute, with its cheerful warbling song in between.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the first line of the lead tells the walk into the water already; left out for length"
+  },
+  {
+   "say": "An 1873 book calls the flight straight, low and rapid, much like a kingfisher’s, and says the bird is like the kingfisher in its solitary habits too.",
+   "on": [
+    "habits3"
+   ],
+   "why": "the kingfisher stands on the page three times already (the streams, the display flight, Gerald’s mistake); left out for length"
+  },
+  {
+   "say": "A young bird is greyish brown, without the chestnut band.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page stood at 60 statements; the look keeps to the grown bird"
+  },
+  {
+   "say": "Its several subspecies differ mostly in colour, above all in the band across the breast; 14 are listed, one of them extinct.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the word subspecies would need explaining to a child of ten, and the article names them only in a list"
+  },
+  {
+   "say": "Head brown, back slate-grey with black mottling, wings and tail brown; bill almost black, legs and eyes brown.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ],
+   "why": "the head and back are said of the adults of two named subspecies only; the look keeps to the white throat and the band"
+  },
+  {
+   "say": "In winter, dippers differ a good deal in what they do, apparently one bird from the next.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s1"
+   ],
+   "why": "left out for length; the line on frozen streams says the main thing"
+  },
+  {
+   "say": "On banks and rocks it walks and runs about too, looking for small land animals without backbones.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ],
+   "why": "left out for length; the food under water is the bird’s own"
+  },
+  {
+   "say": "Dippers pair with one mate and defend a territory.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "For Ireland and the United Kingdom the record age is 8 years 9 months: a bird ringed in County Laois, Ireland, and found again there.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "a second record of the same kind; the page keeps the greater one"
+  },
+  {
+   "say": "In the 1180s, by Gerald’s account, Ireland had no true kingfishers; they were widespread there when the 18th century came.",
+   "on": [
+    "wp:Dippers_and_humans/p1/s3"
+   ],
+   "why": "about another bird; the fun fact ends on the dipper taken for a kingfisher"
+  },
+  {
+   "say": "Its genus today, Cinclus, was set up in 1797 by Moritz Balthasar Borkhausen, a naturalist from Germany.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the word genus would need explaining; Its names has four tiles"
+  },
+  {
+   "say": "A genetic study found its closest relative to be the brown dipper, the other dipper of Europe and Asia.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "Its names has four tiles, and the fact is about the family tree more than the bird"
+  },
+  {
+   "say": "An 1873 book describes a nest taken from a shelf of rock that overhung a stream: domed, of green moss felted firmly together, lined thickly with grasses and, inside those, dead oak and other leaves.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line names the same build and more; Nesting has its four tiles"
+  },
+  {
+   "say": "An 1873 book: until they leave the nest, the young have the fleshy sides of the mouth widened more than is seen in other birds.",
+   "on": [
+    "nest5"
+   ],
+   "why": "an old writer’s comparison, hard to picture without the bird in the hand"
+  },
+  {
+   "say": "An 1873 book has it go back to its breeding places as spring comes and begin building in April.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the book writes of Britain and the article names no month; left out for length"
+  },
+  {
+   "say": "An 1873 book gives an egg as one inch and an eighth long and three-quarters of an inch broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s measure in millimetres stands in the line on the eggs; the book’s is in inches and a little larger (see the doubts)"
+  },
+  {
+   "say": "By calculation an egg weighs 4.6 g.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "a reckoned figure, not a weighed one; the line on the eggs is full"
+  },
+  {
+   "say": "The mother broods the chicks for their first 12 to 13 days, and for 9 days both parents carry their droppings away.",
+   "on": [
+    "wp:Breeding/p1/s14",
+    "wp:Breeding/p1/s15"
+   ],
+   "why": "details of the nest’s days; three figures of the brood stand already"
+  },
+  {
+   "say": "Where the female has begun a second clutch, the male alone feeds the fledged young.",
+   "on": [
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The dive: the 1873 book takes it that the bird keeps itself at the bottom and asks how a bird lighter than water can; the article says it cannot walk on the bottom and gets along under water by swimming with its wings. The lead tells the article’s account first and the book’s question as the book’s.",
+  "The length is the article’s (about 18 cm); the book gives no measure of the bird. The wingspan is Wikidata’s 28 cm (its source is the British Trust for Ornithology’s BirdFacts page); the article has none, and the card prints 28 too.",
+  "Days on the eggs: the article has the eggs hatch after about 16 days, Wikidata gives 17 days (source: British Trust for Ornithology). The article’s figure stands on the face, Wikidata’s behind its “i”.",
+  "The clutch: the article gives one to eight with four or five as the usual number, the book four or five as usual; they agree, and both are shown. Wikidata’s “litter size” of 4.5 is no whole number and is not shown.",
+  "The egg’s size: the article gives 26 mm by 18.7 mm; the book one inch and an eighth by three-quarters of an inch, about 28.6 mm by 19 mm, a little larger. The article’s stands in the line; the book’s is a measure in words (no number of the proved data) and stays among the candidates.",
+  "The egg’s colour: the article says glossy white; the book says a pinky flesh colour before the egg is blown and pure white after. Both are shown, the book’s as the book’s; the page cannot explain “blown” from its sources.",
+  "Weight: no source in hand gives the weight of a grown bird. The article’s only weight is an egg’s, by calculation; a note of the kind “weight” cannot say that (the generator finds the egg’s weight in the article and would ask for “Not shown”), so it is said here.",
+  "The look: the article says of the adults of two named subspecies that the head is brown and the back slate-grey, then gives the white throat and the chestnut band without naming a subspecies, and says of a third, C. c. cinclus, that its belly band is black. The page tells the white and the chestnut band as that sentence does and names no subspecies.",
+  "The name: the article has the name come from the bird’s dips and not from its diving. The card’s fact line says much the same; of the card only the nest is shown.",
+  "The food: the book’s writer only suspects what the bird mainly eats and rejects the fishermen’s charge about fish eggs; the article counts fish among its food. Each is told as its source has it.",
+  "The map, Europe: the article’s opening sentence names Europe as a whole among four regions, and the continent is filled whole for that name (clause “named”; the ruling for a source that names Europe as a whole). The book says less: on the Continent only countries of a mountainous character. The line under the map says so. The set’s Europe takes in Iceland, the Faroe Islands, Jan Mayen, Svalbard and Russia west of the Urals; no source in hand names any of them for the bird. The other reading (Europe filled only in the lands the book names) was not drawn; it is put to the builder as a decision. A sentence under the map that named Iceland and the Faroe Islands as lying inside the fill was doubted in round 601 by a second reader, who is not shown what the area holds; it was taken out, and a request says so.",
+  "The map, the book’s lands: England, Scotland and Ireland are one place for one row of the book’s words, Wales another; all four are “Lives” and lie inside the filled Europe, so they change nothing in the picture and stand in the legend as the book’s. The book’s Ireland of 1873 is the whole island; the area of that name is today’s Ireland, and Northern Ireland is filled with Europe, not for the book. Dartmoor, Derbyshire, Cumberland, Westmoreland and Yorkshire are no areas of the set. Spain, Italy, Norway and Lapland are given as the two ends of a span of countries (“from … to …”), which the guide does not fill; the first three lie inside the filled Europe, and a book’s fill of them could not stand beside it (the generator refuses a sentence’s fill that paints over the whole of a book’s).",
+  "The map, Asia: Central Asia is an area of the set (five lands) and is filled whole for the article’s name, though the bird is tied to fast streams. The Middle East and the Indian subcontinent are no areas of the set, and the sentence names no land of theirs: not drawn, and said under the map. Finland (where the oldest bird was ringed), Ireland and the United Kingdom (the ringing record) and Norway (the national bird) are named in passing, in sentences about something else; all lie inside the filled Europe.",
+  "The status is Wikidata’s Least Concern, of the Red List’s edition 2021.3. The article has no sentence on a status, on a threat or on the bird’s numbers; the one danger it names is a fish that may eat a dipper, told as a fun fact. The Conservation part therefore has the status and two lines on age.",
+  "Not used from Wikidata: three statements “endemic to” (Lachen, Shingba Rhododendron Sanctuary, Sela Pass), whose only references are addresses of eBird, a site of the Cornell Lab that this site links and never copies, and which cannot be true of a bird of two continents; the range map image (no source of its own, and a page reads nothing from a map of someone else’s); “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Cornell’s works: no sentence of the article is set in quotation marks as a quotation of Birds of the World, eBird or All About Birds; the article’s one pair of quotation marks stands round a single word. No sentence was left unused for that reason.",
+  "The food pictures: a maggot under the article’s “insect larvae” and a flying beetle under “beetles” are pairs a reader of pictures has held (fits; stand-in). The shrimp under “amphipod shrimp” is a new pair, not yet read. The build holds no picture of a fish or a mollusc; both are said in the first line of Food.",
+  "The block of Wikipedia’s words is the display call written out; the usual call, zil, stands in the line on the flight."
+ ],
+ "status_read": []
+}

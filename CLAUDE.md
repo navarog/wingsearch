@@ -4907,6 +4907,7 @@ With 630 birds the list is about a twentieth longer again (12 Dec 2026), by the 
 With 655 birds it is about a fiftieth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 665 birds it is less than a hundredth longer again (13 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 With 684 birds it is about a sixty-fifth longer again (14 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
+With 689 birds it is less than a four-hundredth longer again (14 Dec 2026), nearly all of that tests of `e2e/bird-side.spec.ts`: no times were laid on its cut, and no run of the workflow has timed it.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -4951,6 +4952,7 @@ and no run of the workflow has timed the job with 630.
 With 655 birds one machine took 16 minutes over the file on 13 Dec 2026, and no run of the workflow has timed the job with 655.
 With 665 birds one machine took 22 minutes over the file on 13 Dec 2026, and 16 before the tools' tests for three more kinds of page came; no run of the workflow has timed the job with 665.
 With 684 birds one machine took 21 minutes over the file on 14 Dec 2026, and no run of the workflow has timed the job with 684.
+With 689 birds one machine took 22 minutes over the file on 14 Dec 2026, and no run of the workflow has timed the job with 689.
 **A push to master runs no browser test.**
 The job of the shards has `if: github.event_name != 'push'`,
 so a push skips it,
@@ -8632,7 +8634,7 @@ as a Range titled "Where it lives" tells the habitat,
 and then shows no line.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 667 of the birds that have the part have one.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 672 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -8795,8 +8797,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 684 birds it is 30.0 kB,
-  and the first load is 0.8 kB more than it was at 665 birds (0.2 kB gzipped),
+  at 689 birds it is 30.3 kB,
+  and the first load is 0.2 kB more than it was at 684 birds (0.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
   A bird's own file (16 to 133 kB, 3 to 21 kB gzipped) is fetched when its page opens,
@@ -8890,7 +8892,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   The box behind the conservation status on the Baird's Sparrow's page and on the Neotropic Cormorant's is of that kind (49 and 51px).
   A third kind is the box of a passage of a book that runs over two pages of its scan:
   the line under the passage that leads to the two pages does not break,
-  and the box scrolls sideways by 85px at 390px (one box of the Emu's page, two of the Twite's, one of the Green Pheasant's, one of the Common Little Bittern's).
+  and the box scrolls sideways by 85px at 390px (one box of the Emu's page, two of the Twite's, one of the Green Pheasant's, one of the Common Little Bittern's, one of the European Goldfinch's).
   That is the pages' own style,
   so it is not mended on the site:
   `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
@@ -9020,7 +9022,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 684 birds of 14 December 2026,
+  For all 689 birds of 14 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
   9 to 26 kB;
@@ -9030,7 +9032,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and 9 kB on the one page that has no map and no picture.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 684 birds as with 665: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 689 birds as with 684: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -9338,13 +9340,13 @@ On the English site nothing is different: the part's files are the same byte for
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
 **727 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
-667 of them are birds that have the part "The bird":
-the page of 665 has the frame in the Range section,
+672 of them are birds that have the part "The bird":
+the page of 670 has the frame in the Range section,
 with the sightings first and the range map one press away,
 and two,
 whose Range draws no map,
 end their part with the map alone.
-The other 60 have no part, and their page ends with the map alone.
+The other 55 have no part, and their page ends with the map alone.
 20 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, and 2 are a race of a species.
 17 of the 20 have the part: 16 show their range map alone, as before, and one shows no map; the pages of the other 3 are what they were.
 The maps were 724 until 12 December 2026, when three own names that had waited were settled and joined (below).
@@ -9585,7 +9587,7 @@ Each look was made by a language model from the run's pictures and tables; no pe
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 684 birds is 10.6 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 689 birds is 10.7 kB gzipped.
   With the 727 birds it names it is 31.9 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

@@ -292,7 +292,7 @@
     {
      "line": {
       "id": "nestl",
-      "say": "Both sexes build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
+      "say": "Male and female both build the nest, the female more often, from mud pellets carried in the beak. It is lined with feathers, grasses, algae or other soft stuff.",
       "on": [
        "wp:Breeding/p5/s3",
        "wp:Breeding/p5/s4"

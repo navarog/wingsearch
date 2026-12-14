@@ -1,0 +1,791 @@
+{
+ "bird": "Thamnophilus doliatus",
+ "slug": "barred-antshrike",
+ "name": "Barred Antshrike",
+ "sources": {
+  "wikipedia": "Barred_antshrike",
+  "wikidata": "Q863581"
+ },
+ "why": [
+  "The bird is named for its bars, in English and in its scientific name, and the article is fullest on the plumage of the male and of the female: so the lead is the bars, with the very different female beside him.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled only for lands that sentences name, each with its clause; the heights at which it lives stand on one ruler, land by land, and the one block of Wikipedia’s words is the song written out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Black bars, white bars",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Black and white bars, by turns, cover a grown male almost all over. So it is in T. d. doliatus, the subspecies named like the species.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The bird has 12 subspecies; the others differ from that one and from each other.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "On his upper side the black bars are the broad ones; underneath, the white bars are broader.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A grown female looks very different. Her crest and upper side are cinnamon-rufous; below she is buff with an ochre tint.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A young male has bars as well, but in black and a light yellowish brown.",
+      "on": [
+       "wp:Description/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "15–18.5",
+        "unit": "cm",
+        "as": "15 to 18.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "24–32",
+        "unit": "g",
+        "as": "24 to 32 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female both carry a bushy crest. In the subspecies T. d. doliatus a grown male’s crest is black, and its middle feathers are white at the base.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird’s iris is pale yellow. The upper half of its bill is black and the lower half bluish grey; legs and feet are lead-grey.",
+      "on": [
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Like every bird of its genus it has a stout bill with a hook, as true shrikes have.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Everywhere it prefers thick undergrowth to the higher parts of its habitat, and it keeps away from the inside of full-grown forest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In much of Peru, and from Mexico to the north of South America, it lives in scrub, in riverside thickets, along the edges of dry woods and of regrown forest, and even in gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "River islands are where it often turns up in eastern Colombia. In Ecuador, the north of Peru and a large part of Brazil’s Amazonia it lives almost only on them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Venezuela",
+        "stat": {
+         "id": "alt-ven",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "reaches 2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s9"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Mexico to Colombia, up to",
+        "stat": {
+         "id": "alt-mex",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s8"
+         ]
+        }
+       },
+       {
+        "label": "Ecuador, only below",
+        "other": true,
+        "stat": {
+         "id": "alt-ecu",
+         "fig": "250",
+         "unit": "m",
+         "as": "below 250 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s10"
+         ]
+        }
+       }
+      ],
+      "note": "The greatest height above the sea at which it is found, land by land. In Ecuador it lives only below its figure."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, its main food."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet is very mixed. Above all it eats insects of many kinds, grown ones and larvae. Seeds, fruit, small lizards and arthropods other than insects make up a good share as well.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It usually picks prey off trunks, branches, stems and leaves with a quick stabbing move.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It typically looks for food in pairs that keep close together among thick leaves, between the ground and about 3 m up; but it will go up to 10 m high.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It hops. Helped by its wings, it jumps from the ground upwards and from one branch to the next; it climbs vines and branches too.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s8",
+        "from": "usual clutch size is two eggs"
+       },
+       "whose": "From Trinidad there are reports of three."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is an open cup, tightly woven but thin in the wall, made of twigs, grasses, vines and fibres from plants and fungi.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Usually it hangs by its rim in the fork of a branch, as much as 10 m above the ground; how high seems to differ from region to region.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are warmed by both parents during the day, but at night by the female alone.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In one study in Costa Rica the eggs were sat on for 13 days, counted from the second egg.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Male and female both build the nest, and father and mother both keep the nestlings warm and bring them food.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "Studies in other countries found that the young were fledged 10 to 13 days after they hatched.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Each bird keeps to one mate, and a pair defends its territory with vigour all year round.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Male and female both sing. A singer leans forward in a bow with its neck stretched, and its tail pumps up and down.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A male raises his crest; in the subspecies whose crest feathers are white at the base, that white then shows.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song has not been studied much across its range. The general pattern: a long run of loud notes, chuckling or cackling, that quickly climb and grow stronger, then go down and end on one emphatic last note.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "MEX",
+      "TTO",
+      "sub-central-america"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico, every country in Central America, Trinidad and Tobago"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s8",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s9",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p2/s10",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p2/s9",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p2/s6",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p2/s7",
+      "from": "southern Bolivia"
+     }
+    },
+    {
+     "area": [
+      "PRY",
+      "ARG"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p2/s7",
+      "from": "Paraguay, and Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Bolivia is filled whole, though its sentence speaks only of that land’s south. Paraguay and Argentina, which the same sentence names after it, are filled too.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s7",
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p2/s8",
+     "wp:Distribution_and_habitat/p2/s9",
+     "wp:Distribution_and_habitat/p2/s10",
+     "wp:Distribution_and_habitat/p2/s6"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s that give a land by its name. On the South American mainland that is eight countries. The first line below takes in the other countries there too, all but Chile and Uruguay; these others are not filled. Bolivia is filled whole for a sentence about its south. Texas, with its single record, is not filled.",
+    "of": [
+     "mapw1",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "rng1",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Home is Mexico, Trinidad and Tobago, each country of Central America, and the South American mainland, where only Uruguay and Chile lack it.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Wherever it lives, it stays the whole year.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Southern Texas has a single accepted record of the bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "At least 50 million grown birds are estimated to be alive, and that number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extremely large, and nobody has pointed to a threat that presses right now.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Yet words quoted in the article call the loss of forest, and habitat destroyed or broken into pieces, one of the biggest challenges to its survival.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Besides scrub and forest edge, it lives in large numbers in the dry forest of the American tropics: of all habitats in the tropics, arguably the one most under threat.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nearly all its subspecies seem to give a call like a crow’s. What that call is for, nobody knows.",
+      "on": [
+       "wp:Vocalization/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "When army ants swarm, it eats prey that is fleeing from them.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In each of the twelve months these birds are breeding somewhere: the season differs a great deal from one part of their large range to another.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, described the bird in 1764. He named it Lanius doliatus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Doliatus is Neo-Latin for “barred”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is a passerine, placed among the “typical antbirds”: subfamily Thamnophilinae, family Thamnophilidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male’s chin, throat and face carry thin streaks of white and black.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a detail of the male’s head; the lead and Size and look already hold his bars and his crest"
+  },
+  {
+   "say": "A female has streaks on the sides of her neck and head.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the sentence can be read two ways (which colours go together); left out"
+  },
+  {
+   "say": "Three subspecies live otherwise than the rest: one in leaf-shedding forest on Coiba Island, one in full-grown damp forest on Tobago, one mostly in the caatinga and restinga of Brazil’s east.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "three names of subspecies and two habitat words of Brazil that a child of ten does not know; left out for length"
+  },
+  {
+   "say": "Brazil’s birds also live beside rivers on the “mainland”.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ],
+   "why": "cut when the page passed 60 statements; the sentence stands behind Brazil on the map"
+  },
+  {
+   "say": "In Peru it lives up to 1,400 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ],
+   "why": "a fourth row of the ruler, cut when the page passed 60 statements and to keep Wikipedia’s words few"
+  },
+  {
+   "say": "Birds of its genus are rather large ones for the antbird family.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "said of the genus, not of this bird; cut for length"
+  },
+  {
+   "say": "In a study in Costa Rica the two eggs came a day apart.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "one study’s detail; the same sentence already gives the days on the eggs"
+  },
+  {
+   "say": "It almost never joins flocks in which several species feed together.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "a thing it does not do; cut for length"
+  },
+  {
+   "say": "Trinidad and Tobago’s birds apparently breed in any season.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the fun fact on the twelve months says the larger thing"
+  },
+  {
+   "say": "A proposal to make capistratus, one of the subspecies, a species did not hold; and the bird now called Chapman’s antshrike was for a while counted among the subspecies.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ],
+   "why": "the sorting of subspecies is not what a child would ask first; cut when the page passed 60 statements"
+  },
+  {
+   "say": "In Bolivia’s south, Paraguay and Argentina it lives in savanna too.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "Habitat has its four tiles; the sentence stands behind three places of the map"
+  },
+  {
+   "say": "In Venezuela most records are from below 1,250 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ],
+   "why": "the ruler shows the greatest height of each land; a fifth figure of Venezuela would crowd it"
+  },
+  {
+   "say": "One study measured how large a pair’s territory was.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the sentence gives an area in a measure of length, with acres in brackets beside it: the unit cannot be right as written, so the figure is not shown"
+  },
+  {
+   "say": "Fruit under a picture of a cherry.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "no reader of pictures has held the cherry against that word yet, and a second reader would not pass a note that names the picture; fruit is said in the first line of Food"
+  },
+  {
+   "say": "Writers for Peru and for Ecuador spell the song in other ways.",
+   "on": [
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s6"
+   ],
+   "why": "a page shows one block of Wikipedia’s words"
+  },
+  {
+   "say": "Other calls are growls and nasal notes.",
+   "on": [
+    "wp:Vocalization/p2/s2"
+   ],
+   "why": "a list of calls in quotation marks; the call like a crow’s is the one a child would repeat"
+  },
+  {
+   "say": "The place its first specimen is tied to was later fixed as Surinam.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "a term of naming that needs explaining; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Barred antshrike”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q863581, revision 2569287160: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The look described is that of one subspecies: the article says the male’s bars of T. d. doliatus and gives the other eleven in a list, which this page does not cite. The first line names the subspecies, and the line under it says that the others differ.",
+  "The female’s colours keep the article’s word cinnamon-rufous; its second colour word is said as buff with an ochre tint.",
+  "Wikidata’s “litter size” of 1.7 is no whole number and is not shown. Its 14 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the article has 13 days, from one study in Costa Rica, counted from the second egg. The clutch and the days are the article’s.",
+  "The threats: one sentence of the article says that no threat of the moment is known; the two after it, a quotation, call the loss and breaking up of forest one of the biggest challenges. The page shows both, each with its sentence, and says that the second is quoted.",
+  "The territory: the article gives its size in a measure of length with acres beside it. Not shown.",
+  "The article spells the word for keeping one mate in a way of its own; the page says the fact.",
+  "The opening sentence can be read so that the “typical antbirds” are the subfamily or the family; the line of Its names keeps both names beside the words.",
+  "“Southern” before Bolivia, Paraguay and Argentina is read as said of Bolivia alone, as the comma has it.",
+  "The card prints a wingspan of 26 cm; no other source in hand has one, and a page shows only the card’s nest. The card’s nest is a bowl; the article’s is an open cup hung by its rim.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status and no year.",
+  "The map rests on sentences alone. Filled, each whole: Mexico, Central America (the set’s region of that name) and Trinidad and Tobago for the opening sentence; Colombia, Venezuela, Ecuador, Peru, Brazil, Paraguay and Argentina for sentences of the part on habitat that give the land’s name alone (clause: named); Bolivia for a sentence about its south (clause: part; the set has no southern Bolivia). That is more than the six areas the guide speaks of: the bird lives in some twenty countries, and the rulings of 6 and 7 Dec 2026 fill a land that a sentence names only as a land.",
+  "Not filled: the countries of the South American mainland that the opening sentence takes in without their names (it names only the two where the bird is missing, Chile and Uruguay); Texas (one accepted record: a hedge); Surinam (named as the place tied to the first specimen, not as a place of the bird today); Coiba Island (no area of the set); Brazilian Amazonia (a region, not the state of the set). Parts named of Colombia, Peru and Brazil (east, north) are no areas of the set, and other sentences name these lands alone. Trinidad and Tobago is filled as the country: its two islands, which sentences also name one by one, are together the country.",
+  "Ecuador is filled as the whole land, as the guide says for a land outside Europe, and so its far islands are coloured with it though no sentence speaks of them; the set has a main part of Ecuador, and the ruling of 7 Dec 2026 on main parts is for lands of Europe.",
+  "The food pictures: a beetle stands in for insects and a sack of grain shows seeds; a reader of pictures held both pairs before. Small lizards have no picture in the build, and fruit has none that was read against the word: both are said in a line.",
+  "The clutch stands in the article’s own words: the bare figure loses the word “usual”, which the generator does not take as a hedge of a figure, and a second reader read the bare figure false (round 601). The days on the eggs are said in a line for the same reason: one study, counted from the second egg.",
+  "The song: one sentence gives its general pattern, three more write it out, each after other writers and for another region. The page says the pattern in a line and shows the first of the three in the block; the words over the block do not call it a song, because the block’s own sentence does not."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

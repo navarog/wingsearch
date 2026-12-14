@@ -271,7 +271,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "Male and female both sit on the eggs, but the female does more of it. For about twenty days the chicks are fed by both parents; then they fledge.",
+   "line": "Male and female both sit on the eggs, but the female does more of it. For about twenty days the chicks are […]; then they fledge.",
    "key_sha256": "9920c414ecd3cb3c20bcd02ab5188872e4cde6774f3602b1e4f71679cd9e9138",
    "note": "The grounds say \"Both sexes are […]\" and \"Both parents feed […].\" The line keeps the hedge \"about\".",
    "rests_on": [
@@ -1011,6 +1011,20 @@
    "note": "The sentence says \"J. t. himalayana […]\" with no hedge. A subspecies of the bird breeding there is still the bird breeding there, so it carries the Breeds fill.",
    "rests_on": [
     "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Jynx torquilla",
+   "fact": "care1",
+   "kind": "say",
+   "round": "13001",
+   "verdict": "true",
+   "line": "Male and female both sit on the eggs, but the female does more of it. For about twenty days both parents bring the chicks food; then they fledge.",
+   "key_sha256": "91f9fefc88c99436f4af25dc1b5e84ab9a415a0592ea6ecbf697817941874829",
+   "note": "\"Both sexes are […]\" carries the first sentence, and \"Both parents feed […]\" carries the second, with its hedge \"about\" kept. Leaving out the twelve days of incubation is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
    ]
   }
  ]
