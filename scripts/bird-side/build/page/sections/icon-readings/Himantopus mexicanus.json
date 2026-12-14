@@ -1,0 +1,14 @@
+{
+ "bird": "Himantopus mexicanus",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled: pointed head with a round eye, long feelers swept back over the head, banded (segmented) body, a few small legs under the belly, a two-lobed tail fan (could also be: a crayfish or small lobster (less likely: it has no claws); shrimp or prawn is much likelier)",
+   "verdict": "fits",
+   "note": "The picture is plainly a shrimp seen from the side (curled banded body, feelers, small legs, tail fan, no claws), which is exactly the thing the word names.",
+   "round": "16013"
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "bird": "Eumyias thalassinus",
+ "slug": "verditer-flycatcher",
+ "name": "Verditer Flycatcher",
+ "sources": {
+  "wikipedia": "Verditer_flycatcher",
+  "wikidata": "Q1591254"
+ },
+ "why": [
+  "The sources agree on one thing, the colour: the article has the bird named for its blue, and the 1831 book speaks of a lively verditer blue that turns to tints of green as the light changes. So the lead is the blue.",
+  "The article has seven sentences and the book five short passages: each sentence of the article is told in one line, each thing the book says once, and nothing is spread out to make the page longer. There is no picture (the packet names no figure of the book) and no part on nesting (no source in hand tells of eggs or of a nest); food and behaviour stand as one part; the one figure, Wikidata’s weight, is drawn as a bar; the map is the book’s India; Southeast Asia, which a sentence of Wikipedia’s names, is not filled."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its blue",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The bird owes its name to its colour: a blue all of its own, the shade of copper sulphate.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A grown male is an intense blue all over his body, except in two places: a black patch at the eye and a grey vent.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1831 book calls the colour a lively verditer blue, above and below, that changes in different lights to various tints of green.",
+      "on": [
+       "looks1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1831 book found its colouring something new among flycatchers: in between those of the East, which wear brilliant scarlet, and the quieter, plainer ones of the writers’ own northern lands.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult’s weight",
+        "stat": {
+         "id": "weight",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The weight is Wikidata’s figure."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown females are a lighter blue, and so are birds that are not yet quite adult.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1831 book adds that the female is rather smaller than the male and much like him, but less brilliant in colour and without the black mark between bill and eye.",
+      "on": [
+       "female1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "By the 1831 book, the bill and the legs are black, and so are the under webs of the quill feathers and the space between the eye and the base of the bill.",
+      "on": [
+       "looks1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1831 book says its food is well known: the softer-winged insects. Where the birds settle, the book thinks, is most probably decided by how plentiful food is.",
+      "on": [
+       "spread1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "What makes it interesting among flycatchers: it looks for food above the level of the canopy, and it perches on electric wires or on exposed branches at the top of a tree.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In 1831 a book said that little was known of its habits and manners.",
+      "on": [
+       "spread1"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "behaviour"
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-INX",
+       "su-INL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "spread1",
+       "from": "in collections from other parts of India",
+       "to": "in collections from other parts of India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "spread1",
+       "from": "found in the Dukhun",
+       "to": "found in the Dukhun"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "spread1",
+       "from": "in the range of the Himalaya mountains",
+       "to": "in the range of the Himalaya mountains"
+      },
+      "why": "a range of mountains, which the map does not fill"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled as its main part and Lakshadweep, though the book speaks only of parts of India. The Dukhun and the Himalaya mountains, which the book names, are not drawn of their own.",
+    "on": [
+     "spread1"
+    ]
+   },
+   "map_note": {
+    "text": "The main part of India and Lakshadweep are filled, from a book of 1831; the Andaman Islands and the Nicobar Islands are not. Nothing is filled for Southeast Asia or for Sumatra, which the first line below names: the map shows less than that line says. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in the Himalayas, runs across Southeast Asia and ends at Sumatra.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1831 book says it appears to be found in the Dukhun as well as in the Himalaya mountains, and there, the book says, doubtless at the more temperate heights.",
+      "on": [
+       "spread1"
+      ]
+     }
+    }
+   ],
+   "with": [
+    "habitat"
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1831 book calls it extensively spread: its writers had seen it in collections that came from other parts of India.",
+      "on": [
+       "spread1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Eumyias thalassinus, and it is counted among the Old World flycatchers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was once counted in the genus Muscicapa. The suggestion has been made that the Niltava flycatchers are closer to it.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3",
+      "say": "An 1831 book heads its account “Muscicapa melanops”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The dark patch sits between the eyes, over the base of the bill.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the male’s line already has a black patch at the eye, and the 1831 book’s line says where the black lies; a third telling would add nothing"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Verditer flycatcher”, the revision of 4 August 2026: none of its seven sentences gives one. Wikidata, item Q1591254, revision 2558477010: the statements in hand are a status and a weight. Gould, 1831: the five passages in hand give no measure."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs are in a clutch.",
+   "looked": "Wikipedia, “Verditer flycatcher”, the revision of 4 August 2026: none of its seven sentences speaks of eggs or of a nest. Wikidata, item Q1591254, revision 2558477010: the statements in hand are a status and a weight. Gould, 1831: the five passages in hand say nothing of eggs or of a nest."
+  }
+ ],
+ "doubts": [
+  "The page is thin because its sources are: seven sentences of the article and five passages of one book. Each sentence of the article is told in one line; the book’s one long sentence on spread, heights and food is told in four lines, one for each thing it says (how little was known, how widely the bird is spread, where it was found, what it eats). No line was split to reach the count a page needs.",
+  "The weight is Wikidata’s alone (18.1 gram, marked as an adult’s weight; its source is the Handbook of the Birds of India and Pakistan). The article gives no figure of any kind.",
+  "The card prints a wingspan of 26 cm and the nest type “cavity”. A page shows only the card’s nest, and only in a part on nesting; no source in hand tells of eggs or of a nest, so there is no such part and the card is not shown.",
+  "The black mark: the article puts the dark patch between the two eyes and over the bill’s base; the 1831 book puts the black between the eye and the base of the bill, and says the female lacks it. Each is told as its source has it.",
+  "The female: the article calls females and birds short of adult lighter blue; the 1831 book calls the female less brilliant and rather smaller. They agree; both are shown, the book’s under the article’s.",
+  "The name: the book’s heading is Muscicapa melanops, which the data file takes as the name under which the book figures and describes this bird. The article says only that the bird once stood in Muscicapa; it does not give the older species name.",
+  "The food: no picture stands under it. The build has no picture of a soft-winged insect, and a beetle, the stand-in read for “insects”, has hard wing cases; the food is said in a line.",
+  "The map, India: filled for the book’s words on collections from other parts of India. By the rule of names the land would be filled whole; it is drawn as its main part and Lakshadweep, because the region filled for Southeast Asia holds India’s Andaman and Nicobar Islands and the checker refuses two fills that overlap. The Dukhun (no area of the set) and the Himalaya mountains (a range) are listed as named in the book, not drawn.",
+  "The map, Southeast Asia: an open case. The sentence has the range run across the region and end at Sumatra, which lies inside it. Filled whole as the set’s area of nearly that name, the region would take in lands beyond Sumatra. It can also be read as a region named with an end, of the kind of the ruled words on Asia and the Himalayas, which are not drawn. So the region is not filled, and the line under the map says so. Sumatra has no fill of its own: the set has it only as provinces of Indonesia.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; no sentence of the article speaks of a status.",
+  "The word “vent” and the word “canopy” are the article’s; the page keeps them and cannot explain them from its sources.",
+  "The habitat: the sources in hand give one thing of it, the 1831 book’s guess that in the Himalaya the bird is found at the more temperate heights, and the Range’s second line tells it. So the Range is titled “Where it lives” and carries the habitat, and the page shows no line saying that the habitat is not written. Where the bird feeds and perches (over the canopy, on wires, on bare tree tops) stays under food and behaviour, as a thing it does; it could also be read as a word on its habitat.",
+  "A second reading (10 Dec 2026) doubted the fill of the map’s region South-Eastern Asia for the words “Southeast Asia” of a sentence that ends the range at Sumatra. The fill is taken out and the line under the map says so. Whether a region named between two ends of a range is filled whole stays an open case."
+ ],
+ "status_read": []
+}

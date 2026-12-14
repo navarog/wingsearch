@@ -976,7 +976,9 @@ class TheSources(unittest.TestCase):
                 none = [f for f in b.facts if f['kind'] == 'none' and f.get('what') == 'status']
                 self.assertEqual((len(status), len(none)), (0, 1), '%s: the item has no status with a reference; the page says so once and shows none' % b.slug)
                 self.assertEqual((none[0]['shown'], none[0]['part']), (sections.NO_STATUS, 'conservation'), b.slug)
-                self.assertIn(none[0]['looked'], [sections.NO_STATUS_LOOKED['bare' if best else 'none'] % (wd['item'], b.wd_day(wd))], b.slug)
+                # which of the three it is, read in the item's own bytes: a statement that names no source; statements that are each of the rank “deprecated”; none
+                how = 'bare' if best else 'deprecated' if entity['claims'].get('P141') else 'none'
+                self.assertIn(none[0]['looked'], [sections.NO_STATUS_LOOKED[how] % (wd['item'], b.wd_day(wd))], b.slug)
                 tile = re.search(r'<div class="sx-tile sx-status" data-status="none">.*?</div>', page, re.S)
                 self.assertIsNotNone(tile, '%s: no tile that says no status was found' % b.slug)
                 self.assertIn('data-fact="%s">%s</span>' % (none[0]['id'], html.escape(sections.NO_STATUS)), tile.group(0), b.slug)
