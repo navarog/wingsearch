@@ -1817,6 +1817,10 @@ Of the 90, 18 are in the pack with the scene left out (`"state": "in"`, with the
   toward the scene, a scene of the bird's own colours right behind it. Each row says what was seen.
 <!-- /scenes -->
 
+`test/plates.test.mjs` holds the sentence between those two marks to the list: its first number to the
+search's rows, its three counts to the rows by their `state` and to that sum, and each line under it
+to the rows that are not shown for its reason, by the words such a row begins with.
+
 **A plate can join the list** (answered on 11 December 2026). The 90 rows are the search's, of 89
 leaves. A plate whose painted scene the cutter leaves out and whose leaf the search did not list
 gets a row of its own: its card, its bird, its `leaf` (the address of the record's `scan.page`),

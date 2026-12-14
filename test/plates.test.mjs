@@ -3502,6 +3502,86 @@ test('every painted scene of the books has its state, and the ones that were bro
     }
 })
 
+// The guide's own sentence of what became of the painted scenes (scripts/plates/README.md, between the marks
+// "<!-- scenes -->" and "<!-- /scenes -->") counts the search's rows of the list: three numbers by a row's state,
+// whose sum is the number of those rows, the sentence's own first number; and under it a line for each kind of row
+// that is not shown, by the reason the row begins with, whose numbers add up to the rows that are skipped. The project
+// notes' sentence of the same counts is held by the test of the pack's numbers, whose pattern fits the notes' words
+// alone. This sentence had no test, and a merge whose two sides had both moved its first count left it wrong.
+const SCENES_SAID = new RegExp('^Of the (\\d+), (\\d+) (?:is|are) in the pack with the scene left out \\(`"state": "in"`[^()]*\\), '
+    + '(\\d+) (?:was|were) cut with the scene left out and (?:is|are) not in the pack yet \\(`"state": "waits"`\\), and '
+    + '(\\d+) (?:is|are) not shown \\(`"state": "skipped"`[^()]*\\):')
+// The lines under the sentence, each with the rows it counts, by the reason a row begins with. The first also says
+// how many of its rows were not cut and how many were cut and waited; the second counts every row that is skipped
+// for none of the three other reasons.
+const SCENE_HAS_A_PLATE = /^The bird has a plate already/
+const SCENE_WAS_NOT_CUT = /^The bird has a plate already\. It was not cut\./
+const SCENE_HAS_NO_CREDIT = /^No credit can be written for the plate/
+const SCENE_LINES = [
+    { what: 'the bird has a plate already', said: /^- (\d+) (?:is|are) not shown because the bird has a plate already: (\d+) (?:was|were) not cut, and (\d+) (?:was|were) cut with its scene left out and waited /,
+        counts: [row => SCENE_HAS_A_PLATE.test(row.why), row => SCENE_WAS_NOT_CUT.test(row.why), row => SCENE_HAS_A_PLATE.test(row.why) && !SCENE_WAS_NOT_CUT.test(row.why)] },
+    { what: 'what was known of the plate before any cutting', said: /^- (\d+) (?:was|were) not cut because of what was known of the plate before any cutting:/,
+        counts: [row => !SCENE_HAS_A_PLATE.test(row.why) && !SCENE_HAS_NO_CREDIT.test(row.why) && !NOT_WHOLE.test(row.why)] },
+    { what: 'no credit can be written', said: /^- (\d+) (?:was|were) not cut because no credit can be written for it\./, counts: [row => SCENE_HAS_NO_CREDIT.test(row.why)] },
+    { what: 'the bird cannot be taken out of its painted scene whole', said: /^- (\d+) (?:was|were) cut and (?:is|are) not shown, because the bird cannot be taken out of its painted scene whole:/,
+        counts: [row => NOT_WHOLE.test(row.why)] },
+]
+const scenesSaidProblems = (guide, rows) => {
+    const said = guide.match(/<!-- scenes -->\n([^]*?)\n<!-- \/scenes -->/)?.[1]
+    if (said === undefined) return ['scripts/plates/README.md no longer has its sentence of what became of the painted scenes between its two marks']
+    const [sentence, ...lines] = said.split(/\n+(?=- )/).map(part => part.replace(/\s+/g, ' ').trim())
+    const numbers = sentence.match(SCENES_SAID)?.slice(1).map(Number)
+    if (!numbers) return ['scripts/plates/README.md: the sentence after the mark "<!-- scenes -->" no longer counts the rows by their state ("Of the …, … are in the pack …")']
+    const search = rows.filter(row => row.later === undefined)
+    const skipped = search.filter(row => row.state === 'skipped')
+    const found = []
+    const hold = (what, typed, counted) => { if (typed !== counted) found.push(`scripts/plates/README.md, the painted scenes: ${what} is ${typed} in the sentence, and the list has ${counted}`) }
+    hold('the number of the search\'s rows', numbers[0], search.length)
+    ;['in', 'waits', 'skipped'].forEach((state, at) => hold(`the number of rows with the state "${state}"`, numbers[at + 1], search.filter(row => row.state === state).length))
+    if (numbers[1] + numbers[2] + numbers[3] !== numbers[0])
+        found.push(`scripts/plates/README.md, the painted scenes: the three numbers by state add up to ${numbers[1] + numbers[2] + numbers[3]}, and the sentence's first number is ${numbers[0]}`)
+    if (lines.length !== SCENE_LINES.length) return [...found, `scripts/plates/README.md, the painted scenes: ${lines.length} lines under the sentence, and the rows that are not shown are of ${SCENE_LINES.length} kinds`]
+    const first = SCENE_LINES.map(({ what, said: pattern, counts }, at) => {
+        const typed = lines[at].match(pattern)?.slice(1).map(Number)
+        if (!typed) { found.push(`scripts/plates/README.md, the painted scenes: line ${at + 1} under the sentence no longer counts the rows that are not shown because ${what}`); return 0 }
+        counts.forEach((fits, n) => hold(`line ${at + 1} (${what}), number ${n + 1}`, typed[n], skipped.filter(fits).length))
+        return typed[0]
+    })
+    const sum = first.reduce((sum, n) => sum + n, 0)
+    if (sum !== numbers[3]) found.push(`scripts/plates/README.md, the painted scenes: the lines under the sentence add up to ${sum}, and the sentence says that ${numbers[3]} are not shown`)
+    return found
+}
+
+test('the guide\'s sentence of the painted scenes counts the rows of the list by their state, and its lines count the rows that are not shown by their reason', () => {
+    const guide = read('scripts/plates/README.md')
+    assert.deepEqual(scenesSaidProblems(guide, scenes), [])
+    // And the rule can fail. The first number one lower: it is no longer the number of rows, nor the sum of the three.
+    const sentence = guide.match(/<!-- scenes -->\nOf the (\d+), (\d+) /)
+    assert.ok(sentence, 'the sentence to try the rule on')
+    const lower = guide.replace(sentence[0], sentence[0].replace(`, ${sentence[2]} `, `, ${sentence[2] - 1} `))
+    assert.deepEqual(scenesSaidProblems(lower, scenes), [
+        `scripts/plates/README.md, the painted scenes: the number of rows with the state "in" is ${sentence[2] - 1} in the sentence, and the list has ${sentence[2]}`,
+        `scripts/plates/README.md, the painted scenes: the three numbers by state add up to ${sentence[1] - 1}, and the sentence's first number is ${sentence[1]}`])
+    // The sentence's own first number one lower: it is neither the number of the search's rows nor the sum of the three.
+    assert.deepEqual(scenesSaidProblems(guide.replace(sentence[0], sentence[0].replace(`Of the ${sentence[1]},`, `Of the ${sentence[1] - 1},`)), scenes), [
+        `scripts/plates/README.md, the painted scenes: the number of the search's rows is ${sentence[1] - 1} in the sentence, and the list has ${sentence[1]}`,
+        `scripts/plates/README.md, the painted scenes: the three numbers by state add up to ${sentence[1]}, and the sentence's first number is ${sentence[1] - 1}`])
+    // One row's state changed in a copy of the list: a row that waits is brought in, and two numbers of the sentence are wrong.
+    const brought = scenes.map((row, at) => at === scenes.findIndex(other => other.state === 'waits') ? { ...row, state: 'in' } : row)
+    assert.deepEqual(scenesSaidProblems(guide, brought).map(problem => problem.match(/the number of rows with the state "\w+"/)?.[0]),
+        ['the number of rows with the state "in"', 'the number of rows with the state "waits"'])
+    // One of the lines under the sentence one higher: it is no longer the count of its rows, and the lines no longer add up.
+    const line = guide.match(/\n- (\d+) (?:was|were) cut and (?:is|are) not shown, because the bird cannot be taken out of its painted scene whole:/)
+    assert.ok(line, 'the line to try the rule on')
+    const higher = guide.replace(line[0], line[0].replace(`- ${line[1]} `, `- ${Number(line[1]) + 1} `))
+    assert.deepEqual(scenesSaidProblems(higher, scenes), [
+        `scripts/plates/README.md, the painted scenes: line 4 (the bird cannot be taken out of its painted scene whole), number 1 is ${Number(line[1]) + 1} in the sentence, and the list has ${line[1]}`,
+        `scripts/plates/README.md, the painted scenes: the lines under the sentence add up to ${Number(sentence[1]) - Number(sentence[2]) - scenesWaiting.length + 1}, and the sentence says that ${Number(sentence[1]) - Number(sentence[2]) - scenesWaiting.length} are not shown`])
+    // A sentence that lost its form, and a guide without the two marks, are named.
+    assert.match(scenesSaidProblems(guide.replace('<!-- scenes -->\nOf the ', '<!-- scenes -->\nAmong the '), scenes)[0], /no longer counts the rows by their state/)
+    assert.match(scenesSaidProblems(guide.replace('<!-- /scenes -->', ''), scenes)[0], /no longer has its sentence of what became of the painted scenes between its two marks/)
+})
+
 // ---- What the pack can take since 11 December 2026 ------------------------------------------------
 //
 // Four things were answered on 11 December 2026, each where the pack's rules said no until then: a file whose page
