@@ -25,6 +25,7 @@ import {
   NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
+  NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -801,6 +802,54 @@ describe('historical plates', () => {
         })
       })
 
+      // Two more kinds of 14 December 2026: a name that one other page ties.
+      describe('a name that the plate\'s page gives and one other page ties, and a name by hand that another file\'s page ties', () => {
+        const listed: PlateNote = { kind: 'name-tie-page-name', name: 'Spilopelia chinensis', by: 'wikispecies' }
+        const filed: PlateNote = { kind: 'name-tie-page-name', name: 'Calocitta formosa', by: 'categories' }
+        const other: PlateNote = {
+          kind: 'name-tie-other-file', name: 'Lathria cinerea', gives: ['Lipangus cineraceus', 'Muscicapa caerulescens'],
+        }
+        const told = {
+          listed: 'The plate letters no name of a bird. Its page names the bird Spilopelia chinensis, and Wikispecies, '
+            + 'which volunteers write, gives that name and this card\'s scientific name for one species.',
+          filed: 'The plate letters no name of a bird. Its page names the bird Calocitta formosa, and only categories of '
+            + 'Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.',
+          other: 'The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, Lathria cinerea, '
+            + 'is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; '
+            + 'the page of this plate gives other names: Lipangus cineraceus, Muscicapa caerulescens.',
+        }
+
+        it('says which name the page gives and what ties it: Wikispecies, or categories', () => {
+          expect(groundFacts(noted(listed), english)).toEqual([told.listed])
+          expect(groundFacts(noted(filed), english)).toEqual([told.filed])
+        })
+
+        it('says the hand-written name, that another file\'s page ties it, and the names the plate\'s own page gives', () => {
+          expect(groundFacts(noted(other), english)).toEqual([told.other])
+          // It does not say that the two files show one plate.
+          expect(told.other).not.toMatch(/same plate|one plate|same print/)
+          expect(groundFacts(noted({ kind: 'name-tie-other-file', name: 'Lathria cinerea', gives: ['Lipangus cineraceus'] }), english)[0])
+            .toMatch(/gives other names: Lipangus cineraceus\.$/)
+        })
+
+        it('puts the names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_PAGE_NAME, 'Die Seite nennt den Vogel {name}.', listed))
+            .toEqual(['Die Seite nennt den Vogel Spilopelia chinensis.'])
+          expect(into(NOTE_NAME_TIE_PAGE_NAME, 'Die Seite nennt den Vogel anders.', listed)).toEqual([told.listed])
+          // Each wording is a row of its own.
+          expect(into(NOTE_NAME_TIE_PAGE_NAME, 'Die Seite nennt den Vogel {name}.', filed)).toEqual([told.filed])
+          expect(into(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, 'Nur Kategorien verbinden {name} mit dem Namen der Karte.', filed))
+            .toEqual(['Nur Kategorien verbinden Calocitta formosa mit dem Namen der Karte.'])
+          expect(into(NOTE_NAME_TIE_OTHER_FILE, 'Die Seite nennt {names}; von Hand steht {name} darauf.', other))
+            .toEqual(['Die Seite nennt Lipangus cineraceus, Muscicapa caerulescens; von Hand steht Lathria cinerea darauf.'])
+          expect(into(NOTE_NAME_TIE_OTHER_FILE, 'Von Hand steht {name} darauf.', other)).toEqual([told.other])
+          expect(into(NOTE_NAME_TIE_OTHER_FILE, 'Die Seite nennt {names}.', other)).toEqual([told.other])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -997,7 +1046,8 @@ describe('historical plates', () => {
         const kinds = credits[id].notes.map(note => note.kind)
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
-          'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page']
+          'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
+          'name-tie-page-name', 'name-tie-other-file']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

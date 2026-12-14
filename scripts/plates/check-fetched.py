@@ -93,6 +93,9 @@ card's bird, on the file's own page, or in a text of the plate's own book. One k
 a category of the file's page ties the plate to the card's bird ("name-tie-category"), and for that
 kind words that stand somewhere on the page are not enough: each quoted category has to be one of
 the categories the fetched page is filed under, whole, as the list at the page's foot names them.
+A note that says that one other page ties the name the file's own page gives ("name-tie-page-name",
+answered on 14 December 2026) quotes categories in the same way, of the file's own page and of the
+pages of categories it goes by, and each is held to the list at the foot of the page it is quoted from.
 The other kind of a file's own page says that the page's own words give the plate the card's
 scientific name ("name-tie-page"), and for that kind the words the note quotes from a field of the
 page have to stand on the fetched page outside its categories and outside its two lists of the
@@ -400,6 +403,28 @@ def main():
                     problems.append(f'{key} notes (name-tie-category): {entry.get("words")!r} is no category the fetched page is filed under '
                                     f'({"; ".join(under) or "it names none"}): the note says that a category ties the plate to the card\'s bird, '
                                     f'and quotes the category as the page names it ({record["fetched"]["page"]["address"]})')
+
+    # A note that says that one other page ties the name the file's own page gives ("name-tie-page-name", answered on
+    # 14 December 2026) quotes categories too: a category of the file's own page and, where the tie goes by pages of
+    # categories, the category each such page is filed under. Each is a category the fetched page it is quoted from is
+    # filed under, whole: the file's own page, or the page of a category, which lists its own categories at its foot.
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'name-tie-page-name':
+                continue
+            for entry in note.get('quotes') or []:
+                if not isinstance(entry, dict) or entry.get('field') != 'category':
+                    continue
+                address = entry.get('in', record['fetched']['page']['address'])
+                path = by_address.get(address)
+                if path is None:
+                    continue    # the missing file, or the page that is no row of the table, is named elsewhere
+                filed += 1
+                under = categories(path.read_bytes())
+                if entry.get('words') not in under:
+                    problems.append(f'{key} notes (name-tie-page-name): {entry.get("words")!r} is no category the fetched page is filed under '
+                                    f'({"; ".join(under) or "it names none"}): the note says that categories tie the name the file\'s page gives to '
+                                    f'the card\'s bird, and quotes each category as its page names it ({address})')
 
     # A note that says that the file's own page gives the plate the card's scientific name quotes words of a field of
     # that page, and those words stand on the fetched page outside its categories and its lists of the pages that use

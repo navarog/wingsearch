@@ -2649,6 +2649,14 @@ read nowhere (`year-of-the-work`; `year-not-known` is for a plate of which no pa
 gives any year): its sentence has a second wording for a plate whose ground rests on that date. And
 a page that gives two years, the one the credit shows and another (`two-years-on-page`).
 
+*A name that one other page ties.* A file whose own page names its bird by another name than the
+card's and whose print letters no name of a bird, where one other source says that the page's name is
+the card's bird: the page Wikispecies has for the card's scientific name, or pages of categories of
+Wikimedia Commons (`name-tie-page-name`; its sentence has a second wording for the categories). And a
+print whose caption is no name of the card's bird, with a name written by hand on its mount that the
+page of one other file of Wikimedia Commons sets equal to the card's scientific name
+(`name-tie-other-file`). "How a name is tied", below, has both.
+
 Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
 plate's own page (`field`) or the address of another fetched page (`in`), as the words under
 `read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
@@ -2672,6 +2680,8 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `picture-of-a-painting` | the file is a picture of a painting that was taken from a later publication, and its page names nobody who made that picture | the page's Source and what the page says of the rights in the file, quoted | "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting." |
 | `year-of-the-work` | the date in its credit is that of the volume, of the edition or of the whole work it is from, and its own year was read nowhere | which of the three (`of`), and the words of the plate's own page that give that date, quoted | "The date in the credit is that of the … the plate is from, as its page gives it; when the plate itself was printed was not read.", with which of the three; where the plate's ground rests on that date, "… as its page gives it, and the plate's public-domain ground rests on it; when …" |
 | `two-years-on-page` | its page gives two years, one in its date field, which the credit shows, and another elsewhere, and nothing that was read says which is the plate's | the other year (`other`), and the words of the page's date field and of the other field, quoted | "The page of this plate gives a second year, …, beside the one in the credit, and nothing that was read says which of the two is the plate's own." |
+| `name-tie-page-name` | it letters no name of a bird; its own page names the bird by another name than the card's, and one other source says that this name is the card's bird | the page's words for that name, and the words of the page of Wikispecies for the card's bird, or of pages of categories of Wikimedia Commons, that hold that name and the card's scientific name, quoted | "The plate letters no name of a bird. Its page names the bird …, and Wikispecies, which volunteers write, gives that name and this card's scientific name for one species."; for the categories, "… and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card's scientific name." |
+| `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -3068,6 +3078,100 @@ the kinds above (`name-tie-list` for one), beside `nameOfAnother` or `another-bi
 from a book, and with anything else in it. The note is allowed only on a record whose line under
 `species` says that the tie rests on Wikispecies: the import reads no such line, so
 `test/plates.test.mjs` holds the pack's records to it. No plate came in with the kind itself.
+
+**`name-tie-page-name`: the file's own page names the bird, and one other page ties that name.**
+Answered on 14 December 2026: a name may be tied through one other page, where every step is quoted
+and the credit says what the tie rests on. It is for a file of Wikimedia Commons whose print letters
+no name of a bird, or a number alone, and whose own page names the bird by another name than the
+card's and gives the card's scientific name nowhere. One other source says that the page's name is
+the card's bird: the page Wikispecies has for the card's scientific name,
+
+```json
+"scientific": "Streptopelia chinensis",
+"notes": [{ "kind": "name-tie-page-name", "name": "Spilopelia chinensis",
+            "quotes": [{ "field": "category", "words": "Spilopelia chinensis (illustrations)" },
+                       { "in": "https://species.wikimedia.org/wiki/Streptopelia_chinensis", "words": "Spilopelia chinensis" },
+                       { "in": "https://species.wikimedia.org/wiki/Streptopelia_chinensis", "words": "Streptopelia chinensis" }] }]
+```
+
+or pages of categories of Wikimedia Commons:
+
+```json
+"scientific": "Cyanocorax formosus",
+"notes": [{ "kind": "name-tie-page-name", "name": "Calocitta formosa",
+            "quotes": [{ "field": "Description", "words": "« Garrula gubernatrix » = Calocitta formosa formosa (Subspecies of White-throated Magpie-Jay) - adult male" },
+                       { "field": "category", "words": "Calocitta formosa (illustrations)" },
+                       { "in": "https://commons.wikimedia.org/wiki/Category:Calocitta_formosa_(illustrations)", "field": "category", "words": "Cyanocorax formosus" },
+                       { "in": "https://commons.wikimedia.org/wiki/Category:Cyanocorax_formosus", "words": "Species: Cyanocorax formosus (Swainson, 1827)" },
+                       { "in": "https://commons.wikimedia.org/wiki/Category:Cyanocorax_formosus", "words": "Calocitta formosa (Swainson, 1827)" }] }]
+```
+
+It is none of the kinds above, and has no readings: the record quotes no name as read on the plate.
+`name` is the name the file's own page gives the bird, which the credit prints, and words quoted
+from that page, with their field, hold it. The words quoted from the other source hold that name and
+the card's scientific name. They are of one source and not of both. Words of Wikispecies are of the
+page it has for the card's scientific name, and have no field. Pages of categories are a chain that
+begins at the file's own page: the first is the page of a category that the file's page is filed
+under, which the note quotes from the file's page with the field `category`, and each further one is
+the page of a category that a page before it is filed under, quoted from that page with the same
+field. `check-fetched.py` finds every such category among the categories of the fetched page it is
+quoted from, and every other quote among that page's words. The import gives the credit the name
+and which of the two sources ties it (`by`), and the sentence has a wording for each: for
+Wikispecies, that it gives the page's name and the card's scientific name for one species; for the
+categories, that only categories of Wikimedia Commons tie the two names. The import refuses the note
+on a record that quotes a name as read on the plate, where words quoted from the file's own page
+give the card's scientific name (the page ties the plate itself), without words of that page that
+hold the name, with no other page, with the page Wikispecies has for another species, with words of
+both sources or of any other page, with the page of a category that no page quoted before it is
+filed under, where the other source's words do not hold the page's name or the card's scientific
+name, with the card's scientific name as the page's name, on a plate from a book, beside
+`printedName`, `nameOfAnother` or `another-bird`, beside a note of another kind that says how a name
+is tied, and with anything else in it. That the page's name is the card's bird stays a judgement of
+the pages quoted, which volunteers write, and the credit says whose they are.
+
+**`name-tie-other-file`: a name written by hand on the mount, which the page of another file ties.**
+Of the same answer. It is for a print whose caption is no name of the card's bird and whose own page
+gives the plate other names than the card's. A name is written by hand on the print's mount, and
+the page of one other file of Wikimedia Commons, which is no plate of the pack, sets that name equal
+to the card's scientific name:
+
+```json
+"scientific": "Lipaugus vociferans",
+"read": { "name": [{ "on": "plate", "words": "Lathria cinerea Swains." }] },
+"notes": [{ "kind": "name-tie-other-file", "name": "Lathria cinerea",
+            "readings": ["Lathria cinerea Swains.", "Lathria cinerea Swains."],
+            "gives": ["Lipangus cineraceus", "Muscicapa caerulescens", "Fraseria caerulescens"],
+            "quotes": [{ "in": "https://commons.wikimedia.org/wiki/File:Lipaugus_vociferans_1845.jpg", "words": "« Lathria cinerea » = Lipaugus vociferans ( Screaming Piha )" },
+                       { "field": "Old Latin name", "words": "Lipangus cineraceus" },
+                       { "field": "New Latin name", "words": "Muscicapa caerulescens" },
+                       { "field": "category", "words": "Fraseria caerulescens" }] }]
+```
+
+`name` is the hand-written name, which the credit prints. `readings` are that name as each of two
+readers read it on the mount: the two are the same, letter for letter, and hold the name, and the
+record quotes the name under `read.name`, marked `"on": "plate"`. `gives` are the names the file's
+own page gives the plate, each as the page has it and each held by words quoted from that page; the
+credit prints them, so that a reader sees that the plate's own page says something else. The words
+of the other file's page hold the hand-written name and the card's scientific name together. The
+import refuses the note with one reading or two that differ, with a name that the readings or the
+record's quote of the plate do not hold, without `gives` or with a name there that no quoted words
+of the file's own page hold, with words of more than one other page, of the plate's own page or of
+a page that is no file page of Wikimedia Commons, where no quoted words of the other page hold both
+names, where words quoted from the file's own page give the card's scientific name, on a plate from
+a book, beside `printedName`, `nameOfAnother` or `another-bird`, beside a note of another kind that
+says how a name is tied, and with anything else in it. That the other file shows the same print is
+not held by any check: the tie is the hand-written name alone, and the credit says so.
+
+**The pages these two kinds quote are rows of the fetch table.** The page of Wikispecies is a
+`species` row, as for every tie that rests on it. The page of a category is a `category` row and the
+page of the other file a `file` row, each without a card, with its address, the time of its
+request, its size and its SHA-256, like every row. `test/plates.test.mjs` takes a `category` row
+only for a page of a category of Wikimedia Commons that a note `name-tie-page-name` quotes, and a
+`file` row only for a file page of Wikimedia Commons that is no plate's own and that a note
+`name-tie-other-file` quotes; it fails on such a note whose other page is no row of the kind its
+kind names. A file found by the bird's name whose record has a note of either kind has no line
+under `species` in `decisions.json`: the note says the tie, and the test holds the file to it. No
+plate came in with the two kinds themselves.
 
 **What stays refused**, by the import unless another check is named: a tie with nothing quoted
 from a fetched page (no `quotes`, words without their field or their page, words read on the

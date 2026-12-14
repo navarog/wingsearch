@@ -1895,7 +1895,8 @@ credits and index agree in both directions and by hash,
 the credits are what the records give,
 every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive,
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
-and only the picture of a leaf may have a query in its address),
+only the picture of a leaf may have a query in its address,
+and the page of a category of Wikimedia Commons or of a file there that is no plate's own is a row only where a note on a name that one other page ties quotes it),
 a page that a note of a record quotes is read by that note,
 what a credit shows is in the words its record quotes,
 a credit that the hand review worded is the credit its record shows,
@@ -2071,6 +2072,32 @@ where the two quotes hold the same year,
 where no quoted words hold the other year and without the words of the date field.
 It holds a file of Wikimedia Commons on the ground `printed-by-1849` to quoting its year from the date field of its page or to the first of those two notes,
 on the pack's own file of that ground with its year quoted from another field.
+It runs the import on the two kinds of that day that say that one other page ties a name,
+on a file of the pack that was found by the bird's name,
+changed:
+the name the file's own page gives its bird,
+tied by the page of Wikispecies for the card's scientific name and by pages of categories of Wikimedia Commons,
+which passes with the name and what ties it in its credit,
+also with a number alone read on the print,
+and is refused where the other source's words do not hold the page's name or the card's scientific name,
+with the page Wikispecies has for another species,
+with words of both sources,
+with the page of a category that the file's own page is not filed under or that no page quoted before it is filed under,
+on a record that quotes a name read on the plate,
+where the page's own words give the card's scientific name,
+without words of the file's own page that hold the name,
+with no other page and with the card's scientific name as the page's name;
+and a name written by hand on the print's mount,
+tied by the page of another file of Wikimedia Commons,
+which passes with that name and the names the file's own page gives in its credit,
+and is refused where the other page's words lack the card's scientific name,
+with two readings that differ,
+with a name the record does not quote as read on the plate,
+with the plate's own page or the page of a category as the other file's,
+without the names the file's own page gives or with one that no quoted words of that page hold,
+and where the file's own page gives the card's scientific name;
+either beside another note on how a name is tied and with a sentence typed into it,
+and the first beside the name the plate prints and on a leaf of a book.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -2091,8 +2118,14 @@ quoted words that the fetched page of Wikispecies or the text of the plate's boo
 and so is a quoted category that the made-up file page is not filed under,
 or has only among its hidden categories,
 while a category that has no page of its own is taken by the name its link shows,
+and so is a category that a note on a name that one other page ties quotes from the file's page or from the page of a category,
+where the fetched page it is quoted from is not filed under it,
+words that such a note quotes from its other page and that page does not hold,
+and such a note whose other page is no row of the table,
 and so are words that a note quotes as the page's own where the made-up page has them only as a category or as the title of a page that uses the file.
-It holds a file found by the bird's name whose page gives only another name to the two steps of before or to a `name-tie-list` note,
+It holds a file found by the bird's name whose page gives only another name to the two steps of before to a `name-tie-list` note,
+or to a note of the two kinds that say that one other page ties the name,
+every other page of which is a row of the fetch table of the kind its note's kind names,
 a plate from a book that prints neither name of its card to a line under `species` or to such a note,
 and a file that only a category ties and that letters another name to saying so,
 with the three files from before the note typed.
@@ -16659,6 +16692,49 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_YEAR_OF_THE_WORK`,
   its second wording `NOTE_YEAR_OF_THE_WORK_GROUND` and `NOTE_TWO_YEARS_ON_PAGE` in `plates.service.ts`).
   No plate came in with these two kinds themselves either.
+  **Two more kinds of that day say how a name is tied through one other page.**
+  `name-tie-page-name`:
+  the print letters no name of a bird,
+  or a number alone,
+  the file's own page names the bird by another name than the card's and gives the card's scientific name nowhere,
+  and one other source says that the page's name is the card's bird:
+  the page Wikispecies has for the card's scientific name,
+  or pages of categories of Wikimedia Commons;
+  the note has the page's name,
+  which the credit prints,
+  and quotes the file's page for it and the other source for that name and for the card's scientific name;
+  the pages of categories begin with a category that the file's own page is filed under,
+  quoted from that page,
+  and each further one is a category that a page before it is filed under;
+  the credit's sentence has a second wording for the categories,
+  which says that only categories tie the two names.
+  `name-tie-other-file`:
+  the print's caption is no name of the card's bird,
+  a name is written by hand on its mount,
+  which two readers read alike and which the record quotes as read on the plate,
+  and the page of one other file of Wikimedia Commons sets that name equal to the card's scientific name;
+  the note has that name,
+  the two readings,
+  the names the file's own page gives the plate (`gives`),
+  each held by words quoted from that page,
+  and the other page's words,
+  which hold both names;
+  the credit's sentence says the hand-written name and the names the plate's own page gives.
+  The import refuses either where words quoted from the file's own page give the card's scientific name,
+  beside `printedName` or `nameOfAnother`,
+  beside another note on how a name is tied and beside `another-bird`,
+  and on a plate from a book;
+  the first also on a record that quotes a name as read on the plate,
+  with words of two sources and with the page of a category that no page quoted before it is filed under.
+  `check-fetched.py` finds each quoted category among the categories of the fetched page it is quoted from.
+  The page of a category that such a note quotes is a row of the fetch table without a card (`category`),
+  and so is the page of the other file (`file`);
+  `test/plates.test.mjs` takes such a row only where a note of its kind quotes it,
+  and holds a file found by the bird's name whose record has such a note to the note,
+  with no line under `species`.
+  Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_PAGE_NAME`,
+  its second wording `NOTE_NAME_TIE_PAGE_NAME_CATEGORIES` and `NOTE_NAME_TIE_OTHER_FILE` in `plates.service.ts`).
+  No plate came in with the two kinds themselves.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

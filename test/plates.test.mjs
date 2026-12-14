@@ -202,12 +202,21 @@ const NAME_TIES = ['name-tie-list', 'name-tie-page', 'name-tie-category', 'name-
 // the credit what the page says that one is, where the page says so), and a picture of a painting that was taken from a
 // later publication. A year that is not shown to be the plate's own: the date in the credit is that of the volume, of
 // the edition or of the whole work the plate is from (it gives the credit which of the three, and that the plate's
-// ground rests on that date, where it does), and a page that gives two years (it gives the credit the other one).
+// ground rests on that date, where it does), and a page that gives two years (it gives the credit the other one). A name
+// that one other page ties, for a file whose own page does not give the card's scientific name: the name the page
+// gives a plate that letters none (it gives the credit that name and what ties it, Wikispecies or categories), and a
+// name written by hand that the page of another file ties (it gives the credit that name and the names the file's own
+// page gives).
 const NOTE_KINDS = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread', 'year-not-known', ...NAME_TIES, 'name-tie-older',
-    'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page']
+    'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page', 'name-tie-page-name', 'name-tie-other-file']
 const NOTE_GIVES = { 'another-bird': 'bird', 'scan-cuts-figure': 'part', 'maker-unsure': 'role', 'maker-line-unread': 'role',
     ...Object.fromEntries(NAME_TIES.map(kind => [kind, 'name'])), 'name-tie-older': 'older', 'maker-not-lettered': 'role',
-    'year-of-the-work': 'of', 'two-years-on-page': 'other' }
+    'year-of-the-work': 'of', 'two-years-on-page': 'other', 'name-tie-page-name': 'name', 'name-tie-other-file': 'name' }
+// The kinds of a name that one other page ties, each with what the pages it quotes besides the file's own are, as
+// their rows of the fetch table say: the page Wikispecies has for the card's scientific name or pages of categories of
+// Wikimedia Commons, and the page of another file.
+const TIES_BY_ANOTHER_PAGE = { 'name-tie-page-name': ['species', 'category'], 'name-tie-other-file': ['file'] }
+const tiedByAnotherPage = plate => notesOf(plate).find(note => note.kind in TIES_BY_ANOTHER_PAGE)
 const notesOf = plate => Array.isArray(plate.notes) ? plate.notes : []
 // The note of a record that says how its plate's name is tied to the card's bird, where it has one.
 const tieOf = plate => notesOf(plate).find(note => NAME_TIES.includes(note.kind))
@@ -220,7 +229,10 @@ const GROUNDS_WITHOUT_THE_YEAR = ['artist', 'cc0']
 const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(NOTE_GIVES[note.kind] && note[NOTE_GIVES[note.kind]] !== undefined ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
     ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}),
-    ...(note.kind === 'year-of-the-work' && plate?.ground !== undefined && !GROUNDS_WITHOUT_THE_YEAR.includes(plate.ground) ? { rests: true } : {}) })
+    ...(note.kind === 'year-of-the-work' && plate?.ground !== undefined && !GROUNDS_WITHOUT_THE_YEAR.includes(plate.ground) ? { rests: true } : {}),
+    // what ties the name the file's own page gives: Wikispecies, where the note quotes it, or categories of Wikimedia Commons
+    ...(note.kind === 'name-tie-page-name' ? { by: (note.quotes ?? []).some(quote => /^https:\/\/species\.wikimedia\.org\//.test(quote.in ?? '')) ? 'wikispecies' : 'categories' } : {}),
+    ...(note.kind === 'name-tie-other-file' ? { gives: note.gives } : {}) })
 // A name tied in two steps stands on a record whose line under "species" says that the tie rests on Wikispecies (answered on
 // 13 December 2026). The import reads no such line, so the test of the notes' form holds the pack's records to it.
 const olderTieProblems = (records, species) => Object.entries(records)
@@ -527,6 +539,19 @@ test('the plates of the first import are the files and the pictures the first im
 // row of the fetch table, where check-fetched.py finds the words, and the test of the fetch table holds every quote of
 // Wikispecies to the page of the card's species and to such a line. A quote of the page of another species, words that
 // do not hold the older name, and a line that does not say what the tie rests on are no tie.
+//
+// A page can also give the card's scientific name nowhere, and no older name of its form either. Such a file is tied
+// through one other page (answered on 14 December 2026), by a note of one of two kinds, every step of which is quoted
+// from a fetched page that is a row of the fetch table. "name-tie-page-name": the print letters no name of a bird; the
+// file's own page names the bird in other words; and one other source gives that name and the card's scientific name
+// for one bird: the page Wikispecies has for the card's scientific name, or pages of categories of Wikimedia Commons
+// that begin with a category the file's own page is filed under. "name-tie-other-file": a name written by hand on the
+// print's mount, read alike by two readers, is set equal to the card's scientific name by the page of another file of
+// Wikimedia Commons, and the file's own page gives other names. The import holds the note's form and that its quoted
+// words hold the names; check-fetched.py finds the words on the fetched pages and holds each quoted category to the
+// page it is quoted from; and this holds that every page the note quotes besides the file's own is a row of the fetch
+// table, of the kind the note's kind asks. Without the note the file is refused as before. That the page's name is the
+// card's bird stays a judgement of the pages quoted, written down in the note.
 const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
 const speciesEntries = json('scripts/species/wikidata.json').items
 const olderNameProblems = (id, plate, ofThePage, line, entries) => {
@@ -648,14 +673,26 @@ const EDITED_ON_11_AND_12_DECEMBER = ['296', '436', '631', '668', '680', '684', 
 // The files told under "The plate that was edited on 12 December 2026: card 321" in the folder's README:
 // their pictures were cut on 11 December, and what the table has of them that is not of 4 Dec is of 11 December.
 const EDITED_ON_12_DECEMBER = ['321']
-const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
+const otherPageProblems = (id, plate, note, rows) => {
+    const others = (note.quotes ?? []).filter(quote => quote.in !== undefined)
+    if (others.length === 0) return [`${id} ${plate.bird}: the note "${note.kind}" quotes no other page, and "read.name" quotes no words of the file page that give ${plate.scientific}`]
+    return others.flatMap(quote => {
+        const row = rows.find(entry => entry.address === quote.in)
+        if (row === undefined) return [`${id} ${plate.bird}: the note "${note.kind}" quotes ${quote.in}, which is no row of the fetch table: every step of such a tie is quoted from a fetched page`]
+        return TIES_BY_ANOTHER_PAGE[note.kind].includes(row.what) ? []
+            : [`${id} ${plate.bird}: the note "${note.kind}" quotes ${quote.in}, which the fetch table has as "${row.what}": such a note quotes ${TIES_BY_ANOTHER_PAGE[note.kind].map(what => `"${what}"`).join(' or ')} rows`]
+    })
+}
+const nameProblems = (records, lines = decisions.species, entries = speciesEntries, rows = table) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
     // A page that gives the bird another name and nothing else: tied in the two steps above, or by a note that quotes
     // the page of Wikispecies for the card's bird, which lists the name the plate letters ("name-tie-list"; the import
     // holds the note to that page and to the lettering, and check-fetched.py finds its words on the fetched page).
+    // Or a page that does not give the card's scientific name at all, tied through one other page by a note of one of
+    // two kinds: every page the note quotes besides the file's own is a row of the fetch table.
     if (!ofThePage.some(entry => entry.words.includes(plate.scientific)) && tieOf(plate)?.kind !== 'name-tie-list')
-        found.push(...olderNameProblems(id, plate, ofThePage, lines[id], entries))
+        found.push(...(tiedByAnotherPage(plate) ? otherPageProblems(id, plate, tiedByAnotherPage(plate), rows) : olderNameProblems(id, plate, ofThePage, lines[id], entries)))
     if (plate.scan.page !== plate.source.page) found.push(`${id}: the file page is both the source's page and the scan's`)
     if (!['good', 'usable'].includes(plate.grade)) found.push(`${id}: the note made when the plate was found, good or usable`)
     for (const field of ['speciesCheck', 'plateFaces', 'printedFaces'])
@@ -678,10 +715,41 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     assert.match(changed(plate => { plate.read.name = plate.read.name.map(entry => ({ ...entry, on: 'plate' })) }), /quotes no words of the file page/)
     assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
 
+    // A file whose own page does not give the card's scientific name, tied through one other page (answered on
+    // 14 December 2026): with a note of one of the two kinds whose other pages are rows of the fetch table it passes.
+    // And the rule can fail: without the note today's message comes back; a page that is no row of the table; and a
+    // page whose row says that it is something else than the note's kind quotes.
+    {
+    const scientific = everything[id].scientific
+    const speciesPage = `https://species.wikimedia.org/wiki/${scientific.replaceAll(' ', '_')}`, categoryPage = 'https://commons.wikimedia.org/wiki/Category:Ardea_minor_(illustrations)'
+    const otherFile = 'https://commons.wikimedia.org/wiki/File:A_made-up_file_of_another_print.jpg'
+    const rowOf = (what, address) => ({ ...table.find(row => row.what === 'person'), what, address })
+    const through = (note, rows) => {
+        const records = structuredClone(everything)
+        records[id].read.name = [{ field: 'category', words: 'Ardea minor (illustrations)' }]
+        records[id].notes = note === undefined ? undefined : [note]
+        if (note === undefined) delete records[id].notes
+        return nameProblems(records, decisions.species, speciesEntries, rows).join('\n')
+    }
+    const NO_WORDS = new RegExp(`^${id} .*: "read\\.name" quotes no words of the file page that give ${scientific}$`)
+    const listedSo = { kind: 'name-tie-page-name', name: 'Ardea minor', quotes: [{ field: 'category', words: 'Ardea minor (illustrations)' }, { in: speciesPage, words: 'Ardea minor' }, { in: speciesPage, words: scientific }] }
+    const filedSo = { kind: 'name-tie-page-name', name: 'Ardea minor', quotes: [{ field: 'category', words: 'Ardea minor (illustrations)' }, { in: categoryPage, words: `Ardea minor is ${scientific}` }] }
+    const otherSo = { kind: 'name-tie-other-file', name: 'Ardea minor', readings: ['Ardea minor Wils.', 'Ardea minor Wils.'], gives: ['Ardea stellaris'],
+        quotes: [{ in: otherFile, words: `Ardea minor = ${scientific}` }, { field: 'category', words: 'Ardea stellaris' }] }
+    const withRows = [...table.filter(row => ![speciesPage, categoryPage, otherFile].includes(row.address)), rowOf('species', speciesPage), rowOf('category', categoryPage), rowOf('file', otherFile)]
+    for (const note of [listedSo, filedSo, otherSo]) assert.equal(through(note, withRows), '', note.kind)
+    assert.match(through(undefined, withRows), NO_WORDS)
+    assert.match(through({ ...listedSo, quotes: listedSo.quotes.filter(quote => quote.in === undefined) }, withRows), /the note "name-tie-page-name" quotes no other page, and "read\.name" quotes no words of the file page that give/)
+    for (const [note, address] of [[listedSo, speciesPage], [filedSo, categoryPage], [otherSo, otherFile]])
+        assert.match(through(note, withRows.filter(row => row.address !== address)), new RegExp(`the note "${note.kind}" quotes ${address.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}, which is no row of the fetch table: every step of such a tie is quoted from a fetched page`))
+    assert.match(through(filedSo, withRows.map(row => row.address === categoryPage ? { ...row, what: 'person' } : row)), /which the fetch table has as "person": such a note quotes "species" or "category" rows/)
+    assert.match(through(otherSo, withRows.map(row => row.address === otherFile ? { ...row, what: 'category' } : row)), /which the fetch table has as "category": such a note quotes "file" rows/)
+    }
+
     // A file whose page gives only an older name: the tie's two steps, and each can fail. (A file that a note ties,
     // by the list of names of Wikispecies, is not held to the two steps, so the trial does not pick one.)
     const tied = foundByName.filter(key => !everything[key].read.name.some(entry => entry.on === undefined && entry.in === undefined
-        && entry.words.includes(everything[key].scientific)) && tieOf(everything[key])?.kind !== 'name-tie-list')
+        && entry.words.includes(everything[key].scientific)) && tieOf(everything[key])?.kind !== 'name-tie-list' && !tiedByAnotherPage(everything[key]))
     assert.ok(tied.length > 0 && tied.length < foundByName.length, 'some pages give the card\'s name, some an older one')
     const older = tied.find(key => key in decisions.species)
     assert.ok(older, 'no plate whose page gives only an older name is tied in two steps, by a line under "species"')
@@ -1038,6 +1106,13 @@ const quotedPages = (records, review) => new Set([
     ].map(entry => entry.in),
     ...Object.values(records).filter(fromABook).map(plate => plate.fetched?.page?.address),
 ].filter(Boolean))
+// Who quotes a page: "read" for a record's own quotes, and the kind of each note that quotes it.
+const quotedBy = (records, address) => Object.values(records).flatMap(plate => [
+    ...Object.values(plate.read ?? {}).flat().filter(entry => entry.in === address).map(() => 'read'),
+    ...notesOf(plate).flatMap(note => (note.quotes ?? []).filter(quote => quote.in === address).map(() => note.kind)),
+])
+const COMMONS_CATEGORY_PAGE = /^https:\/\/commons\.wikimedia\.org\/wiki\/Category:[^\s?#]+$/
+const COMMONS_FILE_PAGE = /^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s?#]+$/
 const PLAIN_ADDRESS = /^https:\/\/[^\s?#]+$/
 const ARCHIVE_MACHINE = /^(?:ia|dn)\d+\.(?:us|ca)\./
 const LEAF_PICTURE = /^https:\/\/[\w.-]+\.archive\.org\/BookReader\/BookReaderImages\.php\?id=[\w.-]+&[^\s#]+$/
@@ -1064,8 +1139,15 @@ function tableProblems(rows, records, review) {
         if ((row.what === 'species') !== WIKISPECIES_PAGE.test(row.address) || (row.what !== 'species' && /\/\/species\.wikimedia\.org\//.test(row.address)))
             problems.push(`${where}: a page about a species is a page of Wikispecies, and Wikispecies is in the table for nothing else`)
         if (row.card_id === '-') {
-            if (!['person', 'book', 'species'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page, a book's or a species'`)
+            if (!['person', 'book', 'species', 'category', 'file'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page, a book's or a species', a category's or another file's`)
             else if (!quoted.has(row.address)) problems.push(`${where}: a page that nothing reads`)
+            // The page of a category of Wikimedia Commons and the page of another file are in the table for one thing each: a
+            // note on a name that one other page ties quotes them (answered on 14 December 2026).
+            else if (row.what === 'category' && !(COMMONS_CATEGORY_PAGE.test(row.address) && quotedBy(records, row.address).every(by => by === 'name-tie-page-name')))
+                problems.push(`${where}: a category's page is the page of a category of Wikimedia Commons, quoted by a note "name-tie-page-name" and by nothing else`)
+            else if (row.what === 'file' && !(COMMONS_FILE_PAGE.test(row.address) && Object.values(records).every(plate => plate.scan?.page !== row.address)
+                && quotedBy(records, row.address).every(by => by === 'name-tie-other-file')))
+                problems.push(`${where}: another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" and by nothing else`)
         } else if (!(row.card_id in records)) {
             problems.push(`${where}: a row for card ${row.card_id}, which has no record`)
         } else if (!['page', 'rendition'].includes(row.what)) {
@@ -1143,7 +1225,7 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     for (const [id, plate] of Object.entries(everything))
         for (const note of notesOf(plate))
             for (const quote of (note.quotes ?? []).filter(entry => /species\.wikimedia\.org/.test(entry.in ?? ''))) {
-                assert.ok(['name-tie-list', 'name-tie-unlettered', 'name-tie-older'].includes(note.kind), `${id}: Wikispecies is quoted by a note on how a name is tied, not by the note ${note.kind}`)
+                assert.ok(['name-tie-list', 'name-tie-unlettered', 'name-tie-older', 'name-tie-page-name'].includes(note.kind), `${id}: Wikispecies is quoted by a note on how a name is tied, not by the note ${note.kind}`)
                 assert.equal(quote.in, `https://species.wikimedia.org/wiki/${plate.scientific.replaceAll(' ', '_')}`, `${id}: the page of the card's species`)
                 assert.ok(ofWikispecies.some(row => row.address === quote.in), `${id}: ${quote.in} is no row of the table`)
             }
@@ -1205,6 +1287,29 @@ test('a fetch table that breaks the rule is told apart', () => {
     assert.deepEqual(tableProblems([...table, bookText], noted, decisions), [], 'a page that a note quotes')
     assert.match(tableProblems([...table, bookText], everything, decisions).join('\n'), /abookofbirds00made_djvu\.txt: a page that nothing reads/, 'the same page without the note')
     assert.match(tableProblems(table, noted, decisions).join('\n'), /abookofbirds00made_djvu\.txt: quoted, and not in the table/, 'the note without the page\'s row')
+    // The page of a category of Wikimedia Commons and the page of another file (answered on 14 December 2026): each is
+    // a row without a card that a note on a name that one other page ties quotes, and is in the table for nothing else.
+    const category = { ...row('page'), card_id: '-', what: 'category', address: 'https://commons.wikimedia.org/wiki/Category:Ardea_minor_(illustrations)' }
+    const file = { ...row('page'), card_id: '-', what: 'file', address: 'https://commons.wikimedia.org/wiki/File:A_made-up_file_of_another_print.jpg' }
+    const withNotes = (...notes) => ({ ...everything, [anyone]: { ...everything[anyone], notes } })
+    const byCategories = { kind: 'name-tie-page-name', name: 'Ardea minor', quotes: [{ field: 'category', words: 'Ardea minor (illustrations)' }, { in: category.address, words: 'Ardea minor' }] }
+    const byAnotherFile = { kind: 'name-tie-other-file', name: 'Ardea minor', quotes: [{ in: file.address, words: 'Ardea minor' }] }
+    assert.deepEqual(tableProblems([...table, category, file], withNotes(byCategories, byAnotherFile), decisions), [], 'the two pages, each quoted by its note')
+    for (const [what, rows, records, message] of [
+        ['a category\'s page that nothing reads', [...table, category], everything, /Category:Ardea_minor_\(illustrations\): a page that nothing reads/],
+        ['another file\'s page that nothing reads', [...table, file], everything, /File:A_made-up_file_of_another_print\.jpg: a page that nothing reads/],
+        ['a category\'s page that another note quotes', [...table, category], withNotes({ kind: 'sex-from-plumage', figure: 'a brown bird', quotes: [{ in: category.address, words: 'brown' }] }),
+            /a category's page is the page of a category of Wikimedia Commons, quoted by a note "name-tie-page-name" and by nothing else/],
+        ['a page of another kind as a category\'s page', [...table, { ...category, address: file.address }], withNotes({ ...byCategories, quotes: [{ in: file.address, words: 'Ardea minor' }] }),
+            /a category's page is the page of a category of Wikimedia Commons, quoted by a note "name-tie-page-name" and by nothing else/],
+        ['another file\'s page that the other kind of note quotes', [...table, file], withNotes({ ...byCategories, quotes: [{ in: file.address, words: 'Ardea minor' }] }),
+            /another file's page is a file page of Wikimedia Commons that is no plate's own, quoted by a note "name-tie-other-file" and by nothing else/],
+        ['a plate\'s own page as another file\'s page', table.map(entry => entry === row('page') ? { ...entry, card_id: '-', what: 'file' } : entry),
+            withNotes({ ...byAnotherFile, quotes: [{ in: row('page').address, words: 'Ardea minor' }] }), /another file's page is a file page of Wikimedia Commons that is no plate's own/],
+        ['the category\'s page taken out while the note quotes it', [...table, file], withNotes(byCategories, byAnotherFile), /Category:Ardea_minor_\(illustrations\): quoted, and not in the table/],
+        ['a row without a card that is none of the five', [...table, { ...category, what: 'tie' }], withNotes(byCategories), /a row without a card is a person's page, a book's or a species', a category's or another file's/],
+    ])
+        assert.match(tableProblems(rows, records, decisions).join('\n'), message, what)
 })
 
 // ---- Where each thing the site shows was read ------------------------------------------------------
@@ -3949,6 +4054,8 @@ const NOTE_SENTENCES = {
     'picture-of-a-painting': ['NOTE_PICTURE_OF_A_PAINTING', 'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.'],
     'year-of-the-work': ['NOTE_YEAR_OF_THE_WORK', 'The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.'],
     'two-years-on-page': ['NOTE_TWO_YEARS_ON_PAGE', 'The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.'],
+    'name-tie-page-name': ['NOTE_NAME_TIE_PAGE_NAME', 'The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card\'s scientific name for one species.'],
+    'name-tie-other-file': ['NOTE_NAME_TIE_OTHER_FILE', 'The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.'],
 }
 // The one kind whose sentence has a second wording: a name tied in two steps, where the note names another bird that
 // the older name was also used for. It has a second place, for that bird.
@@ -3959,6 +4066,13 @@ const NOTE_MAKER_NOT_LETTERED_UNSAID = 'No signature and no maker\'s line was fo
 // The date of a volume, an edition or a whole work has a second wording, with the same place: for a note that says
 // that the plate's public-domain ground rests on that date.
 const NOTE_YEAR_OF_THE_WORK_GROUND = 'The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.'
+
+// A name that the file's own page gives and one other page ties has a second wording, with the same place: for a tie
+// that goes by categories of Wikimedia Commons, where the first says that Wikispecies gives both names.
+const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = 'The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.'
+// The one kind whose first wording has a second place: a name that another file's page ties, for the names the file's
+// own page gives, which the site joins with commas.
+const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\', \')'] }
 
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
@@ -3975,8 +4089,10 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         const written = service.match(new RegExp(`export const ${name} =\\s+phrase\\('((?:[^'\\\\]|\\\\.)+)'\\)`))?.[1].replace(/\\(.)/g, '$1')
         assert.equal(written, sentence, `${kind}: the site's constant ${name} is not that sentence`)
         const place = NOTE_GIVES[kind] ? `, place: '{${NOTE_GIVES[kind]}}', fill: note.${NOTE_GIVES[kind]}` : ''
-        assert.ok(service.includes(`case '${kind}': return { text: ${name}${place} }`), `${kind}: the site does not say the note with ${name}`)
+        const second = NOTE_SECOND_PLACE[kind] ? `, second: { place: '{${NOTE_SECOND_PLACE[kind][0]}}', fill: ${NOTE_SECOND_PLACE[kind][1]} }` : ''
+        assert.ok(service.includes(`case '${kind}': return { text: ${name}${place}${second} }`), `${kind}: the site does not say the note with ${name}`)
         assert.equal(sentence.includes(`{${NOTE_GIVES[kind]}}`), NOTE_GIVES[kind] !== undefined, `${kind}: the place of what the note gives`)
+        assert.equal(sentence.includes(`{${NOTE_SECOND_PLACE[kind]?.[0]}}`), NOTE_SECOND_PLACE[kind] !== undefined, `${kind}: the second place of its sentence`)
     }
     // The second wording of the one kind that has two: a string of the pack with both places, written in one piece, and
     // the site says it for a note that names another bird.
@@ -4005,13 +4121,25 @@ test('a note of a credit has one form for every kind: its kind and what the kind
     const [beforeTheGround, afterTheGround] = NOTE_SENTENCES['year-of-the-work'][1].split('; ')
     assert.equal(NOTE_YEAR_OF_THE_WORK_GROUND, `${beforeTheGround}, and the plate's public-domain ground rests on it; ${afterTheGround}`,
         'the second wording is the first with what rests on the date said in it')
+    // The second wording of a name that the file's own page gives: a string of the pack with the same place, written in
+    // one piece, and the site says it for a note whose tie goes by categories. It begins as the first wording does, and
+    // neither wording says more than the pages do: the first names Wikispecies, the second the categories.
+    assert.ok(strings.includes(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES), 'the second wording of a name that the file\'s own page gives is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = phrase('${NOTE_NAME_TIE_PAGE_NAME_CATEGORIES.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_PAGE_NAME_CATEGORIES is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-page-name\' && note.by === \'categories\')\n    return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: \'{name}\', fill: note.name }'),
+        'the site does not say a name that the file\'s own page gives with its second wording where the tie goes by categories')
+    const [sameStart] = NOTE_SENTENCES['name-tie-page-name'][1].split(', and ')
+    assert.ok(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES.startsWith(`${sameStart}, and `) && /categories of Wikimedia Commons/.test(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES)
+        && !/Wikispecies/.test(NOTE_NAME_TIE_PAGE_NAME_CATEGORIES) && /Wikispecies/.test(NOTE_SENTENCES['name-tie-page-name'][1]), 'the two wordings begin alike, and each names what ties the name')
+    // The sentence of a name that another file's page ties says three things and does not say that the two files show one plate.
+    assert.doesNotMatch(NOTE_SENTENCES['name-tie-other-file'][1], /same (?:plate|print|picture)|one (?:plate|print)/)
     // The year that is not known has no sentence: the credit says it where the year stands, in the import's words.
     assert.match(source, /^YEAR_NOT_KNOWN = 'year not known'$/m)
     assert.doesNotMatch(service, /case 'year-not-known'/)
 
     await onTheMadeUpPlate(async ({ tried, refused, pictures, whole }) => {
         // Each kind in its form passes, and the credit has the note with the one thing its sentence gives.
-        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting'],
+        assert.deepEqual(NOTE_KINDS.filter(kind => !(kind in MADE_UP_NOTES)), ['name-tie-page', 'name-tie-category', 'name-tie-older', 'picture-of-a-painting', 'name-tie-page-name', 'name-tie-other-file'],
             'the kinds that are for a file of Wikimedia Commons, and the picture of a painting, which is for a record without a work and has a test of its own')
         assert.deepEqual(Object.keys(MADE_UP_NOTE_RECORD), Object.keys(MADE_UP_NOTES))
         for (const kind of Object.keys(MADE_UP_NOTES)) {
@@ -4500,6 +4628,118 @@ test('a plate that came in with a fault that stays is named with its fault, in a
     assert.match(broken(second), new RegExp(`^${ONE} ${everything[ONE].bird.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}: the list names the plate without the fault that stays$`, 'm'))
 })
 
+// A name that one other page ties (answered on 14 December 2026), for a file of Wikimedia Commons whose own page does
+// not give the card's scientific name. "name-tie-page-name": the print letters no name of a bird (the record quotes
+// none as read on the plate, or a number alone); "name" is the name the file's own page gives the bird, in words quoted
+// from that page; and the words quoted from one other source hold that name and the card's scientific name: the page
+// Wikispecies has for the card's scientific name, or pages of categories of Wikimedia Commons, the first a category the
+// file's own page is filed under and each further one a category that a page before it is filed under. The credit is
+// given the name and what ties it. "name-tie-other-file": "name" is written by hand on the print's mount, read alike by
+// two readers and quoted by the record as read on the plate; words of the page of one other file of Wikimedia Commons
+// hold that name and the card's scientific name; and "gives" are the names the file's own page gives, each in words
+// quoted from that page. The credit is given the name and those names. Both are refused beside another note on a
+// name's tie, and where the quoted words do not hold the names. That the quoted words stand on the fetched pages, and
+// that the pages are rows of the fetch table, is held by check-fetched.py and by the tests of the files found by the
+// bird's name and of the fetch table. Shown on a file of the pack, changed, and on the made-up leaf of a book.
+test('a note says that one other page ties the name the plate\'s page gives, or a name written by hand on its mount, and every step is quoted', needsPython, async () => {
+    const id = foundByName.find(key => key in plates && !everything[key].notes && !everything[key].printedName && !everything[key].nameOfAnother)
+    assert.ok(id, 'no file of the pack to try the two kinds on')
+    const scientific = everything[id].scientific
+    const speciesPage = `https://species.wikimedia.org/wiki/${scientific.replaceAll(' ', '_')}`
+    const first = 'https://commons.wikimedia.org/wiki/Category:Ardea_minor_(illustrations)', second = `https://commons.wikimedia.org/wiki/Category:${scientific.replaceAll(' ', '_')}`
+    const otherFile = 'https://commons.wikimedia.org/wiki/File:A_made-up_file_of_another_print.jpg'
+    const listed = { kind: 'name-tie-page-name', name: 'Ardea minor', quotes: [{ field: 'Description', words: 'A plate of Ardea minor, from a made-up book' },
+        { in: speciesPage, words: 'Ardea minor Wilson, 1814' }, { in: speciesPage, words: scientific }] }
+    const filed = { kind: 'name-tie-page-name', name: 'Ardea minor', quotes: [{ field: 'category', words: 'Ardea minor (illustrations)' }, { in: first, field: 'category', words: scientific },
+        { in: second, words: `Species: ${scientific}` }, { in: second, words: 'Synonyms: Ardea minor Wilson, 1814' }] }
+    const other = { kind: 'name-tie-other-file', name: 'Ardea minor', readings: ['Ardea minor Wils.', 'Ardea minor Wils.'], gives: ['Ardea stellaris', 'Botaurus stellaris'],
+        quotes: [{ in: otherFile, words: `« Ardea minor » = ${scientific}` }, { field: 'Old Latin name', words: 'Ardea stellaris' }, { field: 'category', words: 'Botaurus stellaris' }] }
+    // The record as such a file's: no name read on the plate, for the first kind; the print's caption and the name
+    // written by hand, each quoted as read on the plate, for the second.
+    const bare = plate => { plate.read.name = [{ field: 'Description', words: 'A plate of Ardea minor, from a made-up book' }, { field: 'category', words: 'Ardea minor (illustrations)' }] }
+    const byHand = plate => {
+        plate.read.name = [{ on: 'plate', words: 'THE BITTERN' }, { on: 'plate', words: 'Ardea minor Wils.' }, { field: 'Old Latin name', words: 'Ardea stellaris' }, { field: 'category', words: 'Botaurus stellaris' }]
+    }
+    const onAFile = (shape, note, change = () => {}) => runImport(changed(id, plate => { shape(plate); plate.notes = [structuredClone(note)]; change(plate.notes[0], plate) }), { mode: [] })
+    const [ofWikispecies, ofCategories, ofAnotherFile, numbered] = await Promise.all([onAFile(bare, listed), onAFile(bare, filed), onAFile(byHand, other),
+        // A number alone on the sheet is no name of a bird.
+        onAFile(plate => { bare(plate); plate.read.name.push({ on: 'plate', words: 'No. 85' }) }, listed)])
+    assert.equal(ofWikispecies.code, 0, ofWikispecies.stderr)
+    assert.deepEqual(ofWikispecies.written.credits[id].notes, [{ kind: 'name-tie-page-name', name: 'Ardea minor', by: 'wikispecies' }])
+    assert.equal(ofCategories.code, 0, ofCategories.stderr)
+    assert.deepEqual(ofCategories.written.credits[id].notes, [{ kind: 'name-tie-page-name', name: 'Ardea minor', by: 'categories' }])
+    assert.equal(ofAnotherFile.code, 0, ofAnotherFile.stderr)
+    assert.deepEqual(ofAnotherFile.written.credits[id].notes, [{ kind: 'name-tie-other-file', name: 'Ardea minor', gives: ['Ardea stellaris', 'Botaurus stellaris'] }])
+    assert.equal(numbered.code, 0, numbered.stderr)
+    // The test's own reading of a credit from a record says the same of each.
+    assert.deepEqual([listed, filed, other].map(note => noteCredit(note, everything[id])), [ofWikispecies, ofCategories, ofAnotherFile].map(run => run.written.credits[id].notes[0]))
+    const pageTie = { kind: 'name-tie-page', name: 'Ardea minor', readings: ['Ardea minor', 'Ardea minor.'], quotes: [{ field: 'Description', words: scientific }] }
+    const refusals = [
+        // And the rule can fail.
+        ['the page\'s name, with words of Wikispecies that do not hold it', bare, listed, note => { note.quotes[1].words = 'Ardea stellaris Linnaeus, 1758' },
+            /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ do not hold 'Ardea minor', the name the file's own page gives the bird: they tie no other name/],
+        ['the page\'s name, with words of Wikispecies that do not hold the card\'s scientific name', bare, listed, note => { note.quotes.pop() },
+            /"notes" \(name-tie-page-name\): the words quoted from the page of Wikispecies for .+ do not hold .+, the card's scientific name: a tie to another name is no tie to the card's bird/],
+        ['the page\'s name, with the page Wikispecies has for another species', bare, listed, note => { for (const quote of note.quotes.slice(1)) quote.in = 'https://species.wikimedia.org/wiki/Passer_domesticus' },
+            /"notes" \(name-tie-page-name\): the words quoted from other pages are of ONE source: the page Wikispecies has for the card's scientific name \("in": .+\), or pages of categories of Wikimedia Commons \("in": .+\), and of no other page and not of both/],
+        ['the page\'s name, with Wikispecies and a category\'s page', bare, listed, note => { note.quotes.push({ in: first, field: 'category', words: scientific }) },
+            /"notes" \(name-tie-page-name\): the words quoted from other pages are of ONE source/],
+        ['the page\'s name, with the page of a category that the file\'s own page is not filed under', bare, filed, note => { note.quotes[0] = { field: 'Description', words: 'A plate of Ardea minor' }; note.quotes.unshift({ field: 'category', words: 'Birds in art' }) },
+            /"notes" \(name-tie-page-name\): https:\/\/commons\.wikimedia\.org\/wiki\/Category:Ardea_minor_\(illustrations\) is the page of no category that the file's own page, or a page of a category quoted before it, is filed under/],
+        ['the page\'s name, with a further category\'s page that no page before it is filed under', bare, filed, note => { note.quotes[1].words = 'Herons in art' },
+            /"notes" \(name-tie-page-name\): https:\/\/commons\.wikimedia\.org\/wiki\/Category:\S+ is the page of no category that the file's own page, or a page of a category quoted before it, is filed under: the pages of categories begin with a category the file's own page is filed under/],
+        ['the page\'s name, on a record that quotes a name read on the plate', plate => { bare(plate); plate.read.name.push({ on: 'plate', words: 'ARDEA MINOR.' }) }, listed, () => {},
+            /"notes" \(name-tie-page-name\): the record quotes a name as read on the plate \("read\.name", "on": "plate": 'ARDEA MINOR\.'\), so the plate letters one: the note is for a plate that letters no name of a bird, or a number alone/],
+        ['the page\'s name, where the page\'s own words give the card\'s scientific name', bare, listed, note => { note.quotes[0].words = `Ardea minor = ${scientific}` },
+            /"notes" \(name-tie-page-name\): words quoted from the file's own page give the card's scientific name, .+: the page ties the plate itself, and the note is left out/],
+        ['the page\'s name, with no words of the file\'s own page that hold it', bare, listed, note => { note.quotes[0].words = 'A plate from a made-up book' },
+            /"notes" \(name-tie-page-name\): no words quoted from the file's own page \("field"\) hold 'Ardea minor', the name the note says that page gives the bird/],
+        ['the page\'s name, with no other page', bare, listed, note => { note.quotes.length = 1 },
+            /"notes" \(name-tie-page-name\): no words quoted from another page \("in"\): one other source says that the page's name is the card's bird/],
+        ['the card\'s scientific name as the page\'s name', bare, listed, note => { note.name = scientific },
+            /"notes" \(name-tie-page-name\): .+ is the card's scientific name, and the note is for another name that one other page ties to it: leave the note out/],
+        ['the page\'s name, beside a note that says that the file\'s own page gives the card\'s name', bare, listed, (note, plate) => { plate.notes.push(structuredClone(pageTie)) },
+            /"notes" \(name-tie-page-name\): one note on how the plate's name is tied: the kind says what the tie rests on/],
+        ['the page\'s name, beside the name the plate prints', bare, listed, (note, plate) => { plate.printedName = 'Ardea minor' },
+            /"notes" \(name-tie-page-name\): the credit says one thing of the plate's name: this note, which says what ties the name, or "printedName", and not both/],
+        ['a sentence typed into the note of the page\'s name', bare, listed, note => { note.sentence = 'It is the same bird.' },
+            /"notes" \(name-tie-page-name\): the kind, "name" and "quotes", and nothing else/],
+        ['a name by hand, with words of the other file\'s page that lack the card\'s scientific name', byHand, other, note => { note.quotes[0].words = '« Ardea minor » = Botaurus stellaris' },
+            /"notes" \(name-tie-other-file\): no words quoted from the page of the other file hold both 'Ardea minor' and .+, the card's scientific name: the note says that that page sets the hand-written name equal to the card's/],
+        ['a name by hand, read in two ways', byHand, other, note => { note.readings[1] = 'Ardea minor Wilson' },
+            /"notes" \(name-tie-other-file\): the two readings of the hand-written name differ \('Ardea minor Wils\.' and 'Ardea minor Wilson'\): the note is for a name that two readers read alike/],
+        ['a name by hand that the record does not quote as read on the plate', bare, other, () => {},
+            /"notes" \(name-tie-other-file\): "read\.name" quotes no lettering of the plate \("on": "plate"\) that holds 'Ardea minor': the name the credit gives is a name the record quotes as read on the plate/],
+        ['a name by hand, with the plate\'s own page as the other file\'s', byHand, other, (note, plate) => { note.quotes[0].in = plate.scan.page },
+            /"notes" \(name-tie-other-file\): the words quoted from another page \("in"\) are of the page of ONE other file of Wikimedia Commons, and not of the plate's own page or of any other page/],
+        ['a name by hand, with the page of a category as the other file\'s', byHand, other, note => { note.quotes[0].in = first },
+            /"notes" \(name-tie-other-file\): the words quoted from another page \("in"\) are of the page of ONE other file of Wikimedia Commons/],
+        ['a name by hand, with a name that no quoted words of the file\'s own page hold', byHand, other, note => { note.gives.push('Ardea alba') },
+            /"notes" \(name-tie-other-file\): no words quoted from the file's own page hold 'Ardea alba', a name the note says that page gives the plate/],
+        ['a name by hand, without the names the file\'s own page gives', byHand, other, note => { delete note.gives },
+            /"notes" \(name-tie-other-file\): "gives", the names the file's own page gives the plate, each as the page has it/],
+        ['a name by hand, where the file\'s own page gives the card\'s scientific name', byHand, other, note => { note.quotes.push({ field: 'Description', words: scientific }) },
+            /"notes" \(name-tie-other-file\): words quoted from the file's own page give the card's scientific name, .+: the page ties the plate itself, and the note is left out/],
+        ['a name by hand, beside a note that says that the file\'s own page gives the card\'s name', byHand, other, (note, plate) => { plate.notes.push(structuredClone(pageTie)) },
+            /"notes" \(name-tie-other-file\): one note on how the plate's name is tied: the kind says what the tie rests on/],
+        ['a sentence typed into the note of a name by hand', byHand, other, note => { note.sentence = 'The two files show one print.' },
+            /"notes" \(name-tie-other-file\): the kind, "name", "readings", "gives" and "quotes", and nothing else/],
+    ]
+    const runs = await Promise.all(refusals.map(([, shape, note, change]) => onAFile(shape, note, change)))
+    refusals.forEach(([what, , , , message], at) => {
+        assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+        assert.match(runs[at].stderr, message, what)
+    })
+    // And a plate from a book is tied by its book or by a list of names: the kinds are for a file of Wikimedia Commons.
+    await onTheMadeUpPlate(async ({ refused }) => {
+        await refused([
+            ['the page\'s name on a leaf of a book', plate => { delete plate.read.name; plate.notes = [{ kind: 'name-tie-page-name', name: 'Ardea minor',
+                quotes: [{ field: 'title', words: 'Ardea minor' }, { in: MADE_UP_SPECIES_PAGE, words: 'Ardea minor Wilson, 1814' }, { in: MADE_UP_SPECIES_PAGE, words: 'Botaurus lentiginosus' }] }] },
+                /"notes" \(name-tie-page-name\): the note is for a file of Wikimedia Commons, whose own page names its bird; a plate from a book is tied by its book \("name-tie-book", "name-tie-unlettered"\) or by a list of names \("name-tie-list"\)/],
+        ])
+    })
+})
+
 // What check-fetched.py makes of a note on how a name is tied, shown on a folder the test makes: the words such a
 // note quotes are looked up on the fetched page they name (the page of Wikispecies, a text of the plate's own book, the
 // file's own page), and a category that a note quotes as all that ties the plate is one of the categories the fetched
@@ -4649,6 +4889,58 @@ test('the words that tie a name are on the fetched pages, and a category a note 
         const onlyUsed = onThePage(ofThePage([{ field: 'Description', words: scientific }]), filePage(['Birds in art'], used))
         assert.notEqual(onlyUsed.status, 0, 'a page tie that quotes the title of a page that uses the file went unnoticed')
         assert.match(onlyUsed.stderr, new RegExp(`^${id} notes \\(name-tie-page\\): '${regExp(scientific)}' stands on the fetched page only among its categories and the titles of the pages that use the file, or not at all: `))
+        // A name that one other page ties (answered on 14 December 2026). The note quotes a category of the file's own
+        // page and, where the tie goes by pages of categories, the category each such page is filed under: each is held
+        // to the list at the foot of the page it is quoted from. The words quoted from the other pages are looked up on
+        // them like every note's, and a page that is no row of the table is no page that was fetched.
+        const pageName = 'Ardea minor', ownCategory = `${pageName} (illustrations)`
+        const firstPage = `https://commons.wikimedia.org/wiki/Category:${ownCategory.replaceAll(' ', '_')}`, secondPage = `https://commons.wikimedia.org/wiki/Category:${scientific.replaceAll(' ', '_')}`
+        const byCategories = structuredClone(plate)
+        byCategories.read.name = [{ field: 'category', words: ownCategory }]
+        byCategories.notes = [{ kind: 'name-tie-page-name', name: pageName, quotes: [{ field: 'category', words: ownCategory }, { in: firstPage, field: 'category', words: scientific },
+            { in: secondPage, words: `Species: ${scientific}` }, { in: secondPage, words: `Synonyms: ${pageName} Wilson, 1814` }] }]
+        const pageWith = (filedUnder, words = []) => Buffer.from(`<!DOCTYPE html><html><body>${words.map(text => `<p>${escaped(text)}</p>`).join('')}`
+            + '<div id="catlinks" class="catlinks"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: '
+            + `<ul>${filedUnder.map(link).join('')}</ul></div></div></body></html>`)
+        const withPages = (record, own, pages) => {
+            const changed = structuredClone(record)
+            changed.fetched.page.sha256 = sha256(own)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            return check(id, changed, [[id, 'rendition', changed.fetched.rendition.address, rendition], [id, 'page', changed.fetched.page.address, own], ...pages])
+        }
+        const ownPage = filePage(['Birds in art', ownCategory])
+        const firstFiled = pageWith([scientific, 'Herons in art']), secondSays = pageWith(['Birds of America'], [`Species: ${scientific}`, `Synonyms: ${pageName} Wilson, 1814`])
+        const chained = withPages(byCategories, ownPage, [['-', 'category', firstPage, firstFiled], ['-', 'category', secondPage, secondSays]])
+        assert.equal(chained.status, 0, chained.stderr)
+        assert.match(chained.stdout, / 2 categories that notes quote for a name's tie are categories their pages are filed under\.$/m)
+        // The category the note quotes of the file's own page stands on that page in words and is no category of it.
+        const notFiled = withPages(byCategories, filePage(['Birds in art'], `<p>${escaped(ownCategory)}</p>`), [['-', 'category', firstPage, firstFiled], ['-', 'category', secondPage, secondSays]])
+        assert.notEqual(notFiled.status, 0, 'a category that the file\'s fetched page is not filed under went unnoticed')
+        assert.match(notFiled.stderr, new RegExp(`^${id} notes \\(name-tie-page-name\\): '${regExp(ownCategory)}' is no category the fetched page is filed under \\(Birds in art\\): `
+            + 'the note says that categories tie the name the file\'s page gives to the card\'s bird, and quotes each category as its page names it ', 'm'))
+        // The page of the first category is not filed under the category the note quotes of it.
+        const notUnder = withPages(byCategories, ownPage, [['-', 'category', firstPage, pageWith(['Herons in art'], [scientific])], ['-', 'category', secondPage, secondSays]])
+        assert.match(notUnder.stderr, new RegExp(`^${id} notes \\(name-tie-page-name\\): '${regExp(scientific)}' is no category the fetched page is filed under \\(Herons in art\\): .+\\(${regExp(firstPage)}\\)$`, 'm'))
+        // Words that the page of the last category does not hold, and a page that is no row of the table.
+        const notSaid = withPages(byCategories, ownPage, [['-', 'category', firstPage, firstFiled], ['-', 'category', secondPage, pageWith(['Birds of America'], [`Species: ${scientific}`])]])
+        assert.match(notSaid.stderr, new RegExp(`^${id} notes \\(name-tie-page-name\\): the page does not say 'Synonyms: Ardea minor Wilson, 1814' \\(${regExp(secondPage)}\\)$`, 'm'))
+        const noRow = withPages(byCategories, ownPage, [['-', 'category', firstPage, firstFiled]])
+        assert.match(noRow.stderr, new RegExp(`^${id} notes \\(name-tie-page-name\\): ${regExp(secondPage)} is not a page of fetched\\.tsv$`, 'm'))
+        // The same name tied by the page Wikispecies has for the card's scientific name, and a hand-written name tied by
+        // the page of another file: the words are on those pages, or the note is refused.
+        const listPage = `https://species.wikimedia.org/wiki/${scientific.replaceAll(' ', '_')}`, otherFile = 'https://commons.wikimedia.org/wiki/File:A_made-up_file_of_another_print.jpg'
+        const byTheList = structuredClone(byCategories)
+        byTheList.notes[0].quotes = [{ field: 'category', words: ownCategory }, { in: listPage, words: `${pageName} Wilson, 1814` }, { in: listPage, words: scientific }]
+        assert.equal(withPages(byTheList, ownPage, [['-', 'species', listPage, pageWith([], [`${pageName} Wilson, 1814`, scientific])]]).status, 0)
+        assert.match(withPages(byTheList, ownPage, [['-', 'species', listPage, pageWith([], ['Ardea stellaris Linnaeus, 1758', scientific])]]).stderr,
+            new RegExp(`^${id} notes \\(name-tie-page-name\\): the page does not say 'Ardea minor Wilson, 1814' \\(${regExp(listPage)}\\)$`, 'm'))
+        const byAnotherFile = structuredClone(byCategories)
+        byAnotherFile.notes = [{ kind: 'name-tie-other-file', name: pageName, readings: [`${pageName} Wils.`, `${pageName} Wils.`], gives: [pageName],
+            quotes: [{ in: otherFile, words: `« ${pageName} » = ${scientific}` }, { field: 'category', words: ownCategory }] }]
+        assert.equal(withPages(byAnotherFile, ownPage, [['-', 'file', otherFile, pageWith(['Birds in art'], [`« ${pageName} » = ${scientific}`])]]).status, 0)
+        assert.match(withPages(byAnotherFile, ownPage, [['-', 'file', otherFile, pageWith(['Birds in art'], [`« ${pageName} » = Botaurus stellaris`])]]).stderr,
+            new RegExp(`^${id} notes \\(name-tie-other-file\\): the page does not say '« Ardea minor » = ${regExp(scientific)}' \\(${regExp(otherFile)}\\)$`, 'm'))
+        assert.match(withPages(byAnotherFile, ownPage, []).stderr, new RegExp(`^${id} notes \\(name-tie-other-file\\): ${regExp(otherFile)} is not a page of fetched\\.tsv$`, 'm'))
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }
@@ -5812,14 +6104,16 @@ test('the strings of the switch and of the info button the plates once had, and 
 // `{older}` and `{another}` are the older name that a plate's page gives it and the other bird that name was also used
 // for, in the sentence of a name tied in two steps: a translation that has lost either falls back to English as well.
 // `{of}` is which of the three the date of a credit is the date of (the volume, the edition, the whole work), and
-// `{other}` the second year that a plate's page gives: those fall back to English too.
+// `{other}` the second year that a plate's page gives: those fall back to English too. `{names}` is where the sentence of a
+// name that another file's page ties gives the names the plate's own page gives, beside `{name}`: a translation that has
+// lost either falls back to English.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
-        ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'],
+        ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

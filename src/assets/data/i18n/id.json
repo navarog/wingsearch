@@ -16045,6 +16045,15 @@
     },
     "The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate's own.": {
       "Translated": null
+    },
+    "The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card's scientific name for one species.": {
+      "Translated": null
+    },
+    "The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card's scientific name.": {
+      "Translated": null
+    },
+    "The print's caption is no name of this card's bird. A name written by hand on its mount, {name}, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.": {
+      "Translated": null
     }
   },
   "parameters": {

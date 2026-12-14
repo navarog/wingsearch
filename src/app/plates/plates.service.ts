@@ -86,6 +86,12 @@ export interface PlateLicence {
  * `rests` is there where the plate's public-domain ground rests on that date.
  * `two-years-on-page`: the plate's page gives a second year, `other`, beside the one the credit
  * shows, and nothing that was read says which of the two is the plate's.
+ * And two are for a name that one other page ties, where the plate's own page does not give this
+ * card's scientific name. `name-tie-page-name`: the plate letters no name of a bird; its page
+ * names the bird `name`, and `by` says what ties that name to this card's: Wikispecies, or
+ * categories of Wikimedia Commons. `name-tie-other-file`: `name` is written by hand on the
+ * print's mount, the page of another file of Wikimedia Commons sets it equal to this card's
+ * scientific name, and the plate's own page gives the names in `gives`.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -105,6 +111,8 @@ export type PlateNote =
   | { kind: 'picture-of-a-painting' }
   | { kind: 'year-of-the-work', of: string, rests?: boolean }
   | { kind: 'two-years-on-page', other: string }
+  | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
+  | { kind: 'name-tie-other-file', name: string, gives: string[] }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -380,6 +388,21 @@ export const NOTE_YEAR_OF_THE_WORK = phrase('The date in the credit is that of t
 export const NOTE_YEAR_OF_THE_WORK_GROUND = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.')
 // eslint-disable-next-line max-len
 export const NOTE_TWO_YEARS_ON_PAGE = phrase('The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.')
+/**
+ * A name that one other page ties (answered on 14 December 2026). The plate letters no name of a
+ * bird, its page names the bird in other words than this card's scientific name, and one other
+ * source gives both names for one bird: Wikispecies, or, in a second wording, categories of
+ * Wikimedia Commons. And a print whose caption is no name of this card's bird: a name written by
+ * hand on its mount is set equal to this card's scientific name by the page of another file, and
+ * the plate's own page gives other names, which go where the second braces are. That sentence
+ * does not say that the two files show one plate: no page says so.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_PAGE_NAME = phrase('The plate letters no name of a bird. Its page names the bird {name}, and Wikispecies, which volunteers write, gives that name and this card\'s scientific name for one species.')
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = phrase('The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.')
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_OTHER_FILE = phrase('The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -387,7 +410,9 @@ export const NOTE_TWO_YEARS_ON_PAGE = phrase('The page of this plate gives a sec
  * A maker whom the print does not letter has a second wording too, without a place: for a note
  * that gives no role, because the page does not say what the one it names did. And so has the
  * date of a volume, an edition or a whole work: for a note that says that the plate's ground
- * rests on that date.
+ * rests on that date. A name that the plate's page gives has a second wording for a tie that goes
+ * by categories, and the sentence of a name that another file's page ties has a second place, for
+ * the names the plate's own page gives.
  */
 type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
@@ -397,6 +422,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   if (note.kind === 'year-of-the-work' && note.rests)
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
+  if (note.kind === 'name-tie-page-name' && note.by === 'categories')
+    return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -414,6 +441,9 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'picture-of-a-painting': return { text: NOTE_PICTURE_OF_A_PAINTING }
     case 'year-of-the-work': return { text: NOTE_YEAR_OF_THE_WORK, place: '{of}', fill: note.of }
     case 'two-years-on-page': return { text: NOTE_TWO_YEARS_ON_PAGE, place: '{other}', fill: note.other }
+    case 'name-tie-page-name': return { text: NOTE_NAME_TIE_PAGE_NAME, place: '{name}', fill: note.name }
+    // eslint-disable-next-line max-len
+    case 'name-tie-other-file': return { text: NOTE_NAME_TIE_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{names}', fill: note.gives.join(', ') } }
     default: return null
   }
 }
