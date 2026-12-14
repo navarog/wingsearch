@@ -4380,7 +4380,7 @@ where its foot is still under the window's lower edge;
 the next notches move the page until the search row holds the sidebar,
 whose box and foot are then whole in the window;
 and four notches more leave the page where it stands.
-The rest between two notches is a wait of the test's own, because a wheel's scroll slides and a browser keeps a run of notches with the box that took the first.
+The rest between two notches is a wait of the test's own, because a wheel's scroll can slide and a browser keeps a run of notches with the box that took the first.
 After a notch the test first waits for the page to draw,
 two frames in the page,
 and reads then:
