@@ -619,8 +619,9 @@ test.describe('the open list keeps to its room', () => {
   // A test a size of the window: the windows of the rows, and on the desktop three more. They were
   // one test that walked them all, five on the desktop, with a page loaded and three places of the
   // field read at each. Measured on 14 Dec 2026 on a busy machine with four workers: a size took 3.9
-  // to 4.9 s, the five of the desktop 20.5 to 23.3 s of the 30 s every test has, and with the page
-  // slowed two times 30.1 to 33.9 s, where 44 of 48 runs ran out of their time.
+  // to 4.9 s and the five of the desktop 20.5 to 23.3 s of the 30 s every test has. With the page
+  // slowed two times the five took 30.1 to 33.9 s in 24 runs that were given longer, and of 48 runs
+  // under the test's 30 s 44 ran out of their time and four ended at 29.9 to 30.0 s.
   const ROOMS = Object.entries({ desktop: [...WINDOWS.desktop, [1280, 600], [1080, 800], [1920, 1080]], phone: WINDOWS.phone })
     .flatMap(([project, sizes]) => sizes.map(size => [project, size as [number, number]] as const))
 
