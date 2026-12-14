@@ -1,0 +1,568 @@
+{
+ "bird": "Chaetocercus mulsant",
+ "slug": "white-bellied-woodstar",
+ "name": "White-Bellied Woodstar",
+ "sources": {
+  "wikipedia": "White-bellied_woodstar",
+  "wikidata": "Q1265206"
+ },
+ "why": [
+  "The one thing the short article tells of this hummingbird that it tells of no other is how it flies: slowly, like a bumblebee, and small enough with it to feed where other hummingbirds hold territories. So the lead is the flight, with the length and the weight beside it.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article’s numbers of one unit, the heights of the land it lives on, stand on one ruler under Habitat; the map is filled for the one sentence that names the four countries, and the line under it says which parts of them another sentence names. The voice is left out: its one sentence is a quotation from another work."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Small, with a bumblebee’s slow flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small hummingbird flies slowly, the way a bumblebee does.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Because it is small and its flight is slow, it can feed inside territories that other hummingbirds hold.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.5",
+        "unit": "cm",
+        "as": "about 8.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "3.8–4",
+        "unit": "g",
+        "as": "about 3.8 to 4 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female both have a black bill that is nearly straight.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Their tails differ: a male’s is forked, a female’s is rounded.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male is dark bluish green above, and the green runs on to his flanks. His throat patch, called a gorget, shimmers reddish violet.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A white line curves down from behind his eye and meets his white upper breast.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "His belly is white, and so are patches on his flanks.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "His tail is forked and bluish green.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "Above, a female is bronzy green. She has a greyish mask, and behind the eye a buff stripe.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "She is white on the belly and tawny on the flanks, and her throat is pale cinnamon.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives along the edge of humid forests, in pastures, and on land that people farm.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most common",
+        "stat": {
+         "id": "alt-main",
+         "fig": "2,200–2,800",
+         "unit": "m",
+         "as": "2,200 and 2,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Regularly found down to",
+        "stat": {
+         "id": "alt-low",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Reported",
+        "other": true,
+        "stat": {
+         "id": "alt-high",
+         "fig": "4,000",
+         "unit": "m",
+         "as": "as high as 4,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The bars show how high up the land is where it is found."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It takes nectar from many kinds of plants and trees that flower. Lantana, Inga and Agave are among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It searches for food at every height among the plants.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Small arthropods are part of its food too.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "One nest has been found: in Ecuador, in the month of April.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sat in a tree, about 10 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "People know next to nothing about the time of year when it breeds.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It does not defend the places where it feeds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "For the most part it stays put and does not migrate.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "But the records from up to 4,000 m suggest that it moves higher or lower with the seasons.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Ecuador, Peru and Bolivia are each filled whole, though another sentence places the bird in parts of them: from Colombia’s Central Andes and Eastern Andes southward, with gaps, to Cochabamba Department in Bolivia.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the four countries and no more. The bird lives in parts of them: its range begins in two mountain chains of Colombia, has gaps on its way south, and stops at Cochabamba Department in Bolivia, as the second line below says. Neither the mountains nor the department is marked on its own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is in four countries: Colombia, Ecuador, Peru and Bolivia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its range starts in Colombia, in the Central Andes and the Eastern Andes. From there it runs south, with gaps, through Ecuador and Peru and on into Bolivia, where it reaches Cochabamba Department.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many there are, but the number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Its range is large.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is counted as anything from uncommon to locally common, depending on the part of its range.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It seems to adapt to landscapes that people have made.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The outermost feathers of a male’s tail are bare shafts: they have no vanes.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "This bird is easily overlooked, so there may be more of them than people think.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It used to be placed in the genus Acestrura, along with several other species of today’s genus Chaetocercus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "They were moved to their present place late in the 20th century.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It belongs to a group of hummingbirds known as the “bee hummingbirds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The species is not split into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The middle feathers of a female’s tail are green; the others are cinnamon, with a broad black band close to the tip.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s11"
+   ],
+   "why": "left out for length; the page says that her tail is rounded, and How it looks already has its four tiles"
+  },
+  {
+   "say": "Its tribe is Mellisugini, its subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two names of science that a child of ten gains nothing from; the group’s English name stands under Its names"
+  },
+  {
+   "say": "The one nest found was about 10 m up, as a figure.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "as a figure it would take three more of Wikipedia’s words, and 5% of this short article is 23, which the length, the weight, the three heights and the map’s four names use up; the height is told in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: nothing in it gives one. Wikidata, item Q1265206, as it stood on 8 September 2026: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: nothing in it gives a number of eggs. Wikidata, item Q1265206, as it stood on 8 September 2026: no clutch size."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “White-bellied woodstar”, the revision of 19 September 2026: no sentence names one. Wikidata, item Q1265206, as it stood on 8 September 2026: nothing on threats."
+  }
+ ],
+ "doubts": [
+  "The lead: no sentence says outright what the bird is known for. The title takes the one thing the article tells of this bird’s way of life that marks it out: a slow flight likened to a bumblebee’s, which with its small size lets it feed on other hummingbirds’ ground. The likeness is of the flight, not of the bird’s size; the title and the first line keep it so.",
+  "Whose colours: the article describes the male in five sentences and then the female in four, and only the first of each row names the sex. A line on the male’s or the female’s colours cites the first sentence of its row as well, so that a reader can see whose feathers are meant.",
+  "The female’s face: the article sets its word for the grey patch in quotation marks, as a likeness and not as the words of another work; the line says a greyish mask in the page’s own words.",
+  "“Gorget”: the article uses the word and does not explain it. The line calls it a throat patch so that a child can follow.",
+  "The voice: the article’s one sentence on the calls (wp:Vocalization/p1/s1) gives them inside quotation marks, as the words of another work. Nothing of that work may stand on a page but a link, so no line rests on the sentence and no word of it is shown: the page says nothing of the voice.",
+  "The heights: the sentence gives a span where the bird is commonest, a lower height where it is still regular, and a greatest height that is only reported. All three stand on one ruler, each row named for what the sentence says of it; the generator knows no hedge for the lower one, so the row’s name carries it. Another sentence writes the greatest height without a comma (4000 m); the page writes 4,000 m.",
+  "The nest’s height is told in a line and is no figure: 5% of this short article is 23 words of Wikipedia’s, and the figures shown and the map’s four names take all 23.",
+  "No clutch: neither the article nor the item gives a number of eggs; Nesting has the one nest found, what is not known, the card’s line and a note in the sources.",
+  "The card prints no nest type for a hummingbird; the page shows the card’s word as it is.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "Food pictures: none. The build holds no picture of nectar, the food the article names first, and by the guide no other picture stands for a main food; the arthropods are told in a line.",
+  "The map rests on one sentence, the second of the opening, which names four lands and no more (Colombia, Ecuador, Peru, Bolivia): each is filled whole, kind “lives”, clause “named”. Another sentence says where in them the bird lives: from two chains of the Andes in Colombia southward, with breaks, by way of Ecuador and of Peru to Bolivia, where one department is the end. The map’s set has neither the mountain chains nor the department, so nothing finer can be drawn; by the answer of 7 Dec 2026 on a part the set lacks, the line under the map says which parts the source names.",
+  "Bolivia: the second sentence names it as the far end of the range and a department in it as the last place. Bolivia is filled because the opening sentence names it outright as a place of the bird; it joins Peru on the map.",
+  "Ecuador is drawn as the whole land (the area ECU), which takes in the Galapagos Islands. The set also has “Ecuador (main part)”. The guide takes the main part only where the source names the far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, as on the Short-Tailed Woodstar’s page, and the hand-back puts the main part as a decision.",
+  "Wikidata’s item has a range map as a file, without a source; a page shows no file of someone else’s and reads nothing from one.",
+  "No ruler of the length: the page’s ruler is the one of the three heights under Habitat, figures of one unit. A single bar for the length would give a reader nothing to compare, and the checker asks for one ruler on a page with figures, which the heights give."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -294,7 +294,7 @@
     {
      "line": {
       "id": "nest1",
-      "say": "Both sexes build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
+      "say": "The male and the female both build the nest, an open cup of grass and mud lined with fur and feathers, on some structure: a building, for instance, or an upright rock wall.",
       "on": [
        "wp:Breeding/p1/s3",
        "wp:Breeding/p1/s4"

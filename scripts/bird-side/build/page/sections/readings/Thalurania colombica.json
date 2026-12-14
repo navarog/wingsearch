@@ -247,7 +247,7 @@
    "verdict": "doubt",
    "line": "Its food is nectar, which it takes from various flowering plants.",
    "key_sha256": "5525090d5cb4ec4d7107a76f9526cb92d943f513c083c97c16d6055cb698e1e9",
-   "note": "Grounds: 'feeds on nectar […]'. 'Its food is nectar' can be read as nectar only, while another sentence says it also eats small arthropods.",
+   "note": "Grounds: 'feeds on nectar […]'. 'Its food is nectar' can be read as nectar only, while another sentence says it also eats […].",
    "rests_on": [
     "wp:Feeding/p1/s1"
    ]

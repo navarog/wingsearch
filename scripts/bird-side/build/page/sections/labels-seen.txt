@@ -151,6 +151,7 @@ A beetle stands for “insects”, and a mouse or rat for “rodents”. All thr
 A beetle stands for “insects”, and a rat for “small mammals”.
 A beetle stands for “insects”, and a rat for “small mammals”. All four words are an 1899 book’s.
 A beetle stands for “insects”, and cherries stand for “fruits”. The three words are an 1899 book’s.
+A beetle stands for “insects”, its main food.
 A beetle stands for “insects”, its main food. Of seeds it eats some.
 A beetle stands for “insects”, the word of a book of 1888–89; “seeds” is Wikipedia’s word.
 A beetle stands for “insects”, the word of an 1865 book.
@@ -409,6 +410,7 @@ A flock’s feeding ground
 A flycatcher of dry, open country
 A flying beetle stands for “beetles” and a rat for “rodents”. “Beetles” is an 1899 book’s word; “rodents” and “frogs” are Wikipedia’s.
 A flying beetle stands for “beetles”, an 1899 book’s word; a frog for “amphibians”, Wikipedia’s word.
+A flying beetle stands for “beetles”, and a shrimp of another kind for “amphipod shrimp”. The words under the three pictures are Wikipedia’s.
 A flying beetle stands for “beetles”, and an insect that could as well be a grasshopper stands for “crickets”. “Crickets” is the word of a book of 1840–44; the other two words are Wikipedia’s.
 A flying beetle stands for “beetles”, and cherries stand for “fruits”, which is an 1831 book’s word.
 A flying beetle stands for “beetles”.
@@ -776,6 +778,7 @@ Age on leaving the nest
 Age when a male gets his hood
 Age when a young bird can fly
 Age when able to fly
+Age when chicks fledge
 Age when it first breeds
 Age when it is almost as big as an adult
 Age when it leaves the nest
@@ -1104,6 +1107,7 @@ Birds, of what nesting eagles eat
 Birth weight
 Birth weight, on Wikidata
 Black as a crow
+Black bars, white bars
 Black chin, purple band
 Black head, white head
 Black mask, black nape
@@ -1540,6 +1544,7 @@ Eagles weighed for one handbook, of Russia.
 East Asia’s wintering birds
 Eastern Brazil: it reaches
 Eastern Ecuador: below
+Ecuador, only below
 Ecuador’s cloud forests
 Ecuador’s subtropical forests
 Ecuador’s two rows are the ends of the bird’s range in height there, from subtropical forest up to cloud forest. The last row is the forest of one cut-off population. Not every row fits inside the span of the first.
@@ -1590,6 +1595,7 @@ Elevation, northern subspecies
 Emus, as estimated in 2009
 Endangered: the Red List’s name for a species at very high risk of dying out in the wild.
 Energy saved at night
+England, Scotland, Wales and Ireland are filled from a book of 1873; Europe and Central Asia, each whole, for two names in a sentence of Wikipedia’s, which the first line below rests on too. Europe whole is more than the book says: of the Continent it speaks only of the mountainous countries. The Middle East and the Indian subcontinent are not drawn: the map has no area of either name.
 England, Wales and Scotland are filled from a book of 1899. Europe, Africa and Southern Asia are each filled whole for sentences of Wikipedia’s, though the first line below says most of Europe. That line takes the breeding range on to the East Siberian Mountains; beyond Europe the map fills no breeding land.
 England, Wales, Scotland, Japan and China are filled from an 1899 book, the other lands for sentences of Wikipedia’s; each land is filled whole; for the United States, for the Netherlands and for Denmark that is the main part. Not filled: Korea, and the British Isles beyond England, Wales and Scotland. Alaska shows as a breeding land only.
 Estimate for 2009–2010
@@ -1788,8 +1794,10 @@ Filled only for a sentence of Wikipedia’s, which names Cuba. The whole of Cuba
 Filled only for a sentence of Wikipedia’s, which names the Galápagos Islands: the whole group is filled. The first line below says more exactly where the bird lives: on Wolf and Darwin alone.
 Filled only for a sentence of Wikipedia’s, which names the Northern Territory. Of Australia this one part is filled and not the whole land. The Kimberley, in the first line below, is a district of Western Australia and has no area of its own on the map; Western Australia is left unfilled. The 1865 book’s Victoria River is a river and is not drawn.
 Filled only for a sentence of Wikipedia’s, which names the five countries of the first line below and no part of any, so each is filled whole. The bird is found at heights from 900 to 3,000 m, as the figure below says; the map marks no heights.
+Filled only for a sentence of Wikipedia’s, which names the four countries and no more. The bird lives in parts of them: its range begins in two mountain chains of Colombia, has gaps on its way south, and stops at Cochabamba Department in Bolivia, as the second line below says. Neither the mountains nor the department is marked on its own.
 Filled only for a sentence of Wikipedia’s, which names the six countries of the first line below. Each is filled whole, though the bird lives only on mountainsides there. Brazil, with the report from its west, is not filled. Nor is Mexico: the look-alike of Guerrero, in the second line below, may be a species of its own.
 Filled only for a sentence of Wikipedia’s, which names the three countries of the first line below and no part of any, so each is filled whole. The lines on the two subspecies name parts: the Andes in Colombia, and Peru no further south than two of its departments, Lima and Cuzco. The map set has no such parts, and the map marks no heights.
+Filled only for a sentence of Wikipedia’s, which names the two countries and no more. The bird lives in a part of each: from the south of Manabí Province in Ecuador as far as the northern part of La Libertad Department in Peru, as the second line below says.
 Filled only for a sentence of Wikipedia’s. It places the bird in the east of Brazil; the map fills the whole country. Pernambuco and São Paulo state, the two ends of the range in the second line below, are not marked on their own. Argentina, named in the third line for a stray, is not filled.
 Filled only for a sentence of Wikipedia’s. Mexico and its Yucatán Peninsula are drawn only as the five states that sentence lists. Of Belize the sentence names the north and west, of Guatemala the north; both are filled whole.
 Filled only for a sentence of Wikipedia’s. Mexico, the bird’s one country, is filled in its parts only: the five states the legend lists. Two of them are filled whole for a part that the sentence names, Nayarit for its south and Puebla for its west. Chiapas, where the second line below ends the range, is not filled.
@@ -1820,6 +1828,7 @@ Filled only for one sentence of Wikipedia’s: the eleven lands it lists, each w
 Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not filled. Of Saint Vincent the line names the island alone, and the map does not fill the Grenadines along with it. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.
 Filled only for one sentence of Wikipedia’s: the one behind the line below that tells where the subspecies A. n. nigricollis lives. In eight lands the map shows more land than that line tells of, for it has no areas for their parts. Trinidad and Tobago is filled as one country. Left plain: Argentina, named only for its far north; Uruguay, where the bird has been a vagrant; Chile, which is without it.
 Filled only for sentences of Wikipedia’s on where the bird lives today. In Shaanxi the birds are in Yangxian County; in Japan, on the Noto Peninsula and Sado Island. The rest of China, North Korea, Taiwan and the Russian Far East, lands of the past in the last line below, are left unfilled.
+Filled only for sentences of Wikipedia’s that give a land by its name. On the South American mainland that is eight countries. The first line below takes in the other countries there too, all but Chile and Uruguay; these others are not filled. Bolivia is filled whole for a sentence about its south. Texas, with its single record, is not filled.
 Filled only for sentences of Wikipedia’s, and each land whole (Ecuador and Chile without their far islands). French Guiana is filled for the words “the Guianas”. The north of Mexico and the south of Chile, Uruguay and Argentina are filled too, though the lines below place the bird only in parts of those lands. Arizona and Bonaire, where it has only strayed, are not filled.
 Filled only for sentences of Wikipedia’s, and only for the five lands that a sentence names one by one. The first line below says more: the whole mainland of South America but four countries. No other land of that mainland is filled. The two forests in the second line have no fill of their own; neither have Bahia and Pernambuco, whose coastal forests hold the part of the range that is cut off from the rest.
 Filled only for sentences of Wikipedia’s, each land whole. Mexico is left plain: the lines below name its south-east, a part of the land. Panama is left plain too: a line below has the bird seldom seen on its mainland. Tamaulipas, its home in former times, and the island of Coiba have no fill. In South America only the lands of the first line below are filled; Peru whole, though another line has the bird east of the Andes there.
@@ -1907,6 +1916,7 @@ Flying insects, as a share of its food
 Flying on migration
 Flying speed
 Flying time spent flapping
+Flying under water
 Flying, at its fastest
 Following the herds
 Following the rain
@@ -1956,6 +1966,7 @@ From 20 studies of what nesting eagles ate, across the range. Other prey made up
 From 723 stomachs, in a 1911 book.
 From 995 males and 1,189 females, weighed where they winter in North America.
 From Denali, Alaska, where they hatched, to the winter range
+From Trinidad there are reports of three.
 From a 1903 book, for the American form.
 From a 1903 book, for the form it calls the Arizona Acorn Woodpecker.
 From a 1903 book.
@@ -1969,6 +1980,7 @@ From a book of 1848, where the eggs “appear to vary” so in number.
 From a book of 1865: the mainland of Australia, for its words on the south of the land, and South Australia, for its specimens; not Tasmania, of which its writer was not certain. From sentences of Wikipedia’s: the whole of Australia and three more lands. Thailand is left plain: the first line below names only its south. Also not filled: South East Asia as a whole, New Zealand (its first known specimen, in 2024) and Moreton Bay, a bay. Java, which the book names only for the bird Horsfield named, has no fill of its own.
 From a book of 1873 the map fills England, Scotland, Ireland and Denmark (its main part); from sentences of Wikipedia’s, Western Europe and Japan. Not drawn for the book are its “all the middle, southern, and western countries” of the continent of Europe, words that name no single country; nor the Orkneys and Shetlands by themselves, from which it says the bird appears to be entirely absent; nor Sweden, Norway and Palestine, where it cites others that the bird is absent; nor South Africa, where its writer was not aware of its having been found; nor India, for which it gives a listing that one man made on another’s authority; nor Cashmere, where that authority states the bird to be common; nor China, of which it names one small island, where two examples were seen. Algeria, where the book says the bird occurs, is not filled: it is a land of Africa, and the lines below give the bird no land of Africa. The eastern Palearctic, named in the first of them, is not drawn: the words name no single land.
 From a book of 1873 the map fills Europe, for its words “it occurs throughout Europe”, and by name Norway and France (their main parts), Sweden and Ireland. From a sentence of Wikipedia’s it fills Russia. The book’s “British Islands”, a name for a group of islands, are not drawn under that name. The Orkney, Shetland and Western Islands are not drawn: the book says the bird does not go so far north as these islands. The rivers Don and Volga, near which the book sets the bird’s apparent limit in the east, are not drawn; the Magpies to the east and south of that limit the book calls “specifically distinct”. The Kamchatka Peninsula, the range’s eastern end in the first line below, is not drawn by itself, and the rest of temperate Eurasia, over which that line has the bird range, is not filled.
+From a book of 1873 the map fills Northern Africa, Turkey and Iran, for its words “Northern Africa, Asia Minor, and Persia”. For sentences of Wikipedia’s it fills Europe, Western Asia, Central Asia and New Zealand. Australia is not filled: its sentence has the bird in one stretch of it, between Brisbane and the Eyre Peninsula. The United States is not filled: its sentence names one part of it, the west of the Great Lakes region. India is not drawn: the book says the bird is not found there. The book’s British Islands, a group of islands, and its Continent, named as a whole, are not drawn under those names; nor, by themselves, are Norway, Sweden and Russia, which it names as one end of a stretch to the Mediterranean and Black Seas.
 From a book of 1873 the map fills Scotland and Ireland, each whole, though the book names the Grampians of Scotland and only “the more northern parts of Ireland”. From sentences of Wikipedia’s it fills Norway (its main part), Nepal, Mongolia, China (whole, though only western China is named) and, for the word “Siberia”, Russia in Asia. Turkey is not filled: the line below names its east as one end of the range in Asia’s mountains. No other land of Europe or Asia is filled, though that line gives the bird the north of Europe. Not drawn for the book are its “from Scandinavia to Prussia”, the two ends of a stretch; its “British Islands”, a group of islands; and the Peak district, the Cheviots, the Orkneys, the Outer Hebrides and Dumfriesshire, which it also names.
 From a book of 1888–89.
 From a book of 1899: Northern Europe, Ireland and Scotland; Northern Europe is marked “Lives” because the book says only that the bird ranges there in summer. From sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land; no winter is drawn in Europe.
@@ -2141,6 +2153,7 @@ Highest on Sumatra
 Highest, Malay Peninsula
 Highest, in some places
 Hind claw
+His calls on those display flights, in Wikipedia’s words
 His cruising height in display
 His distance from the female
 His long tail feathers alone
@@ -2423,6 +2436,8 @@ In Asia and on the mainland of Europe the owl may live much higher up.
 In Asia it nests up to
 In Australia, estimated in June 2023
 In California
+In Ecuador, usually below
+In Ecuador’s Loja Province
 In Europe
 In Europe, each year
 In Germany, autumn 2018
@@ -2806,6 +2821,7 @@ Length of the fish it mostly eats
 Length of the fish it prefers
 Length, 1888–89 book
 Length, a 1903 book
+Length, average bird
 Length, beak to tail
 Length, in Wikipedia
 Length, in a 1903 book
@@ -2961,6 +2977,7 @@ Mexico and Texas are filled from a book of 1903; Belize, Guatemala and Honduras 
 Mexico is filled from a 1903 book, five states of the United States for sentences of Wikipedia’s. Each state is filled whole, though the first line below has only southern California. Arizona and Texas, which lie between the filled states and Mexico, stay plain: no line here names either as a place of the bird.
 Mexico is filled from a book of 1903; South America, as a breeding land, and the Caribbean, as a winter land, for sentences of Wikipedia’s. North America, which the second line below also names as a breeding land, is not filled as a whole. The Atlantic and Gulf States and New Jersey of the first line are not drawn, nor are the winter coasts of the second.
 Mexico is filled from a book of 1903; every other fill is for a sentence of Wikipedia’s. Of the United States only Alaska and four states that a sentence names are filled: the rest of its west, which the book’s “Western U. S.” and the lines below take in, is not drawn. Texas is not filled: the lines below name only its western panhandle, for the whole year, and its south, for the winter. Of Canada only the west is filled. New England, Massachusetts and Nova Scotia, where the bird is only reported or accidental, are not filled; neither is the north of Central America, where its winter range ends.
+Mexico to Colombia, up to
 Mexico, Central America and Cuba are filled from a 1903 book, as winter lands. The seven states under “Lives” are filled, each whole, for a sentence of Wikipedia’s that names only a part of Texas, Florida, Georgia and South Carolina; the first line below has the bird breed in them. Not drawn, though the lines below name them: the south of Arizona and of New Mexico, and the Bahamas. Mexico is drawn as “Winters” though the bird also breeds in its north.
 Mice and mammals as small, in its diet
 Millions of them, and hard to see from land
@@ -2976,6 +2993,7 @@ More than 100 in one hole
 More typical life span
 Morocco, Algeria, Tunisia and Turkey are filled from a book of 1899; Europe and the lands of Asia are marked for words of Wikipedia’s. Europe is filled whole: with Iceland, where the first line below says the bird is missing, with all of the British Isles and the Mediterranean islands, and with the Faroe Islands and Svalbard, which no source names. Iran and Japan are filled whole, though Wikipedia names only their north. All of Russia in Asia is filled for “Siberia”, and Northeast China for “Manchuria”. Eastern Asia, named in the first line below, is not filled as a whole: of it the map fills Japan, North Korea and Northeast China, and Russia in Asia beside them. The Caucasus and Turkistan, named in the second line below, are not filled: the map has no area of either name.
 Morocco, up to
+Most common
 Most common below
 Most common, typically, at heights below
 Most die before this age
@@ -3251,6 +3269,7 @@ One nest, its largest measure
 One nest, two males
 One nest: how high
 One nest: how wide
+One of South America’s two smallest
 One of its most common calls, in Wikipedia’s words
 One of its occasional flights
 One on migration, in Ladakh
@@ -3403,6 +3422,8 @@ Recorded on Mount Everest
 Red List status
 Red shoulders and a screaming call
 Red, yellow and blue
+Regularly found down to
+Reported
 Reported as low as
 Reported in captivity
 Reporting rate in 2000
@@ -3504,6 +3525,7 @@ Small bird prey: redpolls
 Small males without breeding finery
 Small, plentiful and hardy
 Small, swift and unafraid
+Small, with a bumblebee’s slow flight
 Smallest females, down to
 Smallest prey: a bat
 So high above the ground is the tree hollow with the nest.
@@ -3748,6 +3770,7 @@ The bandit mask
 The bar shows the upper limit: the estimate is of fewer birds than that.
 The barbs that named it
 The bars show how high up the bird is found in each land, counted from sea level.
+The bars show how high up the land is where it is found.
 The beak’s length
 The bee catcher
 The bee hunter
@@ -4084,6 +4107,7 @@ The great mimic
 The great nest of twigs
 The great spread
 The great winter flocks
+The greatest height above the sea at which it is found, land by land. In Ecuador it lives only below its figure.
 The green that fades
 The grey and white eagle of the coasts
 The growl in the night
@@ -4535,6 +4559,7 @@ The red balloon
 The red cap
 The red crest
 The red crown
+The red face and the yellow bar
 The red forehead
 The red head
 The red horn
@@ -4943,6 +4968,7 @@ Usual height of nest sites
 Usually 2 to 4.
 Usually 4 to 7.
 Usually 4.
+Usually four or five.
 Usually it is found on low ground.
 Usually it is nearer 128 g.
 Usually lives no higher than
@@ -5027,6 +5053,7 @@ Weight, African birds
 Weight, Asian birds
 Weight, Snares Island
 Weight, across the whole range
+Weight, average bird
 Weight, form miles
 Weight, form novaehollandiae
 Weight, from
@@ -5192,6 +5219,7 @@ Wings spread, a 1903 book’s “extent”
 Wings spread, a typical adult
 Wings spread, about
 Wings spread, approximately
+Wings spread, average bird
 Wings spread, californicus
 Wings spread, females on average
 Wings spread, grown birds

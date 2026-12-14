@@ -161,7 +161,7 @@
     {
      "line": {
       "id": "food2",
-      "say": "It also eats small arthropods. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
+      "say": "It eats small arthropods as well. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
       "on": [
        "wp:Feeding/p1/s3"
       ]

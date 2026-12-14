@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Black and white bars, by turns, cover a grown male almost all over. So it is in T. d. doliatus, the subspecies named like the species.",
+   "key_sha256": "d432d3189dee6089e5604d3ce82f40ba070f7888beee3a2fdc5ad3f2c61629ec",
+   "note": "The grounds say adult males of […]'. The line says only that.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "The bird has 12 subspecies; the others differ from that one and from each other.",
+   "key_sha256": "828aefb288438a4c23ca4b5ee4f009d9b52925917a435f6511de4ce653fffc8f",
+   "note": "The grounds give 'these 12 subspecies' and say the others 'differ from the […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On his upper side the black bars are the broad ones; underneath, the white bars are broader.",
+   "key_sha256": "ff05a57ecfb45fb18b83fccfc2cf8c5e6162d79ca33a3c2542c54cb2a9685b10",
+   "note": "The grounds say the black bars are 'thicker than […] the upperparts and 'thinner than the […]' on the underparts, which is what the line says.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "A grown female looks very different. Her crest and upper side are cinnamon-rufous; below she is buff with an ochre tint.",
+   "key_sha256": "9b767a6a0c2cec65b3a1c9e9ec09c4b051a8043fe2b1ff579cb44d2ac2515bd3",
+   "note": "'Looks very different' rests on 'marked sexual dimorphism'. The grounds give a 'cinnamon-rufous […]', a buff chin and 'ochraceous-buff' underparts, which the line puts in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "A young male has bars as well, but in black and a light yellowish brown.",
+   "key_sha256": "b6e0a09222bd951346cf4342de6ef153dcf4475dc379d103081ca4e0503217a0",
+   "note": "The grounds say 'Juvenile males are […].'",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "13006",
+   "verdict": "true",
+   "line": "How long: 15–18.5 cm",
+   "key_sha256": "b3c8b1a3559919d829d265f6f44a86de12cb8fa12b01ad50faa855b215fcb35f",
+   "note": "The sentence says '15 to 18.5 cm ... long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "13006",
+   "verdict": "true",
+   "line": "How heavy: 24–32 g",
+   "key_sha256": "61a56e3a9dcaba15c847fa7bbee36ad109db5d18158c49f75d43e37c164e44c1",
+   "note": "The sentence says 'weighs 24 to […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Male and female both carry a bushy crest. In the subspecies T. d. doliatus a grown male’s crest is black, and its middle feathers are white at the base.",
+   "key_sha256": "6da97cd66c802eb6fc96f49f0772aadd4ecdf33d4e66818ad89e69bf9c4bde8a",
+   "note": "The grounds say 'both sexes have […]' and, of nominate adult males, 'Their crest is […].'",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "A grown bird’s iris is pale yellow. The upper half of its bill is black and the lower half bluish grey; legs and feet are lead-grey.",
+   "key_sha256": "5d22dad7636caca6b961f066d0d7cec04fbcfc450c5f3f4fe22e33f94354f373",
+   "note": "The grounds say adults of both […]'. Upper and lower bill are plain words for maxilla and mandible.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "look3",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Like every bird of its genus it has a stout bill with a hook, as true shrikes have.",
+   "key_sha256": "c0647dbd8ff13897e2ac7d5cba6c004a3e2461b1f81dbd140a7fd6636f722fbe",
+   "note": "The grounds say of genus Thamnophilus: 'all have stout […]', which carries 'every bird of its genus'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Everywhere it prefers thick undergrowth to the higher parts of its habitat, and it keeps away from the inside of full-grown forest.",
+   "key_sha256": "d10b4c6a5ee835d92dfce673a3003c5c22bba9857f6432e27c97d90063dfb050",
+   "note": "The line restates \"In all areas […]\" without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "In much of Peru, and from Mexico to the north of South America, it lives in scrub, in riverside thickets, along the edges of dry woods and of regrown forest, and even in gardens.",
+   "key_sha256": "272988ff82172078d641b5262de1afe5fa54e2ddedc857df8ee87d186a900494",
+   "note": "The places (Mexico, Central America […], much of Peru) and the habitats are as the source gives them; leaving out \"especially second-growth\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "River islands are where it often turns up in eastern Colombia. In Ecuador, the north of Peru and a large part of Brazil’s Amazonia it lives almost only on them.",
+   "key_sha256": "be165796c817856d9a9614fabe4be1f1a9030a91c33e8778d89dd5f62cde735f",
+   "note": "\"Often occurs\" in eastern Colombia and \"almost exclusively\" in Ecuador, northern […] are kept as \"often turns up\" and \"almost only\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "alt-ven",
+   "kind": "fig",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Venezuela: up to 2,000 m",
+   "key_sha256": "f136d91781848789f789b4d0395fec490ccb5c46772f7b8233e3a556870d20a3",
+   "note": "\"In Venezuela it […]\" carries \"up to 2,000 m\"; leaving out that most records are […] is an omission, not a change.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "alt-mex",
+   "kind": "fig",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Mexico to Colombia, up to: 1,500 m",
+   "key_sha256": "bbe30db506d85617e173a37533e365641a7a1c9d71cce41e422a7df9ce004112",
+   "note": "\"In Mexico, Central […]\" carries \"Mexico to Colombia, up to: 1,500 m\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "alt-ecu",
+   "kind": "fig",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Ecuador, only below: 250 m",
+   "key_sha256": "27c6c1b6ba21f73b0b7bd263beb2de2c11b86668e5b53a737a494f3075b839f1",
+   "note": "This matches \"In Ecuador it […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Its diet is very mixed. Above all it eats insects of many kinds, grown ones and larvae. Seeds, fruit, small lizards and arthropods other than insects make up a good share as well.",
+   "key_sha256": "e5492e9aa079c43026ad5455b27d6c1fad2c0ed03f94d77f31f5d33ef61695ed",
+   "note": "\"Cosmopolitan diet\", \"primarily feeds on […]\" and \"significant amounts of […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "It usually picks prey off trunks, branches, stems and leaves with a quick stabbing move.",
+   "key_sha256": "03b12809dd615299071fcb5eecd987471de4207fc01d0d190bd8575906bf3610",
+   "note": "This matches \"It usually gleans […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "It typically looks for food in pairs that keep close together among thick leaves, between the ground and about 3 m up; but it will go up to 10 m high.",
+   "key_sha256": "4bf6ca85260ad76b685d7680a11ad7a416bd546ad81204b458c40788598a1397",
+   "note": "\"Typically forages in […]\" is kept, with its hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "It hops. Helped by its wings, it jumps from the ground upwards and from one branch to the next; it climbs vines and branches too.",
+   "key_sha256": "7ca94078c939cbf218a452dba8590a42d0d6ce1ba8eeeab481de88fce2df0e2c",
+   "note": "This matches \"It hops and […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "The nest is an open cup, tightly woven but thin in the wall, made of twigs, grasses, vines and fibres from plants and fungi.",
+   "key_sha256": "42a4639d5cef0fed5346d2ce05f516eeb13bfb4cdb98099f2d34fe99159ca582",
+   "note": "Matches \"tightly woven, though […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Usually it hangs by its rim in the fork of a branch, as much as 10 m above the ground; how high seems to differ from region to region.",
+   "key_sha256": "3a78fa3d3fb71504d95bfbf8c4099b8d0b7e2847c037188434b614b74ad91b16",
+   "note": "\"Usually\", \"up to 10 m\" (as much as) and \"heights appear to […]\" (seems to differ) are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "The eggs are warmed by both parents during the day, but at night by the female alone.",
+   "key_sha256": "e3db042b649781e3b8c0b9691d8647022d66e13061a34238bc4cab014bce48c8",
+   "note": "Matches \"Both parents incubate […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "In one study in Costa Rica the eggs were sat on for 13 days, counted from the second egg.",
+   "key_sha256": "b972b5ad31f35c521f7564a44729f9d9d0ef52521e398f65cb38badcf0e6bb8a",
+   "note": "The ground says \"In a Costa […]\"; the line keeps it to one study.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Male and female both build the nest, and father and mother both keep the nestlings warm and bring them food.",
+   "key_sha256": "d6a8ba837925c61e8aa4b26dcddd4ff6324d8f2c792569204207e84e2bbb9537",
+   "note": "Matches \"Both sexes build […]\" and \"Both parents brood […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Studies in other countries found that the young were fledged 10 to 13 days after they hatched.",
+   "key_sha256": "848399992854b72f74c1c2da44577a63165633b376dbb68b7e711f5933433d0c",
+   "note": "Matches \"In studies in […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Each bird keeps to one mate, and a pair defends its territory with vigour all year round.",
+   "key_sha256": "acc388f21ce481157e5842446a20b272de7e15a7b1d89d9053fd3590ad2ee25d",
+   "note": "\"monagamous and pairs […]\" is carried faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Male and female both sing. A singer leans forward in a bow with its neck stretched, and its tail pumps up and down.",
+   "key_sha256": "dc99e15807af0521bddfcf067fbd178c1dbdfd24789b13ba0d4bbb6cf51d7d16",
+   "note": "\"Both sexes … sing; while singing […]\". Only the order of the actions differs.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "A male raises his crest; in the subspecies whose crest feathers are white at the base, that white then shows.",
+   "key_sha256": "65b03fbb039a956515f1e0afa99db5b72853fc7711f3ef7d2906daaf0e1d399f",
+   "note": "Matches \"Males erect their […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "song1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Its song has not been studied much across its range. The general pattern: a long run of loud notes, chuckling or cackling, that quickly climb and grow stronger, then go down and end on one emphatic last note.",
+   "key_sha256": "2393dd5d88bf34fbe29852a0dcd3964027be493cbdd677aaca2a373f3d04591f",
+   "note": "Keeps \"not been extensively […]\" and the quoted pattern \"rapidly ascend with […]\". \"Song or songs\" is plainly shortened to \"song\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "doubt",
+   "line": "Bolivia is filled whole, though its sentence speaks only of that land’s south. Every other land is filled whole for a sentence that gives its name and no part of it.",
+   "key_sha256": "9681877aa170a8c4d7fd319028407a86b20914e831f5048e2d0769d33d6acd16",
+   "note": "Bolivia is filled whole for \"southern Bolivia\", which T13 allows. But in \"In southern Bolivia […]\" the word \"southern\" may also cover Paraguay and Argentina, so it is unclear that their sentence gives them with no part. Also, by T14 the filled Trinidad is only its main part, so \"every other land is filled whole\" is not plainly so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Home is Mexico, Trinidad and Tobago, each country of Central America, and the South American mainland, where only Uruguay and Chile lack it.",
+   "key_sha256": "5924e81e0aa2ee5dac905b7635f30b5a24ec1ee92fc2bf4b8ed6448a8f19c51c",
+   "note": "The ground says \"Mexico, every country […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Wherever it lives, it stays the whole year.",
+   "key_sha256": "1fc9d1b7d5d05eb6fb9f4ca527ee25eb886afe426ed6dfbfc7f526a1087a1396",
+   "note": "The ground says \"a year-round […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Southern Texas has a single accepted record of the bird.",
+   "key_sha256": "b4568a1121fa0fc1443b36e556df4dc036d28877544f6095004ac9d4c8a1007f",
+   "note": "The ground says \"one accepted record […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "At least 50 million grown birds are estimated to be alive, and that number is believed to be steady.",
+   "key_sha256": "30f5a0dc517aba0dab950c1106d28efb55b5dc963b95024654a2b4ae8694cc71",
+   "note": "The ground says \"estimated population of […]\"; the line keeps the hedges \"estimated\", \"at least\" and \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Its range is extremely large, and nobody has pointed to a threat that presses right now.",
+   "key_sha256": "254dea2104d9b963e8b912406f35c9b1a1c07ce418a35c4e04fd51283d4e78af",
+   "note": "The grounds say \"extremely large range\" and \"No immediate threats […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Yet words quoted in the article call the loss of forest, and habitat destroyed or broken into pieces, one of the biggest challenges to its survival.",
+   "key_sha256": "6581a0a0d9f49e0ce3ec05cb9ce43289d4ea80b4820e72758dc5ea75edec4bc8",
+   "note": "The ground is a quotation that opens with a quote mark: \"One of the […]\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Besides scrub and forest edge, it lives in large numbers in the dry forest of the American tropics: of all habitats in the tropics, arguably the one most under threat.",
+   "key_sha256": "3fb033f01cbd491fe0cb5b94024795f601d026cbcb82a207ec787894014d9ffe",
+   "note": "The ground says \"establish large populations […]\"; the line keeps \"arguably\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Nearly all its subspecies seem to give a call like a crow’s. What that call is for, nobody knows.",
+   "key_sha256": "6990b1d956d5bb3eb51ab7398c2e1af8ca26e2faec625685e4f690eb1a0178e7",
+   "note": "The ground says a \"crow-like […]\"; the line keeps \"seem\" and \"nearly\".",
+   "rests_on": [
+    "wp:Vocalization/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "When army ants swarm, it eats prey that is fleeing from them.",
+   "key_sha256": "d83412de2715e44d12a433d49da2d4ee5f9f9e7052cabc0ce0e71899a0ed24b7",
+   "note": "The ground says \"feeds on prey […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "In each of the twelve months these birds are breeding somewhere: the season differs a great deal from one part of their large range to another.",
+   "key_sha256": "2945ff7a6e28887bb9861b990e4c5286958cc7b90ca7cd9e438ea5f148c4f7e0",
+   "note": "The grounds say \"breeding season varies […]\". The line says only this.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, described the bird in 1764. He named it Lanius doliatus.",
+   "key_sha256": "25bf019b43478197fe7d418a6a80c70c24ffdee0ab2e7a98defa53038aa3f980",
+   "note": "The grounds say \"described by the […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Doliatus is Neo-Latin for “barred”.",
+   "key_sha256": "bad114cfbe6d62eef042eb5f3f77645ae40d9ae7c058f01ff93b18e672f7ceb6",
+   "note": "The grounds say \"from Neo-Latin […]'\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "13006",
+   "verdict": "true",
+   "line": "It is a passerine, placed among the “typical antbirds”: subfamily Thamnophilinae, family Thamnophilidae.",
+   "key_sha256": "0cf17de909f62b8a272aa903b6e2f6aa842f87222308c406a6df4a6050c68d67",
+   "note": "The grounds say \"passerine bird in […]'\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Barred antshrike”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q863581, revision 2569287160: no wingspan among its statements.",
+   "key_sha256": "f2d146eab3a788d8d39f36091e5d9093a9696174d4e955d402252189fc6e7dbc",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan, and the Wikidata statements have no P2050. The article revision was last edited 22 November 2026."
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "13006",
+   "verdict": "true",
+   "line": "The greatest height above the sea at which it is found, land by land. In Ecuador it lives only below its figure.",
+   "key_sha256": "f1d1fd78b6e70c7b9b5486c0b3379974f5849d99a37099c29e81ad1ac424b215",
+   "note": "The page's figures match \"reaches 2,000 m\" (Venezuela), \"to 1,500 m\" (Mexico, Central America, Colombia) and \"only below 250 m\" (Ecuador). Calling them the greatest heights, and Ecuador's a figure it lives only below, adds nothing; leaving out Venezuela's most-records hedge and Peru is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "13006",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, its main food.",
+   "key_sha256": "c548e70fe77e22aa0ff63b9156406046660cb1f902d1bd9ac67bdf814aab9914",
+   "note": "\"It primarily feeds […]\" carries \"main food\". The beetle picture is held as a stand-in for the word \"insects\", and the line says only that it stands for them.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s that give a land by its name. On the South American mainland that is eight countries. The first line below takes in the other countries there too, all but Chile and Uruguay; these others are not filled. Bolivia is filled whole for a sentence about its south. Texas, with its single record, is not filled.",
+   "key_sha256": "a1fbe77001622a46add53e0460a28ed61abb57c8dc9df8def3256758af35be3c",
+   "note": "Eight mainland countries are filled by name: Colombia, Venezuela, Ecuador, Peru, Brazil, Bolivia, Paraguay and Argentina; Guyana, Suriname and French Guiana are taken in only by the lead's \"every mainland South […]\" and are unfilled, which a map may do (T1). Filling Bolivia whole for \"southern Bolivia\", with the line saying so, follows T13, and Texas has \"one accepted record\" and is unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the areas “Mexico”, “Trinidad and Tobago” and “Central America” are filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico, every country in Central America, Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "672df65fca568ce8881cd4d43411fce81b5e671828cde9f6e62758fc54042c49",
+   "note": "\"It is found in ... Mexico, every […]\" names all three as places of the bird, with no hedge. The Central America area also holds Mexico (T15), against T2's reading (not the owner's ruling, but judged by), but Mexico is named itself, so no area is filled without its words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2267c79fcb0e41576f75d734b988b3bbf72afbc9c41f8952fc240b2d1b77b830",
+   "note": "\"In Mexico, Central […]\" names Colombia as a land where the bird is found, with no hedge, so the whole-land fill under Lives follows T6 and T7.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3786e581866ca9e63b8e12fe79699f2e5d1868b3dbc72a8fbcd396d6359c7d4a",
+   "note": "\"In Venezuela it […]\" names Venezuela as a land where the bird lives, with no hedge on its presence. Per T4 the named land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f8a87156cbc6b9babbf460ba912cf205631750bc4e736abbf57943b3caf8ef04",
+   "note": "\"In Ecuador it […]\" says the bird is found in Ecuador. The altitude limit does not hedge its presence, so the land is filled whole (T4, T5).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s10"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "db1c3139808cf13939962142150404a00c7e579a52a6c53230d8038d814a516a",
+   "note": "\"in Peru it […]\" names Peru as a land where the bird lives, with no hedge. Per T4 it is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s9"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "65b573da2e4a82004988c695602d7edcb46c958d230140fd1a12b0a198a6fb2f",
+   "note": "\"In Brazil it […]\" says the bird is found in Brazil. Filling it whole agrees with T4 and with the Brazil answer upheld in T10.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "571ce525101a881316546315b49e2f7dff489a27905e249906e5d0a80fb42cb7",
+   "note": "\"In southern Bolivia ... it adds savanna […]\" places the bird in a part of Bolivia. Under T10 a writer may fill the land whole for a named part, and southern Bolivia is not small beside the land, so the fill goes against no ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the map the areas “Paraguay” and “Argentina” are filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay, and Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f1ab97e773160a0093331d66f58c273575ba6197103a4ee27b9a03d07907cc8",
+   "note": "\"In southern Bolivia […]\" names Paraguay and Argentina as lands of the bird without a hedge. Both are filled whole (T4).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5ccbffdf080b7fe0542f5b6a8139a07dda2f40cba64f4a4bfb3ae5e061c5f9a9",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Black bars, white bars",
+   "key_sha256": "8b6674c6fc7b4969640c0a694c7db2c4764b0431f6f7d66f6a30557b18ce602b",
+   "note": "The part opens with the nominate adult male, \"almost entirely plumaged […]\", which is what the bird is known for. The female and juvenile lines under it differ, but the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4c70215b1dec8b5eb8721caac1ead54fe0d18a7a074e095e5607f8f6abd29dfb",
+   "note": "What stands under the title is length, weight, crest, iris, bill and legs: size and look, as the title says.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "13006",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c14d81dad04edb66fea7484f405b2909236e48f6516c2dcd773572dde25c81f8",
+   "note": "The figure is \"usual clutch size […]\", so the name \"Eggs in a clutch\" fits it and claims no more.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "13006",
+   "verdict": "true",
+   "line": "From Trinidad there are reports of three.",
+   "key_sha256": "e2672406c4f444bb8160dc5b1084b1107d32cdd558e3147e76e0af607d8444f1",
+   "note": "The source says \"three have been […]\" of clutch size. \"There are reports of three\" from Trinidad says no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "13006",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "13007",
+   "verdict": "false",
+   "line": "Bolivia is filled whole, though its sentence speaks only of that land’s south. Paraguay and Argentina, which the same sentence names after it, are filled too. Every other land is filled for a sentence that gives it by name.",
+   "key_sha256": "fc79723db906ff80cfd86a2cdac079840bca764882041bf9cbcd6327e2e3c6ed",
+   "note": "Bolivia is filled whole for 'southern Bolivia', which T13 allows, and Paraguay and Argentina are filled, so the first two sentences hold. But 'Every other land is filled for a sentence that gives it by name' is not so: Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica and Panama are filled only for 'every country in […]' (T2, T15), and the filled area 'Ecuador' holds the Galapagos Islands (T16), which no sentence names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Thamnophilus doliatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "13008",
+   "verdict": "true",
+   "line": "Bolivia is filled whole, though its sentence speaks only of that land’s south. Paraguay and Argentina, which the same sentence names after it, are filled too.",
+   "key_sha256": "0bc29dd51415f19131e4dbcc99dc2e8032728ae267ebe28c7f4cbb912dd12589",
+   "note": "The legend shows Bolivia filled whole for the words “southern Bolivia”, and Paraguay and Argentina filled for “Paraguay, and Argentina”. These come from the sentence “In southern Bolivia […]…”, which names Bolivia’s south and then the other two lands. Filling a land whole for a named part is allowed by T13 and T6, so the line describes the map, the source and the rulings correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p2/s9",
+    "wp:Distribution_and_habitat/p2/s10",
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  }
+ ]
+}

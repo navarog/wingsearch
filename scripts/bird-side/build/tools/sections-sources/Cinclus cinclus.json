@@ -1,0 +1,26 @@
+{
+ "bird": "Cinclus cinclus",
+ "files": {
+  "sections/wikipedia/White-throated_dipper.html": {
+   "url": "https://en.wikipedia.org/wiki/White-throated_dipper",
+   "fetched": "2026-12-07T15:16:39Z",
+   "bytes": 214856,
+   "sha256": "274e198d065de1c998db25210cbf029ee8d2610199e7bfe6d89cec2ef2ede973",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q201831.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q201831.json",
+   "fetched": "2026-12-05T02:58:08Z",
+   "bytes": 191934,
+   "sha256": "40219addeb0ec8c06bfba877583f76a9fb09d34776b657f02fd255ce100ceccb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q201831.html": {
+   "url": "https://www.wikidata.org/wiki/Q201831",
+   "fetched": "2026-12-07T15:16:44Z",
+   "bytes": 683001,
+   "sha256": "6e38d114ab60b5f0b54299c38c0782039a25630f997d0471425733e9929fe7a7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

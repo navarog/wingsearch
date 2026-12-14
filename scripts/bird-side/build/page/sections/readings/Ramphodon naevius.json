@@ -164,7 +164,7 @@
    "kind": "say",
    "round": "601",
    "verdict": "true",
-   "line": "It also eats small arthropods, which it picks off plants.",
+   "line": "It also eats […], which it picks off plants.",
    "key_sha256": "d4ee53c2dbbf1e5e0c8d9295fed895e852615d1b8b372ac8afa98b0c8897c54c",
    "note": "Grounds: 'In addition to […]'. 'Picks off plants' is a plain word for 'gleaned from vegetation'.",
    "rests_on": [
@@ -570,6 +570,19 @@
    "note": "The sentence says it inhabits the Atlantic Forest understory \"up to an […]\". That gives the upper limit of the elevation where it lives, which is what the row name \"The highest ground it lives on\" claims over \"up to 500 m\".",
    "rests_on": [
     "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ramphodon naevius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "13016",
+   "verdict": "true",
+   "line": "Besides nectar it eats small arthropods, which it picks off plants.",
+   "key_sha256": "1e14cfd64662a0f92d261f3b132469373cc817e17d2cfa7ad69afdf720479fc2",
+   "note": "The ground says \"In addition to […]\"; \"picks off plants\" is a plainer wording of \"gleaned from vegetation\", and nothing is added.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
    ]
   }
  ]
