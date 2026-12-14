@@ -98,6 +98,7 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name}, and the page of this plate files it under this card\'s bird.',
     'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.',
     'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.',
+    'The plate letters this bird {name}, and Wikispecies, which volunteers write, lists for this card\'s bird the name {listed}, which differs from the plate\'s by one letter at its end.',
     'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.',
     'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.',
     'No signature and no maker\'s line was found on the picture, so the credit names the {role} its page gives.',

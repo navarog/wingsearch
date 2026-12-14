@@ -28,7 +28,7 @@ import {
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
   NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
-  NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
+  NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
@@ -950,6 +950,41 @@ describe('historical plates', () => {
           expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Buch: {book}; Tafel: {name}.', spelled)).toEqual([told.spelled])
           expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name} und {name}.', spelled))
             .toEqual([told.spelled])
+        })
+      })
+
+      // A list that spells the name with one letter more or less at its end than the plate letters it (answered on
+      // 13 December 2026): the note gives the list's spelling, and the sentence gives both.
+      describe('a name that a list of names spells with one letter more or less at its end', () => {
+        const alike: PlateNote = { kind: 'name-tie-list', name: 'Ardea minor' }
+        const spelled: PlateNote = { kind: 'name-tie-list', name: 'Scops Kennicotti', listed: 'Scops kennicottii' }
+        const told = {
+          alike: 'The plate letters this bird Ardea minor, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
+          spelled: 'The plate letters this bird Scops Kennicotti, and Wikispecies, which volunteers write, lists for this card\'s '
+            + 'bird the name Scops kennicottii, which differs from the plate\'s by one letter at its end.',
+        }
+
+        it('says the lettered name alone where the list has it letter for letter', () => {
+          expect(groundFacts(noted(alike), english)).toEqual([told.alike])
+        })
+
+        it('gives both spellings and says that they differ by one letter at the end', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          // It does not say that the list has the name the plate letters.
+          expect(told.spelled).not.toMatch(/a name that Wikispecies/)
+        })
+
+        it('puts the two spellings where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}, die Tafel schreibt {name}.', spelled))
+            .toEqual(['Wikispecies führt Scops kennicottii, die Tafel schreibt Scops Kennicotti.'])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Die Tafel schreibt {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}.', spelled)).toEqual([told.spelled])
+          // Each wording is a row of its own: a translation of the first is not said for a note with the list's spelling.
+          expect(into(NOTE_NAME_TIE_LIST, 'Wikispecies führt {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}, die Tafel schreibt {name}.', alike)).toEqual([told.alike])
         })
       })
 

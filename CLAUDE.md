@@ -2175,6 +2175,18 @@ with one reading,
 with a name the record does not quote as read on the plate,
 beside `printedName` and beside `another-bird`,
 and a leaf of a book that letters no name without the note that says so.
+It holds a tie through a list to the letter:
+a lettered name that is only the beginning of a longer word of the list is refused,
+and so is a list that spells the name with a last "i" more or less in a note without the list's spelling;
+with that spelling the note passes,
+whichever of the two has the letter more,
+and the credit has both;
+and the spelling is refused where the two names are alike,
+where they differ by another letter or by two,
+where the list also has the name as the plate letters it,
+where the quoted words do not hold it,
+without words,
+and in a tie that rests on the plate's own book.
 It runs `check-fetched.py` on a folder it makes with such notes:
 quoted words that the fetched page of Wikispecies or the text of the plate's book does not hold are refused,
 and so is a quoted category that the made-up file page is not filed under,
@@ -16719,6 +16731,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with every piece quoted from a fetched page,
   and the note's kind names what the tie rests on.
   `name-tie-list`: the page that Wikispecies has for the card's bird lists the name the plate letters.
+  **That tie is letter for letter** (answered on 13 December 2026):
+  the quoted words hold the lettered name as a whole name,
+  and a name that is only the beginning of a longer word of the list is refused.
+  Where the list has the name in one other spelling alone,
+  a last "i" against "ii",
+  the note gives the list's spelling (`listed`),
+  which the quoted words hold,
+  and the credit's sentence,
+  in a second wording (`NOTE_NAME_TIE_LIST_SPELLED`),
+  gives both spellings and says that they differ by one letter at the end.
+  `listed` is refused where the two are alike, where they differ by anything else, where the list also has the name as the plate letters it, and in a note of another kind.
   `name-tie-page`: words of the file's own page, in a field that is no category, give the card's scientific name.
   `name-tie-category`: only a category of the file's page gives it; the note quotes the category and nothing else, and the credit says that the plate's page files it under the card's bird.
   `name-tie-book`: a text of the plate's own book gives the name the plate letters and the card's scientific name.

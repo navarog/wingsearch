@@ -2731,7 +2731,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `maker-unsure` | the print letters who made it, in a line that could not be read for certain | the two readings of that line, piece by piece, and the page's words for the one the credit names | "The print names its maker in a line that could not be read for certain, so the credit names the … its page gives.", with what the page says that one is |
 | `maker-line-unread` | the print has a line where such a print names its maker, and no piece of it could be read | where the line stands on the print, what each of two readers made of it, with no name, and the page's words for the one the credit names | "The print's small lettering where a print names its maker could not be read, so the credit names the … its page gives.", with what the page says that one is |
 | `year-not-known` | no fetched page and no lettering gives its year | what was read for the year, named | "year not known", where the year stands in the credit's first line; no sentence |
-| `name-tie-list` | it letters another name than its card's, and the page of Wikispecies for the card's bird lists that name | the name as each of two readers read it on the plate, and the words of that page, quoted | "The plate letters this bird …, a name that Wikispecies, which volunteers write, lists for this card's bird." |
+| `name-tie-list` | it letters another name than its card's, and the page of Wikispecies for the card's bird lists that name, letter for letter or with a last "i" against "ii" | the name as each of two readers read it on the plate, the words of that page, quoted, and the list's spelling (`listed`) where it has that one letter more or less | "The plate letters this bird …, a name that Wikispecies, which volunteers write, lists for this card's bird."; with the list's spelling: "The plate letters this bird …, and Wikispecies, which volunteers write, lists for this card's bird the name …, which differs from the plate's by one letter at its end." |
 | `name-tie-page` | it letters another name, and its own page gives the card's scientific name in its own words | the two readings, and the words of a field of the file's page that is no category, quoted | "The plate letters this bird …, and the page of this plate gives it this card's scientific name." |
 | `name-tie-category` | it letters another name, and only a category of its own page gives the card's scientific name | the two readings, and the category, quoted whole | "The plate letters this bird …, and the page of this plate files it under this card's bird." |
 | `name-tie-book` | it letters another name, and its own book gives that name and the card's scientific name | the two readings, and words of a text of the plate's own book, quoted | "The plate letters this bird …, and its own book also gives it this card's scientific name." |
@@ -3109,6 +3109,36 @@ Wikispecies, and the credit says so. It ties a file of Wikimedia Commons and a l
 alike. Where the page of a file found by the bird's name gives only another name, this note is a
 second way to tie it, beside the two steps that end at `scripts/species/wikidata.json`.
 
+**The tie is letter for letter** (answered on 13 December 2026). The quoted words hold the lettered
+name as a whole name: no letter stands before it and none follows it (capitals, the marks over
+letters, hyphens and full stops aside, as the import compares every name). A name that is only
+the beginning of a longer word of the list is not in the list, and the import refuses it. One
+difference is taken, and the credit tells it: where the list has the name in one other spelling
+alone, which ends in "ii" where the plate letters a single "i", or the other way round (the
+ending of a name made from a person's name, which old books write both ways), the note gives
+the list's spelling under `listed`, the quoted words hold that spelling as a whole name, and
+the credit's sentence gives both spellings and says that they differ by one letter at the end:
+
+```json
+"scientific": "Megascops kennicottii",
+"read": { "name": [{ "on": "plate", "words": "SCOPS KENNICOTTI." }] },
+"notes": [{ "kind": "name-tie-list", "name": "Scops Kennicotti", "listed": "Scops kennicottii",
+            "readings": ["SCOPS KENNICOTTI.", "SCOPS KENNICOTTI."],
+            "quotes": [{ "in": "https://species.wikimedia.org/wiki/Megascops_kennicottii", "words": "Scops kennicottii" }] }]
+```
+
+The comparison is the one of `name-tie-book-other-file`, below (`spelled()` in the import). A note
+without `listed` is refused where the list has the name only in that other spelling, in words
+that say so. `listed` is refused where it is the lettered name itself, where the two differ by
+anything but that one letter, where the list also has the name as the plate letters it, where
+the quoted words do not hold it as a whole name, and in a note of any other kind. Before this
+the import looked for the lettered name anywhere in the list's words, found it as the beginning
+of the longer one, and the credit then said that the list has the name the plate letters, which
+was not so letter for letter. The three other kinds that hold a name to words of Wikispecies
+(`name-tie-unlettered`, `name-tie-older` and `name-tie-page-name`) look for the name in the
+quoted words as before; when this was built, each such name of the pack's records, eight names
+of seven records with those of `name-tie-list`, stood in its list as a whole name.
+
 **`name-tie-page`: the file's own page gives the card's scientific name.**
 
 ```json
@@ -3380,7 +3410,8 @@ No plate came in with the kind itself.
 from a fetched page (no `quotes`, words without their field or their page, words read on the
 plate); quoted words that the fetched page does not hold (`check-fetched.py`); a tie to another
 species than the card's (the list of another species' page, a list or a book that does not have
-the name the plate letters, words that give another scientific name than the card's, a category
+the name the plate letters, a list that has it only as the beginning of a longer word, words that
+give another scientific name than the card's, a category
 of another bird; the note `another-bird` stays card 286's alone, and no tie stands beside it);
 and a tie that rests on a search's table, on a line of `decisions.json` or on a sentence of
 whoever found the plate (a page that is not the one the kind names, and anything in the note

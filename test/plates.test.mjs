@@ -236,6 +236,8 @@ const GROUNDS_WITHOUT_THE_YEAR = ['artist', 'cc0']
 const noteCredit = (note, plate) => ({ kind: note.kind,
     ...(NOTE_GIVES[note.kind] && note[NOTE_GIVES[note.kind]] !== undefined ? { [NOTE_GIVES[note.kind]]: note[NOTE_GIVES[note.kind]] } : {}),
     ...(note.kind === 'name-tie-older' && note.another ? { another: note.another } : {}),
+    // the list's spelling of the lettered name, where the list has it with a last "i" against "ii"
+    ...(note.kind === 'name-tie-list' && note.listed ? { listed: note.listed } : {}),
     ...(note.kind === 'year-of-the-work' && plate?.ground !== undefined && !GROUNDS_WITHOUT_THE_YEAR.includes(plate.ground) ? { rests: true } : {}),
     // what ties the name the file's own page gives: Wikispecies, where the note quotes it, or categories of Wikimedia Commons
     ...(note.kind === 'name-tie-page-name' ? { by: (note.quotes ?? []).some(quote => /^https:\/\/species\.wikimedia\.org\//.test(quote.in ?? '')) ? 'wikispecies' : 'categories' } : {}),
@@ -4112,6 +4114,9 @@ const NOTE_SECOND_PLACE = { 'name-tie-other-file': ['names', 'note.gives.join(\'
 // An older name that the page of another file ties has a second wording, with a third place: for a page that spells
 // the book's name with a last "i" against "ii", whose spelling the site puts in.
 const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = 'The plate letters this bird {name}, and its own book names it {book}. The page of another file of Wikimedia Commons, which volunteers write, gives {older}, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.'
+// A name that a list of names ties has a second wording, with a second place: for a list that spells the name with a
+// last "i" against "ii" (answered on 13 December 2026), whose spelling the site puts in.
+const NOTE_NAME_TIE_LIST_SPELLED = 'The plate letters this bird {name}, and Wikispecies, which volunteers write, lists for this card\'s bird the name {listed}, which differs from the plate\'s by one letter at its end.'
 
 test('a note of a credit has one form for every kind: its kind and what the kind rests on, and the credit says each', needsPython, async () => {
     // The kinds are the import's, and the site knows each: the type of a credit's note has them all, and every kind
@@ -4187,6 +4192,18 @@ test('a note of a credit has one form for every kind: its kind and what the kind
         assert.doesNotMatch(sentence, /same (?:plate|print|picture)|one (?:plate|print)|\blists?\b/)
         assert.match(sentence, /the tie rests on that one page\.$/)
     }
+    // The second wording of a name that a list of names ties: a string of the pack with two places, written in one
+    // piece, and the site says it for a note that gives the list's spelling. It begins as the first wording does, and
+    // it does not say that the list has the name the plate letters: it says that the two differ by one letter.
+    assert.ok(strings.includes(NOTE_NAME_TIE_LIST_SPELLED), 'the second wording of a name that a list of names ties is no string of the pack')
+    assert.ok(service.includes(`export const NOTE_NAME_TIE_LIST_SPELLED = phrase('${NOTE_NAME_TIE_LIST_SPELLED.replaceAll('\'', '\\\'')}')`), 'the site\'s constant NOTE_NAME_TIE_LIST_SPELLED is not that sentence')
+    assert.ok(service.includes('if (note.kind === \'name-tie-list\' && note.listed !== undefined)\n'
+        + '    return { text: NOTE_NAME_TIE_LIST_SPELLED, place: \'{name}\', fill: note.name, second: { place: \'{listed}\', fill: note.listed } }'),
+        'the site does not say a name that a list ties with its second wording where the note gives the list\'s spelling')
+    assert.ok(NOTE_NAME_TIE_LIST_SPELLED.startsWith(NOTE_SENTENCES['name-tie-list'][1].slice(0, 'The plate letters this bird {name}, '.length)) && NOTE_NAME_TIE_LIST_SPELLED.includes('{listed}'),
+        'the second wording begins as the first and has the place of the list\'s spelling')
+    assert.doesNotMatch(NOTE_NAME_TIE_LIST_SPELLED, /a name that Wikispecies/)
+    assert.match(NOTE_NAME_TIE_LIST_SPELLED, /differs from the plate's by one letter at its end\.$/)
     // The year that is not known has no sentence: the credit says it where the year stands, in the import's words.
     assert.match(source, /^YEAR_NOT_KNOWN = 'year not known'$/m)
     assert.doesNotMatch(service, /case 'year-not-known'/)
@@ -4423,6 +4440,12 @@ test('a note says how a name is tied where the plate letters another name than t
         // The kinds a plate from a book can have pass in their form (the test of the notes' form, above), and a list
         // of names ties a file of Wikimedia Commons as it ties a leaf.
         const other = 'https://species.wikimedia.org/wiki/Ixobrychus_exilis'
+        // A lettered name that ends in one "i" where the list has "ii", the ending of a name made from a person's name.
+        const withAnI = (more = () => {}, onThePlate = 'ARDEA WILSONI.') => withNote('name-tie-list', (note, plate) => {
+            note.name = 'Ardea Wilsoni'; note.readings = ['ARDEA WILSONI.', 'Ardea Wilsoni']; note.quotes[0].words = 'Ardea wilsonii Example, 1814'
+            more(note, plate)
+            plate.read.name = [{ on: 'plate', words: onThePlate }]
+        })
         await refused([
             // Nothing quoted from a fetched page: no words at all, words without their page, words read on the plate.
             ['a tie with nothing quoted', withNote('name-tie-list', note => delete note.quotes),
@@ -4436,6 +4459,28 @@ test('a note says how a name is tied where the plate letters another name than t
                 /"notes" \(name-tie-list\): the words quoted are of the page Wikispecies has for the card's bird \("in": https:\/\/species\.wikimedia\.org\/wiki\/Botaurus_lentiginosus\), and of no other page: a list of names ties a name to the bird whose list it is/],
             ['a list that does not have the name the plate letters', withNote('name-tie-list', note => { note.quotes[0].words = 'Ardea stellaris Linnaeus, 1758' }),
                 /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea minor', the name the plate letters: the list ties no other name/],
+            // A tie through a list is letter for letter (answered on 13 December 2026): a name that is only the beginning of a
+            // longer word of the list is not in the list, and a list that spells the name with a last "i" against "ii" is
+            // told so in the note, by the list's spelling, which is that and nothing else.
+            ['a lettered name that is only the beginning of another word of the list', withNote('name-tie-list', note => { note.quotes[0].words = 'Ardea minoris Wilson, 1814' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus hold 'Ardea minor', the name the plate letters, only as a part of a longer word: a name that is the beginning of another word of the list is not in the list/],
+            ['a list that spells the name with a last i more, in a note without the list\'s spelling', withAnI(),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea Wilsoni', the name the plate letters, letter for letter: they spell it with a last "i" against "ii"\. The note gives the list's spelling \("listed"\), and the credit says both/],
+            ['a list that spells the name with a last i less, in a note without the list\'s spelling', withAnI(note => { note.name = 'Ardea Wilsonii'; note.readings = ['ARDEA WILSONII.', 'Ardea Wilsonii']; note.quotes[0].words = 'Ardea wilsoni Example, 1814' }, 'ARDEA WILSONII.'),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea Wilsonii', the name the plate letters, letter for letter: they spell it with a last "i" against "ii"/],
+            ['the list\'s spelling given where the two names are alike', withNote('name-tie-list', note => { note.listed = 'Ardea Minor' }),
+                /"notes" \(name-tie-list\): "listed" \('Ardea Minor'\) is the name the plate letters \('Ardea minor'\), capitals aside: the field is for a list that spells the name with a last "i" against "ii": leave it out/],
+            ['a list\'s name that differs by another letter', withAnI(note => { note.listed = 'Ardea wilsona'; note.quotes[0].words = 'Ardea wilsona Example, 1814' }),
+                /"notes" \(name-tie-list\): 'Ardea Wilsoni', the name the plate letters, and "listed" \('Ardea wilsona'\) differ by more than a last "i" against "ii": they are two names, and a list that has another name ties nothing/],
+            ['a list\'s name that is longer by two letters', withAnI(note => { note.listed = 'Ardea wilsoniii'; note.quotes[0].words = 'Ardea wilsoniii Example, 1814' }),
+                /"notes" \(name-tie-list\): 'Ardea Wilsoni', the name the plate letters, and "listed" \('Ardea wilsoniii'\) differ by more than a last "i" against "ii"/],
+            ['the list\'s spelling given where the list also has the name as the plate letters it', withAnI(note => { note.listed = 'Ardea wilsonii'; note.quotes[0].words = 'Ardea wilsoni Example, 1814; Ardea wilsonii Example, 1820' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus hold 'Ardea Wilsoni' as the plate letters it: the list has the name itself, and "listed" is left out/],
+            ['a list\'s spelling that the words quoted do not hold', withAnI(note => { note.listed = 'Ardea wilsonii'; note.quotes[0].words = 'Ardea wilsoniides Example, 1814' }),
+                /"notes" \(name-tie-list\): the words quoted from the page of Wikispecies for Botaurus lentiginosus do not hold 'Ardea wilsonii', the spelling the note says the list has \("listed"\), as a whole name/],
+            ['a list\'s spelling without words', withAnI(note => { note.listed = ' ' }), /"notes" \(name-tie-list\): "listed", the name as the list spells it, in words/],
+            ['a list\'s spelling in a tie that rests on the plate\'s own book', withNote('name-tie-book', note => { note.listed = 'Ardea minor' }),
+                /"notes" \(name-tie-book\): "listed", the spelling of a list of names, is for a tie that rests on such a list \("name-tie-list"\): leave the field out/],
             ['a book that gives another species\' name', withNote('name-tie-book', note => { note.quotes[0].words = 'PLATE 12. Ardea minor, which later writers name Ixobrychus exilis' }),
                 /"notes" \(name-tie-book\): no words quoted from the plate's own book give the card's scientific name, Botaurus lentiginosus: a tie to another name is no tie to the card's bird/],
             ['a book that does not have the name the plate letters', withNote('name-tie-book', note => { note.quotes[0].words = 'PLATE 12. Botaurus lentiginosus' }),
@@ -4492,11 +4537,23 @@ test('a note says how a name is tied where the plate letters another name than t
             [{ in: `https://species.wikimedia.org/wiki/${everything[paged].scientific.replaceAll(' ', '_')}`, words: `${nameOf(paged)} Linnaeus, 1758` }]))
         assert.equal(onAFileToo.code, 0, onAFileToo.stderr)
         assert.equal((await tried(withNote('name-tie-list'))).code, 0)
+        // With the list's spelling the note passes, whichever of the two has the letter more, and the credit is given both.
+        const oneMore = await tried(withAnI(note => { note.listed = 'Ardea wilsonii' }))
+        assert.equal(oneMore.code, 0, oneMore.stderr)
+        assert.deepEqual(oneMore.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea Wilsoni', listed: 'Ardea wilsonii' }])
+        const oneLess = await tried(withAnI(note => { note.name = 'Ardea Wilsonii'; note.readings = ['ARDEA WILSONII.', 'Ardea Wilsonii']; note.quotes[0].words = 'Ardea wilsoni Example, 1814'; note.listed = 'Ardea wilsoni' }, 'ARDEA WILSONII.'))
+        assert.equal(oneLess.code, 0, oneLess.stderr)
+        assert.deepEqual(oneLess.written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea Wilsonii', listed: 'Ardea wilsoni' }])
+        assert.deepEqual(noteCredit({ kind: 'name-tie-list', name: 'Ardea Wilsoni', listed: 'Ardea wilsonii', readings: [], quotes: [] }), oneMore.written.credits[MADE_UP_ID].notes[0])
+        // The name as the list has it, letter for letter, stays a note without the field, and its credit is the name alone.
+        assert.deepEqual((await tried(withNote('name-tie-list'))).written.credits[MADE_UP_ID].notes, [{ kind: 'name-tie-list', name: 'Ardea minor' }])
     })
-    // The pack's own records: a note on how a name is tied is in the credit with the name, and a record has one such
-    // note at the most (the import holds each to its form).
+    // The pack's own records: a note on how a name is tied is in the credit with the name and, where a list spells the
+    // name with a last "i" against "ii", with the list's spelling, and a record has one such note at the most (the
+    // import holds each to its form).
     for (const [id, plate] of Object.entries(plates))
-        if (tieOf(plate)) assert.deepEqual(creditOf(plate).notes?.find(note => NAME_TIES.includes(note.kind)), { kind: tieOf(plate).kind, name: tieOf(plate).name }, id)
+        if (tieOf(plate)) assert.deepEqual(creditOf(plate).notes?.find(note => NAME_TIES.includes(note.kind)),
+            { kind: tieOf(plate).kind, name: tieOf(plate).name, ...(tieOf(plate).listed ? { listed: tieOf(plate).listed } : {}) }, id)
 })
 
 // Where only a category of the file's page ties the plate to the card's bird and the plate letters another name, the
@@ -6431,7 +6488,7 @@ test('a translation keeps the places for the numbers and the names', () => {
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
         ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{bird}'], ['{part}'], ['{role}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'], ['{name}'],
         ['{role}'], ['{older}'], ['{another}', '{older}'], ['{role}'], ['{of}'], ['{of}'], ['{other}'], ['{name}'], ['{name}'], ['{names}', '{name}'], ['{did}', '{line}'], ['{name}'],
-        ['{book}', '{name}'], ['{book}', '{name}', '{older}'],
+        ['{book}', '{name}'], ['{book}', '{name}', '{older}'], ['{listed}', '{name}'],
         ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {

@@ -111,7 +111,7 @@ export type PlateNote =
   | { kind: 'maker-unsure', role: string }
   | { kind: 'maker-line-unread', role: string }
   | { kind: 'year-not-known' }
-  | { kind: 'name-tie-list', name: string }
+  | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
   | { kind: 'name-tie-category', name: string }
   | { kind: 'name-tie-book', name: string }
@@ -362,6 +362,14 @@ export const NOTE_NAME_TIE_BOOK =
 export const NOTE_NAME_TIE_UNLETTERED =
   phrase('The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.')
 /**
+ * The second wording of a name that a list of names ties (answered on 13 December 2026): for a
+ * list that spells the name with one letter more or less at its end than the plate letters it.
+ * The lettered name goes where the first braces are and the list's spelling where the second
+ * are, so that the credit says what the tie rests on letter for letter.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_LIST_SPELLED = phrase('The plate letters this bird {name}, and Wikispecies, which volunteers write, lists for this card\'s bird the name {listed}, which differs from the plate\'s by one letter at its end.')
+/**
  * A name tied in two steps (answered on 13 December 2026): the print letters a name that is in no
  * list that was read, which the credit gives in the sentence of a printed name, and this sentence
  * says what the two pages say and no more: the plate's own page gives it an older name, which
@@ -457,7 +465,9 @@ export const NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED = phrase('The plate letters t
  * the credit does not name: for what the line's word says that one did. And so has the sentence
  * of an older name that the page of another file ties: for the name the plate's own book gives.
  * Its second wording, for a page that spells that name with one letter more or less, is the one
- * sentence with a third place, for the page's spelling.
+ * sentence with a third place, for the page's spelling. A name that a list of names ties has a
+ * second wording with a second place too: for a list that spells the name with one letter more
+ * or less at its end, whose spelling goes there.
  */
 type NotePlace = { place: string, fill: string }
 type NoteSentence = { text: string, place?: string, fill?: string, second?: NotePlace, third?: NotePlace }
@@ -470,6 +480,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
+  if (note.kind === 'name-tie-list' && note.listed !== undefined)
+    return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
   if (note.kind === 'name-tie-book-other-file' && note.older !== undefined)
     // eslint-disable-next-line max-len
     return { text: NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, place: '{name}', fill: note.name, second: { place: '{book}', fill: note.book }, third: { place: '{older}', fill: note.older } }
