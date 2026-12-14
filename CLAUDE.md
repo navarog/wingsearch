@@ -772,6 +772,12 @@ with what the note gives where a language puts it;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
+with every licensed row held to what the file of credits gives it,
+the licence's line in the words of the credit under the plate,
+one link to the text of its licence,
+one more to the text of the licence its picture is offered under exactly where that is another version than its scan's,
+and no other link but the one to its scan's page,
+and that look tried on two made-up rows with one fault each,
 the printed beak direction on a card that shows a plate once the card is told to draw it,
 the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
@@ -16239,6 +16245,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   For a ShareAlike licence the line ends "This adapted picture is offered under CC BY-SA 4.0."
   (`OFFERED_UNDER`), with that licence's name as the link to its text.
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
+  **The list of credits is held to the file of credits by kinds** (answered on 14 December 2026).
+  A row of the list has one link to the text of the licence its scan or picture is under.
+  It has one more, to the text of the licence its picture is offered under, exactly where that is another version than its scan's.
+  Beside them it links its source's page and nothing else.
+  `src/app/plates/plates.spec.ts` holds every licensed row to that,
+  by the licence's line in the words of the credit under the plate and by each link's name and address,
+  and tries its look on two made-up rows with one fault each;
+  the first visit's test of `e2e/plates.spec.ts` counts the list's links to a licence's text the same way.
+  Until then both held a licensed row to one link to a licence's text, which was so of every licensed plate while each was under CC BY 2.0.
+  No line of the app changed for it.
+  **A plate that rests on a licence alone is not let in by it**: the same spec file holds every plate of the pack to a ground, as it did.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
   Five of them are edited after the cut,

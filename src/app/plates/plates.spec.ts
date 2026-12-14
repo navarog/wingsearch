@@ -2044,6 +2044,50 @@ describe('historical plates', () => {
     const rows = (el: HTMLElement) => Array.from(el.querySelectorAll('li'))
     const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
 
+    // A licensed row, as a file of credits gives it and as the list draws it: its bird, the licence's line in the
+    // words of the credit under the plate, the links of that line, each with its licence's own name and address,
+    // and how many other links the row has, which is the one to the scan's page. A licensed row has one link to
+    // its licence's text, and a row whose picture is offered under another version than its scan's has one more,
+    // to the text of that version.
+    interface LicensedRow { bird: string, line: string, links: { name: string, address: string }[], others: number }
+    const owedRows = (file: PlateCredits): LicensedRow[] => Object.keys(file).filter(id => file[id].licence).map(id => {
+      const { licence } = file[id]
+      const { before, after, end } = licenceWords(file[id], words => words)
+      const named = [licence, ...(licence.offered ? [licence.offered] : [])]
+      return {
+        bird: initialState.birdCards.find(found => String(found.id) === id)['Common name'],
+        line: `${before}${licenceName(licence)}${after}${licence.offered ? licenceName(licence.offered) : ''}${end}`
+          .replace(/\s+/g, ' ').trim(),
+        links: named.map(one => ({ name: licenceName(one), address: one.url })),
+        others: 1,
+      }
+    })
+    const drawnRows = (all: HTMLElement[]): LicensedRow[] => all.filter(found => found.querySelector('.licence')).map(found => ({
+      bird: text(found.querySelector('.bird')),
+      line: text(found.querySelector('.licence')),
+      links: Array.from(found.querySelectorAll<HTMLAnchorElement>('.licence a'))
+        .map(link => ({ name: text(link), address: link.getAttribute('href') })),
+      others: found.querySelectorAll('a').length - found.querySelectorAll('.licence a').length,
+    }))
+    const byBird = (list: LicensedRow[]) => [...list].sort((one, other) => one.bird.localeCompare(other.bird))
+    // What is wrong with the links of the rows that are drawn, held to the rows a file of credits gives.
+    const linkFaults = (drawn: LicensedRow[], owed: LicensedRow[]): string[] => {
+      const faults: string[] = []
+      for (const row of byBird(owed)) {
+        const found = drawn.find(one => one.bird === row.bird)
+        if (!found) faults.push(`${row.bird}: its row has no line for its licence`)
+        else if (found.links.length > row.links.length) faults.push(`${row.bird}: its row has a link more than its record names`)
+        else if (found.links.length < row.links.length) {
+          faults.push(`${row.bird}: its row lacks the link to the licence its picture is offered under`)
+        } else if (JSON.stringify(found.links) !== JSON.stringify(row.links)) faults.push(`${row.bird}: its row links another licence`)
+        else if (found.others !== row.others) faults.push(`${row.bird}: its row links something else than its scan's page`)
+      }
+      for (const row of byBird(drawn)) {
+        if (!owed.some(one => one.bird === row.bird)) faults.push(`${row.bird}: its row has a line for a licence its record lacks`)
+      }
+      return faults
+    }
+
     // Whether or not the plates are the chosen pictures: the list can be read before choosing them.
     it('lists every plate in the manifest, once, with the plates off as well', () => {
       const el = open()
@@ -2168,8 +2212,51 @@ describe('historical plates', () => {
       const licensed = Object.values(credits).filter(credit => credit.licence).length
       expect(licensed).toBeGreaterThan(0)
       expect(all.filter(found => found.querySelector('.licence')).length).toBe(licensed)
-      // One link to the licence's text in such a row, beside the one to the scan's page.
-      expect(all.filter(found => found.querySelector('.licence') && found.querySelectorAll('a').length !== 2)).toEqual([])
+      // By kinds, as the manifest holds them: one link to the licence's text in such a row, beside the one to the
+      // scan's page, and one more in a row whose picture is offered under another version than its scan's. Each
+      // link has its licence's own name and address, in the line that the credit under the plate has.
+      expect(linkFaults(drawnRows(all), owedRows(credits))).toEqual([])
+      expect(byBird(drawnRows(all))).toEqual(byBird(owedRows(credits)))
+      const offered = Object.values(credits).filter(credit => credit.licence?.offered).length
+      expect(all.filter(found => found.querySelector('.licence .offered')).length).toBe(offered)
+      expect(all.filter(found => found.querySelectorAll('a').length !== 1 + found.querySelectorAll('.licence a').length)).toEqual([])
+    })
+
+    // The same look on two made-up rows, one under CC BY and one under a ShareAlike licence whose picture is offered
+    // under a later version, and then with one fault each: the rows as they are drawn, held to a file of credits
+    // that says something else of one of them.
+    it('finds a second link in a row whose record names no other version, and a ShareAlike row without its second link', () => {
+      const robin = card('American Robin')
+      const crow = card('American Crow')
+      const scanned: PlateCredit = {
+        ...SPEAKS_AS_HOLDER,
+        licence: { name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Platekeeper' },
+      }
+      const file: PlateCredits = { [robin.id]: scanned, [crow.id]: SPEAKS_AS_HOLDER }
+      const drawn = drawnRows(rows(open({}, { plates: file })))
+
+      expect(linkFaults(drawn, owedRows(file))).toEqual([])
+      expect(byBird(drawn)).toEqual(byBird(owedRows(file)))
+      expect(byBird(drawn).map(row => row.links.map(link => link.name))).toEqual([['CC BY-SA 3.0', 'CC BY-SA 4.0'], ['CC BY 2.0']])
+
+      // The crow's record names no other version, and its row has the second link.
+      const alone = { name: 'CC BY-SA', version: '3.0', url: BY_SA_3_TEXT, author: 'Platekeeper' }
+      const noOther: PlateCredits = { ...file, [crow.id]: { ...SPEAKS_AS_HOLDER, licence: alone } }
+      expect(linkFaults(drawn, owedRows(noOther))).toEqual(['American Crow: its row has a link more than its record names'])
+      expect(byBird(drawn)).not.toEqual(byBird(owedRows(noOther)))
+
+      // The robin's picture is offered under a later version of its ShareAlike licence, and its row has one link.
+      const shared: PlateCredits = { ...file, [robin.id]: SPEAKS_AS_HOLDER }
+      expect(linkFaults(drawn, owedRows(shared)))
+        .toEqual(['American Robin: its row lacks the link to the licence its picture is offered under'])
+      expect(byBird(drawn)).not.toEqual(byBird(owedRows(shared)))
+
+      // A row whose record has no licence, and a row that links another licence than its record's.
+      expect(linkFaults(drawn, owedRows({ [crow.id]: SPEAKS_AS_HOLDER })))
+        .toEqual(['American Robin: its row has a line for a licence its record lacks'])
+      const by4 = { ...scanned.licence, version: '4.0', url: 'https://creativecommons.org/licenses/by/4.0/' }
+      const other: PlateCredits = { ...file, [robin.id]: { ...scanned, licence: by4 } }
+      expect(linkFaults(drawn, owedRows(other))).toEqual(['American Robin: its row links another licence'])
     })
 
     // The second place an edit is told, in the words of the first.
