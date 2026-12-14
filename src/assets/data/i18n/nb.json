@@ -17011,9 +17011,6 @@
     "The print names its maker in a line that could not be read for certain, so the credit names the {role} its page gives.": {
       "Translated": null
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
-      "Translated": null
-    },
     "The plate letters this bird {name}, a name that Wikispecies, which volunteers write, lists for this card's bird.": {
       "Translated": null
     },
@@ -17063,6 +17060,24 @@
       "Translated": null
     },
     "You need a GitHub account.": {
+      "Translated": null
+    },
+    "Version {stamp}": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
+      "Translated": null
+    },
+    "The sheet letters a male and a female, and nothing that was read says which of the two this picture shows.": {
+      "Translated": null
+    },
+    "The print's small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.": {
+      "Translated": null
+    },
+    "The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card's bird.": {
+      "Translated": null
+    },
+    "The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card's bird and says was also used for another bird, {another}.": {
       "Translated": null
     }
   },

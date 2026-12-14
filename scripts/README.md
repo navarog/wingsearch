@@ -486,6 +486,18 @@ can be run again on a newer `master`: it adds the sign's words, which it reads f
 `transform/sync-i18n-sheets.py` copy the row into every workbook and regenerates the language
 JSON. `--check` writes nothing.
 
+## [new-version/](new-version/) — the text of the line that says which version a page is
+
+The page's foot says in its last line which version of the site the page is, by the stamp of its
+build (`tools/site-stamp.mjs` makes the stamp, and the build's commands hand it to the builder).
+`strings.json` has the one text of that line, `Version {stamp}`, with a note for its translator,
+and `add-strings.py` puts it into the `Other` sheet of `i18n/template.xlsx`, has
+`transform/sync-i18n-sheets.py` copy it into every language's workbook and regenerates the
+language JSON; `--check` writes nothing and says what is missing. The work is
+`plates/add-strings.py`'s, which it loads. It only adds a row and writes no translation, so on a
+newer `master` take the workbooks, `i18n/tm/*.jsonl` and `src/assets/data/i18n/*.json` from
+`master` again and run it once more. `test/new-version.test.mjs` fails while the text has no row.
+
 ## [look/](look/) — the words of the new look
 
 `strings.json` lists the texts the site's new look says that the site had no row for, each with

@@ -451,7 +451,7 @@ test('the README\'s part "What is counted" says what is counted, each sentence o
     if (kind === 'service worker') assert.match(readme, /its service worker, and copies of the site's files in the browser's caches\.$/)
     else assert.ok(named.some(name => new RegExp(fits).test(name)), `the sentence of ${kind} ${fits} names what is kept: ${readme}`)
   }
-  assert.deepEqual([...new Set(KEPT.map(({ kind }) => kind))], ['cookie', 'localStorage', 'service worker', 'cache'], 'the kinds of thing the list has')
+  assert.deepEqual([...new Set(KEPT.map(({ kind }) => kind))], ['cookie', 'localStorage', 'service worker', 'cache', 'sessionStorage'], 'the kinds of thing the list has')
   // A visit without a pick sets no cookie (e2e/kept-on-device.spec.ts and e2e/kept-from-the-pick.spec.ts hold it).
   assert.match(kept, /^\*\*Kept on your device\.\*\* A visit on which you pick nothing sets no cookie\./)
 
