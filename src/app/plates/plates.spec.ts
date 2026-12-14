@@ -25,7 +25,7 @@ import {
   NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
   NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
-  NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
+  NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -850,6 +850,36 @@ describe('historical plates', () => {
         })
       })
 
+      // One more kind of 14 December 2026: a maker whom the print letters and the credit does not name.
+      describe('a maker whom the print letters and the credit does not name', () => {
+        const engraver: PlateNote = { kind: 'maker-lettered-not-named', line: 'Guyard sc.', did: 'engraver' }
+        const told = 'The print letters "Guyard sc." for its engraver. No page that was read names that one, '
+          + 'and the credit names the one the page of this plate gives.'
+
+        it('says the line as it was read, what its word says that one did, and whom the credit names', () => {
+          expect(groundFacts(noted(engraver), english)).toEqual([told])
+          expect(groundFacts(noted({ kind: 'maker-lettered-not-named', line: 'J. Smit lith.', did: 'lithographer' }), english))
+            .toEqual(['The print letters "J. Smit lith." for its lithographer. No page that was read names that one, '
+              + 'and the credit names the one the page of this plate gives.'])
+        })
+
+        it('stands after the sentence of a maker\'s line that was not read for certain, in the credit\'s order', () => {
+          expect(groundFacts(noted({ kind: 'maker-unsure', role: 'illustrator' }, engraver), english).slice(-2)).toEqual([
+            'The print names its maker in a line that could not be read for certain, so the credit names the illustrator its page gives.',
+            told,
+          ])
+        })
+
+        it('puts the line and what was done where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (translated: string) =>
+            groundFacts(noted(engraver), words => words === NOTE_MAKER_LETTERED_NOT_NAMED ? translated : words)
+
+          expect(into('Als {did} nennt der Druck „{line}“.')).toEqual(['Als engraver nennt der Druck „Guyard sc.“.'])
+          expect(into('Der Druck nennt „{line}“.')).toEqual([told])
+          expect(into('Der Druck nennt seinen {did}.')).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1047,7 +1077,7 @@ describe('historical plates', () => {
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
-          'name-tie-page-name', 'name-tie-other-file']
+          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

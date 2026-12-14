@@ -2646,6 +2646,12 @@ read): its sentence has a second wording, without a place, for a page that names
 not say what they did. And a file that is a picture of a painting, taken from a later publication
 (`picture-of-a-painting`).
 
+*A maker whom the print letters and the credit does not name.* A print that letters, in a line two
+readings give alike, somebody who had a hand in it (who engraved it, who put it on stone) and whom
+no fetched page names, so that the credit names the one the file's page gives
+(`maker-lettered-not-named`): only on a ground that does not rest on who made the plate or on when
+they died.
+
 *A year that is not shown to be the plate's own.* A credit whose date is that of the volume, of the
 edition or of the whole work the plate is from, as its page gives it, where the plate's own year was
 read nowhere (`year-of-the-work`; `year-not-known` is for a plate of which no page and no lettering
@@ -2685,6 +2691,7 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `two-years-on-page` | its page gives two years, one in its date field, which the credit shows, and another elsewhere, and nothing that was read says which is the plate's | the other year (`other`), and the words of the page's date field and of the other field, quoted | "The page of this plate gives a second year, …, beside the one in the credit, and nothing that was read says which of the two is the plate's own." |
 | `name-tie-page-name` | it letters no name of a bird; its own page names the bird by another name than the card's, and one other source says that this name is the card's bird | the page's words for that name, and the words of the page of Wikispecies for the card's bird, or of pages of categories of Wikimedia Commons, that hold that name and the card's scientific name, quoted | "The plate letters no name of a bird. Its page names the bird …, and Wikispecies, which volunteers write, gives that name and this card's scientific name for one species."; for the categories, "… and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card's scientific name." |
 | `name-tie-other-file` | its caption is no name of the card's bird; a name is written by hand on its mount, and the page of another file of Wikimedia Commons sets that name equal to the card's scientific name | the hand-written name as each of two readers read it, the names the file's own page gives the plate, and the words of the other file's page that hold the hand-written name and the card's scientific name, quoted | "The print's caption is no name of this card's bird. A name written by hand on its mount, …, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: …." |
+| `maker-lettered-not-named` | it letters, in a line two readers read alike, somebody who had a hand in it, whom no fetched page names and the credit does not name | the line as each of two readings gives it, what its word says that one did (`did`), and the page's words for the one the credit names, as the record quotes them for its artist | "The print letters "…" for its …. No page that was read names that one, and the credit names the one the page of this plate gives.", with the line as it was read and what its word says that one did |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2872,6 +2879,47 @@ whatever a note says.** The import reads no page, so that a page calls its file 
 bird, or names who photographed one, in words the note does not quote is for whoever writes the
 record and for whoever reads the page after them. No plate came in with the kind itself, and the
 rule is shown on a made-up record.
+
+**`maker-lettered-not-named`: the print letters a maker whom the credit does not name.** Answered on
+14 December 2026. A credit names the one the plate prints as its maker (`maker-unsure`, above),
+and the kinds before this one are for a line that was not read for certain, not read at all, or
+not there. This one is for a line that was read: under the picture a print can
+letter, beside the one who drew it, who engraved it or put it on stone, and no page that was
+fetched may say who that was. The credit then names the one the file's page gives, and the note
+says what the print letters:
+
+```json
+"artist": "Édouard Traviès",
+"ground": "printed-by-1849",
+"read": { "artist": [{ "field": "Description", "words": "Planche N°54 dessinée par Edouard Traviés" }] },
+"notes": [{ "kind": "maker-lettered-not-named", "readings": ["Guyard sc.", "Guyard sc."], "did": "engraver",
+            "quotes": [{ "field": "Description", "words": "Planche N°54 dessinée par Edouard Traviés" }] }]
+```
+
+`readings` is the line as each of two readings gives it: the two are the same, letter for letter,
+and the line holds a name and one of the print's words for who made it (del., pinx., lith., sc.,
+fec.). `did` is what that word says the lettered one did, in the credit's words: `illustrator`
+for del., `artist` for pinx., `lithographer` for lith., `engraver` for sc., `creator` for fec.
+(`CRAFT_DID` in the import). `quotes` are the page's words for the one the credit names, and
+they are words the record quotes for its artist (`read.artist`, with their field). The credit is
+given the line and what was done, and its sentence prints both.
+**The note is allowed only on a ground that does not rest on who made the plate or on when they
+died.** The ground `artist` counts everyone a print letters as its maker, each with a year of
+death (the Emu's plate is held back for that), and so does `died-by-1955`: a plate that letters a
+maker whom no page names stands on neither, and the import refuses the note there. On a ground
+that rests on the year of the print, or on a licence alone, nobody's year of death is counted.
+The import also refuses the note with one reading or two that differ, with a line that holds no
+word for who made it or no name, with a `did` that the line's word does not say, where the credit
+names the lettered one, with words that the record does not quote for its artist, beside
+`maker-line-unread` and `maker-not-lettered`, and with anything else in it. **Beside
+`maker-unsure` it stands only where that note's readings hold a word for who made the plate that
+this line does not have:** the line that was not read for certain is then another line of the
+print (the one of who drew it, beside the one of who engraved it), and the two sentences say
+each. Where the readings of `maker-unsure` hold no other word, the two notes speak of one line,
+which was read for certain or was not, and the import refuses the pair. That no fetched page
+names the lettered one is what the kind says: `check-fetched.py` reads the plate's own fetched
+page for the name (what is left of the line without the print's words for who did what) and
+refuses a note whose page has it. No plate came in with the kind itself.
 
 **`year-of-the-work`: the date in the credit is the volume's, the edition's or the whole work's.**
 Answered on 14 December 2026. The plate's own page gives a year, or a span of years, that is the

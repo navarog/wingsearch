@@ -96,6 +96,9 @@ the categories the fetched page is filed under, whole, as the list at the page's
 A note that says that one other page ties the name the file's own page gives ("name-tie-page-name",
 answered on 14 December 2026) quotes categories in the same way, of the file's own page and of the
 pages of categories it goes by, and each is held to the list at the foot of the page it is quoted from.
+A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named",
+answered on 14 December 2026) says that no fetched page names that one: the plate's own fetched page
+is read for the name, and a page that has it is named.
 The other kind of a file's own page says that the page's own words give the plate the card's
 scientific name ("name-tie-page"), and for that kind the words the note quotes from a field of the
 page have to stand on the fetched page outside its categories and outside its two lists of the
@@ -127,6 +130,11 @@ ABOUT_RIGHTS = re.compile(r'copyright|rights|licen[cs]e|public domain|\(c\)|©',
 # The words in which the holder of a copyright licenses their own work, as a page of Wikimedia Commons
 # has them, without their spaces (as squash() leaves a page's words) and in small letters.
 THE_HOLDER_SPEAKS = 'i,thecopyrightholderofthiswork'
+# The words in which a print says who did what, as the import has them (LETTERED_CRAFT): what is left of a maker's
+# line without them is the maker's name.
+MAKER_WORDS = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit', 'lith', 'lithog', 'sc', 'sculp', 'sculps',
+               'sculpsit', 'fec', 'fecit', 'dir', 'direx', 'direxit', 'imp', 'impr', 'exc', 'excud', 'ad', 'nat', 'viv',
+               'et', 'and', 'in', 'lap', 'lapidem', 'on', 'stone', 'by', 'from', 'nature')
 
 
 def page_words(raw):
@@ -448,6 +456,28 @@ def main():
                                     f'titles of the pages that use the file, or not at all: the note says that the page\'s own words give the card\'s scientific name; where only a '
                                     f'category of the page gives it, the note is "name-tie-category" ({record["fetched"]["page"]["address"]})')
 
+    # A note on a maker whom the print letters and the credit does not name ("maker-lettered-not-named", answered on
+    # 14 December 2026) says that no fetched page names that one. The plate's own fetched page is read for the name:
+    # the words of the print's line that are none of its words for who did what. A page that has the name is named:
+    # the credit then has a page to name that maker by, and the note is not so.
+    unnamed = 0
+    for key, record in records.items():
+        for note in record.get('notes') or []:
+            if not isinstance(note, dict) or note.get('kind') != 'maker-lettered-not-named':
+                continue
+            path = found.get(((record.get('fetched') or {}).get('page') or {}).get('sha256'))
+            readings = note.get('readings')
+            if path is None or not (isinstance(readings, list) and readings and isinstance(readings[0], str)):
+                continue    # the missing file is named above, and the note's form is the import's to hold
+            unnamed += 1
+            names = [word for word in re.findall(r'[^\W\d_]+', readings[0]) if len(word) > 2 and word.lower() not in MAKER_WORDS]
+            on_the_page = page_words(path.read_bytes()).lower()
+            said = [name for name in names if re.search(r'(?<![^\W\d_])' + re.escape(name.lower()) + r'(?![^\W\d_])', on_the_page)]
+            if said:
+                problems.append(f'{key} notes (maker-lettered-not-named): the fetched page names {" ".join(said)}, whom the note says no '
+                                f'fetched page names: the print letters that maker ({readings[0]!r}) and the page names them, so the '
+                                f'credit has a page to name them by ({record["fetched"]["page"]["address"]})')
+
     words_of, fields_of, checked = {}, {}, 0
     for who, address, words, field in quotes(records, decisions):
         if address not in by_address:
@@ -612,7 +642,8 @@ def main():
           f'{histories} file histories list the number of versions their records say.'
           + (f' {measured} scans have the size the notes on a figure that the scan cuts say.' if measured else '')
           + (f' {filed} categories that notes quote for a name\'s tie are categories their pages are filed under.' if filed else '')
-          + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else ''))
+          + (f' {own_quotes} passages that notes quote as a page\'s own words for a name\'s tie stand on their pages outside the categories and the lists of the pages that use the file.' if own_quotes else '')
+          + (f' {unnamed} pages of plates that letter a maker whom the credit does not name do not name that maker.' if unnamed else ''))
 
 
 if __name__ == '__main__':

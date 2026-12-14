@@ -2098,6 +2098,22 @@ without the names the file's own page gives or with one that no quoted words of 
 and where the file's own page gives the card's scientific name;
 either beside another note on how a name is tied and with a sentence typed into it,
 and the first beside the name the plate prints and on a leaf of a book.
+It runs the import on the kind of that day for a maker whom the print letters and the credit does not name,
+on the made-up plate that stands on its year and its place:
+which passes with the line and what its word says that one did in its credit,
+with a line of two such words and beside a note on another line that was not read for certain,
+and is refused on the ground `artist` and on the ground of the two years,
+with two readings that differ in a letter of the name,
+with a reading without a word for who made it or without a name,
+with one reading,
+with a line of the one the credit names,
+with what the line's word does not say,
+with words that the record does not quote for its artist,
+beside a note on a line that was not read for certain where that is this line,
+beside the note that no maker's line was found and with a sentence typed into it.
+It holds the words in which a print says who did what to being the same in the import and in `check-fetched.py`,
+and runs `check-fetched.py` on a folder it makes with such a note:
+a fetched page that names the lettered maker is refused.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -16742,6 +16758,31 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_NAME_TIE_PAGE_NAME`,
   its second wording `NOTE_NAME_TIE_PAGE_NAME_CATEGORIES` and `NOTE_NAME_TIE_OTHER_FILE` in `plates.service.ts`).
   No plate came in with the two kinds themselves.
+  **One more kind of that day is for a maker whom the print letters and the credit does not name.**
+  `maker-lettered-not-named`:
+  the print letters,
+  in a line that two readings give alike,
+  somebody who had a hand in the plate,
+  who engraved it or put it on stone;
+  no fetched page names that one,
+  and the credit names the one the file's page gives;
+  the note has the line as each of the two readings gives it,
+  what the line's word says that one did (`did`),
+  and the page's words for the one the credit names,
+  as the record quotes them for its artist;
+  the credit's sentence prints the line and what was done.
+  **The import takes it only on a ground that does not rest on who made the plate or on when they died**:
+  it refuses the note on the grounds `artist` and `died-by-1955`,
+  which count everyone a print letters as its maker,
+  where the two readings differ,
+  where the line holds no word for who made it or no name,
+  where the credit names the lettered one,
+  and beside `maker-line-unread` and `maker-not-lettered`.
+  Beside `maker-unsure` it stands only where that note's readings hold a word for who made the plate that this line does not have,
+  so that the line that was not read for certain is another line of the print.
+  `check-fetched.py` reads the plate's own fetched page for the lettered name and refuses a note whose page has it.
+  Its sentence is a row of the translators' sheets that no language has translated (`NOTE_MAKER_LETTERED_NOT_NAMED` in `plates.service.ts`).
+  No plate came in with the kind itself.
   The plates whose record has a note of the kinds of that day came in later, and the folder's README names each where it tells of its batch.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,

@@ -3369,6 +3369,9 @@
     },
     "The print's caption is no name of this card's bird. A name written by hand on its mount, {name}, is set equal to this card's scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.": {
       "Translated": null
+    },
+    "The print letters \"{line}\" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.": {
+      "Translated": null
     }
   },
   "parameters": {

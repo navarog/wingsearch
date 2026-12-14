@@ -92,6 +92,9 @@ export interface PlateLicence {
  * categories of Wikimedia Commons. `name-tie-other-file`: `name` is written by hand on the
  * print's mount, the page of another file of Wikimedia Commons sets it equal to this card's
  * scientific name, and the plate's own page gives the names in `gives`.
+ * `maker-lettered-not-named`: the print letters, in `line`, somebody who had a hand in the plate
+ * and whom the credit does not name, because no page that was read names that one; `did` is what
+ * the line's word says that one did.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -113,6 +116,7 @@ export type PlateNote =
   | { kind: 'two-years-on-page', other: string }
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
+  | { kind: 'maker-lettered-not-named', line: string, did: string }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -403,6 +407,13 @@ export const NOTE_NAME_TIE_PAGE_NAME = phrase('The plate letters no name of a bi
 export const NOTE_NAME_TIE_PAGE_NAME_CATEGORIES = phrase('The plate letters no name of a bird. Its page names the bird {name}, and only categories of Wikimedia Commons, which volunteers keep, tie that name to this card\'s scientific name.')
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_OTHER_FILE = phrase('The print\'s caption is no name of this card\'s bird. A name written by hand on its mount, {name}, is set equal to this card\'s scientific name by the page of another file of Wikimedia Commons; the page of this plate gives other names: {names}.')
+/**
+ * A maker whom the print letters and the credit does not name (answered on 14 December 2026). The
+ * print's line goes where the first braces are, as it was read, and what its word says that one
+ * did where the second are. The credit names the one the plate's page gives.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_LETTERED_NOT_NAMED = phrase('The print letters "{line}" for its {did}. No page that was read names that one, and the credit names the one the page of this plate gives.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
@@ -412,7 +423,8 @@ export const NOTE_NAME_TIE_OTHER_FILE = phrase('The print\'s caption is no name 
  * date of a volume, an edition or a whole work: for a note that says that the plate's ground
  * rests on that date. A name that the plate's page gives has a second wording for a tie that goes
  * by categories, and the sentence of a name that another file's page ties has a second place, for
- * the names the plate's own page gives.
+ * the names the plate's own page gives. So has the sentence of a maker whom the print letters and
+ * the credit does not name: for what the line's word says that one did.
  */
 type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
@@ -444,6 +456,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-page-name': return { text: NOTE_NAME_TIE_PAGE_NAME, place: '{name}', fill: note.name }
     // eslint-disable-next-line max-len
     case 'name-tie-other-file': return { text: NOTE_NAME_TIE_OTHER_FILE, place: '{name}', fill: note.name, second: { place: '{names}', fill: note.gives.join(', ') } }
+    // eslint-disable-next-line max-len
+    case 'maker-lettered-not-named': return { text: NOTE_MAKER_LETTERED_NOT_NAMED, place: '{line}', fill: note.line, second: { place: '{did}', fill: note.did } }
     default: return null
   }
 }

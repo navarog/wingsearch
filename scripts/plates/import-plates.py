@@ -1498,7 +1498,14 @@ TWO_YEARS_ON_PAGE = 'two-years-on-page'
 NAME_TIE_PAGE_NAME = 'name-tie-page-name'
 NAME_TIE_OTHER_FILE = 'name-tie-other-file'
 NAME_TIES_BY_ANOTHER_PAGE = (NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE)
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE)
+# A maker whom the print letters and the credit does not name (answered on 14 December 2026). The print letters, in a
+# line that two readings give alike, somebody who had a hand in the plate (who engraved it, who put it on stone), no
+# fetched page names that one, and the credit names the one the file's page gives. The note holds the line as each
+# of the two readings gives it, what the line's word says that one did, and the page's words for the one the credit
+# names, as the record quotes them. It is for a plate whose ground does not rest on who made it or on when they
+# died: the ground "artist" counts everyone a print letters as its maker.
+MAKER_LETTERED_NOT_NAMED = 'maker-lettered-not-named'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING, YEAR_OF_THE_WORK, TWO_YEARS_ON_PAGE, NAME_TIE_PAGE_NAME, NAME_TIE_OTHER_FILE, MAKER_LETTERED_NOT_NAMED)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -1527,6 +1534,14 @@ MALE_PRINTED = re.compile(r'\bmale\b|\bmas\b|\bmâle\b|\bmännchen\b|\bmannetje\
 SCIENTIFIC_NAME = re.compile(r'[A-Z][a-z]+(?: [a-z]+){1,2}')
 # What a page can say a person is to a plate, in the credit's words.
 MAKER_ROLES = ('author', 'artist', 'creator', 'illustrator', 'engraver', 'lithographer', 'publisher')
+# What a print's word for who made it says that one did, in those words: who drew the plate, painted it, put it on
+# stone, engraved it or made it.
+CRAFT_DID = {**dict.fromkeys(('del', 'delt', 'delin', 'delineavit'), 'illustrator'), **dict.fromkeys(('pinx', 'pinxt', 'pinxit'), 'artist'),
+             **dict.fromkeys(('lith', 'lithog'), 'lithographer'), **dict.fromkeys(('sc', 'sculp', 'sculps', 'sculpsit'), 'engraver'),
+             **dict.fromkeys(('fec', 'fecit'), 'creator')}
+# The grounds that rest on who made the plate and on when they died. Such a ground counts everyone the print letters
+# as its maker, so a plate that letters a maker whom no page names does not stand on one.
+GROUNDS_ON_THE_MAKERS = ('artist', DIED_BY_1955)
 # The grounds that do not rest on the year of the plate: on who drew it and when they died, or on the word of the
 # picture's maker. A plate under a licence alone rests on no year either.
 GROUNDS_WITHOUT_THE_YEAR = ('artist', CC0)
@@ -1981,6 +1996,80 @@ def other_page_tie_problems(record, note, kinds):
     return found
 
 
+def lettered_not_named_problems(record, note, kinds):
+    """A note on a maker whom the print letters and the credit does not name (MAKER_LETTERED_NOT_NAMED, answered on 14
+    December 2026).
+
+    "readings" is the print's line as each of two readings gives it: the two are alike, and the line holds one of the
+    print's words for who made it (LETTERED_MAKER) and a name. "did" is what that word says the lettered one did
+    (CRAFT_DID). "quotes" are the page's words for the one the credit names, words that the record quotes for its
+    artist ("read.artist", with their field). That no fetched page names the lettered one is what the kind says: the
+    import reads no page, and the check of the fetched files looks for the name on the plate's own fetched page.
+
+    The note is allowed only where the plate's ground does not rest on who made it or on when they died, and where
+    the credit does not name the lettered one. It stands beside the note MAKER_UNSURE only where that note's readings
+    hold a word for who made the plate that this line does not have: the line that was not read for certain is then
+    another line of the print."""
+    kind, found = note['kind'], []
+    readings, did, names = note.get('readings'), note.get('did'), drew(record)
+    crafts = lambda words: set(LETTERED_MAKER.findall(plain(words)))
+    line = None
+    if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+        found.append(f'"notes" ({kind}): "readings", the print\'s line on that maker as each of two readers read it: two readings')
+    elif text(readings[0]) != text(readings[1]):
+        found.append(f'"notes" ({kind}): the two readings differ ({readings[0]!r} and {readings[1]!r}): the note is for a line that two '
+                     f'readers read alike; a line that was not read for certain has the note "{MAKER_UNSURE}", and no name from it is given')
+    elif not crafts(readings[0]):
+        found.append(f'"notes" ({kind}): {text(readings[0])!r} holds none of the print\'s words for who made it (del., pinx., lith., sc., '
+                     f'fec.): the note is for a line of the print that says who made the plate')
+    elif not [word for word in re.findall(r'[^\W\d_]+', plain(readings[0])) if word not in LETTERED_CRAFT + LETTERED_CRAFT_SHORT]:
+        found.append(f'"notes" ({kind}): {text(readings[0])!r} holds no name: the note is for a maker whom the print letters by name')
+    else:
+        line = text(readings[0])
+    if line is None:
+        if did not in MAKER_ROLES:
+            found.append(f'"notes" ({kind}): "did", what the line\'s word says the lettered one did ({", ".join(sorted(set(CRAFT_DID.values())))})')
+    else:
+        said = sorted({CRAFT_DID[word] for word in crafts(line)})
+        if did not in said:
+            found.append(f'"notes" ({kind}): "did", what the line\'s word says the lettered one did: {" or ".join(said)}, by {line!r}')
+        if names and any(unmarked(plain(name.strip().split(' ')[-1])) in unmarked(plain(line)) for name in names):
+            found.append(f'"notes" ({kind}): the credit names {text(record.get("artist"))}, whom the line {line!r} letters: the note is for a '
+                         f'maker whom the credit does not name, and is left out')
+    # Whom the credit names: the page's words, as the record quotes them for its artist.
+    unquoted = quotes_problems(kind, note)
+    found += unquoted
+    quotes = [] if unquoted else note_quotes(note)
+    of_the_record = [(text(entry.get('field')), text(entry.get('words'))) for entry in (record.get('read') or {}).get('artist') or []
+                     if isinstance(entry, dict) and 'field' in entry]
+    if names is None:
+        found.append(f'"notes" ({kind}): the credit names nobody: the note is for a plate whose credit names the one its page gives')
+    elif quotes and any('in' in quote or (text(quote.get('field')), text(quote['words'])) not in of_the_record for quote in quotes):
+        found.append(f'"notes" ({kind}): the words quoted are not words the record quotes of the plate\'s own page for its artist '
+                     f'("read.artist", with their field): the note quotes whom the credit names as the record does')
+    elif quotes and not all(any(unmarked(plain(name.strip().split(' ')[-1])) in unmarked(plain(quote['words'])) for quote in quotes) for name in names):
+        found.append(f'"notes" ({kind}): the words quoted do not hold {text(record.get("artist"))}, whom the credit names')
+    if record.get('ground') in GROUNDS_ON_THE_MAKERS:
+        found.append(f'"notes" ({kind}): the ground "{record["ground"]}" rests on who made the plate and on when they died, and counts '
+                     f'everyone the print letters as its maker: a plate that letters a maker whom no page names does not stand on it. The '
+                     f'note is for a plate on another ground ({", ".join(ground for ground in GROUNDS if ground not in GROUNDS_ON_THE_MAKERS)}) or under a licence alone')
+    unsure = note_of(record, MAKER_UNSURE)
+    if unsure is not None and line is not None:
+        pieces = [piece for reading in unsure.get('readings') or [] if isinstance(reading, list) for piece in reading if isinstance(piece, str)]
+        others = {word for piece in pieces for word in re.findall(r'[^\W\d_]+', plain(piece)) if LETTERED_MAKER.fullmatch(word) or word in LETTERED_CRAFT_SHORT} - crafts(line)
+        if not others:
+            found.append(f'"notes" ({kind}): the record also has the note "{MAKER_UNSURE}", whose readings hold no word for who made the '
+                         f'plate but this line\'s: one line of a print is read for certain or it is not. The two notes stand together only '
+                         f'where the line that was not read for certain is another line (the one of who drew the plate beside the one of who engraved it)')
+    beside = [other for other in (MAKER_LINE_UNREAD, MAKER_NOT_LETTERED) if other in kinds]
+    if beside:
+        found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which says that no line of a maker was read on '
+                     f'the print: this note is for a line that two readers read alike')
+    if set(note) - {'kind', 'readings', 'did', 'quotes'}:
+        found.append(f'"notes" ({kind}): the kind, "readings", "did" and "quotes", and nothing else')
+    return found
+
+
 def page_names_problems(kind, record, note):
     """Whom the page names, and as what: "role" is what the page says the one the credit names is, and the words quoted
     name that one, in a field of that name or with that word (as the note "maker-unsure" quotes them)."""
@@ -2243,6 +2332,9 @@ def notes_problems(record):
                              f'year ({", ".join(GROUNDS_WITHOUT_THE_YEAR)}) or on a licence alone')
             if set(note) - {'kind', 'other', 'quotes'}:
                 found.append(f'"notes" ({kind}): the kind, "other" and "quotes", and nothing else')
+        elif kind == MAKER_LETTERED_NOT_NAMED:
+            # The print's line on a maker whom the credit does not name, as two readings give it, and what its word says that one did.
+            found += lettered_not_named_problems(record, note, kinds)
         elif kind in NAME_TIES_BY_ANOTHER_PAGE:
             # The name the file's own page gives, or the name written by hand on the mount, and the words of the one other page that ties it.
             found += other_page_tie_problems(record, note, kinds)
@@ -2293,7 +2385,8 @@ def notes_credit(record):
     Every note of the record is here, in the record's order, so that the site says each. The year that is not known
     stands where the year stands ("year": "year not known"), and its note has nothing more to give. The sheet that
     letters a male and a female has nothing to give either: its sentence has no place. Neither has the picture of a
-    painting that was taken from a later publication."""
+    painting that was taken from a later publication. A maker whom the print letters and the credit does not name
+    gives two things: the line as it was read, and what its word says that one did."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
              MAKER_NOT_LETTERED: 'role', YEAR_OF_THE_WORK: 'of', TWO_YEARS_ON_PAGE: 'other', **{kind: 'name' for kind in NAME_TIES},
              **{kind: 'name' for kind in NAME_TIES_BY_ANOTHER_PAGE}}
@@ -2307,7 +2400,9 @@ def notes_credit(record):
               # what ties the name the file's own page gives: Wikispecies, or categories of Wikimedia Commons
               **({'by': page_name_source(note)} if note['kind'] == NAME_TIE_PAGE_NAME else {}),
               # the names the file's own page gives the plate, beside the hand-written name that another file's page ties
-              **({'gives': [other.strip() for other in note['gives']]} if note['kind'] == NAME_TIE_OTHER_FILE else {})}
+              **({'gives': [other.strip() for other in note['gives']]} if note['kind'] == NAME_TIE_OTHER_FILE else {}),
+              # the print's line on a maker whom the credit does not name, and what its word says that one did
+              **({'line': note['readings'][0].strip(), 'did': note['did']} if note['kind'] == MAKER_LETTERED_NOT_NAMED else {})}
              for note in notes_of(record)]
     return notes or None
 
