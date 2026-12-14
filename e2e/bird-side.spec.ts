@@ -290,8 +290,8 @@ async function picturesLost(page: Page) {
  * address of the IUCN Red List, 49 and 51px wider than the box.
  * A third kind is the box of a passage of a book that runs over two pages of its scan: the line under the passage
  * that leads to the two pages is one run of text that does not break, and is 85px wider than the box on the
- * phone. One box of the Emu's page, two of the Twite's and one of the Green Pheasant's are such. In a window
- * 1280px wide none of these scrolls.
+ * phone. One box of the Emu's page, two of the Twite's, one of the Green Pheasant's and one of the Common
+ * Little Bittern's are such. In a window 1280px wide none of these scrolls.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -313,6 +313,7 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'crested-tit': ['p-crested-tit-span'],
   'marsh-warbler': ['p-marsh-warbler-span'],
   'lesser-whitethroat': ['p-lesser-whitethroat-span'],
+  'common-little-bittern': ['p-common-little-bittern-ff2'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
