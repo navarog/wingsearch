@@ -16676,7 +16676,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with what the page says that one is.
   A single "d.",
   a print's shortest word for who drew it,
-  is one of the print's words for who did what in a reading of that note (answered on 14 December 2026);
+  is one of the print's words for who did what in a reading of that note (answered on 14 December 2026),
+  as the print letters it,
+  a small letter:
+  a capital "D." is the initial of a name and is refused like any name;
   a quoted line of the print is told as a maker's line by the longer words alone,
   as before.
   `year-not-known`:

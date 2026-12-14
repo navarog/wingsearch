@@ -1530,7 +1530,8 @@ LETTERED_CRAFT = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit
                   'et', 'and', 'in', 'lap', 'lapidem', 'on', 'stone', 'by', 'from', 'nature')
 # A print's shortest word for who drew it: a single "d." after the name. It counts as one of the print's words for who
 # did what in a reading of the note "maker-unsure" (answered on 14 December 2026), and nowhere else: a quoted line of
-# the print is told as a maker's line by LETTERED_MAKER alone, as before.
+# the print is told as a maker's line by LETTERED_MAKER alone, as before. It counts as the print letters it, a small
+# letter: a capital "D." is the initial of a name, and a piece of a name is not given in a note.
 LETTERED_CRAFT_SHORT = ('d',)
 # Of those, the words that say who made the picture: a line of the print that holds one names its maker.
 LETTERED_MAKER = re.compile(r'\b(?:del|delt|delin|delineavit|pinx|pinxt|pinxit|lith|lithog|sc|sculp|sculps|sculpsit|fec|fecit)\b')
@@ -2214,8 +2215,11 @@ def notes_problems(record):
                     and all(isinstance(reading, list) and reading and all(text(piece) for piece in reading) for reading in readings)):
                 found.append(f'"notes" ({kind}): "readings", the pieces of the print\'s line that each of two readers read for certain: two lists')
             else:
+                # A word of the print for who did what counts in small letters or in capitals; its short word, "d",
+                # counts as it is lettered alone (the quote marks go first, as plain() takes them out).
                 named = [piece for reading in readings for piece in reading
-                         if any(word not in LETTERED_CRAFT + LETTERED_CRAFT_SHORT for word in re.findall(r'[^\W\d_]+', plain(piece)))]
+                         if any(plain(word) not in LETTERED_CRAFT and word not in LETTERED_CRAFT_SHORT
+                                for word in re.findall(r'[^\W\d_]+', re.sub(r'[\'"“”‘’]', '', piece)))]
                 if named:
                     found.append(f'"notes" ({kind}): {named[0]!r} holds more than the print\'s words for who did what: a name that was '
                                  f'not read for certain is not given, in a note either')
