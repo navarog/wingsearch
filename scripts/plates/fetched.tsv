@@ -1331,3 +1331,5 @@ card_id	what	address	log_time_utc	bytes	sha256
 596	rendition	https://ia800404.us.archive.org/BookReader/BookReaderImages.php?id=newheretoforeun1elli&itemPath=%2F5%2Fitems%2Fnewheretoforeun1elli&server=ia800404.us.archive.org&page=n144_w960.jpg	2026-12-04T18:01:19Z	212567	d7a57f935b779f2d8ceaf7f3d18694c2a3d153847b04f33c696abdc9133b0c5c
 -	book	https://archive.org/metadata/newheretoforeun1elli	2026-12-12T19:47:44Z	6993	d19d91dbf5eb75aaea71b1d76fb68b488d62b0fa155cff566ac470b437a510ae
 -	species	https://species.wikimedia.org/wiki/Megascops_kennicottii	2026-12-11T23:19:56Z	85645	db31f7be7d852af573fce0636a870e090782c28d3cb1ffe27a09def65a2771e8
+469	page	https://commons.wikimedia.org/wiki/File:Aquila_nipalensis_nipalensis_Hardwicke.jpg	2026-12-09T21:12:57Z	104291	c4aee02c5641b817cfb9a74a370c4578a406e714b35ff9a0bf9c48e5b6497866
+469	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Aquila_nipalensis_nipalensis_Hardwicke.jpg/960px-Aquila_nipalensis_nipalensis_Hardwicke.jpg	2026-12-04T17:04:15Z	296254	d12684f70d2cb680aa80c8c7fb8418ea5e023669635e791b093d5737d1128450
