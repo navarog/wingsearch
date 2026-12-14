@@ -16797,6 +16797,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the Ring-Billed Gull's (card 208) and the Roseate Spoonbill's (card 210):
   each print has two small lines under its picture's lower corners that could not be read on the scan its plate was cut from,
   so each credit names the author its page gives and says so.
+  A fourth plate carries that note since that day,
+  the Limpkin's (card 643),
+  which came into the pack with it:
+  neither of two readings read the two small lines under its picture's lower corners letter for letter.
   **More kinds of note were answered on 14 December 2026**, each for something a visitor has to be told of a plate that no kind could say.
   `maker-not-lettered`:
   two readings,
