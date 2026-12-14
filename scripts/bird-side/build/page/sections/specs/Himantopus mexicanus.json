@@ -1,0 +1,911 @@
+{
+ "bird": "Himantopus mexicanus",
+ "slug": "black-necked-stilt",
+ "name": "Black-Necked Stilt",
+ "sources": {
+  "wikipedia": "Black-necked_stilt",
+  "wikidata": "Q280358"
+ },
+ "why": [
+  "The bird is a stilt by name and by build: the article gives it long legs of pink, and the 1903 book lists “Long-shanks” among its names. So the lead is the legs, with the black neck and cap that the English name speaks of. The packet names no figure of the book, so the page has no picture; it opens with its lead and a ruler of one row, Wikidata’s weight, because no sentence of the article gives a measure of the bird.",
+  "Where the article gives numbers they are drawn: the heights it is found at, the days on the eggs beside the days until the young fly, and the gaps between the nests of a colony. Wikidata gives no status with a reference, so Conservation says so and tells what the article says of the numbers. The map is the book’s for the United States and the article’s for the lands south of it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long pink legs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This shorebird has legs that are long and pink. Its bill is black, long and thin.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of an adult",
+        "stat": {
+         "id": "weight",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The weight is Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book also calls the bird “Long-shanks”. It describes the legs, and the eyes, as carmine.",
+      "on": [
+       "H:s",
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The black of its back goes on unbroken up the back of its neck, and makes a cap on its head.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its underside is white. Its wings and its back are black.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book adds: in life the long black wings fold right over the white upper parts and the tail, so that the bird looks all black above.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cap",
+      "say": "On the head the black ends just under the eyes. It leaves out the parts round the bill, and a little white spot over the eye.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "A male’s back and wings have a greenish gloss, above all in the breeding season. On a female the gloss is weaker or missing, and those parts have a brown tinge instead. In other ways the two look alike.",
+      "on": [
+       "wp:Description/p2/s6",
+       "wp:Description/p2/s7",
+       "wp:Description/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in wetlands: at estuaries, at lakes and on salt ponds, among others. Wetlands that are flooded only for a season have it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Typically found below",
+        "stat": {
+         "id": "h-typ",
+         "fig": "1,600",
+         "unit": "m",
+         "as": "below 1,600 metres",
+         "on": [
+          "wp:Behaviour/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Highest found, Central America",
+        "other": true,
+        "stat": {
+         "id": "h-max",
+         "fig": "2,500",
+         "unit": "m",
+         "as": "2,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "These are heights above the sea. In general it is a bird of low country."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the United States it has used salt evaporation ponds significantly more since 1960. By now they may be its main winter habitat.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "shrimp"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "flies"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food by probing and gleaning, above all on mudflats and the shores of lakes, and in very shallow water close to shore as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for a range of water animals without backbones: in the main crustaceans (shrimp, for one), with other arthropods and molluscs. It takes small fish and tadpoles too, and very rarely the seeds of plants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food3",
+      "say": "Its main food changes with what is to be had: inland birds usually eat mainly water insects and the larvae of these, coast birds mostly other water animals without backbones.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "generally is 3–5 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 3–4",
+         "to": "eggs 3–4"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "22–26",
+         "unit": "days",
+         "as": "22–26 days",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Days old when young fly well",
+        "other": true,
+        "stat": {
+         "id": "fly",
+         "fig": "27–31",
+         "unit": "days",
+         "as": "27–31 days",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Male and female take turns on the eggs."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it chooses a mudflat, the dried-out edge of a lake or a levee, so long as the soil there crumbles easily.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book calls the nest a mere depression at the water’s edge, or on heaped plants just above the surface of shallow water.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, says a 1903 book, are greenish-drab or pale brownish-olive to dark ochre in colour, boldly marked all over with spots and splashes of blackish-brown.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "col1",
+      "say": "It is counted as semicolonial: a nest rarely stands alone. A colony usually numbers dozens of pairs, rarely hundreds.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Gap between nests, approximately",
+        "stat": {
+         "id": "gap",
+         "fig": "20",
+         "unit": "m",
+         "as": "20 m",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Sometimes nests are within",
+        "other": true,
+        "stat": {
+         "id": "near",
+         "fig": "2.1",
+         "unit": "m",
+         "as": "2.1 m",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Some, as far as",
+        "other": true,
+        "stat": {
+         "id": "far",
+         "fig": "40",
+         "unit": "m",
+         "as": "40 m",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col2",
+      "say": "Pairs defend a wide ring round a group of nests, and patrol it together with their neighbours.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig",
+      "say": "Usually all the birds that breed at one site arrive, raise their young there and leave again, migrating about 15 to a flock: sometimes young birds gathered in small groups, at other times brothers and sisters with family groups.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "U. S. generally",
+       "to": "U. S. generally"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "breeds indifferently in its regular U. S. range",
+       "to": "breeds indifferently in its regular U. S. range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "in winter S. from Texas and Louisiana",
+       "to": "S. Am."
+      },
+      "why": "a stretch told by its two ends (“from … to …”): the book says from where the bird is found southward in winter and how far, not that it winters all through those lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “U. S. generally” the main part of the United States is filled whole, as a breeding land; Florida, which the book names too, lies inside it. The book’s winter stretch, from Texas and Louisiana to the West Indies and South America, is told by its two ends and fills nothing.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN",
+      "sub-caribbean"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America",
+      "to": "Caribbean"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "southern Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, is filled whole from a book of 1903; the first line below, from Wikipedia, gives only California’s coasts, the inland west and the Gulf of Mexico. The Caribbean, Central America and, as a winter land, Mexico are filled for sentences of Wikipedia’s; Mexico is filled whole, though its sentence names only southern Mexico. Peru, Brazil and the Galápagos Islands, named in that first line as the far ends of the range, are not drawn; nor is Hawaii, whose birds are cut off from the rest. The book’s winter words fill nothing.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the United States it lives on California’s coasts, across much of the inland west, and by the Gulf of Mexico, where Florida is its eastern end. Southward its range runs through the Caribbean and Central America, down to Peru, Brazil and the Galápagos Islands.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Hawaii has a population of its own, cut off from the rest: the Hawaiian stilt.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The northernmost birds migrate, those from inland above all. Their winter lands begin in the United States’ extreme south and go down to southern Mexico, rarely to Costa Rica.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it over the United States generally: abundant in the West and by then rare eastward, though still rather common in Florida.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "no_status": {
+      "id": "status"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over the twentieth century its numbers fell somewhat, in North America especially. The main causes: habitat turned over to human use, and pollution, which harms the birds themselves and their food as well.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Taken as a whole, though, it is a healthy population with a large range.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Very rare, though, is the Hawaiian stilt: fewer than 2,000 birds.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The small Indian mongoose, brought in to hunt rats, preys on the Hawaiian stilt and is suspected of having added to its decline.",
+      "on": [
+       "wp:Conservation_status/p1/s4",
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "Often a nest lies near the edge of the water, where a rising pond or tide can harm it. Salt ponds that people manage are a particular danger: when such a pond is flooded, the water level may change fast.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Before it is two hours old a chick is seen swimming, and that early it can move fast on land as well.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Even so, for a day or two more the young normally go back to the nest to rest.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its two eyes do different jobs. The left eye serves to make out predators, rivals and mates; the right eye is the one that finds and catches prey.",
+      "on": [
+       "wp:Visual_Adaptations/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "One of the names a 1903 book lists for it is “Lawyer”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Philipp Statius Müller, a zoologist from Germany, formally described it in 1776. He named it Charadrius mexicanus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book explains “mexicanus” as Latin for “Mexican”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Pied stilt is another name for it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Often it has been counted as one subspecies of another stilt: the black-winged stilt, also named the common stilt. The AOS, though, has always held that it is a species by itself.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It has three recognised subspecies. One, the white-backed stilt of much of South America, has at times been counted as a species apart; so, rarely, has the Hawaiian stilt.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1",
+       "wp:Taxonomy/p4/s4",
+       "wp:Taxonomy/p4/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "it tells how some bodies name the bird (as one species with another stilt): no Red List status and no year",
+   "names_the_body": true
+  },
+  {
+   "on": "wp:Taxonomy/p4/s5",
+   "why": "it tells which bodies do not count the Hawaiian stilt as a species of its own: about naming, no Red List status and no year",
+   "names_the_body": true
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "it gives a Red List category for this stilt and no year; Wikidata’s item of the bird has no status, so the page shows none and states none from the article"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "By the white spot over its eye it can be told from a stray black-winged stilt that is not breeding.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "a mark for telling two stilts apart, of use to a birdwatcher more than to a child; cut for length"
+  },
+  {
+   "say": "The tail is white and has some bands of grey.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the look has three tiles"
+  },
+  {
+   "say": "In down the young are olive brown of a light shade above, speckled with black in rows, and dull white elsewhere. A 1903 book has the chick white below and prettily mottled above with black, brown, and tawny or orange.",
+   "on": [
+    "wp:Description/p3/s1",
+    "look3"
+   ],
+   "why": "the page ran long; the two sources give the down different colours, which the doubts tell"
+  },
+  {
+   "say": "A 1903 book describes the grown bird’s mantle as glossy black, carried up the back of the neck and over the top and sides of the head, eyes included.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s lines on the black back, neck and cap say the same"
+  },
+  {
+   "say": "A 1903 book gives its length as about 15.00 and its extent as about 30.00, and measures the bare part of the leg above the joint and the tarsus too.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit; a measure without its unit is not shown (told in the doubts)"
+  },
+  {
+   "say": "Shallow, salty wetlands are what it is known to like best, soda and alkaline ones among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long, and soda and alkaline waters would need explaining"
+  },
+  {
+   "say": "Salt ponds of that kind are especially common in the south of San Francisco Bay.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "a detail of one bay; the line on the salt ponds stops before it"
+  },
+  {
+   "say": "In the north of South America it is commonly seen in the llanos.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the article does not say what llanos are, and the page has no source to explain the word"
+  },
+  {
+   "say": "It stays all year at the Salton Sea, commonly winters in the valley of the San Joaquin, and from April to September is common, in places abundant, in the south of California.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "three places of one state, all inside the filled United States; Range has its three tiles"
+  },
+  {
+   "say": "It breeds by lakes in California’s north-east and Oregon’s south-east and along the Colorado River; elsewhere in North America it rarely breeds inland, though it does by rivers in Arizona and in other parts of the southern United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "a list of places inside the filled United States; Range has its three tiles"
+  },
+  {
+   "say": "Flocks that spend the summer in the north of California’s Central Valley move to the valley of the San Joaquin and join the flocks already there.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "a movement inside one state; cut for length"
+  },
+  {
+   "say": "The northerly birds migrate in autumn, July to September, and are back on their breeding grounds in spring, March to May.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "the page ran long; Behaviour keeps the flocks"
+  },
+  {
+   "say": "Tropical birds move a little with the seasons, not far, and little is understood of it.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "the sentence itself says how little is known"
+  },
+  {
+   "say": "A flatworm that lives as a parasite was first described from one of these stilts, taken in Texas: it lived in the bird’s air sacs.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "about the worm more than about the bird, and no pleasant fact for a reader of ten"
+  },
+  {
+   "say": "It is thought to bear disturbance by people moderately well.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "a vague line; the page ran long"
+  },
+  {
+   "say": "Flooded fields, even, are among the places it prefers to feed in, with alkali flats, lake shores, salt ponds and estuaries on the coast. To roost and rest it picks alkali flats, lake shores and islands in shallow water.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ],
+   "why": "says once more where the bird lives; Habitat has it"
+  },
+  {
+   "say": "In North America it breeds from late April to August, most of all in June; tropical birds usually breed when the rainy season is over.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "A nest is typically no more than 1 km from a place to feed.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long; the gaps between nests stand on a ruler"
+  },
+  {
+   "say": "The young fledge after about a month, and for some weeks more they still depend on the parents.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the ruler has the days until the young fly; the page ran long"
+  },
+  {
+   "say": "A bird first breeds when it is one or two years old.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On average a clutch holds four eggs.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the span stands as the figure; the average lies inside it"
+  },
+  {
+   "say": "A 1903 book calls the eggs pear-shaped, and like the Avocet’s but decidedly smaller on average.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a comparison with a bird this page does not show; the book’s colours of the egg are shown"
+  },
+  {
+   "say": "On the peninsula of Baja California it is regularly found in winter only.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the peninsula lies inside Mexico, which the map fills as a winter land; cut for length"
+  },
+  {
+   "say": "A 1903 book has it in winter south from Texas and Louisiana to the West Indies and South America.",
+   "on": [
+    "range1"
+   ],
+   "why": "the line under the map’s legend tells it already"
+  },
+  {
+   "say": "Where its range meets the white-backed stilt’s, in Brazil’s north and the middle of Peru, the two interbreed; such birds often show white or grey on the crown and a pale collar.",
+   "on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ],
+   "why": "hard for a reader of ten; Its names tells of the white-backed stilt. The two lands were tried on the map for this sentence and taken out again (told in the doubts)"
+  },
+  {
+   "say": "Some bodies treat it as one species with the black-winged stilt.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "Its names says that it has often been counted as a subspecies of that stilt; this sentence adds only which body does so"
+  },
+  {
+   "say": "Himantopus, its genus today, dates from 1760 and is the work of the French ornithologist Brisson.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the first description"
+  },
+  {
+   "say": "Stilts on migration can be met hundreds of miles out at sea, yet a real crossing of an ocean is rare.",
+   "on": [
+    "wp:Description/p5/s3"
+   ],
+   "why": "said of many stilt populations, not of this species alone"
+  },
+  {
+   "say": "A stray of the northern form is hard to tell from the Hawaiian stilt, whose eye-spot alone is clearly smaller.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "a detail for someone who has both birds before him; cut for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Black-necked stilt”, the revision of 20 October 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 2, p. 792: an “extent” of about 30.00, with no unit named. Wikidata, item Q280358, as it stood on 14 November 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. It opens with its lead and a ruler of one row, Wikidata’s weight.",
+  "The lead: the long legs are taken as what the bird is known for; the name “stilt”, the book’s “Long-shanks” and the article’s first words on its look all point there. The colour of the legs: the article says pink, the 1903 book carmine (and that they dry yellowish, which is said of a skin and is not shown). Both colours are shown, each as its source’s.",
+  "Length: no sentence of the article gives one; its list of measurements has 35–39 cm, and a page cites sentences alone. The 1903 book has “Length about 15.00” with no unit in the passage (by the book’s habit inches, which would be about 38 cm, inside the list’s span); a measure without its unit is not shown. There is no kind of “not found” note for a length, so it is said here only.",
+  "Wingspan: no sentence gives one; the article’s list has 71–75 cm, the card prints 74 cm, the book’s “extent about 30.00” names no unit (as inches about 76 cm), and the item has none. The page shows no wingspan and says so in the sources (a note of the kind wingspan, with “stands”).",
+  "Weight: the article has it only in its list (150–180 g). Wikidata’s 169 g, marked adult weight, has a reference of its own (a paper on avian body sizes), lies inside the list’s span and is shown, named as Wikidata’s.",
+  "The clutch: the article says generally 3–5 with four as the average; the 1903 book says 3–4. The article’s span is the figure and the book’s words stand under it.",
+  "The days until the young fly: one sentence gives 27–31 days for flight that lasts, another says the young fledge after a month or so. The two agree; the ruler shows the first, under a name that says “fly well”.",
+  "Heights: one sentence has the bird typically below 1,600 metres; another calls it generally a lowland bird, found in Central America as high as 2,500 m. Both stand on one ruler. The hedges (“typically … below”, “up to”) are carried by the rows’ names: the figure’s own words cannot hold them, since “up to” stands before a figure in feet.",
+  "The gaps between nests: one sentence gives all three figures in feet with metres in brackets. The hedges (“approximately”, “sometimes … within”, “as far as”) are carried by the rows’ names for the same reason.",
+  "Food: the sentence gives “worms and flies” as examples of arthropods. Worms are no arthropods, so the page says “other arthropods” and shows only the shrimp and the flies. “flies” under the fly is a pair read before (fits); “shrimp” under the shrimp was a new pair and has been read since (fits).",
+  "The down of the chick: the article has it light olive brown with black speckles, the 1903 book mottled with black, brown, and tawny or orange. Neither is shown (among the candidates).",
+  "The status: Wikidata’s item of this bird has no statement of a status, so Conservation shows the fixed note. The article says that some bodies count this bird as one species with the black-winged stilt, which may be why the item has none; the page does not say so. One sentence of the article gives a Red List category with no year; it is named in status_read and no line of the page states it. Two more sentences name the same body only for how the bird is classed; the generator takes them for sentences on a status because of that body’s name and asks for them in status_read too. Each of the two is marked there as a sentence that names the body and speaks of no status and no listing of the bird: they speak of naming.",
+  "The Hawaiian stilt: “very rare” and “fewer than 2,000” are the article’s words for how many there are. The page tells them as a count, not as a status.",
+  "The subspecies: the article says three are recognised and lists them outside its sentences. The page names two from sentences, the white-backed stilt and the Hawaiian stilt. The article is of two minds about the white-backed stilt: one sentence calls it a subspecies that has sometimes been counted apart, another speaks of it as a relative that would belong here. The line follows the first.",
+  "“AOS”: the article gives only the letters, and the page has no source that spells them out.",
+  "The map, the book: “U. S. generally” fills the area “United States (main part)” as Breeds; the legend’s word rests on the book’s last clause. The guide would take the whole land where the book names no far part by itself. The main part is taken here, as the earlier pages took it for this book’s “U. S.”, and because the whole land would colour Alaska, where no source places the bird, and Hawaii, whose birds the article calls a population cut off. Told in the hand-back as a decision.",
+  "The map, the book’s other words: “now rare eastward” and “abundant in the West” lie inside the filled United States (by the rulings of 7 Dec 2026 a land the book calls rare for the bird is filled, and a region of the United States named as a whole is drawn as the United States); so does Florida. The winter stretch “from Texas and Louisiana to West Indies and S. Am.” is told by its two ends and is not drawn, as the same form was taken on earlier pages.",
+  "The map, the sentences: Central America is filled as its seven lands (the set’s subregion of that name was not used; the seven lands are what the name means) together with the Caribbean, a subregion, as Lives by the clause “named”: the range runs through them. Mexico is filled as Winters by the clause “part”: the sentence names southern Mexico, a part the set does not have, so the land is filled whole, and the line under the map says so. Taken as an end of the winter range (northern birds winter from the United States’ far south as far as Mexico’s south) the fill was doubted by a second reading.",
+  "The map, not filled: Brazil and Peru. The opening names both only as far ends of the range, and as ends they would stand apart from the other fills, with Colombia between. They were tried once as Lives by the clause “part”, for the sentence that has this bird’s range meet the white-backed stilt’s in the north of the one and the middle of the other; a second reader doubted that a sentence on where two ranges meet carries the fill, and it was taken out. The Galápagos Islands, the third end of the same sentence, were read true as an end while Peru was filled; with Peru plain they would stand alone in the ocean, so they were taken out with it. Also not filled: Hawaii (the sentence names it for a population cut off from the rest); Costa Rica as a winter land (“rarely”; it is filled as Lives with Central America); Baja California (inside Mexico’s winter fill); California, Oregon, Arizona, Texas and Florida as states (inside the book’s fill, with the same kind); Colombia, Venezuela, Ecuador and the other lands between Central America and Peru (no sentence names them; the article’s list of subspecies, which is no sentence, names some). The line under the map says what is not drawn.",
+  "No sentence of this article stands in quotation marks as the words of another work, so none had to be left out for that.",
+  "Not used from Wikidata: the range map image (it has no source, and nothing is read from a map of someone else’s).",
+  "Length: 57 statements and about 1,250 words on the face, above the guide’s aim. The page has four rulers, a map with its legend and two lines, and the fixed note in the status’s place; the facts cut for length are among the candidates."
+ ]
+}

@@ -218,7 +218,7 @@ def hand_out(rnd, only=None):
             with open(os.path.join(folder, bird.slug + '-book.txt'), 'w', encoding='utf-8') as f:
                 f.write('The passages of the proved data for this bird (the books read), each with its id, its book and its page.\n\n')
                 for e in list(bird.data['headings']) + list(bird.data['items']):
-                    f.write('[%s] %s [%s]\n' % (e['id'], make.words(e), make.cite_long(e['volume'], e.get('page'))))
+                    f.write('[%s] %s [%s]\n' % (e['id'], make.words(e), make.cite_long(e['volume'], e.get('page'), make.signer_of(e))))
                 f.write('\nThese are the passages taken into the data, not the whole pages. The page ranges a note gives for a book’s account of the bird '
                         'are those of the first layout’s notes, which were held against the books’ pages there; they cannot be checked from this file.\n')
             doc['for_the_not_found'] = [bird.slug + '-article.txt', bird.slug + '-wikidata.txt', bird.slug + '-book.txt']
