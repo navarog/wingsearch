@@ -18,9 +18,9 @@ describe('asset packs', () => {
   // has none, for a bird and for a hummingbird. `birdCards` holds both kinds.
   describe('for a visitor with nothing stored', () => {
     const chosen = displayFor('')
-    // Amethyst Woodstar has a plate; the Bee Hummingbird has none.
+    // Amethyst Woodstar has a plate; the Short-Tailed Woodstar has none.
     const woodstar = idOf('Amethyst Woodstar')
-    const bee = idOf('Bee Hummingbird')
+    const shortTailed = idOf('Short-Tailed Woodstar')
 
     it('paints a bird that has a plate with its plate, and says that it shows one', () => {
       expect(cardArtUrl(chosen, robin)).toBe(`assets/cards/birds-plates/${robin}.webp`)
@@ -35,12 +35,12 @@ describe('asset packs', () => {
 
     it('does the same for a hummingbird with a plate and for one without', () => {
       expect(initialState.birdCards.find(card => card.id === woodstar).CardType).toBe('Hummingbird')
-      expect(initialState.birdCards.find(card => card.id === bee).CardType).toBe('Hummingbird')
+      expect(initialState.birdCards.find(card => card.id === shortTailed).CardType).toBe('Hummingbird')
       expect(hasPlate(woodstar)).toBe(true)
-      expect(hasPlate(bee)).toBe(false)
+      expect(hasPlate(shortTailed)).toBe(false)
       expect(cardArtUrl(chosen, woodstar)).toBe(`assets/cards/birds-plates/${woodstar}.webp`)
-      expect(cardArtUrl(chosen, bee)).toBe(`assets/cards/birds/${bee}.webp`)
-      expect([showsPlate(chosen, woodstar), showsPlate(chosen, bee)]).toEqual([true, false])
+      expect(cardArtUrl(chosen, shortTailed)).toBe(`assets/cards/birds/${shortTailed}.webp`)
+      expect([showsPlate(chosen, woodstar), showsPlate(chosen, shortTailed)]).toEqual([true, false])
     })
 
     // Every card, both ways round: a plate's file is named for exactly the cards the pack lists.

@@ -2908,6 +2908,8 @@ the cards of the list's first page that show a plate (no beak filter is on in th
 the page's plate,
 the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
+as many links to a licence's text as the build's file of credits gives the list,
+one for every credit with a licence and one more for every such credit whose picture is offered under another version than its scan's,
 its first link to a licence's text and Close,
 and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
 The cards are walked with the filters as a visit begins: closed where they would stand in the list's place, and left open beside the list.

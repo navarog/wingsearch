@@ -87,9 +87,14 @@ const BARBET = 376
 // plate and the one who engraved it or put it on stone, which is a line more where the column is
 // narrow: a hummingbird's, which is then as tall as the tallest credit of a hummingbird's page, in a
 // column 320px wide in every language, and a bird's.
-// The very last has everything the second of the plates from books has, and the sentence about a name
-// that was first given to another bird after it: it is the longest credit of a bird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660]
+// The one after them has everything the second of the plates from books has, and the sentence about a name
+// that was first given to another bird after it: it was the longest credit of a bird's page until the last
+// of this list came.
+// The last two say what is not known of their plates, a sentence a note: a hummingbird's with three notes,
+// the longest credit of a hummingbird's page, and a bird's whose scan is under a ShareAlike licence, whose
+// line also names the licence its picture is offered under, with four notes: the longest credit of a
+// bird's page.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706, 2032, 641, 660, 2007, 640]
 // The languages that have words of their own for the credit: English, and every language of the
 // list whose file in the build under test has the pack's name. `m` on that row says that a machine
 // translated it.
@@ -1495,7 +1500,10 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0))
+          // The credit, the source's line and the ground, then a sentence for each thing the ground has beside it
+          // and for each note of the credit.
+          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0)
+            + (manifest[id].notes?.length ?? 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 
@@ -1872,9 +1880,12 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(firstPage(page))
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
-  // credits (the test asks for it, not the page): their credits have a second link.
-  const credits: Record<string, { licence?: unknown }> = (await (await page.request.get('assets/data/plates.json')).json()).plates
+  // credits (the test asks for it, not the page): their credits have a second link, and a third
+  // where the picture is offered under another version of the licence than its scan's.
+  const credits: Record<string, { licence?: { offered?: unknown } }> =
+    (await (await page.request.get('assets/data/plates.json')).json()).plates
   const underLicence = Object.keys(credits).filter(id => credits[id].licence)
+  const offeredToo = underLicence.filter(id => credits[id].licence.offered)
 
   // The field, in the open panel, with what stands beside it. It counts as its whole form field:
   // a press on its label is a press on the field. Reset leaves the field where it is and what it
@@ -1979,7 +1990,8 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await picture('page')
   // The list of credits the page leads to: the links to the scans' pages in its first two rows,
   // which a press must find and must not follow, and Close. A row whose scan is under a licence
-  // has a link to the licence's text as well: the list has one for every such credit, and the
+  // has a link to the licence's text as well: the list has one for every such credit, and one more
+  // for every such credit whose picture is offered under another version than its scan's, and the
   // first of them is pressed the same way.
   await press(credit(sheet).getByRole('button', { name: CREDITS_NAME }), 'the page: "Plate credits"')
   await expect(list.locator('li').nth(1)).toBeVisible()
@@ -1988,7 +2000,10 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     await press(list.locator('li').nth(row).locator('.source').getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
   }
   const licences = list.locator('li .licence').getByRole('link')
-  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length)
+  await expect(list.locator('li .licence'), 'rows of the list of credits with a licence\'s line').toHaveCount(underLicence.length)
+  await expect(list.locator('li .licence a.offered'), 'links in the list of credits to the licence a picture is offered under')
+    .toHaveCount(offeredToo.length)
+  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length + offeredToo.length)
   if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
   await press(list.getByRole('button', { name: 'Close' }), 'the list of credits over the page: Close')
   await expect(list).toHaveCount(0)
@@ -1996,15 +2011,17 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(page.getByRole('dialog')).toHaveCount(0)
   // A second page, opened by a press on the card itself: the first of these cards whose scan is
   // under a licence, where one is, and the last card otherwise. Under such a plate the credit has
-  // the link to the licence's text.
+  // the link to the licence's text, and after it the link to the licence its picture is offered
+  // under where that is another version.
   const second = cards.find(({ id }) => underLicence.includes(id)) ?? cards[cards.length - 1]
   await press(second.card, `the card of the ${second.name}`)
   await opened(second.name)
   const licence = credit(sheet).locator('.licence').getByRole('link')
   const licensed = underLicence.includes(second.id)
-  await expect(licence, `links to a licence's text under the plate of the ${second.name}`).toHaveCount(licensed ? 1 : 0)
+  await expect(licence, `links to a licence's text under the plate of the ${second.name}`)
+    .toHaveCount(licensed ? (offeredToo.includes(second.id) ? 2 : 1) : 0)
   if (licensed) {
-    await press(licence, 'the page: the link to the licence\'s text', true)
+    await press(licence.first(), 'the page: the link to the licence\'s text', true)
     await picture('licence')
   }
   await page.keyboard.press('Escape')
