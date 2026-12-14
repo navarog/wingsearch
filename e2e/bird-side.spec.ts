@@ -282,7 +282,8 @@ async function picturesLost(page: Page) {
  * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
  * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
  * The Crested Tit's box holds such an address too, and scrolls by 323px on the phone and by 131px in a wide
- * window; the Marsh Warbler's and the Lesser Whitethroat's are of the first kind (2px each).
+ * window; the Marsh Warbler's, the Lesser Whitethroat's and the White-Throated Dipper's are of the first kind
+ * (2px each).
  * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
  * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The Twite's and the Parrot Crossbill's box behind the wingspan is of the first kind (3 and 2px). The Baird's
@@ -290,8 +291,8 @@ async function picturesLost(page: Page) {
  * address of the IUCN Red List, 49 and 51px wider than the box.
  * A third kind is the box of a passage of a book that runs over two pages of its scan: the line under the passage
  * that leads to the two pages is one run of text that does not break, and is 85px wider than the box on the
- * phone. One box of the Emu's page, two of the Twite's, one of the Green Pheasant's and one of the Common
- * Little Bittern's are such. In a window 1280px wide none of these scrolls.
+ * phone. One box of the Emu's page, two of the Twite's, one of the Green Pheasant's, one of the Common
+ * Little Bittern's and one of the European Goldfinch's are such. In a window 1280px wide none of these scrolls.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -314,6 +315,8 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'marsh-warbler': ['p-marsh-warbler-span'],
   'lesser-whitethroat': ['p-lesser-whitethroat-span'],
   'common-little-bittern': ['p-common-little-bittern-ff2'],
+  'european-goldfinch': ['p-european-goldfinch-hab1b'],
+  'white-throated-dipper': ['p-white-throated-dipper-span'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
