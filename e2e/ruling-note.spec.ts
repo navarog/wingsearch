@@ -164,11 +164,23 @@ test('a bird\'s page: the note has the words of each ruling\'s own record and so
 
 test('a bonus card\'s dialog: an older ruling that a model changed says edited, and a newer one says drafted', async ({ page }) => {
   const rulings = await PLACES['a bonus card\'s dialog'](page)
+  // Each note is closed again before the next mark is pressed, as in the test of every ruling above.
+  // Left open at 1280x800, the first ruling's note covers the second ruling's mark: the note's box is
+  // 740 to 1040px across and 359 to 495px down, the mark 954 to 978px and 402 to 426px. A press on a
+  // covered mark is not made. The runner moves the mark by a scroll and looks once more, and the box
+  // catches up with its mark two frames after the scroll, so a press landed only when the look came
+  // inside those two frames. Measured on 14 Dec 2026: left open, the press was refused 3 times in
+  // each of 48 runs that passed, and every one of 24 runs ran out of its 30 s at that press once
+  // the runner's own loop was held 10 to 40 ms at a time, with the page as it was. On the phone
+  // one scroll of the runner's leaves the mark free: 1 refusal a run.
   const said = async (ruling: Locator) => {
     await mark(ruling).scrollIntoViewIfNeeded()
     await mark(ruling).click()
     await expect(box(ruling)).toBeVisible()
-    return [await words(box(ruling).locator('.says')), await words(box(ruling).locator('.origin'))]
+    const read = [await words(box(ruling).locator('.says')), await words(box(ruling).locator('.origin'))]
+    await mark(ruling).click()
+    await expect(box(ruling)).toBeHidden()
+    return read
   }
 
   expect(await said(rulings.nth(0))).toEqual([`${SUMMARY} ${EDITED}`, 'Source: Card update pack.'])
