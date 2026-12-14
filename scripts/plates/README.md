@@ -2735,7 +2735,11 @@ so:
 
 `readings` are the pieces of the line that each of two readers read for certain: the print's
 words for who did what, and never a name, because a name that was not read for certain is not
-given. The two readings have a piece alike. `role` is what the page says the one the credit
+given. A single "d.", a print's shortest word for who drew it ("L. Example d."), is such a word in
+a reading (answered on 14 December 2026); a piece of a name beside it, or another single letter,
+is refused like any name. The import does not take a quoted line of the print for a maker's line by
+that letter: it tells such a line by del., pinx., lith., sc., fec. and their forms alone, as before.
+The two readings have a piece alike. `role` is what the page says the one the credit
 names is (`author`, `artist`, `creator`, `illustrator`, `engraver`, `lithographer` or
 `publisher`), and the quoted words name that one, in a field of that name or with that word. The
 import refuses a name in a reading, two readings with no piece alike, quoted words that do not

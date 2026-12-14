@@ -1485,6 +1485,10 @@ EDGES = {'left': lambda box, size: box[0] == 0, 'top': lambda box, size: box[1] 
 LETTERED_CRAFT = ('del', 'delt', 'delin', 'delineavit', 'pinx', 'pinxt', 'pinxit', 'lith', 'lithog', 'sc', 'sculp', 'sculps',
                   'sculpsit', 'fec', 'fecit', 'dir', 'direx', 'direxit', 'imp', 'impr', 'exc', 'excud', 'ad', 'nat', 'viv',
                   'et', 'and', 'in', 'lap', 'lapidem', 'on', 'stone', 'by', 'from', 'nature')
+# A print's shortest word for who drew it: a single "d." after the name. It counts as one of the print's words for who
+# did what in a reading of the note "maker-unsure" (answered on 14 December 2026), and nowhere else: a quoted line of
+# the print is told as a maker's line by LETTERED_MAKER alone, as before.
+LETTERED_CRAFT_SHORT = ('d',)
 # Of those, the words that say who made the picture: a line of the print that holds one names its maker.
 LETTERED_MAKER = re.compile(r'\b(?:del|delt|delin|delineavit|pinx|pinxt|pinxit|lith|lithog|sc|sculp|sculps|sculpsit|fec|fecit)\b')
 # The words in which a sheet letters the male of its two birds; FEMALE_PRINTED has those for the female.
@@ -1862,7 +1866,7 @@ def notes_problems(record):
                 found.append(f'"notes" ({kind}): "readings", the pieces of the print\'s line that each of two readers read for certain: two lists')
             else:
                 named = [piece for reading in readings for piece in reading
-                         if any(word not in LETTERED_CRAFT for word in re.findall(r'[^\W\d_]+', plain(piece)))]
+                         if any(word not in LETTERED_CRAFT + LETTERED_CRAFT_SHORT for word in re.findall(r'[^\W\d_]+', plain(piece)))]
                 if named:
                     found.append(f'"notes" ({kind}): {named[0]!r} holds more than the print\'s words for who did what: a name that was '
                                  f'not read for certain is not given, in a note either')

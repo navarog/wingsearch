@@ -4728,11 +4728,19 @@ test('where nothing says that a plate shows the female alone, the record says th
 // print's words for who did what and no name, and the words of the page that name the one the credit gives, with
 // what the page says that one is. Built on a made-up record. The file card 303 had from the first import needed the note and
 // was held back; since 13 Dec 2026 the card's plate is another print, whose maker's name both readings give.
+// A single "d.", a print's shortest word for who drew it, is one of the print's words for who did what in a reading of
+// the note (answered on 14 December 2026): a reading whose one word it is is taken, a piece of a name beside it and
+// any other single letter are refused as before, and so is the note beside a maker's line that was read. A quoted line
+// of the print is not told as a maker's line by that letter: the import knows such a line by the longer words alone.
 test('a credit names the one the plate prints as its maker, or says that the print\'s line could not be read for certain and whom the page names', needsPython, async () => {
     await onTheMadeUpPlate(async ({ tried, refused }) => {
         const run = await tried(withNote('maker-unsure'))
         assert.equal(run.code, 0, run.stderr)
         assert.deepEqual(run.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, notes: [{ kind: 'maker-unsure', role: 'creator' }] } })
+        // A line whose one word for who did what is a single "d." (answered on 14 December 2026): both readers read that word.
+        const shortWord = await tried(withNote('maker-unsure', note => { note.readings = [['d.'], ['d.']] }))
+        assert.equal(shortWord.code, 0, shortWord.stderr)
+        assert.deepEqual(shortWord.written.credits[MADE_UP_ID].notes, [{ kind: 'maker-unsure', role: 'creator' }])
         // The author of the book in the maker's place, where the print letters another.
         const author = plate => {
             plate.artist = 'Ben Author'
@@ -4748,6 +4756,15 @@ test('a credit names the one the plate prints as its maker, or says that the pri
                 /"notes" \(maker-unsure\): the record quotes a line of the print that says who made it \("read\.artist", "on": "plate"\), so the line was read: the credit names that one, and the note is left out/],
             ['a note with a name in it', withNote('maker-unsure', note => { note.readings = [['A. Example del.', 'lith.'], ['del.', 'lith.']] }),
                 /"notes" \(maker-unsure\): 'A\. Example del\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            // And the rule of the single "d." can fail: a piece of a name beside it, another single letter in its place,
+            // and the note beside a maker's line that the record quotes as read on the plate are refused as before.
+            ['a reading that holds a piece of a name beside the print\'s short word for who drew it', withNote('maker-unsure', note => { note.readings = [['L. Bev', 'd.'], ['d.']] }),
+                /"notes" \(maker-unsure\): 'L\. Bev' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            ['a reading whose one word is another single letter', withNote('maker-unsure', note => { note.readings = [['p.'], ['p.']] }),
+                /"notes" \(maker-unsure\): 'p\.' holds more than the print's words for who did what: a name that was not read for certain is not given, in a note either/],
+            ['the note with the short word, beside a maker\'s line that the record quotes as read on the plate',
+                plate => { author(plate); plate.notes = [{ ...structuredClone(MADE_UP_NOTES['maker-unsure']), readings: [['d.'], ['d.']], quotes: [{ field: 'creator', words: 'Author, Ben, 1810-1880' }] }] },
+                /"notes" \(maker-unsure\): the record quotes a line of the print that says who made it \("read\.artist", "on": "plate"\), so the line was read: the credit names that one, and the note is left out/],
             ['two readings with no piece alike', withNote('maker-unsure', note => { note.readings = [['del.'], ['lith.']] }),
                 /"notes" \(maker-unsure\): the two readings have no piece alike: what both readers read alike is what the note rests on/],
             ['no word on what the page says the named person is', withNote('maker-unsure', note => delete note.role),
@@ -4765,6 +4782,10 @@ test('a credit names the one the plate prints as its maker, or says that the pri
         // passes. Whoever writes such a record holds it to its lettering; widening the words changes this line on purpose.
         const inOtherWords = await tried(plate => { author(plate); plate.read.artist[0].words = 'Drawn from Nature & on Stone by Ann Example' })
         assert.equal(inOtherWords.code, 0, inOtherWords.stderr)
+        // The same limit for the single "d.": it is a word of a reading of the note, and no word by which a quoted line is
+        // told as a maker's line, so a line that ends in it is not seen either.
+        const withTheShortWord = await tried(plate => { author(plate); plate.read.artist[0].words = 'Ann Example d.' })
+        assert.equal(withTheShortWord.code, 0, withTheShortWord.stderr)
     })
     // On the pack's own records the rule holds: the import passes them (above). Card 303's plate is another print now, which
     // letters its maker so that the name was read: no line under "held" holds it back for its maker, and its record is
