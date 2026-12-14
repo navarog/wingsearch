@@ -2274,6 +2274,41 @@ an egg out of the card,
 an egg too few and an egg that takes no room.
 A build whose card gives an egg 18% of the row in the place of 30% fails every test of it but the last, on both screens.
 
+[swift-marker.spec.ts](swift-marker.spec.ts) holds the Swift Start marker of a bird's card to its card's lower left corner.
+The marker is the small picture that a card whose data has `Swift Start` draws there.
+It is taken out of the flow, and it is laid out against the card's own box (`.content-wrapper` in the card's stylesheet), so it stands in the card's corner wherever a card is drawn.
+On a card's own page it used to be laid out against what holds the card there, which holds the lines under the card too: it stood under the card, on the links to the species.
+The tests take every card that has the field from the build's card data when they are listed, and name no card for having the marker, a plate or the sign that asks for hand-made art.
+A card's tile is found by a search for the bird's scientific name, which every language has, and by the picture its card is painted with, which is named by the card's number.
+**In the list**, a test a card: the marker lies inside its tile's card, its left and lower edges on the card's to half a pixel, a twentieth of the card high.
+Those tests were green before the marker was laid out against the card's own box, and they are what holds the list.
+**On its own page**,
+a test a card,
+with the page opened by the card's address:
+the same corner,
+the marker as large a share of the card's height as the same card's marker in the list a moment before,
+no box under the card that shares area with the marker (the sign's line, the links' row, a link),
+and each link to the species taking a press at its middle and just inside either end.
+Both go at the project's own size, and the phone project then on a phone 320px wide.
+Three of the cards (one with a plate,
+one without,
+and one of another set where the build has one) are also read on the page that a press on their tile opens and on a page that went on to them from another card (`goOnTo()` of [open-page.ts](open-page.ts)).
+One card is read on the page a ruling's link of another bird leads to, where a bird's own ruling leads to a card with the marker, and the test's title says so where none does.
+A card with the marker that carries the sign that asks for hand-made art is read with the sign's line between its card and the links,
+where the build has such a card,
+and the test's title says so where it has none.
+One card is read in German (`?lang=de`), in the list and on its page.
+For the same three cards the wingspan's symbol must stand at the place of the card on a page that it has in the list's card,
+to a pixel at the page's size:
+the symbol leaned on the same box outside the card,
+one that was as wide as the card,
+so those tests were green before as well.
+One test holds every part of a bird's card that is taken out of the flow to being laid out against a box of the card, in the list and on a page.
+The last test plays the daily puzzle of the first day whose bird has the marker, which it finds by the puzzle's own schedule and the field, and reads the card that the reveal draws.
+The marker stands in that card's corner, a twentieth of the card high, and no part of the card is laid out against a box outside it.
+The reveal's box is of the card's size and a positioned one, so the marker stood in the corner there before; the card's parts were laid out against that box then, and that half of the test was red.
+Its title says so where no bird of the puzzle's first 120 days has the marker.
+
 [room-on-a-bonus-card.spec.ts](room-on-a-bonus-card.spec.ts) holds every bonus card to holding its texts: no text of a card lies on another text of it, and none leaves the card.
 A card's texts are its title,
 its condition,

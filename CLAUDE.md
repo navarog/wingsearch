@@ -2847,6 +2847,24 @@ no egg lies over another and none reaches out of the card;
 and its reading is held to made-up boxes with a third egg in a row,
 an egg over another,
 an egg out of the card and an egg too few.
+`e2e/swift-marker.spec.ts` holds the Swift Start marker of a bird's card to the card's lower left corner (see "Under the card is where a line is added" in "A bird's page"):
+for every card that the build's card data marks `Swift Start`,
+in its tile of the list and on its own page,
+at the two usual sizes and on a phone 320px wide,
+the marker inside the card's box with its left and lower edges on the card's,
+on a page as large a share of the card's height as in the list,
+over nothing that stands under the card,
+and each link to the species taking a press at its middle and just inside either end;
+three of those cards on the page their tile opens and on a page that went on to them from another card,
+one on the page a ruling's link leads to,
+a card that carries the sign that asks for hand-made art over neither the sign's line nor the links,
+and one card in German;
+the wingspan's symbol of three cards at the place of the card on a page that it has in the list's card;
+every part of a bird's card that is taken out of the flow to being laid out against a box of the card,
+on a page and in the list;
+and the card that the daily puzzle reveals,
+on the first day whose bird has the marker,
+to the marker in its corner and to the same of its parts.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080 (the name, the card in words, the start of the appendix entry, and the card, whole from 900px of height and but for its foot at 800px),
@@ -8446,6 +8464,24 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
   260px at the least and 400px at the most (283px at 860px, 400px from 1169px),
   and in a narrower window 88% of what the container holds,
   at most 400px (315px on a screen 390px wide).
+  **No part of the card is laid out against the box that holds the card and the lines under it.**
+  A part of a bird's card that is taken out of the flow,
+  the Swift Start marker in the card's lower left corner and the wingspan's symbol,
+  is laid out against the card's own box (`.content-wrapper` in `bird-card.component.scss`, a positioned box for that),
+  wherever the card is drawn.
+  Until 13 December 2026 no box of the card above those two parts was a positioned one, and such a part was laid out against a box of whatever draws the card.
+  On a card's page that box is `.card-wrapper`, which the library's own rule for a card makes a positioned box.
+  So the marker stood at the wrapper's foot,
+  under the card and on the links to the species,
+  a twentieth of the wrapper's height high:
+  74px under the card's foot at 1280x800 and at 390x844,
+  where it lay on 36px² of the first link,
+  and 106 and 126px under it on the page of a card that carries the sign.
+  It stands in the card's corner now,
+  a twentieth of the card high,
+  as in the list (31.2px on a card 624px high, where it was 34.9px, and 24.6px on a phone 390px wide, where it was 28.3px),
+  and the wingspan's symbol stands where it stood.
+  `e2e/swift-marker.spec.ts` holds it.
   **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
   They used to wrap:
   on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived,
@@ -10056,9 +10092,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   **The card's box gives it what a tile of the list gives its card** (`.card` in `daily-reveal.component.scss`):
   the shape 28:43,
   a place of its own,
-  against which the card puts its wingspan's symbol,
   and the size and colour of text a card takes from around it where it sets none.
-  Without the last two the symbol stood beside the card and the eggs a few pixels higher than on the list.
+  Without the last two the wingspan's symbol stood beside the card and the eggs a few pixels higher than on the list.
+  The symbol stood there because the card placed it against the nearest positioned box around itself, which it did until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the reveal as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the reveal's box is a positioned box still.
   Below 700px the card is 60% of the screen wide and at most 250px (192px at 320px, 234px at 390px), and from 700px it is 280px, beside the words.
   Its height comes from its width alone, so nothing under it moves while its picture, its symbols and its fonts arrive.
   `e2e/daily-reveal.spec.ts` lays it over the list's card of the same bird at the same size and holds every part to its place, to half a pixel.
@@ -14396,7 +14435,11 @@ Its rules are `src/app/display/display.component.scss`, and every colour, corner
   the card's paper (`--ws-print-paper`),
   the card's corners (`--ws-r-card`),
   and a box of its own,
-  against which the card places its wingspan's symbol.
+  against which the card placed its wingspan's symbol until 13 December 2026.
+  The card places that symbol against its own box now,
+  in the list as wherever it is drawn (see "Under the card is where a line is added" in "A bird's page"),
+  and the card's place is a positioned box still,
+  for its own edge.
   The card's own wrapper has neither paper nor corners.
   The place is 28 wide for every 43 tall, and the card fills it.
   The card used to be 2px less tall than its tile: in a window 1280px wide it is 200 by 307.14px, where it was 198.33 by 302.56px.
