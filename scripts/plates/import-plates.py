@@ -1472,7 +1472,14 @@ NAME_TIES = (NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAM
 # older name. It is none of NAME_TIES: the credit gives the lettered name as "printedName" does, and the note's
 # sentence says what the two pages say.
 NAME_TIE_OLDER = 'name-tie-older'
-NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER)
+# Who made the picture, where the print says nothing (answered on 14 December 2026). The picture bears no signature
+# and no line that names its maker, as two readings, made apart, found, and the credit names the one the file's page
+# names: the note quotes what the page says of that one, with what the page says they are where it says so. And a
+# file that is a picture of a painting taken from a later publication: its page names that publication as its
+# source and names nobody who made the picture of the painting.
+MAKER_NOT_LETTERED = 'maker-not-lettered'
+PICTURE_OF_A_PAINTING = 'picture-of-a-painting'
+NOTE_KINDS = (ANOTHER_BIRD, SCAN_CUTS_FIGURE, SEX_FROM_PLUMAGE, SEX_NOT_TOLD, MAKER_UNSURE, MAKER_LINE_UNREAD, YEAR_NOT_KNOWN_NOTE, NAME_TIE_LIST, NAME_TIE_PAGE, NAME_TIE_CATEGORY, NAME_TIE_BOOK, NAME_TIE_UNLETTERED, NAME_TIE_OLDER, MAKER_NOT_LETTERED, PICTURE_OF_A_PAINTING)
 # The page Wikispecies has for a species: its address ends with the scientific name, an underscore between its words.
 WIKISPECIES = 'https://species.wikimedia.org/wiki/'
 # The field under which a record quotes a category of a file's page at Wikimedia Commons.
@@ -1500,6 +1507,12 @@ MAKER_ROLES = ('author', 'artist', 'creator', 'illustrator', 'engraver', 'lithog
 # The grounds that do not rest on the year of the plate: on who drew it and when they died, or on the word of the
 # picture's maker. A plate under a licence alone rests on no year either.
 GROUNDS_WITHOUT_THE_YEAR = ('artist', CC0)
+# The words by which a page calls its file a photograph, or names who photographed it. A picture of a painting has
+# its own kind of note; a photograph is no plate, whatever a note says, and that note is refused where the words it
+# quotes hold one of these.
+PHOTOGRAPH = re.compile(r'\bphoto(?:graph(?:s|ed|er|ers|y)?|s)?\b', re.I)
+# The field of a file's page that names where the file comes from.
+SOURCE_FIELD = 'Source'
 
 
 def notes_of(record):
@@ -1926,6 +1939,59 @@ def notes_problems(record):
                              f'the sheet\'s two birds the picture shows: one or the other')
             if set(note) - {'kind', 'readings'}:
                 found.append(f'"notes" ({kind}): the kind and "readings", and nothing else')
+        elif kind == MAKER_NOT_LETTERED:
+            # What each of two readers found lettered on the picture, with no name; and whom the page names, with what
+            # the page says that one is where it says so.
+            readings = note.get('readings')
+            if not (isinstance(readings, list) and len(readings) == 2 and all(text(reading) for reading in readings)):
+                found.append(f'"notes" ({kind}): "readings", what each of two readers found lettered on the picture, in plain words: two readings')
+            else:
+                named = [reading for reading in readings
+                         if reading != reading.lower() or any(plain(name.strip().split(' ')[-1]) in plain(reading) for name in drew(record) or [])]
+                if named:
+                    found.append(f'"notes" ({kind}): {named[0]!r} has a capital letter or a name of the credit: a reading says in plain words, small '
+                                 f'letters throughout, what the reader found on the picture, and it found no name of a maker')
+            if 'role' in note:
+                # The page says what the one the credit names is: as for a line that was not read for certain.
+                found += page_names_problems(kind, record, note)
+            else:
+                # The page names that one and does not say what they did: the words quoted hold the name the credit gives.
+                found += quotes_problems(kind, note)
+                names = drew(record)
+                if names is None:
+                    found.append(f'"notes" ({kind}): the credit names nobody whom the page could name')
+                elif not any(all(plain(name.strip().split(' ')[-1]) in plain(quote['words']) for name in names) for quote in note_quotes(note)):
+                    found.append(f'"notes" ({kind}): the words quoted do not hold {text(record.get("artist"))}, whom the credit names: the note '
+                                 f'quotes what the page says of the one the credit names')
+            if lettered_makers(record):
+                found.append(f'"notes" ({kind}): the record quotes a line of the print that says who made it ("read.artist", "on": "plate"), '
+                             f'so the print letters its maker: the credit names that one, and the note is left out')
+            beside = [other for other in (MAKER_UNSURE, MAKER_LINE_UNREAD) if other in kinds]
+            if beside:
+                found.append(f'"notes" ({kind}): the record also has the note "{beside[0]}", which is for a line of the print on its maker: '
+                             f'this note is for a picture on which no such line was found')
+            if set(note) - {'kind', 'readings', 'role', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind, "readings", "quotes" and, where the page says what the one the credit names is, "role", and nothing else')
+        elif kind == PICTURE_OF_A_PAINTING:
+            # The page's Source, which names the later publication the picture was taken from, and what the page says of
+            # the rights in the file. For a painted picture alone: a plate of a book is no such picture, and a
+            # photograph is none either.
+            found += quotes_problems(kind, note)
+            quotes = note_quotes(note)
+            if 'work' in record:
+                found.append(f'"notes" ({kind}): the record names a book as the plate\'s work ("work"), and a plate of a book is no picture of a '
+                             f'painting taken from a later publication: the note is left out')
+            if not any(text(quote.get('field')) == SOURCE_FIELD for quote in quotes):
+                found.append(f'"notes" ({kind}): no words quoted from the field {SOURCE_FIELD} of the file\'s page: the note quotes the publication '
+                             f'that the page names as the file\'s source')
+            elif not any(text(quote.get('field')) and text(quote.get('field')) != SOURCE_FIELD for quote in quotes):
+                found.append(f'"notes" ({kind}): the note also quotes what the page says of the rights in the file, with its field')
+            said = next((quote['words'] for quote in quotes if PHOTOGRAPH.search(quote['words'])), None)
+            if said:
+                found.append(f'"notes" ({kind}): the words quoted call the file a photograph or name who photographed it ({said!r}): the note is '
+                             f'for a painted picture alone, and a photograph is no plate, whatever a note says')
+            if set(note) - {'kind', 'quotes'}:
+                found.append(f'"notes" ({kind}): the kind and "quotes", and nothing else')
         elif kind == NAME_TIE_OLDER:
             # The name the print letters, the older name the file's page gives, and the words of Wikispecies that hold it.
             found += older_name_problems(record, note, kinds)
@@ -1954,10 +2020,13 @@ def notes_credit(record):
 
     Every note of the record is here, in the record's order, so that the site says each. The year that is not known
     stands where the year stands ("year": "year not known"), and its note has nothing more to give. The sheet that
-    letters a male and a female has nothing to give either: its sentence has no place."""
+    letters a male and a female has nothing to give either: its sentence has no place. Neither has the picture of a
+    painting that was taken from a later publication."""
     given = {ANOTHER_BIRD: 'bird', SCAN_CUTS_FIGURE: 'part', MAKER_UNSURE: 'role', MAKER_LINE_UNREAD: 'role', NAME_TIE_OLDER: 'older',
-             **{kind: 'name' for kind in NAME_TIES}}
-    notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given else {}),
+             MAKER_NOT_LETTERED: 'role', **{kind: 'name' for kind in NAME_TIES}}
+    # A note that is without the one thing its kind may give (the role of a maker whom the print does not letter, where
+    # the page does not say what that one did) gives the credit its kind alone, and the site has a wording for that.
+    notes = [{'kind': note['kind'], **({given[note['kind']]: note[given[note['kind']]].strip()} if note['kind'] in given and given[note['kind']] in note else {}),
               # the other bird that the older name was also used for, where the note of a name tied in two steps has one
               **({'another': note['another'].strip()} if note['kind'] == NAME_TIE_OLDER and text(note.get('another')) else {})}
              for note in notes_of(record)]

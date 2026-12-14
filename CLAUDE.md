@@ -2046,6 +2046,17 @@ with an older name that no quoted words hold,
 with the page of another species,
 beside a tie that rests on a list of names and with a sentence typed into it.
 It holds the pack's records with that last note to a line under `species` that says that the tie rests on Wikispecies, and tries that rule on a made-up record without such a line.
+It runs the import on the two kinds of 14 December 2026 that say who made the picture where the print says nothing:
+a picture on which no maker's line was found,
+with what the page says the named one is and without,
+refused on a record that quotes a maker's line read on the plate,
+with quoted words that do not hold the credit's name,
+beside either note on a maker's line,
+with a name in a reading and with one reading;
+and a picture of a painting from a later publication,
+refused on a record with a work,
+without the page's Source,
+without what the page says of the rights and where the quoted words call the file a photograph.
 It runs the import on a note of each kind that says how a name is tied (see "The historical plates"):
 each in its form,
 which passes with the name in its credit,
@@ -16575,6 +16586,32 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its page names it Sturnella militaris,
   and the page of Wikispecies for the card's Leistes militaris lists that name and says that it was sometimes used for Leistes defilippii,
   which the credit says after the name the print letters.
+  **More kinds of note were answered on 14 December 2026**, each for something a visitor has to be told of a plate that no kind could say.
+  `maker-not-lettered`:
+  two readings,
+  made apart,
+  found no signature and no line of a maker on the picture,
+  and the credit names the one the file's page names;
+  the note has what each reader found,
+  with no name,
+  and quotes what the page says of that one,
+  with what the page says they are (`role`) where it says so;
+  where the page names them and does not say what they did,
+  the note has no role and the credit's sentence says in a second wording that the page does not say who drew the picture;
+  the import refuses it where the record quotes a maker's line read on the plate,
+  beside `maker-unsure` and `maker-line-unread`,
+  and where the quoted words do not hold a name the credit gives.
+  `picture-of-a-painting`:
+  the file is a picture of a painting that was taken from a later publication;
+  the note quotes the page's Source and what the page says of the rights in the file,
+  and the import refuses it on a record that names a book as the plate's work,
+  without the Source,
+  and where the quoted words call the file a photograph,
+  because a photograph is no plate,
+  whatever a note says.
+  Their three sentences are rows of the translators' sheets that no language has translated (`NOTE_MAKER_NOT_LETTERED`,
+  its second wording `NOTE_MAKER_NOT_LETTERED_UNSAID` and `NOTE_PICTURE_OF_A_PAINTING` in `plates.service.ts`).
+  No plate came in with these two kinds themselves.
   **The pack also has birds in a scene that nobody edited**:
   the first import had at least 22 plates,
   files of Wikimedia Commons,

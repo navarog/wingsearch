@@ -99,8 +99,11 @@ test('the page takes its words from the translation, and the test finds them', (
     'The plate letters this bird {name}, and its own book also gives it this card\'s scientific name.',
     'The plate bears no name. Its book names the bird {name}, which Wikispecies, written by volunteers, lists for this card\'s bird.',
     'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.',
-    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.'],
-    'the thirteen sentences of a credit\'s notes, one of them the second wording of a kind');
+    'The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.',
+    'No signature and no maker\'s line was found on the picture, so the credit names the {role} its page gives.',
+    'No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.',
+    'The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.'],
+    'the sentences of a credit\'s notes, some of them the second wording of a kind');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

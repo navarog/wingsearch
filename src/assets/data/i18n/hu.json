@@ -16935,6 +16935,15 @@
     },
     "The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card's bird and says was also used for another bird, {another}.": {
       "Translated": null
+    },
+    "No signature and no maker's line was found on the picture, so the credit names the {role} its page gives.": {
+      "Translated": null
+    },
+    "No signature and no maker's line was found on the picture. The credit names the one its page names, and that page does not say who drew it.": {
+      "Translated": null
+    },
+    "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.": {
+      "Translated": null
     }
   },
   "parameters": {

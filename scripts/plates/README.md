@@ -2619,6 +2619,16 @@ card's bird lists (`name-tie-older`, under "How a name is tied", below). Each ha
 sentence, like the others; the last has its sentence in a second wording, with a second place, for
 a note that names another bird. No plate came in with the three kinds themselves.
 
+**More kinds** were answered on 14 December 2026, each for something a visitor has to be told that
+no kind could say. They are told below in the order they came, each with its form and its sentence.
+
+*Who made the picture, where the print says nothing.* A picture on which two readings, made apart,
+found no signature and no line of a maker, so that the credit names the one the file's page names
+(`maker-not-lettered`; `maker-line-unread` is for a line that stands on the print and could not be
+read): its sentence has a second wording, without a place, for a page that names that one and does
+not say what they did. And a file that is a picture of a painting, taken from a later publication
+(`picture-of-a-painting`).
+
 Words that a note quotes from a fetched page stand under `quotes`, each with the field of the
 plate's own page (`field`) or the address of another fetched page (`in`), as the words under
 `read` do, and `check-fetched.py` finds them there. A note quotes no words read on the plate.
@@ -2638,6 +2648,8 @@ plate's own page (`field`) or the address of another fetched page (`in`), as the
 | `name-tie-book` | it letters another name, and its own book gives that name and the card's scientific name | the two readings, and words of a text of the plate's own book, quoted | "The plate letters this bird …, and its own book also gives it this card's scientific name." |
 | `name-tie-unlettered` | the leaf letters no name; its own book names the bird, and the page of Wikispecies for the card's bird lists that name | what each of two readers found lettered on the leaf, and the words of a text of its own book and of that page, quoted | "The plate bears no name. Its book names the bird …, which Wikispecies, written by volunteers, lists for this card's bird." |
 | `name-tie-older` | it letters a name that is in no list that was read; its own page gives it another, older name, and the page of Wikispecies for the card's bird lists that older name | the lettered name as the record quotes it from the plate, and the words of a field of the file's page and of that page of Wikispecies that hold the older name, quoted | "The page of this plate names it …, which Wikispecies, which volunteers write, lists for this card's bird.", after the sentence that says which name the plate prints; where the words of Wikispecies say so, it goes on "and says was also used for another bird, …." |
+| `maker-not-lettered` | no signature and no line of a maker was found on the picture, and the credit names the one its page names | what each of two readers found lettered on the picture, with no name, and the page's words for the one the credit names | "No signature and no maker's line was found on the picture, so the credit names the … its page gives.", with what the page says that one is; where the page does not say what they did, "… on the picture. The credit names the one its page names, and that page does not say who drew it." |
+| `picture-of-a-painting` | the file is a picture of a painting that was taken from a later publication, and its page names nobody who made that picture | the page's Source and what the page says of the rights in the file, quoted | "The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting." |
 
 The import refuses a kind it does not know, a second note of one kind, a note without what its
 kind rests on, and anything else in a note. `test/plates.test.mjs` holds the kinds of the import,
@@ -2774,6 +2786,56 @@ their forms), as for the credit's rule under `maker-unsure`, above: a line in ot
 ("Drawn from Nature by …") is not seen, and the note is then taken beside it.
 It refuses it beside the note `maker-unsure`, which is for a line of which both readers read
 a piece alike, and with anything else in it. No plate came in with the kind itself, and the
+rule is shown on a made-up record.
+
+**`maker-not-lettered`: no signature and no line of a maker was found on the picture.** Answered on
+14 December 2026. Where two readings of the lettering, made apart, found no signature and no line
+that names who drew, painted or engraved the picture, the credit names the one the file's page
+names, the record quotes no line of the print, and the note says so:
+
+```json
+"artist": "Ann Example",
+"notes": [{ "kind": "maker-not-lettered",
+            "readings": ["the bird's name under the picture, and no signature and no line of a maker", "a caption and a plate number, and no line of an artist or of a printer"],
+            "role": "author", "quotes": [{ "field": "Author", "words": "<the page's words that name Ann Example>" }] }]
+```
+
+`readings` say in plain words, small letters throughout, what each of two readers found lettered on
+the picture, and neither holds a name: the import refuses a reading with a capital letter or with a
+name of the credit. `quotes` are what the page says of the one the credit names: the field that
+names them (`Author`, `Artist`) or a category of the page. `role` is what the page says that one is,
+as for `maker-unsure`, and the quoted words then name them in a field of that name or with that
+word. **Where the page names them and does not say what they did**, the note has no `role`: a
+category that names the one whose part of a book the plate is in, a field that lists the people of
+the whole work, a name with "in" before it for the one in whose work the plate is. The quoted words
+then hold the name the credit gives, the credit has the note without a role, and its sentence says
+in its second wording that the page does not say who drew the picture. Whether a page says what the
+named one did is for whoever writes the record: the import holds a `role` to the quoted words and
+cannot tell that one was left out. The import refuses the note where the record quotes a line of
+the print that says who made it (`read.artist`, marked `"on": "plate"`, known by its Latin words
+alone, as above), beside the notes `maker-unsure` and `maker-line-unread`, which are for such a
+line, where the quoted words do not hold a name the credit gives, with one reading, and with
+anything else in it. A credit that names nobody ("artist not named") needs no such note. No plate
+came in with the kind itself, and the rule is shown on a made-up record.
+
+**`picture-of-a-painting`: the file is a picture of a painting, taken from a later publication.**
+Answered on 14 December 2026. The file's page names that publication as its source and names
+nobody who made the picture of the painting:
+
+```json
+"notes": [{ "kind": "picture-of-a-painting",
+            "quotes": [{ "field": "Source", "words": "<the publication the page names as the file's source>" },
+                       { "field": "Permission", "words": "<what the page says of the rights in the file>" }] }]
+```
+
+The note quotes the page's `Source` field and, with its field, what the page says of the rights in
+the file. It is for a painted picture alone. The import refuses it on a record that names a book
+as the plate's `work` (a plate of a book is no such picture), without the Source, without the
+second quote, where the quoted words call the file a photograph or name who photographed it, and
+with anything else in it. **The hard rule stands before the kind: a photograph is no plate,
+whatever a note says.** The import reads no page, so that a page calls its file a photograph of a
+bird, or names who photographed one, in words the note does not quote is for whoever writes the
+record and for whoever reads the page after them. No plate came in with the kind itself, and the
 rule is shown on a made-up record.
 
 **`year-not-known`: no fetched page and no lettering gives the plate's year.**

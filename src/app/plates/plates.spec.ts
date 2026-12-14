@@ -23,6 +23,7 @@ import {
   SHOWS_FEMALE,
   NOTE_ANOTHER_BIRD, NOTE_MAKER_UNSURE, NOTE_SCAN_CUTS_FIGURE, NOTE_SEX_FROM_PLUMAGE, PlateNote,
   NOTE_MAKER_LINE_UNREAD, NOTE_NAME_TIE_OLDER, NOTE_NAME_TIE_OLDER_ALSO, NOTE_SEX_NOT_TOLD,
+  NOTE_MAKER_NOT_LETTERED, NOTE_MAKER_NOT_LETTERED_UNSAID, NOTE_PICTURE_OF_A_PAINTING,
   NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
@@ -710,6 +711,49 @@ describe('historical plates', () => {
         })
       })
 
+      // Two kinds of 14 December 2026: who made the picture, where the print says nothing.
+      describe('a picture that bears no maker\'s name, and a picture of a painting from a later publication', () => {
+        const withRole: PlateNote = { kind: 'maker-not-lettered', role: 'author' }
+        const unsaid: PlateNote = { kind: 'maker-not-lettered' }
+        const painting: PlateNote = { kind: 'picture-of-a-painting' }
+        const told = {
+          withRole: 'No signature and no maker\'s line was found on the picture, so the credit names the author its page gives.',
+          unsaid: 'No signature and no maker\'s line was found on the picture. '
+            + 'The credit names the one its page names, and that page does not say who drew it.',
+          painting: 'The picture shows a painting and comes from a later publication, which its page names as its source; '
+            + 'the page names nobody who made this picture of the painting.',
+        }
+
+        it('says that no maker\'s line was found, and what the page says the named one is', () => {
+          expect(groundFacts(noted(withRole), english)).toEqual([told.withRole])
+          expect(groundFacts(noted({ kind: 'maker-not-lettered', role: 'artist' }), english)[0])
+            .toMatch(/so the credit names the artist its page gives\.$/)
+        })
+
+        it('says that the page does not say who drew it, where the note gives no role', () => {
+          expect(groundFacts(noted(unsaid), english)).toEqual([told.unsaid])
+          // The second wording names no role: it does not say what the named one is.
+          expect(told.unsaid).not.toMatch(/author|artist|\{role\}/)
+        })
+
+        it('says that a picture of a painting comes from a later publication, and that nobody is named for it', () => {
+          expect(groundFacts(noted(withRole, painting), english)).toEqual([told.withRole, told.painting])
+        })
+
+        it('puts the role where a language wants it, and does not use a translation that has lost it', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_MAKER_NOT_LETTERED, 'Als {role} nennt die Seite die Person; das Bild trägt keinen Namen.', withRole))
+            .toEqual(['Als author nennt die Seite die Person; das Bild trägt keinen Namen.'])
+          expect(into(NOTE_MAKER_NOT_LETTERED, 'Das Bild trägt keinen Namen.', withRole)).toEqual([told.withRole])
+          expect(into(NOTE_MAKER_NOT_LETTERED_UNSAID, 'Das Bild trägt keinen Namen, und die Seite sagt nicht, wer es zeichnete.', unsaid))
+            .toEqual(['Das Bild trägt keinen Namen, und die Seite sagt nicht, wer es zeichnete.'])
+          expect(into(NOTE_PICTURE_OF_A_PAINTING, 'Das Bild zeigt ein Gemälde aus einer späteren Veröffentlichung.', painting))
+            .toEqual(['Das Bild zeigt ein Gemälde aus einer späteren Veröffentlichung.'])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -905,7 +949,8 @@ describe('historical plates', () => {
       for (const id of Object.keys(credits).filter(key => credits[key].notes)) {
         const kinds = credits[id].notes.map(note => note.kind)
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
-          'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older']
+          'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
+          'maker-not-lettered', 'picture-of-a-painting']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)

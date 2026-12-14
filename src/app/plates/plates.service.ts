@@ -74,6 +74,12 @@ export interface PlateLicence {
  * the plate's own page gives it an older name, `older`, which Wikispecies lists for the card's
  * bird; and `another` is there where Wikispecies says that the older name was also used for
  * another bird.
+ * Two kinds came on 14 December 2026, for who made the picture where the print says nothing.
+ * `maker-not-lettered`: no signature and no line that names its maker was found on the picture, so
+ * the credit names whom the page names; `role` is what the page says that one is, and it is left
+ * out where the page names them without saying what they did. `picture-of-a-painting`: the file
+ * is a picture of a painting, taken from a later publication that its page names as its source,
+ * and the page names nobody who made that picture.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -89,6 +95,8 @@ export type PlateNote =
   | { kind: 'name-tie-book', name: string }
   | { kind: 'name-tie-unlettered', name: string }
   | { kind: 'name-tie-older', older: string, another?: string }
+  | { kind: 'maker-not-lettered', role?: string }
+  | { kind: 'picture-of-a-painting' }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
@@ -337,15 +345,33 @@ export const NOTE_NAME_TIE_OLDER =
   phrase('The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird.')
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_OLDER_ALSO = phrase('The page of this plate names it {older}, which Wikispecies, which volunteers write, lists for this card\'s bird and says was also used for another bird, {another}.')
+/**
+ * Who made the picture, where the print says nothing (answered on 14 December 2026). Two readings
+ * found no signature and no line of a maker on the picture, so the credit names the one its page
+ * names: with what the page says that one is, where it says so, and in a second wording where the
+ * page names them and does not say what they did. And a picture of a painting that was taken from
+ * a later publication: the page names that publication, and nobody who made the picture of the
+ * painting.
+ */
+export const NOTE_MAKER_NOT_LETTERED =
+  phrase('No signature and no maker\'s line was found on the picture, so the credit names the {role} its page gives.')
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_NOT_LETTERED_UNSAID = phrase('No signature and no maker\'s line was found on the picture. The credit names the one its page names, and that page does not say who drew it.')
+// eslint-disable-next-line max-len
+export const NOTE_PICTURE_OF_A_PAINTING = phrase('The picture shows a painting and comes from a later publication, which its page names as its source; the page names nobody who made this picture of the painting.')
 
 /**
  * The sentence of one note and what fills its place, or null for a note that has no sentence. One
  * sentence has a second place: the wording of a name tied in two steps that names another bird.
+ * A maker whom the print does not letter has a second wording too, without a place: for a note
+ * that gives no role, because the page does not say what the one it names did.
  */
 type NoteSentence = { text: string, place?: string, fill?: string, second?: { place: string, fill: string } }
 const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
+  if (note.kind === 'maker-not-lettered' && note.role === undefined)
+    return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
   switch (note.kind) {
     case 'another-bird': return { text: NOTE_ANOTHER_BIRD, place: '{bird}', fill: note.bird }
     case 'scan-cuts-figure': return { text: NOTE_SCAN_CUTS_FIGURE, place: '{part}', fill: note.part }
@@ -359,6 +385,8 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-tie-book': return { text: NOTE_NAME_TIE_BOOK, place: '{name}', fill: note.name }
     case 'name-tie-unlettered': return { text: NOTE_NAME_TIE_UNLETTERED, place: '{name}', fill: note.name }
     case 'name-tie-older': return { text: NOTE_NAME_TIE_OLDER, place: '{older}', fill: note.older }
+    case 'maker-not-lettered': return { text: NOTE_MAKER_NOT_LETTERED, place: '{role}', fill: note.role }
+    case 'picture-of-a-painting': return { text: NOTE_PICTURE_OF_A_PAINTING }
     default: return null
   }
 }
