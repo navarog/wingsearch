@@ -7,8 +7,10 @@ import { NO_GOOGLE, expect, test } from './fixtures'
 // What a visit leaves on a visitor's device, and which hosts it asks: each walk of
 // device-walks.ts, made on the build in a browser that holds nothing, is held to the list in
 // kept-on-device.json. The list is everything the site keeps: three kinds of cookie, each
-// written when the visitor picks something, Birdle's one entry of the browser's storage, and the
-// site's service worker with its caches. A change that stores something else, keeps it elsewhere
+// written when the visitor picks something, Birdle's one entry of the browser's storage, the
+// site's service worker with its caches, and one entry of the tab's own storage, the note of a
+// page that loaded itself anew, for a new version of the site or because its worker could not
+// recover (src/app/new-version), which no walk meets and e2e/new-version.spec.ts reads. A change that stores something else, keeps it elsewhere
 // or for another time, or asks another host, is red here until the list says so. The README's part
 // "Kept on your device" is held to the same list (test/count.test.mjs).
 //
@@ -18,7 +20,7 @@ import { NO_GOOGLE, expect, test } from './fixtures'
 // Each walk is shown the build under the site's published name, where alone visits are counted,
 // with the counter answered by the tests' stand-in (count-stand-in.ts). Nothing leaves the machine.
 
-interface Kept { kind: 'cookie' | 'localStorage' | 'service worker' | 'cache', fits: string, readme: string | null }
+interface Kept { kind: 'cookie' | 'localStorage' | 'sessionStorage' | 'service worker' | 'cache', fits: string, readme: string | null }
 type Listed = Partial<Omit<Look, 'at' | 'hosts'>> & { at: string, hosts: string[] }
 const LIST: { kept: Kept[], walks: Record<string, Listed[]> } = JSON.parse(readFileSync('e2e/kept-on-device.json', 'utf8'))
 
@@ -59,7 +61,7 @@ function unknown(look: Look): string[] {
   return [
     ...look.cookies.filter(cookie => !fits('cookie', cookie.split('=')[0])).map(cookie => `the cookie ${cookie}`),
     ...look.localStorage.filter(key => !fits('localStorage', key)).map(key => `the stored key ${key}`),
-    ...look.sessionStorage.map(key => `the key ${key} of the tab's own storage`),
+    ...look.sessionStorage.filter(key => !fits('sessionStorage', key)).map(key => `the key ${key} of the tab's own storage`),
     ...look.indexedDB.map(name => `the database ${name}`),
     ...look.caches.filter(name => !fits('cache', name)).map(name => `the cache ${name}`),
     ...look.workers.filter(scope => !fits('service worker', scope)).map(scope => `a service worker for ${scope}`),

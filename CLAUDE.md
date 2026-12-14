@@ -32,6 +32,7 @@ node scripts/images/share-picture.mjs   # draws the picture a shared link shows,
 node scripts/art-wanted/art-wanted.mjs <list.tsv>   # takes a new list of the birds for which no free painted plate was found; `--mend`, `--check` and `--count` beside it (see "The sign that asks for hand-made art")
 node scripts/readme/check.mjs   # holds the front README and its two pages, docs/plates.md and docs/credits.md, to what GitHub is known to show and to the files of the repository (see "The front README and its two pages")
 node scripts/readme/pictures.mjs   # makes the two pictures of the site that the front README shows, from a build, in the tests' browser (see "The front README and its two pages")
+node tools/site-stamp.mjs          # prints the stamp a build is handed, which the page's foot shows: the day and minute in UTC and the commit (see "How a new version reaches a visitor")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -234,6 +235,43 @@ a screen that changes,
 the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
+`src/app/new-version/new-version.service.spec.ts` holds how a new version of the site is taken (see "How a new version reaches a visitor"),
+with the worker,
+the browser and the clock stood in for:
+nothing where the worker is not;
+when the page asks (after its start where a worker controls it,
+with the tab in front again and no more than once a minute,
+out of the browser's store of pages,
+every half hour in front and not while hidden,
+with its timer and its listeners set outside Angular's zone in an app that has one);
+one load of the page's own at the worker's word,
+on a young page and an old one,
+in front and hidden,
+with the keyboard in a field;
+the mark written before the load,
+with a short number made of the page's address in it and never the address,
+with the browser told not to put the page back itself;
+never twice for a version,
+on one page or on the page the load brought,
+never within five minutes of another load of its own,
+a version that came within those minutes taken at the next asking after them,
+two versions that take turns,
+the last twelve versions remembered,
+and no load where the browser refuses or drops the mark;
+a worker that cannot recover,
+the first time,
+the second,
+the third and later than soon after;
+the search field written down as having the keyboard,
+as a yes or a no and never a letter,
+told that the putting together of its letters has ended where the form has not heard of them,
+and a write of the address that is owed made once more;
+and after the load the place used once,
+the list asked for as many cards as it had drawn,
+nothing at another address or after half a minute,
+the keyboard back in the search field with the caret after its text,
+also after a key,
+and neither after a touch.
 `src/app/way-back.service.spec.ts` holds where a card leads when the visitor leaves it (see "Leaving a card"):
 a step back for a card that was opened on the site,
 the list in the card's place for a card the visit started on,
@@ -845,6 +883,7 @@ the place that the sign under a card opens,
 there and back,
 is no second view of its card,
 and a visit that starts on the place's address is one view of a card.
+It also holds the footer's last line to saying which version the page is, in words and with no control, and the shell to starting the part that takes a new version, once.
 It also holds the shell to drawing the band once:
 above the search form on the list's page,
 and at Birdle's address the same band,
@@ -1562,6 +1601,28 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/new-version.test.mjs` holds how a new version reaches a visitor as far as files show it (see "How a new version reaches a visitor"):
+each command of `package.json` that builds the site hands its build the stamp,
+once,
+and the development server none;
+the source holds no stamp and one file reads the name the build fills in;
+nothing under `.github/` makes a stamp;
+the stamp's form,
+the stamp's commit as the first seven characters of the commit's whole id and never git's own short id,
+and the tool printing it when it is started as a command,
+by a path that has a link in it too,
+and nothing when it is read as a module;
+the one text of the foot's line as a row of every workbook and a key of every language file,
+with its note;
+no file of the app,
+of the tests or of the translators with the words of a sign or its button's name;
+the part's one key in the tab's own storage,
+which the list of what the site keeps on a device names,
+and nothing of the part in a cookie or in the browser's storage;
+one place of the app that loads the page anew,
+and no taking of the worker's update without a load;
+and this guide's part with the key,
+the tool and the tests.
 `test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence out of a translation memory (`scripts/count/retired-lines.mjs`;
 see "The translation memory, and the files built from it"):
 the retired sentences are the count's,
@@ -2362,6 +2423,16 @@ the one that the band draws and no other;
 and no file of the build,
 whatever its name or folder,
 is a file of the logo the site had before or the drawing itself.
+`tools/card-pages/site-stamp.test.mjs`,
+part of `npm run test:pages` as well,
+reads the stamp from the build (see "How a new version reaches a visitor"):
+the page's script holds one stamp,
+which names a commit,
+and no other script holds one;
+its minute is no later than the moment the builder wrote the worker's manifest and less than a quarter of an hour before it,
+so a stamp that was written into the source fails from the next build on;
+the name the source reads the stamp by is not left in the script;
+and every page of the build loads that script.
 `tools/card-pages/translations.test.mjs`,
 part of `npm run test:pages` as well,
 holds the build to the workbooks of the languages' texts (see "The translation memory, and the files built from it"):
@@ -3931,6 +4002,61 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/new-version.spec.ts` holds how a new version reaches a visitor on the build (see "How a new version reaches a visitor"),
+with the worker let in,
+a host of its own for each story and a second and a third version made from the suite's one build (`e2e/two-versions.ts`);
+each story counts the loads of its page and says how many there have to be:
+the site opened anew after a new version was published,
+and one plain refresh,
+each showing the new version by one load of the page's own,
+with the mark in the tab's storage and nothing else;
+a tab that is left open,
+which asks nothing before its time and has loaded itself anew once after it;
+a tab that comes back to the front,
+which asks at most once a minute;
+every open tab taking the version when one has asked,
+a tab that says it is hidden too;
+the list far down a search with three filters at the same address,
+with the same cards drawn and the first card in view within 4px of where it stood,
+and the tab's note as it was written before the load,
+which holds neither the address nor a word of it;
+a card's page that is open,
+the same card at the place its reader was;
+Birdle,
+the same day with the same guesses;
+a host that has another version at every look,
+where the page loads itself anew once and no second time within five minutes,
+once more at its next asking after them,
+and not again in the minutes after that;
+a load that did not bring the new version,
+which is not made again;
+a version said again,
+and a third version within five minutes,
+which waits for the visitor's refresh;
+a worker that cannot recover,
+one load by itself,
+then the site without the worker,
+and never a third;
+typing in the search field,
+where every letter that was typed before the load stands in the field and in the address after it,
+the field has the keyboard again with the caret after the letters,
+and the tab's note as it was written holds none of them;
+letters that an input method is still putting together,
+which are in the address before the load;
+a visit without a connection before a new version was taken and after;
+the stamp as the last line of the foot,
+on one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and with the worker blocked,
+no request for a manifest,
+no load and nothing kept.
+`e2e/two-versions.ts` is that tool:
+a second version of a build as the files a change of the site changes,
+and a host that answers as Pages is known to,
+changes from one version to the next at a moment the test chooses,
+writes down every request,
+can hold an answer back and can stop answering.
 `e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
 at 390px wide in windows 568,
 667,
@@ -7971,7 +8097,7 @@ A bonus card's page is laid out the same way (see "The look of a card's page").
     The plate is at its widest, 400px, in a window of about 432 to 859px (a large phone, a phone held sideways, a small tablet), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (468 of the 601; see "The larger picture" under "The historical plates"):
+    where the plate has one (482 of the 615; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -11026,6 +11152,11 @@ A language that an address only names is shown and not kept.
 The `assetPack` cookie holds a display only where it is not the one a first visit is shown, and choosing that one again deletes the cookie (see "The display a visitor starts with").
 The sets are written together when one is switched: the five expansions by the Expansions list, the six promo packs by a pack's button.
 The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
+The tab's own storage holds one entry,
+`wingsearch.new-version`:
+the mark of a page that loaded itself anew,
+for a new version of the site or because its service worker could not recover,
+gone when the tab is closed (see "How a new version reaches a visitor").
 The service worker and its caches are the browser's copy of the site's files (see "What the service worker keeps for a visit without a connection").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
 which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
@@ -13652,6 +13783,182 @@ the lists complete about six seconds after the cards were on screen.
 
 What is left open: the birds of cards a visitor has not seen yet; in Safari none of it was measured.
 
+### How a new version reaches a visitor
+
+The site's service worker answers every load of the page from its own store, so a browser that has the site shows the version it has, and not the one the host has.
+The worker looks for a new version by itself only once it has had nothing to do for five seconds after a load, fetches the new version behind the page, and serves it from the next load on.
+Until December 2026 nothing in the app listened to it.
+So a refresh after a deploy showed the old page, and a refresh within those five seconds started the wait anew.
+That was measured on 13 Dec 2026,
+with two builds at one address under a name that is not local to the worker:
+a visitor who refreshed every five seconds was shown the new version at the fourth refresh in seven runs of nine,
+at the fifth in one and at the seventh in one,
+a visitor who waited ten seconds or more before the next refresh at that refresh,
+and a tab that was left open for ten minutes never.
+[src/app/new-version/](src/app/new-version/) changed that, as asked on 13 December 2026.
+**The page asks the worker for a new version itself, and when the worker has one ready the page loads itself anew: once for a version, at its own address, at once.**
+It shows no sign and asks nothing, whatever the visitor is doing: on a page that was just opened or has been open for an hour, in a tab that is in front or hidden, with the keyboard in a field or not.
+What the visitor had stands after the load, as far as the points below say.
+
+- **When the page asks** (`ask()` of `NewVersion`, which is `SwUpdate.checkForUpdate()`):
+  once after its start,
+  where a worker controls the page;
+  when the tab comes back to the front,
+  also out of the browser's store of pages gone back from,
+  and no more than once in a minute (`ASK_AGAIN_AFTER`);
+  and every half hour while the tab is in front (`ASK_EVERY`).
+  On a first visit no worker controls the page at its start,
+  and the worker that takes control then has just read the newest version itself:
+  the page asks nothing,
+  and the worker is registered when it always was.
+  The timer and the listeners are set outside Angular's zone (`runOutsideAngular`), which on the site as it is built is a plain call.
+  The app runs without a zone of Angular's: a page of the build makes none, though zone.js is among its scripts (asked of a page of the build on 14 Dec 2026).
+  The call is there for an app that has a zone:
+  a timer inside it is work that Angular waits for before it calls an app settled,
+  and Angular registers the worker when the app has settled or thirty seconds after its start,
+  whichever comes first (read in the two packages, Angular 22).
+  The part's spec gives the app a zone and holds the timer and the listeners to being set outside it.
+  Without a connection the worker says that there is no new version, and nothing follows.
+  **Each asking is one request for the worker's manifest**, which the worker asks for under an address of its own each time, so the host sends the file whole: 155 kB, and 36 kB gzipped, on 13 Dec 2026.
+  The worker's own look,
+  once it has had nothing to do for five seconds after a load,
+  is as it was,
+  so a page that is loaded under a worker and left alone asks for the manifest twice where it asked once.
+- **What the worker's word does** (`ready()`).
+  `VERSION_READY` is the worker's word that it has fetched a new version whole, so the next load is of that version and of nothing else.
+  The page writes down what the load is for, and loads itself anew (`leave()`, the one `location.reload()` of the app).
+  The worker tells every page it serves, so every open tab of the site does the same when one of them has asked.
+  `activateUpdate()` is never used: a page whose scripts are of one version and whose worker answers with another asks for files that are gone.
+  In the browser tests,
+  on the tests' own host,
+  the new version was on the page about two seconds after the asking or after a visitor's refresh:
+  1.6 to 2.9 s in sixteen runs of the stories on 13 Dec 2026.
+- **Never in a loop.**
+  A page that loads itself anew again and again is the one way this part can hurt a visitor, and three things hold it.
+  The mark is written before the load (`mark()`), and where the browser refuses to keep it the page does not load itself anew at all.
+  A version that the tab has loaded itself anew for is never a reason again (`taken` of the mark, the last `REMEMBERS` versions),
+  whether or not that load brought the version:
+  where it did not,
+  the page stays as it is until a later version or the visitor's own refresh.
+  And the page loads itself anew for no version within five minutes of another load of its own (`ONE_BY_ITSELF_IN`),
+  whatever the version,
+  which is what holds a host whose manifest is another at every look.
+  **Such a host still gets a second load,
+  and a third**:
+  one load of the page's own in five minutes for as long as the tab asks,
+  the first at once and each later one at the page's next asking after those minutes,
+  and never one straight after another.
+  **What the five minutes cost**: a version that is published within five minutes of a load of the page's own is fetched by the worker and not taken by that tab at once.
+  The worker says a version once, so the page keeps it in mind (`waiting`) and takes it the next time it asks after those minutes; a refresh by the visitor shows it before that.
+  A guard by the version alone was not built: on a host that has another version at every look it is a load at every look.
+- **A worker that cannot recover** (`cannotRecover()`, `SwUpdate.unrecoverable`): a file of the version the worker serves this page is neither in its store nor on the host any more.
+  The page loads itself anew once.
+  If it meets the same again within ten minutes (`SAME_TROUBLE`),
+  the worker is taken off with its stores (`takeWorkerOff()`: its registration for the site's folder, and the caches it keeps under that folder's name) and the page is loaded once more,
+  from the host.
+  It never makes a third load by itself: met a third time, nothing happens.
+  The app registers its worker anew at the start after that, as on a first visit.
+- **What stands after the load, and who keeps it.**
+  The address holds the search text,
+  every filter and an open card or place (see "View in the address"),
+  the cookies hold the language,
+  the sets and the display,
+  and the browser's storage holds Birdle's game:
+  a load at the same address brings all of that back,
+  as a refresh always did.
+  **The place in the list is this part's** (`place()`, `bringBack()`).
+  A browser puts a page back where it stood only as far as the page is long when it loads, and the list draws its cards as it is scrolled, so far down the list a plain refresh lost the place.
+  The mark holds how far down the page stood, how many cards the list had drawn and how far down a card's page was.
+  It holds a short number made of the page's address as well (`digest()`, 32 bits in digits and small letters), and not the address, which has the search text and the filters in it.
+  The place is the page's only where the load ended at the same address, and the number is enough to tell that; two addresses can share a number, and the address cannot be read from it.
+  After the load the list is asked for as many cards as it had drawn, a page of the list at a time, and the page and a card's page are put where they stood once they are that long.
+  It looks every twentieth of a second, a hundred and sixty times (`BRINGS_BACK_STEPS`): the list begins anew when a language's file arrives after the page, and a card's page grows as its parts come.
+  The place is given up when the visitor touches the page or presses a key, and it is the page's only for half a minute after the load began (`PLACE_HOLDS`).
+  **Over that load the browser is told not to put the page back itself** (`history.scrollRestoration`, in `leave()`), and is given its say again after it.
+  With both at work the list took a page of cards for the browser's scroll beside the ones this part asked for:
+  measured on a phone 2,000 px down the list,
+  54 cards where there had been 36,
+  at the same place.
+  **The list can still end one page of cards longer than it was,
+  under the window**:
+  where the page is put back within the list's reach of the end of its first cards,
+  the list takes a page for that scroll as well.
+  That was measured on a phone 1,500 px down a search with three filters, 54 cards where there had been 36, with the place and the first card in view as they were.
+  **The search field's letters are in the address before the load** (`searchField()`).
+  The form writes every letter into the address as it is typed, so there is something to do in two cases.
+  A browser holds back the letters that an input method is still putting together,
+  and the form has not heard of them:
+  the field is told that the putting together has ended,
+  which is what hands them to the form,
+  and the form searches for them and writes them.
+  And a write that the browser refused (it limits how often a page may change its address) is made once more.
+  **The search field has the keyboard again after the load where it had it before**, with the caret after its text (`keyboardBack()`): the mark holds a yes or a no, and never a letter.
+  A key that is pressed while the page is away goes nowhere: in the tests' browser the field was without the keyboard for 0.3 to 0.5 s.
+- **What the load loses** is what neither the address, nor a cookie, nor the browser's storage, nor the mark holds.
+  It was measured place by place on 13 Dec 2026, at both sizes.
+  Letters are lost in Birdle's guess field, in the bonus cards field and in the language picker's field, and so are letters that are no number in a field of a typed range.
+  Whatever is open over the page or in it and has no address is closed:
+  the list of plate credits,
+  the note beside a ruling,
+  a box of the part about the bird,
+  an open list of the filters,
+  the language picker,
+  a sheet of Birdle and its question "Give up?",
+  and a fold.
+  The frame of a bird's two maps shows the sightings again, the filters are shown or hidden as a page shows them when it opens, and the open filters stand at their top.
+  The list behind an open card's page is at its top once the card is left, and the keyboard is nowhere unless it was in the search field.
+  None of these is mended, and none of them brings a sign back: a load of the page's own happens at most once for a version.
+- **The mark is one key of the tab's own storage**,
+  `wingsearch.new-version` (`KEPT_KEY`),
+  gone when the tab is closed:
+  the versions the tab loaded itself anew for,
+  by the hashes the worker gives them,
+  what the last such load was for and when,
+  and,
+  used once,
+  the place and whether the search field had the keyboard.
+  The place is three numbers and the short number made of the page's address, and the keyboard is a yes or a no.
+  **It holds no address and no letter of a search, and nothing of it is sent anywhere.**
+  A page writes it for a worker that cannot recover as well, with what the load was for and no version.
+  `e2e/kept-on-device.json` names it, as the one entry of its kind, with the README's sentence for it (see "Cookies, consent, and preferences").
+  `LeftBehind` does not touch it.
+- **The count without cookies is told nothing of it.**
+  No control is pressed, so the list of the controls' names has no name for it.
+  And neither the load nor a worker that cannot recover is told as a thing a page meets:
+  the page that meets either is about to be left,
+  a name that still waits when its page is left is lost,
+  and the count keeps nothing to be sent later.
+  The page that the load brings is a page load like any other, and is counted as one.
+- **The page says which version it is**: the last line of the footer, `Version 2026-12-13 17:24 UTC, be40cd5`, small, in words and with no control.
+  The stamp is the day and minute of the build in UTC and the short id of the commit it was built from, or the time alone where git does not say.
+  `tools/site-stamp.mjs` makes it,
+  and each command of `package.json` that builds the site hands it to the builder (`--define "SITE_STAMP='$(node tools/site-stamp.mjs)'"`),
+  so the workflow needs no change and no file is written into the tree.
+  `src/app/site-stamp.ts` reads it, and a build that was handed none, the development server's and the one the specs run in, says `Version dev`.
+  The text is one row of the translators' sheets, `Version {stamp}`, which `scripts/new-version/add-strings.py` adds from `scripts/new-version/strings.json`; no language has translated it.
+  A stamp in a generated file would have to be written before every build and kept out of every commit,
+  and a stamp in the worker's manifest (`appData`) would be the worker's and not the page's:
+  a page without the worker would have none.
+- **Where the part is alive.**
+  Only where `SwUpdate.isEnabled` says so: a production build in a browser that has service workers.
+  The development server, a spec and a browser without service workers have no asking, no load and no error.
+  The shell starts it (`inject(NewVersion).follow()` in `AppComponent`), and a spec stands in for what it reads of the browser (`VERSION_BROWSER`), or it would load the specs' page anew.
+- **No group of `ngsw-config.json` changed for it.**
+  The worker's word comes when it has fetched the files of its `prefetch` groups that the new version changed, so how soon it comes on a slow line follows those groups.
+- **For a browser test.**
+  A test that lets the worker register (`serviceWorkers: 'allow'`) sees one request for the worker's manifest after a page's start where a worker controls that page,
+  and the page loads itself anew where the host has another build than the worker.
+  The suite serves one build, so no page of it does.
+  `e2e/two-versions.ts` gives a test a second version without a second build (`nextVersion`:
+  every script under a new name,
+  with a change the test asks for,
+  and the manifest made anew) and a host that changes from one to the other at a moment the test chooses (`versionsHost`).
+  `e2e/new-version.spec.ts` holds the stories with it, and counts the loads of each page.
+- **Not checked.**
+  No browser but the tests' Chromium, and no phone.
+  A tab cannot be hidden in a browser test, so the hidden tab is held by the part's spec and, in a browser, with the page's word for it stood in.
+  The line of a visitor's connection was not slowed in the stories.
+
 ### The Fan Art Pack
 
 Not to be confused with the asset packs below.
@@ -14571,17 +14878,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
-601 public-domain plates from old bird books (564 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-16.5 MB,
+615 public-domain plates from old bird books (578 birds, 37 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+16.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 601 of the 747 bird and hummingbird cards (80.5%).
-468 of the 601 plates have a larger picture for a card's page as well,
+a plate for 615 of the 747 bird and hummingbird cards (82.3%).
+482 of the 615 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-35.3 MB,
+36.1 MB,
 which no list names and only that page asks for ("The larger picture" below).
-488 are files of Wikimedia Commons and 113 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-The scans of 39 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 14 plates have a record and are held back ("A plate can be held back" below).
+497 are files of Wikimedia Commons and 118 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+The scans of 40 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+Another 16 plates have a record and are held back ("A plate can be held back" below).
 With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
 With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
@@ -14645,10 +14952,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (216 kB, 20 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (222 kB, 21 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (45 of the 601 show no work,
+  artist · work · year (45 of the 615 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -14684,7 +14991,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 349 of the 601),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 362 of the 615),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -14983,13 +15290,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   400 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 99 were found later by the bird's name,
+  The other 110 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
   so each of those records quotes under `read.name` the words of its own file page that give the card's scientific name (a file can be named after an older one,
   *Conurus monachus* for the Monk Parakeet),
   and the test fails on one that does not.
+  One of them is a file that the survey itself had picked and graded below what the pack takes,
+  that of the Whooping Crane (card 250):
+  its picture was cut on 12 December 2026,
+  it came through an edit after the cut,
+  and its record is held to the same rules as the files found by the bird's name.
   One of them is a file that the survey itself had picked and graded below what the pack takes,
   that of the Black-Necked Grebe (card 499):
   its picture was cut on 12 December 2026,
@@ -15136,7 +15448,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
   one row of the table that the plates of a book share (a `book` row, without a card),
   and `fetched.rendition` the picture of the leaf from the book reader (its address asks for a width of 960 pixels and the reader answers with the next size it has:
-  the files are 1,011 to 1,892 pixels wide,
+  the files are 989 to 1,892 pixels wide,
   none 960).
   `read` quotes three kinds of place:
   a field of the book's record,
@@ -15151,11 +15463,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (65 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (67 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 44 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 46 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   and a second book for nineteen cards).
+  Three more plates from books print neither name of their cards and have no line under `species`:
+  the Greater Prairie-Chicken's (card 139, `name-tie-unlettered`),
+  the Inca Dove's (card 154, `name-tie-list`) and the Northern Bobwhite's (card 174, `name-tie-book`);
+  their records have a note in the line's place,
+  of the kind that stands in the brackets here,
+  which says which name the plate letters,
+  or that it letters none,
+  and what ties that name to the card's bird (the folder's README, "How a name is tied").
   Cassin's Finch's plate (65) prints no name of a bird,
   only its number and `Fig. I`:
   the list of illustrations gives that figure as *Carpodacus cassinii*,
@@ -15195,8 +15515,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The test takes a page of Wikispecies for that and for nothing else: quoted for a bird's name, with a note, by a plate whose line says that its tie rests on it.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
-  Two plates from books say `review` instead, the California Scrub-Jay's (card 583) and the Northern Bobwhite's (card 174), which stand on the ground `died-by-1955`.
-  `evidence.read` says where the names of their painters and the two years of that ground were read.
+  Three plates from books say `review` instead:
+  the California Scrub-Jay's (card 583) and the Northern Bobwhite's (card 174),
+  which stand on the ground `died-by-1955`,
+  and the Inca Dove's (card 154),
+  whose print names its maker in a line that could not be read for certain,
+  so that its credit names the artist the record of its book gives (the note `maker-unsure`).
+  For the plates on the ground `died-by-1955`, `evidence.read` says where the names of their painters and the two years of that ground were read.
+  For a plate with that note, `evidence.read` says what the record of its book names and how the print's own line was read.
   What the record states about rights is `pageSays.licence` with the field it stands in.
   Where it gives no such statement,
   `pageSays.rights` says what it does hold:
@@ -15229,9 +15555,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; fifteen plates have it.
+  It asks for one year that was read, not a span and not "c."; sixteen plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
-  One of the fourteen is a file of Wikimedia Commons,
+  One of the sixteen is a file of Wikimedia Commons,
   the Bananaquit's (card 606):
   its year is quoted from the date field of the file's page,
   which names its author without his years and states the public domain by a box of Project Gutenberg,
@@ -15475,7 +15801,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  468 of the 601 plates have a larger picture: 468 from the scan's own pixels and none enlarged by an upscaler.
+  482 of the 615 plates have a larger picture: 482 from the scan's own pixels and none enlarged by an upscaler.
   133 keep the card's picture:
   9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
@@ -15484,7 +15810,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the folder's README,
   "The larger pictures that were looked at after their plates came in on the answer of 12 December 2026: cards 151, 174 and 220").
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 35.3 MB, 75 kB a plate and 220 kB at the most.
+  Together they are 36.1 MB, 75 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -15517,9 +15843,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     `plate_style.py check` makes every one again byte for byte, and with `--green` it measures the picture's colours and its opacity at its own size against the scan's.
     The import holds the file to its entry and refuses an upscaler's name on it; it reads no scan, so it cannot tell whether the pinned picture is the edit's.
     `cut-plate.py --check` cuts no such picture and fails on an entry that pins the cutter's own cut-out.
-    112 of the 229 plates that were edited after the cut have the larger picture of their edit.
+    126 of the 243 plates that were edited after the cut have the larger picture of their edit.
     14 have a scan that gives none worth its file.
-    **Each of the other 215 was looked at before it came in**,
+    **Each of the other 229 was looked at before it came in**,
     because a larger picture shows a fault of a mask's edge two to three times as large as the card does:
     as a phone with three device pixels draws it,
     on white and on a dark ground,
@@ -15678,7 +16004,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   CC0,
   and the GNU Free Documentation License only to require its quote;
   no other licence that asks for credit.
-  The 39 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
+  The 40 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
   **Whose work, and whom to name.**
   `licence.of` is `"picture"` for a person's own picture and left out for a scan.
@@ -15745,7 +16071,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so a ShareAlike record holds `licence.freer`,
   one line on which freer pictures of the bird were looked at and why none was taken,
   and is refused without it.
-  For the 39 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  For the 40 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
   **The licence's line** is one of four sentences,
   `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
@@ -15774,10 +16100,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   **It never says "the same licence"**: for a source under 3.0 that would be untrue.
   "Adapted" is said of every licensed plate.
   No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
-  Four of them are edited after the cut,
+  Five of them are edited after the cut,
   the White-Tipped Dove's (card 706),
   the Andean Cock-of-the-Rock's (card 603),
-  the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312),
+  the Blue-Grey Tanager's (card 612),
+  the Many-Colored Fruit-Dove's (card 312) and the Plumbeous Redstart's (card 414),
   whose licence's line says what was done,
   and none is a plate whose painted scene was left out.
   No plate of the pack is under CC BY-SA today, and no plate is held back for such a licence.
@@ -15847,7 +16174,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and on 11 December the Black-Necked Grebe's rendition;
   one file page on 11 December,
   of the one plate whose picture was cut by 12 December,
-  and on 9 December the Black-Necked Stilt's rendition),
+  and on 9 December the Black-Necked Stilt's rendition;
+  one file page on 12 December and one rendition on 12 December,
+  of the one plate whose picture was cut on 12 December;
+  one file page on 12 December,
+  of the one plate whose picture was cut on 12 December,
+  and on 11 December the Whooping Crane's rendition;
+  two file pages on 9 December and one rendition on 9 December,
+  of the two plates whose pictures were cut on 12 December;
+  two file pages on 12 December and three renditions on 12 December,
+  of the four plates whose pictures were cut on 12 December,
+  and on 5 December the Plumbeous Redstart's rendition,
+  and on 11 December the Plumbeous Redstart's file page;
+  two file pages on 9 December and two renditions on 9 December,
+  one file page on 11 December and one rendition on 11 December,
+  of the three plates whose pictures were cut on 12 December),
   each once (the pictures of the first 400 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the first 20 files found later were cut on 5 December from the files of the table,
@@ -15872,14 +16213,24 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the one file that follows on 12 December,
   and those of the two files that follow on 12 December,
   and those of the two files that follow on 12 December,
-  and those of the one file that follows by 12 December),
+  and those of the one file that follows by 12 December,
+  and those of the one file that follows on 12 December,
+  and those of the one file that follows on 12 December,
+  and those of the two files that follow on 12 December,
+  and those of the four files that follow on 12 December,
+  and those of the three files that follow on 12 December),
   the leaves and records of the books at the Internet Archive from 4 to 12 December,
   two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   one on the 10th (the record of the book that the Iberian Magpie's plate is from),
-  and fourteen on the 11th (the leaves of twelve plates, and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from),
+  and seventeen on the 11th (the leaves of twelve plates,
+  and the record and the text of the scan of the book that the Clay-Colored Thrush's plate is from,
+  and the leaves of the Inca Dove's and the Ruddy Duck's plates and the record of the book that the Inca Dove's plate is from),
   and the last on the 12th (the leaf of the Yellow-Headed Caracara's plate,
   and the leaf of the Tropical Kingbird's plate and the record of the book that the Great Indian Bustard's plate is from,
-  and the leaf of the Qupanuaq's plate),
+  and the leaf of the Qupanuaq's plate,
+  and the leaf of the Greater Prairie-Chicken's plate,
+  the record of the book that the Greater Prairie-Chicken's plate is from and the text of the scan of the book that the Greater Prairie-Chicken's plate is from,
+  and the leaf of the Vaux's Swift's plate),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -15900,7 +16251,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  14 are held back:
+  16 are held back:
   3 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   1 whose file carries a copyright notice in its embedded data (one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   2 whose page says that the plate shows another bird than the card's (the Emu's,
@@ -15914,7 +16265,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the scan's right edge cuts the lower figure's tail and wing),
   1 whose cut loses a pale bird with the paper,
   1 whose bird cannot be taken out of its painted scene whole,
-  and 6 held to be looked at again.
+  and 8 held to be looked at again.
   The Emu's record has the note that lets a credit name the other bird (`another-bird`),
   and its plate is held back for a second thing,
   which its line says after the page's words:
@@ -16073,7 +16424,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  132 plates of that kind have had their scene taken away since (the American White Pelican's,
+  140 plates of that kind have had their scene taken away since (the American White Pelican's,
   the Anhinga's and the American Bittern's first,
   and fifty-seven more that the table of the folder's README names,
   the House Sparrow's,
@@ -16179,6 +16530,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one of which had no painted scene either,
   and one whose picture was cut by 12 December 2026,
   the Black-Necked Stilt's,
+  which had no painted scene either,
+  and one whose picture was cut on 12 December 2026,
+  the Black-Headed Gull's,
+  which had no painted scene either,
+  and one whose picture was cut on 12 December 2026,
+  the Whooping Crane's,
+  which had a painted scene,
+  and two whose pictures were cut on 12 December 2026,
+  the Red-Wattled Lapwing's and the Rhinoceros Auklet's,
+  each of which had a painted scene,
+  and three whose pictures were cut on 12 December 2026,
+  the Indian Peafowl's,
+  the Little Grebe's and the Plumbeous Redstart's,
+  each of which had a painted scene,
+  and one whose picture was cut on 12 December 2026,
+  the Red Wattlebird's,
   which had no painted scene either;
   six of the eighty-two others had no painted scene,
   the Red-Crowned Crane's,
@@ -16282,10 +16649,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
     A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
-    Four licensed plates of the pack are edited,
+    Five licensed plates of the pack are edited,
     the White-Tipped Dove's (card 706),
     the Andean Cock-of-the-Rock's (card 603),
-    the Blue-Grey Tanager's (card 612) and the Many-Colored Fruit-Dove's (card 312).
+    the Blue-Grey Tanager's (card 612),
+    the Many-Colored Fruit-Dove's (card 312) and the Plumbeous Redstart's (card 414).
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
@@ -16496,6 +16864,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `art-wanted/` (the list of the birds for which no free painted plate was found),
+`new-version/` (the one text of the line in the page's foot that says which version the page is),
 `ci/` (what a run of the workflow's browser tests took, from its log),
 `readme/` (the check of the front README and the pictures it shows) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for two scripts,

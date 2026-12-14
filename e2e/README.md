@@ -5910,6 +5910,86 @@ for a file its decoder cannot read as well.
 One is about the build and not the tool: the pack's folder must reach the build without its `.gitkeep`, and the credit file must be there.
 A last test, at both window sizes, measures what a card prints over its bird picture and holds the tool's numbers (`scripts/bird-art/card-window.mjs`) to the build.
 
+[new-version.spec.ts](new-version.spec.ts) is about a visitor whose browser has the site and a new version that is published meanwhile.
+The service worker answers every load from its own store, so such a visitor used to be shown the old page again after a refresh.
+The app asks the worker for a new version by itself now,
+and when the worker has one ready the page loads itself anew:
+once for a version,
+at its own address,
+at once,
+whatever the visitor is doing,
+with no sign and no press.
+The stories let the worker register, and each has a host of its own, which [two-versions.ts](two-versions.ts) gives it.
+`nextVersion` makes a second version of the suite's one build,
+without a second build:
+every script of the page under a new name,
+with the changes a story asks for (another stamp in the foot and one changed line),
+every page that names those scripts,
+and the worker's manifest made anew.
+`versionsHost` serves the build under `/wingsearch/` as GitHub Pages is known to answer (`Cache-Control: max-age=600`, an `ETag`, `Last-Modified`, 304 to a conditional request),
+and serves the second version from the moment a story says `publish`.
+It writes down every request, can hold an answer back (`hold`), can answer a path with a file of the story's own (`answerWith`) and can stop answering (`down`).
+The site is shown under a name that is not local to the worker, `wingsearch.localhost`, where the worker waits before it fetches its lists as it does on the published host.
+**Every story counts the loads of its page**, by the visitor, by the test and by the page itself, and says how many there have to be: a page that loads itself anew a second time fails its story.
+A is the visitor who opens the site anew after a new version was published,
+and the one who refreshes once:
+the page shows the old version,
+the app asks,
+and the page has loaded itself anew and shows the new stamp in its foot,
+with no press.
+B is the tab that is left open:
+nothing is asked before the asking's time,
+which the story moves the page's clock past,
+and after it the page has loaded itself anew once;
+a tab that comes back to the front asks at most once a minute;
+and every open tab takes the version when one of them has asked.
+A real browser lets no test hide a tab,
+so the browser's word that the tab is in front again is sent to the page by hand,
+and a tab that says it is hidden is one whose word for it the story stands in for.
+C is what stands after the load:
+a search text with three filters 6,000 px down the list (the same address, the same number of cards drawn, the first card in view within 4px of where it stood),
+with the tab's note as it was written before the load (every write to the tab's storage is written down through a function the story hands the page),
+which holds how far down the page stood,
+how many cards were drawn and a short number made of the address,
+and neither the address nor a word of it,
+a card's page 700px down (the same card and the same place),
+and Birdle with two guesses (the same day and the same guesses).
+D is that there is no loop.
+On a host whose manifest is another at every request the page loads itself anew once and no second time within five minutes, while the host is looked at again and the tab comes to the front.
+The story moves the page's clock past those minutes: the page then loads itself anew once more at its next asking, and not again in the minutes after that.
+So such a host is pinned as it is: one load of the page's own in five minutes for as long as the tab asks.
+A version that the load did not bring, and a version that is said again, load nothing; for those the worker's word is said to the page by hand, as the worker says it.
+A third version that is published within five minutes of a load of the page's own waits for the visitor's refresh, which is pinned as the price of what holds that host.
+A worker that cannot recover is made by taking out of its store every script that the page fetches only when it is needed,
+the puzzle's among them,
+and publishing a version that no longer has them:
+one load by itself,
+a second without the worker,
+which the story reads from the load's own timing,
+and never a third.
+E is the visitor in the middle of typing:
+the page loads itself anew all the same,
+and after it every letter that was typed before it stands in the search field and in the address,
+and the field has the keyboard again with the caret after the letters.
+The tab's note as it was written before the load says that the field had the keyboard and holds none of the letters.
+A letter that is typed while the page is away is lost, and no story types one then.
+Letters that an input method is still putting together are set through the browser's debugging interface; the form has not heard of them, and they are in the address before the load.
+F is a visit without a connection, before a new version was taken and after: the list opens, no file of the worker's own lists fails, and nothing loads by itself.
+G is the stamp:
+the last line of the foot,
+the build's own minute,
+one line in a window 320px wide;
+a first visit,
+which is one load and keeps nothing in the tab;
+and the worker blocked,
+where the page asks for no manifest and loads nothing.
+Those two count the documents the page asks for beside its loads:
+a page that loads itself anew while its first document is still being read never says that that document is ready,
+so a load of that kind is seen only by the document it asks for.
+It runs on both screens and takes about two minutes on four workers.
+**A test that lets the worker register sees one request for the worker's manifest after a page's start where a worker controls the page.**
+The page loads itself anew only where the host has another build than the worker, which with the suite's one build is never.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 
 ### After a press a test waits, and a late page finds the test that does not
