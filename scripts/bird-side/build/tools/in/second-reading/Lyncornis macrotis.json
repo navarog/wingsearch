@@ -1,0 +1,130 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "305. LYNCORNIS MACROTIS (Vigors). PHILIPPINE EARED NIGHTJAR."
+  },
+  "g-1": {
+   "same": true,
+   "words": "Genus LYNCORNIS Gould, 1838."
+  },
+  "sub-1": {
+   "same": true,
+   "words": "Suborder CAPRIMULGI."
+  },
+  "p-1": {
+   "same": true,
+   "words": "PREFACE."
+  },
+  "dusk-1": {
+   "same": true,
+   "words": "in habits crepuscular and probably nocturnal, feeding largely on moths and large beetles."
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "A faint dot stands on the baseline after two. It looks like a stray speck and not a point, but this cannot be told for certain.",
+   "words": "The two mottled eggs are deposited on the bare ground."
+  },
+  "tufts-1": {
+   "same": true,
+   "note": "The print has ear- at a line end and tuft on the next line, so it cannot show whether the hyphen belongs to the word or only divides it at the line end. A speck under the c of conspicuous looks like a cedilla, and a speck stands under the second i of primaries; both look like stray marks.",
+   "words": "Similar to Caprimulgus but rictal bristles wanting; a conspicuous ear-tuft on each side of head; no large white spot on primaries."
+  },
+  "phil-1": {
+   "same": true,
+   "note": "Möllendorff has its two dots over the o in the print, as in the words.",
+   "words": "Basilan (Bourns & Worcester, Celestino); Luzon (Lindsay, Möllendorff, Steere Exp., Whitehead, Celestino); Mindanao (Everett, Celestino); Mindoro (McGregor, Porter)."
+  },
+  "head-1": {
+   "same": true,
+   "words": "Adult (sexes alike)."
+  },
+  "head-2": {
+   "same": true,
+   "words": "Head light chocolate-brown, very finely vermiculated with gray and buff; along middle of head and on ear-tufts a number of large black spots;"
+  },
+  "collar-1": {
+   "same": true,
+   "words": "Adult (sexes alike)."
+  },
+  "collar-2": {
+   "same": true,
+   "words": "a rusty collar on neck continued on sides of neck and connected with the white spot on each side of throat;"
+  },
+  "mlen-1": {
+   "same": true,
+   "words": "Length of a male from Mindoro, 348"
+  },
+  "mwing-1": {
+   "same": true,
+   "words": "Length of a male from Mindoro, 348; wing, 275"
+  },
+  "flen-1": {
+   "same": true,
+   "words": "Length of a female from Bataan Province, Luzon, 368"
+  },
+  "varies-1": {
+   "same": true,
+   "words": "The crown is often largely rufous, again it may be ochraceous and the variations involve other portions of the plumage."
+  },
+  "unit-1": {
+   "same": true,
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+  },
+  "b-1": {
+   "same": true,
+   "note": "Coarse black-and-white scan. The 0 of 1096 is partly filled in but reads as 0.",
+   "words": "1096. Lyncornis cerviniceps. The Great Eared Nightjar."
+  },
+  "b_size-1": {
+   "same": true,
+   "note": "The point in 0·75 stands above the base line (a raised point), higher than the full stop that ends the sentence, as in the words.",
+   "words": "Length about 16; tail 8; wing 12; tarsus 0·75."
+  },
+  "b_dist-1": {
+   "same": true,
+   "words": "Throughout Burma in evergreen forests near hills, extending south into the northern part of the Malay Peninsula,"
+  },
+  "b_north-1": {
+   "same": true,
+   "note": "The dot of the i in bird has not printed; the letter is still an i.",
+   "words": "and north to Manipur, Upper Assam, and Cachar, where this bird is common in August and September only."
+  },
+  "b_caves-1": {
+   "same": true,
+   "note": "The dots of the i in Caprimulgus, in roosting and in the in before caves have not printed; the letters are still i.",
+   "words": "Very similar to those of Caprimulgus, except that L. cerviniceps has been found by Major Bingham roosting in caves in the daytime."
+  },
+  "b_note-1": {
+   "same": true,
+   "note": "The dot of the first i in trisyllabic has not printed; the letter is still an i.",
+   "words": "The note is a characteristic full clear trisyllabic whistle, uttered on the wing or from a perch."
+  },
+  "b_egg-1": {
+   "same": true,
+   "note": "Two places not certain. (1) The comma after oval is small with a very short tail; I read it as a comma, but it is weaker than the other commas of the line. (2) cream- stands at the end of a line and coloured begins the next, so the print cannot show whether the hyphen of cream-coloured belongs to the word or only to the line end. The dot of the i in Davison has not printed.",
+   "words": "A single egg, found by Davison on January 10th, was a long cylindrical oval, cream-coloured, with irregular blotches of pale lilac-grey,"
+  },
+  "b_laid-1": {
+   "same": true,
+   "note": "The dot of the i in the in after ground has not printed; the letter is still an i.",
+   "words": "It was laid on the ground in a slight depression, without any nest."
+  },
+  "b_look-1": {
+   "same": true,
+   "note": "The dot of the i in the italic Coloration has not printed; the letter is still an i. Print has colour with u, as in the words.",
+   "words": "Coloration. General colour above rich brown, the surface beautifully mottled;"
+  },
+  "b_dusk-1": {
+   "same": true,
+   "note": "Words agree with the print. The i of 'according' shows no dot (worn, looks like 'accordıng'); the letter is not in doubt. Directly after 'Davison' the print has a mark that looks like a full stop rather than a comma, but it stands after the last word given and was not compared.",
+   "words": "This bird appears soon after sundown, according to Blyth and Davison"
+  },
+  "b_fly-1": {
+   "same": true,
+   "note": "Words, both commas and the closing full stop agree with the print; fl and fi are set as ligatures in the type (flying, first), which is type style only.",
+   "words": "flying at a considerable height at first, then nearer the ground, and capturing the insects on which it feeds."
+  }
+ }
+}

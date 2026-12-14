@@ -1,0 +1,1068 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very large nightjar with long ear-tufts. Often the tufts lie down.",
+   "key_sha256": "6d865a77e3d595a29d68c8b9931555e177a21828b0feea8e4345ef14e2ef815a",
+   "note": "The grounds say \"very large nightjar … long ear-tufts […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, macrotis, comes from Ancient Greek and means “long-eared”.",
+   "key_sha256": "a6a8e27d4c6d0967d1fabf9298d52c1c9d2adb179501f996a95a0b789f4b6da8",
+   "note": "The grounds say \"specific epithet macrotis […] … meaning 'long-eared'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says of the bird’s genus that it has a conspicuous ear-tuft on each side of the head.",
+   "key_sha256": "1c82f81285fda5e74ef0e931a3342bc060b12feda1f664a6960beb5c3de1a53e",
+   "note": "McGregor's 1909 Manual of Philippine Birds says of the genus Lyncornis: \"a conspicuous ear-tuft on each side of head\".",
+   "rests_on": [
+    "tufts"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1909 book describes the adult: a light chocolate-brown head, very finely marked with gray and buff, with a number of large black spots on the ear-tufts and along the middle of the head, and a rusty collar on the neck that joins the white spot on each side of the throat. Male and female look alike.",
+   "key_sha256": "2d7a5d23b092ba5d03f87ec240acfab58eb409c07b66a936af0e5c4710b0936a",
+   "note": "The book has \"Head light chocolate-brown, very finely vermiculated with gray and buff\", \"large black spots\" along the middle of the head and on the ear-tufts, \"a rusty collar … connected with the white spot on each side of throat\" and \"sexes alike\". The line renders all of this faithfully.",
+   "rests_on": [
+    "head",
+    "collar"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not every bird is coloured alike, the book adds: the crown is often largely rufous (a reddish colour), or it may be ochraceous (ochre-coloured), and other parts of the plumage vary too.",
+   "key_sha256": "c1e9327ad6cfdaa0eb83ffefa17fbe528fa96184c647b19fcca64f7b33531ac4",
+   "note": "The book says \"The crown is often largely rufous, again it may be ochraceous and the variations involve other portions of the plumage\". The line keeps the hedges \"often\" and \"may\".",
+   "rests_on": [
+    "varies"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "lead5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India gives the name Great Eared Nightjar to the form it calls Lyncornis cerviniceps.",
+   "key_sha256": "966e1657503cc4f6b87c5183be75e7b6e73c8bd841412250539f27b3248fea88",
+   "note": "Blanford's 1895 Fauna of British India has \"1096. Lyncornis cerviniceps. The Great Eared Nightjar\".",
+   "rests_on": [
+    "H:b"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 31–41 cm",
+   "key_sha256": "55a5aaf1d1d5eb72d4f5ed49e9aac1d72a0b826a3d8150da4082a52bd81a12c7",
+   "note": "The grounds say the length \"can range from […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Measured by length, no species of its family is larger.",
+   "key_sha256": "b9611ab80aa50a9a845acc880509b9abc915341afddab356d5091adbb1f92db8",
+   "note": "The grounds say \"the largest species […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a male weighs 131 g and a female 151 g. That makes it the second heaviest of its family; only the nacunda nighthawk is heavier.",
+   "key_sha256": "ac13840ee7d02c5ab44d270e28207c267acf3d0a87a736a42580446b8fc634c3",
+   "note": "The grounds say \"Males weigh an […] … females … 151 g … second heaviest species […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its plumage is mottled, streaked and striped in grey-brown. The throat has a white band. The long, pointed wings and the long tail are barred, with no white on them.",
+   "key_sha256": "fd133f2d26986701430e3e16162f313d8bdf3511ded083b547e145eb55ad349d",
+   "note": "\"Pointed wings and […]\" comes from a sentence beginning \"They also have…\", which may speak of nightjars in general rather than this bird. The bird's own grounds say only \"long barred wings […]\". The rest of the line, \"grey-brown, mottled […]\", \"white throat band\" and \"no white on […]\", is carried.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says of the form cerviniceps that it is rich brown above, with a beautifully mottled surface.",
+   "key_sha256": "50606ee7469c75bd5600e271e02e6445d904478ae0ba0410c1b1ce78998e7866",
+   "note": "Grounds: \"General colour above rich brown, the surface beautifully mottled\", Blanford 1895, of the form cerviniceps.",
+   "rests_on": [
+    "b_look"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural home is forest: subtropical forest, or moist tropical forest of the lowlands.",
+   "key_sha256": "6b48029a8eb53d2c5403ebb786c5ad87a277f12ed7cab3ec5ce80b06100a6df3",
+   "note": "Grounds: \"Its natural habitat […]\". The line rephrases this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India finds the form cerviniceps in evergreen forests near hills.",
+   "key_sha256": "34a0545c7d80ff30c3732d14d55c07aee6f4f0292cca34ead84e39c952f60ca7",
+   "note": "Grounds: \"Throughout Burma in evergreen forests near hills\", Blanford's Fauna of British India: Birds, 1895, of cerviniceps. Leaving out Burma is an omission, not a fault.",
+   "rests_on": [
+    "b_dist"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the form cerviniceps flies at a considerable height at first, then nearer the ground, and catches the insects it feeds on.",
+   "key_sha256": "ec56fc111e4c8d086349602e16d1b508b9241bd244367ddac979296df7a826dc",
+   "note": "Grounds: \"flying at a considerable height at first, then nearer the ground, and capturing the insects on which it feeds\", Blanford 1895, of cerviniceps.",
+   "rests_on": [
+    "b_fly"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says of the nightjars as a group that they feed largely on moths and large beetles.",
+   "key_sha256": "fd55d94ff0af8a56e88197c9d3eeb6f7768919366783fe150ece79e85cd3c54f",
+   "note": "Grounds: McGregor 1909, of the suborder Caprimulgi: \"feeding largely on moths and large beetles\". The hedge \"largely\" and the group scope are both kept.",
+   "rests_on": [
+    "dusk"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "28b394c4d91be5859ee986394b79e489812830a6822ab43b303b111d56e71ef6",
+   "note": "Grounds: \"the clutch consists […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground, and a scrape is its nest.",
+   "key_sha256": "0da4a52b98e6d21ec92b7bb4202c03e3fcc2fcc6e7676b707954f53c412d2a14",
+   "note": "Grounds: \"The nest is […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In leaf litter, the chick’s camouflage hides it well.",
+   "key_sha256": "7253a8c0c0ab7e20c569aaa5d2e8c9cd459bcf04c612449cbe51feeb9b7b615d",
+   "note": "Grounds: \"The chick is […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes a single egg of the form cerviniceps, found on 10 January: a long cylindrical oval, cream-coloured, with irregular blotches of pale lilac-grey.",
+   "key_sha256": "3cd8d00fb3537b0df70f57b5adb50f7f207f904f74f3cad3cf21bad440a1457a",
+   "note": "Grounds: \"A single egg, found by Davison on January 10th, was a long cylindrical oval, cream-coloured, with irregular blotches of pale lilac-grey\". The line names no year for the find, and the grounds give none.",
+   "rests_on": [
+    "b_egg"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was laid on the ground in a slight hollow, the book says, without any nest.",
+   "key_sha256": "51a11cfebf830ef490e2eb81c6e38783d3b72e649a465e829782432ddb5c16f9",
+   "note": "Grounds: \"laid on the ground in a slight depression, without any nest\". \"Hollow\" is a plain word for \"depression\".",
+   "rests_on": [
+    "b_laid"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says of the nightjars as a group that the two mottled eggs are laid on the bare ground.",
+   "key_sha256": "2b6a63eff07f5ec95d4b8fb8faf6443146f24cf37252cf35fe4b02159df02808",
+   "note": "The ground reads 'The two mottled eggs are deposited on the bare ground' (McGregor, 1909). It speaks of the Caprimulgi as a group, which the line keeps.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As other nightjars are, it is nocturnal: it is active at dusk and by night.",
+   "key_sha256": "08f91dd6cb9784836120336732444ad2372aec3306bb4deb8d6329357b24aca9",
+   "note": "The ground reads 'Like other nightjars […]'. The line says the same.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says the nightjars as a group are birds of twilight in their habits, and probably of the night.",
+   "key_sha256": "d5404578486213bdd21df805e9929897aadc21ce3c6238a4c6fdcba063cddd82",
+   "note": "'in habits crepuscular and probably nocturnal' is rendered as twilight habits and 'probably of the night'. The hedge is kept and the words are said of the group.",
+   "rests_on": [
+    "dusk"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says, after Blyth and Davison, that the form cerviniceps appears soon after sundown.",
+   "key_sha256": "b4c53fb05a9eac739cf1020db853808527fd73de044060e5ac669d24b72606e0",
+   "note": "The ground reads 'This bird appears soon after sundown, according to Blyth and Davison' (Blanford, 1895). It is said of the form cerviniceps.",
+   "rests_on": [
+    "b_dusk"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is distinctive. Part of it is a sharp “tsiik”, then a pause, then a “ba-haaww” in two syllables.",
+   "key_sha256": "4d6b644c60ddc929f8e956a1fb27fca7ee1233bf114a811e60265eb96b9d84bf",
+   "note": "The ground reads 'distinctive call which […]'. 'Part of it' keeps the sense of 'includes'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes the note of the form cerviniceps as a characteristic whistle, full and clear and of three syllables, uttered in flight or from a perch.",
+   "key_sha256": "00e081a829e75e4833d5cebd42f1b94633378da97385c876ae39619bbe7f0c9d",
+   "note": "The ground reads 'characteristic full clear trisyllabic whistle, uttered on the wing or from a perch' (Blanford, 1895, of cerviniceps).",
+   "rests_on": [
+    "b_note"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Myanmar is filled whole for the 1895 book’s “Throughout Burma”, said of the form cerviniceps. No other land is filled for a book; “About this map” lists the places the two books name that are not drawn. The other lands are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "f28a81b0d4eb0719de463373a4fa9faf687d261bb0dacc7ce8ae7bf42bc04639",
+   "note": "The legend shows Myanmar as the only land filled for the book, by 'Throughout Burma'. The places the books name but do not draw (Malay Peninsula; Manipur, Upper Assam, Cachar; Basilan, Luzon, Mindanao, Mindoro) are listed as not drawn. The other lands are filled for Wikipedia's words.",
+   "rests_on": [
+    "b_dist",
+    "b_north",
+    "phil"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parts of Southeast Asia are its home, and so is the southwest of India.",
+   "key_sha256": "cc5644e17cf3e37b0150a734af80b1a1ff3f59f5e2c6f3b0599b62624b5dee79",
+   "note": "The ground reads 'found in southwest […]'. The line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article lists populations in India, Bangladesh, Myanmar, Southwest China, Thailand, Laos, Vietnam, Malaysia, Indonesia and the Philippines, and in Sri Lanka and the Western Ghats.",
+   "key_sha256": "d1cb70b0ba465937be2a60e0819798a1a70d550eab45f1f2998df3d8aabf1b92",
+   "note": "The sentence names 'populations in the […]'. The line lists all of these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds lists it from Basilan, Luzon, Mindanao and Mindoro.",
+   "key_sha256": "d8725a87c478d6e7614622a20555f6d322dc54d2303200395bc990a6d9565cd4",
+   "note": "McGregor's 1909 manual lists Basilan, Luzon, Mindanao and Mindoro, with collectors.",
+   "rests_on": [
+    "phil"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book finds the form cerviniceps throughout Burma, reaching south into the northern part of the Malay Peninsula and north to Manipur, Upper Assam and Cachar.",
+   "key_sha256": "6951afc2c1583ae85bb133164785c27d376f4cbabd30fb31f5bf074a258347c9",
+   "note": "The grounds say 'Throughout Burma … extending south into the northern part of the Malay Peninsula, and north to Manipur, Upper Assam, and Cachar', from Blanford 1895, of cerviniceps. Leaving out 'in evergreen forests near hills' and the August–September note is an omission, not an addition.",
+   "rests_on": [
+    "b_dist",
+    "b_north"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the form cerviniceps is common in August and September only, where its range reaches north to Manipur, Upper Assam and Cachar.",
+   "key_sha256": "164c91e346ee7eef0fd96e17937368107f06992af5ee963b56236dfd2c288be6",
+   "note": "The grounds say 'north to Manipur, Upper Assam, and Cachar, where this bird is common in August and September only' (Blanford 1895, cerviniceps). The line keeps the 'only' and ties it to those places.",
+   "rests_on": [
+    "b_north"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its beak is short and wide, and it opens to about 120 degrees.",
+   "key_sha256": "9611e244e1a5829edd49994438e209264955d8757947c083f0de299c434dbc23",
+   "note": "The ground says 'They also have … short wide beaks […]°'. 'They' may mean nightjars in general rather than this species, so it is unclear the ground carries 'Its beak'. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book reports that the form cerviniceps has been found roosting in caves in the daytime, by a Major Bingham.",
+   "key_sha256": "1d93c54ac3bb166587b9f74b72f471df947284ed22af379b059d6b0544f0c927",
+   "note": "The ground says 'L. cerviniceps has been found by Major Bingham roosting in caves in the daytime' (Blanford 1895, p. 193).",
+   "rests_on": [
+    "b_caves"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Lyncornis, joins two Ancient Greek words: one for “lynx” and one for “bird”.",
+   "key_sha256": "02174bcc58e77b119bef2baa32a115080bd6b603dc4212fe95615215eff7170f",
+   "note": "The ground says 'combines the Ancient Greek λύγξ … (meaning \"lynx\") with ὄρνις …, meaning \"bird\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nicholas Aylward Vigors, a zoologist from Ireland, formally described it in 1831. He worked from a sample that was collected near Manila, in the Philippines.",
+   "key_sha256": "de5fe19f6aced030c46c710a61ddb1e9b6d031d2dd43c9a414eb8bd1e7c6325d",
+   "note": "The ground says 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name he coined for it was Caprimulgus macrotis.",
+   "key_sha256": "8b392c519a0fae11745f981b0152057d30ef4b0ccc50bb9d764ef79e30e112ad",
+   "note": "The ground says 'Vigors coined the […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eurostopodus is the genus it used to be counted in.",
+   "key_sha256": "31f2f8440581480d11b65bd96077f607a16a536ab479f8f03ab6cc0e93d7c05a",
+   "note": "The ground says 'was formerly placed […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2010 a study of genes showed that it differs greatly from the other species of Eurostopodus. So it was moved, along with its close relative the Malaysian eared nightjar, into Lyncornis, a genus brought back into use.",
+   "key_sha256": "37ae87f7b5139e93ac83e6458be27ee2783be2902e11ce2047664b22e0c247a0",
+   "note": "The ground says 'moved to the […]' with 'the closely related […]', based on 'a molecular phylogenetic […]'. 'A study of genes' and 'brought back into use' are plainer words for the same things.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds calls it the Philippine Eared Nightjar.",
+   "key_sha256": "259ddce76fa13eb57d944a164eb077b568301a49fa75740d3797ff9ecb6f0d5a",
+   "note": "The ground is McGregor, 'A Manual of Philippine Birds, 1909', which gives 'LYNCORNIS MACROTIS (Vigors). PHILIPPINE EARED NIGHTJAR'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article counts five subspecies of the bird.",
+   "key_sha256": "4ca3353e7514b53de4802f6cbc9aa301e425c8e4ac13d31060034c2b712eb003",
+   "note": "The grounds say \"Five subspecies are recognised:\", which is exactly the count the line gives.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Great eared nightjar”, the revision of 24 August 2026: no sentence gives one. Wikidata, item Q1263584, as it stood on 27 November 2026: no wingspan. McGregor, 1909, pp. 342–343: the length of one wing only (“wing, 275”). Blanford, 1895, pp. 192–193: “wing 12”, without a unit; no spread of the wings is given.",
+   "key_sha256": "bf382fdc6392d2bcd95ebf776bb4bf50c754defc4cbb11592c5b6f00f81b7071",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan, and the Wikidata statements have none. The books give only \"wing, 275\" (McGregor) and \"wing 12\" with no unit (Blanford), as the line says."
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Great eared nightjar”, the revision of 24 August 2026: no sentence speaks of either. Wikidata, item Q1263584, as it stood on 27 November 2026: the status alone. McGregor, 1909, pp. 342–343, and Blanford, 1895, pp. 192–193: nothing on either.",
+   "key_sha256": "55a8f282126600d058bd506e2edf5454a954f86366a9b69c0e04fc116c082279",
+   "note": "The article speaks of no threat and no rise or fall in numbers; its box has only \"Least Concern (IUCN 3.1)\", a status, as Wikidata does. The book passages say nothing on either."
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both lengths of the 1909 book lie inside the span that Wikipedia gives.",
+   "key_sha256": "9a937926eba65755e073227f22429ec320598f86ede1a5fce15f9e103de6d9f3",
+   "note": "McGregor's 348 mm and 368 mm (34.8 and 36.8 cm) both lie inside Wikipedia's \"31 to 41 cm\". The wing of 275 is not a length of the bird and is rightly left out of \"both lengths\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "mlen",
+    "flen",
+    "mwing"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1895 book’s word for the food of the form cerviniceps.",
+   "key_sha256": "c42832633e75fe943a6d38da838186ebeeac1537db3d6ad930ace8e0e8168b0b",
+   "note": "Blanford, 1895, of the form cerviniceps, says \"capturing the insects on which it feeds\". The picture is a beetle, judged a stand-in for that word, as the line says.",
+   "rests_on": [
+    "b_fly"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extending south into the northern part of the Malay Peninsula”, and the map does not draw it: a direction and a peninsula; no area of the map’s set has that name.",
+   "key_sha256": "9bc06666a7bb6187ce9e224da5df166707bd6fe70003ded41b1ee207fa786867",
+   "note": "\"extending south into the northern part of the Malay Peninsula\" is a direction and a peninsula, not a named area of the map's set.",
+   "rests_on": [
+    "b_dist"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “north to Manipur, Upper Assam, and Cachar”, and the map does not draw it: a limit (“north to”): the book says how far north the form reaches.",
+   "key_sha256": "acc431465422ae08c8820892c607c133995b4bc70c2af666fac5d39143031597",
+   "note": "\"north to Manipur, Upper Assam, and Cachar\" is a limit of how far north the form reaches, which the rule does not fill.",
+   "rests_on": [
+    "b_north"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Basilan (Bourns & Worcester, Celestino); Luzon (Lindsay, Möllendorff, Steere Exp., Whitehead, Celestino); Mindanao (Everett, Celestino); Mindoro (McGregor, Porter)”, and the map does not draw it: four places named one after the other, each with names of people in brackets; no area of the map’s set has the name of any of the four.",
+   "key_sha256": "b8750d607059e1d56863c8ec47b5512f2bbc8299daa69bf7b77e94552de74574",
+   "note": "The passage names Basilan, Luzon, Mindanao and Mindoro, each with collectors in brackets. These are islands, not areas of the map's set; the Philippines is filled from Wikipedia's sentence.",
+   "rests_on": [
+    "phil"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895 (Myanmar) and from one sentence of Wikipedia’s (all the other lands, each whole). Sri Lanka, named in the second line below together with the Western Ghats, is not filled. India is filled whole, though the first line below speaks only of its southwest.",
+   "key_sha256": "665d58be0da8ea4e2afe204bf77d4099e0a59e6b752eb6c26adf8e12f6a4c764",
+   "note": "The map lists Myanmar from the book (\"Throughout Burma\") and the other lands from the Distribution sentence, and it does not list Sri Lanka, which the second line names with the Western Ghats. The first line says \"the southwest of India\", yet India is filled whole.",
+   "rests_on": [
+    "b_dist",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Throughout Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a79c523ca85ac4f297b65f04895cee7f7caac2ec09ec91528842db1591deb72",
+   "note": "\"Throughout Burma\" uses the older name of Myanmar and says the form is found there, which matches \"Lives\". The book adds \"in evergreen forests near hills\", but under the rule a part of the area is no fault.",
+   "rests_on": [
+    "b_dist"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bangladesh”, “India”, “Indonesia”, “Laos” and “Malaysia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh, India, Indonesia […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cb2591d31f20b47a667be1b313f4fe9da8ad23369d273564517314ba1358eedd",
+   "note": "The sentence says the bird is found with populations in \"Bangladesh, India, Indonesia […]\", with no hedge. That carries \"Lives\" for each of these lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Southwest China (People's Republic of China)”, “Philippines”, “Thailand” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “Southwest China, the […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "16966580bfa6649ad995500f96ba47fa53564422453639a3b90a8c575b291b88",
+   "note": "The Philippines, Thailand […] are named plainly as places with populations. But the sentence names only \"Southwest China\", and the area \"Southwest China (People's Republic of China)\" may fill all of China, which is more than the words carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long ear-tufts",
+   "key_sha256": "bfa585b802a3661b74a24fe4c7d86c2bdf3a6cdcf8b1f9fb83e065b3f275b0aa",
+   "note": "\"long ear-tufts\", \"meaning 'long-eared'\" and \"a conspicuous ear-tuft on each side of head\" carry the title. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s6",
+    "tufts",
+    "head",
+    "collar",
+    "varies",
+    "H:b"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book, of the form cerviniceps, naming no unit:",
+   "key_sha256": "4d9af4333d45fcc5ebdd174e24284ee79aa33a95f6cc29acf27382c35a5e07de",
+   "note": "Blanford, 1895, \"of the form cerviniceps\": \"Length about 16\" gives no unit, as the label says.",
+   "rests_on": [
+    "b_size"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f6bbf6bb8f6d53447d2f74657f80edad43db0de6ec02cb35ed7d4eed77c1e643",
+   "note": "\"length, which can […]\" stands under the row name \"Its length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male from Mindoro, in a 1909 book",
+   "key_sha256": "5352083707cadc74f40e67b591cd777678a21c983df8b5fe8e8138f2d9a050f8",
+   "note": "McGregor 1909: \"Length of a male from Mindoro, 348\". The label names the sex, the place and the book rightly.",
+   "rests_on": [
+    "mlen"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female from Luzon, in the same book",
+   "key_sha256": "07fd128e2316274f0a5775a421c0f2dcd3145d916617d3da0e619435c999680c",
+   "note": "\"Length of a female from Bataan Province, Luzon, 368\" is in the same 1909 manual, so \"A female from Luzon, in the same book\" holds.",
+   "rests_on": [
+    "flen"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wing of that male",
+   "key_sha256": "fc4b70711911338d72c2492faa7c570593f412c2f3c4dd7df096c1208001f3d9",
+   "note": "\"Length of a male from Mindoro, 348; wing, 275\" makes this the wing of that same male.",
+   "rests_on": [
+    "mwing"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ecc3a4fe6026585d5955531c5efa59b9fa6cd5aac6b89bb36126f800b914df9b",
+   "note": "What stands under the title is lengths, weights, plumage and wings, which is \"Size and look\". It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "b_size",
+    "mlen",
+    "flen",
+    "mwing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "b_look"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "34d3fc4000e35f769b8b4ec15ba8e9e36b522a3ef87954a57d0b5fe205a5e8ae",
+   "note": "The title fits what stands under it: the lines on activity at dusk and by night (\"nocturnal, active at […]\", \"appears soon after sundown\") are behaviour, and the lines on the call (\"sharp tsiik ... ba-haaww\", \"trisyllabic whistle\") are voice. It claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "dusk",
+    "b_dusk",
+    "wp:Behaviour/p1/s2",
+    "b_note"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its plumage is mottled, streaked and striped in grey-brown. The throat has a white band. The long wings and the tail are barred, with no white on them.",
+   "key_sha256": "8f8a0074af18824f2edde9c9296b7fe17b4de5eeb8f82a1ee3a9153aa630ce64",
+   "note": "The grounds say \"grey-brown, mottled […]\" and \"long barred wings […]\". The line keeps all of this and leaves out only the ear-tufts.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Myanmar is filled whole for the 1895 book’s “Throughout Burma”, said of the form cerviniceps. No other land is filled for a book; “About this map” lists the places the two books name that are not drawn. The other lands are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "8aeed9f5a1e9e21e8c4e4cd6e9d648bc7f5aefe09fba37e45b6aa79bf79064c9",
+   "note": "The legend fills only Myanmar for the book's \"Throughout Burma\" (of cerviniceps); every other land is filled for Wikipedia's words. The \"not drawn\" list gives the other places named by Blanford (1895) and McGregor (1909).",
+   "rests_on": [
+    "b_dist",
+    "b_north",
+    "phil"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "They have beaks that are short and wide, Wikipedia’s article says, and that open to about 120 degrees.",
+   "key_sha256": "bad7ef3c925862880f3f3725814f4762ecbeefa0ed6ddea853795968f36f19a0",
+   "note": "The ground says \"short wide beaks […]°\". \"About 120 degrees\" keeps the hedge, and the line keeps the ground's own \"They\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895 (Myanmar) and from one sentence of Wikipedia’s (all the other lands, each whole). Sri Lanka, named in the second line below together with the Western Ghats, is not filled. India is filled whole, though the first line below speaks only of its southwest.",
+   "key_sha256": "ef2c636e0ac8514d6550262e0e4c674f896a7704b502ba69d3fa4eadcdf3c6fb",
+   "note": "Myanmar is filled for the 1895 book and the other lands for the one Wikipedia sentence. Sri Lanka is absent from the map's \"Lives\" list. The line \"southwest India and […]\" speaks only of India's southwest, while India is filled whole. The second line does name \"Sri Lanka and the Western Ghats\" together.",
+   "rests_on": [
+    "b_dist",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Southwest China (People's Republic of China)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southwest China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ffe09864f01809aaf562876228f2e39149d6b86f5d04c8ee0860e158819b68ef",
+   "note": "The sentence lists \"Southwest China\" among the populations without a hedge, as a place where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Philippines”, “Thailand” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines, Thailand […]”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6c36ae8e6f278f02514ed02a6a0b71b306ab09c4bd928091f7b4a8aa2171bc6e",
+   "note": "The sentence names \"the Philippines, Thailand […]\" among the populations where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "386ff168728e8515f4fe6d5c9d0a5b6c38374a933cacee8bb3d40f721cdcadbc",
+   "note": "Everything under the title is size (lengths, wing, weight, \"largest\" by length) or look (plumage, coloration), so \"Size and look\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "b_size",
+    "mlen",
+    "flen",
+    "mwing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s3",
+    "b_look"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Its call is distinctive. Part of it is a sharp note, then a pause, then a sound of two syllables.",
+   "key_sha256": "a3bd640c49174b8942201c831c7a6cc483ba493be6feff355972f5137a1fa708",
+   "note": "The source says \"a distinctive call […]\". \"Part of it\" keeps the \"includes\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "Myanmar is filled whole for the 1895 book’s “Throughout Burma”, said of the form cerviniceps. No other land is filled for a book; “About this map” lists the places the two books name that are not drawn. The other lands are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "85ce57d7c468f36cae75b7393607a9c300a55ba8e4bc550e33b585867fd5653b",
+   "note": "The legend fills only Myanmar for the book's \"Throughout Burma\" (of cerviniceps), and every other land for Wikipedia's words. The map's \"Named in the book, not drawn\" lists the remaining places both books name (the Malay Peninsula, Manipur/Assam/Cachar, the Philippine islands).",
+   "rests_on": [
+    "b_dist",
+    "b_north",
+    "phil"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1895 (Myanmar) and from one sentence of Wikipedia’s (all the other lands, each whole). The Western Ghats, named in the second line below, are not drawn as a place of their own. India is filled whole, though the first line below speaks only of its southwest.",
+   "key_sha256": "3354c987235ba885b4812f751131495c502fb8de652c9229c020e2f1d7b6e6f4",
+   "note": "The legend gives Myanmar to the 1895 book and the rest to the one Wikipedia sentence. That sentence names the Western Ghats, which are not a place of the map. The line \"southwest of India\" speaks of a part, while India is filled whole (T12, T5 \"where it names only the land, fill the whole land\").",
+   "rests_on": [
+    "b_dist",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “India”, “Bangladesh” and “Sri Lanka” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka, Bangladesh, India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f5826e71bb7b33e7a2ac138bc7024449767ca6382831d7f24a664fceabcbbac",
+   "note": "The sentence gives \"populations in ... Sri Lanka, Bangladesh, India\" without a hedge. Per T4/T5 a land named alone is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Vietnam” is filled and listed under “Lives”, for these words of Wikipedia’s: “Vietnam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0ebbc44cbc3de19e4acfcd3b37f8a501f1bc59b23f9c165e8caf2c83b43cca36",
+   "note": "The sentence lists \"Vietnam\" among its populations, unhedged.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "885ac4a94a057dd8a496223b34309ec4d982bf3be676fddec9dabeced24c5022",
+   "note": "The sentence lists \"Thailand\" among its populations, unhedged.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the areas “Laos”, “Malaysia” and “Indonesia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia, Laos, Malaysia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "57ff674240db8c3b232ece0ec04734f465ef71cf44eaea41613cdd6906585f30",
+   "note": "The sentence lists \"Indonesia, Laos, Malaysia\" among its populations, unhedged. They are filled whole per T5.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "53c3781104c28ba7e5d4c161a3705cdb99faf66d8a02b05e0845687395362fa3",
+   "note": "The sentence lists \"the Philippines\" among its populations, unhedged.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lyncornis macrotis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "aef45ba85e2d2280d5b6e0bf6cbb4d42d464618319bf76ff885d8a5549742fb8",
+   "note": "Everything under the title is behaviour or voice: being nocturnal, appearing after sundown, and the call and whistle.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "dusk",
+    "b_dusk",
+    "wp:Behaviour/p1/s2",
+    "b_note"
+   ]
+  }
+ ]
+}

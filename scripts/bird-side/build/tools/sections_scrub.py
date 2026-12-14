@@ -16,7 +16,10 @@ tools/not-in-a-note.txt beside it (more such words, for the notes alone: the han
 is cut out, whole, and what is left of the note stays, its sentences joined by one space. Both files are read as the
 hand-over's check reads its list: a pattern a line, without regard to capitals, a line that begins with # is none. A
 note is cut into sentences as a paragraph of an article is (tools/wikipedia_read.py: sentences_of). An entry of a list
-of notes that is left without a sentence goes: a doubt, a candidate with all its words. One entry never goes and is
+of notes that is left without a sentence goes: a doubt, a candidate with all its words. A candidate is the line that
+was weighed (its `say`) with the reason it is not shown (its `why`): a candidate whose `say` is left without a sentence
+goes whole, its reason with it, for a reason that stands beside no line says nothing; a candidate whose reason alone is
+left without a sentence stays, its line as it was. One entry never goes and is
 never left without words: the reason of a "status_read", which the generator reads (a page is not made without it).
 Where every sentence of such a reason holds a pattern, nothing of it is cut, the tool says so, and it ends with 1 even
 when told to write: the reason is written again by hand. For each cut the tool prints the spec, the kind of note, the
@@ -115,6 +118,9 @@ def scrubbed(node, rows, count, words=(), place='', said=None, keep=False):
             new = scrubbed(v, rows, count, words, '%s/%d' % (place, i), said, keep)
             if words and has_words(v) and not has_words(new):
                 said.append(('gone', '%s/%d' % (place, i), 'no sentence is left: the entry goes'))
+                continue
+            if words and place == '/candidates' and isinstance(v, dict) and has_words(v.get('say')) and not has_words(new.get('say')):
+                said.append(('gone', '%s/%d' % (place, i), 'no sentence is left of the line it would say: the candidate goes, its reason with it'))
                 continue
             out.append(new)
         return out

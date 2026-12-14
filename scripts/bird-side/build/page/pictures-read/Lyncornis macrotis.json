@@ -1,0 +1,35 @@
+{
+ "bird": "Lyncornis macrotis",
+ "readings": [
+  {
+   "figure": "blanford1895-leaf203",
+   "kind": "alt",
+   "text": "A stark black-and-white drawing of a bird’s head, seen from the side and facing right. It shows a large dark eye with a small white spot, a small bill, a pale speckled top of the head that ends at the back in a few long feathers, and dark feathers below the eye marked with fine curved bars.",
+   "agrees": true,
+   "remark": "The figure is a pure black-and-white engraving of a bird's head in profile with the bill to the right: a large black eye with one small white highlight, a short bill hooked down at the tip, a pale finely speckled crown running back to long pointed feathers that stand out at the rear, and dark plumage under the eye crossed by fine curved pale bars. Everything the description says can be seen and it names nothing that is not there. It leaves out that the long feathers at the back are three in number, that thin hair-like strokes fan out from the base of the bill and under the chin, and that no lettering stands on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "blanford1895-leaf203",
+   "kind": "credit",
+   "text": "From Blanford, 1895, p. 192, in the middle of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page reads 192, beside the running head CAPRIMULGIDAE, and the figure sits in the middle of the page, between the list of synonyms above and the Coloration paragraph below. I searched the whole figure and all four enlarged quarters and found no name, initials, monogram or title on it; the only lettering near it is the printed caption under the cut (Fig. 55, Head of L. cerviniceps), which is not part of the figure. The author Blanford and the year 1895 cannot be seen on these pictures, so they are unchecked; the rest holds.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "blanford1895-leaf203",
+   "kind": "note",
+   "text": "On its page the picture stands under the heading “1096. Lyncornis cerviniceps. The Great Eared Nightjar.”",
+   "agrees": true,
+   "remark": "The page carries the species heading 1096. Lyncornis cerviniceps. The Great Eared Nightjar. above the figure, so the figure does stand under it, though not directly: the list of synonyms and a line of local names lie between. The second digit of the number is badly printed, open at the top like a U, but can only be a 0. The note leaves out the caption printed directly under the figure, Fig. 55, Head of L. cerviniceps, followed by a small scale fraction I could not read with certainty. The name macrotis does not appear anywhere on the page.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

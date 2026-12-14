@@ -382,7 +382,11 @@ MAP_LINE_WIKIPEDIA_ALONE = 'Map: shapes from Natural Earth, public domain; drawn
 NO_STATUS = 'Wikidata gives no status with a reference.'
 NO_STATUS_FROM = 'Looked for on Wikidata alone; this site has not read the Red List itself.'
 NO_STATUS_LOOKED = {'none': 'Wikidata, item %s, as it stood on %s: it has no statement “IUCN conservation status”.',
-                    'bare': 'Wikidata, item %s, as it stood on %s: its statement “IUCN conservation status” names no source.'}
+                    'bare': 'Wikidata, item %s, as it stood on %s: its statement “IUCN conservation status” names no source.',
+                    # a statement of the rank “deprecated” is one Wikidata itself marks as not to be used: it is no status the item gives,
+                    # and “it has no statement” would be untrue of the item
+                    'deprecated': 'Wikidata, item %s, as it stood on %s: it has no statement “IUCN conservation status” but of the rank “deprecated”.'}
+RANK_DEPRECATED = 'Wikidata gives this statement the rank “deprecated”.'      # said to a reader of such a statement, after the statement and its source
 # The ties (ruled 6 Dec 2026): a bird whose status or article Wikidata holds on another item than the card's own is taken by its row
 # of the list of ties (tools/ties.py, tools/in/ties.json). Its page says under which name Wikidata holds what it took, in these fixed
 # words and no others: at the status (the Conservation part) and at the article (the Sources). The tie itself is never shown as a fact.
@@ -403,6 +407,14 @@ TIE_MADE = 'ties: the bird’s row of the list of ties and the names of the pinn
 # what a second reader is asked of a sentence that speaks of a status, on a page that shows none
 STATUS_NONE_SHOWN = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
                      'ground speaks of a status or a listing; the page does not state one from it.')
+# A sentence is known as one that speaks of a status by its words (STATUS_SENTENCE), and the word “IUCN” is one of them. A sentence may
+# name the IUCN for something else (how the bird is classed). On a page that shows no status the question above is then untrue of it,
+# and a reader says so. The row of "status_read" may say it: "names_the_body": true. The generator takes that only on a page that shows
+# no status, and only of a sentence that is known by the word “IUCN” alone (without the word it holds none of the words such a sentence
+# is known by); the sentence is still named in the spec and still read by a second reader, who is asked this instead.
+STATUS_BODY_NAMED = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
+                     'ground names the IUCN and speaks of no status and of no listing of the bird; the page states no status from it.')
+THE_BODY = re.compile(r'\bIUCN\b', re.I)
 # The least a page must have (9 Dec 2026; before it a page had 26 statements or more and a thinner one was not shown):
 # the lead, and one more part that holds a statement resting on a pinned source of its own: a sentence of the pinned
 # article, a statement of the pinned item (a status read from Wikidata counts) or a passage of a book. What the game
@@ -986,7 +998,7 @@ class SBird(make.Bird):
             return 'The game card: %s: %s.' % (e['key'], e['value'])
         if e['kind'] == 'dataset':
             return self.ds_cells(e, [(e['column'], e['row'][e['column']])])
-        return '%s [%s%s]' % (make.words(e), make.cite_long(e['volume'], e.get('page')), ('; ' + e['of']) if e.get('of') else '')
+        return '%s [%s%s]' % (make.words(e), make.cite_long(e['volume'], e.get('page'), make.signer_of(e)), ('; ' + e['of']) if e.get('of') else '')
 
     def wd_value(self, st):
         """A Wikidata value as a page shows it: a quantity with the unit's short form, an item's words."""
@@ -1497,10 +1509,12 @@ class SBird(make.Bird):
 
     def wd_status(self):
         """The item's statement of a status that a page may show: the one of the best rank, when it has a reference. Else None,
-        and which of the two it is: 'none' (no statement) or 'bare' (it names no source)."""
-        sts = self.wds['statements'].get('P141', [])
+        and which of the three it is: 'none' (no statement), 'bare' (it names no source) or 'deprecated' (it has statements, and
+        each is of the rank “deprecated”)."""
+        every = self.wds['statements'].get('P141', [])
+        sts = [s for s in every if s['rank'] != 'deprecated']        # a deprecated statement is no status the item gives
         if not sts:
-            return None, 'none'
+            return None, ('deprecated' if every else 'none')
         st = wikidata_entity.statement(self.wds, 'P141')
         return (st, '') if st['referenced'] else (None, 'bare')
 
@@ -1562,6 +1576,7 @@ class SBird(make.Bird):
         is asked whether the sentence states no other Red List status and no newer year (self.status_reads)."""
         shown = {r for f in self.facts if f.get('status_also') for r in f['refs']}
         given = {x['on']: x.get('why', '') for x in self.spec.get('status_read', [])}
+        body = {x['on']: x['names_the_body'] for x in self.spec.get('status_read', []) if 'names_the_body' in x}
         if getattr(self, 'status_none', False):
             # B5: the page shows no status. No line of its own may then state one (the status is Wikidata's alone), and every
             # sentence of the article that speaks of one is named in the spec and given to a second reader.
@@ -1577,8 +1592,21 @@ class SBird(make.Bird):
         for ref in given:
             if ref[3:] not in self.wp_sentences:
                 raise SystemExit('%s: status_read names %s, which is no sentence of the pinned revision' % (self.name, ref))
+            if ref in body:
+                # the row says the sentence names the IUCN and speaks of no status: taken on a page that shows no status, of a sentence known by that word alone
+                text = self.wp_sentences[ref[3:]]
+                if body[ref] is not True:
+                    raise SystemExit('%s: status_read says "names_the_body" of %s with a value that is not true: the row says it (true) or leaves it out' % (self.name, ref))
+                if st is not None:
+                    raise SystemExit('%s: status_read says of %s that it names the IUCN and speaks of no status ("names_the_body"); that is said only on a page that shows '
+                                     'no status. This page shows Wikidata’s, and the reader is asked whether the sentence states another: leave the word out' % (self.name, ref))
+                if not THE_BODY.search(text) or STATUS_SENTENCE.search(THE_BODY.sub(' ', text)):
+                    raise SystemExit('%s: status_read says of %s that it names the IUCN and speaks of no status ("names_the_body"), and the sentence (“%s …”) %s: '
+                                     'the reader is asked of it what is asked of every sentence that speaks of a status; leave the word out'
+                                     % (self.name, ref, few(text), 'holds more of the words a sentence that speaks of a status is known by' if THE_BODY.search(text)
+                                        else 'does not hold the word “IUCN”'))
             if ref not in shown:
-                self.status_reads.append({'on': ref, 'text': STATUS_NONE_SHOWN if st is None else
+                self.status_reads.append({'on': ref, 'text': STATUS_BODY_NAMED if ref in body else STATUS_NONE_SHOWN if st is None else
                                           STATUS_NOT_SHOWN % (st['value'], (lambda w: w[0].lower() + w[1:].rstrip('.'))(STATUS_WHEN[how] % year))})
         for ref in self.status_sentences():
             if ref not in shown and not given.get(ref):
@@ -2021,13 +2049,14 @@ class SBird(make.Bird):
             text, links = dataset()['rule'].sources_line(dataset()['pin'])
             line = self.T('data-source', 'anage', text, 'dataset: the release, who keeps it and its licence, as the pin names them (dataset/anage.pin.json)')
             out.append('<li>%s %s</li>' % (line, ' '.join('<a href="%s" data-label>%s</a>' % (E(a), E(self._label(w))) for w, a in links)))
-        works, volume_of = [], {}
+        works, volume_of, signers = [], {}, {}
         for f in self.facts:
             for ref in f['refs']:
                 if ref[:3] in ('wp:', 'wd:', 'ds:') or ref.startswith('card:'):
                     continue
                 v = self.entry(ref)['volume']
                 volume_of.setdefault(make.work_of(v), v)
+                signers.setdefault(make.work_of(v), []).append(make.signer_of(self.entry(ref)))     # an account signed by another hand than the writer's
                 if make.work_of(v) not in works:
                     works.append(make.work_of(v))
         ordered = [x for x in self.spec['works'] if x in works] + [x for x in works if x not in self.spec['works']]
@@ -2039,9 +2068,10 @@ class SBird(make.Bird):
             if str(work['published']) not in work['year']:
                 when += ' (the copy scanned is dated %d)' % work['published']
             pages = re.sub(r'^pp\. ', 'Pages ', re.sub(r'^p\. ', 'Page ', self.pages_of(w)))
-            line = self.T('data-source', w, '%s, %s. %s. %s. Public domain.' % (work['author'], work['title'], when, pages),
+            who = work['author'] + make.signed(signers[w], None not in signers[w])
+            line = self.T('data-source', w, '%s, %s. %s. %s. Public domain.' % (who, work['title'], when, pages),
                           'list: the work (tools/works.json) and the pages of the entries this page stands on',
-                          inner='%s, <i>%s</i>. %s. %s. Public domain.' % (E(work['author']), E(work['title']), E(when), E(pages)))
+                          inner='%s, <i>%s</i>. %s. %s. Public domain.' % (E(who), E(work['title']), E(when), E(pages)))
             out.append('<li>%s <a href="https://archive.org/details/%s" data-label>%s</a></li>' % (line, make.BOOKS[volume_of[w]]['item'], E(self._label('The scan'))))
         if self.spec.get('hero'):
             f = self.spec['hero']
@@ -2254,8 +2284,10 @@ def grounds_of(bird, fact):
     out = [bird.ground(r) for r in fact['refs']]
     if fact['kind'] == 'none' and fact.get('in_the_item'):     # a status not found (B5): read against the pinned item's own statements of a status
         sts = bird.wds['statements'].get('P141', [])
+        # where every statement is of the rank “deprecated” (the note says so), the reader is given the rank with each: without it a statement with a source reads as a status
+        rank = (' ' + RANK_DEPRECATED) if sts and all(st['rank'] == 'deprecated' for st in sts) else ''
         out.append('Wikidata’s item of the bird (%s), revision %s, its statements “IUCN conservation status” (P141): %s' % (
-            bird.wds['item'], bird.wds['revision'], ' '.join(bird.wd_line(st) + ' ' + bird.wd_ref_line(st) for st in sts) or 'none.'))
+            bird.wds['item'], bird.wds['revision'], ' '.join(bird.wd_line(st) + ' ' + bird.wd_ref_line(st) + rank for st in sts) or 'none.'))
     elif fact['kind'] == 'none':                     # read against the whole pinned article, lists, tables, captions and box included: the reading is held to that text
         out.append('The pinned article, whole: its sentences, and what stands in its lists, tables, captions and box (given after the items). SHA-256 of that text: %s'
                    % hashlib.sha256(bird.whole_article()[1].encode('utf-8')).hexdigest())
@@ -2391,7 +2423,7 @@ def facts_rows(bird):
                            printed_page=','.join(make.pages_of_parts(e['parts'])) if bird.spec.get('cite_every_page') else str(e.get('page', '')),
                            leaf=','.join(str(p['leaf']) for p in e['parts']), text_layer_file=vol['text_file'], text_layer_sha256=make.sha_of(vol['text_file']),
                            page_picture=' '.join(pics), page_picture_sha256=' '.join(make.sha_of(p) for p in pics), scan=e.get('scan', ''),
-                           whose='; '.join(x for x in [e.get('by') and 'words of ' + e['by'], e.get('of')] if x),
+                           whose='; '.join(x for x in [e.get('by') and 'words of ' + e['by'], e.get('of'), make.signer_of(e) and 'the account signed by ' + make.signer_of(e)] if x),
                            proved=checks.get('words_script', ''), read_on_the_picture=checks.get('words_scan', ''), second_reading=checks.get('words_second_reading', ''),
                            source_kind='book', licence='public domain', note=note)
             rows.append(row)

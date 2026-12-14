@@ -1,0 +1,733 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The bird owes its name to its colour: a blue all of its own, the shade of copper sulphate.",
+   "key_sha256": "3d1bcd42ecdf855878f04fc1c34bba7f9ec0f6026afd1c37681ae0a98b260e03",
+   "note": "The grounds say it 'is named after […]'; 'a blue all of its own' fairly renders 'distinctive'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "A grown male is an intense blue all over his body, except in two places: a black patch at the eye and a grey vent.",
+   "key_sha256": "f979279dda8a0989e397be138477514ecbb14fa95a0da39edc8231964d1d2d4f",
+   "note": "Matches 'adult males are […].'",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book calls the colour a lively verditer blue, above and below, that changes in different lights to various tints of green.",
+   "key_sha256": "3f7d0df08ddf850dcd9694b69bdad4f885c6f698b87b4a4b8adbf51c902a7998",
+   "note": "The 1831 Gould/Vigors book says 'upper and under surface is of lively verditer blue changing in different lights to various tints of green'. The line keeps this, and the book's kind and year are right.",
+   "rests_on": [
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book found its colouring something new among flycatchers: in between those of the East, which wear brilliant scarlet, and the quieter, plainer ones of the writers’ own northern lands.",
+   "key_sha256": "21be3e67c1d213cb9653c5dd6002beb7d26ac5ac64ded7352539bc01030e93fe",
+   "note": "Follows 'a new feature among the Fly-catchers ... intermediate between those of the East endowed with brilliant scarlet, and others in our northern regions which possess a more unostentatious and quiet livery.'",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Grown females are a lighter blue, and so are birds that are not yet quite adult.",
+   "key_sha256": "2ea1e38dcb1a83c0329682b08a9a1bd34f67ff00fec854eaa4975d71ad30792f",
+   "note": "'Adult females and […]'. 'Not yet quite adult' is a fair rendering of sub-adults.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book adds that the female is rather smaller than the male and much like him, but less brilliant in colour and without the black mark between bill and eye.",
+   "key_sha256": "80ae70b85dfe70ea46b0ff957e51cd993f774feb24fc4c5f4594f3d1633b19a0",
+   "note": "Follows 'Female rather less than the male, which it greatly resembles ... less brilliant colour, and by the absence of the black mark between the bill and the eye.'",
+   "rests_on": [
+    "female1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "By the 1831 book, the bill and the legs are black, and so are the under webs of the quill feathers and the space between the eye and the base of the bill.",
+   "key_sha256": "3d5c578bfcc6ffe11d3168081af8e0847d3c550ccabe39cced0adc16def2481d",
+   "note": "Follows 'beak, legs, and the under webs of the quill-feathers, as well as the intermediate space between the eye and the base of the bill, black.'",
+   "rests_on": [
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book says its food is well known: the softer-winged insects. Where the birds settle, the book thinks, is most probably decided by how plentiful food is.",
+   "key_sha256": "1d0b920955baa239efe0ed1b101e429b25075b15b27169d6a0cb691115cdc8f7",
+   "note": "Follows 'stationary residence being most probably determined by the abundance of food, which is well known to consist of the softer-winged insects'. The hedge 'most probably' is kept.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "What makes it interesting among flycatchers: it looks for food above the level of the canopy, and it perches on electric wires or on exposed branches at the top of a tree.",
+   "key_sha256": "0d6d5a41eed2f72a4face6a9373c8ad19fc67fd622f43fa5bb40459365bf8303",
+   "note": "Follows 'interesting among the […].'",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In 1831 a book said that little was known of its habits and manners.",
+   "key_sha256": "87a17700e55d1824367424e5241229a80fb7ebd3eb46c5c1c48d0772ad08a0ef",
+   "note": "Follows 'Although little is known respecting the habits and manners of the M. Melanops' in the 1831 book.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "India is filled as its main part and Lakshadweep, though the book speaks only of parts of India. The Dukhun and the Himalaya mountains, which the book names, are not drawn of their own.",
+   "key_sha256": "118bda5155566a2c70be6603df3a2bb226ad95aede93c88981e147e7552b0cb8",
+   "note": "The map fills India (main part) and Lakshadweep under Lives for \"in collections from other parts of India\" and lists the Dukhun and the Himalaya mountains as \"Named in the book, not drawn\", so the line describes the map correctly. Filling the land whole for parts goes against no ruling, since T11 and T4 let a writer fill the land whole and T10 lets parts the map can't draw stay unfilled.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Its range begins in the Himalayas, runs across Southeast Asia and ends at Sumatra.",
+   "key_sha256": "a8a7dbc5ae57747d66d12e489657399918726d37eaa386a47eb4b060164a58ab",
+   "note": "The ground says \"It is found […]\", which the line says in other words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "An 1831 book has it in the Dukhun as well as in the Himalaya mountains, where, the book says, it doubtless keeps to the more temperate heights.",
+   "key_sha256": "c8654efed592708ad7ffd1916caee58af73d02fa1934670592acc8e6ad953553",
+   "note": "The book says \"it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes\". The line keeps \"doubtless\" but drops the hedge \"it thus appears\", stating flatly that the book has it there. The year 1831 and the kind of source are right.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book calls it extensively spread: its writers had seen it in collections that came from other parts of India.",
+   "key_sha256": "07918a2d5a5d5de3bbfd1f71f489e2d85729b1d76f0a2a13aff097aaf3a80183",
+   "note": "The book says \"as we have seen it in collections from other parts of India, we are able to say that it is extensively spread\". The line keeps the reason and the source; the plural \"writers\" fits the book's \"we\" (Gould and Vigors).",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Its scientific name is Eumyias thalassinus, and it is counted among the Old World flycatchers.",
+   "key_sha256": "ed0c91e88f50fd402627ff0eba129fde1b2ce599f44ac48b692cdd0a7112aaa9",
+   "note": "The ground says \"The verditer flycatcher […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It was once counted in the genus Muscicapa. The suggestion has been made that the Niltava flycatchers are closer to it.",
+   "key_sha256": "21e76695890f2fb96d75ac66d942843b41678ed61d2c044c2398904f154fe1a5",
+   "note": "The ground says \"earlier placed in […]\". The line keeps the hedge \"suggested\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1831 book heads its account “Muscicapa melanops”.",
+   "key_sha256": "b3c00af1351c72237551b906663d8a58c88f13a8b156374cb04f8ada90e29faf",
+   "note": "The 1831 book's passage is headed \"MUSCICAPA MELANOPS.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Verditer flycatcher”, the revision of 4 August 2026: none of its seven sentences gives one. Wikidata, item Q1591254, revision 2558477010: the statements in hand are a status and a weight. Gould, 1831: the five passages in hand give no measure.",
+   "key_sha256": "fa09e194d95013a34ed7afc73008753163729a630cb384e9c8904e5e1fd3eeb7",
+   "note": "The article has seven sentences (lead p1 s1–5, p2 s1, p3 s1), and neither they nor the box or the captions give a wingspan. Wikidata has only P141 and P2067. The five Gould passages give no measure; \"rather less than the male\" is not a figure."
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs are in a clutch. Read for it: Wikipedia, “Verditer flycatcher”, the revision of 4 August 2026: none of its seven sentences speaks of eggs or of a nest. Wikidata, item Q1591254, revision 2558477010: the statements in hand are a status and a weight. Gould, 1831: the five passages in hand say nothing of eggs or of a nest.",
+   "key_sha256": "e3d20c8460ad95bb085d44dad6e74fe39e6acf16bf358895ea40c5baed10815e",
+   "note": "Nothing in the article's sentences, box, list or captions, in the two Wikidata statements, or in the five book passages speaks of eggs or a nest."
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "The weight is Wikidata’s figure.",
+   "key_sha256": "32429c0d58bc59bdf4f3b632e1fcfe15e9723111bb7e43e4d0ec1781ff6559a3",
+   "note": "Wikidata gives \"mass: 18.1 gram\" with the role adult weight, matching the page's 18.1 g.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "The book names “found in the Dukhun”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "1b1a7f8068f6684cb5f1be2c19686f218b11373c97447c583d0b386a867d12a8",
+   "note": "The book says \"it is found in the Dukhun\". No area of the map's set is named Dukhun, and the map's list of what it draws puts it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "The book names “in the range of the Himalaya mountains”, and the map does not draw it: a range of mountains, which the map does not fill.",
+   "key_sha256": "5def8108d9451a104fd57878de3bc7f7e397fd481c875a19b9873c1413ac336b",
+   "note": "\"in the range of the Himalaya mountains\" is a range of mountains, which the rule does not fill. The map lists it as named in the book and not drawn.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "India is filled from a book of 1831; Southeast Asia for a sentence of Wikipedia’s, as the map’s own region of that name, every land of it. So the map fills more than the first line below says: that line ends the range at Sumatra, and the lands of the region that lie beyond Sumatra are filled too. Sumatra has no fill of its own: it lies inside the region. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+   "key_sha256": "1e9ea89f733126cd7414ae52359d06226f27fc20c8be7ecdf96cc68d22657707",
+   "note": "The map lists India (main part) and Lakshadweep, from the 1831 book's \"other parts of India\", and South-Eastern Asia, which T14 says holds the Philippines, East Timor and other lands beyond Sumatra. The line rightly says this is more than \"through Southeast Asia […]\", and that the Himalayas and the Dukhun are not drawn.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "501",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in collections from other parts of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62b928c84d6792aba793d27988200d987ee08adcc05db1af887e7e68d3a71a34",
+   "note": "\"as we have seen it in collections from other parts of India … it is found\" names India as a place of the bird. Under T4 and T5 the named land is filled whole, here as its main part, and the rule allows a fill where the book means only a part of the area.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "501",
+   "verdict": "true",
+   "line": "On the map the area “Lakshadweep” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in collections from other parts of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9908a0c0b369ddf0180f0335632a383c593f14937d407dcc4effc17b90b6be6e",
+   "note": "\"other parts of India\" names only the land, so T5 fills the whole land, and Lakshadweep is part of India (T13). The book surely means only part of India, which the rule allows; T11 would also have let this small part stay unfilled.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "514b1d71b72e5a6f32d3f9e8600cdccb24c32a1278465019b0916a023d5f33ea",
+   "note": "The sentence says \"from the Himalayas […]\": the range is given as ending at Sumatra. Filling the whole region (T14: Philippines, East Timor, Australian Indian Ocean Territories) may claim more than the sentence carries, and T5 speaks of a named land, not a region bounded by a limit.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "Named for its blue",
+   "key_sha256": "b266995153f2af2299773fbbf72f3519f39dd41fc344bd834dff61f10d3d060f",
+   "note": "\"This species is […]\" carries the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "looks1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "An adult’s weight",
+   "key_sha256": "f2603fc673ffc0878938b22b4e8cf82a1e871837fab2374f0824c329158c26f0",
+   "note": "Wikidata gives \"mass: 18.1 gram\" with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e8869795d63f2ad4fa8a44e57b7e1b7fbd2ae472528c204114238c2e16e00c53",
+   "note": "Under the title stand the weight (18.1 g), the female being \"rather less than the male\", and the colours of the plumage, bill and legs: all size and look.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:lead/p1/s5",
+    "female1",
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "501",
+   "verdict": "true",
+   "line": "Food and behaviour",
+   "key_sha256": "1ebfaad5c093b13412dac061573feb25ef2a852cc62ce0216e13861fa4d77185",
+   "note": "Under the title stand the food (\"the softer-winged insects\"), foraging \"above the canopy level\", perching on wires, and \"little is known respecting the habits\": all food and behaviour.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p2/s1",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "India is filled as its main part and Lakshadweep, though the book speaks only of parts of India. The Dukhun and the Himalaya mountains, which the book names, are not drawn of their own.",
+   "key_sha256": "9f41764945415a1f3ad721f97b71cf9b5e4c8f023d403966be9d30ba54fa606d",
+   "note": "The legend fills 'India (main part), Lakshadweep' for the book's 'in collections from other parts of India', and the map lists the Dukhun and the Himalaya mountains as 'Named in the book, not drawn'. The line says just this. Filling Lakshadweep but not the Andaman and Nicobar Is. sits oddly with T5, but the line describes the map correctly.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "An 1831 book says it appears to be found in the Dukhun as well as in the Himalaya mountains, and there, the book says, doubtless at the more temperate heights.",
+   "key_sha256": "106cc5c6407bc45ccc27290b9d1f457f76c7ee7502b943fed049c74c8d84b37d",
+   "note": "The 1831 book says 'it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes'. Here 'their' is the Himalaya, so the hedge and the place match. The book's year and kind are right.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "India is filled from a book of 1831. Southeast Asia, which a sentence of Wikipedia’s names, is not filled: that sentence ends the range at Sumatra, and the map’s region of that name reaches beyond Sumatra. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+   "key_sha256": "fbba10c935071a0255d3b7dc88d9ee4bda62fff7be0332128080dec8781f760e",
+   "note": "The India fill from the 1831 book and the Himalayas and Dukhun not being drawn on their own are borne out by the map. The reason given for Southeast Asia is not: no ground shows that the map's set has a region named Southeast Asia, or that it 'reaches beyond Sumatra'. Wikipedia's 'through Southeast Asia […]' is a range description, and no ruling given says why it is left unfilled.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "503",
+   "verdict": "doubt",
+   "line": "India is filled from a book of 1831. Nothing is filled for Southeast Asia or for Sumatra, which the first line below names: the map shows less than that line says. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+   "key_sha256": "bef824a1308d342a36b7259b6c44ce5f4d1cc9ca154a6da254aa8e9990a1c724",
+   "note": "The map fills only 'India (main part)' and 'Lakshadweep'. Per T12/T13 the Andaman Is. and Nicobar Is. are left unfilled, so the bare 'India is filled' reads as the whole land. T11 asks that the line under the map say which part is left unfilled, and this line does not. The rest holds: the 1831 book's 'collections from other parts of India' carries India, Southeast Asia and Sumatra are unfilled, and the Dukhun and Himalaya are listed as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "504",
+   "verdict": "true",
+   "line": "The main part of India and Lakshadweep are filled, from a book of 1831; the Andaman Islands and the Nicobar Islands are not. Nothing is filled for Southeast Asia or for Sumatra, which the first line below names: the map shows less than that line says. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+   "key_sha256": "170c07c33c2eca334ba1694799b2886c509951fe15001325cee75767cfa14c45",
+   "note": "The map grounds give 'Lives: India (main part), Lakshadweep' from the 1831 book, and 'Named in the book, not drawn: found in the Dukhun; in the range of the Himalaya mountains'. T12/T13 show the Andaman and Nicobar Is. unfilled. The page line naming Southeast Asia and Sumatra stands, nothing is filled for them, and the line itself says the map shows less, as T8 allows.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book calls the colour a lively verditer blue, above and below, that changes in different lights to various tints of green.",
+   "key_sha256": "ef01fdfb8961b243896f80920cfc83630b109e8762f320a8c379c7a3bb1bd38b",
+   "note": "The book says: \"The whole of the upper and under surface is of lively verditer blue changing in different lights to various tints of green\".",
+   "rests_on": [
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book found its colouring something new among flycatchers: in between those of the East, which wear brilliant scarlet, and the quieter, plainer ones of the writers’ own northern lands.",
+   "key_sha256": "cbfd945c51eea88c1467ace710e60f6cd3f079697278e67dd235edeae1689f27",
+   "note": "The book says it \"presents a new feature among the Fly-catchers as it regards style of colouring, being intermediate between those of the East endowed with brilliant scarlet, and others in our northern regions which possess a more unostentatious and quiet livery\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book adds that the female is rather smaller than the male and much like him, but less brilliant in colour and without the black mark between bill and eye.",
+   "key_sha256": "01b63e29249cc92339a7b65fe76789165440996c3a4a8bdbbf5b1bf172d51e59",
+   "note": "The book says: \"Female rather less than the male, which it greatly resembles … less brilliant colour, and by the absence of the black mark between the bill and the eye\".",
+   "rests_on": [
+    "female1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "By the 1831 book, the bill and the legs are black, and so are the under webs of the quill feathers and the space between the eye and the base of the bill.",
+   "key_sha256": "3d9744c04ed1e672143fe1b691e5da20b674513f6f77168c0f6aa44143f27443",
+   "note": "The book says: \"beak, legs, and the under webs of the quill-feathers, as well as the intermediate space between the eye and the base of the bill, black\".",
+   "rests_on": [
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book says its food is well known: the softer-winged insects. Where the birds settle, the book thinks, is most probably decided by how plentiful food is.",
+   "key_sha256": "2f1853928a9cdd78ea1e89f561e72052602f136d957aa011db5fe85938346ec9",
+   "note": "The book says \"their stationary residence being most probably determined by the abundance of food, which is well known to consist of the softer-winged insects\". The line keeps the hedge \"most probably\".",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "In 1831 a book said that little was known of its habits and manners.",
+   "key_sha256": "64feecb8c83c3ff09b1c5eb138dc066ba2bd4b52ae7d59ae629c1a4fad346c33",
+   "note": "The book says: \"little is known respecting the habits and manners of the M. Melanops\".",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "India is filled as its main part and Lakshadweep, though the book speaks only of parts of India. The Dukhun and the Himalaya mountains, which the book names, are not drawn of their own.",
+   "key_sha256": "2238a56f9ad4db41b61f9c6d41ab62b744d76f8f64995601a40ba59a95554057",
+   "note": "The map's grounds give \"Lives: India (main part), Lakshadweep\" and \"Named in the book, not drawn: found in the Dukhun; in the range of the Himalaya mountains\". The book's words are \"collections from other parts of India\", so the line is accurate about the map; it is not at fault for how the map is drawn (T1).",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book says it appears to be found in the Dukhun as well as in the Himalaya mountains, and there, the book says, doubtless at the more temperate heights.",
+   "key_sha256": "cec910edbbc001244b82788904c34ba73e5340f6885ee4def47742dd8eafd7d8",
+   "note": "The book says \"it thus appears that it is found in the Dukhun as well as in the range of the Himalaya mountains, doubtless at their more temperate altitudes\". The line keeps both \"appears\" and \"doubtless\".",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book calls it extensively spread: its writers had seen it in collections that came from other parts of India.",
+   "key_sha256": "090d377d7d77d55ee759d3776676edd6d72e7c9e8df05ae0eae2216b7f05fa29",
+   "note": "The book says \"as we have seen it in collections from other parts of India, we are able to say that it is extensively spread\".",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "4002",
+   "verdict": "true",
+   "line": "An 1831 book heads its account “Muscicapa melanops”.",
+   "key_sha256": "db3c5285a2587201a5d13c17179323b024f53cbf1a930218cfe2fa4a94f53cfb",
+   "note": "The account is headed \"MUSCICAPA MELANOPS.\"; the line changes only the capital letters.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The book names “found in the Dukhun”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "6580a462a47a86166b26f6520298acac2fff507c7fed37f7b7872f2da3d3e1a3",
+   "note": "The book says the bird 'is found in the Dukhun'. The map lists it as named in the book but not drawn, and no area of the map's set bears that name.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The book names “in the range of the Himalaya mountains”, and the map does not draw it: a range of mountains, which the map does not fill.",
+   "key_sha256": "8b440b020fa6b27dcb9180a71dbea0117548fe73117dcc4c4dcfb3cd47d8ca93",
+   "note": "'in the range of the Himalaya mountains' is a range of mountains. The map lists it as named but not drawn, which agrees with the line.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "4002",
+   "verdict": "true",
+   "line": "The main part of India and Lakshadweep are filled, from a book of 1831; the Andaman Islands and the Nicobar Islands are not. Nothing is filled for Southeast Asia or for Sumatra, which the first line below names: the map shows less than that line says. The Himalayas, a range of mountains, and the Dukhun are not drawn of their own.",
+   "key_sha256": "7a17300273c8c61eb0332d0044a0319a0f00c6e90a0bfba6f1f33329eafa6f5b",
+   "note": "The map is 'Lives: India (main part), Lakshadweep', and Andaman Is. and Nicobar Is. are unfilled (T12, T13). T11 lets a small part stay unfilled when the line says which, and this line does. The line also rightly says that the Wikipedia line's Southeast Asia and Sumatra are not filled, and that the Dukhun and the Himalayas are not drawn of their own.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "4002",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in collections from other parts of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f68b259187fb56d04b8da573307b3df6a844b06406a63b597b314b8cc39e054c",
+   "note": "'as we have seen it in collections from other parts of India … it is extensively spread' places the bird in India. Under the rule, and T4/T5, the land is filled although the book means only parts of it.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "4002",
+   "verdict": "true",
+   "line": "On the map the area “Lakshadweep” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in collections from other parts of India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4e28593a716fc51dd995a17bdb118a9e3507b6c1ced5250447c1043aa2a8b1ed",
+   "note": "The book names only 'India' ('other parts of India'). By T5 ('where it names only the land, fill the whole land') Lakshadweep, a part of India (T13), may be filled; the rule allows a fill where the book means only a part.",
+   "rests_on": [
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Named for its blue",
+   "key_sha256": "9a45f8c815765c0016bde48c2f3f91ab15323be96211fb8b5e320d85f2b203a7",
+   "note": "'This species is […]' carries 'Named for its blue'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "looks1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f86ce7083579745045d3728c3fd1f96918c66229193cfbfddcb40315b5e7f123",
+   "note": "What stands under the title is the mass of 18.1 gram, the females' lighter blue, the female being 'rather less than the male', and the colours of bill, legs and quills. That is size and look.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:lead/p1/s5",
+    "female1",
+    "looks1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "4002",
+   "verdict": "true",
+   "line": "Food and behaviour",
+   "key_sha256": "bbe710031d614d5cc480531120ad1c7323b71e9aa78a5a3b7ea3a1d0b9e70f7c",
+   "note": "What stands under the title is the food ('softer-winged insects'), foraging 'above the canopy level', perching on wires, and 'little is known respecting the habits'. That is food and behaviour.",
+   "rests_on": [
+    "spread1",
+    "wp:lead/p2/s1",
+    "spread1"
+   ]
+  },
+  {
+   "bird": "Eumyias thalassinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "16400",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f07aeee17dc0551a68876a8ae9a63f827a85c139f51472e8afbf3cacd324b957",
+   "note": "Everything under the title speaks of where the bird is found: the article's 'found from the […]' and the 1831 book's 'found in the Dukhun as well as in the range of the Himalaya mountains'. The title 'Where it lives' claims nothing beyond these.",
+   "rests_on": [
+    "spread1",
+    "spread1",
+    "spread1",
+    "spread1",
+    "wp:lead/p1/s2",
+    "spread1"
+   ]
+  }
+ ]
+}
