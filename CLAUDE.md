@@ -483,6 +483,9 @@ pressed by itself,
 and the button of a hint to handing the count their names,
 and the sheet a newcomer is shown and a guess to handing it none.
 It holds the page to having no way to the list of its own: its head is the puzzle's name and the two buttons that open a sheet, with one heading of the first rank and one `main`.
+It holds the sheet that says how to play to opening by itself until it has been closed once in the browser,
+by each of its ways out,
+and to what the browser's one entry holds then (see "The daily puzzle", Storage).
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -2878,6 +2881,28 @@ that nothing the card adds tells one day from another or the day's bird from any
 and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
+`e2e/daily-help-once.spec.ts` holds Birdle's sheet "How to play" to opening by itself until a visitor has closed it once in that browser (see "The daily puzzle", Storage),
+each story from a browser that holds nothing:
+a first visit,
+the sheet closed without a guess and then the cards and back by the band,
+the browser's Back,
+a refresh,
+the next day's bird,
+another language,
+a second browser,
+each of the sheet's three ways out,
+the sheet's own button before a guess,
+after one and after a game's end,
+a refresh while the sheet still stands open,
+which shows it again,
+storage that is refused,
+an entry from before the mark,
+which holds a game and is not shown the sheet,
+and "Clear my results",
+after which the next visit is a first visit;
+and what the browser keeps after each:
+the one entry,
+with `v` 1.
 `e2e/bonus-points.spec.ts` holds the scoring lines of two bonus cards as their dialogs draw them,
 Photographer's 3 and 6 points,
 in German and in Lithuanian too,
@@ -10252,6 +10277,28 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   because a game's guesses are counted without cookies).
   Today's game and the two days before are kept whole; older days keep only what the statistics need.
   With storage refused the game is kept in memory and the page says the streak cannot be kept.
+  **The entry also holds that the sheet "How to play" has been closed once in the browser** (`seen`; asked on 14 December 2026):
+  the page opens the sheet by itself until then,
+  and after that only its button does (`isNewcomer`).
+  Until then the page asked only whether the browser kept a game,
+  and closing the sheet wrote nothing:
+  a visitor who closed it and guessed no bird was shown it again at every switch from the cards to Birdle,
+  at every refresh and on every later day,
+  until their first guess.
+  The mark is written when the sheet closes,
+  by its button,
+  by a click beside it or by Escape,
+  and whether the sheet had opened by itself or from its button;
+  it is not written when the sheet opens,
+  so a sheet that was never closed,
+  because the page was left or loaded again while it stood open,
+  is shown again.
+  It is part of the one entry and no key of its own,
+  and the entry's `v` stays 1 with its days written as they were:
+  a page of the site as it was before the mark reads such an entry as the game it holds.
+  A browser that keeps a game is not shown the sheet by itself, with the mark or without: an entry from before the mark holds a game and none.
+  "Clear my results" removes the entry and the mark with it: the sheet does not open in that visit, and the next visit is a first visit again.
+  With storage refused the mark is the page's own memory, like the game, so there the sheet opens at every visit.
 - **The count without cookies is told a game's guesses and how a game ended that no guess solved**,
   for every visitor,
   wherever visits are counted:
@@ -11293,7 +11340,7 @@ The `language` cookie holds a choice, English like any other language, and no co
 A language that an address only names is shown and not kept.
 The `assetPack` cookie holds a display only where it is not the one a first visit is shown, and choosing that one again deletes the cookie (see "The display a visitor starts with").
 The sets are written together when one is switched: the five expansions by the Expansions list, the six promo packs by a pack's button.
-The daily puzzle's results are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
+The daily puzzle's results, and that its sheet "How to play" has been closed, are the one thing kept outside cookies: one entry of `localStorage`, `wingsearch.daily` (see "The daily puzzle").
 The tab's own storage holds one entry,
 `wingsearch.new-version`:
 the mark of a page that loaded itself anew,

@@ -71,6 +71,18 @@ export async function openDaily(page: Page, now = at(), { keepHelp = false, path
   return response
 }
 
+/**
+ * From the puzzle to the cards by the band's door "Cards" and back by Birdle's. The puzzle's page
+ * is made anew when it is come back to, as it is at every visit: what it does by itself when it
+ * opens, it does again.
+ */
+export async function awayAndBack(page: Page) {
+  await cardsDoor(page).click()
+  await expect(page.locator('app-daily-page')).toHaveCount(0)
+  await birdleDoor(page).click()
+  await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+}
+
 const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /** Guesses a bird the way a player with a pointer does: types its name and picks it from the list. */
@@ -88,6 +100,17 @@ export async function guess(page: Page, name: string) {
  * first; a frame and then a task queued after it come after both.
  */
 export const drawn = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => setTimeout(done))))
+
+/**
+ * Waits until a puzzle's page that was just made has done what it does by itself once it is first
+ * drawn: opened the how-to-play sheet, or left it closed. The page decides in the pass that draws
+ * it, so a test that holds the sheet to staying closed waits for that pass and the one after it
+ * before it looks; a sheet that is still closed then was not opened.
+ */
+export async function settled(page: Page) {
+  await drawn(page)
+  await drawn(page)
+}
 
 /**
  * Waits until nothing on the page is moving: a new row's tiles have turned over, the reveal has

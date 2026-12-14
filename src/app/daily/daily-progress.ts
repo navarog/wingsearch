@@ -7,6 +7,12 @@ import { hash32 } from './daily-schedule'
  * game and not a count of them; the stats panel says that it is kept and has a button that
  * removes it.
  *
+ * Beside the days the entry can hold `seen`: the sheet that says how to play has been closed once
+ * in this browser, so the page no longer opens it by itself (`isNewcomer`). It is part of this
+ * one entry and no key of its own, so "Clear my results" removes it with everything else, and the
+ * entry's `v` is the 1 it was: a page of the site as it was before the mark reads such an entry
+ * as the game it holds.
+ *
  * Until December 2026 a day's record could also hold `e`, the events of that puzzle that Google
  * Analytics had been sent. The site no longer uses Google Analytics: the field is not read, so an
  * entry that has it is written without it the next time it is saved.
@@ -35,6 +41,8 @@ export interface DayRecord {
 export interface Progress {
   v: 1
   days: Record<string, DayRecord>
+  /** The sheet that says how to play has been closed here, by whichever way out. Never `false`: an entry without it has no mark. */
+  seen?: true
 }
 
 /** Days whose rows are kept whole: today and the two before, so a clock set back still shows its game. */
@@ -61,20 +69,24 @@ export function parseProgress(text: string | null): Progress {
       if (Number.isInteger(day.h) && day.h > 0) record.h = day.h
       days[number] = record
     }
-    return { v: 1, days }
+    // The mark is `true` and nothing else: anything of another kind under its name is no mark.
+    return stored.seen === true ? { v: 1, days, seen: true } : { v: 1, days }
   } catch {
     return emptyProgress()
   }
 }
 
-/** The text to store: days before the last few keep the count of their guesses, not the guesses. */
+/**
+ * The text to store: days before the last few keep the count of their guesses, not the guesses.
+ * An entry without the mark is written as it was before there was one.
+ */
 export function serializeProgress(progress: Progress, today: number): string {
   const days: Record<string, DayRecord> = {}
   for (const [number, day] of Object.entries(progress.days)) {
     const old = Number(number) <= today - WHOLE_DAYS && day.g
     days[number] = old ? { ...day, g: undefined, c: day.g.length } : day
   }
-  return JSON.stringify({ v: 1, days })
+  return JSON.stringify(progress.seen ? { v: 1, days, seen: true } : { v: 1, days })
 }
 
 export interface Stats {
@@ -171,6 +183,16 @@ export function openProgressStore(storage: () => Storage | undefined = () => win
   }
 }
 
-/** Whether any puzzle has been played here: one guess is enough. Until then the page explains itself. */
+/** Whether any puzzle has been played here: one guess is enough. */
 export const hasPlayed = (progress: Progress): boolean =>
   Object.values(progress.days).some(day => guessCount(day) > 0 || !!day.r)
+
+/**
+ * Whether the page opens the sheet that says how to play by itself: until the sheet has been
+ * closed once in this browser. A browser that keeps a game is no newcomer either, with the mark
+ * or without: an entry from before December 2026 has a game and no mark.
+ */
+export const isNewcomer = (progress: Progress): boolean => !progress.seen && !hasPlayed(progress)
+
+/** The progress once the sheet that says how to play has been closed: the same progress where it already says so. */
+export const withSeen = (progress: Progress): Progress => progress.seen ? progress : { ...progress, seen: true }
