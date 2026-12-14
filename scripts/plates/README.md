@@ -2721,7 +2721,10 @@ reading with a capital letter or with a name of the credit. `role` and `quotes` 
 `maker-unsure`: what the page says the one the credit names is, and the page's words that name
 that one. The import refuses the note where the record quotes a line of the print that says who
 made it (`read.artist`, marked `"on": "plate"`): such a line was read, and the credit names that
-one. It refuses it beside the note `maker-unsure`, which is for a line of which both readers read
+one. The import knows such a line by its Latin words alone (del., pinx., lith., sc., fec. and
+their forms), as for the credit's rule under `maker-unsure`, above: a line in other words
+("Drawn from Nature by …") is not seen, and the note is then taken beside it.
+It refuses it beside the note `maker-unsure`, which is for a line of which both readers read
 a piece alike, and with anything else in it. No plate came in with the kind itself, and the
 rule is shown on a made-up record.
 

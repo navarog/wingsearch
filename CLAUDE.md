@@ -16495,6 +16495,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with what the page says that one is,
   as `maker-unsure` does;
   the import refuses it where the record quotes a maker's line read on the plate and beside `maker-unsure`.
+  It knows a maker's line that was read by its Latin words alone, as for the credit's rule above: a line in other words is not seen, and the note is then taken beside it.
   `sex-not-told`:
   the sheet letters a male and a female,
   and nothing that was read says which of the two the picture shows;
