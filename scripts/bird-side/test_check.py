@@ -1314,7 +1314,10 @@ def the_runs_of_the_search():
         under_another_name = run({other: planted})
         readme_alone = run({readme: planted})
         both = run({readme: with_a_line, other: with_a_line})
-        unread = [stops({rel: text.encode('utf-8') + b'\xff'}) for _ in range(2)]
+        # Bytes that are no UTF-8: under the working list's name, and in the next run under the README's, which is let
+        # off only after its text was read and searched.
+        not_utf8 = text.encode('utf-8') + b'\xff'
+        unread = [stops({rel: not_utf8}), stops({readme: not_utf8})]
     finally:
         check.MACHINE = counted.pattern
     return {
@@ -1550,7 +1553,8 @@ MEASURES += (
     ('a name that is let off lets off no other: the build’s README and another text with the same bytes, which hold a path, are named once in one run, '
      'under the other name; and the other text in one run, then the README alone with the same bytes in the next, are named once and then not at all',
      a_name_that_is_let_off_lets_off_no_other),
-    ('a text that cannot be read as UTF-8 stops the run, the second time as the first', a_text_that_cannot_be_read_stops_every_run),
+    ('a text that cannot be read as UTF-8 stops the run, and so do the same bytes in the next run, under the name of the build’s README, which is let off',
+     a_text_that_cannot_be_read_stops_every_run),
 )
 
 
