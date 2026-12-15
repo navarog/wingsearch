@@ -913,6 +913,31 @@ test('the app tells the count what is drawn and which language the site is shown
     'count-families.ts reads a card\'s number as the digits after /card/')
 })
 
+// Whether a card's page ends with the part about the bird, and whether it has a plate, is what
+// `cardOf` of count-families.ts reads from the two lists of the bundle. The unit tests of the count
+// need a card of each kind whatever those lists hold, so a spec can say it of a card (`tryCards`).
+// Nothing a visitor loads can.
+test('nothing but a spec can say of a card what the two lists of the bundle say of it', () => {
+  const FILE = 'src/app/count-families.ts'
+  const callers = ['src', 'e2e', 'tools', 'scripts'].flatMap(filesUnder)
+    .filter(file => /\.(ts|js|mjs|cjs|html)$/.test(file) && file !== FILE)
+    .filter(file => /\btryCards\b/.test(read(file)))
+  assert.deepEqual(callers.filter(file => !/^src\/.*\.spec\.ts$/.test(file)), [],
+    'only Karma specs may call `tryCards`: they are not part of the site a visitor loads')
+  assert.ok(callers.includes('src/app/count-families.spec.ts'), `the spec beside the file tries it, found only ${callers.join(', ')}`)
+
+  // What a spec says is kept in one place, which holds nothing until a spec says something: it is
+  // written where it is made and in `tryCards`, and without an argument `tryCards` empties it again.
+  const code = read(FILE).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  assert.match(code, /^let tried: Map<number, \{ part\?: boolean, plate\?: boolean \}> \| null = null$/m,
+    'on the site nothing is said of any card')
+  const written = [...code.matchAll(/\btried\b(\s*:[^=\n]*)?\s*=[^=>]/g)]
+  assert.equal(written.length, 2, `\`tried\` is written where it is made and in \`tryCards\`, found ${written.length} places`)
+  assert.match(code, /\nexport const tryCards = \(known\?: [^\n]*\): void => \{\n {2}tried = known \? new Map\(known\) : null\n\}\n/,
+    '`tryCards` is the one thing that says something of a card, and without an argument it puts the lists back')
+  assert.equal([...code.matchAll(/\btried\b/g)].length, 3, '`tried` is read in one place, where `cardOf` answers')
+})
+
 // ---- the guide's tables ----
 
 // The guide has four tables of the names: the controls (what sends each, on which page, in which
