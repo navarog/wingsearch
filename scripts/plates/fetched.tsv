@@ -1326,3 +1326,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 2007	page	https://commons.wikimedia.org/wiki/File:Histoirenaturell00muls_0097.jpg	2026-12-09T15:43:03Z	87402	35e391da325f69c6c431814eb1de6aa6f1e5fd24228fed1870e4f7a6ca8ea7cf
 2007	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Histoirenaturell00muls_0097.jpg/960px-Histoirenaturell00muls_0097.jpg	2026-12-09T15:46:50Z	188108	826e9dffec2b8861149a24486127b470d19120a852669eca58320aca8ed46c31
 530	rendition	https://ia800709.us.archive.org/BookReader/BookReaderImages.php?id=birdsAustraliav7Goul&itemPath=%2F29%2Fitems%2FbirdsAustraliav7Goul&server=ia800709.us.archive.org&page=n123_w960.jpg	2026-12-04T17:39:01Z	776212	dc231c416d186eb5013296929be081ad05e5c50507ef91bdc1f0f5eb1f38d339
+228	rendition	https://ia600108.us.archive.org/BookReader/BookReaderImages.php?id=illustrationsofo01jard&itemPath=%2F0%2Fitems%2Fillustrationsofo01jard&server=ia600108.us.archive.org&page=n208_w960.jpg	2026-12-12T11:21:20Z	136655	e95964eaaa59d809138ca0f266df8f8d650cf21f6d5c4868bad7630966fc5c1c
+-	book	https://archive.org/metadata/illustrationsofo01jard	2026-12-12T04:08:04Z	77975	6eff2e367ea1454f3fced523f9803c27132c5d06603238629fc2ef19d475343e
+-	species	https://species.wikimedia.org/wiki/Pipilo_maculatus	2026-12-12T17:37:25Z	86615	cca2db560b170318c12f0ac882319b5b0e421e5c17530f35ba0b05d4c69b410b
