@@ -3452,7 +3452,7 @@ must lie on neither the card nor a link to the species;
 the painted box must be inside the card's column and,
 with its English words,
 no more than 3,841 px²,
-half of the least the sign took while it lay on the card (8,683 px² at 1280x800, measured on the build before);
+half of the least the sign took while it lay on the card (7,683 px² at 1280x800, measured on the build before);
 the link must be 44px wide or more,
 44px high or more in the phone project and 24px in the desktop project,
 with letters of 11px or more and none of its words cut off.
