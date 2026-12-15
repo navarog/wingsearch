@@ -82,6 +82,21 @@ async function reads(page: Page): Promise<{ left: Read | null }> {
 
 const read = (page: Page) => page.evaluate(() => (window as unknown as Reader).readTheList())
 
+/** The page's next pass, in which it draws what was done to it: two frames, which that pass comes before. */
+const pass = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+
+/** The list rests: a pass of the page has changed nothing of what the test reads of it. */
+async function rests(page: Page) {
+  let before = JSON.stringify(await read(page))
+  await expect.poll(async () => {
+    await pass(page)
+    const now = JSON.stringify(await read(page))
+    const same = now === before
+    before = now
+    return same
+  }, 'the list is drawn as it stands: a pass of the page changes nothing of it').toBe(true)
+}
+
 /** The list is as `left` says: what it shows, where it stands, and nothing open over it. */
 async function asLeft(page: Page, left: Read, where: string) {
   await expect.poll(async () => view(await read(page)), `${where}: what the list shows`).toEqual(view(left))
@@ -120,7 +135,12 @@ async function searchedAndFiltered(page: Page) {
   // The field's own label lies over the empty field: a press lands on it and hands the field the keyboard.
   await group(page, 'bonus').locator('mat-form-field label').click()
   await page.keyboard.type('Fishery')
-  await page.locator('mat-option.bonus-card-option', { hasText: 'Fishery Manager' }).click()
+  // The list of suggestions takes a press once it is drawn with the one card left and that card is marked.
+  const suggestions = page.locator('mat-option.bonus-card-option')
+  await expect(suggestions).toHaveCount(1)
+  await expect(suggestions).toContainText('Fishery Manager')
+  await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
+  await suggestions.click()
   await expect(groupSays(page, 'bonus')).toContainText('Fishery Manager')
   await showList(page)
   await expect(setChips(page)).toHaveCount(4)
@@ -144,6 +164,8 @@ async function onThePuzzle(page: Page) {
  * click handed to the door by a script, which leaves the page where it stands.
  */
 async function leaveBy(page: Page, noted: { left: Read | null }, door: Locator, how: 'a pointer' | 'a script' = 'a pointer'): Promise<Read> {
+  // What is read at the press is the list as it is drawn, so the list has drawn what was done to it.
+  await rests(page)
   noted.left = null
   await page.evaluate(() => window.addEventListener('click', () => {
     const reader = window as unknown as Reader
@@ -163,12 +185,26 @@ async function backBy(page: Page, door: Locator) {
   await expect(page.locator('app-search')).toHaveCount(1)
 }
 
-/** Scrolls down the list as a visitor does, until at least `cards` cards are drawn. */
+/**
+ * Down the list until at least `cards` cards are drawn, and then to a place far down it where a
+ * list rests. The scrolls are a script's, each to the page's end, where the list takes its next
+ * cards: a wheel's scroll arrives after the wheel's event, and one that arrives late moves a page
+ * that the test has gone on with. The place is two windows' heights above the list's end, out of
+ * the reach in which the list takes cards, so the list takes none there, when it is left or when
+ * it comes back.
+ */
 async function scrollDownTo(page: Page, cards: number) {
   await expect(async () => {
-    await page.mouse.wheel(0, 700)
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
     expect(await tiles(page).count()).toBeGreaterThanOrEqual(cards)
   }).toPass({ intervals: [100] })
+  const y = await page.evaluate(() => {
+    const end = document.querySelector('app-display .list-edge').getBoundingClientRect().top + scrollY
+    const to = Math.round(end - 2 * innerHeight)
+    window.scrollTo(0, to)
+    return to
+  })
+  await expect.poll(() => page.evaluate(() => Math.round(scrollY)), 'the page far down the list').toBe(y)
 }
 
 test('by "Cards": a search typed and four filters pressed, to Birdle by its door and back, and the list is as it was left, with one entry more', async ({ page }) => {
@@ -471,6 +507,9 @@ test('typing goes on as a new step: a letter typed on the list that came back ad
   await page.keyboard.type('r')
   await expect(page).toHaveURL(/[?&]find=egr&/)
   expect(await page.evaluate(() => history.length), 'the next letter is the same step').toBe(entries + 1)
+  // The form writes a view into its field where the field's text has changed since the page's last
+  // pass: the list of the typed text is drawn before the step back.
+  await expect.poll(async () => (await read(page)).count, 'the list of the typed text is drawn').not.toBe(left.count)
   await page.goBack()
   await expect.poll(async () => view(await read(page)), 'Back from the typing').toEqual(view(left))
 })
@@ -509,6 +548,7 @@ test('the place: a list that was scrolled far and left from the band comes back 
   const ways = page.viewportSize().width < NAME_FROM ? [cardsDoor(page)] : [cardsDoor(page), home(page)]
   for (const way of ways) {
     // A press at the door's middle where it stands, which moves nothing.
+    await rests(page)
     noted.left = null
     await page.evaluate(() => window.addEventListener('click', () => {
       const reader = window as unknown as Reader
@@ -518,7 +558,7 @@ test('the place: a list that was scrolled far and left from the band comes back 
     if (isMobile) await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2)
     else await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
     await onThePuzzle(page)
-    expect(await page.evaluate(() => scrollY), 'Birdle\'s page opens at its top').toBe(0)
+    await expect.poll(() => page.evaluate(() => scrollY), 'Birdle\'s page opens at its top').toBe(0)
     const left = noted.left
     expect(left.y, 'where the list stood when it was left').toBe(24)
     expect(left.drawn, 'cards drawn when the list was left').toBeGreaterThanOrEqual(3 * firstPage(page))
@@ -540,7 +580,7 @@ test('the place, far down: a list that is left from far down the page, by a clic
   expect(left.drawn, 'cards drawn when the list was left').toBeGreaterThanOrEqual(3 * firstPage(page))
   expect(left.cards, 'a card of a later page stands first in the window').not.toContain(left.first)
   expect(left.y, 'how far down the list was left').toBeGreaterThan(1000)
-  expect(await page.evaluate(() => scrollY), 'Birdle\'s page opens at its top').toBe(0)
+  await expect.poll(() => page.evaluate(() => scrollY), 'Birdle\'s page opens at its top').toBe(0)
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'after "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
@@ -572,6 +612,8 @@ test('the filters come back shown or hidden as they were left, and the place hol
   // Left the other way than a list that is drawn anew has them at this size.
   await filtersButton(page).click()
   await expect(filtersButton(page)).toHaveAttribute('aria-expanded', String(!opens))
+  // Hidden in a wide window, six cards stand in a row and the list makes its last row whole.
+  if (opens) await expect(tiles(page)).toHaveCount(Math.ceil(firstPage(page) / 6) * 6)
   let left = await leaveBy(page, noted, birdleDoor(page))
   expect(left.shown, 'the filters when the list was left').toBe(!opens)
   await backBy(page, cardsDoor(page))
