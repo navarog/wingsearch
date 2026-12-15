@@ -27,7 +27,10 @@ import {
   NOTE_TWO_YEARS_ON_PAGE, NOTE_YEAR_OF_THE_WORK, NOTE_YEAR_OF_THE_WORK_GROUND,
   NOTE_MAKER_LETTERED_NOT_NAMED, NOTE_NAME_TIE_OTHER_FILE, NOTE_NAME_TIE_PAGE_NAME, NOTE_NAME_TIE_PAGE_NAME_CATEGORIES,
   NOTE_RACE_NOT_TOLD,
-  NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
+  NOTE_NAME_TIE_BOOK_OTHER_FILE, NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED,
+  NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED,
+  NOTE_AGE_FROM_PLUMAGE, NOTE_NAME_WORD_UNSURE, NOTE_NAME_TIE_OTHER_BOOK,
+  NOTE_NAME_TIE_BOOK, NOTE_NAME_TIE_CATEGORY, NOTE_NAME_TIE_LIST, NOTE_NAME_TIE_LIST_SPELLED, NOTE_NAME_TIE_PAGE, NOTE_NAME_TIE_UNLETTERED,
   PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
   SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, groundInEnglish, groundLine,
   licenceInEnglish, licenceKey, licenceName, licenceWords,
@@ -47,6 +50,36 @@ const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Com
 // pack has no picture of it.
 const BARE: BirdCard = { ...initialState.birdCards.find(isBirdCard), id: 900001, 'Common name': 'A bird that no pack has' }
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
+// What a plate stands on (answered on 14 December 2026): a ground, or, where its record claims none, the licence
+// its scan or picture is under. The plates of a file of credits that stand on nothing, by their birds: no ground,
+// and no licence with its name, its version and the address of its text.
+const birdOf = (id: string): string => initialState.birdCards.find(found => String(found.id) === id)['Common name']
+const standsOnNothing = (file: PlateCredits): string[] => Object.keys(file)
+  .filter(id => !file[id].ground && !(file[id].licence?.name && file[id].licence?.version && file[id].licence?.url))
+  .map(birdOf)
+// And what a credit that is drawn, under a plate or in a row of the list of credits, says its plate stands on,
+// held to the plate's record: the ground's own line where the record claims a ground, and where it claims none
+// the licence's line, with the licence's name as the link to its text, and no line of a ground.
+const standingFaults = (drawn: Element, credit: PlateCredit): string[] => {
+  const said = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+  const grounds = Array.from(drawn.querySelectorAll('.ground')).map(said).filter(line => line.startsWith('Public domain: '))
+  const link = drawn.querySelector<HTMLAnchorElement>('.licence a:not(.offered)')
+  if (!credit.ground && !credit.licence) return ['its record has neither a ground nor a licence']
+  const faults: string[] = []
+  if (credit.ground) {
+    if (!grounds.length) faults.push('it states no ground')
+    else if (grounds.length > 1 || grounds[0] !== groundLine(credit, words => words)) {
+      faults.push('it states another ground than its record\'s')
+    }
+  } else {
+    if (grounds.length) faults.push('it states a ground that its record does not claim')
+    if (!link) faults.push('it names no licence')
+    else if (said(link) !== licenceName(credit.licence) || link.getAttribute('href') !== credit.licence.url) {
+      faults.push('it does not name the licence of its record with the link to its text')
+    }
+  }
+  return faults
+}
 // The line of a plate whose scan is under a licence that asks for credit, as both places print it.
 const LICENSED_LINE = 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.'
 // The key of that line in the translators' sheet: a scan, without a title.
@@ -205,9 +238,22 @@ describe('historical plates', () => {
       expect(groundInEnglish({ ...plate, ground: undefined }, english, () => true)).toBeFalse()
     })
 
-    it('has words for every ground the manifest uses', () => {
-      const used = new Set(Object.values(credits).map(credit => credit.ground))
+    // A plate stands on a ground or, where its record claims none, on a licence (answered on 14 December 2026).
+    // Every ground the manifest uses has its words, each beginning as a ground's line begins, and a credit that
+    // claims no ground names a licence, with its version and the address of its text.
+    it('has words for every ground the manifest uses, and a licence in every credit that claims no ground', () => {
+      const used = new Set(Object.values(credits).filter(credit => credit.ground).map(credit => credit.ground))
+      expect(used.size).toBeGreaterThan(0)
       expect([...used].filter(ground => !GROUND_TEXT[ground])).toEqual([])
+      expect(Object.values(GROUND_TEXT).filter(words => !words.startsWith('Public domain: '))).toEqual([])
+      expect(standsOnNothing(credits)).toEqual([])
+      // The look on made-up credits: one on a ground, one on a licence alone, and two that stand on nothing.
+      const robin = card('American Robin')
+      expect(standsOnNothing({ [robin.id]: DIED_BY_1955 })).toEqual([])
+      expect(standsOnNothing({ [robin.id]: SHARED_ALIKE })).toEqual([])
+      expect(standsOnNothing({ [robin.id]: { ...SHARED_ALIKE, licence: undefined } })).toEqual(['American Robin'])
+      const noAddress: PlateCredit = { ...SHARED_ALIKE, licence: { ...SHARED_ALIKE.licence, url: '' } }
+      expect(standsOnNothing({ [robin.id]: noAddress })).toEqual(['American Robin'])
     })
 
     // The line that names who made the scan is a sentence around a link, so it is handed out in the
@@ -913,6 +959,202 @@ describe('historical plates', () => {
         })
       })
 
+      // The kind of 14 December 2026 for a leaf of a book: an older name that only the page of another file ties.
+      describe('an older name on a print from a book that the page of another file ties', () => {
+        const alike: PlateNote = { kind: 'name-tie-book-other-file', name: 'Wilsons Bittern', book: 'Ardea minor' }
+        const spelled: PlateNote = {
+          kind: 'name-tie-book-other-file', name: 'Havells Tern', book: 'Sterna Havelli', older: 'Sterna havellii',
+        }
+        const told = {
+          alike: 'The plate letters this bird Wilsons Bittern, and its own book names it Ardea minor. The page of another file of '
+            + 'Wikimedia Commons, which volunteers write, gives that name as an older name of the bird it names by this card\'s '
+            + 'scientific name; the tie rests on that one page.',
+          spelled: 'The plate letters this bird Havells Tern, and its own book names it Sterna Havelli. The page of another file of '
+            + 'Wikimedia Commons, which volunteers write, gives Sterna havellii, which differs from the book\'s name by one letter at '
+            + 'its end, as an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.',
+        }
+
+        it('says the lettered name, the name the book gives, and that one other page ties it', () => {
+          expect(groundFacts(noted(alike), english)).toEqual([told.alike])
+          // It does not say that the two files show one plate, or that the print's own name was found in a list.
+          expect(told.alike).not.toMatch(/same plate|one plate|same print|list/)
+        })
+
+        it('gives both spellings where the page spells the book\'s name with one letter more or less', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          expect(told.spelled).not.toMatch(/same plate|one plate|same print|list/)
+        })
+
+        it('puts the names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', alike))
+            .toEqual(['Das Buch nennt ihn Ardea minor, die Tafel Wilsons Bittern.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Die Tafel nennt ihn {name}.', alike)).toEqual([told.alike])
+          // Each wording is a row of its own, and the second has three places.
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name}.', spelled))
+            .toEqual(['Seite: Sterna havellii; Buch: Sterna Havelli; Tafel: Havells Tern.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Buch: {book}; Tafel: {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {name} und {name}.', spelled))
+            .toEqual([told.spelled])
+        })
+      })
+
+      // The same kind's second form: a leaf that letters no name of a bird, only its number.
+      describe('a leaf that letters only its number, whose bird the page of another file ties', () => {
+        const numbered: PlateNote = { kind: 'name-tie-book-other-file', number: 'Plate XXXV', book: 'Sialia arctica' }
+        const spelled: PlateNote = {
+          kind: 'name-tie-book-other-file', number: 'Plate IV', book: 'Sterna Havelli', older: 'Sterna havellii',
+        }
+        const told = {
+          numbered: 'The plate letters no name of a bird, only its number, Plate XXXV. The text of its own book names the bird of '
+            + 'that plate Sialia arctica. The page of another file of Wikimedia Commons, which volunteers write, gives that name as '
+            + 'an older name of the bird it names by this card\'s scientific name; the tie rests on that one page.',
+          spelled: 'The plate letters no name of a bird, only its number, Plate IV. The text of its own book names the bird of '
+            + 'that plate Sterna Havelli. The page of another file of Wikimedia Commons, which volunteers write, gives Sterna '
+            + 'havellii, which differs from the book\'s name by one letter at its end, as an older name of the bird it names by '
+            + 'this card\'s scientific name; the tie rests on that one page.',
+        }
+
+        it('says that the plate letters no name, its number, the name its book gives, and that one other page ties it', () => {
+          expect(groundFacts(noted(numbered), english)).toEqual([told.numbered])
+          // It calls the number no name, and says neither that the two files show one plate nor anything of a list.
+          expect(told.numbered).not.toMatch(/letters this bird|same plate|one plate|same print|list/)
+        })
+
+        it('gives both spellings where the page spells the book\'s name with one letter more or less', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          expect(told.spelled).not.toMatch(/letters this bird|same plate|one plate|same print|list/)
+        })
+
+        it('puts the number and the names where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Das Buch nennt ihn {book}, die Tafel hat nur {number}.', numbered))
+            .toEqual(['Das Buch nennt ihn Sialia arctica, die Tafel hat nur Plate XXXV.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Die Tafel hat nur {number}.', numbered)).toEqual([told.numbered])
+          // The first form's rows are not this form's, and each of its two wordings is a row of its own.
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE, 'Das Buch nennt ihn {book}, die Tafel {name}.', numbered)).toEqual([told.numbered])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER, 'Das Buch nennt ihn {book}, die Tafel hat nur {number}.', spelled))
+            .toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, 'Seite: {older}; Buch: {book}; Tafel: {number}.', spelled))
+            .toEqual(['Seite: Sterna havellii; Buch: Sterna Havelli; Tafel: Plate IV.'])
+          expect(into(NOTE_NAME_TIE_BOOK_OTHER_FILE_NUMBER_SPELLED, 'Buch: {book}; Tafel: {number}.', spelled)).toEqual([told.spelled])
+        })
+      })
+
+      // A list that spells the name with one letter more or less at its end than the plate letters it (answered on
+      // 13 December 2026): the note gives the list's spelling, and the sentence gives both.
+      describe('a name that a list of names spells with one letter more or less at its end', () => {
+        const alike: PlateNote = { kind: 'name-tie-list', name: 'Ardea minor' }
+        const spelled: PlateNote = { kind: 'name-tie-list', name: 'Scops Kennicotti', listed: 'Scops kennicottii' }
+        const told = {
+          alike: 'The plate letters this bird Ardea minor, a name that Wikispecies, which volunteers write, lists for this card\'s bird.',
+          spelled: 'The plate letters this bird Scops Kennicotti, and Wikispecies, which volunteers write, lists for this card\'s '
+            + 'bird the name Scops kennicottii, which differs from the plate\'s by one letter at its end.',
+        }
+
+        it('says the lettered name alone where the list has it letter for letter', () => {
+          expect(groundFacts(noted(alike), english)).toEqual([told.alike])
+        })
+
+        it('gives both spellings and says that they differ by one letter at the end', () => {
+          expect(groundFacts(noted(spelled), english)).toEqual([told.spelled])
+          // It does not say that the list has the name the plate letters.
+          expect(told.spelled).not.toMatch(/a name that Wikispecies/)
+        })
+
+        it('puts the two spellings where a language wants them, and does not use a translation that has lost one', () => {
+          const into = (text: string, translated: string, note: PlateNote) =>
+            groundFacts(noted(note), words => words === text ? translated : words)
+
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}, die Tafel schreibt {name}.', spelled))
+            .toEqual(['Wikispecies führt Scops kennicottii, die Tafel schreibt Scops Kennicotti.'])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Die Tafel schreibt {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}.', spelled)).toEqual([told.spelled])
+          // Each wording is a row of its own: a translation of the first is not said for a note with the list's spelling.
+          expect(into(NOTE_NAME_TIE_LIST, 'Wikispecies führt {name}.', spelled)).toEqual([told.spelled])
+          expect(into(NOTE_NAME_TIE_LIST_SPELLED, 'Wikispecies führt {listed}, die Tafel schreibt {name}.', alike)).toEqual([told.alike])
+        })
+      })
+
+      // The kind for a bird's age that nothing but its plumage tells (answered on 12 December 2026).
+      describe('a bird\'s age that rests on its plumage alone', () => {
+        const young: PlateNote = { kind: 'age-from-plumage', age: 'young' }
+        const told = 'The plate shows a young bird, which was read from its plumage because neither the plate nor its page says so.'
+
+        it('says that the plate shows a young bird, and that this was read from its plumage', () => {
+          expect(groundFacts(noted(young), english)).toEqual([told])
+          // It names no book and no feature of the plumage.
+          expect(told).not.toMatch(/book|band|wing|tail|adult/)
+        })
+
+        it('is said in a language\'s own words where the language has them', () => {
+          const german = 'Die Tafel zeigt einen Jungvogel, was an seinem Gefieder abgelesen wurde.'
+          expect(groundFacts(noted(young), words => words === NOTE_AGE_FROM_PLUMAGE ? german : words)).toEqual([german])
+        })
+
+        it('stands with the other notes of the credit, in the credit\'s order', () => {
+          const tied: PlateNote = { kind: 'name-tie-page', name: 'Aquilla bifasciata' }
+          expect(groundFacts(noted(tied, young), english)).toEqual([
+            'The plate letters this bird Aquilla bifasciata, and the page of this plate gives it this card\'s scientific name.', told,
+          ])
+        })
+      })
+
+      // The kind for a lettered name of which one word was not read for certain (answered on 14 December 2026).
+      describe('a lettered name of which one word was not read for certain', () => {
+        const unsure: PlateNote = { kind: 'name-word-unsure', word: 'Psophodes' }
+        const told = 'The plate letters this bird Psophodes and a second word, which could not be read for certain and is not the '
+          + 'second word of this card\'s scientific name; the page of this plate gives it this card\'s scientific name.'
+
+        it('gives the word that was read and says that a second word stands there, which it does not give', () => {
+          expect(groundFacts(noted(unsure), english)).toEqual([told])
+          // The sentence has one place, for the word that was read, and no place for another word.
+          expect(NOTE_NAME_WORD_UNSURE.match(/\{\w+\}/g)).toEqual(['{word}'])
+        })
+
+        it('puts the word where a language\'s own sentence has its place', () => {
+          const german = 'Unter dem Vogel steht {word} und ein zweites Wort, das nicht sicher gelesen wurde.'
+          expect(groundFacts(noted(unsure), words => words === NOTE_NAME_WORD_UNSURE ? german : words))
+            .toEqual(['Unter dem Vogel steht Psophodes und ein zweites Wort, das nicht sicher gelesen wurde.'])
+        })
+
+        it('is the English sentence where a translation has lost the place of the word', () => {
+          const lost = 'Unter dem Vogel stehen zwei Wörter.'
+          expect(groundFacts(noted(unsure), words => words === NOTE_NAME_WORD_UNSURE ? lost : words)).toEqual([told])
+        })
+      })
+
+      // The kind for a name that a second book ties (answered on 14 December 2026).
+      describe('a lettered name that a second book ties', () => {
+        const tied: PlateNote = { kind: 'name-tie-other-book', name: 'Myzantha garrula', older: 'Gracula melanocephala' }
+        const told = 'The plate letters this bird Myzantha garrula. A second book lists this plate under that name, beside the name '
+          + 'Gracula melanocephala, whose second word is the second word of this card\'s scientific name. '
+          + 'This card\'s scientific name as it is written today stands in neither book.'
+
+        it('gives the lettered name and the name of the second book, and says that the card\'s name stands in neither book', () => {
+          expect(groundFacts(noted(tied), english)).toEqual([told])
+          expect(NOTE_NAME_TIE_OTHER_BOOK.match(/\{\w+\}/g)).toEqual(['{name}', '{older}'])
+          // It does not say that the older name is the card's bird, or that a list of names has the lettered one.
+          expect(told).not.toMatch(/older name of|Wikispecies|list of names/)
+        })
+
+        it('puts both names where a language\'s own sentence has their places', () => {
+          const german = 'Ein zweites Buch führt diese Tafel als {name} auf, neben {older}.'
+          expect(groundFacts(noted(tied), words => words === NOTE_NAME_TIE_OTHER_BOOK ? german : words))
+            .toEqual(['Ein zweites Buch führt diese Tafel als Myzantha garrula auf, neben Gracula melanocephala.'])
+        })
+
+        it('is the English sentence where a translation has lost one of the two places', () => {
+          const lost = 'Ein zweites Buch führt diese Tafel als {name} auf.'
+          expect(groundFacts(noted(tied), words => words === NOTE_NAME_TIE_OTHER_BOOK ? lost : words)).toEqual([told])
+        })
+      })
+
       it('says every note, after everything else and in the credit\'s order', () => {
         expect(groundFacts({ ...noted(cut, another), rights: 'none', printedName: 'Pipra aureola' }, english)).toEqual([
           'The source states no rights in its record of the book.', 'The plate names this bird Pipra aureola.', says.cut, says.another,
@@ -1110,7 +1352,8 @@ describe('historical plates', () => {
         const known = ['another-bird', 'scan-cuts-figure', 'sex-from-plumage', 'sex-not-told', 'maker-unsure', 'maker-line-unread',
           'year-not-known', 'name-tie-list', 'name-tie-page', 'name-tie-category', 'name-tie-book', 'name-tie-unlettered', 'name-tie-older',
           'maker-not-lettered', 'picture-of-a-painting', 'year-of-the-work', 'two-years-on-page',
-          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told']
+          'name-tie-page-name', 'name-tie-other-file', 'maker-lettered-not-named', 'race-not-told',
+          'name-tie-book-other-file', 'age-from-plumage', 'name-word-unsure', 'name-tie-other-book']
         expect(kinds.filter(kind => !known.includes(kind))).withContext(id).toEqual([])
         const without = groundFacts({ ...credits[id], notes: undefined }, english)
         expect(groundFacts(credits[id], english).length - without.length).withContext(id)
@@ -1371,8 +1614,8 @@ describe('historical plates', () => {
       expect(text(el.querySelector('figcaption'))).not.toMatch(/Licence|Adapted|CC BY/)
     })
 
-    // No plate of the pack rests on a licence alone, or is under a ShareAlike licence, so this one
-    // is made up. It has no ground, and nothing is printed in a ground's place.
+    // A made-up plate that rests on a licence alone, under a ShareAlike licence, so that the spec holds
+    // whatever the pack has. It has no ground, and nothing is printed in a ground's place.
     it('credits a plate that rests on a licence alone, and names the licence its picture is offered under', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: SHARED_ALIKE } }, false)
@@ -1389,6 +1632,37 @@ describe('historical plates', () => {
       expect(links.map(text)).toEqual(['CC BY-SA 4.0', 'CC BY-SA 4.0'])
       expect(links.map(link => link.href)).toEqual([BY_SA_4.url, BY_SA_4.url])
       expect(links.map(link => link.className)).toEqual(['', 'offered'])
+    })
+
+    // The credit under a plate says what the plate stands on (answered on 14 December 2026): the ground's own
+    // line, or, for a plate whose record claims no ground, the licence, its name the link to its text, and no
+    // line of a ground. Held under every plate of the manifest that claims no ground, and tried on made-up plates.
+    it('names, under every plate that claims no ground, the licence it stands on, with the link to its text', () => {
+      for (const id of Object.keys(credits).filter(key => !credits[key].ground)) {
+        const bird = initialState.birdCards.find(found => String(found.id) === id)
+        expect(standingFaults(show(bird, PlatesFile, false).querySelector('figcaption'), credits[id]))
+          .withContext(bird['Common name']).toEqual([])
+        TestBed.resetTestingModule()
+      }
+      const robin = card('American Robin')
+      const under = (drawn: PlateCredit, record: PlateCredit): string[] => {
+        const faults = standingFaults(show(robin, { plates: { [robin.id]: drawn } }, false).querySelector('figcaption'), record)
+        TestBed.resetTestingModule()
+        return faults
+      }
+      expect(under(SHARED_ALIKE, SHARED_ALIKE)).toEqual([])
+      expect(under(DIED_BY_1955, DIED_BY_1955)).toEqual([])
+      expect(under(SPEAKS_AS_HOLDER, SPEAKS_AS_HOLDER)).toEqual([])
+      // A credit that names no licence under a plate whose record rests on one alone, and one that names another
+      // licence beside a ground that the record does not claim.
+      expect(under({ ...SHARED_ALIKE, licence: undefined }, SHARED_ALIKE)).toEqual(['it names no licence'])
+      expect(under(SPEAKS_AS_HOLDER, SHARED_ALIKE)).toEqual([
+        'it states a ground that its record does not claim',
+        'it does not name the licence of its record with the link to its text',
+      ])
+      // A credit that states no ground under a plate whose record claims one, and a record with neither.
+      expect(under(SHARED_ALIKE, SPEAKS_AS_HOLDER)).toEqual(['it states no ground'])
+      expect(under(DIED_BY_1955, { ...SHARED_ALIKE, licence: undefined })).toEqual(['its record has neither a ground nor a licence'])
     })
 
     // A person's own picture under an older ShareAlike version, edited after the cut: who made it, its title,
@@ -2083,8 +2357,8 @@ describe('historical plates', () => {
     // A licensed row, as a file of credits gives it and as the list draws it: its bird, the licence's line in the
     // words of the credit under the plate, the links of that line, each with its licence's own name and address,
     // and how many other links the row has, which is the one to the scan's page. A licensed row has one link to
-    // its licence's text, and a row whose picture is offered under another version than its scan's has one more,
-    // to the text of that version.
+    // its licence's text, and a row whose credit names the licence its picture is offered under has one more,
+    // to the text of that licence: another version than its scan's, or the very licence its scan is under.
     interface LicensedRow { bird: string, line: string, links: { name: string, address: string }[], others: number }
     const owedRows = (file: PlateCredits): LicensedRow[] => Object.keys(file).filter(id => file[id].licence).map(id => {
       const { licence } = file[id]
@@ -2218,10 +2492,58 @@ describe('historical plates', () => {
       expect(links.map(link => link.href)).toEqual([SPEAKS_AS_HOLDER.page, BY_SA_3_TEXT, BY_SA_4.url])
     })
 
-    it('states a ground for every plate', () => {
-      const grounds = rows(open()).map(row => text(row.querySelector('.ground')))
+    // What each row says its plate stands on (answered on 14 December 2026), held to a file of credits: the
+    // ground's own line, or, for a plate whose record claims no ground, the licence's line with the link to the
+    // licence's text, and then no line of a ground. A record with neither stands on nothing, and so does its row.
+    const rowFaults = (all: HTMLElement[], file: PlateCredits): string[] => {
+      const rowOf = new Map(all.map(row => [text(row.querySelector('.bird')), row]))
+      return Object.keys(file).flatMap(id => {
+        const row = rowOf.get(birdOf(id))
+        return (row ? standingFaults(row, file[id]) : ['the list has no row for it']).map(fault => `${birdOf(id)}: ${fault}`)
+      })
+    }
 
-      expect(grounds.filter(ground => !ground.startsWith('Public domain: '))).toEqual([])
+    it('states for every plate what it stands on: its ground, or, where its record claims none, its licence', () => {
+      const all = rows(open())
+
+      expect(rowFaults(all, credits)).toEqual([])
+      // A row whose record claims a ground begins its lines about the ground with that ground, and no other row does.
+      const grounded = Object.values(credits).filter(credit => credit.ground).length
+      expect(grounded).toBeGreaterThan(0)
+      const first = all.map(row => row.querySelector('.ground')).filter(line => line && text(line).startsWith('Public domain: '))
+      expect(first.length).toBe(grounded)
+    })
+
+    // The same look on two made-up rows, one on a licence alone and one on a ground with a licence beside it, and
+    // then with one fault each: the rows as they are drawn, held to a file of credits that says something else.
+    it('finds a row with neither a ground nor a licence, a row without its ground and a row without its licence', () => {
+      const robin = card('American Robin')
+      const crow = card('American Crow')
+      const file: PlateCredits = { [robin.id]: SHARED_ALIKE, [crow.id]: SPEAKS_AS_HOLDER }
+      const drawn = rows(open({}, { plates: file }))
+
+      expect(rowFaults(drawn, file)).toEqual([])
+      // The robin's record has neither a ground nor a licence.
+      const nothing: PlateCredits = { ...file, [robin.id]: { ...SHARED_ALIKE, licence: undefined } }
+      expect(rowFaults(drawn, nothing)).toEqual(['American Robin: its record has neither a ground nor a licence'])
+      // The robin's record claims a ground, and its row states none.
+      const grounded: PlateCredits = { ...file, [robin.id]: { ...SHARED_ALIKE, ground: 'artist', last: 'Ann Example', died: 1890 } }
+      expect(rowFaults(drawn, grounded)).toEqual(['American Robin: it states no ground'])
+      // The crow's record claims no ground and rests on its licence alone, and its row states a ground;
+      // and the crow's record claims another ground than its row states.
+      const alone: PlateCredits = { ...file, [crow.id]: { ...SPEAKS_AS_HOLDER, ground: undefined } }
+      expect(rowFaults(drawn, alone)).toEqual(['American Crow: it states a ground that its record does not claim'])
+      const other: PlateCredits = { ...file, [crow.id]: { ...SPEAKS_AS_HOLDER, ground: 'before-1870' } }
+      expect(rowFaults(drawn, other)).toEqual(['American Crow: it states another ground than its record\'s'])
+      // The robin's record rests on another licence than its row names.
+      const by3 = { ...SHARED_ALIKE.licence, version: '3.0', url: BY_SA_3_TEXT }
+      expect(rowFaults(drawn, { ...file, [robin.id]: { ...SHARED_ALIKE, licence: by3 } }))
+        .toEqual(['American Robin: it does not name the licence of its record with the link to its text'])
+      // A row that is not there, and a row that names no licence, held to a record that rests on one alone.
+      expect(rowFaults(drawn.slice(0, 0), { [crow.id]: SPEAKS_AS_HOLDER })).toEqual(['American Crow: the list has no row for it'])
+      TestBed.resetTestingModule()
+      const bare = rows(open({}, { plates: { [robin.id]: { ...SHARED_ALIKE, licence: undefined } } }))
+      expect(rowFaults(bare, { [robin.id]: SHARED_ALIKE })).toEqual(['American Robin: it names no licence'])
     })
 
     // The second place a licence is credited, in the words of the first: the licence's name as the
@@ -2249,7 +2571,7 @@ describe('historical plates', () => {
       expect(licensed).toBeGreaterThan(0)
       expect(all.filter(found => found.querySelector('.licence')).length).toBe(licensed)
       // By kinds, as the manifest holds them: one link to the licence's text in such a row, beside the one to the
-      // scan's page, and one more in a row whose picture is offered under another version than its scan's. Each
+      // scan's page, and one more in a row whose credit names the licence its picture is offered under. Each
       // link has its licence's own name and address, in the line that the credit under the plate has.
       expect(linkFaults(drawnRows(all), owedRows(credits))).toEqual([])
       expect(byBird(drawnRows(all))).toEqual(byBird(owedRows(credits)))

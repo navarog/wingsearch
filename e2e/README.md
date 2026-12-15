@@ -2891,6 +2891,11 @@ and has a row for every plate in the manifest,
 with its artist,
 who its scan comes from where the credit names one,
 its source and the link to its scan,
+what its plate stands on,
+which is its ground where the build's file of credits gives it one,
+and otherwise the licence of its credit,
+named by the link to that licence's text,
+with no line of a ground,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
@@ -2909,7 +2914,7 @@ the page's plate,
 the link to the scan's page and "Plate credits" under it,
 the list of credits that button opens with the links to the scans' pages in its first two rows,
 as many links to a licence's text as the build's file of credits gives the list,
-one for every credit with a licence and one more for every such credit whose picture is offered under another version than its scan's,
+one for every credit with a licence and one more for every such credit that names the licence its picture is offered under,
 its first link to a licence's text and Close,
 and the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit.
 The cards are walked with the filters as a visit begins: closed where they would stand in the list's place, and left open beside the list.
@@ -2981,8 +2986,9 @@ in a browser profile of its own where every address of another host is answered 
 nothing leaves the site before the link is pressed,
 each press opens the licence's address in a new tab that cannot reach the page it came from,
 and no request reaches Creative Commons.
-No plate of the pack is under a ShareAlike licence or rests on a licence alone,
-so the tests of those credits serve made-up ones ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on each record).
+Two plates of the pack are under a ShareAlike licence and one of them rests on its licence alone,
+and the tests of those credits serve made-up ones all the same,
+so that they hold whatever the pack has ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on each record).
 One serves a museum's scan that rests on its licence alone:
 its credit and its row name no ground,
 and name the licence the adapted picture is offered under,
