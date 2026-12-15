@@ -867,6 +867,8 @@ describe('DisplayComponent, the place of the list across the daily puzzle', () =
     // The spec's page is as long as a list of many cards: long enough to stand 900px down.
     tall = document.body.appendChild(document.createElement('div'))
     tall.style.height = `${window.innerHeight + 3000}px`
+    // The specs' own page stands at its top, wherever a spec before these left it.
+    window.scrollTo(0, 0)
     scrolled = spyOn(window, 'scrollTo')
   })
 
