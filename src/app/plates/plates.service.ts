@@ -69,7 +69,9 @@ export interface PlateLicence {
  * Three kinds came on 13 December 2026. `sex-not-told`: the sheet letters a male and a female, and
  * nothing that was read says which of the two the picture shows. `maker-line-unread`: the print
  * has a line where such a print names its maker, of which nothing could be read, so the credit
- * names whom the page names, and `role` is what the page says that one is. `name-tie-older`: the
+ * names whom the page names, and `role` is what the page says that one is; in the kind's second
+ * form (answered on 14 December 2026) the line is the engraver's or the lithographer's, beside a
+ * line that was read and names who drew the plate, and `craft` says whose it is. `name-tie-older`: the
  * print letters a name that is in no list that was read (the credit gives it as `printedName`);
  * the plate's own page gives it an older name, `older`, which Wikispecies lists for the card's
  * bird; and `another` is there where Wikispecies says that the older name was also used for
@@ -83,7 +85,9 @@ export interface PlateLicence {
  * Two more of that day are for a year that is not shown to be the plate's own.
  * `year-of-the-work`: the date in the credit is that of the volume, of the edition or of the
  * whole work the plate is from, which `of` names, and the plate's own year was read nowhere;
- * `rests` is there where the plate's public-domain ground rests on that date.
+ * `rests` is there where the plate's public-domain ground rests on that date, and `lettered`
+ * where the plate letters a year of its own which two readings do not give alike: the sentence
+ * then says that, in the place of "was not read".
  * `two-years-on-page`: the plate's page gives a second year, `other`, beside the one the credit
  * shows, and nothing that was read says which of the two is the plate's.
  * And two are for a name that one other page ties, where the plate's own page does not give this
@@ -96,7 +100,9 @@ export interface PlateLicence {
  * and whom the credit does not name, because no page that was read names that one; `did` is what
  * the line's word says that one did.
  * `race-not-told`: this card's bird is a race, the print letters the species alone, `name`, and
- * nothing that was read says which race the painted bird is.
+ * nothing that was read says which race the painted bird is; in the kind's second form (answered
+ * on 14 December 2026) the print letters the species under an older name, `older`, which
+ * Wikispecies lists for the species.
  * `name-tie-book-other-file` (answered on 14 December 2026) is for a leaf of a book: the print
  * letters `name`, which is no name of this card; its own book names the bird `book`; and the page
  * of one other file of Wikimedia Commons gives the book's name as an older name of the bird it
@@ -104,6 +110,33 @@ export interface PlateLicence {
  * with one letter more or less at its end, and is the page's spelling. In the kind's second form
  * the print letters no name of a bird, only its number: the note has `number`, the number in the
  * print's own words, and no `name`.
+ * `name-tie-pieces` (answered on 14 December 2026) is for a file whose own page names no bird: the
+ * title under the picture spells this card's scientific name, and two readings doubt some of its
+ * letters. `pieces` are the pieces that both readings give letter for letter, in their order,
+ * with ` … ` where a doubted letter stands, and `source` is what the page of one other file of
+ * Wikimedia Commons, which gives the name in full, gives as its own source.
+ * `maker-from-other-file` (answered on 14 December 2026) is for a file whose own page names no
+ * artist and whose maker's line could not be read: the credit's artist and the year of that
+ * artist's death are from the page of one other file of Wikimedia Commons, and `source` is what
+ * that page gives as its own source.
+ * `name-tie-book-list` (answered on 14 December 2026) is for a leaf of a book whose name is tied in
+ * two steps: `name` is the name the plate letters, and `earlier` the earlier name that the plate's
+ * own book gives the bird, which Wikispecies lists for the card's bird.
+ * `maker-years-by-name` (answered on 14 December 2026) is for a print that letters its maker in a
+ * short form, where the years in the credit are those of a person's page that lists that form as
+ * another name: `name` is the lettered name and `did` what the line's word says that one did.
+ * `drawer-not-lettered` (answered on 14 December 2026) is for a print that letters who put it on
+ * stone or engraved it, and nobody as having drawn it: `did` is what the line's word says that
+ * one did, and `coloured` is there where quoted words say that the print was coloured.
+ * `name-tie-inferred` (answered on 14 December 2026) is for a file whose page ties the lettered
+ * name, `name`, to the card's bird by a category and by structured data that says of itself that
+ * it was inferred; `another` is another bird that the same data names under the lettered name.
+ * `initials-not-read` (answered on 14 December 2026) is for a print that bears small initials which
+ * two readings do not give alike: `where` says in plain words where on the print they stand, and
+ * no letter of them is given.
+ * `name-tie-other-file-category` (answered on 15 December 2026) is for a leaf of a book that letters
+ * an English name, `name`, and no scientific name: one category of the page that Wikimedia Commons
+ * has for a picture of the same leaf ties it to the card's bird, and nothing in print that was read.
  */
 export type PlateNote =
   | { kind: 'another-bird', bird: string }
@@ -111,7 +144,7 @@ export type PlateNote =
   | { kind: 'sex-from-plumage' }
   | { kind: 'sex-not-told' }
   | { kind: 'maker-unsure', role: string }
-  | { kind: 'maker-line-unread', role: string }
+  | { kind: 'maker-line-unread', role?: string, craft?: string }
   | { kind: 'year-not-known' }
   | { kind: 'name-tie-list', name: string, listed?: string }
   | { kind: 'name-tie-page', name: string }
@@ -121,16 +154,24 @@ export type PlateNote =
   | { kind: 'name-tie-older', older: string, another?: string }
   | { kind: 'maker-not-lettered', role?: string }
   | { kind: 'picture-of-a-painting' }
-  | { kind: 'year-of-the-work', of: string, rests?: boolean }
+  | { kind: 'year-of-the-work', of: string, rests?: boolean, lettered?: boolean }
   | { kind: 'two-years-on-page', other: string }
   | { kind: 'name-tie-page-name', name: string, by: 'wikispecies' | 'categories' }
   | { kind: 'name-tie-other-file', name: string, gives: string[] }
   | { kind: 'maker-lettered-not-named', line: string, did: string }
-  | { kind: 'race-not-told', name: string }
+  | { kind: 'race-not-told', name: string, older?: string }
   | { kind: 'name-tie-book-other-file', book: string, older?: string } & ({ name: string } | { number: string })
   | { kind: 'age-from-plumage', age: 'young' }
   | { kind: 'name-word-unsure', word: string }
   | { kind: 'name-tie-other-book', name: string, older: string }
+  | { kind: 'name-tie-pieces', pieces: string, source: string }
+  | { kind: 'maker-from-other-file', source: string }
+  | { kind: 'name-tie-book-list', name: string, earlier: string }
+  | { kind: 'maker-years-by-name', name: string, did: string }
+  | { kind: 'drawer-not-lettered', did: string, coloured?: boolean }
+  | { kind: 'name-tie-inferred', name: string, another?: string }
+  | { kind: 'initials-not-read', where: string }
+  | { kind: 'name-tie-other-file-category', name: string }
   | { kind: 'year-with-file-time' }
   | { kind: 'file-data-software', rows: string }
   | { kind: 'name-tie-catalogue', name: string, first: string, other: string }
@@ -359,6 +400,14 @@ export const NOTE_SEX_NOT_TOLD =
 export const NOTE_MAKER_LINE_UNREAD =
   phrase('The print\'s small lettering where a print names its maker could not be read, so the credit names the {role} its page gives.')
 /**
+ * The second wording of that kind (answered on 14 December 2026), for a print whose line on who
+ * drew it was read: the lettering that could not be read is a second line, where such a print
+ * names who engraved it or put it on stone, and the word for that one goes where the braces are.
+ * The credit names the one the print letters as having drawn the plate, and no page.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_LINE_UNREAD_BESIDE = phrase('Beside the line that names who drew it, the print has small lettering where such a print names its {craft}. The name in it could not be read for certain and is not given, so the credit names only the one who drew the plate.')
+/**
  * How a name is tied, where the plate letters another name than the card's: the name the plate
  * letters goes where the braces are, and each sentence says what ties that name to the card's
  * bird and nothing more: a list of names that volunteers write, the words of the plate's own
@@ -414,13 +463,17 @@ export const NOTE_PICTURE_OF_A_PAINTING = phrase('The picture shows a painting a
  * A year that is not shown to be the plate's own (answered on 14 December 2026). The date in the
  * credit is that of the volume, of the edition or of the whole work the plate is from, as its page
  * gives it: the site puts in which of the three. A second wording is for a plate whose
- * public-domain ground rests on that date, and says so. And a page that gives two years: the one
- * the credit shows and another, which the site puts in.
+ * public-domain ground rests on that date, and says so. A third wording is for a plate that
+ * letters a year of its own which two readings do not give alike (answered on 14 December 2026):
+ * it says so in the place of "was not read", and gives no figure of that year. And a page that
+ * gives two years: the one the credit shows and another, which the site puts in.
  */
 // eslint-disable-next-line max-len
 export const NOTE_YEAR_OF_THE_WORK = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it; when the plate itself was printed was not read.')
 // eslint-disable-next-line max-len
 export const NOTE_YEAR_OF_THE_WORK_GROUND = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it, and the plate\'s public-domain ground rests on it; when the plate itself was printed was not read.')
+// eslint-disable-next-line max-len
+export const NOTE_YEAR_OF_THE_WORK_LETTERED = phrase('The date in the credit is that of the {of} the plate is from, as its page gives it; the plate letters a year of its own, which two readings do not give alike.')
 // eslint-disable-next-line max-len
 export const NOTE_TWO_YEARS_ON_PAGE = phrase('The page of this plate gives a second year, {other}, beside the one in the credit, and nothing that was read says which of the two is the plate\'s own.')
 /**
@@ -452,6 +505,14 @@ export const NOTE_MAKER_LETTERED_NOT_NAMED = phrase('The print letters "{line}" 
  */
 // eslint-disable-next-line max-len
 export const NOTE_RACE_NOT_TOLD = phrase('The print letters the species alone, {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
+/**
+ * The second wording of that kind (answered on 14 December 2026), for a print that letters the
+ * species alone under an older name of it. The older name goes where `{older}` is and the name
+ * the species has today where `{name}` is. What ties the two is the list of names that
+ * Wikispecies has for the species, and the sentence says so; the race is still not known.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_RACE_NOT_TOLD_OLDER = phrase('The print letters the species alone, under an older name, {older}, which Wikispecies, which volunteers write, lists for {name}, and shows that species. This card is one race of it, and nothing that was read says which race the painted bird is.')
 /**
  * An older name on a print from a book that only the page of another file ties (answered on
  * 14 December 2026). The name the print letters goes where the first braces are and the name its
@@ -505,6 +566,83 @@ export const NOTE_NAME_WORD_UNSURE = phrase('The plate letters this bird {word} 
  */
 // eslint-disable-next-line max-len
 export const NOTE_NAME_TIE_OTHER_BOOK = phrase('The plate letters this bird {name}. A second book lists this plate under that name, beside the name {older}, whose second word is the second word of this card\'s scientific name. This card\'s scientific name as it is written today stands in neither book.')
+/**
+ * A title that was read only in pieces (answered on 14 December 2026), on a file whose own page
+ * names no bird. The pieces that both readings give letter for letter go where the first braces
+ * are, and what the page of the other file gives as its source where the second are. The
+ * sentence spells no letter that was read with a doubt, and it does not say that the two files
+ * show one plate: it says where the name in full is from, and what that page says of itself.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_PIECES = phrase('The title under the picture was read only in part: {pieces}. The page of this scan names no bird. The name in full is from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
+/**
+ * A maker whom the page of another file names (answered on 14 December 2026), on a file whose
+ * own page names no artist and whose line under the picture could be read in neither of two
+ * readings. What the page of the other file gives as its source goes where the braces are. The
+ * sentence says where the credit's artist and the year of death are from; it does not say that
+ * the two files show one plate.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_FROM_OTHER_FILE = phrase('The page of this scan names no artist, and the line under the picture where such a print names who drew it could not be read. The credit\'s artist and the year of that artist\'s death are from the page of another file of Wikimedia Commons, which volunteers write; that page gives its source as {source}.')
+/**
+ * A name tied in two steps through the plate's own book and a list of names (answered on
+ * 14 December 2026). The name the plate letters and the earlier name that its own book gives the
+ * bird go where the braces are. The sentence says what the book gives and what the list has, and
+ * that neither the plate nor its book has the card's scientific name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_BOOK_LIST = phrase('The plate letters this bird {name}. Its own book gives {earlier} as the bird\'s earlier name, and Wikispecies, which volunteers write, lists that name for this card\'s bird; neither the plate nor its book has this card\'s scientific name.')
+/**
+ * A maker's years that rest on a name (answered on 14 December 2026), for a leaf of a book. The
+ * name the print letters goes where the first braces are and what the line's word says that one
+ * did where the second are. The sentence says where the years are from and that no page of the
+ * plate's book says that the lettered one and the person of that page are one person.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_MAKER_YEARS_BY_NAME = phrase('The plate letters {name} as its {did}. The years in the credit are those that Wikimedia Commons, which volunteers write, gives for the person the credit names, whose page there lists the lettered name as another name of that person; no page of the plate\'s book says that the two are one person.')
+/**
+ * A print that letters who put it on stone or engraved it, and nobody as having drawn it
+ * (answered on 14 December 2026). What the line's word says that one did goes where the braces
+ * are. The sentence says that who drew the picture is not said; it does not say that the
+ * lettered one drew it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DRAWER_NOT_LETTERED = phrase('The plate letters its {did} and nobody as having drawn it; who drew the picture is not said.')
+/**
+ * The same for a note that says that the print was coloured: words quoted with the note say so,
+ * and nothing that was read says who coloured it.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_DRAWER_NOT_LETTERED_COLOURED = phrase('The plate letters its {did} and nobody as having drawn it; who drew the picture and who coloured the print is not said.')
+/**
+ * A name that a category and inferred data tie (answered on 14 December 2026), for a file of
+ * Wikimedia Commons. The name the plate letters goes where the braces are. The sentence says that
+ * the page files the print under the card's bird, that its structured data says so and says of
+ * itself that it was inferred, and that no page that was read says the tie in a sentence.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_INFERRED = phrase('The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; no page that was read says in a sentence that the lettered name is this card\'s bird.')
+/**
+ * The same for a note that names another bird: the same structured data names that bird under
+ * the lettered name. Its name, as the data has it, goes where the second braces are.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_INFERRED_ALSO = phrase('The plate letters this bird {name}. The page of this plate files it under this card\'s bird, and its structured data, which says of itself that it was inferred, says that it shows that bird; the same data also names another bird, {another}, under the lettered name, and no page that was read says in a sentence that the lettered name is this card\'s bird.')
+/**
+ * Small initials that two readings do not give alike (answered on 14 December 2026). Where on the
+ * print they stand goes where the braces are, in plain English words. The sentence says that the
+ * initials are there, that they are not quoted, and that whose they are is not known.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_INITIALS_NOT_READ = phrase('The plate bears small initials {where}. Two readings do not give them alike, so they are not quoted here, and whose they are is not known.')
+/**
+ * A name that one category of the page of another file of the same leaf ties (answered on
+ * 15 December 2026), for a leaf of a book. The name the print letters goes where the braces are.
+ * The sentence says that the tie is one category of a page that volunteers write, for a picture of
+ * the same leaf, and that nothing in print that was read gives the bird the card's name.
+ */
+// eslint-disable-next-line max-len
+export const NOTE_NAME_TIE_OTHER_FILE_CATEGORY = phrase('The plate letters this bird {name} and no scientific name. What ties it to this card\'s bird is one category: the page that Wikimedia Commons, which volunteers write, has for a picture of this same leaf of the book is filed under this card\'s scientific name. Nothing in print that was read gives the bird this card\'s name.')
 
 /**
  * A year that the page gives with the day and the hour of the file's own data (answered on 14
@@ -608,7 +746,8 @@ export const NOTE_MAKER_BY_PAGE_LINES_UNREAD = phrase('The print has two small l
  * A maker whom the print does not letter has a second wording too, without a place: for a note
  * that gives no role, because the page does not say what the one it names did. And so has the
  * date of a volume, an edition or a whole work: for a note that says that the plate's ground
- * rests on that date. A name that the plate's page gives has a second wording for a tie that goes
+ * rests on that date, and a third for a note that says that the plate letters a year of its own
+ * which two readings do not give alike. A name that the plate's page gives has a second wording for a tie that goes
  * by categories, and the sentence of a name that another file's page ties has a second place, for
  * the names the plate's own page gives. So has the sentence of a maker whom the print letters and
  * the credit does not name: for what the line's word says that one did. And so has the sentence
@@ -623,12 +762,22 @@ type NoteSentence = { text: string, place?: string, fill?: string, second?: Note
 const noteSentence = (note: PlateNote): NoteSentence | null => {
   if (note.kind === 'name-tie-older' && note.another !== undefined)
     return { text: NOTE_NAME_TIE_OLDER_ALSO, place: '{older}', fill: note.older, second: { place: '{another}', fill: note.another } }
+  if (note.kind === 'maker-line-unread' && note.craft !== undefined)
+    return { text: NOTE_MAKER_LINE_UNREAD_BESIDE, place: '{craft}', fill: note.craft }
   if (note.kind === 'maker-not-lettered' && note.role === undefined)
     return { text: NOTE_MAKER_NOT_LETTERED_UNSAID }
+  if (note.kind === 'name-tie-inferred' && note.another)
+    return { text: NOTE_NAME_TIE_INFERRED_ALSO, place: '{name}', fill: note.name, second: { place: '{another}', fill: note.another } }
+  if (note.kind === 'drawer-not-lettered' && note.coloured)
+    return { text: NOTE_DRAWER_NOT_LETTERED_COLOURED, place: '{did}', fill: note.did }
+  if (note.kind === 'year-of-the-work' && note.lettered)
+    return { text: NOTE_YEAR_OF_THE_WORK_LETTERED, place: '{of}', fill: note.of }
   if (note.kind === 'year-of-the-work' && note.rests)
     return { text: NOTE_YEAR_OF_THE_WORK_GROUND, place: '{of}', fill: note.of }
   if (note.kind === 'name-tie-page-name' && note.by === 'categories')
     return { text: NOTE_NAME_TIE_PAGE_NAME_CATEGORIES, place: '{name}', fill: note.name }
+  if (note.kind === 'race-not-told' && note.older !== undefined)
+    return { text: NOTE_RACE_NOT_TOLD_OLDER, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
   if (note.kind === 'name-tie-list' && note.listed !== undefined)
     return { text: NOTE_NAME_TIE_LIST_SPELLED, place: '{name}', fill: note.name, second: { place: '{listed}', fill: note.listed } }
   if (note.kind === 'name-tie-book-other-file' && 'number' in note) {
@@ -668,6 +817,17 @@ const noteSentence = (note: PlateNote): NoteSentence | null => {
     case 'name-word-unsure': return { text: NOTE_NAME_WORD_UNSURE, place: '{word}', fill: note.word }
     // eslint-disable-next-line max-len
     case 'name-tie-other-book': return { text: NOTE_NAME_TIE_OTHER_BOOK, place: '{name}', fill: note.name, second: { place: '{older}', fill: note.older } }
+    // eslint-disable-next-line max-len
+    case 'name-tie-pieces': return { text: NOTE_NAME_TIE_PIECES, place: '{pieces}', fill: note.pieces, second: { place: '{source}', fill: note.source } }
+    case 'maker-from-other-file': return { text: NOTE_MAKER_FROM_OTHER_FILE, place: '{source}', fill: note.source }
+    // eslint-disable-next-line max-len
+    case 'name-tie-book-list': return { text: NOTE_NAME_TIE_BOOK_LIST, place: '{name}', fill: note.name, second: { place: '{earlier}', fill: note.earlier } }
+    // eslint-disable-next-line max-len
+    case 'maker-years-by-name': return { text: NOTE_MAKER_YEARS_BY_NAME, place: '{name}', fill: note.name, second: { place: '{did}', fill: note.did } }
+    case 'drawer-not-lettered': return { text: NOTE_DRAWER_NOT_LETTERED, place: '{did}', fill: note.did }
+    case 'name-tie-inferred': return { text: NOTE_NAME_TIE_INFERRED, place: '{name}', fill: note.name }
+    case 'initials-not-read': return { text: NOTE_INITIALS_NOT_READ, place: '{where}', fill: note.where }
+    case 'name-tie-other-file-category': return { text: NOTE_NAME_TIE_OTHER_FILE_CATEGORY, place: '{name}', fill: note.name }
     case 'year-with-file-time': return { text: NOTE_YEAR_WITH_FILE_TIME }
     case 'file-data-software': return { text: NOTE_FILE_DATA_SOFTWARE, place: '{rows}', fill: note.rows }
     // eslint-disable-next-line max-len
