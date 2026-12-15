@@ -38,7 +38,7 @@ const home = (page: Page) => page.locator('app-site-band a.home')
 
 interface Read {
   query: string, field: string | null, pressed: string[], chips: string[], count: string, cards: string[],
-  drawn: number, first: string | null, top: number | null, shown: boolean, y: number,
+  drawn: number, rulings: number, first: string | null, top: number | null, shown: boolean, y: number,
 }
 type Reader = Window & { readTheList(): Read, listWasLeft(read: Read): void }
 
@@ -60,6 +60,7 @@ function readTheList(): Read {
     count: text(document.querySelector('h1.count')),
     cards: all.slice(0, 18).map(name),
     drawn: all.length,
+    rulings: document.querySelectorAll('.card-grid .ruling-tile').length,
     first: first ? name(first) : null,
     top: first ? Math.round(first.getBoundingClientRect().top) : null,
     shown: document.querySelector('app-search .found .filters-toggle')?.getAttribute('aria-expanded') === 'true',
@@ -69,8 +70,11 @@ function readTheList(): Read {
 
 /** The part of a reading that says what the list shows. */
 const view = ({ query, field, pressed, chips, count, cards }: Read) => ({ query, field, pressed, chips, count, cards })
-/** The part of a reading that says where the list stands: the first card's distance from the window's top is held apart, to 8px. */
-const place = ({ drawn, first, shown }: Read) => ({ drawn, first, shown })
+/**
+ * The part of a reading that says where the list stands: the first card's distance from the window's top is held apart, to 8px.
+ * `rulings` are the rulings a list draws among its cards where it shows them: they stand before the cards and are no tiles.
+ */
+const place = ({ drawn, rulings, first, shown }: Read) => ({ drawn, rulings, first, shown })
 
 /** What the test reads the list with, in every page of the tab: before the page is opened. */
 async function reads(page: Page): Promise<{ left: Read | null }> {
@@ -100,7 +104,7 @@ async function rests(page: Page) {
 /** The list is as `left` says: what it shows, where it stands, and nothing open over it. */
 async function asLeft(page: Page, left: Read, where: string) {
   await expect.poll(async () => view(await read(page)), `${where}: what the list shows`).toEqual(view(left))
-  await expect.poll(async () => place(await read(page)), `${where}: how many cards are drawn, the first card in the window and the filters`)
+  await expect.poll(async () => place(await read(page)), `${where}: how many cards and rulings are drawn, the first card in the window and the filters`)
     .toEqual(place(left))
   if (left.top !== null)
     await expect.poll(async () => Math.abs((await read(page)).top - left.top), `${where}: how far the first card stands from where it stood, in px`)
@@ -185,22 +189,35 @@ async function backBy(page: Page, door: Locator) {
   await expect(page.locator('app-search')).toHaveCount(1)
 }
 
+/** Everything a list draws: its cards, and its rulings where it shows them. */
+const drawnOf = (page: Page) => page.locator('.card-grid .card-tile, .card-grid .ruling-tile')
+
 /**
  * Down the list until at least `cards` cards are drawn, and then to a place far down it where a
  * list rests. The scrolls are a script's, each to the page's end, where the list takes its next
- * cards, and each is followed by the cards it brings: a wheel's scroll arrives after the wheel's
- * event, and cards that are still on their way when the list is left are in the list's count and
- * not on the page. The place is two windows' heights above the list's end, out of the reach in
- * which the list takes cards, so the list takes none there, when it is left or when it comes back.
+ * cards, and each is followed by what it brings (a page of a list that shows its rulings can be
+ * rulings alone): a wheel's scroll arrives after the wheel's event, and cards that are still on
+ * their way when the list is left are in the list's count and not on the page.
  */
 async function scrollDownTo(page: Page, cards: number) {
-  for (let drawn = await tiles(page).count(); drawn < cards; drawn = await tiles(page).count()) {
+  while (await tiles(page).count() < cards) {
+    const drawn = await drawnOf(page).count()
     await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
-    await expect(tiles(page), 'a scroll to the page\'s end brings the list\'s next cards').not.toHaveCount(drawn)
+    await expect(drawnOf(page), 'a scroll to the page\'s end brings the list\'s next cards').not.toHaveCount(drawn)
   }
+  await farDown(page)
+}
+
+/**
+ * To a place far down the list where the list rests: the window's foot six tenths of the way down
+ * the list. The list takes its next cards at a scroll that leaves less than three tenths of its
+ * length under the window's foot (the `infiniteScrollDistance` of its template), so it takes none
+ * there, when it is left or when it comes back.
+ */
+async function farDown(page: Page) {
   const y = await page.evaluate(() => {
     const end = document.querySelector('app-display .list-edge').getBoundingClientRect().top + scrollY
-    const to = Math.round(end - 2 * innerHeight)
+    const to = Math.round(0.6 * end - innerHeight)
     window.scrollTo(0, to)
     return to
   })
@@ -658,13 +675,27 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await asLeft(page, left, 'after "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
 
-  // The page is the visitor's at their first touch: a wheel moves it, and it stays where the wheel left it.
-  const window = page.viewportSize()
-  await page.mouse.move(window.width - 60, window.height / 2)
-  await page.mouse.wheel(0, -400)
-  await expect.poll(async () => (await read(page)).y, 'the page follows the wheel').toBeLessThan(left.y - 100)
+  // What scrolls the page with no wheel, touch, pointer or key is the visitor's as well (a screen reader that
+  // moves on down the list, a find in the page): the list does not bring the page back to where it stood.
+  // A script's scroll stands in for it, to the page's end, where the list takes its next cards: once they
+  // are drawn, the page still stands where that scroll left it.
+  const end = await page.evaluate(() => {
+    window.scrollTo(0, document.documentElement.scrollHeight)
+    return Math.round(scrollY)
+  })
+  expect(end, 'the page\'s end is further down than the place').toBeGreaterThan(left.y + 500)
+  await expect(tiles(page), 'the scroll to the page\'s end brings the list\'s next cards').not.toHaveCount(left.drawn)
   await rests(page)
-  expect((await read(page)).y, 'and stays where the wheel left it').toBeLessThan(left.y - 100)
+  expect((await read(page)).y, 'the page stays where that scroll left it').toBeGreaterThanOrEqual(end)
+
+  // And a wheel moves the page on from there, and it stays where the wheel left it.
+  const size = page.viewportSize()
+  const stood = (await read(page)).y
+  await page.mouse.move(size.width - 60, size.height / 2)
+  await page.mouse.wheel(0, -400)
+  await expect.poll(async () => (await read(page)).y, 'the page follows the wheel').toBeLessThan(stood - 100)
+  await rests(page)
+  expect((await read(page)).y, 'and stays where the wheel left it').toBeLessThan(stood - 100)
 
   // Back and Forward are as before: the list's first entry is drawn anew, with its first cards.
   await page.goBack()
@@ -681,6 +712,43 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'after a reload on the puzzle and "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands, after a reload on the puzzle').toBe(left.y)
+})
+
+test('a list that shows its rulings among the cards comes back with every ruling and every card that was drawn, where it stood; left among the rulings too', async (
+  { page },
+) => {
+  const noted = await reads(page)
+  await page.clock.install({ time: at() })
+  await page.goto('./?rulings=on')
+  const rulings = page.locator('.card-grid .ruling-tile')
+  // The rulings stand before the cards, and the first page of such a list is rulings alone.
+  await expect(rulings).toHaveCount(18)
+  await expect(tiles(page)).toHaveCount(0)
+
+  // Left among the rulings, with two more pages of them drawn and no card yet, from further down than the first page reaches.
+  const firstEnds = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight)
+  for (const drawn of [36, 54]) {
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
+    await expect(rulings).toHaveCount(drawn)
+  }
+  await farDown(page)
+  let left = await leaveBy(page, noted, birdleDoor(page), 'a script')
+  expect({ rulings: left.rulings, cards: left.drawn }, 'what was drawn when the list was left among its rulings').toEqual({ rulings: 54, cards: 0 })
+  expect(left.y, 'the list was left further down than a page of its first rulings reaches').toBeGreaterThan(firstEnds)
+  await backBy(page, cardsDoor(page))
+  await asLeft(page, left, 'left among its rulings, after "Cards"')
+  await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
+
+  // On down the list, past the last ruling, until cards of a later page are drawn.
+  await scrollDownTo(page, 2 * firstPage(page))
+  left = await leaveBy(page, noted, birdleDoor(page), 'a script')
+  expect(left.rulings, 'every ruling was drawn when the list was left').toBeGreaterThan(36)
+  expect(left.drawn, 'cards drawn when the list was left').toBeGreaterThanOrEqual(2 * firstPage(page))
+  expect(left.first, 'a card stands first in the window').not.toBeNull()
+  expect(left.cards, 'a card of a later page').not.toContain(left.first)
+  await backBy(page, cardsDoor(page))
+  await asLeft(page, left, 'with its rulings and its cards, after "Cards"')
+  await expect.poll(async () => (await read(page)).y, 'where the page stands').toBe(left.y)
 })
 
 test('the filters come back shown or hidden as they were left, and the place holds', async ({ page }) => {
