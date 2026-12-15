@@ -712,6 +712,18 @@ test('the place, far down: a list that is left from far down the page, by a clic
   await backBy(page, cardsDoor(page))
   await asLeft(page, left, 'after a reload on the puzzle and "Cards"')
   await expect.poll(async () => (await read(page)).y, 'where the page stands, after a reload on the puzzle').toBe(left.y)
+
+  // The list is the visitor's from their first press: a filter pressed there shows its result from the first
+  // card, with the cards of a list that begins anew, and the page is not brought back to where the list was left.
+  await openFilters(page)
+  await tile(page, 'platform nest').click()
+  await expect(tile(page, 'platform nest')).toHaveAttribute('aria-pressed', 'true')
+  await showList(page)
+  await expect(page).toHaveURL(/habitat=wetland&nest=platform$/)
+  await rests(page)
+  const pressed = await read(page)
+  expect(pressed.drawn, 'the cards of a list that begins anew, after a filter pressed on the list that came back').toBeLessThan(left.drawn)
+  expect(pressed.y, 'and the page is not brought back to where the list was left').toBeLessThan(left.y - 500)
 })
 
 test('a list that shows its rulings among the cards comes back with every ruling and every card that was drawn, where it stood; left among the rulings too', async (

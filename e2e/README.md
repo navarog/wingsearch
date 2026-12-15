@@ -4741,6 +4741,7 @@ pointer or key,
 and holds the page to standing there when the list has taken its next cards.
 The list brings the page to its place once, and a scroll after that is the visitor's, whatever began it.
 Then the story scrolls on with a wheel and holds the page to staying where the wheel left it.
+At its end it presses a filter on the list that came back: the list is the visitor's from their first press, so the result is shown from its first card, with the cards of a list that begins anew.
 **A story scrolls its list a page of cards at a time, by a script, and waits for the cards each scroll brings** (`scrollDownTo`).
 Cards that are on their way when the list is left are in the list's count and not yet on the page,
 so the list comes back a page longer than the test read;
